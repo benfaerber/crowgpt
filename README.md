@@ -37,8 +37,8 @@ The end state is a translator that runs in both directions. Simple calls first: 
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **5** | **0.97** | **4** | **8.1 min** |
-| corvid species with their own call-type head | alarm-call AUC on clean labels, recording-grouped | call types CrowGPT can be asked for | human-labeled call audio, the number that limits the project |
+| **5** | **0.97** | **4** | **10,637** |
+| corvid species with their own call-type head | alarm-call AUC on clean labels, recording-grouped | call types CrowGPT can be asked for | archive recordings the models learned from, shared by 939 recordists |
 
 ## Hear it
 
@@ -167,7 +167,7 @@ The seed of the semantics set is one family, the Poe family: two parents, two fl
 
 The state of play, plainly. Every limit here is a piece of work waiting.
 
-- **Human labeling is early.** At last count, 77 labels across 21 captures, plus 168 context events. Measured as call audio rather than label count, that is about 8.1 minutes, the number that actually limits this project.
+- **Field labeling is early.** The models learn from 10,637 archive recordings. What is small is the part I collected and labeled by hand with the situation written down: at last count 77 labels across 21 captures, plus 168 context events, about 8.1 minutes of call audio. That part is what a translation has to be built on, so it is the one to grow.
 - **Detected calls are guesses.** Only human labels are ground truth, and until recently there were none at all.
 - **No call has been translated.** The classifier says *alarm call*; it does not say *dog*. Nothing here has yet mapped a call to a meaning, because that needs enough calls paired with a witnessed situation, and I am still collecting the first few dozen.
 - **Recording is invite-only.** The server is hosted at field.crowgpt.org over TLS, but the app is a closed preview, sent out one invite at a time: [request access](https://crowgpt.org#request).
