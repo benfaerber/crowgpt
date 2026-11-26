@@ -12,7 +12,7 @@ import type {
   LabelTotal,
 } from "./types";
 import type { AccessQueue, AccessRequest } from "./types";
-import type { ScanContributionDetail, ScanPile, TrafficReport } from "./types";
+import type { DemoUsageReport, ScanContributionDetail, ScanPile, TrafficReport } from "./types";
 import type { CallContextMatrix, DeviceLog, LogLevel, RelabelRow } from "./types";
 import type { Generation, GenerationFeed, ListeningPool, TrainingStatus } from "./types";
 import type { PhotoIdFeed, PhotoIdentification } from "./types";
@@ -385,6 +385,15 @@ export function useTraffic(signedIn: boolean, days: number) {
     queryFn: () => request<TrafficReport>(`/api/traffic?days=${days}`),
     enabled: signedIn,
     refetchInterval: 300_000,
+  });
+}
+
+export function useDemoUsage(signedIn: boolean, days: number) {
+  return useQuery({
+    queryKey: ["demo-usage", days],
+    queryFn: () => request<DemoUsageReport>(`/api/fleet/demo-usage?days=${days}`),
+    enabled: signedIn,
+    refetchInterval: 60_000,
   });
 }
 

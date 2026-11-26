@@ -434,6 +434,21 @@ button.scan-seek:hover { color:var(--text); border-color:var(--accent); }
   .scan-detail .facts dd { margin-bottom:.45rem; }
 }
 
+/* Crow Chat: how the promo's buttons are used, under the operator's chat. */
+.usage-grid { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:1.5rem;
+  margin-top:1.4rem; align-items:start; }
+.usage h3 { font-size:.78rem; margin:1.4rem 0 .6rem; text-transform:uppercase;
+  letter-spacing:.04em; color:var(--muted); font-weight:600; }
+.usage-grid h3 { margin-top:0; }
+.usage-grid .bar { grid-template-columns:minmax(0,17rem) 1fr 3rem; }
+.usage-grid .bar .v { text-align:right; }
+.usage-shelf { color:var(--muted); font-size:.78rem; }
+.usage-shelf.bare { color:var(--warn); }
+.usage-foot { font-size:.78rem; margin-top:.5rem; }
+.usage-refused { color:var(--warn); }
+.usage-mark { font-family:ui-monospace,monospace; font-size:.8rem; }
+@media (max-width:760px) { .usage-grid { grid-template-columns:1fr; } }
+
 /* Traffic: crowgpt.org's visitors by day. */
 .traffic-head { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
 .traffic-ranges { display:flex; gap:.4rem; }

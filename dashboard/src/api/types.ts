@@ -858,6 +858,39 @@ export interface ScanContributionDetail extends ScanContribution {
   public_id: string | null;
 }
 
+export type DemoOutcome = "shelf" | "waited" | "rate_limited" | "busy" | "unverified";
+
+/** One UTC day of presses on the promo's CrowGPT buttons. */
+export interface DemoUsageDay {
+  day: string;
+  /** Answered presses by menu key. A refused press asked for nothing. */
+  items: Record<string, number>;
+  outcomes: Partial<Record<DemoOutcome, number>>;
+  /** Distinct visitor marks that day. No address is kept. */
+  visitors: number;
+}
+
+export interface DemoPress {
+  created_at: string;
+  item: string;
+  outcome: DemoOutcome;
+  /** Tells one visitor's presses from another's within a UTC day, and nothing else. */
+  visitor: string | null;
+}
+
+export interface DemoUsageReport {
+  first: string;
+  /** When the first press was recorded. Null until there has been one. */
+  since: string | null;
+  days: DemoUsageDay[];
+  recent: DemoPress[];
+  items: { key: string; label: string; model: string; call_type: string | null }[];
+  /** Finished clips waiting per item right now, out of `depth`. */
+  shelf: Record<string, number>;
+  depth: number;
+  presses_per_hour: number;
+}
+
 /** One UTC day of crowgpt.org traffic, as the traffic worker summarised it. */
 export interface TrafficSummary {
   requests: number;

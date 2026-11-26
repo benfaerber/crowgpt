@@ -61,6 +61,8 @@ class Deps:
     #: stores/access_requests.py and api/access.py.
     access: Any
     demo: Any
+    #: Every press of the promo's CrowGPT buttons. See stores/demo_usage.py.
+    demo_usage: Any
     #: The storage allowance of a contributor who came in on an invite.
     #: See stores/quota.py.
     quota: Any

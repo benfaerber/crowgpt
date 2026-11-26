@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useTraffic } from "../api/client";
 import type { TrafficDay, TrafficSummary } from "../api/types";
 import { formatTime } from "../format";
+import { DayBars, daysSince, type DayBar } from "./DayBars";
 
 /**
  * crowgpt.org's visitors, a day at a time.
@@ -38,17 +39,20 @@ class Range {
   }
 }
 
-/** Every UTC day from `first` to today, with or without a row. */
-function calendar(first: string, days: TrafficDay[]): (TrafficDay | { day: string; missing: true })[] {
+/** Every UTC day from `first` to today as a bar, with or without a row. */
+function viewBars(first: string, days: TrafficDay[]): DayBar[] {
   const byDay = new Map(days.map((d) => [d.day, d]));
-  const out: (TrafficDay | { day: string; missing: true })[] = [];
-  const today = new Date().toISOString().slice(0, 10);
-  for (let at = new Date(`${first}T00:00:00Z`); ; at.setUTCDate(at.getUTCDate() + 1)) {
-    const key = at.toISOString().slice(0, 10);
-    out.push(byDay.get(key) ?? { day: key, missing: true });
-    if (key >= today) break;
-  }
-  return out;
+  return daysSince(first).map((day) => {
+    const row = byDay.get(day);
+    if (!row) return { day, value: 0, detail: "not collected", missing: true };
+    const { views, visitors } = row.summary;
+    return {
+      day,
+      value: views,
+      detail: `${views} views, ${visitors} visitors${row.final ? "" : " (so far)"}`,
+      provisional: !row.final,
+    };
+  });
 }
 
 export function TrafficPage({ signedIn }: { signedIn: boolean }) {
@@ -91,7 +95,7 @@ export function TrafficPage({ signedIn }: { signedIn: boolean }) {
           <Tile label="AI crawls" value={range.kind("ai crawler")} />
           <Tile label="Probes" value={range.kind("probe")} />
         </div>
-        <ViewsChart days={calendar(data.first, data.days)} />
+        <DayBars title="Page views per day" bars={viewBars(data.first, data.days)} />
       </div>
 
       <div className="traffic-grid">
@@ -120,63 +124,6 @@ function Tile({ label, value }: { label: string; value: number }) {
       <div className="k">{label}</div>
     </div>
   );
-}
-
-function ViewsChart({ days }: { days: (TrafficDay | { day: string; missing: true })[] }) {
-  const [hover, setHover] = useState<number | null>(null);
-  const height = 160;
-  const width = 900;
-  const slot = width / Math.max(days.length, 1);
-  const peak = Math.max(1, ...days.map((d) => ("missing" in d ? 0 : d.summary.views)));
-  const scale = (n: number) => (n / peak) * (height - 24);
-  const barWidth = Math.max(1, slot - 2);
-  const shown = hover === null ? null : days[hover];
-
-  return (
-    <div className="traffic-chart">
-      <div className="traffic-chart-title">
-        Page views per day
-        <span className="muted">
-          {shown
-            ? "missing" in shown
-              ? ` · ${shown.day}: not collected`
-              : ` · ${shown.day}: ${shown.summary.views} views, ${shown.summary.visitors} visitors${shown.final ? "" : " (so far)"}`
-            : ` · peak ${peak}`}
-        </span>
-      </div>
-      <svg viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" role="img"
-        aria-label="Page views per day" onMouseLeave={() => setHover(null)}>
-        <line x1="0" x2={width} y1={height - 1} y2={height - 1} className="traffic-axis" />
-        {days.map((d, i) => {
-          const x = i * slot + (slot - barWidth) / 2;
-          const views = "missing" in d ? 0 : d.summary.views;
-          const h = scale(views);
-          return (
-            <g key={d.day} onMouseEnter={() => setHover(i)}>
-              <rect x={i * slot} y="0" width={slot} height={height} fill="transparent" />
-              {"missing" in d ? (
-                <rect x={x} y={height - 3} width={barWidth} height="2" className="traffic-missing" />
-              ) : (
-                <path d={bar(x, height - 1, barWidth, h)}
-                  className={`traffic-bar${d.final ? "" : " provisional"}${hover === i ? " hot" : ""}`} />
-              )}
-            </g>
-          );
-        })}
-      </svg>
-      <div className="traffic-axis-labels muted">
-        <span>{days[0]?.day}</span>
-        <span>{days[days.length - 1]?.day}</span>
-      </div>
-    </div>
-  );
-}
-
-/** A bar anchored to the baseline with its data end rounded. */
-function bar(x: number, base: number, w: number, h: number): string {
-  if (h <= 0) return "";
-  const r = Math.min(4, w / 2, h);
-  return `M${x},${base} V${base - h + r} Q${x},${base - h} ${x + r},${base - h} H${x + w - r} Q${x + w},${base - h} ${x + w},${base - h + r} V${base} Z`;
 }
 
 function Ranked({ title, note, rows, unit }: { title: string; note?: string; rows: [string, number][]; unit: string }) {

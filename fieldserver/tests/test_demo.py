@@ -189,3 +189,74 @@ class TestRoutes:
 def _all(generations):
     with generations._connect() as conn:
         return [dict(r) for r in conn.execute("SELECT * FROM generations")]
+
+
+class TestUsage:
+    """Every press is counted and kept, and no address is."""
+
+    def report(self, client, operator, days=30):
+        return client.get(f"/api/fleet/demo-usage?days={days}", headers=operator.headers).get_json()
+
+    def test_the_report_needs_an_operator(self, client, enroll):
+        assert client.get("/api/fleet/demo-usage").status_code == 401
+        assert client.get("/api/fleet/demo-usage", headers=enroll().headers).status_code == 403
+
+    def test_presses_are_counted_by_item_and_outcome(self, client, generations, pool, operator):
+        pool.restock()
+        finish(generations)
+        for key in ("alarm-call", "alarm-call", "alarm-call", "caw"):
+            client.post(f"/api/demo/generate/{key}")
+        body = self.report(client, operator)
+        (day,) = body["days"]
+        assert day["items"] == {"alarm-call": 3, "caw": 1}
+        # The shelf holds SHELF_DEPTH finished clips an item; the press after
+        # them is handed a refill that is still generating.
+        assert day["outcomes"] == {"shelf": SHELF_DEPTH + 1, "waited": 3 - SHELF_DEPTH}
+        assert day["visitors"] == 1
+        assert [press["item"] for press in body["recent"]] == ["caw"] + ["alarm-call"] * 3
+        assert body["since"] is not None and set(body["shelf"]) == set(MENU)
+
+    def test_a_press_turned_away_is_counted_and_asks_for_nothing(self, client, monkeypatch,
+                                                                 db_path, operator):
+        monkeypatch.setattr(demo_api, "PRESSES_PER_HOUR", 1)
+        fresh = create_app(db_path).test_client()
+        fresh.post("/api/demo/generate/caw")
+        assert fresh.post("/api/demo/generate/song").status_code == 429
+        (day,) = self.report(fresh, operator)["days"]
+        assert day["outcomes"] == {"waited": 1, "rate_limited": 1}
+        assert day["items"] == {"caw": 1}
+
+    def test_no_address_is_kept_and_a_day_closes_behind_itself(self, db_path, app):
+        from datetime import datetime, timezone
+
+        from fieldserver.stores.demo_usage import SHELF, DemoUsage
+
+        usage = DemoUsage(db_path)
+        monday = datetime(2026, 11, 23, 12, tzinfo=timezone.utc)
+        tuesday = datetime(2026, 11, 24, 12, tzinfo=timezone.utc)
+        for address in ("203.0.113.7", "203.0.113.7", "203.0.113.8"):
+            usage.record("caw", SHELF, address, now=monday)
+        usage.record("caw", SHELF, "203.0.113.7", now=tuesday)
+        with usage._connect() as conn:
+            stored = [tuple(row) for row in conn.execute("SELECT * FROM demo_presses")]
+            salts = [row[0] for row in conn.execute("SELECT day FROM demo_press_salts")]
+        assert "203.0.113" not in repr(stored)
+        # Monday's salt went when Tuesday began, so its marks are now only marks.
+        assert salts == ["2026-11-24"]
+        report = usage.report(days=7, now=tuesday)
+        assert [(day["day"], day["visitors"]) for day in report["days"]] == [
+            ("2026-11-23", 2), ("2026-11-24", 1)]
+        marks = [press["visitor"] for press in report["recent"]]
+        assert marks[0] not in marks[1:], "one address must not be followable across days"
+
+    def test_refusals_stop_being_written_at_a_ceiling(self, db_path, app, monkeypatch):
+        from fieldserver.stores import demo_usage
+
+        monkeypatch.setattr(demo_usage, "REFUSALS_KEPT_PER_DAY", 2)
+        usage = demo_usage.DemoUsage(db_path)
+        for _ in range(5):
+            usage.record("caw", demo_usage.RATE_LIMITED, "203.0.113.7")
+        usage.record("caw", demo_usage.SHELF, "203.0.113.7")
+        (day,) = usage.report()["days"]
+        assert day["outcomes"] == {"rate_limited": 2, "shelf": 1}
+

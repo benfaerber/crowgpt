@@ -32,6 +32,7 @@ from .stores.generations import GenerationStore
 from .stores.photo_ids import PhotoIdStore
 from .stores.scans import ScanStore
 from .stores.demo import DemoPool
+from .stores.demo_usage import DemoUsage
 from .stores.scout_visits import ScoutVisitStore
 from .stores.access_requests import AccessRequestStore
 from .stores.listening import ListeningStore
@@ -148,6 +149,7 @@ def create_app(db_path: Path | str | None = None) -> Flask:
     # Synthetic clips beside media/, never inside it, same as dictations.
     generations = GenerationStore(resolved_db, resolved_db.parent / "generated")
     demo = DemoPool(generations)  # the promo's shelf, same table, its own view
+    demo_usage = DemoUsage(resolved_db)  # owns no foreign keys: a press outlives its clip
     # Classifier test uploads, beside media/ and never inside it.
     photo_ids = PhotoIdStore(resolved_db, resolved_db.parent / "photo-id")
     # Strangers' uploads from the promo's Scan page: their own directory,
@@ -217,7 +219,7 @@ def create_app(db_path: Path | str | None = None) -> Flask:
         photo_ids=photo_ids,
         scans=scans,
         instance_dir=resolved_db.parent, scout_visits=scout_visits, access=access,
-        demo=demo, quota=quota, traffic=traffic, bans=bans,
+        demo=demo, demo_usage=demo_usage, quota=quota, traffic=traffic, bans=bans,
         board=board,
         current_actor=current_actor,
         owned_capture=owned_capture, counts=counts,

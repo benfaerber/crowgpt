@@ -8,6 +8,7 @@ import {
   useGenerations,
 } from "../api/client";
 import type { ChatModel, Generation } from "../api/types";
+import { DemoUsagePanel } from "./DemoUsagePanel";
 
 /**
  * Chat with CrowGPT: pick a model, press a call-type button, the request
@@ -142,6 +143,7 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
   }
 
   return (
+    <>
     <div className="card">
       <div className="chat-head">
         <h2>Crow Chat</h2>
@@ -198,5 +200,7 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
         )}
       </div>
     </div>
+    <DemoUsagePanel signedIn={signedIn} />
+    </>
   );
 }

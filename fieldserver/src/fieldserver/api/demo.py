@@ -29,6 +29,8 @@ from flask import abort, jsonify, request, send_from_directory
 
 from ..core.throttle import Allowance
 from ..core.turnstile import Turnstile, Unavailable
+from ..stores import demo_usage
+from ..stores.contributors import FLEET_ROLES
 from ..stores.demo import MAX_WAITING, MENU, SHELF_DEPTH
 
 #: Where the page lives. The field server also serves the promo at /promo,
@@ -38,6 +40,10 @@ DEFAULT_ORIGINS = ("https://crowgpt.org", "https://www.crowgpt.org",
 
 #: Presses an address gets an hour. Generous for a person, nothing for a loop.
 PRESSES_PER_HOUR = 30
+
+#: The range the operator's usage report covers unless asked, and at most.
+USAGE_DAYS = 30
+MAX_USAGE_DAYS = 366
 
 
 def allowed_origins() -> frozenset:
@@ -68,6 +74,8 @@ def describe(pool, row) -> dict:
 
 def register(app, d) -> None:
     pool = d.demo
+    usage = d.demo_usage
+    current_actor = d.current_actor
     presses = Allowance(allowed=PRESSES_PER_HOUR, per_seconds=3600)
     origins = allowed_origins()
     turnstile = Turnstile.from_env()
@@ -125,6 +133,12 @@ def register(app, d) -> None:
             "turnstile_required": turnstile.required,
         })
 
+    def refuse(key, outcome, status, message):
+        """Turn a press away, and count it: how many were refused, and why,
+        is half of what the dashboard's usage card is for."""
+        usage.record(key, outcome, request.remote_addr)
+        abort(status, message)
+
     @app.post("/api/demo/generate/<key>")
     def demo_generate(key):
         if key not in MENU:
@@ -136,25 +150,29 @@ def register(app, d) -> None:
         # the promo deploy and must precede the DNS flip.
         if turnstile.required or token:
             if not verifying.acquire(blocking=False):
-                abort(503, "demo verification is busy")
+                refuse(key, demo_usage.BUSY, 503, "demo verification is busy")
             try:
                 if not turnstile.verify(token, request.remote_addr or ""):
-                    abort(403, "demo verification failed; refresh the page")
+                    refuse(key, demo_usage.UNVERIFIED, 403,
+                           "demo verification failed; refresh the page")
             except Unavailable:
-                abort(503, "demo verification is unavailable")
+                refuse(key, demo_usage.BUSY, 503, "demo verification is unavailable")
             finally:
                 verifying.release()
         if not presses.spend(request.remote_addr or "?"):
-            abort(429, "that is enough caws for one hour from one address")
+            refuse(key, demo_usage.RATE_LIMITED, 429,
+                   "that is enough caws for one hour from one address")
         if not shelf_lock.acquire(blocking=False):
-            abort(503, "CrowGPT is busy — try again in a minute")
+            refuse(key, demo_usage.BUSY, 503, "CrowGPT is busy — try again in a minute")
         try:
             if pool.shelf().get(key, 0) == 0 and pool.waiting() >= MAX_WAITING:
-                abort(503, "CrowGPT is busy — try again in a minute")
+                refuse(key, demo_usage.BUSY, 503, "CrowGPT is busy — try again in a minute")
             row = pool.take(key)
             pool.restock()
         finally:
             shelf_lock.release()
+        usage.record(key, demo_usage.SHELF if row["state"] == "done" else demo_usage.WAITED,
+                     request.remote_addr, generation_id=row["id"])
         return jsonify(describe(pool, row)), 200 if row["state"] == "done" else 202
 
     @app.get("/api/demo/generations/<int:generation_id>")
@@ -173,3 +191,21 @@ def register(app, d) -> None:
             abort(409, f"generation is {row['state']}, not done")
         return send_from_directory(pool.generations.clip_dir, row["storage_ref"],
                                    mimetype="audio/wav")
+
+    # --- the operator's view -------------------------------------------------
+
+    @app.get("/api/fleet/demo-usage")
+    def demo_usage_report():
+        """How the buttons have been used, for the dashboard's Crow Chat page.
+        The one route in this module behind a token."""
+        _, contributor = current_actor()
+        if contributor["role"] not in FLEET_ROLES:
+            abort(403, "operator role required")
+        days = max(1, min(request.args.get("days", USAGE_DAYS, type=int), MAX_USAGE_DAYS))
+        return jsonify({
+            **usage.report(days),
+            "items": [item.describe() for item in MENU.values()],
+            "shelf": pool.shelf(),
+            "depth": SHELF_DEPTH,
+            "presses_per_hour": PRESSES_PER_HOUR,
+        })
