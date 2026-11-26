@@ -1,6 +1,6 @@
 {
   "_readme": "Every number the promo page prints. `make -C promo stats` refreshes the entries marked auto from where they are measured; the rest are typed by hand and the script only tells you when it cannot check them. The page prints `text`, never `value` — so what a visitor reads is in this file verbatim. See promo/README.md.",
-  "refreshed_at": "2026-11-13",
+  "refreshed_at": "2026-11-26",
   "figures": {
     "project.since": {
       "value": "18 July 2026",
@@ -44,8 +44,8 @@
       "source": "field.db · context_events"
     },
     "context.tags": {
-      "value": 23,
-      "text": "23",
+      "value": 25,
+      "text": "25",
       "auto": true,
       "about": "Context chips a recordist can put on a call today",
       "source": "field.db · context_defs where active = 1"
@@ -188,6 +188,18 @@
           "used": 10
         },
         {
+          "key": "known_speaking",
+          "category": "people",
+          "label": "Someone they know speaks to them",
+          "used": 0
+        },
+        {
+          "key": "stranger_speaking",
+          "category": "people",
+          "label": "Stranger speaks to them",
+          "used": 0
+        },
+        {
           "key": "vehicle",
           "category": "people",
           "label": "Vehicle",
@@ -212,7 +224,7 @@
           "used": 4
         }
       ],
-      "text": "Dog visible · Cat visible · Hawk / raptor overhead · Squirrel · Another crow arrives · Crow flies off · Group gathers · Juvenile present · Crows still, not moving · Crows agitated · Caller stayed put · Caller flew off · Human gives food · Foraging · Feeding young · Stranger approaches them · Someone they know approaches · Stranger walks past them · Someone they know walks past · Vehicle · Someone working with machinery · Someone shouting or agitated · Nothing else happening",
+      "text": "Dog visible · Cat visible · Hawk / raptor overhead · Squirrel · Another crow arrives · Crow flies off · Group gathers · Juvenile present · Crows still, not moving · Crows agitated · Caller stayed put · Caller flew off · Human gives food · Foraging · Feeding young · Stranger approaches them · Someone they know approaches · Stranger walks past them · Someone they know walks past · Someone they know speaks to them · Stranger speaks to them · Vehicle · Someone working with machinery · Someone shouting or agitated · Nothing else happening",
       "auto": true,
       "about": "The whole active chip vocabulary — key, category, English label and how often it has been witnessed. `text` is the labels joined, for prose; the structure is for anything that wants to lay them out. Event counts here are honest: context is typed by a person watching, so no seeded audio contributes.",
       "source": "field.db · context_defs joined to translations (namespace 'context', locale 'en') and counted over context_events"

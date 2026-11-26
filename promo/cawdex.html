@@ -68,7 +68,9 @@
             <h3>Detect</h3>
             <p>
               BirdNET finds the corvids in any audio or video file and names the species,
-              with a waveform timeline of where the calls sit.
+              with a waveform timeline of where the calls sit. A hawk, eagle, falcon or
+              owl it is confident about is listed beside them as <em>also heard</em>:
+              another species on the recording, never a claim about why the crows called.
             </p>
           </li>
           <li>
@@ -83,9 +85,11 @@
           <li>
             <h3>Pool</h3>
             <p>
-              Mean, standard deviation and max across the clip's three-second segments, so
-              the feature captures temporal spread, the signature of a repeated,
-              insistent alarm versus a single call.
+              The clip's three-second segments are averaged into one fingerprint. The
+              American Crow model used to get the spread and the peak as well, and
+              learned from them how <em>long</em> a clip was instead of what was in it:
+              a one-segment clip has no spread at all, and the training sets differed
+              in exactly that. The plain average took that shortcut away.
             </p>
           </li>
           <li>
@@ -93,7 +97,9 @@
             <p>
               A small logistic-regression head per species maps the fingerprint to a call
               type. At a few hundred examples per species, a regularized linear model
-              beats a deep net.
+              beats a deep net. A head only says what it was taught: every American Crow
+              example of the plain <em>call</em> class turned out to be a rattle, so that
+              head now says <em>rattle</em>, and has no name yet for an ordinary caw.
             </p>
           </li>
         </ol>
@@ -153,7 +159,7 @@
           <div class="chart" id="auc-chart"></div>
           <div class="figure-foot">
             <p class="figure-note">
-              Chance is 0.50. The two classes not shown, flight call and rattle (now filed under call), were
+              Chance is 0.50. The two classes not shown, flight call and rattle, were
               already strong on weak labels; these two were the failures.
             </p>
             <button class="table-toggle" type="button" aria-expanded="false" id="auc-table-toggle">

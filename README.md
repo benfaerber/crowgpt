@@ -37,7 +37,7 @@ The end state is a translator that runs in both directions. Simple calls first: 
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **5** | **0.97** | **4** | **10,637** |
+| **6** | **0.97** | **4** | **10,637** |
 | corvid species with their own call-type head | alarm-call AUC on clean labels, recording-grouped | call types CrowGPT can be asked for | archive recordings the models learned from, shared by 939 recordists |
 
 ## Hear it
@@ -110,11 +110,11 @@ Raw audio is too high-dimensional to classify directly, so every clip becomes a 
 3. **Pool.** Mean, standard deviation and max across the clip's three-second segments (`pipelines/training/pooling.py`), so the feature captures temporal spread, the signature of a repeated, insistent alarm versus a single call.
 4. **Classify.** A small logistic-regression head per species maps the fingerprint to a call type. At a few hundred examples per species, a regularized linear model beats a deep net.
 
-Each detection is routed to its own species' model. A corvid the detector can find but nobody has trained is shown species-only, never mislabeled with another species' head. Five species have heads today: American Crow, Carrion Crow, Common Raven, Rook, Hooded Crow.
+Each detection is routed to its own species' model. A corvid the detector can find but nobody has trained is shown species-only, never mislabeled with another species' head. Six species have heads today: American Crow, Carrion Crow, Common Raven, Rook, Hooded Crow, Large-billed Crow. A hawk, eagle, falcon or owl BirdNET is confident about (0.70 or above) is reported beside the calls as *also heard*: another species on the recording, never a claim about why the crows called.
 
 ### The five call types
 
-CawDex sorts every call into one of five classes, the same five the app offers a recordist. Finer field labels fold into them, so a mobbing crow is filed as alarm and a rattle as call.
+CawDex sorts every call into one of five classes, the same five the app offers a recordist. Finer field labels fold into them, so a mobbing crow is filed as alarm and a rattle as call. The American Crow model is the exception in what it says: every example it had of the call class was a rattle, so it reports *rattle*, and has no name yet for an ordinary caw.
 
 | Call type | How it sounds | What it says | Also filed here | How well it reads today |
 |---|---|---|---|---|

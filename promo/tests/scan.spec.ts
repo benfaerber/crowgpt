@@ -233,26 +233,27 @@ test("a scan that fails on the server leaves a card saying why", async ({ page }
   await expect(card).toContainText("This video has no sound");
 });
 
-test("in the US the keep box starts ticked and stays ticked from file to file", async ({ page }) => {
+test("in the US there is no keep box: the page says the file is kept, and it is", async ({ page }) => {
   const posts = await setup(page);
   await page.route(`${api}/api/demo/scan/abc`, route => route.fulfill({
     headers, json: { id: "abc", kind: "photo", state: "done", result: photoResult, kept: true },
   }));
-  await expect(page.locator("#scan-keep")).toBeChecked();
+  await expect(page.locator("#scan-keep-always")).toBeVisible();
+  await expect(page.locator("#scan-keep-row")).toBeHidden();
   await solve(page);
   await page.locator("#scan-picker").setInputFiles({ name: "crow.png", mimeType: "image/png", buffer: PNG });
   await expect(page.locator(".scan-kept")).toContainText("Kept for the project");
   expect(posts[0]).toContain('name="keep"');
-  await expect(page.locator("#scan-keep")).toBeChecked();
 });
 
-test("a US visitor who unticks the keep box is not ticked again", async ({ page }) => {
-  const posts = await setup(page);
-  await expect(page.locator("#scan-keep")).toBeChecked();
-  await page.locator("#scan-keep").uncheck();
+test("outside the US keeping is asked, starts unticked, and is not sent unless ticked", async ({ page }) => {
+  const posts = await setup(page, {}, photoResult, { ...geo, country: "CA" });
+  await expect(page.locator("#scan-place")).not.toBeEmpty();
+  await expect(page.locator("#scan-keep-row")).toBeVisible();
+  await expect(page.locator("#scan-keep-always")).toBeHidden();
+  await expect(page.locator("#scan-keep")).not.toBeChecked();
   await solve(page);
   await page.locator("#scan-picker").setInputFiles({ name: "crow.png", mimeType: "image/png", buffer: PNG });
   await expect(page.locator(".scan-result")).toHaveCount(1, { timeout: 10000 });
   expect(posts[0]).not.toContain('name="keep"');
-  await expect(page.locator("#scan-keep")).not.toBeChecked();
 });
