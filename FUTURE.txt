@@ -3305,3 +3305,21 @@ Consent, after onboarding shipped (2026-11-10)
     - The invite page shows the enrollment token to type in. A link that opens
       the app with the token filled in would remove the one step people get
       wrong. Needs an app link on the release build.
+
+- Kept scans from before 2026-11-26 show coordinates with no city. The Scan
+  page now sends Cloudflare's city name with the coordinates (revision 0047),
+  but only once crowgpt.org is republished, and never for rows already kept.
+  Naming those needs an offline gazetteer on the server (a cities table and a
+  nearest-point lookup; `geonamescache` is the small pure-Python one). That is
+  a new dependency and new third-party data in the tree, so it is Ben's call.
+  Sending a visitor's coordinates to a geocoding service is not an option.
+- The config version rises by one on every server start ("context vocabulary
+  updated": 185, 186, 187 across two deploys on 2026-11-26, and the same
+  locally). `_resync_core_labels` says a restart that moves nothing must not
+  bump it, so something in the context reconcile reports a change every time.
+  Each bump makes every phone refetch the config. Find what it thinks moved.
+- The promo's CrowGPT usage (demo_presses, revision 0046) keeps no address,
+  only a per-day visitor mark. If telling one visitor across days ever
+  matters, the chat page has to say an address is recorded first, the way the
+  Scan page does. Presses from before 0046 exist only as "demo POST" lines in
+  the box's journal; a one-off backfill of counts from there is possible.
