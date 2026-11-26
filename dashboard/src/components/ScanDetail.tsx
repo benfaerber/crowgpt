@@ -234,8 +234,11 @@ function FileFacts({ scan }: { scan: ScanContributionDetail }) {
       <Fact label="Visitor was">
         {scan.latitude != null ? (
           <>
+            {scan.place_name ? `near ${scan.place_name} · ` : ""}
             {formatCoords(scan.latitude, scan.longitude, 3)}
-            <span className="muted"> · approximate, as the page sent it</span>
+            <span className="muted">
+              {" "}· a city-level guess from the visitor&apos;s address, as the page sent it
+            </span>
           </>
         ) : (
           <span className="muted">no location sent</span>

@@ -53,10 +53,10 @@ def desk(scans):
 ADDRESS = "203.0.113.7"
 
 
-def kept(scans, name="dawn.wav", content=None, result=RESULT):
+def kept(scans, name="dawn.wav", content=None, result=RESULT, **where):
     kind, ref, path = scans.allocate(name)
     path.write_bytes(content or tone())
-    row = scans.request(kind, ref, keep=True, requester_ip=ADDRESS)
+    row = scans.request(kind, ref, keep=True, requester_ip=ADDRESS, **where)
     scans.claim_next("photo" if kind == "photo" else "sound")
     scans.complete(row["id"], result)
     return row["public_id"]
@@ -199,6 +199,14 @@ class TestTheOperatorsPile:
                             headers=operator.headers).get_json()
         assert detail["result"] == heard
         assert detail["storage_ref"].endswith(".wav")
+
+    def test_a_kept_scan_carries_the_page_s_name_for_its_place(self, client, scans, operator):
+        kept(scans, latitude=29.04, longitude=-81.29, place_name="  DeLand,  Florida, US ")
+        kept(scans, "b.wav", latitude=29.04, longitude=-81.29, place_name="x" * 500)
+        kept(scans, "c.wav", place_name="Nowhere, since no coordinates came with it")
+        names = [row["place_name"] for row in client.get(
+            "/api/fleet/scan-contributions", headers=operator.headers).get_json()["contributions"]]
+        assert names == [None, None, "DeLand, Florida, US"]
 
     def test_a_photo_row_names_the_bird_or_says_there_is_none(self, client, scans, operator):
         crow = {"ranking": [{"slug": "american-crow", "common_name": "American Crow",

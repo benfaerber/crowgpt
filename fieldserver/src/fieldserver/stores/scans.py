@@ -58,6 +58,20 @@ FIRST_GUESS_SECONDS = {"photo": 40, "sound": 20}
 #: takes no token, so without a ceiling the disk belongs to whoever asks.
 KEEP_BUDGET_BYTES = 5 * 1024 ** 3
 
+#: The longest place name kept. "Llanfairpwllgwyngyll, Wales, GB" fits; an
+#: essay does not.
+PLACE_NAME_CHARS = 80
+
+
+def place_name_of(raw) -> str | None:
+    """The page's name for where the coordinates are, or None. It comes from a
+    stranger's browser, so it is one short printable line or it is nothing."""
+    name = " ".join((raw or "").split())
+    if not name or len(name) > PLACE_NAME_CHARS or not name.isprintable():
+        return None
+    return name
+
+
 #: How long a result stays readable.
 KEEP = timedelta(hours=1)
 
@@ -97,7 +111,7 @@ class ScanStore(Database):
         return kind, storage_ref, self.scan_dir / storage_ref
 
     def request(self, kind, storage_ref, latitude=None, longitude=None, keep=False,
-                requester_ip=None):
+                requester_ip=None, place_name=None):
         path = self.scan_dir / storage_ref
         try:
             self._check(kind, path, latitude, longitude)
@@ -107,10 +121,11 @@ class ScanStore(Database):
         with self._connect() as conn:
             cur = conn.execute(
                 "INSERT INTO demo_scans (public_id, kind, storage_ref, latitude, "
-                "longitude, keep, requester_ip, state, created_at) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, 'queued', ?)",
+                "longitude, keep, requester_ip, place_name, state, created_at) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'queued', ?)",
                 (secrets.token_urlsafe(18), kind, storage_ref, latitude, longitude, int(keep),
-                 requester_ip, utc_now()))
+                 requester_ip, place_name_of(place_name) if latitude is not None else None,
+                 utc_now()))
             return self._row(conn, cur.lastrowid)
 
     @staticmethod
@@ -261,9 +276,10 @@ class ScanStore(Database):
         with self._connect() as conn:
             conn.execute(
                 "INSERT INTO scan_contributions (public_id, kind, storage_ref, bytes, latitude, "
-                "longitude, result, requester_ip, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                "longitude, result, requester_ip, place_name, created_at) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (scan["public_id"], scan["kind"], scan["storage_ref"], size, scan["latitude"],
-                 scan["longitude"], result, scan["requester_ip"], utc_now()))
+                 scan["longitude"], result, scan["requester_ip"], scan["place_name"], utc_now()))
         return True
 
     # --- what visitors let the project keep -----------------------------------

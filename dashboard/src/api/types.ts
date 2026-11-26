@@ -814,6 +814,9 @@ export interface ScanContribution {
   bytes: number;
   latitude: number | null;
   longitude: number | null;
+  /** The Scan page's name for those coordinates, as its visitor's browser sent
+   *  it. Null without coordinates, and on rows kept before revision 0047. */
+  place_name: string | null;
   created_at: string;
   /** The address the file was uploaded from. Null on rows kept before revision 0043. */
   requester_ip: string | null;

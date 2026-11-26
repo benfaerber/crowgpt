@@ -83,6 +83,7 @@ test("a photo is uploaded with a scan-action token and comes back named", async 
   await expect(page.locator(".scan-ranking li")).toHaveCount(2);
   expect(posts[0].split("\n")[0]).toBe("single-use-token");
   expect(posts[0]).toContain("40.76");
+  expect(posts[0]).toContain("Salt Lake City, Utah, US");
   await expect(page.locator(".scan-answer")).toContainText("Your approximate location was used");
   await page.screenshot({ path: "test-results/scan-photo.png", fullPage: true });
 });
@@ -169,6 +170,7 @@ test("the visitor's approximate location is shown, and left out when unticked", 
   await page.locator("#scan-picker").setInputFiles({ name: "crow.png", mimeType: "image/png", buffer: PNG });
   await expect(page.locator(".scan-answer h3")).toBeVisible();
   expect(posts[0]).not.toContain("latitude");
+  expect(posts[0]).not.toContain('name="place"');
 });
 
 test("with no location to offer, the page offers none and sends none", async ({ page }) => {
@@ -178,6 +180,7 @@ test("with no location to offer, the page offers none and sends none", async ({ 
   await page.locator("#scan-picker").setInputFiles({ name: "crow.png", mimeType: "image/png", buffer: PNG });
   await expect(page.locator(".scan-answer h3")).toBeVisible();
   expect(posts[0]).not.toContain("latitude");
+  expect(posts[0]).not.toContain('name="place"');
 });
 
 test("a kind with no worker is named as unavailable and refused in the browser", async ({ page }) => {

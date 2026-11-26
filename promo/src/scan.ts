@@ -47,6 +47,8 @@ interface Place {
   latitude: number;
   longitude: number;
   label: string;
+  /** The city the estimate names, when it names one. Sent with the coordinates. */
+  name: string | null;
 }
 
 /** Where the visitor roughly is, and which country (ISO code) that is in. */
@@ -72,7 +74,7 @@ class Whereabouts {
     const near = params.get("near");
     const [latitude, longitude] = (near ?? "").split(",").map(Number);
     const place = near && Number.isFinite(latitude) && Number.isFinite(longitude)
-      ? { latitude, longitude, label: `${latitude.toFixed(2)}, ${longitude.toFixed(2)}` }
+      ? { latitude, longitude, label: `${latitude.toFixed(2)}, ${longitude.toFixed(2)}`, name: null }
       : null;
     return { place, country: params.get("country")?.toUpperCase() ?? null };
   }
@@ -95,6 +97,7 @@ class Whereabouts {
           latitude: body.latitude,
           longitude: body.longitude,
           label: names.length ? `near ${names.join(", ")}` : "roughly where you are",
+          name: [body.city, body.region, body.country].filter(Boolean).join(", ") || null,
         },
         country,
       };
@@ -180,6 +183,7 @@ class ScanApi {
     if (place) {
       form.append("latitude", String(place.latitude));
       form.append("longitude", String(place.longitude));
+      if (place.name) form.append("place", place.name);
     }
     // In a header, not the form: the server checks it before reading the file.
     const response = await fetch(`${this.base}/api/demo/scan`, {

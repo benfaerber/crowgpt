@@ -243,6 +243,7 @@ def register(app, d) -> None:
         out = {
             "id": row["id"], "kind": row["kind"], "bytes": row["bytes"],
             "latitude": row["latitude"], "longitude": row["longitude"],
+            "place_name": row["place_name"],
             "created_at": row["created_at"], "requester_ip": row["requester_ip"],
             "format": Path(row["storage_ref"]).suffix.lstrip(".").lower(),
             "duration_sec": result.get("duration_sec"),

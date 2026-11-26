@@ -135,7 +135,8 @@ def register(app, d) -> None:
         upload.save(path)
         try:
             row = scans.request(kind, storage_ref, latitude, longitude,
-                                keep=request.form.get("keep") == "1", requester_ip=caller)
+                                keep=request.form.get("keep") == "1", requester_ip=caller,
+                                place_name=request.form.get("place"))
         except ValueError as error:
             abort(400, str(error))
         return jsonify(describe(scans, row)), 202

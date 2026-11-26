@@ -191,7 +191,7 @@ function ScanRow({
             {row.format ? `${row.format.toUpperCase()} · ` : ""}
             {row.duration_sec != null ? `${row.duration_sec.toFixed(0)} s · ` : ""}
             {formatBytes(row.bytes)}
-            {row.latitude != null ? " · located" : ""}
+            {row.latitude != null ? ` · ${row.place_name ?? "located"}` : ""}
           </div>
         </td>
         <td className="muted">{row.requester_ip ?? "—"}</td>

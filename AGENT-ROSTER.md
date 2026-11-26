@@ -40,7 +40,7 @@ before wondering and written before working.
 
 ## Active
 
-- **Fish Crow** — since 2026-11-25 18:33 — reviewed `cdb8ef8` for Ben (read-only), then rebuilt the dashboard's Kept scans detail: the row and the opened view show the scanner's whole answer (photo ranking and box, calls, co-detections, visitor labels), and `shared/scan` now holds the result-reading code the dashboard and the promo both compile in. Committed locally. Local `make field` restarted on it (:5100, healthy) and is my instance now; two test photo scans of mine sit in the local pile (ids 3, 4). NOT deployed, promo not republished. GPU, phones, hosted box untouched. Updated 2026-11-26 13:20.
+- **Fish Crow** — since 2026-11-25 18:33 — for Ben: Kept scans detail on the dashboard (5ad9363, with `shared/scan` for dashboard + promo), promo CrowGPT usage card on Crow Chat (2ee70ef, revision 0046, no addresses kept), and the Scan page now sends its city name with the coordinates (revision 0047). All committed and DEPLOYED to field.crowgpt.org with `make field-deploy`, which also shipped `cdb8ef8`. crowgpt.org itself is NOT republished (`make -C promo deploy` is Ben's), so city names only start arriving after that. Local `make field` is my instance (:5100, healthy); two test photo scans and six test presses of mine are in the local DB only. GPU and phones untouched. Updated 2026-11-26 13:45.
 
 - **Tufted Jay** — since 2026-11-22 16:40 — owl film with real mobbing footage committed (6b56755, 19c9660); preview `data/video/crowgpt-owl-preview.mp4` sent to Ben, waiting on his review. Footage cut data-side under `data/video/footage`. Nothing running; GPU, server, phones, hosted box untouched; nothing pushed. Updated 2026-11-22 17:40.
 
