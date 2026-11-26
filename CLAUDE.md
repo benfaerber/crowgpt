@@ -105,7 +105,7 @@ the work done. Restarting touches no data.
 The hosted server is the same obligation: after committing server-side code,
 `make field-deploy` ships the committed tree and restarts the units on the
 box, then checks `/api/health`. `make field-status` and `make field-logs` say
-how it is doing. The box runs only what is committed (git archive, not the
+how it is doing. The box runs only what is committed (a checkout of HEAD, not the
 working tree), so an uncommitted fix is not deployed however many times the
 target runs.
 

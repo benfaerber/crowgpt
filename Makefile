@@ -65,7 +65,7 @@ help:
 # runs this same tree out of ~/crowgpt under systemd — crowgpt-field, plus a
 # crowgpt-<name> unit for each hosted worker in fieldserver/workers.toml —
 # with Caddy terminating TLS in front and the server bound to loopback behind
-# it. A deploy ships the *committed* tree (git archive: nothing untracked or
+# it. A deploy ships the *committed* tree (a checkout of HEAD: nothing untracked or
 # ignored leaves this machine), the two built bundles the server serves,
 # re-syncs the fieldserver venv, rewrites any worker unit the registry has
 # changed, and restarts the services. `make field-units` shows what a deploy
@@ -77,13 +77,23 @@ help:
 DEPLOY_HOST ?= crowfield
 DEPLOY_DIR ?= crowgpt
 BOX_WORKERS := .venv/bin/python -m fieldserver.core.workers
+
+# The committed tree, checked out beside the corpus with an index of its own.
+# A deploy used to pipe `git archive` straight to the box: 180 MB every time,
+# most of it README media that had not changed, and minutes on a home uplink.
+# This copy only has the files a commit changed rewritten, so their times
+# stand still and rsync sends what moved. Still HEAD and nothing else: the
+# working tree and its index are never read.
+DEPLOY_EXPORT := $(abspath $(or $(DATA_DIR),data)/deploy-export)
 BOX_UNITS := crowgpt-field $$(cd ~/$(DEPLOY_DIR)/fieldserver && $(BOX_WORKERS) units 2>/dev/null)
 
 field-deploy:
 	$(MAKE) -C dashboard ensure-bundle
 	$(MAKE) -C promo ensure-bundle
 	$(MAKE) -C mobile desk-bundle
-	git archive --format=tar HEAD | ssh $(DEPLOY_HOST) 'tar -x -C ~/$(DEPLOY_DIR)'
+	@mkdir -p $(DEPLOY_EXPORT)
+	GIT_INDEX_FILE=$(DEPLOY_EXPORT).index GIT_WORK_TREE=$(DEPLOY_EXPORT) git read-tree --reset -u HEAD
+	rsync -az --info=stats1 $(DEPLOY_EXPORT)/ $(DEPLOY_HOST):~/$(DEPLOY_DIR)/
 	rsync -a fieldserver/src/fieldserver/static/app fieldserver/src/fieldserver/static/promo \
 	  fieldserver/src/fieldserver/static/label \
 	  $(DEPLOY_HOST):~/$(DEPLOY_DIR)/fieldserver/src/fieldserver/static/
