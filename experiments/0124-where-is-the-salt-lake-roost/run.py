@@ -46,6 +46,7 @@ ATTEMPTS = 12
 THROTTLED_WAIT_S = 120
 CELL_DEG = 0.01
 FLOCK = 50
+PERSONAL = "(personal location)"
 MOVEMENT_WORDS = ("roost", "stream", "flying", "flew", "flyover", "fly over",
                   "heading", "flock", "hundreds", "thousand")
 
@@ -254,7 +255,7 @@ class RoostSurvey:
         counted = str(obs.get("howManyStr", "")).isdigit()
         return self.phases.stamp(Sighting(
             sub_id=entry["subId"],
-            place=loc.get("name", "?"),
+            place=loc.get("name", "?") if loc.get("isHotspot") else PERSONAL,
             lat=loc.get("lat") or loc.get("latitude"),
             lon=loc.get("lng") or loc.get("longitude"),
             start=start,
@@ -289,7 +290,13 @@ class RoostSurvey:
                 if done % 5 == 0 or done == len(entries):
                     stage.update(done, len(entries),
                                  extra=f"{len(sightings)} with crows, {len(self.failures)} failed")
-        return sightings
+        return self._without_shared_copies(sightings)
+
+    @staticmethod
+    def _without_shared_copies(sightings):
+        """A group's shared checklist arrives once per observer; count it once."""
+        unique = {(s.place, s.start, s.count): s for s in sightings}
+        return list(unique.values())
 
 
 class Ranking:
@@ -355,6 +362,11 @@ class Report:
         self._table("DAWN: on the list around sunrise", self.ranking.cells("dawn"), 10)
         self._table("PRE-ROOST: ended 20 to 120 min before sunset",
                     self.ranking.cells("pre-roost"), 12)
+        print(f"\nEVERY FLOCK of {FLOCK}+, newest first")
+        for s in sorted(sightings, key=lambda s: s.start, reverse=True):
+            if s.count >= FLOCK:
+                print(f"- {s.start:%m-%d %H:%M}-{s.end:%H:%M} {s.phase:<9} n={s.count:<5} "
+                      f"{s.place[:55]} [{s.sub_id}] {s.remark[:160]}")
         print("\nREMARKS that mention movement or a roost")
         for s in self.ranking.remarks()[:25]:
             print(f"- {s.start:%m-%d %H:%M} ({s.from_sunset_min:+d} min from sunset) "
@@ -371,6 +383,11 @@ class Report:
             "truncated_feeds": self.survey.truncated_feeds,
             "failed": len(self.survey.failures),
             "not_fetched": self.survey.not_cached,
+            "flocks": [{"date": s.start.strftime("%Y-%m-%d"), "from": s.start.strftime("%H:%M"),
+                        "to": s.end.strftime("%H:%M"), "phase": s.phase, "count": s.count,
+                        "place": s.place, "lat": round(s.cell[0], 3), "lon": round(s.cell[1], 3)}
+                       for s in sorted(self.ranking.sightings, key=lambda s: s.start, reverse=True)
+                       if s.count >= FLOCK],
             "dusk": self.ranking.cells("dusk")[:25],
             "dawn": self.ranking.cells("dawn")[:25],
             "pre_roost": self.ranking.cells("pre-roost")[:25],
