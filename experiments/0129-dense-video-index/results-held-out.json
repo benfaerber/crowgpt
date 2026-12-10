@@ -1,0 +1,133 @@
+[
+ {
+  "test": "R1 crows in view, three bins",
+  "n": 174,
+  "accuracy": 0.868,
+  "bar": 0.7,
+  "verdict": "pass",
+  "table": {
+   "0 called 0": 9,
+   "0 called 1": 0,
+   "0 called 2+": 6,
+   "1 called 0": 2,
+   "1 called 1": 63,
+   "1 called 2+": 11,
+   "2+ called 0": 2,
+   "2+ called 1": 2,
+   "2+ called 2+": 79
+  }
+ },
+ {
+  "test": "R1 any crow in view (0126)",
+  "positive": 52,
+  "negative": 3,
+  "bar": 0.85,
+  "auc": 0.792,
+  "low": 0.364,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R1 any crow in view (0127)",
+  "positive": 55,
+  "negative": 6,
+  "bar": 0.85,
+  "auc": 0.991,
+  "low": 0.971,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R1 any crow in view (0128)",
+  "positive": 52,
+  "negative": 6,
+  "bar": 0.85,
+  "auc": 0.931,
+  "low": 0.853,
+  "high": 0.986,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R2 close vs far",
+  "positive": 25,
+  "negative": 18,
+  "bar": 0.8,
+  "auc": 0.967,
+  "low": 0.879,
+  "high": 1.0,
+  "verdict": "pass"
+ },
+ {
+  "test": "R3 flying vs perched: crop embedding",
+  "positive": 8,
+  "negative": 39,
+  "bar": 0.8,
+  "auc": 0.978,
+  "low": 0.921,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R4 camera pan",
+  "positive": 13,
+  "negative": 42,
+  "bar": 0.75,
+  "auc": 0.821,
+  "low": 0.69,
+  "high": 0.927,
+  "verdict": "pass"
+ },
+ {
+  "test": "R5 raptor in view",
+  "positive": 39,
+  "negative": 11,
+  "bar": 0.8,
+  "auc": 0.916,
+  "low": 0.729,
+  "high": 1.0,
+  "verdict": "pass"
+ },
+ {
+  "test": "R6 food in view",
+  "positive": 25,
+  "negative": 36,
+  "bar": 0.75,
+  "auc": 0.873,
+  "low": 0.782,
+  "high": 0.95,
+  "verdict": "pass"
+ },
+ {
+  "test": "R7 sky behind the bird: crop embedding",
+  "positive": 11,
+  "negative": 47,
+  "bar": 0.8,
+  "auc": 0.944,
+  "low": 0.867,
+  "high": 0.992,
+  "verdict": "pass"
+ },
+ {
+  "test": "R8 arrival after the call",
+  "positive": 5,
+  "negative": 36,
+  "bar": 0.7,
+  "auc": 0.956,
+  "low": 0.871,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R5 which raptor (exploratory)",
+  "n": 39,
+  "accuracy": 0.846,
+  "table": {
+   "owl called owl": 12,
+   "hawk called hawk": 1,
+   "hawk called eagle": 3,
+   "eagle called owl": 1,
+   "eagle called eagle": 20,
+   "eagle called falcon": 2
+  }
+ }
+]

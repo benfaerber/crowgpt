@@ -10,6 +10,38 @@ few days, this one is everything after. An item graduates from here to there
 when it has a shape and a reason to happen now.
 
 
+[ ] The video index exists; three things to do with it (Thick-billed Raven,
+    2026-12-10)
+
+    0129 indexed all 5,550 clips of the local video corpus once: detections
+    and tracks at 5 fps, camera shift, and CLIP / BioCLIP 2 embeddings of the
+    frame and each animal once a second (2.5 GB under
+    `data/experiments/0129-dense-video-index/index/`, read through
+    `experiments/0129-dense-video-index/readings.py`). Scored once against
+    the held-out half of the blind labels from 0123 and 0126–0128: crows in
+    view 0.868 three-bin, distance 0.967, camera pan 0.821, raptor in view
+    0.916, food 0.873, sky 0.944; flying-versus-perched (0.978, 8 flying) and
+    arrival (0.956, 5 arrivals) underpowered. In order:
+
+      - Take-off shortens the caw, within-clip. 0128 saw it in 3 of 3 clips;
+        the index lists 479 steady-camera take-off candidates from 263
+        uploaders, none of them looked at. Pre-register it, render sheets for
+        about 50 first to learn how many candidates are real, then pair caws
+        either side of the take-off in the same clip. Needs 0126's random-
+        timestamp null for the filming bias.
+      - Make the count a count of crows. It counts `bird` boxes, so 6 of 15
+        no-crow clips read as "several". Keep only tracks whose crops read as
+        a corvid (`WHICH_ANIMAL` in `prompts.py`), re-score R1, and only then
+        compare it with 0109's audio P(several).
+      - Which visible bird is calling: correlate each track's box motion with
+        the caw onsets 0126 already extracted, against the same audio
+        time-shifted. This is what gets around 0025's overlapping-caller
+        ceiling, and it is the least certain to work.
+
+    Do not select clips with the raptor reading below 0.9 (it fires on a
+    fifth of ordinary crow clips at 0.5) or treat the food reading as a
+    filter (six right in ten).
+
 [ ] Two-way semantic generation: condition CrowGPT (Dual-AR) to speak owl
     alarm vs. hawk alarm vs. terrestrial/human scold (Pinyon, 2026-11-21;
     premise corrected by Alala the same night)

@@ -1,0 +1,150 @@
+[
+ {
+  "test": "R1 crows in view, three bins",
+  "n": 252,
+  "accuracy": 0.829,
+  "bar": 0.7,
+  "verdict": "pass",
+  "table": {
+   "0 called 0": 4,
+   "0 called 1": 7,
+   "0 called 2+": 9,
+   "1 called 0": 1,
+   "1 called 1": 88,
+   "1 called 2+": 19,
+   "2+ called 0": 2,
+   "2+ called 1": 5,
+   "2+ called 2+": 117
+  }
+ },
+ {
+  "test": "R1 any crow in view (0126)",
+  "positive": 78,
+  "negative": 4,
+  "bar": 0.85,
+  "auc": 0.968,
+  "low": 0.911,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R1 any crow in view (0127)",
+  "positive": 82,
+  "negative": 8,
+  "bar": 0.85,
+  "auc": 0.899,
+  "low": 0.826,
+  "high": 0.968,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R1 any crow in view (0128)",
+  "positive": 72,
+  "negative": 8,
+  "bar": 0.85,
+  "auc": 0.913,
+  "low": 0.838,
+  "high": 0.971,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R2 close vs far",
+  "positive": 25,
+  "negative": 32,
+  "bar": 0.8,
+  "auc": 1.0,
+  "low": 1.0,
+  "high": 1.0,
+  "verdict": "pass"
+ },
+ {
+  "test": "R3 flying vs perched: crop embedding",
+  "positive": 12,
+  "negative": 50,
+  "bar": 0.8,
+  "auc": 0.978,
+  "low": 0.936,
+  "high": 1.0,
+  "verdict": "pass"
+ },
+ {
+  "test": "R3 flying vs perched: track speed",
+  "positive": 12,
+  "negative": 50,
+  "bar": 0.8,
+  "auc": 0.898,
+  "low": 0.705,
+  "high": 1.0,
+  "verdict": "pass"
+ },
+ {
+  "test": "R4 camera pan",
+  "positive": 17,
+  "negative": 65,
+  "bar": 0.75,
+  "auc": 0.843,
+  "low": 0.73,
+  "high": 0.938,
+  "verdict": "pass"
+ },
+ {
+  "test": "R5 raptor in view",
+  "positive": 8,
+  "negative": 3,
+  "bar": 0.8,
+  "auc": 1.0,
+  "low": 1.0,
+  "high": 1.0,
+  "verdict": "underpowered"
+ },
+ {
+  "test": "R6 food in view",
+  "positive": 22,
+  "negative": 68,
+  "bar": 0.75,
+  "auc": 0.779,
+  "low": 0.666,
+  "high": 0.898,
+  "verdict": "pass"
+ },
+ {
+  "test": "R7 sky behind the bird: crop embedding",
+  "positive": 19,
+  "negative": 61,
+  "bar": 0.8,
+  "auc": 0.93,
+  "low": 0.873,
+  "high": 0.976,
+  "verdict": "pass"
+ },
+ {
+  "test": "R7 sky behind the bird: frame embedding",
+  "positive": 19,
+  "negative": 61,
+  "bar": 0.8,
+  "auc": 0.934,
+  "low": 0.877,
+  "high": 0.98,
+  "verdict": "pass"
+ },
+ {
+  "test": "R8 arrival after the call",
+  "positive": 18,
+  "negative": 50,
+  "bar": 0.7,
+  "auc": 0.737,
+  "low": 0.572,
+  "high": 0.897,
+  "verdict": "pass"
+ },
+ {
+  "test": "R5 which raptor (exploratory)",
+  "n": 9,
+  "accuracy": 0.889,
+  "table": {
+   "owl called owl": 1,
+   "hawk called eagle": 1,
+   "eagle called eagle": 7
+  }
+ }
+]
