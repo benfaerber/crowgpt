@@ -1,0 +1,26 @@
+{
+ "pilot-rtdetr": {
+  "sightings": 252,
+  "best": {
+   "min_score": 0.6,
+   "min_length": 3,
+   "quantile": 0.9,
+   "one_bird": 0.5,
+   "several_birds": 1.5,
+   "accuracy": 0.8293650793650794,
+   "none_auc": 0.6668103448275862
+  }
+ },
+ "pilot-omdet": {
+  "sightings": 252,
+  "best": {
+   "min_score": 0.3,
+   "min_length": 3,
+   "quantile": 0.5,
+   "one_bird": 0.5,
+   "several_birds": 2.0,
+   "accuracy": 0.7857142857142857,
+   "none_auc": 0.7178879310344828
+  }
+ }
+}
