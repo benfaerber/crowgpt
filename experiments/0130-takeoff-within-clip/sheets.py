@@ -100,7 +100,8 @@ class Selection:
 
 
 class Renderer:
-    def __init__(self):
+    def __init__(self, folder=SHEETS_DIR):
+        self.folder = folder
         self.clips = {clip["key"]: clip for clip in json.loads(MANIFEST.read_text())}
 
     def render(self, sheet: Sheet, trail: list):
@@ -116,7 +117,7 @@ class Renderer:
             pen.rectangle([4, 4, 64, 22], fill=(0, 0, 0))
             pen.text((8, 7), f"{at:5.1f}s", fill=(255, 255, 255))
             page.paste(tile, ((number % 4) * TILE, HEADER + (number // 4) * TILE))
-        page.save(SHEETS_DIR / f"{sheet.sheet}.png")
+        page.save(self.folder / f"{sheet.sheet}.png")
 
     @staticmethod
     def _frames(video: str, start: float) -> list[Image.Image]:

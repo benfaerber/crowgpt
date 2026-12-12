@@ -79,9 +79,10 @@ class Codings:
         self.sheets = sheets
 
     @classmethod
-    def load(cls) -> "Codings":
-        labels = json.loads(LABELS.read_text())
-        return cls([Coded(**row, **labels[row["sheet"]]) for row in json.loads(SHEET_KEY.read_text())])
+    def load(cls, folder: Path = HERE) -> "Codings":
+        labels = json.loads((folder / LABELS.name).read_text())
+        key = json.loads((folder / SHEET_KEY.name).read_text())
+        return cls([Coded(**row, **labels[row["sheet"]]) for row in key])
 
     def verified(self, kind: str) -> list[Coded]:
         return [sheet for sheet in self.sheets if sheet.verified == kind]
@@ -90,11 +91,11 @@ class Codings:
         return [sheet for sheet in self.sheets if sheet.kind == kind]
 
 
-def gather() -> dict:
-    wanted = [row["sheet"] for row in json.loads((OUT_DIR / "sheet_key.json").read_text())]
+def gather(out_dir: Path = OUT_DIR) -> dict:
+    wanted = [row["sheet"] for row in json.loads((out_dir / "sheet_key.json").read_text())]
     labels = {sheet: {} for sheet in wanted}
     for coder in ("a", "b"):
-        for batch in sorted((OUT_DIR / "codes").glob(f"{coder}-*.json")):
+        for batch in sorted((out_dir / "codes").glob(f"{coder}-*.json")):
             for answer in json.loads(batch.read_text()):
                 labels[answer.pop("sheet")][coder] = answer
     missing = [sheet for sheet, answers in labels.items() if set(answers) != {"a", "b"}]

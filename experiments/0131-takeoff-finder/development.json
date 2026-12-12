@@ -1,0 +1,32 @@
+{
+ "rules": {
+  "track_score": 0.6,
+  "seen_score": 0.3,
+  "still_s": 1.6,
+  "still_looks": 5,
+  "still_reach": 0.5,
+  "leave_s": 1.6,
+  "leave_by": 2.0,
+  "gone_counts": false,
+  "empty_from_s": 0.6,
+  "empty_s": 2.0,
+  "empty_share": 0.2,
+  "overlap": 0.3,
+  "flying_rise": 0.0,
+  "fastest": 1.0,
+  "smallest": 0.03
+ },
+ "sheets": {
+  "nothing": 216,
+  "an event, not verified": 16,
+  "verified": 19,
+  "unclear": 18
+ },
+ "sheets_the_finder_fires_on": {
+  "nothing": 3,
+  "an event, not verified": 10,
+  "verified": 8,
+  "unclear": 2
+ },
+ "verified_events_found_at_the_right_moment": 8
+}
