@@ -1,0 +1,33 @@
+{
+  "arch": "dualar-quality-cfg",
+  "config": {
+    "vocab_size": 8280,
+    "n_codebooks": 8,
+    "block_size": 3613,
+    "n_layer": 6,
+    "depth_layer": 2,
+    "n_head": 4,
+    "depth_head": 4,
+    "n_embd": 384,
+    "dropout": 0.0,
+    "prefix_len": 4,
+    "norm": "rmsnorm",
+    "mlp": "swiglu",
+    "rope_base": 10000.0,
+    "arch": "dualar"
+  },
+  "steps": 240000,
+  "learning_rate": 0.0006,
+  "lr_floor": 0.01,
+  "cfg_dropout": 0.15,
+  "tiers": [
+    "q0_noisy",
+    "q1_low",
+    "q2_mid",
+    "q3_clean",
+    "q4_crisp",
+    "q_unknown"
+  ],
+  "token_budget": 12300,
+  "seed": 0
+}

@@ -1,0 +1,2950 @@
+{
+  "name": "capacity-0096",
+  "question": "Which clip sounds more like a real crow? Judge the voice and the sequence of calls. They are the same is a valid answer. Notes about each clip are useful, especially hoarseness, overlapping voices, metallic sounds, or unnatural rhythm.",
+  "clip_dir": "/home/ben/Code/crowgpt/crowgpt/results/listening-pools/capacity-0096",
+  "dose_size": 18,
+  "reveal_at": 54,
+  "trials": [
+    {
+      "kind": "compare",
+      "first_clip": "candidate-01.wav",
+      "second_clip": "crowgpt2-01.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96001,
+          "seconds": 2.2933333333333334
+        },
+        "crowgpt2": {
+          "seed": 96001,
+          "seconds": 3.6266666666666665
+        },
+        "pair": 1
+      },
+      "anchor_clip": "real-00.wav",
+      "block": 0
+    },
+    {
+      "kind": "catch",
+      "first_clip": "real-48.wav",
+      "second_clip": "candidate-43.wav",
+      "first_arm": "real",
+      "second_arm": "candidate",
+      "facts": {
+        "generated_seed": 96058
+      },
+      "anchor_clip": "real-01.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-29.wav",
+      "second_clip": "crowgpt2-29.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96039,
+          "seconds": 5.8933333333333335
+        },
+        "crowgpt2": {
+          "seed": 96044,
+          "seconds": 1.2266666666666666
+        },
+        "pair": 29
+      },
+      "anchor_clip": "real-02.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-03.wav",
+      "second_clip": "crowgpt2-03.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96003,
+          "seconds": 2.466666666666667
+        },
+        "crowgpt2": {
+          "seed": 96005,
+          "seconds": 2.9066666666666667
+        },
+        "pair": 3
+      },
+      "anchor_clip": "real-03.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-00.wav",
+      "second_clip": "crowgpt2-00.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96000,
+          "seconds": 1.9333333333333333
+        },
+        "crowgpt2": {
+          "seed": 96000,
+          "seconds": 2.04
+        },
+        "pair": 0
+      },
+      "anchor_clip": "real-04.wav",
+      "block": 0
+    },
+    {
+      "kind": "catch",
+      "first_clip": "candidate-40.wav",
+      "second_clip": "real-49.wav",
+      "first_arm": "candidate",
+      "second_arm": "real",
+      "facts": {
+        "generated_seed": 96054
+      },
+      "anchor_clip": "real-05.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-12.wav",
+      "second_clip": "candidate-12.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96018,
+          "seconds": 4.266666666666667
+        },
+        "candidate": {
+          "seed": 96015,
+          "seconds": 2.48
+        },
+        "pair": 12
+      },
+      "anchor_clip": "real-06.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-19.wav",
+      "second_clip": "candidate-19.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96027,
+          "seconds": 3.2533333333333334
+        },
+        "candidate": {
+          "seed": 96025,
+          "seconds": 2.28
+        },
+        "pair": 19
+      },
+      "anchor_clip": "real-07.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-23.wav",
+      "second_clip": "crowgpt2-23.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96029,
+          "seconds": 2.6133333333333333
+        },
+        "crowgpt2": {
+          "seed": 96035,
+          "seconds": 2.9066666666666667
+        },
+        "pair": 23
+      },
+      "anchor_clip": "real-08.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-25.wav",
+      "second_clip": "candidate-25.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96037,
+          "seconds": 1.48
+        },
+        "candidate": {
+          "seed": 96033,
+          "seconds": 3.3333333333333335
+        },
+        "pair": 25
+      },
+      "anchor_clip": "real-09.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-09.wav",
+      "second_clip": "crowgpt2-09.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96011,
+          "seconds": 1.5333333333333334
+        },
+        "crowgpt2": {
+          "seed": 96014,
+          "seconds": 5.306666666666667
+        },
+        "pair": 9
+      },
+      "anchor_clip": "real-10.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-05.wav",
+      "second_clip": "candidate-05.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96009,
+          "seconds": 1.2266666666666666
+        },
+        "candidate": {
+          "seed": 96005,
+          "seconds": 2.6933333333333334
+        },
+        "pair": 5
+      },
+      "anchor_clip": "real-11.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-27.wav",
+      "second_clip": "candidate-27.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96040,
+          "seconds": 5.173333333333333
+        },
+        "candidate": {
+          "seed": 96036,
+          "seconds": 4.213333333333333
+        },
+        "pair": 27
+      },
+      "anchor_clip": "real-12.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-08.wav",
+      "second_clip": "candidate-08.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96013,
+          "seconds": 5.946666666666666
+        },
+        "candidate": {
+          "seed": 96010,
+          "seconds": 3.32
+        },
+        "pair": 8
+      },
+      "anchor_clip": "real-13.wav",
+      "block": 0
+    },
+    {
+      "kind": "catch",
+      "first_clip": "crowgpt2-42.wav",
+      "second_clip": "real-50.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "real",
+      "facts": {
+        "generated_seed": 96059
+      },
+      "anchor_clip": "real-14.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-26.wav",
+      "second_clip": "crowgpt2-26.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96035,
+          "seconds": 2.506666666666667
+        },
+        "crowgpt2": {
+          "seed": 96039,
+          "seconds": 5.8933333333333335
+        },
+        "pair": 26
+      },
+      "anchor_clip": "real-15.wav",
+      "block": 0
+    },
+    {
+      "kind": "catch",
+      "first_clip": "real-51.wav",
+      "second_clip": "crowgpt2-43.wav",
+      "first_arm": "real",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "generated_seed": 96061
+      },
+      "anchor_clip": "real-16.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-34.wav",
+      "second_clip": "candidate-34.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96049,
+          "seconds": 2.013333333333333
+        },
+        "candidate": {
+          "seed": 96046,
+          "seconds": 1.84
+        },
+        "pair": 34
+      },
+      "anchor_clip": "real-17.wav",
+      "block": 0
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-02.wav",
+      "second_clip": "candidate-02.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96002,
+          "seconds": 2.3866666666666667
+        },
+        "candidate": {
+          "seed": 96002,
+          "seconds": 5.36
+        },
+        "pair": 2
+      },
+      "anchor_clip": "real-18.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-39.wav",
+      "second_clip": "candidate-39.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96056,
+          "seconds": 1.6666666666666667
+        },
+        "candidate": {
+          "seed": 96053,
+          "seconds": 3.8266666666666667
+        },
+        "pair": 39
+      },
+      "anchor_clip": "real-19.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-17.wav",
+      "second_clip": "crowgpt2-17.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96023,
+          "seconds": 1.7733333333333334
+        },
+        "crowgpt2": {
+          "seed": 96025,
+          "seconds": 2.1466666666666665
+        },
+        "pair": 17
+      },
+      "anchor_clip": "real-20.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-32.wav",
+      "second_clip": "crowgpt2-32.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96044,
+          "seconds": 1.2266666666666666
+        },
+        "crowgpt2": {
+          "seed": 96047,
+          "seconds": 2.32
+        },
+        "pair": 32
+      },
+      "anchor_clip": "real-21.wav",
+      "block": 1
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "candidate-27.wav",
+      "second_clip": "crowgpt2-27.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96036,
+          "seconds": 4.213333333333333
+        },
+        "crowgpt2": {
+          "seed": 96040,
+          "seconds": 5.173333333333333
+        },
+        "pair": 27
+      },
+      "anchor_clip": "real-12.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-24.wav",
+      "second_clip": "candidate-24.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96036,
+          "seconds": 2.453333333333333
+        },
+        "candidate": {
+          "seed": 96032,
+          "seconds": 1.6
+        },
+        "pair": 24
+      },
+      "anchor_clip": "real-22.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-07.wav",
+      "second_clip": "crowgpt2-07.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96009,
+          "seconds": 1.4666666666666666
+        },
+        "crowgpt2": {
+          "seed": 96011,
+          "seconds": 1.8933333333333333
+        },
+        "pair": 7
+      },
+      "anchor_clip": "real-23.wav",
+      "block": 1
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "crowgpt2-26.wav",
+      "second_clip": "candidate-26.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96039,
+          "seconds": 5.8933333333333335
+        },
+        "candidate": {
+          "seed": 96035,
+          "seconds": 2.506666666666667
+        },
+        "pair": 26
+      },
+      "anchor_clip": "real-15.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-30.wav",
+      "second_clip": "candidate-30.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96045,
+          "seconds": 2.1466666666666665
+        },
+        "candidate": {
+          "seed": 96040,
+          "seconds": 2.5733333333333333
+        },
+        "pair": 30
+      },
+      "anchor_clip": "real-24.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-06.wav",
+      "second_clip": "crowgpt2-06.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96006,
+          "seconds": 2.04
+        },
+        "crowgpt2": {
+          "seed": 96010,
+          "seconds": 3.6266666666666665
+        },
+        "pair": 6
+      },
+      "anchor_clip": "real-25.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-31.wav",
+      "second_clip": "candidate-31.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96046,
+          "seconds": 1.24
+        },
+        "candidate": {
+          "seed": 96041,
+          "seconds": 6.0
+        },
+        "pair": 31
+      },
+      "anchor_clip": "real-26.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-33.wav",
+      "second_clip": "crowgpt2-33.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96045,
+          "seconds": 1.68
+        },
+        "crowgpt2": {
+          "seed": 96048,
+          "seconds": 2.1333333333333333
+        },
+        "pair": 33
+      },
+      "anchor_clip": "real-27.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-04.wav",
+      "second_clip": "crowgpt2-04.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96004,
+          "seconds": 1.12
+        },
+        "crowgpt2": {
+          "seed": 96006,
+          "seconds": 2.3866666666666667
+        },
+        "pair": 4
+      },
+      "anchor_clip": "real-28.wav",
+      "block": 1
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "crowgpt2-01.wav",
+      "second_clip": "candidate-01.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96001,
+          "seconds": 3.6266666666666665
+        },
+        "candidate": {
+          "seed": 96001,
+          "seconds": 2.2933333333333334
+        },
+        "pair": 1
+      },
+      "anchor_clip": "real-00.wav",
+      "block": 1
+    },
+    {
+      "kind": "catch",
+      "first_clip": "real-52.wav",
+      "second_clip": "crowgpt2-40.wav",
+      "first_arm": "real",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "generated_seed": 96057
+      },
+      "anchor_clip": "real-29.wav",
+      "block": 1
+    },
+    {
+      "kind": "catch",
+      "first_clip": "candidate-41.wav",
+      "second_clip": "real-53.wav",
+      "first_arm": "candidate",
+      "second_arm": "real",
+      "facts": {
+        "generated_seed": 96056
+      },
+      "anchor_clip": "real-30.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-18.wav",
+      "second_clip": "candidate-18.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96026,
+          "seconds": 4.946666666666666
+        },
+        "candidate": {
+          "seed": 96024,
+          "seconds": 1.0933333333333333
+        },
+        "pair": 18
+      },
+      "anchor_clip": "real-31.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-15.wav",
+      "second_clip": "crowgpt2-15.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96019,
+          "seconds": 4.733333333333333
+        },
+        "crowgpt2": {
+          "seed": 96023,
+          "seconds": 1.2666666666666666
+        },
+        "pair": 15
+      },
+      "anchor_clip": "real-32.wav",
+      "block": 1
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-14.wav",
+      "second_clip": "candidate-14.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96022,
+          "seconds": 2.48
+        },
+        "candidate": {
+          "seed": 96018,
+          "seconds": 5.4
+        },
+        "pair": 14
+      },
+      "anchor_clip": "real-33.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-11.wav",
+      "second_clip": "crowgpt2-11.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96014,
+          "seconds": 6.0
+        },
+        "crowgpt2": {
+          "seed": 96016,
+          "seconds": 3.3466666666666667
+        },
+        "pair": 11
+      },
+      "anchor_clip": "real-34.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-28.wav",
+      "second_clip": "candidate-28.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96041,
+          "seconds": 3.013333333333333
+        },
+        "candidate": {
+          "seed": 96037,
+          "seconds": 1.36
+        },
+        "pair": 28
+      },
+      "anchor_clip": "real-35.wav",
+      "block": 2
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "crowgpt2-33.wav",
+      "second_clip": "candidate-33.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96048,
+          "seconds": 2.1333333333333333
+        },
+        "candidate": {
+          "seed": 96045,
+          "seconds": 1.68
+        },
+        "pair": 33
+      },
+      "anchor_clip": "real-27.wav",
+      "block": 2
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "crowgpt2-15.wav",
+      "second_clip": "candidate-15.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96023,
+          "seconds": 1.2666666666666666
+        },
+        "candidate": {
+          "seed": 96019,
+          "seconds": 4.733333333333333
+        },
+        "pair": 15
+      },
+      "anchor_clip": "real-32.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-35.wav",
+      "second_clip": "crowgpt2-35.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96047,
+          "seconds": 2.3866666666666667
+        },
+        "crowgpt2": {
+          "seed": 96051,
+          "seconds": 1.0
+        },
+        "pair": 35
+      },
+      "anchor_clip": "real-36.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-20.wav",
+      "second_clip": "candidate-20.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96028,
+          "seconds": 5.4
+        },
+        "candidate": {
+          "seed": 96026,
+          "seconds": 5.64
+        },
+        "pair": 20
+      },
+      "anchor_clip": "real-37.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-37.wav",
+      "second_clip": "crowgpt2-37.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96049,
+          "seconds": 3.6666666666666665
+        },
+        "crowgpt2": {
+          "seed": 96054,
+          "seconds": 1.68
+        },
+        "pair": 37
+      },
+      "anchor_clip": "real-38.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-38.wav",
+      "second_clip": "candidate-38.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96055,
+          "seconds": 1.04
+        },
+        "candidate": {
+          "seed": 96051,
+          "seconds": 1.28
+        },
+        "pair": 38
+      },
+      "anchor_clip": "real-39.wav",
+      "block": 2
+    },
+    {
+      "kind": "repeat",
+      "first_clip": "crowgpt2-23.wav",
+      "second_clip": "candidate-23.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96035,
+          "seconds": 2.9066666666666667
+        },
+        "candidate": {
+          "seed": 96029,
+          "seconds": 2.6133333333333333
+        },
+        "pair": 23
+      },
+      "anchor_clip": "real-08.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-13.wav",
+      "second_clip": "crowgpt2-13.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96016,
+          "seconds": 2.8533333333333335
+        },
+        "crowgpt2": {
+          "seed": 96019,
+          "seconds": 2.3866666666666667
+        },
+        "pair": 13
+      },
+      "anchor_clip": "real-40.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-22.wav",
+      "second_clip": "crowgpt2-22.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96028,
+          "seconds": 5.8533333333333335
+        },
+        "crowgpt2": {
+          "seed": 96033,
+          "seconds": 3.8133333333333335
+        },
+        "pair": 22
+      },
+      "anchor_clip": "real-41.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-21.wav",
+      "second_clip": "crowgpt2-21.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96027,
+          "seconds": 3.1866666666666665
+        },
+        "crowgpt2": {
+          "seed": 96032,
+          "seconds": 1.52
+        },
+        "pair": 21
+      },
+      "anchor_clip": "real-42.wav",
+      "block": 2
+    },
+    {
+      "kind": "catch",
+      "first_clip": "real-54.wav",
+      "second_clip": "crowgpt2-41.wav",
+      "first_arm": "real",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "generated_seed": 96058
+      },
+      "anchor_clip": "real-43.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-10.wav",
+      "second_clip": "candidate-10.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96015,
+          "seconds": 1.9866666666666666
+        },
+        "candidate": {
+          "seed": 96013,
+          "seconds": 3.88
+        },
+        "pair": 10
+      },
+      "anchor_clip": "real-44.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "candidate-36.wav",
+      "second_clip": "crowgpt2-36.wav",
+      "first_arm": "candidate",
+      "second_arm": "crowgpt2",
+      "facts": {
+        "candidate": {
+          "seed": 96048,
+          "seconds": 2.04
+        },
+        "crowgpt2": {
+          "seed": 96053,
+          "seconds": 4.026666666666666
+        },
+        "pair": 36
+      },
+      "anchor_clip": "real-45.wav",
+      "block": 2
+    },
+    {
+      "kind": "catch",
+      "first_clip": "candidate-42.wav",
+      "second_clip": "real-55.wav",
+      "first_arm": "candidate",
+      "second_arm": "real",
+      "facts": {
+        "generated_seed": 96057
+      },
+      "anchor_clip": "real-46.wav",
+      "block": 2
+    },
+    {
+      "kind": "compare",
+      "first_clip": "crowgpt2-16.wav",
+      "second_clip": "candidate-16.wav",
+      "first_arm": "crowgpt2",
+      "second_arm": "candidate",
+      "facts": {
+        "crowgpt2": {
+          "seed": 96024,
+          "seconds": 1.1466666666666667
+        },
+        "candidate": {
+          "seed": 96022,
+          "seconds": 4.16
+        },
+        "pair": 16
+      },
+      "anchor_clip": "real-47.wav",
+      "block": 2
+    }
+  ],
+  "spec": {
+    "experiment": "0096",
+    "sampling": {
+      "temperature": 1.1,
+      "top_k": 200,
+      "max_frames": 460
+    },
+    "decoder": "finetuned",
+    "candidate": "crowgpt/results/longer-0096/60k-lr-6e-4/step-60000.pt",
+    "repeats": 6,
+    "draws": {
+      "crowgpt2": {
+        "rows": [
+          {
+            "seconds": 2.04,
+            "units": 5,
+            "gaps": [
+              0.256,
+              0.2986666666666667,
+              0.096,
+              0.26666666666666666
+            ],
+            "pitch_strength": 0.4842858540746994,
+            "crescendo": -0.025958936932860444,
+            "seed": 96000,
+            "file": "crowgpt2-00.wav"
+          },
+          {
+            "seconds": 3.6266666666666665,
+            "units": 3,
+            "gaps": [
+              2.304,
+              0.096
+            ],
+            "pitch_strength": 0.5542732351225081,
+            "crescendo": -0.1610271130827008,
+            "seed": 96001,
+            "file": "crowgpt2-01.wav"
+          },
+          {
+            "seconds": 2.3866666666666667,
+            "units": 7,
+            "gaps": [
+              0.20266666666666666,
+              0.192,
+              0.20266666666666666,
+              0.16,
+              0.23466666666666666,
+              0.256
+            ],
+            "pitch_strength": 0.6762896531083661,
+            "crescendo": -0.029601969344130397,
+            "seed": 96002,
+            "file": "crowgpt2-02.wav"
+          },
+          {
+            "seconds": 2.9066666666666667,
+            "units": 9,
+            "gaps": [
+              0.192,
+              0.096,
+              0.11733333333333333,
+              0.08533333333333333,
+              0.17066666666666666,
+              0.08533333333333333,
+              0.32,
+              0.14933333333333335
+            ],
+            "pitch_strength": 0.6119302792698641,
+            "crescendo": 0.01907506476304832,
+            "seed": 96005,
+            "file": "crowgpt2-03.wav"
+          },
+          {
+            "seconds": 2.3866666666666667,
+            "units": 4,
+            "gaps": [
+              0.18133333333333335,
+              0.32,
+              0.6826666666666666
+            ],
+            "pitch_strength": 0.2897203911869916,
+            "crescendo": 0.044508297941599106,
+            "seed": 96006,
+            "file": "crowgpt2-04.wav"
+          },
+          {
+            "seconds": 1.2266666666666666,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96009,
+            "file": "crowgpt2-05.wav"
+          },
+          {
+            "seconds": 3.6266666666666665,
+            "units": 8,
+            "gaps": [
+              0.256,
+              0.16,
+              0.23466666666666666,
+              0.17066666666666666,
+              0.5653333333333334,
+              0.23466666666666666,
+              0.23466666666666666
+            ],
+            "pitch_strength": 0.6477011677103427,
+            "crescendo": 0.02910204830981733,
+            "seed": 96010,
+            "file": "crowgpt2-06.wav"
+          },
+          {
+            "seconds": 1.8933333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96011,
+            "file": "crowgpt2-07.wav"
+          },
+          {
+            "seconds": 5.946666666666666,
+            "units": 10,
+            "gaps": [
+              0.256,
+              0.08533333333333333,
+              0.21333333333333335,
+              0.5226666666666666,
+              0.5333333333333333,
+              0.6933333333333334,
+              0.384,
+              0.37333333333333335,
+              1.024
+            ],
+            "pitch_strength": 0.68020939239326,
+            "crescendo": 0.0031070548005346366,
+            "seed": 96013,
+            "file": "crowgpt2-08.wav"
+          },
+          {
+            "seconds": 5.306666666666667,
+            "units": 13,
+            "gaps": [
+              0.21333333333333335,
+              0.20266666666666666,
+              0.14933333333333335,
+              0.21333333333333335,
+              0.26666666666666666,
+              0.256,
+              0.32,
+              0.43733333333333335,
+              0.23466666666666666,
+              0.37333333333333335,
+              0.288,
+              0.192
+            ],
+            "pitch_strength": 0.6804634832980951,
+            "crescendo": -0.14138408307069983,
+            "seed": 96014,
+            "file": "crowgpt2-09.wav"
+          },
+          {
+            "seconds": 1.9866666666666666,
+            "units": 3,
+            "gaps": [
+              0.2986666666666667,
+              0.33066666666666666
+            ],
+            "pitch_strength": 0.43683949582127607,
+            "crescendo": 0.025279494551499193,
+            "seed": 96015,
+            "file": "crowgpt2-10.wav"
+          },
+          {
+            "seconds": 3.3466666666666667,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.6923372613849992,
+            "crescendo": null,
+            "seed": 96016,
+            "file": "crowgpt2-11.wav"
+          },
+          {
+            "seconds": 4.266666666666667,
+            "units": 7,
+            "gaps": [
+              0.21333333333333335,
+              0.17066666666666666,
+              0.23466666666666666,
+              0.192,
+              0.128,
+              0.39466666666666667
+            ],
+            "pitch_strength": 0.3241550569195831,
+            "crescendo": 0.1065263375746594,
+            "seed": 96018,
+            "file": "crowgpt2-12.wav"
+          },
+          {
+            "seconds": 2.3866666666666667,
+            "units": 7,
+            "gaps": [
+              0.10666666666666667,
+              0.128,
+              0.096,
+              0.128,
+              0.17066666666666666,
+              0.37333333333333335
+            ],
+            "pitch_strength": 0.5035704267965322,
+            "crescendo": 0.04611431830068141,
+            "seed": 96019,
+            "file": "crowgpt2-13.wav"
+          },
+          {
+            "seconds": 2.48,
+            "units": 3,
+            "gaps": [
+              0.3626666666666667,
+              0.26666666666666666
+            ],
+            "pitch_strength": 0.7155170904451635,
+            "crescendo": 0.09231239563375604,
+            "seed": 96022,
+            "file": "crowgpt2-14.wav"
+          },
+          {
+            "seconds": 1.2666666666666666,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96023,
+            "file": "crowgpt2-15.wav"
+          },
+          {
+            "seconds": 1.1466666666666667,
+            "units": 3,
+            "gaps": [
+              0.26666666666666666,
+              0.24533333333333332
+            ],
+            "pitch_strength": 0.5137365183140142,
+            "crescendo": 0.05260995869744045,
+            "seed": 96024,
+            "file": "crowgpt2-16.wav"
+          },
+          {
+            "seconds": 2.1466666666666665,
+            "units": 4,
+            "gaps": [
+              0.26666666666666666,
+              0.13866666666666666,
+              0.24533333333333332
+            ],
+            "pitch_strength": 0.22543412035094784,
+            "crescendo": 0.01567120475469569,
+            "seed": 96025,
+            "file": "crowgpt2-17.wav"
+          },
+          {
+            "seconds": 4.946666666666666,
+            "units": 9,
+            "gaps": [
+              1.5146666666666666,
+              0.2986666666666667,
+              0.8426666666666667,
+              0.352,
+              0.3413333333333333,
+              0.17066666666666666,
+              0.256,
+              0.14933333333333335
+            ],
+            "pitch_strength": 0.6728037785175645,
+            "crescendo": 0.05927083962615798,
+            "seed": 96026,
+            "file": "crowgpt2-18.wav"
+          },
+          {
+            "seconds": 3.2533333333333334,
+            "units": 3,
+            "gaps": [
+              0.5653333333333334,
+              0.416
+            ],
+            "pitch_strength": 0.6619229290334055,
+            "crescendo": -0.07464744052680383,
+            "seed": 96027,
+            "file": "crowgpt2-19.wav"
+          },
+          {
+            "seconds": 5.4,
+            "units": 12,
+            "gaps": [
+              0.18133333333333335,
+              0.43733333333333335,
+              0.08533333333333333,
+              0.24533333333333332,
+              0.128,
+              0.128,
+              0.256,
+              0.32,
+              0.21333333333333335,
+              0.6613333333333333,
+              0.448
+            ],
+            "pitch_strength": 0.7822849429761751,
+            "crescendo": 0.13601886873139257,
+            "seed": 96028,
+            "file": "crowgpt2-20.wav"
+          },
+          {
+            "seconds": 1.52,
+            "units": 2,
+            "gaps": [
+              0.48
+            ],
+            "pitch_strength": 0.5740788953554291,
+            "crescendo": 0.17743042462883252,
+            "seed": 96032,
+            "file": "crowgpt2-21.wav"
+          },
+          {
+            "seconds": 3.8133333333333335,
+            "units": 9,
+            "gaps": [
+              0.26666666666666666,
+              0.2986666666666667,
+              0.192,
+              0.096,
+              0.24533333333333332,
+              0.6826666666666666,
+              0.3626666666666667,
+              0.13866666666666666
+            ],
+            "pitch_strength": 0.6548615356575238,
+            "crescendo": -0.007931840799898837,
+            "seed": 96033,
+            "file": "crowgpt2-22.wav"
+          },
+          {
+            "seconds": 2.9066666666666667,
+            "units": 5,
+            "gaps": [
+              0.37333333333333335,
+              0.45866666666666667,
+              0.2986666666666667,
+              0.352
+            ],
+            "pitch_strength": 0.39621599262260065,
+            "crescendo": 0.08307917846420587,
+            "seed": 96035,
+            "file": "crowgpt2-23.wav"
+          },
+          {
+            "seconds": 2.453333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96036,
+            "file": "crowgpt2-24.wav"
+          },
+          {
+            "seconds": 1.48,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96037,
+            "file": "crowgpt2-25.wav"
+          },
+          {
+            "seconds": 5.8933333333333335,
+            "units": 3,
+            "gaps": [
+              0.23466666666666666,
+              1.1626666666666667
+            ],
+            "pitch_strength": 0.7410455288587846,
+            "crescendo": -0.0414992509026334,
+            "seed": 96039,
+            "file": "crowgpt2-26.wav"
+          },
+          {
+            "seconds": 5.173333333333333,
+            "units": 9,
+            "gaps": [
+              0.448,
+              0.13866666666666666,
+              0.23466666666666666,
+              0.18133333333333335,
+              0.24533333333333332,
+              0.416,
+              0.416,
+              0.26666666666666666
+            ],
+            "pitch_strength": 0.646662605262011,
+            "crescendo": 0.011732185991471855,
+            "seed": 96040,
+            "file": "crowgpt2-27.wav"
+          },
+          {
+            "seconds": 3.013333333333333,
+            "units": 6,
+            "gaps": [
+              0.3413333333333333,
+              0.3413333333333333,
+              0.128,
+              0.256,
+              0.14933333333333335
+            ],
+            "pitch_strength": 0.4014621491630234,
+            "crescendo": -0.15081667641894198,
+            "seed": 96041,
+            "file": "crowgpt2-28.wav"
+          },
+          {
+            "seconds": 1.2266666666666666,
+            "units": 4,
+            "gaps": [
+              0.20266666666666666,
+              0.17066666666666666,
+              0.17066666666666666
+            ],
+            "pitch_strength": 0.7105449530890375,
+            "crescendo": 0.1056294167810965,
+            "seed": 96044,
+            "file": "crowgpt2-29.wav"
+          },
+          {
+            "seconds": 2.1466666666666665,
+            "units": 2,
+            "gaps": [
+              0.6293333333333333
+            ],
+            "pitch_strength": 0.5621077558337613,
+            "crescendo": 0.12197372238825288,
+            "seed": 96045,
+            "file": "crowgpt2-30.wav"
+          },
+          {
+            "seconds": 1.24,
+            "units": 2,
+            "gaps": [
+              0.896
+            ],
+            "pitch_strength": 0.7124209670075144,
+            "crescendo": 0.023908162509661768,
+            "seed": 96046,
+            "file": "crowgpt2-31.wav"
+          },
+          {
+            "seconds": 2.32,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96047,
+            "file": "crowgpt2-32.wav"
+          },
+          {
+            "seconds": 2.1333333333333333,
+            "units": 3,
+            "gaps": [
+              0.128,
+              0.192
+            ],
+            "pitch_strength": 0.21505760054448733,
+            "crescendo": 0.06176016504627593,
+            "seed": 96048,
+            "file": "crowgpt2-33.wav"
+          },
+          {
+            "seconds": 2.013333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96049,
+            "file": "crowgpt2-34.wav"
+          },
+          {
+            "seconds": 1.0,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.6192071103867729,
+            "crescendo": null,
+            "seed": 96051,
+            "file": "crowgpt2-35.wav"
+          },
+          {
+            "seconds": 4.026666666666666,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96053,
+            "file": "crowgpt2-36.wav"
+          },
+          {
+            "seconds": 1.68,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96054,
+            "file": "crowgpt2-37.wav"
+          },
+          {
+            "seconds": 1.04,
+            "units": 2,
+            "gaps": [
+              0.352
+            ],
+            "pitch_strength": 0.619133521505682,
+            "crescendo": -0.26915672636282184,
+            "seed": 96055,
+            "file": "crowgpt2-38.wav"
+          },
+          {
+            "seconds": 1.6666666666666667,
+            "units": 3,
+            "gaps": [
+              0.448,
+              0.7146666666666667
+            ],
+            "pitch_strength": 0.47541350106517677,
+            "crescendo": 0.1725834903244433,
+            "seed": 96056,
+            "file": "crowgpt2-39.wav"
+          },
+          {
+            "seconds": 5.52,
+            "units": 6,
+            "gaps": [
+              0.256,
+              1.536,
+              0.32,
+              0.39466666666666667,
+              0.08533333333333333
+            ],
+            "pitch_strength": 0.28519884110067834,
+            "crescendo": 0.0911240624507565,
+            "seed": 96057,
+            "file": "crowgpt2-40.wav"
+          },
+          {
+            "seconds": 1.84,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96058,
+            "file": "crowgpt2-41.wav"
+          },
+          {
+            "seconds": 5.493333333333333,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.9622108608916966,
+            "crescendo": null,
+            "seed": 96059,
+            "file": "crowgpt2-42.wav"
+          },
+          {
+            "seconds": 5.733333333333333,
+            "units": 10,
+            "gaps": [
+              0.21333333333333335,
+              0.32,
+              0.416,
+              0.39466666666666667,
+              0.30933333333333335,
+              0.544,
+              0.17066666666666666,
+              0.512,
+              0.224
+            ],
+            "pitch_strength": 0.22709325355278534,
+            "crescendo": -0.07703952275482576,
+            "seed": 96061,
+            "file": "crowgpt2-43.wav"
+          }
+        ],
+        "attempts": [
+          {
+            "seed": 96000,
+            "seconds": 2.04,
+            "gradeable": true
+          },
+          {
+            "seed": 96001,
+            "seconds": 3.6266666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96002,
+            "seconds": 2.3866666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96003,
+            "seconds": 0.8,
+            "gradeable": false
+          },
+          {
+            "seed": 96004,
+            "seconds": 0.7866666666666666,
+            "gradeable": false
+          },
+          {
+            "seed": 96005,
+            "seconds": 2.9066666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96006,
+            "seconds": 2.3866666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96007,
+            "seconds": 0.12,
+            "gradeable": false
+          },
+          {
+            "seed": 96008,
+            "seconds": 0.06666666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96009,
+            "seconds": 1.2266666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96010,
+            "seconds": 3.6266666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96011,
+            "seconds": 1.8933333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96012,
+            "seconds": 0.7333333333333333,
+            "gradeable": false
+          },
+          {
+            "seed": 96013,
+            "seconds": 5.946666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96014,
+            "seconds": 5.306666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96015,
+            "seconds": 1.9866666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96016,
+            "seconds": 3.3466666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96017,
+            "seconds": 0.9733333333333334,
+            "gradeable": false
+          },
+          {
+            "seed": 96018,
+            "seconds": 4.266666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96019,
+            "seconds": 2.3866666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96020,
+            "seconds": 0.9733333333333334,
+            "gradeable": false
+          },
+          {
+            "seed": 96021,
+            "seconds": 0.7333333333333333,
+            "gradeable": false
+          },
+          {
+            "seed": 96022,
+            "seconds": 2.48,
+            "gradeable": true
+          },
+          {
+            "seed": 96023,
+            "seconds": 1.2666666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96024,
+            "seconds": 1.1466666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96025,
+            "seconds": 2.1466666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96026,
+            "seconds": 4.946666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96027,
+            "seconds": 3.2533333333333334,
+            "gradeable": true
+          },
+          {
+            "seed": 96028,
+            "seconds": 5.4,
+            "gradeable": true
+          },
+          {
+            "seed": 96029,
+            "seconds": 0.8133333333333334,
+            "gradeable": false
+          },
+          {
+            "seed": 96030,
+            "seconds": 0.38666666666666666,
+            "gradeable": false
+          },
+          {
+            "seed": 96031,
+            "seconds": 0.56,
+            "gradeable": false
+          },
+          {
+            "seed": 96032,
+            "seconds": 1.52,
+            "gradeable": true
+          },
+          {
+            "seed": 96033,
+            "seconds": 3.8133333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96034,
+            "seconds": 0.09333333333333334,
+            "gradeable": false
+          },
+          {
+            "seed": 96035,
+            "seconds": 2.9066666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96036,
+            "seconds": 2.453333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96037,
+            "seconds": 1.48,
+            "gradeable": true
+          },
+          {
+            "seed": 96038,
+            "seconds": 0.12,
+            "gradeable": false
+          },
+          {
+            "seed": 96039,
+            "seconds": 5.8933333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96040,
+            "seconds": 5.173333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96041,
+            "seconds": 3.013333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96042,
+            "seconds": 0.08,
+            "gradeable": false
+          },
+          {
+            "seed": 96043,
+            "seconds": 0.12,
+            "gradeable": false
+          },
+          {
+            "seed": 96044,
+            "seconds": 1.2266666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96045,
+            "seconds": 2.1466666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96046,
+            "seconds": 1.24,
+            "gradeable": true
+          },
+          {
+            "seed": 96047,
+            "seconds": 2.32,
+            "gradeable": true
+          },
+          {
+            "seed": 96048,
+            "seconds": 2.1333333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96049,
+            "seconds": 2.013333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96050,
+            "seconds": 0.72,
+            "gradeable": false
+          },
+          {
+            "seed": 96051,
+            "seconds": 1.0,
+            "gradeable": true
+          },
+          {
+            "seed": 96052,
+            "seconds": 0.08,
+            "gradeable": false
+          },
+          {
+            "seed": 96053,
+            "seconds": 4.026666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96054,
+            "seconds": 1.68,
+            "gradeable": true
+          },
+          {
+            "seed": 96055,
+            "seconds": 1.04,
+            "gradeable": true
+          },
+          {
+            "seed": 96056,
+            "seconds": 1.6666666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96057,
+            "seconds": 5.52,
+            "gradeable": true
+          },
+          {
+            "seed": 96058,
+            "seconds": 1.84,
+            "gradeable": true
+          },
+          {
+            "seed": 96059,
+            "seconds": 5.493333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96060,
+            "seconds": 0.76,
+            "gradeable": false
+          },
+          {
+            "seed": 96061,
+            "seconds": 5.733333333333333,
+            "gradeable": true
+          }
+        ],
+        "summary": {
+          "n": 44,
+          "mean_units": 4.068181818181818,
+          "gaps_per_clip": 3.2954545454545454,
+          "single_share": 0.29545454545454547,
+          "median_gap_s": 0.256,
+          "dust_rate": 0.23529411764705882,
+          "dust_scored_n": 34,
+          "mean_crescendo": 0.01612106877657942,
+          "crescendo_scored_n": 31
+        }
+      },
+      "candidate": {
+        "rows": [
+          {
+            "seconds": 1.9333333333333333,
+            "units": 5,
+            "gaps": [
+              0.17066666666666666,
+              0.18133333333333335,
+              0.17066666666666666,
+              0.10666666666666667
+            ],
+            "pitch_strength": 0.7621285684286614,
+            "crescendo": -0.04802556345985498,
+            "seed": 96000,
+            "file": "candidate-00.wav"
+          },
+          {
+            "seconds": 2.2933333333333334,
+            "units": 4,
+            "gaps": [
+              0.8213333333333334,
+              0.5226666666666666,
+              0.448
+            ],
+            "pitch_strength": 0.6194423620488998,
+            "crescendo": 0.007275666623319577,
+            "seed": 96001,
+            "file": "candidate-01.wav"
+          },
+          {
+            "seconds": 5.36,
+            "units": 3,
+            "gaps": [
+              2.8693333333333335,
+              0.96
+            ],
+            "pitch_strength": 0.8533619353737696,
+            "crescendo": -0.03733859829389896,
+            "seed": 96002,
+            "file": "candidate-02.wav"
+          },
+          {
+            "seconds": 2.466666666666667,
+            "units": 5,
+            "gaps": [
+              0.26666666666666666,
+              0.24533333333333332,
+              0.384,
+              0.13866666666666666
+            ],
+            "pitch_strength": 0.658428235479209,
+            "crescendo": -0.12114045549671348,
+            "seed": 96003,
+            "file": "candidate-03.wav"
+          },
+          {
+            "seconds": 1.12,
+            "units": 2,
+            "gaps": [
+              0.768
+            ],
+            "pitch_strength": 0.3904020558314039,
+            "crescendo": 0.0631417410244941,
+            "seed": 96004,
+            "file": "candidate-04.wav"
+          },
+          {
+            "seconds": 2.6933333333333334,
+            "units": 6,
+            "gaps": [
+              0.23466666666666666,
+              0.224,
+              0.256,
+              0.2986666666666667,
+              0.4266666666666667
+            ],
+            "pitch_strength": 0.7591176665891788,
+            "crescendo": 0.20481322978191852,
+            "seed": 96005,
+            "file": "candidate-05.wav"
+          },
+          {
+            "seconds": 2.04,
+            "units": 4,
+            "gaps": [
+              0.16,
+              0.4053333333333333,
+              0.416
+            ],
+            "pitch_strength": 0.7471427538176677,
+            "crescendo": 0.04605477877255881,
+            "seed": 96006,
+            "file": "candidate-06.wav"
+          },
+          {
+            "seconds": 1.4666666666666666,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96009,
+            "file": "candidate-07.wav"
+          },
+          {
+            "seconds": 3.32,
+            "units": 7,
+            "gaps": [
+              0.224,
+              0.24533333333333332,
+              0.26666666666666666,
+              0.26666666666666666,
+              0.224,
+              0.3626666666666667
+            ],
+            "pitch_strength": 0.2883391227296968,
+            "crescendo": 0.1244194005402483,
+            "seed": 96010,
+            "file": "candidate-08.wav"
+          },
+          {
+            "seconds": 1.5333333333333334,
+            "units": 2,
+            "gaps": [
+              0.2986666666666667
+            ],
+            "pitch_strength": 0.5405691888165738,
+            "crescendo": 0.28109032448875115,
+            "seed": 96011,
+            "file": "candidate-09.wav"
+          },
+          {
+            "seconds": 3.88,
+            "units": 5,
+            "gaps": [
+              0.48,
+              0.384,
+              0.21333333333333335,
+              0.5546666666666666
+            ],
+            "pitch_strength": 0.5965252491114297,
+            "crescendo": 0.03976360598223061,
+            "seed": 96013,
+            "file": "candidate-10.wav"
+          },
+          {
+            "seconds": 6.0,
+            "units": 14,
+            "gaps": [
+              0.096,
+              0.20266666666666666,
+              0.10666666666666667,
+              0.20266666666666666,
+              0.18133333333333335,
+              0.16,
+              0.17066666666666666,
+              0.4053333333333333,
+              0.37333333333333335,
+              0.23466666666666666,
+              0.21333333333333335,
+              0.576,
+              0.5013333333333333
+            ],
+            "pitch_strength": 0.8189419460389479,
+            "crescendo": 0.014439768377501827,
+            "seed": 96014,
+            "file": "candidate-11.wav"
+          },
+          {
+            "seconds": 2.48,
+            "units": 4,
+            "gaps": [
+              0.17066666666666666,
+              0.11733333333333333,
+              0.39466666666666667
+            ],
+            "pitch_strength": 0.34058040007759727,
+            "crescendo": 0.04892931790384508,
+            "seed": 96015,
+            "file": "candidate-12.wav"
+          },
+          {
+            "seconds": 2.8533333333333335,
+            "units": 4,
+            "gaps": [
+              0.26666666666666666,
+              0.49066666666666664,
+              0.6826666666666666
+            ],
+            "pitch_strength": 0.6214886983965391,
+            "crescendo": -0.13419833936457692,
+            "seed": 96016,
+            "file": "candidate-13.wav"
+          },
+          {
+            "seconds": 5.4,
+            "units": 9,
+            "gaps": [
+              0.24533333333333332,
+              0.26666666666666666,
+              0.11733333333333333,
+              0.10666666666666667,
+              0.5013333333333333,
+              0.2773333333333333,
+              0.08533333333333333,
+              1.792
+            ],
+            "pitch_strength": 0.549192737823067,
+            "crescendo": -0.004998129000247653,
+            "seed": 96018,
+            "file": "candidate-14.wav"
+          },
+          {
+            "seconds": 4.733333333333333,
+            "units": 9,
+            "gaps": [
+              0.17066666666666666,
+              0.20266666666666666,
+              0.26666666666666666,
+              0.26666666666666666,
+              0.23466666666666666,
+              0.192,
+              0.288,
+              0.24533333333333332
+            ],
+            "pitch_strength": 0.374623218694648,
+            "crescendo": 0.09909035370399327,
+            "seed": 96019,
+            "file": "candidate-15.wav"
+          },
+          {
+            "seconds": 4.16,
+            "units": 7,
+            "gaps": [
+              0.448,
+              0.32,
+              0.5013333333333333,
+              0.256,
+              0.192,
+              0.30933333333333335
+            ],
+            "pitch_strength": 0.6551954834962821,
+            "crescendo": -0.04837149552189679,
+            "seed": 96022,
+            "file": "candidate-16.wav"
+          },
+          {
+            "seconds": 1.7733333333333334,
+            "units": 3,
+            "gaps": [
+              0.45866666666666667,
+              0.2986666666666667
+            ],
+            "pitch_strength": 0.8373843376297113,
+            "crescendo": 0.04003905158918131,
+            "seed": 96023,
+            "file": "candidate-17.wav"
+          },
+          {
+            "seconds": 1.0933333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96024,
+            "file": "candidate-18.wav"
+          },
+          {
+            "seconds": 2.28,
+            "units": 5,
+            "gaps": [
+              0.17066666666666666,
+              0.20266666666666666,
+              0.288,
+              0.21333333333333335
+            ],
+            "pitch_strength": 0.25523462858509716,
+            "crescendo": -0.025288191539292154,
+            "seed": 96025,
+            "file": "candidate-19.wav"
+          },
+          {
+            "seconds": 5.64,
+            "units": 9,
+            "gaps": [
+              0.7466666666666667,
+              0.4053333333333333,
+              0.20266666666666666,
+              0.45866666666666667,
+              0.20266666666666666,
+              0.288,
+              0.4266666666666667,
+              1.216
+            ],
+            "pitch_strength": 0.5454634252061515,
+            "crescendo": -0.09184713642719544,
+            "seed": 96026,
+            "file": "candidate-20.wav"
+          },
+          {
+            "seconds": 3.1866666666666665,
+            "units": 3,
+            "gaps": [
+              0.39466666666666667,
+              1.3653333333333333
+            ],
+            "pitch_strength": 0.32830941093924393,
+            "crescendo": 0.14911834397571452,
+            "seed": 96027,
+            "file": "candidate-21.wav"
+          },
+          {
+            "seconds": 5.8533333333333335,
+            "units": 13,
+            "gaps": [
+              0.18133333333333335,
+              0.11733333333333333,
+              0.21333333333333335,
+              0.256,
+              0.30933333333333335,
+              0.416,
+              0.39466666666666667,
+              0.288,
+              0.3413333333333333,
+              0.2773333333333333,
+              0.3413333333333333,
+              0.448
+            ],
+            "pitch_strength": 0.7202069557689297,
+            "crescendo": 0.0448432055018968,
+            "seed": 96028,
+            "file": "candidate-22.wav"
+          },
+          {
+            "seconds": 2.6133333333333333,
+            "units": 4,
+            "gaps": [
+              0.352,
+              0.26666666666666666,
+              0.7253333333333334
+            ],
+            "pitch_strength": 0.699550644990813,
+            "crescendo": -0.023338140412750952,
+            "seed": 96029,
+            "file": "candidate-23.wav"
+          },
+          {
+            "seconds": 1.6,
+            "units": 2,
+            "gaps": [
+              0.7893333333333333
+            ],
+            "pitch_strength": 0.5351221899027709,
+            "crescendo": -0.018926391932894693,
+            "seed": 96032,
+            "file": "candidate-24.wav"
+          },
+          {
+            "seconds": 3.3333333333333335,
+            "units": 2,
+            "gaps": [
+              1.4826666666666666
+            ],
+            "pitch_strength": 0.3281983583947739,
+            "crescendo": -0.346666421118056,
+            "seed": 96033,
+            "file": "candidate-25.wav"
+          },
+          {
+            "seconds": 2.506666666666667,
+            "units": 3,
+            "gaps": [
+              0.33066666666666666,
+              0.5226666666666666
+            ],
+            "pitch_strength": 0.4868642269751314,
+            "crescendo": -0.1114434561872455,
+            "seed": 96035,
+            "file": "candidate-26.wav"
+          },
+          {
+            "seconds": 4.213333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96036,
+            "file": "candidate-27.wav"
+          },
+          {
+            "seconds": 1.36,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.7616045535915782,
+            "crescendo": null,
+            "seed": 96037,
+            "file": "candidate-28.wav"
+          },
+          {
+            "seconds": 5.8933333333333335,
+            "units": 8,
+            "gaps": [
+              0.256,
+              0.128,
+              0.192,
+              0.7893333333333333,
+              0.4266666666666667,
+              0.512,
+              1.856
+            ],
+            "pitch_strength": 0.5099021031668752,
+            "crescendo": 0.021229384116986494,
+            "seed": 96039,
+            "file": "candidate-29.wav"
+          },
+          {
+            "seconds": 2.5733333333333333,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96040,
+            "file": "candidate-30.wav"
+          },
+          {
+            "seconds": 6.0,
+            "units": 13,
+            "gaps": [
+              0.3413333333333333,
+              0.21333333333333335,
+              0.17066666666666666,
+              0.11733333333333333,
+              0.10666666666666667,
+              0.16,
+              0.10666666666666667,
+              0.17066666666666666,
+              0.128,
+              0.18133333333333335,
+              0.23466666666666666,
+              0.24533333333333332
+            ],
+            "pitch_strength": 0.28327300281661466,
+            "crescendo": -0.022040701284242736,
+            "seed": 96041,
+            "file": "candidate-31.wav"
+          },
+          {
+            "seconds": 1.2266666666666666,
+            "units": 4,
+            "gaps": [
+              0.16,
+              0.24533333333333332,
+              0.20266666666666666
+            ],
+            "pitch_strength": 0.6738908572265594,
+            "crescendo": -0.13534837800799782,
+            "seed": 96044,
+            "file": "candidate-32.wav"
+          },
+          {
+            "seconds": 1.68,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96045,
+            "file": "candidate-33.wav"
+          },
+          {
+            "seconds": 1.84,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96046,
+            "file": "candidate-34.wav"
+          },
+          {
+            "seconds": 2.3866666666666667,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96047,
+            "file": "candidate-35.wav"
+          },
+          {
+            "seconds": 2.04,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.6092576244388028,
+            "crescendo": null,
+            "seed": 96048,
+            "file": "candidate-36.wav"
+          },
+          {
+            "seconds": 3.6666666666666665,
+            "units": 2,
+            "gaps": [
+              0.20266666666666666
+            ],
+            "pitch_strength": 0.447548088651033,
+            "crescendo": -0.025305114652337812,
+            "seed": 96049,
+            "file": "candidate-37.wav"
+          },
+          {
+            "seconds": 1.28,
+            "units": 4,
+            "gaps": [
+              0.128,
+              0.33066666666666666,
+              0.14933333333333335
+            ],
+            "pitch_strength": 0.6053421893319347,
+            "crescendo": 0.26115343692047954,
+            "seed": 96051,
+            "file": "candidate-38.wav"
+          },
+          {
+            "seconds": 3.8266666666666667,
+            "units": 4,
+            "gaps": [
+              0.4053333333333333,
+              0.32,
+              0.17066666666666666
+            ],
+            "pitch_strength": 0.7496142271980191,
+            "crescendo": 0.07661931484883888,
+            "seed": 96053,
+            "file": "candidate-39.wav"
+          },
+          {
+            "seconds": 1.4,
+            "units": 1,
+            "gaps": [],
+            "pitch_strength": 0.12182171914826989,
+            "crescendo": null,
+            "seed": 96054,
+            "file": "candidate-40.wav"
+          },
+          {
+            "seconds": 1.6266666666666667,
+            "units": 4,
+            "gaps": [
+              0.384,
+              0.24533333333333332,
+              0.3626666666666667
+            ],
+            "pitch_strength": 0.6332454207258982,
+            "crescendo": 0.0049682420940145855,
+            "seed": 96056,
+            "file": "candidate-41.wav"
+          },
+          {
+            "seconds": 5.96,
+            "units": 16,
+            "gaps": [
+              0.17066666666666666,
+              0.21333333333333335,
+              0.20266666666666666,
+              0.16,
+              0.17066666666666666,
+              0.16,
+              0.26666666666666666,
+              0.26666666666666666,
+              0.288,
+              0.14933333333333335,
+              0.23466666666666666,
+              0.26666666666666666,
+              0.576,
+              0.20266666666666666,
+              0.352
+            ],
+            "pitch_strength": 0.6156848095901393,
+            "crescendo": 0.23374536528451023,
+            "seed": 96057,
+            "file": "candidate-42.wav"
+          },
+          {
+            "seconds": 2.3333333333333335,
+            "units": 0,
+            "gaps": [],
+            "pitch_strength": null,
+            "crescendo": null,
+            "seed": 96058,
+            "file": "candidate-43.wav"
+          }
+        ],
+        "attempts": [
+          {
+            "seed": 96000,
+            "seconds": 1.9333333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96001,
+            "seconds": 2.2933333333333334,
+            "gradeable": true
+          },
+          {
+            "seed": 96002,
+            "seconds": 5.36,
+            "gradeable": true
+          },
+          {
+            "seed": 96003,
+            "seconds": 2.466666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96004,
+            "seconds": 1.12,
+            "gradeable": true
+          },
+          {
+            "seed": 96005,
+            "seconds": 2.6933333333333334,
+            "gradeable": true
+          },
+          {
+            "seed": 96006,
+            "seconds": 2.04,
+            "gradeable": true
+          },
+          {
+            "seed": 96007,
+            "seconds": 0.08,
+            "gradeable": false
+          },
+          {
+            "seed": 96008,
+            "seconds": 0.06666666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96009,
+            "seconds": 1.4666666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96010,
+            "seconds": 3.32,
+            "gradeable": true
+          },
+          {
+            "seed": 96011,
+            "seconds": 1.5333333333333334,
+            "gradeable": true
+          },
+          {
+            "seed": 96012,
+            "seconds": 0.7333333333333333,
+            "gradeable": false
+          },
+          {
+            "seed": 96013,
+            "seconds": 3.88,
+            "gradeable": true
+          },
+          {
+            "seed": 96014,
+            "seconds": 6.0,
+            "gradeable": true
+          },
+          {
+            "seed": 96015,
+            "seconds": 2.48,
+            "gradeable": true
+          },
+          {
+            "seed": 96016,
+            "seconds": 2.8533333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96017,
+            "seconds": 0.8666666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96018,
+            "seconds": 5.4,
+            "gradeable": true
+          },
+          {
+            "seed": 96019,
+            "seconds": 4.733333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96020,
+            "seconds": 0.7333333333333333,
+            "gradeable": false
+          },
+          {
+            "seed": 96021,
+            "seconds": 0.7333333333333333,
+            "gradeable": false
+          },
+          {
+            "seed": 96022,
+            "seconds": 4.16,
+            "gradeable": true
+          },
+          {
+            "seed": 96023,
+            "seconds": 1.7733333333333334,
+            "gradeable": true
+          },
+          {
+            "seed": 96024,
+            "seconds": 1.0933333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96025,
+            "seconds": 2.28,
+            "gradeable": true
+          },
+          {
+            "seed": 96026,
+            "seconds": 5.64,
+            "gradeable": true
+          },
+          {
+            "seed": 96027,
+            "seconds": 3.1866666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96028,
+            "seconds": 5.8533333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96029,
+            "seconds": 2.6133333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96030,
+            "seconds": 0.4,
+            "gradeable": false
+          },
+          {
+            "seed": 96031,
+            "seconds": 0.6266666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96032,
+            "seconds": 1.6,
+            "gradeable": true
+          },
+          {
+            "seed": 96033,
+            "seconds": 3.3333333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96034,
+            "seconds": 0.08,
+            "gradeable": false
+          },
+          {
+            "seed": 96035,
+            "seconds": 2.506666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96036,
+            "seconds": 4.213333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96037,
+            "seconds": 1.36,
+            "gradeable": true
+          },
+          {
+            "seed": 96038,
+            "seconds": 0.12,
+            "gradeable": false
+          },
+          {
+            "seed": 96039,
+            "seconds": 5.8933333333333335,
+            "gradeable": true
+          },
+          {
+            "seed": 96040,
+            "seconds": 2.5733333333333333,
+            "gradeable": true
+          },
+          {
+            "seed": 96041,
+            "seconds": 6.0,
+            "gradeable": true
+          },
+          {
+            "seed": 96042,
+            "seconds": 0.10666666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96043,
+            "seconds": 0.12,
+            "gradeable": false
+          },
+          {
+            "seed": 96044,
+            "seconds": 1.2266666666666666,
+            "gradeable": true
+          },
+          {
+            "seed": 96045,
+            "seconds": 1.68,
+            "gradeable": true
+          },
+          {
+            "seed": 96046,
+            "seconds": 1.84,
+            "gradeable": true
+          },
+          {
+            "seed": 96047,
+            "seconds": 2.3866666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96048,
+            "seconds": 2.04,
+            "gradeable": true
+          },
+          {
+            "seed": 96049,
+            "seconds": 3.6666666666666665,
+            "gradeable": true
+          },
+          {
+            "seed": 96050,
+            "seconds": 0.5066666666666667,
+            "gradeable": false
+          },
+          {
+            "seed": 96051,
+            "seconds": 1.28,
+            "gradeable": true
+          },
+          {
+            "seed": 96052,
+            "seconds": 0.04,
+            "gradeable": false
+          },
+          {
+            "seed": 96053,
+            "seconds": 3.8266666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96054,
+            "seconds": 1.4,
+            "gradeable": true
+          },
+          {
+            "seed": 96055,
+            "seconds": 0.8133333333333334,
+            "gradeable": false
+          },
+          {
+            "seed": 96056,
+            "seconds": 1.6266666666666667,
+            "gradeable": true
+          },
+          {
+            "seed": 96057,
+            "seconds": 5.96,
+            "gradeable": true
+          },
+          {
+            "seed": 96058,
+            "seconds": 2.3333333333333335,
+            "gradeable": true
+          }
+        ],
+        "summary": {
+          "n": 44,
+          "mean_units": 4.363636363636363,
+          "gaps_per_clip": 3.5454545454545454,
+          "single_share": 0.25,
+          "median_gap_s": 0.26666666666666666,
+          "dust_rate": 0.25,
+          "dust_scored_n": 36,
+          "mean_crescendo": 0.01716539451003884,
+          "crescendo_scored_n": 33
+        }
+      }
+    },
+    "anchor_bouts": [
+      61722,
+      30805,
+      23426,
+      54292,
+      49465,
+      39065,
+      26568,
+      64720,
+      65846,
+      58872,
+      21528,
+      25263,
+      58668,
+      59563,
+      62671,
+      62464,
+      38653,
+      51064,
+      30189,
+      29289,
+      60866,
+      65815,
+      51103,
+      62114,
+      57563,
+      32878,
+      57896,
+      64964,
+      41412,
+      55248,
+      64995,
+      57104,
+      36631,
+      56083,
+      27987,
+      57165,
+      45096,
+      34007,
+      62094,
+      59038,
+      22825,
+      48949,
+      24547,
+      36253,
+      23143,
+      21847,
+      57224,
+      62247,
+      50547,
+      58839,
+      48492,
+      32288,
+      38291,
+      36452,
+      24666,
+      64571
+    ],
+    "anchor_groups": [
+      "american-crow|rec-day|ljr2018|2024-06-21",
+      "american-crow|rec-day|USER432927|2021-06-01",
+      "american-crow|rec-day|USER294299|2024-02-06",
+      "american-crow|rec-day|LolitaPerdurabo|2013-06-02",
+      "american-crow|rec-day|ColinMFCooper_Wulfiron|2024-01-01",
+      "american-crow|rec-day|USER194930|2023-05-23",
+      "american-crow|rec-day|USER187124|2018-05-11",
+      "american-crow|rec-day|waynesweeds|2025-11-21",
+      "american-crow|rec-day|holocenedixie|2026-04-27",
+      "american-crow|rec-day|raysnook|2023-02-12",
+      "american-crow|rec-day|USER29626|2019-01-05",
+      "american-crow|rec-day|USER777516|2020-09-14",
+      "american-crow|rec-day|spelikan|2007-12-07",
+      "american-crow|rec-day|luck|2023-06-06",
+      "american-crow|rec-day|billpranty|2024-12-21",
+      "american-crow|rec-day|joymanishen|2024-11-02",
+      "american-crow|rec-day|USER635764|2020-01-24",
+      "american-crow|rec-day|piwilliwillski|2023-08-28",
+      "american-crow|rec-day|USER344453|2024-05-18",
+      "american-crow|rec-day|USER388118|2020-06-15",
+      "american-crow|rec-day|bigdubs|2024-02-10",
+      "american-crow|rec-day|zacpeterson|2026-04-24",
+      "american-crow|rec-day|PianoFarm|2021-08-10",
+      "american-crow|rec-day|ninastavlund|2024-09-14",
+      "american-crow|rec-day|dbarber|2022-04-30",
+      "american-crow|rec-day|USER1266339|2019-08-05",
+      "american-crow|rec-day|francjp16|2022-07-01",
+      "american-crow|rec-day|jmgconsult|2026-01-04",
+      "american-crow|rec-day|USER4727567|2024-02-17",
+      "american-crow|rec-day|tomarata|2019-07-29",
+      "american-crow|rec-day|kylealdinger|2026-01-11",
+      "american-crow|rec-day|christopherrustay|2021-12-17",
+      "american-crow|rec-day|USER222247|2022-10-22",
+      "american-crow|rec-day|cosmiccat|2021-03-21",
+      "american-crow|rec-day|USER336206|2017-06-20",
+      "american-crow|rec-day|nonbinary-naturalist|2022-01-01",
+      "american-crow|rec-day|klankbeeld|2026-05-08",
+      "american-crow|rec-day|USER295637|2022-07-20",
+      "american-crow|rec-day|tessersaurus|2024-09-07",
+      "american-crow|rec-day|belyykit|2023-03-04",
+      "american-crow|rec-day|USER2557400|2025-04-05",
+      "american-crow|rec-day|dobroide|2005-10-25",
+      "american-crow|rec-day|USER302475|2021-09-12",
+      "american-crow|rec-day|USER1002219|2024-08-18",
+      "american-crow|rec-day|USER924632|2024-07-02",
+      "american-crow|rec-day|USER181556|2015-12-11",
+      "american-crow|rec-day|brandtmagic|2022-01-18",
+      "american-crow|rec-day|raysnook|2024-10-06",
+      "american-crow|rec-day|Garuda1982|2022-05-19",
+      "american-crow|rec-day|petermmartin|2023-02-04",
+      "american-crow|rec-day|klankbeeld|2022-05-31",
+      "american-crow|rec-day|USER945799|2024-01-08",
+      "american-crow|rec-day|USER437205|2025-01-19",
+      "american-crow|rec-day|USER178363|2023-09-12",
+      "american-crow|rec-day|USER514319|2021-07-29",
+      "american-crow|rec-day|habitatsteward|2025-10-28"
+    ]
+  }
+}

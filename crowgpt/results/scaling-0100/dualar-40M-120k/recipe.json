@@ -1,0 +1,25 @@
+{
+  "arch": "dualar",
+  "config": {
+    "vocab_size": 8274,
+    "n_codebooks": 8,
+    "block_size": 3612,
+    "n_layer": 8,
+    "depth_layer": 3,
+    "n_head": 8,
+    "depth_head": 8,
+    "n_embd": 512,
+    "dropout": 0.0,
+    "prefix_len": 3,
+    "norm": "rmsnorm",
+    "mlp": "swiglu",
+    "rope_base": 10000.0,
+    "arch": "dualar"
+  },
+  "steps": 120000,
+  "learning_rate": 0.0006,
+  "lr_floor": 0.01,
+  "warmup": 400,
+  "token_budget": 12300,
+  "seed": 0
+}
