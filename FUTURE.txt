@@ -23,12 +23,21 @@ when it has a shape and a reason to happen now.
     0.916, food 0.873, sky 0.944; flying-versus-perched (0.978, 8 flying) and
     arrival (0.956, 5 arrivals) underpowered. In order:
 
-      - Take-off shortens the caw, within-clip. 0128 saw it in 3 of 3 clips;
-        the index lists 479 steady-camera take-off candidates from 263
-        uploaders, none of them looked at. Pre-register it, render sheets for
-        about 50 first to learn how many candidates are real, then pair caws
-        either side of the take-off in the same clip. Needs 0126's random-
-        timestamp null for the filming bias.
+      - Take-off shortens the caw, within-clip: TRIED, NOT ANSWERED (0130,
+        2026-12-11). The index's take-off candidates were checked on blind
+        contact sheets and 7 of 109 were real (decoys held an event 8% of
+        the time), leaving three take-offs with caws on both sides. The
+        question stays open. What it needs first is a take-off finder that
+        beats the decoy rate, tuned on 0130's 269 double-coded sheets (19
+        verified events, `experiments/0130-takeoff-within-clip/labels.json`):
+        a track that leaves its perch by several body lengths with the
+        flying reading held, not a flicker in the crop reading. Only then
+        render sheets again. Inside a clip a caw measures 1.4 ms wider per
+        dB louder, which the test must subtract.
+      - Check the other index event lists the same way before building on
+        them: the 1,195 steady-camera arrivals and the 58 raptor entries
+        have never been looked at either. Sixty sheets each, double coded,
+        with decoys.
       - Make the count a count of crows. It counts `bird` boxes, so 6 of 15
         no-crow clips read as "several". Keep only tracks whose crops read as
         a corvid (`WHICH_ANIMAL` in `prompts.py`), re-score R1, and only then

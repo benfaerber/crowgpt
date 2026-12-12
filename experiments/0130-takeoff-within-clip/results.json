@@ -1,0 +1,183 @@
+{
+ "loudness_slope_ms_per_db": 1.4408429414015966,
+ "control_clips_with_caws": 427,
+ "primary_takeoff": {
+  "events_verified": 9,
+  "events_with_caws_both_sides": 3,
+  "loudness_change_db": -1.6099999999999994,
+  "paired": {
+   "uploaders": 3,
+   "median": null,
+   "p": null
+  },
+  "against_drift": {
+   "p": null
+  },
+  "loudness_out": {
+   "uploaders": 3,
+   "median": null,
+   "p": null
+  },
+  "verdict": "underpowered"
+ },
+ "s1_landing": {
+  "events_verified": 10,
+  "events_with_caws_both_sides": 5,
+  "loudness_change_db": -0.42500000000000426,
+  "paired": {
+   "uploaders": 5,
+   "median": null,
+   "p": null
+  },
+  "against_drift": {
+   "p": null
+  },
+  "loudness_out": {
+   "uploaders": 5,
+   "median": null,
+   "p": null
+  },
+  "verdict": "underpowered"
+ },
+ "s2_other_measures": {
+  "dur_s": {
+   "paired": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "slope_per_db": 0.0009428290501626435
+  },
+  "f0_med_hz": {
+   "paired": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "slope_per_db": 4.625334464126518
+  },
+  "harmonic_ratio": {
+   "paired": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 3,
+    "median": null,
+    "p": null
+   },
+   "slope_per_db": -0.000748378587530938
+  }
+ },
+ "s3_one_bird": {
+  "events_verified": 1,
+  "events_with_caws_both_sides": 0,
+  "loudness_change_db": null,
+  "paired": {
+   "uploaders": 0,
+   "median": null,
+   "p": null
+  },
+  "against_drift": {
+   "p": null
+  },
+  "loudness_out": {
+   "uploaders": 0,
+   "median": null,
+   "p": null
+  },
+  "verdict": "underpowered"
+ },
+ "s4_candidates": {
+  "takeoff": {
+   "sheets": 109,
+   "verified": 7,
+   "both_coders_saw_it": 7
+  },
+  "landing": {
+   "sheets": 100,
+   "verified": 8,
+   "both_coders_saw_it": 8
+  },
+  "decoy": {
+   "sheets": 60,
+   "either_coder_called_an_event": 5
+  },
+  "coders_agree_on_event": 0.9516728624535316
+ },
+ "s5_windows": {
+  "3 s": {
+   "events_verified": 9,
+   "events_with_caws_both_sides": 0,
+   "loudness_change_db": null,
+   "paired": {
+    "uploaders": 0,
+    "median": null,
+    "p": null
+   },
+   "against_drift": {
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 0,
+    "median": null,
+    "p": null
+   },
+   "verdict": "underpowered"
+  },
+  "10 s": {
+   "events_verified": 9,
+   "events_with_caws_both_sides": 4,
+   "loudness_change_db": 5.255000000000001,
+   "paired": {
+    "uploaders": 4,
+    "median": null,
+    "p": null
+   },
+   "against_drift": {
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 4,
+    "median": null,
+    "p": null
+   },
+   "verdict": "underpowered"
+  },
+  "two caws a side": {
+   "events_verified": 9,
+   "events_with_caws_both_sides": 1,
+   "loudness_change_db": 11.460000000000004,
+   "paired": {
+    "uploaders": 1,
+    "median": null,
+    "p": null
+   },
+   "against_drift": {
+    "p": null
+   },
+   "loudness_out": {
+    "uploaders": 1,
+    "median": null,
+    "p": null
+   },
+   "verdict": "underpowered"
+  }
+ },
+ "s6_rate_per_s": {
+  "uploaders": 3,
+  "median": null,
+  "p": null
+ }
+}

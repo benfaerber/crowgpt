@@ -144,3 +144,82 @@ It cannot say the bird that took off is the bird that called. With several
 crows about, the caws may come from the ones that stayed; that pushes the
 result toward nothing, and S3 is the check. And a take-off is not only
 flight: something made the bird leave, and the caw may answer that instead.
+
+---
+
+## Results (2026-12-11)
+
+**Answer: not answered. The index's take-off candidates are almost all
+false, so only three take-offs with caws on both sides were left, and the
+pre-declared verdict is underpowered.**
+
+Everything above this line was committed (`756cf21`) before the audio pass
+and has not been edited since. The labels were frozen and committed
+(`846a974`) before `paired.py` was run, and it was run once.
+
+### How good the index's candidates are (S4)
+
+| Sheets | Count | Both coders saw the event the index named | Any event, either coder |
+|---|---:|---:|---:|
+| Take-off candidates | 109 | 7 (6%) | 15 (14%) |
+| Landing candidates | 100 | 8 (8%) | 15 (15%) |
+| Decoys, where the index read nothing | 60 | — | 5 (8%) |
+
+The two coders gave the same answer on 95% of sheets. On 89 of the 109
+take-off sheets both said the boxed bird simply stayed where it was: feeding
+on a lawn, sitting on a nest, standing at a feeder. The index's "switch from
+perched to flying" was the crop reading flickering on a bird that stretched,
+flapped in place or was briefly blurred, and in a good share of sheets the
+track had jumped from one bird to its neighbour. A candidate moment is
+barely more likely to hold a real take-off or landing than a moment the
+index said nothing about (14–15% against 8%).
+
+Verified events also sat up to 2.4 s away from the index's time for them.
+
+### The comparison
+
+Nine take-offs were verified in all (two of them on sheets the index had
+listed as something else), from nine uploaders, and ten landings from ten.
+
+| | Verified | With a caw on both sides within 6 s | Uploaders | Verdict |
+|---|---:|---:|---:|---|
+| Take-offs (primary) | 9 | 3 | 3 | underpowered |
+| Landings (S1) | 10 | 5 | 5 | underpowered |
+| One bird only (S3) | 1 | 0 | 0 | underpowered |
+
+No test was computed: every one needs at least six uploaders to return a
+p-value and twenty to give a verdict. Descriptively, and worth nothing as
+evidence: the three take-offs' caws were 40, 30 and 10 ms *wider* afterwards,
+the opposite of 0128's three; the five landings went −72, −10, −5, +35 and
++35 ms. S2, S5 and S6 are in `results.json` and are equally empty (four
+take-offs at 10 s, none at 3 s).
+
+One number from the control clips is usable on its own: inside a clip, a caw
+measures **1.4 ms wider for each decibel louder** (427 control clips with
+caws). That is the size of the distance effect any future version of this
+test has to subtract.
+
+### Why so few
+
+Three things multiplied. Only 650 of the 1,912 steady clips have a caw
+BirdNET would put its name to; only 109 take-off candidates had a caw on
+each side; and one in fifteen of those was a take-off. The audio gate is
+honest and stays. The candidate finder is what failed.
+
+## What it changed
+
+1. **0129's take-off, landing and (by extension) per-track event counts are
+   withdrawn.** "479 steady-camera take-off candidates" should be read as
+   roughly thirty real ones. 0129's README and `FUTURE.txt` now say so. The
+   clip-level flying-versus-perched reading that 0129 scored is a different
+   thing and is not touched by this, though it was underpowered too.
+2. **The take-off question is still open, and the index as built cannot
+   answer it.** It needs an event finder that works first.
+3. **There is now a labelled set to build that finder on**: 269 double-coded
+   sheets with 19 verified events, `labels.json` here. A finder should be
+   tuned on those and has to beat the decoy rate before anyone renders
+   sheets for it again.
+4. **Blind double coding by subagents works as an instrument**: 95%
+   agreement, and it priced a candidate list at 6% in under an hour. Use it
+   on the next index-derived candidate list (arrivals, raptor entries) before
+   building on that list, not after.

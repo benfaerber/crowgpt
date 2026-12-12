@@ -186,6 +186,17 @@ well (R6) and selects them badly.
 people keep rolling as birds join — plus every track that broke and restarted.
 It is not a count of arrivals.
 
+### Correction, 2026-12-11: the take-off and landing counts are not real
+
+0130 rendered contact sheets for 109 of the take-off candidates and 100 of
+the landing candidates and had each coded blind, twice. Seven of the 109 and
+eight of the 100 were the event the index named; on most of the rest the bird
+stayed put and the crop reading had flickered, or the track had jumped to a
+neighbouring bird. Moments the index read nothing at held an event 8% of the
+time. Read the take-off and landing rows of the survey as an upper bound an
+order of magnitude too high, and treat the arrival and raptor-entry rows as
+unchecked in the same way.
+
 ## What it changed
 
 1. **The next video experiment starts from a query, not a sitting.** 0128 had
