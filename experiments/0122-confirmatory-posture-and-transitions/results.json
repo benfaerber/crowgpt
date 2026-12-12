@@ -1,0 +1,455 @@
+{
+  "inventory": {
+    "labelled_total": 110,
+    "excluded_not_clean": 24,
+    "excluded_predator_not_visible_or_none": 30,
+    "clean_confirmed_corvus": 56,
+    "clean_confirmed_corvus_disjoint_0104": 46,
+    "clean_confirmed_amecro_disjoint_0104": 25,
+    "all_corvus_disjoint": {
+      "eagle_perched": 7,
+      "falcon_perched": 3,
+      "hawk_flying": 5,
+      "hawk_mixed": 6,
+      "hawk_on_ground": 4,
+      "hawk_perched": 4,
+      "owl_mixed": 3,
+      "owl_perched": 14
+    },
+    "strict_corvus_disjoint": {
+      "eagle_perched": 4,
+      "falcon_perched": 1,
+      "hawk_flying": 3,
+      "hawk_mixed": 4,
+      "hawk_on_ground": 1,
+      "hawk_perched": 3,
+      "owl_mixed": 3,
+      "owl_perched": 5
+    },
+    "all_amecro_disjoint": {
+      "eagle_perched": 4,
+      "falcon_perched": 2,
+      "hawk_flying": 2,
+      "hawk_mixed": 2,
+      "hawk_on_ground": 1,
+      "hawk_perched": 2,
+      "owl_mixed": 2,
+      "owl_perched": 10
+    },
+    "strict_amecro_disjoint": {
+      "eagle_perched": 1,
+      "falcon_perched": 1,
+      "hawk_flying": 2,
+      "hawk_mixed": 1,
+      "hawk_perched": 2,
+      "owl_mixed": 2,
+      "owl_perched": 3
+    },
+    "all_corvus_including_0104ch": {
+      "eagle_perched": 13,
+      "falcon_perched": 3,
+      "hawk_flying": 5,
+      "hawk_mixed": 7,
+      "hawk_on_ground": 4,
+      "hawk_perched": 6,
+      "owl_mixed": 3,
+      "owl_perched": 15
+    }
+  },
+  "frozen_0104_hawk_posture_probe_train": {
+    "n_perched": 27,
+    "n_flying": 21
+  },
+  "PRIMARY_1_within_hawk_posture_zeroshot": {
+    "n": 9,
+    "n_perched": 4,
+    "n_flying": 5,
+    "channels": 9,
+    "auc": 0.7,
+    "ci_95": [
+      0.1667,
+      1.0
+    ],
+    "mw_p": 0.412698,
+    "median_p_perched": 0.7327,
+    "median_p_flying": 0.6918,
+    "crowd_0109_null_auc": 0.75,
+    "crowd_0109_median_pos": 0.3943,
+    "crowd_0109_median_neg": 0.1084,
+    "density_null": {
+      "n": 9,
+      "pos": 4,
+      "neg": 5,
+      "channels": 9,
+      "auc": 0.7
+    },
+    "subgroups": {
+      "na_amecro_only": {
+        "n": 4,
+        "n_perched": 2,
+        "n_flying": 2,
+        "channels": 4,
+        "auc": null,
+        "mw_p": null
+      },
+      "eurasia_corvus_only": {
+        "n": 3,
+        "n_perched": 1,
+        "n_flying": 2,
+        "channels": 3,
+        "auc": null,
+        "mw_p": null
+      },
+      "strict_zero_raptor_all_corvus": {
+        "n": 6,
+        "n_perched": 3,
+        "n_flying": 3,
+        "channels": 6,
+        "auc": 0.5556,
+        "ci_95": [
+          0.0,
+          1.0
+        ],
+        "mw_p": 1.0,
+        "median_p_perched": 0.5303,
+        "median_p_flying": 0.6918,
+        "crowd_0109_null_auc": 1.0,
+        "crowd_0109_median_pos": 0.5701,
+        "crowd_0109_median_neg": 0.1084,
+        "density_null": {
+          "n": 6,
+          "pos": 3,
+          "neg": 3,
+          "channels": 6,
+          "auc": 0.2222
+        }
+      }
+    }
+  },
+  "PRIMARY_2_within_clip_transitions": {
+    "n_clips": 2,
+    "channels": 2,
+    "power_status": "underpowered (<8 clips)",
+    "by_type": {
+      "perched_to_flying": 2
+    },
+    "by_predator": {
+      "owl": 1,
+      "hawk": 1
+    },
+    "n_positive_delta": 0,
+    "frac_positive": 0.0,
+    "median_delta_logit": -0.8096,
+    "mean_delta_logit": -0.8096,
+    "median_delta_prob": -0.1708,
+    "median_delta_p_several": 0.0757,
+    "median_delta_caw_rate": 0.35,
+    "median_delta_duty_cycle": 0.2068,
+    "sign_test_p_one_sided": 1.0,
+    "wilcoxon_p_one_sided": null,
+    "clips": [
+      {
+        "key": "6b5fd2eb68",
+        "channel": "411ae68a84",
+        "predator_group": "owl",
+        "predator_seen": "other_owl",
+        "region": "eurasia",
+        "type": "perched_to_flying",
+        "t_s": 4.0,
+        "n_perched_w": 1,
+        "n_flying_w": 4,
+        "delta_logit_perched_minus_flying": -0.9643,
+        "delta_prob": -0.1753,
+        "delta_p_several": -0.0024,
+        "delta_caw_rate": 0.3334,
+        "delta_duty_cycle": 0.3592
+      },
+      {
+        "key": "aad9eeaac8",
+        "channel": "18a9035320",
+        "predator_group": "hawk",
+        "predator_seen": "red_shouldered_hawk",
+        "region": "north_america",
+        "type": "perched_to_flying",
+        "t_s": 69.5,
+        "n_perched_w": 5,
+        "n_flying_w": 2,
+        "delta_logit_perched_minus_flying": -0.655,
+        "delta_prob": -0.1663,
+        "delta_p_several": 0.1539,
+        "delta_caw_rate": 0.3667,
+        "delta_duty_cycle": 0.0543
+      }
+    ]
+  },
+  "PRIMARY_3_within_eagle_posture_zeroshot": {
+    "n": 7,
+    "n_perched": 7,
+    "n_flying": 0,
+    "channels": 7,
+    "auc": null,
+    "mw_p": null,
+    "strict_zero_raptor": {
+      "n": 4,
+      "n_perched": 4,
+      "n_flying": 0,
+      "channels": 4,
+      "auc": null,
+      "mw_p": null
+    }
+  },
+  "PRIMARY_HOLM_P": {
+    "P1_hawk_posture_zeroshot": 0.4127,
+    "P2_within_clip_transitions": null,
+    "P3_eagle_posture_zeroshot": null
+  },
+  "S1_fresh_within_batch_cv": {
+    "hawk_all_corvus_cv": {
+      "n": 9,
+      "pos": 4,
+      "neg": 5,
+      "channels": 9,
+      "auc": 0.25,
+      "perm_p": 0.8878,
+      "perm_mean": 0.4995,
+      "density_null": {
+        "n": 9,
+        "pos": 4,
+        "neg": 5,
+        "channels": 9,
+        "auc": 0.7
+      }
+    },
+    "hawk_na_amecro_cv": {
+      "n": 4,
+      "pos": 2,
+      "neg": 2,
+      "auc": null
+    },
+    "hawk_eurasia_cv": {
+      "n": 3,
+      "pos": 1,
+      "neg": 2,
+      "auc": null
+    },
+    "hawk_strict_cv": {
+      "n": 6,
+      "pos": 3,
+      "neg": 3,
+      "channels": 6,
+      "auc": 0.1111,
+      "perm_p": 0.8853,
+      "perm_mean": 0.4569,
+      "density_null": {
+        "n": 6,
+        "pos": 3,
+        "neg": 3,
+        "channels": 6,
+        "auc": 0.2222
+      }
+    },
+    "eagle_all_corvus_cv": {
+      "n": 7,
+      "pos": 7,
+      "neg": 0,
+      "auc": null
+    }
+  },
+  "S2_crowd_controlled_posture": {
+    "hawk_residualised_density_and_crowd_cv": {
+      "n": 9,
+      "pos": 4,
+      "neg": 5,
+      "groups": 9,
+      "auc": 0.8,
+      "perm_p": 0.0823,
+      "perm_mean": 0.5028
+    },
+    "hawk_single_bird_windows_zeroshot": {
+      "n_perched": 3,
+      "n_flying": 5,
+      "auc": 0.8,
+      "ci_95": [
+        0.2857,
+        1.0
+      ],
+      "mw_p": 0.25
+    }
+  },
+  "S3_perched_predator_identity": {
+    "zero_shot_0104_0116_to_0122_amecro_strict": {
+      "n": 5,
+      "n_owl": 3,
+      "n_hawk": 2,
+      "channels": 5,
+      "auc": null,
+      "mw_p": null
+    },
+    "zero_shot_0104_0116_to_0122_allcorvus_strict": {
+      "n": 8,
+      "n_owl": 5,
+      "n_hawk": 3,
+      "channels": 8,
+      "auc": 0.6,
+      "ci_95": [
+        0.064,
+        1.0
+      ],
+      "mw_p": 0.785714,
+      "median_p_owl": 0.0116,
+      "median_p_hawk": 0.0106,
+      "crowd_0109_null_auc": 0.2667,
+      "crowd_0109_median_pos": 0.3527,
+      "crowd_0109_median_neg": 0.5701,
+      "density_null": {
+        "n": 8,
+        "pos": 5,
+        "neg": 3,
+        "channels": 8,
+        "auc": 0.4667
+      }
+    },
+    "pooled_0104_0116_0122_amecro_strict": {
+      "n": 87,
+      "pos": 58,
+      "neg": 29,
+      "groups": 85,
+      "auc": 0.5832,
+      "perm_p": 0.1571,
+      "perm_mean": 0.4935,
+      "counts_by_domain": {
+        "0116_archive": {
+          "owl": 19,
+          "hawk": 12
+        },
+        "0104_video": {
+          "owl": 36,
+          "hawk": 15
+        },
+        "0122_video": {
+          "owl": 3,
+          "hawk": 2
+        }
+      }
+    },
+    "pooled_0104_0116_0122_allcorvus_strict": {
+      "n": 90,
+      "pos": 60,
+      "neg": 30,
+      "groups": 88,
+      "auc": 0.5811,
+      "perm_p": 0.1945,
+      "perm_mean": 0.5103,
+      "counts_by_domain": {
+        "0116_archive": {
+          "owl": 19,
+          "hawk": 12
+        },
+        "0104_video": {
+          "owl": 36,
+          "hawk": 15
+        },
+        "0122_video": {
+          "owl": 5,
+          "hawk": 3
+        }
+      }
+    },
+    "perched_eagle_vs_perched_hawk_nonstrict_cv": {
+      "n": 11,
+      "pos": 7,
+      "neg": 4,
+      "channels": 11,
+      "auc": 0.25,
+      "perm_p": 0.8653,
+      "perm_mean": 0.4995,
+      "density_null": {
+        "n": 11,
+        "pos": 7,
+        "neg": 4,
+        "channels": 11,
+        "auc": 0.1429
+      }
+    },
+    "perched_eagle_vs_perched_hawk_strict_cv": {
+      "n": 7,
+      "pos": 4,
+      "neg": 3,
+      "channels": 7,
+      "auc": 0.1667,
+      "perm_p": 0.9676,
+      "perm_mean": 0.5235,
+      "density_null": {
+        "n": 7,
+        "pos": 4,
+        "neg": 3,
+        "channels": 7,
+        "auc": 0.5
+      }
+    },
+    "perched_eagle_vs_perched_owl_nonstrict_cv": {
+      "n": 21,
+      "pos": 7,
+      "neg": 14,
+      "channels": 20,
+      "auc": 0.6122,
+      "perm_p": 0.2968,
+      "perm_mean": 0.5127,
+      "density_null": {
+        "n": 21,
+        "pos": 7,
+        "neg": 14,
+        "channels": 20,
+        "auc": 0.7041
+      }
+    },
+    "perched_eagle_vs_perched_owl_strict_cv": {
+      "n": 9,
+      "pos": 4,
+      "neg": 5,
+      "channels": 9,
+      "auc": 0.9,
+      "perm_p": 0.0623,
+      "perm_mean": 0.4731,
+      "density_null": {
+        "n": 9,
+        "pos": 4,
+        "neg": 5,
+        "channels": 9,
+        "auc": 0.75
+      }
+    },
+    "perched_owl_vs_perched_hawk_0122_only_nonstrict_cv": {
+      "n": 18,
+      "pos": 14,
+      "neg": 4,
+      "channels": 17,
+      "auc": 0.5357,
+      "perm_p": 0.4713,
+      "perm_mean": 0.5132,
+      "density_null": {
+        "n": 18,
+        "pos": 14,
+        "neg": 4,
+        "channels": 17,
+        "auc": 0.3393
+      }
+    },
+    "perched_owl_vs_perched_hawk_0122_only_strict_cv": {
+      "n": 8,
+      "pos": 5,
+      "neg": 3,
+      "channels": 8,
+      "auc": 0.8,
+      "perm_p": 0.1471,
+      "perm_mean": 0.5328,
+      "density_null": {
+        "n": 8,
+        "pos": 5,
+        "neg": 3,
+        "channels": 8,
+        "auc": 0.4667
+      }
+    }
+  }
+}

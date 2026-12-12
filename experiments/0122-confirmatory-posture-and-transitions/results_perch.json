@@ -1,0 +1,61 @@
+{
+  "n_clips_embedded": 56,
+  "P1_hawk_posture_zeroshot_perch": {
+    "n_pos": 4,
+    "n_neg": 5,
+    "auc": 0.9,
+    "ci_95": [
+      0.55,
+      1.0
+    ],
+    "mw_p": 0.063492
+  },
+  "P1_hawk_strict_zeroshot_perch": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "auc": 0.7778,
+    "ci_95": [
+      0.25,
+      1.0
+    ],
+    "mw_p": 0.4
+  },
+  "exploratory_hawk_stationary_vs_flying_zeroshot_perch": {
+    "n_pos": 8,
+    "n_neg": 5,
+    "auc": 0.8,
+    "ci_95": [
+      0.476,
+      1.0
+    ],
+    "mw_p": 0.09324
+  },
+  "S3_perched_eagle_vs_hawk_zeroshot_perch": {
+    "n_pos": 7,
+    "n_neg": 4,
+    "auc": 0.2143,
+    "ci_95": [
+      0.0,
+      0.625
+    ],
+    "mw_p": 0.163636
+  },
+  "pooled_0104_0116_0122_amecro_strict_perch": {
+    "n": 87,
+    "pos": 58,
+    "neg": 29,
+    "groups": 85,
+    "auc": 0.5155,
+    "perm_p": 0.4289,
+    "perm_mean": 0.4978
+  },
+  "pooled_0104_0116_0122_allcorvus_strict_perch": {
+    "n": 90,
+    "pos": 60,
+    "neg": 30,
+    "groups": 88,
+    "auc": 0.5589,
+    "perm_p": 0.3292,
+    "perm_mean": 0.5166
+  }
+}
