@@ -21,6 +21,18 @@ reason and lost nothing by it.
 
 ## Booked
 
+- ~~**2026-12-09 19:50 → 2026-12-10 03:00 (America/Denver)** — **Experiment 0129 dense video index**: detector pilot on 214 labelled clips (two detectors, ~20 min), then RT-DETR-class detection at 5 fps plus CLIP and BioCLIP 2 crop embeddings over the whole local video corpus (5,550 clips, 87.5 h; ~4–5 GB VRAM, fp16). Thick-billed Raven; Ben said "Lets do it". Killable on request: it resumes from the clips already written.~~ Done 00:35 (5,550 clips, 1.57 M frames, 0 unreadable, 4.2 h); card released.
+
+- ~~**2026-12-06 20:17 → 2026-12-06 20:25 (America/Denver)** — **Experiment 0128 Perch 2.0 embeddings**: embedding missing focal and crow-free background windows across 137 clean locomotion video clips (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~25 s). Pied Crow; Ben selected flying vs. perched caller experiment. Killable on request.~~ Done 20:18 (`138` FWHM + `1,122` Perch vectors); card released.
+
+- ~~**2026-12-06 17:41 → 2026-12-06 17:50 (America/Denver)** — **Experiment 0127 Perch 2.0 embeddings**: embedding missing focal, multi-window, and crow-free background windows across 151 clean video clips plus Ben's 29 kept `field.db` captures (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~45 s). Pied Crow; Ben asked to test for a "food here" call. Killable on request.~~ Done 17:43 (`1,721` vectors across `151` clips + `26` kept captures); card released.
+
+- ~~**2026-12-06 13:53 → 2026-12-06 14:05 (America/Denver)** — **Experiment 0126 Perch 2.0 embeddings**: embedding focal call windows and crow-free background windows across verified and camera-stable low-crowd short video clips (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~1–2 min). Pied Crow; Ben requested summon-call video pairing experiment. Killable on request.~~ Done 13:55 (`4,548` vectors across `775` clips); card released.
+
+- ~~**2026-12-04 20:43 → 2026-12-04 20:50 (America/Denver)** — **Experiment 0123 Perch 2.0 embeddings**: embedding pure-*Corvus* and crow-free background windows across 63 clean fixed-cam clips (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~30 s). Blue Jay; Ben requested 0123 run. Killable on request.~~ Done 20:43 (`1,476` vectors); card released.
+
+- ~~**2026-11-27 10:49 → 2026-11-27 11:00 (America/Denver)** — **Experiment 0122 S4 Perch 2.0 embeddings**: embedding ~450 pure-*Corvus* windows across 56 clean public video clips (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~15 s). Scrub Jay; Ben requested full 0122 run. Killable on request.~~ Done 10:51; card released.
+
 - ~~**2026-11-23 18:36 → 2026-11-23 19:15 (America/Denver)** — **Experiment 0120 BirdMixIT separation pass**: running pretrained BirdMixIT (`output_sources4`, ~2–3 GB VRAM, `per_process_gpu_memory_fraction=0.25`) over `~650` multi-crow / high-`P_several` 3 s `crow-tools` windows; 0121 is pure CPU. Bushcrow; Ben requested Track 2 validation (`0120 + 0121`). Killable on request.~~ Done 18:50; card released.
 
 - ~~**2026-11-22 21:14 → 2026-11-23 00:15 (America/Denver)** — **Experiments 0115–0118**: CPU for 0115–0116; Perch 2.0 embeddings on non-American *Corvus* windows (0117, ~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`) and BirdMixIT 4-stem separation on synthetic 2-crow mixtures + mob windows (0118, ~2–3 GB VRAM). Bushcrow; Ben authorized running alongside the active video render. Killable on request.~~ Done 21:42; card released.
