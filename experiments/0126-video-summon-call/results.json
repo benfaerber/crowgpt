@@ -1,0 +1,939 @@
+{
+  "readme_sha256": "e592eead47f368fa687a0af214ef14778420c9c8dba3d9bd4852ef9b4bbe2865",
+  "labels_sha256": "cd7fda2dd065723f9252020486c04fca6236e7bd7f7b2cf3d3a281a03b1f1b0d",
+  "n_coded_labels": 145,
+  "primary1_lag_asymmetry": {
+    "n_independent_uploaders": 231,
+    "mean_delta_n_birds": 0.0167,
+    "median_delta_n_birds": 0.0,
+    "frac_positive_delta_n": 0.4113,
+    "frac_negative_delta_n": 0.29,
+    "wilcoxon_p_vs_0": 0.071,
+    "time_shuffle_null_mean_n": 0.0931,
+    "time_shuffle_p_n": 0.9201,
+    "mean_delta_new_birds_rate": 0.005,
+    "time_shuffle_null_mean_new": 0.0669,
+    "time_shuffle_p_new": 0.9391,
+    "mean_delta_bird_area": -0.00131,
+    "mean_delta_crow_motion": 0.0015,
+    "lag_curve_delta_n": {
+      "-4": 0.0487,
+      "-3": -0.0032,
+      "-2": -0.0595,
+      "-1": 0.0141,
+      "0": 0.0487,
+      "1": -0.0292,
+      "2": -0.0422,
+      "3": 0.0227,
+      "4": 0.0357,
+      "5": 0.0747,
+      "6": -0.1071,
+      "7": 0.0314,
+      "8": 0.04,
+      "9": 0.0963,
+      "10": 0.0444
+    },
+    "lag_curve_new_birds": {
+      "-4": 0.355,
+      "-3": 0.4156,
+      "-2": 0.3896,
+      "-1": 0.5238,
+      "0": 0.4372,
+      "1": 0.381,
+      "2": 0.3377,
+      "3": 0.4545,
+      "4": 0.4762,
+      "5": 0.4156,
+      "6": 0.2641,
+      "7": 0.4502,
+      "8": 0.4675,
+      "9": 0.5152,
+      "10": 0.4978
+    },
+    "broader_t_ge_0_n_uploaders": 506,
+    "broader_mean_delta_n": 0.0547,
+    "broader_wilcoxon_p": 0.0379
+  },
+  "blind_label_counts": {
+    "excluded_not_clean": 8,
+    "excluded_pan_artifact": 30,
+    "stationary": 71,
+    "arrival": 22,
+    "departure": 7,
+    "approach": 4,
+    "excluded_raptor": 1,
+    "ambiguous": 2
+  },
+  "primary2_perch_verified": {
+    "residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5714,
+      "p_perm": 0.217,
+      "ci95": [
+        0.4369,
+        0.6994
+      ]
+    },
+    "raw": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5792,
+      "p_perm": 0.2145,
+      "ci95": [
+        0.4508,
+        0.7015
+      ]
+    },
+    "nuisance_only": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5227,
+      "p_perm": 0.3085,
+      "ci95": [
+        0.3788,
+        0.678
+      ]
+    },
+    "audit_bg_probe_on_bg": {
+      "n_pos": 19,
+      "n_neg": 59,
+      "n_groups_pos": 17,
+      "n_groups_neg": 54,
+      "n_splits": 5,
+      "auc": 0.6601,
+      "p_perm": 0.0474,
+      "ci95": [
+        0.5124,
+        0.7969
+      ]
+    },
+    "audit_bg_only_cv": {
+      "n_pos": 19,
+      "n_neg": 59,
+      "n_groups_pos": 17,
+      "n_groups_neg": 54,
+      "n_splits": 5,
+      "auc": 0.6619,
+      "p_perm": 0.0848,
+      "ci95": [
+        0.5191,
+        0.798
+      ]
+    },
+    "audit_bg_subtracted": {
+      "n_pos": 19,
+      "n_neg": 59,
+      "n_groups_pos": 17,
+      "n_groups_neg": 54,
+      "n_splits": 5,
+      "auc": 0.5807,
+      "p_perm": 0.2444,
+      "ci95": [
+        0.4379,
+        0.7201
+      ]
+    },
+    "audit_species_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5987,
+      "p_perm": 0.1446,
+      "ci95": [
+        0.4788,
+        0.7142
+      ]
+    },
+    "audit_american_crow_only": {
+      "n_pos": 13,
+      "n_neg": 24,
+      "n_groups_pos": 11,
+      "n_groups_neg": 22,
+      "n_splits": 5,
+      "auc": 0.5929,
+      "p_perm": 0.2544,
+      "ci95": [
+        0.4235,
+        0.7645
+      ]
+    },
+    "audit_no_human_trigger": {
+      "n_pos": 18,
+      "n_neg": 68,
+      "n_groups_pos": 16,
+      "n_groups_neg": 60,
+      "n_splits": 5,
+      "auc": 0.6528,
+      "p_perm": 0.0723,
+      "ci95": [
+        0.5012,
+        0.7936
+      ]
+    }
+  },
+  "primary3_timbre_free": {
+    "form43_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5448,
+      "p_perm": 0.2993,
+      "ci95": [
+        0.3806,
+        0.7119
+      ]
+    },
+    "prosody15_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5351,
+      "p_perm": 0.3865,
+      "ci95": [
+        0.3943,
+        0.6886
+      ]
+    },
+    "bout28_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5604,
+      "p_perm": 0.2718,
+      "ci95": [
+        0.4048,
+        0.7234
+      ]
+    },
+    "top_feature_smds": [
+      {
+        "feature": "f0_iqr_hz",
+        "arrival_med": 590.3308,
+        "stationary_med": 241.3754,
+        "smd": 0.644,
+        "mwu_p": 0.0151
+      },
+      {
+        "feature": "f0_slope_hz_s",
+        "arrival_med": 986.6383,
+        "stationary_med": 15.2455,
+        "smd": 0.445,
+        "mwu_p": 0.0149
+      },
+      {
+        "feature": "ici_log_accel",
+        "arrival_med": 0.132,
+        "stationary_med": 0.0,
+        "smd": 0.413,
+        "mwu_p": 0.0123
+      },
+      {
+        "feature": "slope_mean_f0",
+        "arrival_med": -43.4671,
+        "stationary_med": 4.9379,
+        "smd": -0.377,
+        "mwu_p": 0.0216
+      },
+      {
+        "feature": "attack_frac",
+        "arrival_med": 0.353,
+        "stationary_med": 0.4391,
+        "smd": -0.376,
+        "mwu_p": 0.1655
+      },
+      {
+        "feature": "ici_median",
+        "arrival_med": 0.4739,
+        "stationary_med": 0.6112,
+        "smd": -0.362,
+        "mwu_p": 0.1054
+      },
+      {
+        "feature": "frac_caws_in_multibout",
+        "arrival_med": 1.0,
+        "stationary_med": 1.0,
+        "smd": 0.36,
+        "mwu_p": 0.0596
+      },
+      {
+        "feature": "step_abs_dur",
+        "arrival_med": 0.0236,
+        "stationary_med": 0.034,
+        "smd": -0.359,
+        "mwu_p": 0.4437
+      },
+      {
+        "feature": "last_minus_first_f0",
+        "arrival_med": -42.9267,
+        "stationary_med": 0.0,
+        "smd": -0.355,
+        "mwu_p": 0.07
+      },
+      {
+        "feature": "slope_std_f0slope",
+        "arrival_med": 0.0,
+        "stationary_med": 0.0,
+        "smd": 0.35,
+        "mwu_p": 0.2729
+      },
+      {
+        "feature": "step_signed_f0",
+        "arrival_med": -10.404,
+        "stationary_med": 0.0,
+        "smd": -0.348,
+        "mwu_p": 0.0659
+      },
+      {
+        "feature": "interbout_gap_median",
+        "arrival_med": 0.0,
+        "stationary_med": 0.0,
+        "smd": -0.324,
+        "mwu_p": 0.4265
+      },
+      {
+        "feature": "ici_mean",
+        "arrival_med": 0.5172,
+        "stationary_med": 0.6149,
+        "smd": -0.321,
+        "mwu_p": 0.1301
+      },
+      {
+        "feature": "bout_len_mean",
+        "arrival_med": 3.0,
+        "stationary_med": 3.0,
+        "smd": 0.263,
+        "mwu_p": 0.1255
+      },
+      {
+        "feature": "f0_med_hz",
+        "arrival_med": 1144.261,
+        "stationary_med": 1068.8342,
+        "smd": 0.254,
+        "mwu_p": 0.3031
+      }
+    ]
+  },
+  "holm_family_of_3": {
+    "primary1_lag_asymmetry": {
+      "raw_p": 0.9201,
+      "holm_p": 0.9201
+    },
+    "primary2_perch_verified": {
+      "raw_p": 0.217,
+      "holm_p": 0.651
+    },
+    "primary3_form43_verified": {
+      "raw_p": 0.2993,
+      "holm_p": 0.651
+    }
+  },
+  "secondary_s1_backbones": {
+    "birdnet_3s_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.7188,
+      "p_perm": 0.0125,
+      "ci95": [
+        0.5778,
+        0.8414
+      ]
+    },
+    "birdnet_3s_bg_audit": {
+      "n_pos": 19,
+      "n_neg": 59,
+      "n_groups_pos": 17,
+      "n_groups_neg": 54,
+      "n_splits": 5,
+      "auc": 0.6369,
+      "p_perm": 0.0623,
+      "ci95": [
+        0.4858,
+        0.7792
+      ]
+    },
+    "birdnet_isolated_caw_residualized": {
+      "n_pos": 18,
+      "n_neg": 61,
+      "n_groups_pos": 16,
+      "n_groups_neg": 56,
+      "n_splits": 5,
+      "auc": 0.4964,
+      "p_perm": 0.5287,
+      "ci95": [
+        0.3344,
+        0.6341
+      ]
+    },
+    "caw44_residualized": {
+      "n_pos": 22,
+      "n_neg": 70,
+      "n_groups_pos": 19,
+      "n_groups_neg": 62,
+      "n_splits": 5,
+      "auc": 0.5494,
+      "p_perm": 0.2993,
+      "ci95": [
+        0.4045,
+        0.6974
+      ]
+    },
+    "calltype_and_intensity_shifts": {
+      "alarm call": {
+        "arrival_mean": 0.4878,
+        "stationary_mean": 0.2618,
+        "mwu_p": 0.2328
+      },
+      "begging": {
+        "arrival_mean": 0.2298,
+        "stationary_mean": 0.3292,
+        "mwu_p": 0.3528
+      },
+      "flight call": {
+        "arrival_mean": 0.0023,
+        "stationary_mean": 0.0059,
+        "mwu_p": 0.5742
+      },
+      "rattle": {
+        "arrival_mean": 0.1125,
+        "stationary_mean": 0.0829,
+        "mwu_p": 0.5395
+      },
+      "song": {
+        "arrival_mean": 0.309,
+        "stationary_mean": 0.3208,
+        "mwu_p": 0.9781
+      },
+      "p_several": {
+        "arrival_med": 0.0386,
+        "stationary_med": 0.0053,
+        "mwu_p": 0.07
+      },
+      "caw_rate": {
+        "arrival_med": 1.0,
+        "stationary_med": 1.0,
+        "mwu_p": 0.4508
+      },
+      "duty_u": {
+        "arrival_med": 0.2217,
+        "stationary_med": 0.2484,
+        "mwu_p": 0.397
+      },
+      "snr_db": {
+        "arrival_med": 17.53,
+        "stationary_med": 18.305,
+        "mwu_p": 0.3946
+      }
+    }
+  },
+  "secondary_s2_motion_taxonomy": {
+    "departure_vs_stationary": {
+      "perch_resid": {
+        "n_pos": 7,
+        "n_neg": 70,
+        "n_groups_pos": 7,
+        "n_groups_neg": 62,
+        "n_splits": 5,
+        "auc": 0.4898,
+        "p_perm": 0.55,
+        "ci95": [
+          0.2811,
+          0.6843
+        ]
+      },
+      "form43_resid": {
+        "n_pos": 7,
+        "n_neg": 70,
+        "n_groups_pos": 7,
+        "n_groups_neg": 62,
+        "n_splits": 5,
+        "auc": 0.7306,
+        "p_perm": 0.0933,
+        "ci95": [
+          0.4589,
+          0.946
+        ]
+      }
+    },
+    "approach_vs_stationary": {
+      "perch_resid": {
+        "n_pos": 4,
+        "n_neg": 70,
+        "n_groups_pos": 4,
+        "n_groups_neg": 62,
+        "auc": null,
+        "p_perm": null,
+        "ci95": null,
+        "note": "insufficient n/groups"
+      },
+      "form43_resid": {
+        "n_pos": 4,
+        "n_neg": 70,
+        "n_groups_pos": 4,
+        "n_groups_neg": 62,
+        "auc": null,
+        "p_perm": null,
+        "ci95": null,
+        "note": "insufficient n/groups"
+      }
+    },
+    "arrival_vs_departure": {
+      "perch_resid": {
+        "n_pos": 22,
+        "n_neg": 7,
+        "n_groups_pos": 19,
+        "n_groups_neg": 7,
+        "n_splits": 5,
+        "auc": 0.6623,
+        "p_perm": 0.1661,
+        "ci95": [
+          0.375,
+          0.8833
+        ]
+      },
+      "form43_resid": {
+        "n_pos": 22,
+        "n_neg": 7,
+        "n_groups_pos": 19,
+        "n_groups_neg": 7,
+        "n_splits": 5,
+        "auc": 0.5779,
+        "p_perm": 0.3223,
+        "ci95": [
+          0.3304,
+          0.7867
+        ]
+      }
+    },
+    "any_motion_vs_stationary": {
+      "perch_resid": {
+        "n_pos": 33,
+        "n_neg": 70,
+        "n_groups_pos": 28,
+        "n_groups_neg": 62,
+        "n_splits": 5,
+        "auc": 0.5424,
+        "p_perm": 0.3289,
+        "ci95": [
+          0.417,
+          0.6711
+        ]
+      },
+      "form43_resid": {
+        "n_pos": 33,
+        "n_neg": 70,
+        "n_groups_pos": 28,
+        "n_groups_neg": 62,
+        "n_splits": 5,
+        "auc": 0.4589,
+        "p_perm": 0.6645,
+        "ci95": [
+          0.3442,
+          0.5699
+        ]
+      }
+    }
+  },
+  "secondary_s4_verified_summon_showcase": [
+    {
+      "key": "d556cb60e1",
+      "species": "American Crow",
+      "t_call_s": 8.491,
+      "arrival_t_s": 11.6,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": true,
+      "p_several": 0.0041,
+      "caw_rate": 0.3333,
+      "caw_dur_s": 0.319,
+      "f0_med_hz": 558.4,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 2.17,
+      "notes": "Hand offers peanut; additional crows land and advance down garden path"
+    },
+    {
+      "key": "91fa965bd8",
+      "species": "Carrion Crow",
+      "t_call_s": 9.049,
+      "arrival_t_s": 9.8,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": true,
+      "p_several": 0.0549,
+      "caw_rate": 2.0,
+      "caw_dur_s": 0.433,
+      "f0_med_hz": 792.3,
+      "top_call_type": "begging",
+      "perch_oof_logit": 1.168,
+      "notes": "Person hand-throwing food in park; additional crows fly in and crowd"
+    },
+    {
+      "key": "eb721486c8",
+      "species": "American Crow",
+      "t_call_s": 0.209,
+      "arrival_t_s": 0.9,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": true,
+      "p_several": 0.0043,
+      "caw_rate": 1.0,
+      "caw_dur_s": 0.213,
+      "f0_med_hz": 1278.1,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -0.486,
+      "notes": "Person feeds crows on street; huge flock flies in filling powerlines"
+    },
+    {
+      "key": "a64141e797",
+      "species": "American Crow",
+      "t_call_s": 0.23,
+      "arrival_t_s": 5.7,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": true,
+      "p_several": 0.5864,
+      "caw_rate": 0.3333,
+      "caw_dur_s": 0.319,
+      "f0_med_hz": 1570.0,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -1.996,
+      "notes": "Human throws bread in field; huge flock of crows flies in"
+    },
+    {
+      "key": "c43af00b90",
+      "species": "American Crow",
+      "t_call_s": 9.349,
+      "arrival_t_s": 10.5,
+      "corvus_visible_at_call": "1",
+      "human_trigger": false,
+      "p_several": 0.1098,
+      "caw_rate": 1.0,
+      "caw_dur_s": 0.216,
+      "f0_med_hz": 975.1,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 3.828,
+      "notes": "Second crow appears on parapet at 10.5s, drops onto rooftop by 14.6s"
+    },
+    {
+      "key": "9064f6a4f7",
+      "species": "Hooded Crow",
+      "t_call_s": 0.469,
+      "arrival_t_s": 4.8,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0222,
+      "caw_rate": 2.6667,
+      "caw_dur_s": 0.369,
+      "f0_med_hz": 1606.1,
+      "top_call_type": "song",
+      "perch_oof_logit": 2.2,
+      "notes": "More jackdaws and crows walk onto gravel park path"
+    },
+    {
+      "key": "f388603f03",
+      "species": "Hooded Crow",
+      "t_call_s": 13.799,
+      "arrival_t_s": 17.0,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0016,
+      "caw_rate": 1.0,
+      "caw_dur_s": 0.424,
+      "f0_med_hz": 820.0,
+      "top_call_type": "begging",
+      "perch_oof_logit": 1.33,
+      "notes": "Flock foraging on park lawn; additional crows swoop down and land"
+    },
+    {
+      "key": "41ff217c5f",
+      "species": "American Crow",
+      "t_call_s": 19.645,
+      "arrival_t_s": 21.3,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.1125,
+      "caw_rate": 0.0,
+      "caw_dur_s": 0.124,
+      "f0_med_hz": 1453.1,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 0.904,
+      "notes": "Two crows on suburban street joined by third crow landing beside them"
+    },
+    {
+      "key": "8d9fcb783e",
+      "species": "Fish Crow",
+      "t_call_s": 22.5,
+      "arrival_t_s": 23.4,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0018,
+      "caw_rate": 2.3333,
+      "caw_dur_s": 0.0,
+      "f0_med_hz": 0.0,
+      "top_call_type": "begging",
+      "perch_oof_logit": 0.843,
+      "notes": "Flock foraging in parking lot; additional crows fly down and land"
+    },
+    {
+      "key": "a71db13374",
+      "species": "American Crow",
+      "t_call_s": 1.836,
+      "arrival_t_s": 2.6,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.3502,
+      "caw_rate": 1.0,
+      "caw_dur_s": 0.22,
+      "f0_med_hz": 929.6,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 0.556,
+      "notes": "Additional crows fly in and land on snowy yard"
+    },
+    {
+      "key": "6fffc78db9",
+      "species": "American Crow",
+      "t_call_s": 0.209,
+      "arrival_t_s": 11.4,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.4973,
+      "caw_rate": 2.0,
+      "caw_dur_s": 0.404,
+      "f0_med_hz": 1472.8,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 0.49,
+      "notes": "Four crows stand on street; fifth crow flies low across frame"
+    },
+    {
+      "key": "27284f6dab",
+      "species": "American Crow",
+      "t_call_s": 0.23,
+      "arrival_t_s": 12.3,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.3454,
+      "caw_rate": 0.0,
+      "caw_dur_s": 0.347,
+      "f0_med_hz": 1640.5,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": 0.249,
+      "notes": "Several additional crows enter parking lot area from 12.3s to 14.2s"
+    },
+    {
+      "key": "fcb2019834",
+      "species": "Cape Crow",
+      "t_call_s": 15.046,
+      "arrival_t_s": 17.0,
+      "corvus_visible_at_call": "0",
+      "human_trigger": false,
+      "p_several": 0.0,
+      "caw_rate": 1.0,
+      "caw_dur_s": 0.323,
+      "f0_med_hz": 904.0,
+      "top_call_type": "begging",
+      "perch_oof_logit": 0.168,
+      "notes": "Flock of crows flies in and circles overhead above yard"
+    },
+    {
+      "key": "c690318b31",
+      "species": "American Crow",
+      "t_call_s": 3.542,
+      "arrival_t_s": 4.7,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0158,
+      "caw_rate": 0.6667,
+      "caw_dur_s": 0.175,
+      "f0_med_hz": 1372.9,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -0.187,
+      "notes": "Flock of crows flies in and lands along roofline"
+    },
+    {
+      "key": "12325cdeb3",
+      "species": "Hooded Crow",
+      "t_call_s": 48.829,
+      "arrival_t_s": 50.0,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0077,
+      "caw_rate": 4.0,
+      "caw_dur_s": 0.105,
+      "f0_med_hz": 748.5,
+      "top_call_type": "begging",
+      "perch_oof_logit": -0.645,
+      "notes": "Large crow flock on park field; additional birds descend and land"
+    },
+    {
+      "key": "46cd161fb1",
+      "species": "American Crow",
+      "t_call_s": 1.5,
+      "arrival_t_s": 2.1,
+      "corvus_visible_at_call": "0",
+      "human_trigger": false,
+      "p_several": 0.2098,
+      "caw_rate": 1.6667,
+      "caw_dur_s": 0.241,
+      "f0_med_hz": 1300.8,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -0.661,
+      "notes": "Empty outdoor netted frame; multiple wild crows fly in after call"
+    },
+    {
+      "key": "eb5399f71f",
+      "species": "Fish Crow",
+      "t_call_s": 28.775,
+      "arrival_t_s": 29.6,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.3801,
+      "caw_rate": 2.0,
+      "caw_dur_s": 0.203,
+      "f0_med_hz": 1393.8,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -0.833,
+      "notes": "Multiple wild crows continuously flying onto sunset balcony railing"
+    },
+    {
+      "key": "a7f0e2d25c",
+      "species": "American Crow",
+      "t_call_s": 7.5,
+      "arrival_t_s": 17.9,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.3868,
+      "caw_rate": 0.0,
+      "caw_dur_s": 0.271,
+      "f0_med_hz": 959.8,
+      "top_call_type": "alarm call",
+      "perch_oof_logit": -1.915,
+      "notes": "Few crows on wet street; large flock swoops down from trees"
+    },
+    {
+      "key": "e7876bf66b",
+      "species": "American Crow",
+      "t_call_s": 1.5,
+      "arrival_t_s": 7.1,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0,
+      "caw_rate": 0.0,
+      "caw_dur_s": 0.313,
+      "f0_med_hz": 1493.1,
+      "top_call_type": "rattle",
+      "perch_oof_logit": -1.919,
+      "notes": "Two crows on flat roof joined by third flying in"
+    },
+    {
+      "key": "f2ee160df4",
+      "species": "Hooded Crow",
+      "t_call_s": 5.657,
+      "arrival_t_s": 6.5,
+      "corvus_visible_at_call": "2+",
+      "human_trigger": false,
+      "p_several": 0.0,
+      "caw_rate": 0.3333,
+      "caw_dur_s": 0.26,
+      "f0_med_hz": 1292.4,
+      "top_call_type": "song",
+      "perch_oof_logit": -1.936,
+      "notes": "Hooded crows fly and walk in gathering around eggs on dirt"
+    }
+  ],
+  "secondary_s3_full_auto": {
+    "perch_residualized": {
+      "n_pos": 337,
+      "n_neg": 296,
+      "n_groups_pos": 261,
+      "n_groups_neg": 251,
+      "n_splits": 5,
+      "auc": 0.5723,
+      "p_perm": 0.0199,
+      "ci95": [
+        0.5287,
+        0.6161
+      ]
+    },
+    "perch_raw": {
+      "n_pos": 337,
+      "n_neg": 296,
+      "n_groups_pos": 261,
+      "n_groups_neg": 251,
+      "n_splits": 5,
+      "auc": 0.5719,
+      "p_perm": 0.0149,
+      "ci95": [
+        0.5292,
+        0.6185
+      ]
+    },
+    "birdnet_residualized": {
+      "n_pos": 337,
+      "n_neg": 296,
+      "n_groups_pos": 261,
+      "n_groups_neg": 251,
+      "n_splits": 5,
+      "auc": 0.546,
+      "p_perm": 0.0764,
+      "ci95": [
+        0.5003,
+        0.59
+      ]
+    },
+    "form43_residualized": {
+      "n_pos": 337,
+      "n_neg": 296,
+      "n_groups_pos": 261,
+      "n_groups_neg": 251,
+      "n_splits": 5,
+      "auc": 0.5845,
+      "p_perm": 0.0066,
+      "ci95": [
+        0.5405,
+        0.6332
+      ]
+    },
+    "perch_bg_audit": {
+      "n_pos": 290,
+      "n_neg": 249,
+      "n_groups_pos": 229,
+      "n_groups_neg": 216,
+      "n_splits": 5,
+      "auc": 0.5461,
+      "p_perm": 0.0647,
+      "ci95": [
+        0.4981,
+        0.594
+      ]
+    },
+    "nuisance_only": {
+      "n_pos": 337,
+      "n_neg": 296,
+      "n_groups_pos": 261,
+      "n_groups_neg": 251,
+      "n_splits": 5,
+      "auc": 0.5312,
+      "p_perm": 0.204,
+      "ci95": [
+        0.4853,
+        0.5768
+      ]
+    }
+  }
+}
