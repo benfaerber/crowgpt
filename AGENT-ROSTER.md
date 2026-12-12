@@ -40,7 +40,7 @@ before wondering and written before working.
 
 ## Active
 
-- **Collared Crow** — since 2026-12-11 — for Ben: public-repo review done; the sandbox sessions' experiments (0122–0128), 0096–0101 results and the 11-29 audit fixes committed locally. Nothing pushed or deployed; GPU and phones untouched. Updated 2026-12-11 19:00.
+- **Collared Crow** — since 2026-12-11 — for Ben: public-repo review done; the sandbox sessions' experiments (0122–0128), 0096–0101 results and the 11-29 audit fixes committed locally; local `make field` restarted on e8c795a and healthy. Nothing pushed or deployed to field.crowgpt.org; phones untouched. Updated 2026-12-11 19:05.
 
 - ~~**Thick-billed Raven** — 2026-12-09/11 — for Ben: `0129-dense-video-index` (all 5,550 clips indexed; six readings pass held-out) and `0130-takeoff-within-clip` (not answered: 7 of 109 of the index's take-off candidates were real on blind double-coded sheets, three left with caws both sides; 0129's event counts corrected, follow-ups in FUTURE.txt). All committed locally through `27ef4de`, nothing pushed. No GPU in use. Local `make field` on :5100 left up. Updated 2026-12-11 19:10.~~
 
