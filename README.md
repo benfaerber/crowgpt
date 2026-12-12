@@ -20,7 +20,7 @@ A classifier that reads crow calls by type, a model that says them back, and a f
 <p align="center">
   <img alt="Python 3.10" src="https://img.shields.io/badge/python-3.10-3776ab">
   <img alt="Node 22" src="https://img.shields.io/badge/node-22-339933">
-  <img alt="94 experiments" src="https://img.shields.io/badge/experiments-94-cf7327">
+  <img alt="129 experiments" src="https://img.shields.io/badge/experiments-129-cf7327">
   <img alt="Status: prototype" src="https://img.shields.io/badge/status-prototype-97897a">
   <img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-5b7f3a">
 </p>
@@ -30,15 +30,15 @@ A classifier that reads crow calls by type, a model that says them back, and a f
 This started when I began feeding a murder of local crows. They were obviously smart, obviously talking to each other, and I wanted to know what about. CrowGPT is the set of tools that came out of it:
 
 - **CawDex** reads crow calls. Audio goes in, every corvid call comes out found, named by species, and labeled by type on a timeline.
-- **CrowGPT**, the model, says them back. An 18.7M-parameter transformer trained from scratch on crow call bouts, with no human labeling in the loop. Ask it for an alarm call and it produces one.
+- **CrowGPT**, the model, says them back. CrowGPT2 is an 18.7M-parameter unconditioned transformer trained from scratch on crow call bouts with no human labeling in the loop; a separate 18M call-type-conditioned variant (`model-calltype`, pseudo-labeled from `crow-tools` human labels) powers the four call-type buttons in the demo (reliable on alarm and begging, still weak on generic call and song).
 - **The field app and CawScout** collect the missing half: what was actually happening when a crow called, written down at the moment it happened. That is the ingredient that turns a call type into a meaning.
 
 The end state is a translator that runs in both directions. Simple calls first: dog spotted, person arriving, food going down. Nobody is decoding crow grammar here.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **6** | **0.97** | **4** | **10,637** |
-| corvid species with their own call-type head | alarm-call AUC on clean labels, recording-grouped | call types CrowGPT can be asked for | archive recordings the models learned from, shared by 939 recordists |
+| **6** | **0.94** | **4** | **10,637** |
+| corvid species with their own call-type head | alarm-call AUC on clean labels, recording-grouped | call types the conditioned CrowGPT demo offers | archive recordings the models learned from, shared by 939 recordists |
 
 ## Hear it
 
@@ -61,7 +61,7 @@ python3.10 -m venv pipelines/representation/.venv-birdnet
 pipelines/representation/.venv-birdnet/bin/pip install \
   birdnetlib==0.18.1 tflite-runtime==2.14.0 "numpy<2" scikit-learn joblib librosa
 
-make analyzer     # loads BirdNET and lists the five trained heads
+make analyzer     # loads BirdNET and lists the six trained heads
 make field        # field server + inference worker -> http://127.0.0.1:5100
 ```
 
@@ -107,7 +107,7 @@ Raw audio is too high-dimensional to classify directly, so every clip becomes a 
 
 1. **Detect.** [BirdNET](https://birdnet.cornell.edu/) finds the corvids in any audio or video file and names the species, with a timeline of where the calls sit.
 2. **Embed.** Each clip becomes a BirdNET embedding, where acoustically similar calls land near each other. Classical MFCC features and a general audio transformer both sat near chance. A bird-specific model was the unlock.
-3. **Pool.** Mean, standard deviation and max across the clip's three-second segments (`pipelines/training/pooling.py`), so the feature captures temporal spread, the signature of a repeated, insistent alarm versus a single call.
+3. **Pool.** Across each clip's three-second segments (`pipelines/training/pooling.py`), using mean/std/max pooling for archive-trained species and 1024-d window-mean pooling for the shipped American Crow head ([experiment 0121](experiments/0121-american-crow-window-mean-head/)).
 4. **Classify.** A small logistic-regression head per species maps the fingerprint to a call type. At a few hundred examples per species, a regularized linear model beats a deep net.
 
 Each detection is routed to its own species' model. A corvid the detector can find but nobody has trained is shown species-only, never mislabeled with another species' head. Six species have heads today: American Crow, Carrion Crow, Common Raven, Rook, Hooded Crow, Large-billed Crow. A hawk, eagle, falcon or owl BirdNET is confident about (0.70 or above) is reported beside the calls as *also heard*: another species on the recording, never a claim about why the crows called.
@@ -118,8 +118,8 @@ CawDex sorts every call into one of five classes, the same five the app offers a
 
 | Call type | How it sounds | What it says | Also filed here | How well it reads today |
 |---|---|---|---|---|
-| **Alarm call** | Harsh, fast, repeated, with the whole bird in it | Something is wrong, and the other crows are being told | mobbing, scold: the directed, persistent version aimed at a cat, an owl or a hawk | 0.97 AUC on clean labels |
-| **Flight call** | Spaced, carrying caws given on the wing | Keeps the group in touch while it moves | | 0.91 AUC, even on archive labels |
+| **Alarm call** | Harsh, fast, repeated, with the whole bird in it | Something is wrong, and the other crows are being told | mobbing, scold: the directed, persistent version aimed at a cat, an owl or a hawk | 0.94 AUC on clean labels (0.933 shipped) |
+| **Flight call** | Spaced, carrying caws given on the wing | Keeps the group in touch while it moves | | 0.73 AUC on archive labels (0.87 combined) |
 | **Call** | Unhurried, spaced out, back and forth between birds | Nothing is happening; the ordinary talk between crows that know each other | contact call, rattle: the dry, knocking run given close to another bird | The largest and vaguest class |
 | **Begging** | A rasping, nasal, repeated *caah*, flatter than an adult's, and it goes on and on | A fledgling asking to be fed; a family group is nearby | | BirdNET's weak spot: it scores a begging fledgling at 0.06, so these mostly arrive by hand |
 | **Song** | Quiet, odd, rambling, often to itself | Nobody knows yet; likely the most information of all | | 0.91 AUC on clean labels, 0.56 on archive tags |
@@ -132,7 +132,7 @@ Two call classes stayed stubbornly weak when trained on the archives' coarse fre
 
 | Class | Archive weak labels | Clean labels |
 |-------|:---:|:---:|
-| alarm call | ~0.65 | **0.97** |
+| alarm call | ~0.65 | **0.94** |
 | song | ~0.56 | **0.91** |
 
 So alarm and song were label-limited, not unlearnable. The bottleneck was never the algorithm, which is exactly why the rest of this project is a data-collection system rather than more machine learning. Write-ups: [`pipelines/representation/results/report.md`](pipelines/representation/results/report.md) and [`pipelines/ingest/`](pipelines/ingest/).
@@ -177,7 +177,7 @@ Known gaps, in rough order of how much they would hurt: full-precision GPS on ev
 
 ## Everything is measured
 
-`experiments/` holds 94 numbered folders, each a `run.py` and a `README.md` that ends with what the answer changed: a threshold, a purchase, a decision not to build something. The nulls are recorded alongside the wins, because "would a denoiser help" answered properly and then forgotten is the kind of question that gets asked three times. The corpus is gitignored, so the numbers are the durable part.
+`experiments/` holds 129 numbered folders, each a `run.py` and a `README.md` that ends with what the answer changed: a threshold, a purchase, a decision not to build something. The nulls are recorded alongside the wins, because "would a denoiser help" answered properly and then forgotten is the kind of question that gets asked three times. The corpus is gitignored, so the numbers are the durable part.
 
 ## Repository layout
 
@@ -195,7 +195,7 @@ Known gaps, in rough order of how much they would hurt: full-precision GPS on ev
 | [`promo/`](promo/) | The public site, a compiled static bundle, deployed to crowgpt.org |
 | [`transcriber/`](transcriber/) | Speech-to-text for spoken field notes, run by the field server's dictation worker |
 | [`tools/`](tools/) | Repo-wide scripts: the corpus and database backup |
-| [`experiments/`](experiments/) | 94 numbered measurements, each with what the answer changed |
+| [`experiments/`](experiments/) | 129 numbered measurements, each with what the answer changed |
 | [`phases/`](phases/) | The phased plan and dated results |
 | `data/` | The corpus. Gitignored, never committed. |
 
@@ -203,7 +203,7 @@ Known gaps, in rough order of how much they would hurt: full-precision GPS on ev
 
 ### crow-tools, which is why the classifier works at all
 
-**[crow-tools](https://github.com/CrowCall/crow-tools)**, MIT, © OpenShot Studios / owlmaddie, deserves more than a line in a list, because the single biggest result in this project is not ours. Trained on the archives' weak tags, alarm call sat at ~0.65 AUC and song at ~0.56. Trained on crow-tools' labels they reach 0.97 and 0.91. That difference came entirely from 3,162 hand-reviewed segments across 1,549 recordings, somebody sitting and listening to several thousand seconds of crow, one second at a time. None of it was our labour.
+**[crow-tools](https://github.com/CrowCall/crow-tools)**, MIT, © OpenShot Studios / owlmaddie, deserves more than a line in a list, because the single biggest result in this project is not ours. Trained on the archives' weak tags, alarm call sat at ~0.65 AUC and song at ~0.56. Trained on crow-tools' labels they reach 0.94 and 0.91. That difference came entirely from 3,162 hand-reviewed segments across 1,549 recordings, somebody sitting and listening to several thousand seconds of crow, one second at a time. None of it was our labour.
 
 Its label vocabulary shaped ours. The core classes here are a deliberate mapping of crow-tools' flags, and where we departed from it we measured first and wrote down why ([experiment 0012](experiments/0012-are-the-crow-tools-subclasses-learnable/)). The upstream project is no longer maintained, so the labels are vendored at [`pipelines/ingest/crowtools/labels.json`](pipelines/ingest/crowtools/) and the audio is re-fetched from the archives it came from. They remain crow-tools' work under its MIT licence.
 

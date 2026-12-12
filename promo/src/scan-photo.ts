@@ -30,13 +30,19 @@ export class ScanPhoto {
   /** A species is only the headline when a bird was found. A cat named as
    *  the crow it least unlike is the answer this page must not give. */
   private headline(): HTMLElement[] {
-    const best = this.reading.best!;
     if (this.verdict === "other") {
       const subject = this.reading.instead;
       const article = /^[aeiou]/.test(subject) ? "an" : "a";
       return [
         el("h3", { text: "Not a corvid" }),
         el("p", { className: "scan-scientific", text: `This looks like a photo of ${article} ${subject}, and no bird was found in it.` }),
+      ];
+    }
+    const best = this.reading.best;
+    if (!best) {
+      return [
+        el("h3", { text: "No bird found" }),
+        el("p", { className: "scan-scientific", text: "No corvid species could be scored for this photo." }),
       ];
     }
     if (this.verdict === "no_bird") {

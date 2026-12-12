@@ -362,11 +362,12 @@
       <section class="section" id="crowgpt">
         <h2>CrowGPT: saying it back</h2>
         <p class="section-lede">
-          The speaking half. A small transformer, 18.7M parameters, trained from scratch on
-          call bouts cut out of archive recordings, with
-          <strong>no human labeling anywhere in the loop</strong>. Ask it for an alarm
-          call, a generic call, begging or song, and it produces a new one: generated,
-          not copied from anything it heard.
+          The speaking half. CrowGPT2 is an 18.7M-parameter unconditioned transformer
+          trained from scratch on call bouts cut out of archive recordings, with
+          <strong>no human labeling in the loop</strong>. A separate 18M call-type-conditioned
+          variant (pseudo-labeled from CawDex's human-reviewed head) powers the demo's four
+          call-type buttons — strongest on alarm and begging, still weak on generic call and
+          song — producing new audio generated from scratch, not copied from anything it heard.
         </p>
         <div class="callout" id="crowgpt-preview">
           <h3>Hear it</h3>
@@ -620,9 +621,9 @@
           </li>
           <li>
             <strong>Anyone with corvids nearby, any species, anywhere.</strong> There
-            are already models for hooded crow, carrion crow, rook and common raven, and
-            comparing what one call type means across populations is a better question
-            than anything one backyard can answer.
+            are already models for American crow, carrion crow, common raven, hooded crow,
+            large-billed crow and rook, and comparing what one call type means across
+            populations is a better question than anything one backyard can answer.
           </li>
         </ul>
         <p class="section-lede section-lede-after">

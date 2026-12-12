@@ -295,38 +295,38 @@
     "crowgpt.call_types": {
       "value": 4,
       "text": "4",
-      "about": "Call types CrowGPT can be asked for",
+      "about": "Call types the conditioned CrowGPT model (model-calltype) can be asked for; current CrowGPT2 (18.7M) is unconditioned",
       "source": "experiments/0021-does-the-call-type-token-do-anything/ — no manifest on disk carries the conditioned vocabulary, so this is read off the experiment"
     },
     "crowgpt.call_type_list": {
       "value": "Alarm, generic call, begging, song",
       "text": "Alarm, generic call, begging, song",
-      "about": "Those four, spelled out under the stat",
+      "about": "Those four, spelled out under the stat (in 0021, alarm and begging conditioned well while generic call and song remained weak)",
       "source": "experiments/0021-does-the-call-type-token-do-anything/"
     },
     "auc.alarm.clean": {
-      "value": 0.97,
-      "text": "0.97",
+      "value": 0.94,
+      "text": "0.94",
       "about": "Alarm call, one-vs-rest AUC on hand-reviewed labels",
-      "source": "pipelines/ingest/, crow-tools corpus — a different measurement from pipelines/training/models/american-crow/metrics.json, which pools whole clips"
+      "source": "experiments/0012-are-the-crow-tools-subclasses-learnable/ (0.942 on all-public clean labels; shipped 0121 1024-d window-mean head in american-crow/metrics.json is 0.933)"
     },
     "auc.alarm.weak": {
       "value": 0.65,
       "text": "0.65",
       "about": "Alarm call, same pipeline on the archives' free-text tags",
-      "source": "pipelines/representation/results/report.md"
+      "source": "pipelines/ingest/evaluate.py (archive multi-label set: 0.646)"
     },
     "auc.song.clean": {
       "value": 0.91,
       "text": "0.91",
       "about": "Song, one-vs-rest AUC on hand-reviewed labels",
-      "source": "pipelines/ingest/, crow-tools corpus"
+      "source": "pipelines/ingest/, crow-tools corpus (0.913 on reviewed segments)"
     },
     "auc.song.weak": {
       "value": 0.56,
       "text": "0.56",
       "about": "Song, same pipeline on the archives' free-text tags",
-      "source": "pipelines/representation/results/report.md"
+      "source": "pipelines/ingest/evaluate.py (archive multi-label set: 0.557)"
     }
   }
 }

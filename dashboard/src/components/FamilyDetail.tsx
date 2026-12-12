@@ -4,6 +4,7 @@ import {
   describePlaceForOperator,
   formatDuration,
   formatTime,
+  presentationMode,
 } from "../format";
 import { FamilySwatch } from "./FamiliesPanel";
 import { StatusPill } from "./StatusPill";
@@ -104,8 +105,9 @@ export function FamilyDetail({ familyId }: { familyId: number }) {
                   </td>
                   <td className="num">{capture.call_count ?? 0}</td>
                   <td className="muted">
-                    {capture.location_name ??
-                      describePlaceForOperator(capture)}
+                    {presentationMode() || Boolean(capture.censor_coords)
+                      ? describePlaceForOperator(capture)
+                      : (capture.location_name ?? describePlaceForOperator(capture))}
                   </td>
                 </tr>
               ))}

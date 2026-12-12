@@ -12,7 +12,7 @@ import type {
   ScanLabel,
   SoundResult,
 } from "../api/types";
-import { formatBytes, formatCoords, formatTime } from "../format";
+import { formatBytes, formatCoords, formatTime, presentationMode } from "../format";
 import { colorForCall, colorForContext, contextText, labelText } from "../vocab";
 import { DetectedCalls } from "./DetectedCalls";
 import { Fact, Pill } from "./detail-atoms";
@@ -221,25 +221,36 @@ function SoundScan({
 
 /** What is true of the file whatever is in it. */
 function FileFacts({ scan }: { scan: ScanContributionDetail }) {
+  const masking = presentationMode();
   return (
     <>
       <Fact label="Scan">
         #{scan.id} <span className="muted">· kept {formatTime(scan.created_at)}</span>
       </Fact>
-      <Fact label="From">{scan.requester_ip ?? <span className="muted">not recorded</span>}</Fact>
+      <Fact label="From">
+        {masking ? (
+          <span className="muted">hidden (presentation mode)</span>
+        ) : (
+          scan.requester_ip ?? <span className="muted">not recorded</span>
+        )}
+      </Fact>
       <Fact label="File">
         {scan.format.toUpperCase()} {scan.kind} · {formatBytes(scan.bytes)}
         <span className="muted"> · {scan.storage_ref}</span>
       </Fact>
       <Fact label="Visitor was">
         {scan.latitude != null ? (
-          <>
-            {scan.place_name ? `near ${scan.place_name} · ` : ""}
-            {formatCoords(scan.latitude, scan.longitude, 3)}
-            <span className="muted">
-              {" "}· a city-level guess from the visitor&apos;s address, as the page sent it
-            </span>
-          </>
+          masking ? (
+            <span className="muted">hidden (presentation mode)</span>
+          ) : (
+            <>
+              {scan.place_name ? `near ${scan.place_name} · ` : ""}
+              {formatCoords(scan.latitude, scan.longitude, 3)}
+              <span className="muted">
+                {" "}· a city-level guess from the visitor&apos;s address, as the page sent it
+              </span>
+            </>
+          )
         ) : (
           <span className="muted">no location sent</span>
         )}

@@ -195,9 +195,9 @@ class CrowChat {
     this.refresh();
     this.mine(item.call_type ? ASK[item.call_type] ?? `${item.label}, please.` : `${item.label}, please.`);
     const typing = this.typing();
+    let loader: CrowLoader | null = null;
     try {
       let generation = await this.api.generate(item.key, token);
-      let loader: CrowLoader | null = null;
       while (generation.state === "queued" || generation.state === "running") {
         if (!loader) loader = typing.load();
         typing.say(generation.ahead
@@ -210,11 +210,14 @@ class CrowChat {
       if (loader && generation.state === "done") {
         typing.say("done!");
         await loader.finish();
+      } else {
+        loader?.stop();
       }
       typing.row.remove();
       if (generation.state === "failed") this.bot("That one came out garbled on the server. Ask me again?");
       else await this.reply(item, generation);
     } catch (error) {
+      loader?.stop();
       typing.row.remove();
       if (error instanceof Refused && error.status === 429) {
         this.bot("That's a lot of crow for one hour. Come back a little later and I'll caw again.");
@@ -222,6 +225,7 @@ class CrowChat {
         this.goOffline();
       }
     } finally {
+      loader?.stop();
       this.busy = false;
       this.challenge.reset();
       this.refresh();

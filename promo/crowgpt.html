@@ -49,10 +49,11 @@
       <header class="chat-hero">
         <h1 class="credits-title">Talk to <span class="caw">Crow</span>GPT</h1>
         <p class="section-lede">
-          A small transformer, 18.7M parameters, that learned to sound like a crow from
-          call bouts cut out of archive recordings, with
-          <strong>no human labeling anywhere in the loop</strong>. Ask it for a call and
-          it makes a brand-new one. Nothing it says is a recording of a bird.
+          CrowGPT2 is an 18.7M-parameter transformer trained from scratch on crow call
+          bouts with <strong>no human labeling in the loop</strong>; the call-type buttons
+          below use a separate 18M conditioned variant pseudo-labeled by CawDex (strongest
+          on alarm and begging). Ask for a call and it makes a brand-new one. Nothing it
+          says is a recording of a bird.
         </p>
       </header>
 
@@ -72,8 +73,9 @@
           <li class="chat-row chat-row-bot">
             <span class="chat-avatar" aria-hidden="true"></span>
             <div class="chat-bubble chat-bubble-bot">
-              Caw. I'm CrowGPT. I learned to talk by listening to thousands of crow
-              recordings, and nobody labelled a single one for me.
+              Caw. I'm CrowGPT. My base voice (CrowGPT2) learned purely from thousands of
+              unlabeled crow recordings, and my call-type buttons use a classifier-labeled
+              variant so you can ask for specific calls.
             </div>
           </li>
           <li class="chat-row chat-row-bot">

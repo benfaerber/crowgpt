@@ -18,7 +18,7 @@ export function SignIn({
   onSignedIn: () => void;
 }) {
   const [token, setToken] = useState("");
-  const [remember, setRemember] = useState(true);
+  const [remember, setRemember] = useState(false);
   const [error, setError] = useState<string | undefined>(reason);
   const [busy, setBusy] = useState(false);
   const [github, setGithub] = useState(false);

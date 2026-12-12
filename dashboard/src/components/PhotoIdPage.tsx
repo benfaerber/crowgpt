@@ -9,6 +9,7 @@ import {
 } from "../api/client";
 import { PhotoReading } from "../../../shared/scan";
 import type { PhotoIdentification, PhotoIdResult } from "../api/types";
+import { presentationMode } from "../format";
 import { PhotoFrame, PhotoHeadline, SpeciesRanking } from "./photo-reading";
 
 /**
@@ -58,7 +59,9 @@ function Photo({ item }: { item: PhotoIdentification }) {
 function Notes({ item, result }: { item: PhotoIdentification; result: PhotoIdResult }) {
   const located = result.latitude !== null && result.longitude !== null;
   const place = located
-    ? `${result.latitude!.toFixed(3)}, ${result.longitude!.toFixed(3)}`
+    ? presentationMode()
+      ? "hidden (presentation mode)"
+      : `${result.latitude!.toFixed(3)}, ${result.longitude!.toFixed(3)}`
     : undefined;
   const source = item.latitude !== null ? "as entered" : "from the photo's GPS tags";
   return (

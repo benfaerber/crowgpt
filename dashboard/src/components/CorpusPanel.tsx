@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   fetchCorpusAudioUrl,
   useCorpusRecording,
@@ -36,13 +36,19 @@ function RecordingDetail({ id, signedIn }: { id: number; signedIn: boolean }) {
   const [loading, setLoading] = useState(false);
   const [failure, setFailure] = useState<string | null>(null);
 
+  const activeId = useRef<number | null>(id);
   useEffect(() => {
+    activeId.current = id;
     // A new row reuses this component; the old blob must not play on.
     setAudioUrl((old) => {
       if (old) URL.revokeObjectURL(old);
       return null;
     });
     setFailure(null);
+    setLoading(false);
+    return () => {
+      activeId.current = null;
+    };
   }, [id]);
   useEffect(
     () => () => {
@@ -52,11 +58,24 @@ function RecordingDetail({ id, signedIn }: { id: number; signedIn: boolean }) {
   );
 
   const load = () => {
+    const requestedId = id;
     setLoading(true);
-    fetchCorpusAudioUrl(id)
-      .then(setAudioUrl)
-      .catch((error) => setFailure(error instanceof Error ? error.message : String(error)))
-      .finally(() => setLoading(false));
+    fetchCorpusAudioUrl(requestedId)
+      .then((url) => {
+        if (activeId.current !== requestedId) {
+          URL.revokeObjectURL(url);
+          return;
+        }
+        setAudioUrl(url);
+      })
+      .catch((error) => {
+        if (activeId.current === requestedId) {
+          setFailure(error instanceof Error ? error.message : String(error));
+        }
+      })
+      .finally(() => {
+        if (activeId.current === requestedId) setLoading(false);
+      });
   };
 
   const seek = (start: number) => {

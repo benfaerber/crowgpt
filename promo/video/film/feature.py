@@ -227,7 +227,7 @@ class Feature(Film):
         Sign(self.stage, self.fonts,
              f"{self.figures.text('credits.recordists')} recordists · Xeno-canto",
              (x, 0.0, z + 0.1), 0.4).pop(archive + 34)
-        Sign(self.stage, self.fonts, "about 400 hours of crow audio", (x, 0.0, z - 0.75), 0.5,
+        Sign(self.stage, self.fonts, "about 200 hours of crow audio", (x, 0.0, z - 0.75), 0.5,
              color=Palette.ACCENT, strength=2.0).pop(scene.at("hours") + 6)
 
         board = (x + 26.0, 0.0, z + 1.4)

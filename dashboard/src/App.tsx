@@ -1,5 +1,5 @@
 import { useQueryClient } from "@tanstack/react-query";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import {
   adoptGithubSignIn,
@@ -46,6 +46,7 @@ export function App() {
   });
   const [reason, setReason] = useState<string>();
   const [recovering, setRecovering] = useState(false);
+  const recoveryAttempted = useRef(false);
   // Captures moved to their own page and open in place, so the only thing left
   // for the overview to expand is a family.
   const [selectedFamily, setSelectedFamily] = useState<number>();
@@ -65,14 +66,25 @@ export function App() {
   )?.error as ApiError | undefined;
 
   useEffect(() => {
-    if (!rejected || !signedIn || recovering) return;
+    if (!rejected) {
+      recoveryAttempted.current = false;
+      return;
+    }
+    if (!signedIn || recovering) return;
+    if (recoveryAttempted.current) {
+      setSignedIn(false);
+      setReason(rejected.message);
+      return;
+    }
+    recoveryAttempted.current = true;
     setRecovering(true);
     // A remembered secret lets the dashboard let itself back in rather than
-    // asking again for something it already knows.
+    // asking again for something it already knows. Await refetchQueries before
+    // clearing recovering so a persistent 401/403 cannot spin in a loop.
     void recoverSession()
-      .then((recovered) => {
+      .then(async (recovered) => {
         if (recovered) {
-          void queries.refetchQueries();
+          await queries.refetchQueries();
         } else {
           setSignedIn(false);
           setReason(rejected.message);

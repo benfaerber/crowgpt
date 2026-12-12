@@ -160,7 +160,7 @@ FEATURE = Screenplay(
           "every crow call and names its type.", key="name"),
         L("It learned from {credits.recordings} recordings shared by\n"
           "{credits.recordists} recordists on Xeno-canto.", key="archive"),
-        L("In all, about four hundred hours of crows.", key="hours"),
+        L("In all, about two hundred hours of crows.", key="hours"),
         L("At first it was poor at alarm calls.\nNot much better than guessing.", key="weak"),
         L("I assumed it needed a bigger model. It did not."),
         L("It needed better labels. Trained on labels checked by hand,\n"

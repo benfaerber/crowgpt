@@ -10,7 +10,7 @@ import {
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 
 import type { FleetCapture } from "../api/types";
-import { describePlaceForOperator, formatBytes, formatDuration, formatTime } from "../format";
+import { describePlaceForOperator, formatBytes, formatDuration, formatTime, presentationMode } from "../format";
 import { SnrGauge } from "./SnrGauge";
 import { StatusPill } from "./StatusPill";
 
@@ -45,6 +45,8 @@ export function CapturesTable({
   // the full scroll width and spilled past the card. CSS cannot see this number.
   const [viewport, setViewport] = useState<number>();
 
+  const hasRows = !loading && captures.length > 0;
+
   useEffect(() => {
     const box = scroller.current;
     if (!box) return;
@@ -55,7 +57,7 @@ export function CapturesTable({
     const observer = new ResizeObserver(measure);
     observer.observe(box);
     return () => observer.disconnect();
-  }, []);
+  }, [hasRows]);
 
   const columns = useMemo(
     () => [
@@ -175,8 +177,12 @@ export function CapturesTable({
       }),
       column.accessor(
         // Through the shared helper, which knows both the contributor's choice
-        // and whether this browser is in presentation mode.
-        (row) => row.location_name ?? describePlaceForOperator(row),
+        // and whether this browser is in presentation mode. Never let a
+        // free-text location_name bypass censoring or presentation masking.
+        (row) =>
+          presentationMode() || Boolean(row.censor_coords)
+            ? describePlaceForOperator(row)
+            : (row.location_name ?? describePlaceForOperator(row)),
         {
           id: "where",
           header: "Location",
