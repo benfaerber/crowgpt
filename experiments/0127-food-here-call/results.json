@@ -1,0 +1,1121 @@
+{
+  "readme_sha256": "62dcbc5d9066dbe82ec3bab3b5a9ff050faed0c8b3188359c502522a1ee837ed",
+  "labels_sha256": "e1e39e8131ca05addc0de82594c2646abeedf50262052d37401d8d7ff82aa654",
+  "n_coded_sheets": 160,
+  "domain_a_archive_counts": {
+    "0102_archive:begging": 66,
+    "0102_archive:flight_contact": 19,
+    "0102_archive:food_foraging": 36,
+    "0102_archive:raptor_mobbing": 253,
+    "0102_archive:roost_gathering": 49,
+    "0110_outside:begging": 37,
+    "0110_outside:flight_contact": 38,
+    "0110_outside:food_foraging": 24,
+    "0110_outside:raptor_mobbing": 81,
+    "0110_outside:roost_gathering": 50
+  },
+  "domain_b_funnel": {
+    "nonfood_verified": 56,
+    "excluded_not_clean": 9,
+    "food_active_feeding": 42,
+    "excluded_text_only_no_visual_food": 48,
+    "excluded_uploader_cap": 2,
+    "excluded_juvenile_begging": 1,
+    "food_human_offering": 3,
+    "excluded_raptor": 1
+  },
+  "domain_b_distance_crosstab": {
+    "y0_close": 6,
+    "y0_far": 29,
+    "y0_medium": 21,
+    "y1_close": 33,
+    "y1_far": 2,
+    "y1_medium": 8
+  },
+  "primary1_zeroshot_archive_to_video": {
+    "perch_crowd_resid": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.5839,
+      "mwu_p": 0.1549,
+      "ci95": [
+        0.4686,
+        0.6984
+      ]
+    },
+    "perch_raw": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.7184,
+      "mwu_p": 0.0002,
+      "ci95": [
+        0.6145,
+        0.8136
+      ]
+    },
+    "perch_bg_only_audit": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.4722,
+      "mwu_p": 0.6388,
+      "ci95": [
+        0.3414,
+        0.5879
+      ]
+    },
+    "perch_bg_subtracted": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.733,
+      "mwu_p": 0.0001,
+      "ci95": [
+        0.6306,
+        0.8294
+      ]
+    },
+    "perch_american_crow_only": {
+      "n_pos": 37,
+      "n_neg": 53,
+      "n_groups_pos": 35,
+      "n_groups_neg": 50,
+      "auc": 0.589,
+      "mwu_p": 0.1536,
+      "ci95": [
+        0.4418,
+        0.7158
+      ]
+    },
+    "perch_close_distance_only": {
+      "n_pos": 33,
+      "n_neg": 6,
+      "n_groups_pos": 29,
+      "n_groups_neg": 5,
+      "auc": 0.4394,
+      "mwu_p": 0.6623,
+      "ci95": [
+        0.282,
+        0.5931
+      ]
+    },
+    "perch_trained_vs_all_adult": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.5947,
+      "mwu_p": 0.1083,
+      "ci95": [
+        0.4777,
+        0.7091
+      ]
+    },
+    "birdnet_crowd_resid": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "auc": 0.6221,
+      "mwu_p": 0.0383,
+      "ci95": [
+        0.5125,
+        0.7286
+      ]
+    }
+  },
+  "primary2_within_video_perch": {
+    "focal_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.7126,
+      "p_perm": 0.005,
+      "ci95": [
+        0.598,
+        0.8045
+      ]
+    },
+    "clip_mean_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.6499,
+      "p_perm": 0.0274,
+      "ci95": [
+        0.5245,
+        0.7629
+      ]
+    },
+    "focal_raw": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.865,
+      "p_perm": 0.0025,
+      "ci95": [
+        0.7858,
+        0.9291
+      ]
+    },
+    "nuisance_only": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.7633,
+      "p_perm": 0.005,
+      "ci95": [
+        0.6666,
+        0.8559
+      ]
+    },
+    "audit_bg_probe_on_bg": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.7919,
+      "p_perm": 0.0025,
+      "ci95": [
+        0.6909,
+        0.8775
+      ]
+    },
+    "audit_bg_only_cv": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.8306,
+      "p_perm": 0.0025,
+      "ci95": [
+        0.741,
+        0.9021
+      ]
+    },
+    "audit_bg_subtracted": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.6553,
+      "p_perm": 0.0324,
+      "ci95": [
+        0.5342,
+        0.7606
+      ]
+    },
+    "audit_close_distance_only": {
+      "n_pos": 33,
+      "n_neg": 6,
+      "n_groups_pos": 29,
+      "n_groups_neg": 5,
+      "n_splits": 5,
+      "auc": 0.6515,
+      "p_perm": 0.2344,
+      "ci95": [
+        0.3115,
+        0.9054
+      ]
+    },
+    "audit_close_distance_bg_subtracted": {
+      "n_pos": 33,
+      "n_neg": 6,
+      "n_groups_pos": 29,
+      "n_groups_neg": 5,
+      "n_splits": 5,
+      "auc": 0.5556,
+      "p_perm": 0.389,
+      "ci95": [
+        0.3466,
+        0.8383
+      ]
+    },
+    "audit_species_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.7301,
+      "p_perm": 0.0025,
+      "ci95": [
+        0.6226,
+        0.8182
+      ]
+    },
+    "audit_american_crow_only": {
+      "n_pos": 37,
+      "n_neg": 53,
+      "n_groups_pos": 35,
+      "n_groups_neg": 50,
+      "n_splits": 5,
+      "auc": 0.5936,
+      "p_perm": 0.1596,
+      "ci95": [
+        0.4609,
+        0.7068
+      ]
+    },
+    "audit_low_begging_only": {
+      "n_pos": 31,
+      "n_neg": 49,
+      "n_groups_pos": 29,
+      "n_groups_neg": 46,
+      "n_splits": 5,
+      "auc": 0.6853,
+      "p_perm": 0.02,
+      "ci95": [
+        0.5571,
+        0.8003
+      ]
+    }
+  },
+  "primary3_timbre_free": {
+    "form43_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.4697,
+      "p_perm": 0.5985,
+      "ci95": [
+        0.3578,
+        0.5837
+      ]
+    },
+    "prosody15_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.5436,
+      "p_perm": 0.2369,
+      "ci95": [
+        0.4215,
+        0.6694
+      ]
+    },
+    "bout28_residualized": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.4128,
+      "p_perm": 0.8404,
+      "ci95": [
+        0.2906,
+        0.5337
+      ]
+    },
+    "form43_close_distance_only": {
+      "n_pos": 33,
+      "n_neg": 6,
+      "n_groups_pos": 29,
+      "n_groups_neg": 5,
+      "n_splits": 5,
+      "auc": 0.3333,
+      "p_perm": 0.7456,
+      "ci95": [
+        0.1331,
+        0.5533
+      ]
+    },
+    "top_feature_smds": [
+      {
+        "feature": "ici_cv",
+        "food_med": 0.0109,
+        "nonfood_med": 0.1612,
+        "smd": -0.269,
+        "mwu_p": 0.035
+      },
+      {
+        "feature": "slope_std_attack",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": -0.25,
+        "mwu_p": 0.6595
+      },
+      {
+        "feature": "interbout_gap_median",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": 0.248,
+        "mwu_p": 0.3476
+      },
+      {
+        "feature": "slope_std_p2m",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": -0.246,
+        "mwu_p": 0.7033
+      },
+      {
+        "feature": "centroid_std_hz",
+        "food_med": 134.9702,
+        "nonfood_med": 113.7242,
+        "smd": 0.239,
+        "mwu_p": 0.1408
+      },
+      {
+        "feature": "low_mid_ratio",
+        "food_med": 0.0587,
+        "nonfood_med": 0.543,
+        "smd": -0.224,
+        "mwu_p": 0.1408
+      },
+      {
+        "feature": "bout_len_std",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": 0.214,
+        "mwu_p": 0.2563
+      },
+      {
+        "feature": "f0_iqr_hz",
+        "food_med": 86.4158,
+        "nonfood_med": 295.663,
+        "smd": -0.213,
+        "mwu_p": 0.1901
+      },
+      {
+        "feature": "f0_slope_hz_s",
+        "food_med": 0.0,
+        "nonfood_med": 55.9201,
+        "smd": -0.211,
+        "mwu_p": 0.2524
+      },
+      {
+        "feature": "slope_mean_p2m",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": -0.199,
+        "mwu_p": 0.5137
+      },
+      {
+        "feature": "frac_caws_in_multibout",
+        "food_med": 1.0,
+        "nonfood_med": 1.0,
+        "smd": -0.198,
+        "mwu_p": 0.1658
+      },
+      {
+        "feature": "slope_mean_attack",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": 0.165,
+        "mwu_p": 0.2967
+      },
+      {
+        "feature": "ici_mean",
+        "food_med": 0.4959,
+        "nonfood_med": 0.4365,
+        "smd": 0.161,
+        "mwu_p": 0.3617
+      },
+      {
+        "feature": "slope_std_dur",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": -0.159,
+        "mwu_p": 0.7033
+      },
+      {
+        "feature": "slope_std_f0",
+        "food_med": 0.0,
+        "nonfood_med": 0.0,
+        "smd": -0.15,
+        "mwu_p": 0.7144
+      }
+    ]
+  },
+  "holm_family_of_3": {
+    "primary1_zeroshot_archive_to_video": {
+      "raw_p": 0.1549,
+      "holm_p": 0.3098
+    },
+    "primary2_within_video_perch": {
+      "raw_p": 0.005,
+      "holm_p": 0.015
+    },
+    "primary3_timbre_free_form43": {
+      "raw_p": 0.5985,
+      "holm_p": 0.5985
+    }
+  },
+  "secondary_s1_food_announcement_subsets": {
+    "calling_before_eating_vs_nonfood": {
+      "perch_resid": {
+        "n_pos": 33,
+        "n_neg": 56,
+        "n_groups_pos": 30,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.6364,
+        "p_perm": 0.0465,
+        "ci95": [
+          0.5096,
+          0.7576
+        ]
+      },
+      "perch_bg_sub": {
+        "n_pos": 33,
+        "n_neg": 56,
+        "n_groups_pos": 30,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.5633,
+        "p_perm": 0.2027,
+        "ci95": [
+          0.4316,
+          0.6922
+        ]
+      },
+      "form43_resid": {
+        "n_pos": 33,
+        "n_neg": 56,
+        "n_groups_pos": 30,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.4518,
+        "p_perm": 0.6844,
+        "ci95": [
+          0.3333,
+          0.5917
+        ]
+      },
+      "iso_caw_bn_resid": {
+        "n_pos": 31,
+        "n_neg": 44,
+        "n_groups_pos": 28,
+        "n_groups_neg": 42,
+        "n_splits": 5,
+        "auc": 0.4597,
+        "p_perm": 0.6346,
+        "ci95": [
+          0.3265,
+          0.5997
+        ]
+      }
+    },
+    "explicit_food_call_text_vs_nonfood": {
+      "perch_resid": {
+        "n_pos": 7,
+        "n_neg": 56,
+        "n_groups_pos": 7,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.6837,
+        "p_perm": 0.1262,
+        "ci95": [
+          0.4098,
+          0.9445
+        ]
+      },
+      "perch_bg_sub": {
+        "n_pos": 7,
+        "n_neg": 56,
+        "n_groups_pos": 7,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.4745,
+        "p_perm": 0.5581,
+        "ci95": [
+          0.228,
+          0.744
+        ]
+      },
+      "form43_resid": {
+        "n_pos": 7,
+        "n_neg": 56,
+        "n_groups_pos": 7,
+        "n_groups_neg": 53,
+        "n_splits": 5,
+        "auc": 0.5077,
+        "p_perm": 0.4452,
+        "ci95": [
+          0.25,
+          0.7577
+        ]
+      },
+      "iso_caw_bn_resid": {
+        "n_pos": 6,
+        "n_neg": 44,
+        "n_groups_pos": 6,
+        "n_groups_neg": 42,
+        "n_splits": 5,
+        "auc": 0.4962,
+        "p_perm": 0.5648,
+        "ci95": [
+          0.1247,
+          0.8444
+        ]
+      }
+    }
+  },
+  "secondary_s2_backbones_and_calltypes": {
+    "birdnet_3s_resid": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.5993,
+      "p_perm": 0.1072,
+      "ci95": [
+        0.4839,
+        0.7199
+      ]
+    },
+    "birdnet_3s_bg_probe": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.6715,
+      "p_perm": 0.01,
+      "ci95": [
+        0.5585,
+        0.7915
+      ]
+    },
+    "birdnet_3s_bg_sub": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.5507,
+      "p_perm": 0.2458,
+      "ci95": [
+        0.4215,
+        0.6576
+      ]
+    },
+    "birdnet_isolated_caw_resid": {
+      "n_pos": 38,
+      "n_neg": 44,
+      "n_groups_pos": 34,
+      "n_groups_neg": 42,
+      "n_splits": 5,
+      "auc": 0.4749,
+      "p_perm": 0.6035,
+      "ci95": [
+        0.3425,
+        0.6047
+      ]
+    },
+    "caw44_resid": {
+      "n_pos": 43,
+      "n_neg": 56,
+      "n_groups_pos": 39,
+      "n_groups_neg": 53,
+      "n_splits": 5,
+      "auc": 0.4705,
+      "p_perm": 0.6085,
+      "ci95": [
+        0.3516,
+        0.587
+      ]
+    },
+    "calltype_and_intensity_shifts": {
+      "alarm call": {
+        "food_mean": 0.6969,
+        "nonfood_mean": 0.8066,
+        "mwu_p": 0.0182
+      },
+      "begging": {
+        "food_mean": 0.2364,
+        "nonfood_mean": 0.0937,
+        "mwu_p": 0.0252
+      },
+      "flight call": {
+        "food_mean": 0.0254,
+        "nonfood_mean": 0.0051,
+        "mwu_p": 0.9171
+      },
+      "rattle": {
+        "food_mean": 0.0956,
+        "nonfood_mean": 0.0399,
+        "mwu_p": 0.0448
+      },
+      "song": {
+        "food_mean": 0.2113,
+        "nonfood_mean": 0.0957,
+        "mwu_p": 0.0001
+      },
+      "p_several": {
+        "food_med": 0.0268,
+        "nonfood_med": 0.1147,
+        "mwu_p": 0.0068
+      },
+      "caw_rate": {
+        "food_med": 1.0,
+        "nonfood_med": 1.6667,
+        "mwu_p": 0.1638
+      },
+      "duty_u": {
+        "food_med": 0.2233,
+        "nonfood_med": 0.325,
+        "mwu_p": 0.0273
+      },
+      "snr_db": {
+        "food_med": 19.16,
+        "nonfood_med": 10.27,
+        "mwu_p": 0.0003
+      }
+    }
+  },
+  "secondary_s3_archive_food": {
+    "pooled_food_vs_roost_flight": {
+      "perch_resid": {
+        "n_pos": 60,
+        "n_neg": 156,
+        "n_groups_pos": 51,
+        "n_groups_neg": 124,
+        "n_splits": 5,
+        "auc": 0.5143,
+        "p_perm": 0.4219,
+        "ci95": [
+          0.4197,
+          0.6133
+        ]
+      },
+      "perch_raw": {
+        "n_pos": 60,
+        "n_neg": 156,
+        "n_groups_pos": 51,
+        "n_groups_neg": 124,
+        "n_splits": 5,
+        "auc": 0.6925,
+        "p_perm": 0.005,
+        "ci95": [
+          0.6067,
+          0.7724
+        ]
+      },
+      "birdnet_resid": {
+        "n_pos": 60,
+        "n_neg": 156,
+        "n_groups_pos": 51,
+        "n_groups_neg": 124,
+        "n_splits": 5,
+        "auc": 0.5938,
+        "p_perm": 0.0698,
+        "ci95": [
+          0.4915,
+          0.6987
+        ]
+      },
+      "crowgpt_b4_resid": {
+        "n_pos": 60,
+        "n_neg": 156,
+        "n_groups_pos": 51,
+        "n_groups_neg": 124,
+        "n_splits": 5,
+        "auc": 0.5444,
+        "p_perm": 0.2458,
+        "ci95": [
+          0.4577,
+          0.6399
+        ]
+      },
+      "crowd_only": {
+        "n_pos": 60,
+        "n_neg": 156,
+        "n_groups_pos": 51,
+        "n_groups_neg": 124,
+        "n_splits": 5,
+        "auc": 0.7891,
+        "p_perm": 0.0099,
+        "ci95": [
+          0.7199,
+          0.8556
+        ]
+      }
+    },
+    "pooled_food_vs_all_adult": {
+      "perch_resid": {
+        "n_pos": 60,
+        "n_neg": 490,
+        "n_groups_pos": 51,
+        "n_groups_neg": 311,
+        "n_splits": 5,
+        "auc": 0.6225,
+        "p_perm": 0.0365,
+        "ci95": [
+          0.5299,
+          0.7064
+        ]
+      },
+      "perch_raw": {
+        "n_pos": 60,
+        "n_neg": 490,
+        "n_groups_pos": 51,
+        "n_groups_neg": 311,
+        "n_splits": 5,
+        "auc": 0.6967,
+        "p_perm": 0.005,
+        "ci95": [
+          0.6178,
+          0.7707
+        ]
+      },
+      "birdnet_resid": {
+        "n_pos": 60,
+        "n_neg": 490,
+        "n_groups_pos": 51,
+        "n_groups_neg": 311,
+        "n_splits": 5,
+        "auc": 0.6112,
+        "p_perm": 0.0465,
+        "ci95": [
+          0.5184,
+          0.6992
+        ]
+      },
+      "crowgpt_b4_resid": {
+        "n_pos": 60,
+        "n_neg": 490,
+        "n_groups_pos": 51,
+        "n_groups_neg": 311,
+        "n_splits": 5,
+        "auc": 0.5929,
+        "p_perm": 0.0831,
+        "ci95": [
+          0.5076,
+          0.6741
+        ]
+      },
+      "crowd_only": {
+        "n_pos": 60,
+        "n_neg": 490,
+        "n_groups_pos": 51,
+        "n_groups_neg": 311,
+        "n_splits": 5,
+        "auc": 0.7794,
+        "p_perm": 0.0099,
+        "ci95": [
+          0.7165,
+          0.8441
+        ]
+      }
+    },
+    "0102_food_vs_roost_flight": {
+      "perch_resid": {
+        "n_pos": 36,
+        "n_neg": 68,
+        "n_groups_pos": 31,
+        "n_groups_neg": 50,
+        "n_splits": 5,
+        "auc": 0.6634,
+        "p_perm": 0.0432,
+        "ci95": [
+          0.5301,
+          0.7936
+        ]
+      },
+      "perch_raw": {
+        "n_pos": 36,
+        "n_neg": 68,
+        "n_groups_pos": 31,
+        "n_groups_neg": 50,
+        "n_splits": 5,
+        "auc": 0.8117,
+        "p_perm": 0.005,
+        "ci95": [
+          0.7157,
+          0.8932
+        ]
+      },
+      "birdnet_resid": {
+        "n_pos": 36,
+        "n_neg": 68,
+        "n_groups_pos": 31,
+        "n_groups_neg": 50,
+        "n_splits": 5,
+        "auc": 0.5866,
+        "p_perm": 0.1595,
+        "ci95": [
+          0.4511,
+          0.7174
+        ]
+      },
+      "crowgpt_b4_resid": {
+        "n_pos": 36,
+        "n_neg": 68,
+        "n_groups_pos": 31,
+        "n_groups_neg": 50,
+        "n_splits": 5,
+        "auc": 0.6078,
+        "p_perm": 0.1429,
+        "ci95": [
+          0.4802,
+          0.7131
+        ]
+      },
+      "crowd_only": {
+        "n_pos": 36,
+        "n_neg": 68,
+        "n_groups_pos": 31,
+        "n_groups_neg": 50,
+        "n_splits": 5,
+        "auc": 0.8182,
+        "p_perm": 0.0099,
+        "ci95": [
+          0.7207,
+          0.8974
+        ]
+      }
+    },
+    "zeroshot_0102_to_0110_food_vs_roost_flight": {
+      "perch_resid": {
+        "n_pos": 24,
+        "n_neg": 88,
+        "n_groups_pos": 20,
+        "n_groups_neg": 74,
+        "auc": 0.313,
+        "mwu_p": 0.0052,
+        "ci95": [
+          0.2045,
+          0.4403
+        ]
+      },
+      "birdnet_resid": {
+        "n_pos": 24,
+        "n_neg": 88,
+        "n_groups_pos": 20,
+        "n_groups_neg": 74,
+        "auc": 0.4214,
+        "mwu_p": 0.2406,
+        "ci95": [
+          0.2823,
+          0.5712
+        ]
+      },
+      "crowgpt_b4_resid": {
+        "n_pos": 24,
+        "n_neg": 88,
+        "n_groups_pos": 20,
+        "n_groups_neg": 74,
+        "auc": 0.4635,
+        "mwu_p": 0.5875,
+        "ci95": [
+          0.3145,
+          0.615
+        ]
+      }
+    }
+  },
+  "secondary_s4_poe_family_captures": {
+    "n_pos_feeding_peanut": 8,
+    "n_neg_stranger_ordinary": 7,
+    "archive_food_head_auc": 0.2857,
+    "video_food_head_auc": 0.3393,
+    "captures": [
+      {
+        "capture_id": 178,
+        "n_windows": 5,
+        "archive_food_logit": 8.874,
+        "video_food_logit": 5.831,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 88,
+        "n_windows": 9,
+        "archive_food_logit": 5.847,
+        "video_food_logit": 2.435,
+        "behavior_guess": "Crow is threatened by a group of teenage boys it hasn't seen."
+      },
+      {
+        "capture_id": 94,
+        "n_windows": 6,
+        "archive_food_logit": 3.615,
+        "video_food_logit": 4.346,
+        "behavior_guess": "Four crows foraging on the ground a few metres away with two juveniles among them, one adu"
+      },
+      {
+        "capture_id": 176,
+        "n_windows": 8,
+        "archive_food_logit": 3.271,
+        "video_food_logit": 0.065,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 87,
+        "n_windows": 7,
+        "archive_food_logit": 3.005,
+        "video_food_logit": 3.002,
+        "behavior_guess": "Crow felt threatened by teenage boys"
+      },
+      {
+        "capture_id": 95,
+        "n_windows": 7,
+        "archive_food_logit": 2.624,
+        "video_food_logit": 0.427,
+        "behavior_guess": "Four crows foraging on the ground a few metres away with two juveniles among them, one adu"
+      },
+      {
+        "capture_id": 154,
+        "n_windows": 9,
+        "archive_food_logit": 1.598,
+        "video_food_logit": 2.625,
+        "behavior_guess": "I think it was alerting to me."
+      },
+      {
+        "capture_id": 102,
+        "n_windows": 5,
+        "archive_food_logit": 1.129,
+        "video_food_logit": -2.737,
+        "behavior_guess": "One crow calling out of sight. Never seen, so nothing is known about how many birds were t"
+      },
+      {
+        "capture_id": 196,
+        "n_windows": 13,
+        "archive_food_logit": 0.633,
+        "video_food_logit": 3.301,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 105,
+        "n_windows": 15,
+        "archive_food_logit": 0.09,
+        "video_food_logit": 0.652,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 89,
+        "n_windows": 6,
+        "archive_food_logit": -0.081,
+        "video_food_logit": -0.295,
+        "behavior_guess": "Crow saw me earlier in the day, no need to announce me."
+      },
+      {
+        "capture_id": 106,
+        "n_windows": 10,
+        "archive_food_logit": -0.12,
+        "video_food_logit": 2.387,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 119,
+        "n_windows": 15,
+        "archive_food_logit": -0.268,
+        "video_food_logit": 1.842,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 197,
+        "n_windows": 9,
+        "archive_food_logit": -0.332,
+        "video_food_logit": 1.097,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 114,
+        "n_windows": 15,
+        "archive_food_logit": -0.482,
+        "video_food_logit": 0.634,
+        "behavior_guess": "I think they were excited to see me or simply telling others I was there"
+      },
+      {
+        "capture_id": 113,
+        "n_windows": 15,
+        "archive_food_logit": -0.522,
+        "video_food_logit": 2.277,
+        "behavior_guess": "The lady is unknown in the neighborhood and the crows were freaking out. When I walk under"
+      },
+      {
+        "capture_id": 156,
+        "n_windows": 8,
+        "archive_food_logit": -0.562,
+        "video_food_logit": -1.044,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 155,
+        "n_windows": 13,
+        "archive_food_logit": -0.597,
+        "video_food_logit": 1.969,
+        "behavior_guess": ""
+      },
+      {
+        "capture_id": 100,
+        "n_windows": 15,
+        "archive_food_logit": -1.082,
+        "video_food_logit": -0.76,
+        "behavior_guess": "Four crows foraging on the ground a few metres away with two juveniles among them, one adu"
+      },
+      {
+        "capture_id": 96,
+        "n_windows": 4,
+        "archive_food_logit": -1.219,
+        "video_food_logit": 1.363,
+        "behavior_guess": "Four crows foraging on the ground a few metres away with two juveniles among them, one adu"
+      },
+      {
+        "capture_id": 97,
+        "n_windows": 6,
+        "archive_food_logit": -1.219,
+        "video_food_logit": 1.363,
+        "behavior_guess": "Four crows foraging on the ground a few metres away with two juveniles among them, one adu"
+      },
+      {
+        "capture_id": 103,
+        "n_windows": 15,
+        "archive_food_logit": -1.357,
+        "video_food_logit": 6.65,
+        "behavior_guess": "Edgar called from the top of the apartment building; the other four flew off during the bo"
+      },
+      {
+        "capture_id": 69,
+        "n_windows": 15,
+        "archive_food_logit": -1.372,
+        "video_food_logit": 1.342,
+        "behavior_guess": "Crows announce my presence. \"Oh shit! It's peanut guy!\""
+      },
+      {
+        "capture_id": 104,
+        "n_windows": 15,
+        "archive_food_logit": -1.372,
+        "video_food_logit": 1.342,
+        "behavior_guess": "Fledgling whines and wants food. Parent acknowledges. Fledgling keeps begging. Parent says"
+      },
+      {
+        "capture_id": 115,
+        "n_windows": 15,
+        "archive_food_logit": -2.148,
+        "video_food_logit": 0.723,
+        "behavior_guess": "Crows caw at me to acknowledge me. They get scared of a car horn and start alarming"
+      },
+      {
+        "capture_id": 153,
+        "n_windows": 15,
+        "archive_food_logit": -2.148,
+        "video_food_logit": 0.723,
+        "behavior_guess": ""
+      }
+    ]
+  }
+}
