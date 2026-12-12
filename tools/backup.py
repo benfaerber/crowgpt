@@ -73,14 +73,42 @@ def destination() -> Path:
     return path
 
 
+def _instance_dir() -> Path:
+    db_override = os.environ.get("FIELD_DB") or env_file_value("FIELD_DB")
+    if db_override:
+        return Path(db_override).expanduser().resolve().parent
+    return INSTANCE
+
+
+def _db_path() -> Path:
+    db_override = os.environ.get("FIELD_DB") or env_file_value("FIELD_DB")
+    if db_override:
+        return Path(db_override).expanduser().resolve()
+    return INSTANCE / "field.db"
+
+
+def _corpus_dir() -> Path:
+    data_override = os.environ.get("DATA_DIR") or env_file_value("DATA_DIR")
+    if data_override:
+        return Path(data_override).expanduser().resolve()
+    return REPO / "data"
+
+
 def previous_snapshot(root: Path, current: Path) -> Path | None:
-    """The newest earlier snapshot, for --link-dest to hardlink against."""
-    others = sorted((d for d in root.glob("cawtalker-*")
-                     if d.is_dir() and d != current), reverse=True)
-    return others[0] if others else None
+    """The newest completed earlier snapshot, for --link-dest to hardlink against."""
+    others = [
+        d for d in root.glob("cawtalker-*")
+        if d.is_dir() and d != current and (d / "MANIFEST.txt").is_file()
+    ]
+    if not others:
+        return None
+    # Sort by mtime rather than lexicographic name so `cawtalker-manual` never
+    # outranks newer dated snapshots (`cawtalker-2026...`).
+    others.sort(key=lambda d: d.stat().st_mtime, reverse=True)
+    return others[0]
 
 
-def snapshot_database(into: Path) -> Path:
+def snapshot_database(into: Path, db_path: Path | None = None) -> Path:
     """Copy the live database the only way that is safe while the server runs.
 
     `cp` on a SQLite file being written produces a torn copy that may not open.
@@ -88,14 +116,22 @@ def snapshot_database(into: Path) -> Path:
     uses, so this needs no downtime — which matters, because a backup that
     requires stopping the field server is one that gets skipped.
     """
+    src = db_path or _db_path()
+    if not src.is_file():
+        raise SystemExit(f"Database not found at {src} — refusing to create an empty backup.")
     target = into / "field.db"
     target.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
-        ["sqlite3", str(INSTANCE / "field.db"), f".backup '{target}'"],
+        ["sqlite3", str(src), f".backup '{target}'"],
         check=True)
-    # Opened rather than assumed. A backup nobody has read is a hope.
-    subprocess.run(["sqlite3", str(target), "PRAGMA integrity_check;"],
-                   check=True, capture_output=True)
+    # Opened and verified rather than assumed. sqlite3 exits 0 even when
+    # integrity_check reports corruption, so we must inspect stdout.
+    check = subprocess.run(
+        ["sqlite3", str(target), "PRAGMA integrity_check;"],
+        check=True, capture_output=True, text=True,
+    )
+    if check.stdout.strip().lower() != "ok":
+        raise SystemExit(f"Snapshot failed PRAGMA integrity_check: {check.stdout.strip()}")
     return target
 
 
@@ -143,9 +179,11 @@ data/         {'present' if corpus.is_dir() else 'not in this snapshot (replacea
 TO RESTORE
 
   1. Stop the field server.
-  2. Copy field.db to      fieldserver/instance/field.db
-  3. Copy media/ to        fieldserver/instance/media/
-  4. Start it. `make -C fieldserver schema-check` should say the schema matches.
+  2. Remove any stale fieldserver/instance/field.db-wal and field.db-shm files.
+  3. Copy field.db to              fieldserver/instance/field.db
+  4. Copy media/ (and any media-originals/, dictations/, scan-contributions/
+     present in this snapshot) to  fieldserver/instance/
+  5. Start it. `make -C fieldserver schema-check` should say the schema matches.
 
 Restore BOTH or neither. A database newer than its audio refers to recordings
 that are not there; audio without the database is a directory of hex filenames
@@ -188,33 +226,47 @@ def main() -> None:
             raise SystemExit(f"{tool} is not installed")
 
     root = destination()
+    instance = _instance_dir()
+    db_path = _db_path()
+    if not db_path.is_file():
+        raise SystemExit(f"Database not found at {db_path} — nothing to back up.")
+
     # Stamped by the caller so a re-run inside the same minute lands in the same
     # folder rather than leaving two nearly-identical ones. Makefile supplies it.
     stamp = os.environ.get("BACKUP_STAMP") or "manual"
-    into = root / f"cawtalker-{stamp}"
-    link = previous_snapshot(root, into)
-    into.mkdir(parents=True, exist_ok=True)
+    final_into = root / f"cawtalker-{stamp}"
+    staging = root / f".in-progress-cawtalker-{stamp}-{os.getpid()}"
+    link = previous_snapshot(root, final_into)
+    staging.mkdir(parents=True, exist_ok=True)
 
-    print(f"snapshot {into.name} in {root}")
+    print(f"snapshot {final_into.name} in {root}")
     if link:
         print(f"  hardlinking unchanged files against {link.name}")
 
-    snapshot_database(into)
-    print(f"  field.db: snapshotted and integrity-checked")
+    # Copy media trees BEFORE snapshotting the database so the database never
+    # points to recordings/dictations that have not been copied yet.
+    for tree in ("media", "media-originals", "dictations", "scan-contributions"):
+        print(f"  {tree}:")
+        copy_tree(instance / tree, staging, tree, link)
 
-    print("  media:")
-    copy_tree(INSTANCE / "media", into, "media", link)
+    snapshot_database(staging, db_path=db_path)
+    print("  field.db: snapshotted and integrity-checked")
 
-    if os.environ.get("CORPUS"):
+    include_corpus = os.environ.get("CORPUS", "").strip().lower() in ("1", "true", "yes")
+    if include_corpus:
         print("  corpus (data/):")
-        copy_tree(REPO / "data", into, "data", link)
+        copy_tree(_corpus_dir(), staging, "data", link)
     else:
         print("  corpus (data/): skipped — re-downloadable. `make backup CORPUS=1`")
 
-    write_manifest(into, stamp, link)
-    print(f"\ndone. {size_of(into)} in this snapshot; "
-          f"{size_of(root)} on disk for all {len(list(root.glob('cawtalker-*')))} of them")
-    print(f"\nRestoring: see {into.name}/MANIFEST.txt")
+    write_manifest(staging, stamp, link)
+    if final_into.exists():
+        shutil.rmtree(final_into)
+    staging.rename(final_into)
+    completed = [d for d in root.glob("cawtalker-*") if (d / "MANIFEST.txt").is_file()]
+    print(f"\ndone. {size_of(final_into)} in this snapshot; "
+          f"{size_of(root)} on disk for all {len(completed)} of them")
+    print(f"\nRestoring: see {final_into.name}/MANIFEST.txt")
 
 
 if __name__ == "__main__":

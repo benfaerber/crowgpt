@@ -259,9 +259,9 @@ def score(only=None):
     # merely replace it? Pre-registered, so it is not a post-hoc rescue for a
     # backbone that lost — and it is the outcome to expect if the two make
     # different mistakes rather than one making fewer.
-    if "a-birdnet-grid" in arms and "c-perch-5s" in arms:
+    if "a-birdnet-grid" in arms and "c-perch-3s" in arms:
         arms["g-birdnet-plus-perch"] = concatenated(
-            arms["a-birdnet-grid"], arms["c-perch-5s"])
+            arms["a-birdnet-grid"], arms["c-perch-3s"])
 
     segs = [segments[k] for k in shared]
     groups = np.array([s.file_id for s in segs])

@@ -61,12 +61,13 @@ def bare_trials(pool):
 
 
 def spearman(a, b):
+    from scipy.stats import spearmanr
+
     a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
-    ra = np.argsort(np.argsort(a))
-    rb = np.argsort(np.argsort(b))
-    if ra.std() == 0 or rb.std() == 0:
+    if len(a) < 2 or np.ptp(a) == 0 or np.ptp(b) == 0:
         return 0.0
-    return float(np.corrcoef(ra, rb)[0, 1])
+    rho = float(spearmanr(a, b).statistic)
+    return 0.0 if np.isnan(rho) else rho
 
 
 def main():

@@ -217,7 +217,7 @@ class WithinRecordingProbe:
             if auc is not None:
                 scores.append(auc)
         return {
-            "auc": max(scores) if scores else None,
+            "auc": float(np.median(scores)) if scores else None,
             "spread": [min(scores), max(scores)] if scores else None,
             "seeds": sorted(scores),
             "n": int(len(self.y)),

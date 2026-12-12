@@ -259,7 +259,14 @@ class ExcerptCache:
 
         want = int(round(seconds * sr))
         if len(clip) < want:
-            clip = np.pad(clip, (0, want - len(clip)))
+            short = want - len(clip)
+            if pad == "noise":
+                level = float(np.percentile(np.abs(clip), 10)) if len(clip) else 0.0
+                noise_rng = rng if rng is not None else np.random.default_rng()
+                tail = noise_rng.normal(0.0, max(level, 1e-6), short).astype(np.float32)
+                clip = np.concatenate([clip, tail])
+            else:
+                clip = np.pad(clip, (0, short))
         return clip[:want]
 
     def padded(self, row, seconds, model_seconds, sr, *, pad="zero", rng=None):
@@ -270,7 +277,7 @@ class ExcerptCache:
         padded — and the mask is what stops the padding being averaged into the
         embedding as though it were audio. See `time_mask` for the pooling side.
         """
-        clip = self.window(row, seconds, sr, pad=pad)
+        clip = self.window(row, seconds, sr, pad=pad, rng=rng)
         want = int(round(model_seconds * sr))
         if len(clip) >= want:
             return clip[:want], np.ones(want, dtype=bool)
@@ -280,8 +287,8 @@ class ExcerptCache:
         mask = np.zeros(want, dtype=bool)
         if pad == "noise":
             level = float(np.percentile(np.abs(clip), 10)) if len(clip) else 0.0
-            rng = rng or np.random.default_rng(0)
-            out[:] = rng.normal(0.0, max(level, 1e-6), want).astype(np.float32)
+            noise_rng = rng if rng is not None else np.random.default_rng()
+            out[:] = noise_rng.normal(0.0, max(level, 1e-6), want).astype(np.float32)
         out[lead:lead + len(clip)] = clip
         mask[lead:lead + len(clip)] = True
         return out, mask

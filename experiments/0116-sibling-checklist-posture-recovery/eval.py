@@ -298,9 +298,12 @@ def main():
             "S1_perch": s1["perch"].get("perm_p"),
             "S1_crowgpt_b4": s1["crowgpt_b4"].get("perm_p"),
             "S2_hawk_strict_birdnet": s2["strict_birdnet"].get("perm_p"),
+            "S2_hawk_strict_perch": s2["strict_perch"].get("perm_p"),
             "S2_hawk_nonstrict_birdnet": s2["nonstrict_birdnet"].get("perm_p"),
+            "S2_hawk_nonstrict_perch": s2["nonstrict_perch"].get("perm_p"),
             "S3_pooled_birdnet": s3["birdnet"].get("perm_p"),
             "S3_pooled_perch": s3["perch"].get("perm_p"),
+            "S3_pooled_crowgpt_b4": s3["crowgpt_b4"].get("perm_p"),
         }
         holm_sec = holm_adjust(p_family)
 

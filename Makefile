@@ -85,7 +85,7 @@ BOX_WORKERS := .venv/bin/python -m fieldserver.core.workers
 # stand still and rsync sends what moved. Still HEAD and nothing else: the
 # working tree and its index are never read.
 DEPLOY_EXPORT := $(abspath $(or $(DATA_DIR),data)/deploy-export)
-BOX_UNITS := crowgpt-field $$(cd ~/$(DEPLOY_DIR)/fieldserver && $(BOX_WORKERS) units 2>/dev/null)
+BOX_UNITS := crowgpt-field $$(cd ~/$(DEPLOY_DIR)/fieldserver && $(BOX_WORKERS) units)
 
 field-deploy:
 	$(MAKE) -C dashboard ensure-bundle
@@ -136,18 +136,21 @@ photo-deploy:
 # tester's download folder says which build it is; the server does not care.
 apk-publish:
 	$(MAKE) -C mobile apk
-	ssh $(DEPLOY_HOST) 'mkdir -p ~/$(DEPLOY_DIR)/fieldserver/instance/apk'
-	scp -q mobile/android/app/build/outputs/apk/release/app-release.apk \
-	  $(DEPLOY_HOST):~/$(DEPLOY_DIR)/fieldserver/instance/apk/crowgpt-field-$$(date +%Y%m%d)-$$(git rev-parse --short HEAD).apk
+	@apk_name="crowgpt-field-$$(date +%Y%m%d)-$$(git rev-parse --short HEAD).apk"; \
+	  ssh $(DEPLOY_HOST) 'mkdir -p ~/$(DEPLOY_DIR)/fieldserver/instance/apk' && \
+	  scp -q mobile/android/app/build/outputs/apk/release/app-release.apk \
+	    "$(DEPLOY_HOST):~/$(DEPLOY_DIR)/fieldserver/instance/apk/.$$apk_name.tmp" && \
+	  ssh $(DEPLOY_HOST) "mv ~/$(DEPLOY_DIR)/fieldserver/instance/apk/.$$apk_name.tmp ~/$(DEPLOY_DIR)/fieldserver/instance/apk/$$apk_name"
 	@echo "published: every approved invite at https://field.crowgpt.org/preview/<token> now serves it"
 
 # The difference between the worker units installed on the box and what the
-# committed workers.toml would write. It ships the registry and its reader
-# (two files, nothing restarts) so the answer is about HEAD, then only reads.
+# committed workers.toml would write. Staged into a temporary directory on the
+# box so the working tree at ~/$(DEPLOY_DIR) is never mutated by a read-only diff.
 field-units:
 	@git archive --format=tar HEAD fieldserver/workers.toml fieldserver/src/fieldserver/core/workers.py \
-	  | ssh $(DEPLOY_HOST) 'tar -x -C ~/$(DEPLOY_DIR)'
-	@ssh $(DEPLOY_HOST) 'cd ~/$(DEPLOY_DIR)/fieldserver && $(BOX_WORKERS) diff'
+	  | ssh $(DEPLOY_HOST) 'tmp=$$(mktemp -d); trap "rm -rf $$tmp" EXIT; tar -x -C "$$tmp" && \
+	    PYTHONPATH="$$tmp/fieldserver/src" ~/$(DEPLOY_DIR)/fieldserver/.venv/bin/python \
+	      -c "import pathlib, fieldserver.core.workers as w; w.REGISTRY = pathlib.Path(\"$$tmp/fieldserver/workers.toml\"); raise SystemExit(w.main([\"diff\"]))"'
 
 field-status:
 	@ssh $(DEPLOY_HOST) 'systemctl --no-pager status $(BOX_UNITS) caddy 2>/dev/null | grep -E "^.? ?[a-z-]+\.service|Active:"'
@@ -268,7 +271,7 @@ photo-train: $(PHOTO_PY)
 	$(PHOTO_PY) -m analyzer.photo.train
 
 photo-id: $(PHOTO_PY)
-	@$(PHOTO_PY) -m analyzer.photo $(PHOTO) $(if $(LAT),--lat $(LAT) --lon $(LON))
+	@$(PHOTO_PY) -m analyzer.photo "$(PHOTO)" $(if $(LAT),--lat $(LAT) --lon $(LON))
 
 photo-test: $(PHOTO_PY)
 	$(PHOTO_PY) -m pytest analyzer/photo/tests -q

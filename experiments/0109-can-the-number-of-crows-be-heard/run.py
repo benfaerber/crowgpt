@@ -237,10 +237,10 @@ class CountExperiment:
         report["secondary_two_against_four_within_mob"] = {
             "two": int((1 - four).sum()), "four": int(four.sum()),
             **GroupedScore(four, local, groups).report(lambda g, _: g.auc())}
-        transfer = head().fit(d.X[~d.flags["mob"]], d.several[~d.flags["mob"]])
         mob = d.flags["mob"]
+        transfer_scores = self.out_of_fold(d.X, d.several, train_mask=~mob)
         report["secondary_trained_off_mob_tested_on_mob"] = GroupedScore(
-            d.several[mob], transfer.predict_proba(d.X[mob])[:, 1], d.groups[mob]).report(lambda g, _: g.auc())
+            d.several[mob], transfer_scores[mob], d.groups[mob]).report(lambda g, _: g.auc())
         return report
 
 
