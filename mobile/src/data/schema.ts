@@ -37,15 +37,16 @@ export const MIGRATIONS: readonly Migration[] = [
       start_sec REAL,
       end_sec REAL,
       notes TEXT,
+      config_version INTEGER,
       created_at TEXT NOT NULL,
       server_id INTEGER,
       synced_at TEXT
     );
     INSERT INTO context_events_rebuilt
       (uuid, capture_uuid, label_uuid, key, start_sec, end_sec, notes,
-       created_at, server_id, synced_at)
+       config_version, created_at, server_id, synced_at)
     SELECT uuid, capture_uuid, label_uuid, key, start_sec, end_sec, notes,
-           created_at, server_id, synced_at
+           config_version, created_at, server_id, synced_at
       FROM context_events;
     DROP TABLE context_events;
     ALTER TABLE context_events_rebuilt RENAME TO context_events;
@@ -85,5 +86,12 @@ export const MIGRATIONS: readonly Migration[] = [
      WHERE key = 'settings'
        AND json_extract(value, '$.locationPrecision') = 'exact_private';
     `,
+  ),
+  addColumn(
+    "context_events",
+    "config_version",
+    // Restores config_version for installs that ran position 0 before it
+    // preserved the column in the rebuild. Idempotent via addColumn.
+    "INTEGER",
   ),
 ];

@@ -46,8 +46,11 @@ describe("initialisation order", () => {
     const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
     const page = scripts[scripts.length - 1][1];
     expect(page.indexOf("var gatedRefreshers = []")).toBeGreaterThan(-1);
+    expect(page.indexOf("gatedRefreshers.push")).toBeGreaterThan(-1);
     expect(page.indexOf("var gatedRefreshers = []")).toBeLessThan(
       page.indexOf("gatedRefreshers.push"));
+    expect(page.indexOf("var speciesDots = {}")).toBeGreaterThan(-1);
+    expect(page.indexOf("markerGroup(")).toBeGreaterThan(-1);
     expect(page.indexOf("var speciesDots = {}")).toBeLessThan(
       page.indexOf("markerGroup("));
   });

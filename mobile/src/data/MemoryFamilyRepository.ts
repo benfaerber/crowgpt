@@ -30,6 +30,11 @@ export class MemoryFamilyRepository implements FamilyRepository {
     this.families.set(uuid, updated);
     return { ...updated };
   }
+  async forgetServerState() {
+    for (const [uuid, family] of this.families) {
+      this.families.set(uuid, { ...family, serverId: undefined, syncedAt: undefined });
+    }
+  }
   async remove(uuid: string) {
     this.families.delete(uuid);
   }

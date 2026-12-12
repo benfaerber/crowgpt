@@ -311,14 +311,14 @@ class RawAudioModule : Module() {
         if (listeningMs > 0) {
             listeningBeat = scheduleBeat(listeningMs, { listeningBeat === it }) {
                 Heartbeat.listeningTick(
-                    recording = recorder?.isRecording() == true,
+                    recording = recorder?.isActivelyRecording() == true,
                     listening = recorder?.isListening() == true,
                 )
             }
         }
         if (recordingMs > 0) {
             recordingBeat = scheduleBeat(recordingMs, { recordingBeat === it }) {
-                Heartbeat.recordingTick(recorder?.isRecording() == true)
+                Heartbeat.recordingTick(recorder?.isActivelyRecording() == true)
             }
         }
     }

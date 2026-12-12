@@ -448,8 +448,8 @@ export function buildMapHtml(
   }
   function standPopup(s) {
     var visit = visitNear(s.latitude, s.longitude);
-    return '<div class="popup-title">' + s.heightM + ' m canopy</div>' +
-      '<div class="popup-detail">~' + s.areaM2 + ' m² stand</div>' +
+    return '<div class="popup-title">' + esc(s.heightM) + ' m canopy</div>' +
+      '<div class="popup-detail">~' + esc(s.areaM2) + ' m² stand</div>' +
       (visit ? visitedLine(visit)
              : markButtons('tree', s.latitude, s.longitude)) +
       streetLink(s.latitude, s.longitude);
@@ -946,8 +946,11 @@ export function buildMapHtml(
     // haloMode toggle. 'keep': the corpus's sacred distinction — yellow for
     // real field recordings, slate for seeded and test clips. 'family': each
     // crow glows its family's colour, family-less ones a dim neutral.
+    var rawGlow = typeof capture.glow === 'string' && /^#[0-9a-fA-F]{6}$/.test(capture.glow)
+      ? capture.glow
+      : '#9aa5b1';
     var glowColor = ${halo} === 'family'
-      ? esc(capture.glow || '#9aa5b1')
+      ? rawGlow
       : (capture.keep ? '#ffd970' : '#8fa8bf');
     var glow = '<span class="crow-glow" style="background: radial-gradient(circle, ' +
         glowColor + 'f2 0%, ' + glowColor + '77 58%, transparent 74%)"></span>';
@@ -968,7 +971,7 @@ export function buildMapHtml(
       '<div class="popup-detail">' +
         (capture.title ? esc(capture.label) + ' · ' : '') + esc(capture.detail) +
         (capture.familyName ? ' · ' + esc(capture.familyName) : '') + '</div>' +
-      '<a class="popup-open" href="#" onclick="send({type:\\'open\\',uuid:\\'' + esc(capture.uuid) + '\\'});return false;">Open capture</a>'
+      '<a class="popup-open" href="#" data-open-uuid="' + esc(capture.uuid) + '" onclick="send({type:\\'open\\',uuid:this.dataset.openUuid});return false;">Open capture</a>'
     );
     bounds.push([capture.latitude, capture.longitude]);
   });

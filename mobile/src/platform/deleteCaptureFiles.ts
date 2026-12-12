@@ -26,7 +26,8 @@ export async function deleteCaptureFiles(
   for (const path of paths) {
     if (!path) continue;
     try {
-      const file = new File(path);
+      const uri = path.startsWith("file://") ? path : `file://${path}`;
+      const file = new File(uri);
       // Merged audio that was never materialised, a capture restored on a
       // phone that then lost the file — absence is not a failure here.
       if (!file.exists) continue;

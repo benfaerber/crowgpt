@@ -11,7 +11,8 @@ import { CaptureFilterBar } from "./components/CaptureFilterBar";
 import { CaptureRow } from "./components/CaptureRow";
 import { labelQueue, needsLabelling } from "../domain/labelQueue";
 import { PendingCaptureRow } from "./components/PendingCaptureRow";
-import { mergeCaptures, MergeFailed } from "../domain/mergeCaptures";
+import { mergeCaptures, MergeFailed, unmergeCapture } from "../domain/mergeCaptures";
+import { MERGE_GAP_SEC } from "../domain/merge";
 import { writeMergedAudio } from "../platform/writeMergedAudio";
 import { newClientUuid } from "../domain/ids";
 import { deviceRandomBytes } from "../platform/random";
@@ -189,11 +190,13 @@ export function CaptureListScreen({
     // Read before merging: afterwards they are out of `captures`.
     const selectedParts = view.captures.filter((c) => selected.includes(c.uuid));
     setMerging(true);
+    let mergedUuid: string | undefined;
     try {
       const { merged } = await mergeCaptures(services.repository, selected, {
         captureUuid: uuid,
         mediaUuid: newClientUuid(deviceRandomBytes),
       });
+      mergedUuid = merged.uuid;
       // Written to disk rather than assembled on read. Playback, the waveform
       // and the normaliser all hand a file:// URI to the OS, so a capture with
       // no file behind it shows a player that never loads and a size of zero.
@@ -206,10 +209,14 @@ export function CaptureListScreen({
         audioPath: audio.path,
         bytes: audio.bytes,
       });
+      services.setMerge(withAudio.audioPath, { parts, gapSec: MERGE_GAP_SEC });
       setSelected([]);
       await view.refresh();
       onOpenCapture(withAudio);
     } catch (failure) {
+      if (mergedUuid) {
+        await unmergeCapture(services.repository, mergedUuid).catch(() => {});
+      }
       Alert.alert(
         "Could not merge",
         failure instanceof MergeFailed || failure instanceof Error

@@ -14,6 +14,7 @@ import { File } from "expo-file-system";
 import type { AppServices } from "../app/AppServices";
 import { useRecorderView } from "../app/RecorderContext";
 import { newClientUuid } from "../domain/ids";
+import { wantsFix } from "../domain/location";
 import { stickyCaptureDefaults } from "../domain/settings";
 import type { NewCapture } from "../domain/types";
 import { deviceRandomBytes } from "../platform/random";
@@ -121,8 +122,10 @@ export function VideoCaptureScreen({
     try {
       // Audio first: it is the part that matters, so if the camera fails we
       // still know before anything was written.
-      await services.recorder.start();
-      fix.current = services.location.current();
+      await services.recorder.start({ input: services.microphoneNow() });
+      fix.current = wantsFix(services.settings.locationPrecision)
+        ? services.location.current()
+        : null;
       startedAt.current = Date.now();
       setElapsedMs(0);
       setPhase("recording");
@@ -131,8 +134,15 @@ export function VideoCaptureScreen({
       if (!view) throw new Error("camera not ready");
 
       // Resolves only when stopRecording() is called. Muting is a CameraView
-      // prop, not an option here — see the `mute` prop below.
-      const video = await view.recordAsync();
+      // prop, not an option here — see the `mute` prop below. If the camera
+      // fails mid-recording, catch it here so the audio recording is still
+      // stopped and saved instead of discarded.
+      let video: { uri?: string } | undefined;
+      try {
+        video = await view.recordAsync();
+      } catch (cameraFailure) {
+        setError(cameraFailure instanceof Error ? cameraFailure.message : String(cameraFailure));
+      }
 
       const audio = await services.recorder.stop();
       // Stamped the moment the file closes, not after the awaits below. The
@@ -187,6 +197,8 @@ export function VideoCaptureScreen({
         bytes: audio.bytes,
         latitude: where?.latitude,
         longitude: where?.longitude,
+        inputDevice: audio.device ?? undefined,
+        inputHonoured: audio.inputHonoured ?? undefined,
         // The measured drain of the ring — how many seconds of sound precede
         // the picture. Playback aligns the two players with it; without it the
         // caw arrives fifteen seconds before the crow does.

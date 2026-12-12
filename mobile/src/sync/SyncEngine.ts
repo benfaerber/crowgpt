@@ -302,11 +302,13 @@ export class SyncEngine {
         // app died during has a real file and a meaningless length, and
         // `isPushable` has already decided this one is worth sending.
         const total = note.bytes;
-        let offset = slot.bytes;
+        let offset = slot.upload_state === "complete" ? total : slot.bytes;
         while (offset < total) {
           if (this.canceled) throw new SyncCanceled();
           const chunk = await this.rawMedia.read(note.audioPath, offset, chunkBytes);
-          if (chunk.byteLength === 0) break;
+          if (chunk.byteLength === 0) {
+            throw new Error(`unexpected EOF reading dictation ${note.uuid} at ${offset}/${total}`);
+          }
           const updated = await this.client.uploadDictationChunk(
             slot.id, chunk, offset, total);
           // Same rule as the audio: only `upload_state` is a statement about
@@ -577,6 +579,10 @@ export class SyncEngine {
         serverCaptureId: undefined,
         serverMediaId: undefined,
         uploadedBytes: 0,
+        videoServerMediaId: undefined,
+        videoUploadedBytes: 0,
+        descriptionSyncedAt: undefined,
+        descriptionSyncedBody: undefined,
       });
       return this.attempt(reset, options, relay);
     }
@@ -636,6 +642,16 @@ export class SyncEngine {
         unagedCount: current.unagedCount,
       });
       current = await this.repository.update(current.uuid, { serverCaptureId: created.id });
+      // `POST /api/captures` does not accept `silent` or `nothing_to_label`.
+      // If a capture was marked silent/nothing-to-label offline before its
+      // first push, send those flags now so subsequent capture-level context
+      // events are accepted by the server instead of failing with HTTP 400.
+      if (current.silentConfirmedAt !== undefined || current.nothingToLabelAt !== undefined) {
+        await this.client.updateCapture(created.id, {
+          silent: current.silentConfirmedAt !== undefined,
+          nothingToLabel: current.nothingToLabelAt !== undefined,
+        });
+      }
     } else if (revisionAtStart > (current.syncedRevision ?? 0)) {
       // The capture is already on the server, so `createCapture` above won't
       // run — and it is the only place these fields were ever sent. Without
@@ -730,7 +746,9 @@ export class SyncEngine {
     while (offset < total) {
       if (this.canceled) throw new SyncCanceled();
       const chunk = await this.media.read(current.audioPath, offset, chunkBytes);
-      if (chunk.byteLength === 0) break;
+      if (chunk.byteLength === 0) {
+        throw new Error(`unexpected EOF reading audio ${current.audioPath} at ${offset}/${total}`);
+      }
       const updated = await this.client.uploadChunk(current.serverMediaId!, chunk, offset, total);
       // The server says when it is done; `bytes` cannot.
       //
@@ -784,7 +802,9 @@ export class SyncEngine {
       while (videoOffset < videoTotal) {
         if (this.canceled) throw new SyncCanceled();
         const chunk = await this.rawMedia.read(videoPath, videoOffset, chunkBytes);
-        if (chunk.byteLength === 0) break;
+        if (chunk.byteLength === 0) {
+          throw new Error(`unexpected EOF reading video ${videoPath} at ${videoOffset}/${videoTotal}`);
+        }
         const updated = await this.client.uploadChunk(
           current.videoServerMediaId!, chunk, videoOffset, videoTotal,
         );

@@ -87,6 +87,10 @@ export class SqliteFamilyRepository implements FamilyRepository {
     return (await this.get(uuid))!;
   }
 
+  async forgetServerState(): Promise<void> {
+    await this.db.runAsync("UPDATE families SET server_id = NULL, synced_at = NULL");
+  }
+
   async remove(uuid: string): Promise<void> {
     await this.db.runAsync("DELETE FROM families WHERE uuid = ?", [uuid]);
   }

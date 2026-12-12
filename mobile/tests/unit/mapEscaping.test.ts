@@ -71,10 +71,10 @@ describe("popup markup is escaped at render time", () => {
     },
   );
 
-  it("escapes the family colour on its way into the halo", () => {
-    // Family mode re-interpolates the family colour; it must pass through
-    // esc, and the keep-mode colours stay literals.
-    expect(html).toContain("esc(capture.glow || ");
+  it("validates the family colour as a hex colour on its way into the halo", () => {
+    // Family mode re-interpolates the family colour into a CSS style; it must
+    // be restricted to a 6-digit hex colour, and keep-mode colours stay literals.
+    expect(html).toContain("/^#[0-9a-fA-F]{6}$/.test(capture.glow)");
     expect(html).toContain("capture.keep ? '#ffd970'");
   });
 });

@@ -91,6 +91,8 @@ describe("map html with visits", () => {
     const html = buildMapHtml([], undefined, undefined,
       [{ latitude: 40.7, longitude: -111.9, heightM: 20, areaM2: 100 }],
       layer, [visit("v1")]);
+    expect(html.indexOf("var visits =")).toBeGreaterThan(-1);
+    expect(html.indexOf("stands.forEach")).toBeGreaterThan(-1);
     expect(html.indexOf("var visits =")).toBeLessThan(
       html.indexOf("stands.forEach"));
     expect(html).toContain('"uuid":"v1"');

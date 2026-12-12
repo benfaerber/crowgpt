@@ -13,7 +13,13 @@ export class FakeFieldServer implements HttpClient {
   private captureSeq = 0;
   private mediaSeq = 0;
   private jobSeq = 0;
-  private readonly captures = new Map<string, { id: number; client_uuid: string; status: string; family_id: number | null }>();
+  private readonly captures = new Map<string, {
+    id: number;
+    client_uuid: string;
+    status: string;
+    family_id: number | null;
+    silent_confirmed_at: string | null;
+  }>();
   private readonly mediaByUuid = new Map<string, number>();
   private readonly media = new Map<number, { id: number; client_uuid: string; bytes: number; upload_state: string }>();
   private dictationSeq = 0;
@@ -113,6 +119,7 @@ export class FakeFieldServer implements HttpClient {
         client_uuid: uuid,
         status: "recording",
         family_id: (json.family_id as number | undefined) ?? null,
+        silent_confirmed_at: null,
       };
       this.captures.set(uuid, created);
       return this.ok(created);
@@ -127,6 +134,9 @@ export class FakeFieldServer implements HttpClient {
       const existing = [...this.captures.values()].find((c) => c.id === id);
       if (!existing) return { status: 404, body: "{}" };
       if (json.family_id !== undefined) existing.family_id = json.family_id as number;
+      if (json.silent !== undefined) {
+        existing.silent_confirmed_at = json.silent ? "2026-07-27T10:00:00.000Z" : null;
+      }
       return this.ok(existing);
     }
 
@@ -148,9 +158,21 @@ export class FakeFieldServer implements HttpClient {
 
     const contextCreate = path.match(/^\/api\/captures\/(\d+)\/context$/);
     if (contextCreate && request.method === "POST") {
+      const captureId = Number(contextCreate[1]);
       const uuid = json.client_uuid as string;
       const existing = this.context.get(uuid);
       if (existing) return this.ok(existing);
+      // Mirror the real server: capture-level context (no label_id) is only
+      // legal on a capture the server already knows is confirmed silent.
+      if (json.label_id === undefined || json.label_id === null) {
+        const cap = [...this.captures.values()].find((c) => c.id === captureId);
+        if (!cap?.silent_confirmed_at) {
+          return {
+            status: 400,
+            body: JSON.stringify({ error: "label_id required unless capture is silent" }),
+          };
+        }
+      }
       const created = {
         id: this.context.size + 1,
         // Undefined for a capture-level event on a confirmed-silent recording.

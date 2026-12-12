@@ -344,34 +344,7 @@ export class AppServices {
   /** Build the real thing. Async because opening the local database is. */
   static async create(fallback: Settings = defaultSettings): Promise<AppServices> {
     const store = await SqliteSettingsStore.open<Settings>();
-    const persisted = await store.load();
     const repository = await SqliteCaptureRepository.open();
-
-    // Crops are applied on the way out. The sync engine asks the media source
-    // for size and bytes, so presenting a cropped view here means the upload
-    // path needs no idea that cropping exists.
-    const crops = new Map<string, { startSec?: number; endSec?: number }>();
-    // Rehydrated from the database, not remembered from when the merge was
-    // made: a merged capture's audio is assembled from these, so an app
-    // restarted between merging and syncing would otherwise have nothing to
-    // upload and no way to say so.
-    const merges = await loadMergeSpecs(repository);
-    // Merges made before they were written to disk have no file behind them.
-    // Repaired here rather than left broken: the audio was always derivable
-    // from the parts, and the phone is the only place that knows it is wrong.
-    const repaired = await repairUnmaterialisedMerges(
-      repository, writeMergedAudio,
-      (uuid, failure) => log.error("merge", `could not rebuild ${uuid}`, failure));
-    if (repaired > 0) log.info("merge", `rebuilt ${repaired} merged capture(s)`);
-    const files = new FileMediaSource();
-    // Merge wraps crop, not the other way round. Each part is read through the
-    // cropped view, so a capture trimmed before it was merged stays trimmed
-    // inside the join — and the merged file is built from what the recordist
-    // actually chose to keep. Cropping the *joined* audio instead would need
-    // offsets nobody has, since the parts have already moved.
-    const cropped = new CroppedWavSource(files, (path) => crops.get(path));
-    const media = new MergedWavSource(cropped, (path) => merges.get(path));
-
     const families = await SqliteFamilyRepository.open();
     const labels = await SqliteLabelRepository.open();
     const context = await SqliteContextRepository.open();
@@ -399,15 +372,49 @@ export class AppServices {
     // is the one class of failure JavaScript can never witness for itself.
     void reportNativeCrashes();
 
-    // After every store has created its tables, so a step that rebuilds one
-    // finds it there. Some shapes — a NOT NULL that should never have been —
-    // cannot be reached by the open-time "add the column if it's missing"
-    // checks, because the column is already present and merely wrong.
+    // After every store has created its tables, and BEFORE reading persisted
+    // settings or merges — so migrations (like folding exact_private into
+    // exact + censor) take effect on the very first launch after upgrade.
     const ran = await runMigrations();
     if (ran.length > 0) {
       console.log(`[schema] applied: ${ran.join(", ")}`);
       log.info("db", `migrations applied: ${ran.join(", ")}`);
     }
+
+    const persisted = await store.load();
+
+    // Merges made before they were written to disk have no file behind them.
+    // Repaired before loading merge specs so the specs map keys the rebuilt
+    // audio paths rather than stale `merged:<uuid>` placeholders.
+    const repaired = await repairUnmaterialisedMerges(
+      repository, writeMergedAudio,
+      (uuid, failure) => log.error("merge", `could not rebuild ${uuid}`, failure));
+    if (repaired > 0) log.info("merge", `rebuilt ${repaired} merged capture(s)`);
+
+    // Crops are applied on the way out. Rehydrated from the database so an
+    // un-synced cropped capture keeps its crop across an app restart.
+    const crops = new Map<string, { startSec?: number; endSec?: number }>();
+    for (const capture of await repository.list()) {
+      if (capture.cropStartSec !== undefined || capture.cropEndSec !== undefined) {
+        crops.set(capture.audioPath, {
+          startSec: capture.cropStartSec,
+          endSec: capture.cropEndSec,
+        });
+      }
+    }
+    // Rehydrated from the database, not remembered from when the merge was
+    // made: a merged capture's audio is assembled from these, so an app
+    // restarted between merging and syncing would otherwise have nothing to
+    // upload and no way to say so.
+    const merges = await loadMergeSpecs(repository);
+    const files = new FileMediaSource();
+    // Merge wraps crop, not the other way round. Each part is read through the
+    // cropped view, so a capture trimmed before it was merged stays trimmed
+    // inside the join — and the merged file is built from what the recordist
+    // actually chose to keep. Cropping the *joined* audio instead would need
+    // offsets nobody has, since the parts have already moved.
+    const cropped = new CroppedWavSource(files, (path) => crops.get(path));
+    const media = new MergedWavSource(cropped, (path) => merges.get(path));
 
     return new AppServices(
       {
@@ -1013,6 +1020,8 @@ export class AppServices {
       this.background("drop the identity", this.ids.forget());
       this.background("forget capture sync state",
                       this.adapters.repository.forgetServerState());
+      this.background("forget family sync state",
+                      this.adapters.families.forgetServerState());
       this.background("forget label sync state",
                       this.adapters.labels.forgetServerState());
       this.background("forget context sync state",

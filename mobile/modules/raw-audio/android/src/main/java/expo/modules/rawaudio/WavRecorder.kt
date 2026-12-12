@@ -135,6 +135,9 @@ class WavRecorder(private val context: Context) {
 
     fun isRecording(): Boolean = session.recording
 
+    /** True only while both the capture session is live and a file is actively recording. */
+    fun isActivelyRecording(): Boolean = session.active && session.recording
+
     fun isListening(): Boolean = session.isListening()
 
     /** The open session's rate, for anything filtering its PCM. */
@@ -443,15 +446,22 @@ class WavRecorder(private val context: Context) {
         val myGeneration = session.open(writing)
         val inspector = RecordPathInspector(context)
         thread = Thread {
-            audioRecord.startRecording()
             val buffer = ByteArray(bufSize)
             var sinceLevel = 0
             // Why this thread stopped early, if it did. Local as well as the
             // field: the field can be read and cleared by stop() while the
             // finally below still needs to know what happened here.
             var died: String? = null
+            var started = false
             try {
-                while (session.owns(myGeneration) && session.active) {
+                try {
+                    audioRecord.startRecording()
+                    started = true
+                } catch (error: Throwable) {
+                    died = "microphone start failed: ${error.message ?: error}"
+                    failure = died
+                }
+                while (started && session.owns(myGeneration) && session.active) {
                     val read = audioRecord.read(buffer, 0, buffer.size)
                     if (read < 0) {
                         // Negative is an error code, and it is a *sticky* one:
@@ -508,8 +518,8 @@ class WavRecorder(private val context: Context) {
                     }
                 }
             } finally {
-                audioRecord.stop()
-                audioRecord.release()
+                if (started) runCatching { audioRecord.stop() }
+                runCatching { audioRecord.release() }
                 if (died != null) {
                     // The microphone is gone, so the session is over — said
                     // now, not left for the next stop() to trip over. The only

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 
+import { migrate } from "../../src/data/migrations";
 import { MIGRATIONS } from "../../src/data/schema";
 import { SQLiteDatabase } from "../support/expoSqliteShim";
 
@@ -23,8 +24,49 @@ describe("schema migrations", () => {
     expect(new Set(names).size).toBe(names.length);
   });
 
-  it("every step can actually run", () => {
-    expect(MIGRATIONS.every((m) => typeof m.up === "function")).toBe(true);
+  it("every step can actually run and preserves context_events.config_version", async () => {
+    const db = new SQLiteDatabase();
+    // Seed the pre-migration schema matching SqliteContextRepository + captures.
+    await db.execAsync(`
+      CREATE TABLE context_events (
+        uuid TEXT PRIMARY KEY NOT NULL,
+        capture_uuid TEXT NOT NULL,
+        label_uuid TEXT NOT NULL,
+        key TEXT NOT NULL,
+        start_sec REAL,
+        end_sec REAL,
+        notes TEXT,
+        config_version INTEGER,
+        created_at TEXT NOT NULL,
+        server_id INTEGER,
+        synced_at TEXT
+      );
+      CREATE TABLE captures (
+        uuid TEXT PRIMARY KEY NOT NULL
+      );
+      INSERT INTO context_events
+        (uuid, capture_uuid, label_uuid, key, config_version, created_at)
+      VALUES ('ctx-1', 'cap-1', 'lbl-1', 'hawk', 7, '2026-07-27T00:00:00Z');
+    `);
+
+    const ran = await migrate(db, MIGRATIONS);
+    expect(ran).toHaveLength(MIGRATIONS.length);
+
+    // Position 0 must keep config_version intact and allow NULL label_uuid.
+    const row = await db.getFirstAsync<{ config_version: number | null }>(
+      "SELECT config_version FROM context_events WHERE uuid = 'ctx-1'",
+    );
+    expect(row?.config_version).toBe(7);
+    await expect(
+      db.runAsync(
+        "INSERT INTO context_events (uuid, capture_uuid, label_uuid, key, config_version, created_at) VALUES (?, ?, NULL, ?, ?, ?)",
+        ["ctx-2", "cap-1", "quiet", 8, "2026-07-27T00:01:00Z"],
+      ),
+    ).resolves.not.toThrow();
+
+    // Captures gained region.
+    const capCols = await db.getAllAsync<{ name: string }>("PRAGMA table_info(captures)");
+    expect(capCols.map((c) => c.name)).toContain("region");
   });
 });
 

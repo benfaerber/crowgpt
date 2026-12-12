@@ -156,8 +156,11 @@ class IdleTriggerTest {
         trigger.buffer(quiet, floor, t + 30_000)
         val commands = trigger.recordingStopped(t + 31_000)
         assertEquals(
-            IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.CAPTURE_CAP),
-            commands.first(),
+            listOf(
+                IdleTrigger.Command.Notify(IdleTrigger.NotifyState.REVERTED),
+                IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.CAPTURE_CAP),
+            ),
+            commands,
         )
         assertEquals(IdleTrigger.Phase.DISARMED, trigger.phase)
     }
@@ -182,8 +185,11 @@ class IdleTriggerTest {
         )
         val commands = trigger.recordingStopped(started + 6_000)
         assertEquals(
-            IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.MANUAL),
-            commands.first(),
+            listOf(
+                IdleTrigger.Command.Notify(IdleTrigger.NotifyState.REVERTED),
+                IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.MANUAL),
+            ),
+            commands,
         )
     }
 
@@ -192,8 +198,11 @@ class IdleTriggerTest {
         val trigger = IdleTrigger(config(armSeconds = 3600), t0)
         assertTrue(trigger.tick(t0 + 3_599_000).isEmpty())
         assertEquals(
-            IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.EXPIRED),
-            trigger.tick(t0 + 3_600_000).first(),
+            listOf(
+                IdleTrigger.Command.Notify(IdleTrigger.NotifyState.REVERTED),
+                IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.EXPIRED),
+            ),
+            trigger.tick(t0 + 3_600_000),
         )
     }
 
@@ -210,8 +219,11 @@ class IdleTriggerTest {
             trigger.buffer(quiet, floor, late + 500 + 25_000),
         )
         assertEquals(
-            IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.EXPIRED),
-            trigger.recordingStopped(late + 500 + 26_000).first(),
+            listOf(
+                IdleTrigger.Command.Notify(IdleTrigger.NotifyState.REVERTED),
+                IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.EXPIRED),
+            ),
+            trigger.recordingStopped(late + 500 + 26_000),
         )
     }
 
@@ -219,8 +231,11 @@ class IdleTriggerTest {
     fun `a dead session disarms from any state`() {
         val (trigger, _) = recording()
         assertEquals(
-            IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.SESSION_FAILED),
-            trigger.sessionFailed().first(),
+            listOf(
+                IdleTrigger.Command.Notify(IdleTrigger.NotifyState.REVERTED),
+                IdleTrigger.Command.Disarmed(IdleTrigger.DisarmReason.SESSION_FAILED),
+            ),
+            trigger.sessionFailed(),
         )
         assertTrue(trigger.buffer(caw, floor, t0 + 60_000).isEmpty())
         assertTrue(trigger.sessionFailed().isEmpty())

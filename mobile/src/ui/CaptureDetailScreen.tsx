@@ -1,4 +1,4 @@
-import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { ActivityIndicator, Alert, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
 
 import type { AppServices } from "../app/AppServices";
@@ -453,7 +453,14 @@ export function CaptureDetailScreen({
               ) : null}
               <Field
                 label="Location"
-                value={describePlace(current, services.settings.locationPrecision) ?? "not recorded"}
+                value={
+                  describePlace(
+                    current,
+                    services.settings.locationPrecision,
+                    services.settings.censorCoords,
+                    services.settings.fuzzMiles,
+                  ) ?? "not recorded"
+                }
               />
               {current.syncState !== "local" && (
                 <Field
@@ -621,7 +628,18 @@ export function CaptureDetailScreen({
         ) : null}
 
         <Pressable
-          onPress={() => onDelete(current.uuid)}
+          onPress={() =>
+            Alert.alert(
+              synced ? "Delete from phone?" : "Delete unsynced capture?",
+              synced
+                ? "The copy on the server stays. Only the file on this phone is removed."
+                : "This recording has not synced yet and will be lost permanently.",
+              [
+                { text: "Cancel", style: "cancel" },
+                { text: "Delete", style: "destructive", onPress: () => onDelete(current.uuid) },
+              ],
+            )
+          }
           style={({ pressed }) => [styles.destructive, pressed && styles.pressed]}
         >
           <Text style={styles.destructiveText}>

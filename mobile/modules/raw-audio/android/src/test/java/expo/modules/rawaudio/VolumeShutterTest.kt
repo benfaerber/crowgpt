@@ -60,21 +60,23 @@ class VolumeShutterTest {
 
     @Test
     fun `a disabled or module-less shutter drops the press instead of crashing`() {
+        val handler = RawAudioPackage().createReactActivityHandlers(null).first()
         VolumeShutterState.enabled = false
         VolumeShutterState.onPress = null
         var pressed = 0
-        // What RawAudioPackage's handler does, minus the Activity.
-        fun deliver(keyCode: Int) {
-            if (!VolumeShutterState.enabled || !VolumeShutter.claims(keyCode)) return
-            VolumeShutterState.onPress?.invoke(keyCode)
+        try {
+            assertFalse(handler.onKeyDown(KeyEvent.KEYCODE_VOLUME_UP, null))
+            VolumeShutterState.enabled = true
+            assertTrue(handler.onKeyDown(KeyEvent.KEYCODE_VOLUME_UP, null))
+            assertTrue(pressed == 0)
+            VolumeShutterState.onPress = { pressed += 1 }
+            assertTrue(handler.onKeyDown(KeyEvent.KEYCODE_VOLUME_UP, null))
+            assertTrue(pressed == 1)
+            assertFalse(handler.onKeyDown(KeyEvent.KEYCODE_BACK, null))
+            assertTrue(pressed == 1)
+        } finally {
+            VolumeShutterState.enabled = false
+            VolumeShutterState.onPress = null
         }
-        deliver(KeyEvent.KEYCODE_VOLUME_UP)
-        VolumeShutterState.enabled = true
-        deliver(KeyEvent.KEYCODE_VOLUME_UP)
-        VolumeShutterState.onPress = { pressed += 1 }
-        deliver(KeyEvent.KEYCODE_VOLUME_UP)
-        assertTrue(pressed == 1)
-        VolumeShutterState.enabled = false
-        VolumeShutterState.onPress = null
     }
 }

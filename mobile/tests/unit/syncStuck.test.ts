@@ -97,10 +97,13 @@ describe("who knows a sync is running", () => {
   it("clears the flag even when the run throws", async () => {
     await record();
     const sync = engine();
-    server.failNext = 99;
-    server.failStatus = 500;
+    // Force syncAll() itself to reject (not just catch a per-capture HTTP error)
+    // so the finally-block clearing `isRunning` is actually exercised.
+    repository.pendingSync = async () => {
+      throw new Error("storage failure");
+    };
 
-    await sync.syncAll();
+    await expect(sync.syncAll()).rejects.toThrow("storage failure");
 
     expect(sync.isRunning).toBe(false);
   });
@@ -137,11 +140,21 @@ describe("captures left claiming to be in flight", () => {
 });
 
 describe("a server that is not there", () => {
-  it("is reported as unreachable rather than as compatible", () => {
-    // These call for opposite responses — an old server means "sync anyway and
-    // know what you lose", an absent one means "stop now" — and conflating them
-    // is what made a field sync spend half a minute per capture proving the
-    // same point.
+  it("health failure throws so callers mark it unreachable rather than compatible", async () => {
+    const server = new FakeFieldServer();
+    server.failNext = 1;
+    server.failStatus = 0;
+    const client = new FieldServerClient("http://server", server, "tok");
+    // Mirrors AppServices.checkCompatibility(): network failure -> reachable: false,
+    // while an answered health response without a build block stays reachable: true.
+    let result;
+    try {
+      const health = await client.health();
+      result = compatibility(health.build);
+    } catch {
+      result = { reachable: false, serverBehind: false };
+    }
+    expect(result).toEqual({ reachable: false, serverBehind: false });
     expect(compatibility(undefined)).toEqual({ reachable: true, serverBehind: false });
   });
 });

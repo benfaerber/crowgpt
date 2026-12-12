@@ -210,9 +210,11 @@ internal class IdleTrigger(private val config: Config, now: Long) {
     private fun disarmNow(reason: DisarmReason): List<Command> {
         phase = Phase.DISARMED
         disarmReason = disarmReason ?: reason
+        // Revert the notification BEFORE Disarmed clears the runner reference
+        // and optionally stops the foreground service.
         return listOf(
-            Command.Disarmed(disarmReason!!),
             Command.Notify(NotifyState.REVERTED),
+            Command.Disarmed(disarmReason!!),
         )
     }
 

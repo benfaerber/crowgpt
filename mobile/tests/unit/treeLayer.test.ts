@@ -43,6 +43,8 @@ describe("map html with trees", () => {
     expect(html).toContain('"heightM":25');
     // Stands render before bounds are collected, so an empty capture list
     // still reads as "no captures", not as a map framed on trees.
+    expect(html.indexOf("stands.forEach")).toBeGreaterThan(-1);
+    expect(html.indexOf("var bounds = []")).toBeGreaterThan(-1);
     expect(html.indexOf("stands.forEach")).toBeLessThan(
       html.indexOf("var bounds = []"),
     );

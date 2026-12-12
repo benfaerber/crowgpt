@@ -52,11 +52,12 @@ export class CroppedWavSource implements MediaSource {
   ) {}
 
   private async plan(path: string) {
-    const cached = this.cache.get(path);
+    const crop = this.cropFor(path) ?? {};
+    const cacheKey = `${path}:${crop.startSec ?? ""}:${crop.endSec ?? ""}`;
+    const cached = this.cache.get(cacheKey);
     if (cached) return cached;
 
     const format = parseWavHeader(await this.inner.read(path, 0, 4096));
-    const crop = this.cropFor(path) ?? {};
     const fileEnd = format.dataOffset + format.dataBytes;
 
     const from = crop.startSec === undefined
@@ -68,7 +69,7 @@ export class CroppedWavSource implements MediaSource {
 
     const payload = Math.max(0, to - from);
     const plan = { format, header: buildWavHeader(format, payload), from, to: from + payload };
-    this.cache.set(path, plan);
+    this.cache.set(cacheKey, plan);
     return plan;
   }
 
