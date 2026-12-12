@@ -124,7 +124,7 @@ narrower, where 0130's three were all wider.
 - "Lasting" is doing a lot of work in the definition. Half of the real
   flights the finder found were hops. Whether a hop should count for the caw
   question was never decided and should be before the next attempt.
-- There are now 511 double-coded sheets with 65 verified events
-  (0130's 19 and 46 here), which is enough to fit a finder rather than
+- There are now 511 double-coded sheets with 84 verified events
+  (0130's 19 and 65 here), which is enough to fit a finder rather than
   hand-set one.
 - No threshold or shipped model changed.
