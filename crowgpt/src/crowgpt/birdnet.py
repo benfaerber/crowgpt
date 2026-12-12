@@ -68,7 +68,12 @@ class BirdNet:
 
     def confidence(self, clips):
         """Max corvid confidence per clip, None where the clip was empty."""
-        out = [None] * len(clips)
+        pairs, crow_min = self.confidence_with_species(clips)
+        return [conf for conf, _ in pairs], crow_min
+
+    def confidence_with_species(self, clips):
+        """(max corvid confidence, species common name) per clip."""
+        out = [(None, None)] * len(clips)
         if not len(clips):
             return out, 0.25
         with tempfile.TemporaryDirectory() as directory:
@@ -77,7 +82,7 @@ class BirdNet:
                 return out, 0.25
             payload = self._run(["confidence", "--dir", directory])
         for row in payload["results"]:
-            out[int(Path(row["file"]).stem)] = row["confidence"]
+            out[int(Path(row["file"]).stem)] = (row["confidence"], row.get("species"))
         return out, payload["crow_min"]
 
     def embed(self, clips):

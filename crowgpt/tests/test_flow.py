@@ -78,6 +78,10 @@ def test_padding_cannot_change_a_real_frame(model):
 def test_masked_loss_ignores_what_is_in_the_padding(model):
     """Garbage in the padded region must not move the loss at all."""
     torch.manual_seed(2)
+    # Perturb weights off zero-init so a missing pad_mask in attention would
+    # actually leak padded values into real-frame predictions.
+    for parameter in model.parameters():
+        torch.nn.init.normal_(parameter, std=0.05)
     flow = RectifiedFlow(model)
     x = torch.randn(2, 12, model.config.dim)
     mask = torch.zeros(2, 12, dtype=torch.bool)

@@ -65,8 +65,15 @@ def test_eos_survives_the_mask():
     assert out[0, 0] == vocab.eos
     assert out[0, 1] == vocab.species_token("rook")
     assert out[0, 2] == vocab.duration_token(1.0)
-    assert out[0, 3] == -1          # coarse, masked
-    assert out[0, 4] == _code(20)   # fine, kept
+    # Also test cut > K so a bare `targets // CODEBOOK_SIZE < cut` without
+    # `targets < vocab.codec_size` would have wrongly masked EOS.
+    strict = _subject(loss_from_stage=K + 2)
+    out_strict = strict.mask(targets)
+    assert out_strict[0, 0] == vocab.eos
+    assert out_strict[0, 1] == vocab.species_token("rook")
+    assert out_strict[0, 2] == vocab.duration_token(1.0)
+    assert out_strict[0, 3] == -1
+    assert out_strict[0, 4] == -1
 
 
 def test_padding_stays_masked():

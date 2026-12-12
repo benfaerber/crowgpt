@@ -45,6 +45,7 @@ def head(classes=("begging", "call")):
     h = SpeciesHead.__new__(SpeciesHead)          # no joblib, no model file
     h.classes = list(classes)
     h.classifier = StubClassifier(list(classes))
+    h.pool = pooling.pool_mean
     h.multi_label = True
     return h
 
@@ -95,11 +96,31 @@ def test_near_tied_neighbours_are_folded_into_one_span():
 
 
 def test_a_lone_peak_is_not_widened():
-    """Folding only happens when the neighbours actually agree."""
+    """Folding only happens when neighbouring slides actually agree.
+
+    With LOCALISE_WINDOWS=2, two adjacent hot windows produce one clear 6s
+    peak slide (0.95) flanked by 0.475 half-slides (< 0.9 * 0.95), so folding
+    must NOT widen the span past LOCALISE_WINDOWS * 3 = 6s.
+    """
     region = windows(hot_at=set(), n=8)
     region[3]["emb"] = np.full(pooling.SEGMENT_DIM, 0.95)
+    region[4]["emb"] = np.full(pooling.SEGMENT_DIM, 0.95)
     found = head().localise(region, ["call"])
-    assert found["call"]["end"] - found["call"]["start"] <= LOCALISE_WINDOWS * 3 + 3
+    assert found["call"]["end"] - found["call"]["start"] == LOCALISE_WINDOWS * 3
+
+
+def test_multi_label_head_abstains_when_every_class_is_below_threshold():
+    """A multi-label head must not argmax a tiny noise score into a call_type."""
+    class _QuietClassifier:
+        def predict_proba(self, X):
+            return np.full((len(X), 2), 0.12)
+
+    h = head()
+    h.classifier = _QuietClassifier()
+    top, conf, alternates = h.predict([np.zeros(pooling.SEGMENT_DIM)])
+    assert top is None
+    assert conf == pytest.approx(0.12)
+    assert alternates == []
 
 
 def test_a_region_too_short_to_slide_is_not_localised():

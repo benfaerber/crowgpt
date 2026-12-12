@@ -57,12 +57,16 @@ try:
         ANALYSIS_FILTER,
         BIRDNET_VERSION,
         CANDIDATE_MIN_CONF,
+        CORVID_GENERA,
+        CORVID_WORDS,
         CROW_MIN_CONF,
         CROW_TERMS,
         DETECTION_WINDOW_SEC,
         LOCALISE_STEP,
         LOCALISE_TOLERANCE,
         LOCALISE_WINDOWS,
+        MULTI_LABEL_MIN,
+        NON_CORVID_TERMS,
         NON_RAPTOR_TERMS,
         RAPTOR_GENERA,
         RAPTOR_MIN_CONF,
@@ -76,12 +80,16 @@ except ImportError:
         ANALYSIS_FILTER,
         BIRDNET_VERSION,
         CANDIDATE_MIN_CONF,
+        CORVID_GENERA,
+        CORVID_WORDS,
         CROW_MIN_CONF,
         CROW_TERMS,
         DETECTION_WINDOW_SEC,
         LOCALISE_STEP,
         LOCALISE_TOLERANCE,
         LOCALISE_WINDOWS,
+        MULTI_LABEL_MIN,
+        NON_CORVID_TERMS,
         NON_RAPTOR_TERMS,
         RAPTOR_GENERA,
         RAPTOR_MIN_CONF,
@@ -137,7 +145,7 @@ def _guarded(cmd, *, check=False, capture=True, text=False):
     one raises, one shrugs — so this leaves `check` to them and only takes the
     two decisions they all share.
     """
-    flags = _NOSTDIN if cmd[0] == "ffmpeg" else ()
+    flags = (*_NOSTDIN, "-protocol_whitelist", "file,pipe") if cmd[0] == "ffmpeg" else ("-protocol_whitelist", "file,pipe")
     try:
         return subprocess.run(
             [cmd[0], *flags, *cmd[1:]],
@@ -339,6 +347,8 @@ class SpeciesHead:
         top, confidence = ranked[0]
         alternates = [{"call_type": c, "confidence": round(p, 3)}
                       for c, p in ranked[1:] if p >= self.ALTERNATE_MIN]
+        if self.multi_label and confidence < MULTI_LABEL_MIN:
+            return None, round(confidence, 3), alternates
         return top, round(confidence, 3), alternates
 
 
@@ -454,12 +464,16 @@ def to_wav(src: Path, max_seconds: float | None = None,
         raise NoAudioTrack(f"{src.name} has no audio stream")
     tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
     tmp.close()
-    _guarded(
-        ["ffmpeg", "-v", "quiet", "-y", *_only(formats), "-i", str(src),
-         *(["-t", str(max_seconds)] if max_seconds else []),
-         "-ac", "1", "-ar", "48000", tmp.name],
-        check=True,
-    )
+    try:
+        _guarded(
+            ["ffmpeg", "-v", "quiet", "-y", *_only(formats), "-i", str(src),
+             *(["-t", str(max_seconds)] if max_seconds else []),
+             "-ac", "1", "-ar", "48000", tmp.name],
+            check=True,
+        )
+    except Exception:
+        Path(tmp.name).unlink(missing_ok=True)
+        raise
     return Path(tmp.name)
 
 
@@ -472,19 +486,26 @@ def highpassed(src: Path) -> Path:
     """
     tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
     tmp.close()
-    _guarded(
-        ["ffmpeg", "-v", "quiet", "-y", "-i", str(src),
-         "-af", "highpass=f=300,highpass=f=300",
-         "-ac", "1", "-ar", "48000", tmp.name],
-        check=True,
-    )
+    try:
+        _guarded(
+            ["ffmpeg", "-v", "quiet", "-y", "-i", str(src),
+             "-af", "highpass=f=300,highpass=f=300",
+             "-ac", "1", "-ar", "48000", tmp.name],
+            check=True,
+        )
+    except Exception:
+        Path(tmp.name).unlink(missing_ok=True)
+        raise
     return Path(tmp.name)
 
 
 def waveform_envelope(path: Path):
-    cmd = ["ffmpeg", "-v", "quiet", "-i", str(path), "-f", "f32le",
+    cmd = ["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le",
            "-ac", "1", "-ar", "4000", "-"]
-    raw = _guarded(cmd).stdout
+    res = _guarded(cmd)
+    if res.returncode != 0:
+        return [], 0.0
+    raw = res.stdout
     y = np.abs(np.frombuffer(raw, dtype=np.float32))
     if y.size == 0:
         return [], 0.0
@@ -500,9 +521,25 @@ _WORD_SPLIT = re.compile(r"[^a-z]+")
 
 
 def corvid_name(det):
-    """The detection's common name if it is a corvid, else None."""
-    blob = f"{det.get('common_name','')} {det.get('scientific_name','')}".lower()
-    return det.get("common_name") if any(t in blob for t in CROW_TERMS) else None
+    """The detection's common name if it is a true taxonomic corvid, else None.
+
+    Checks scientific genus first (mirroring `raptor_name`) so English substring
+    impostors (`Ruby-crowned Kinglet`, `Black-crowned Night-Heron`, `Crowned
+    Eagle`, `Southern Ground-Hornbill` Bucorvus, `Brooks's Leaf Warbler`,
+    `Magpie-Robin`, `Fruitcrow`) are never reported as corvids.
+    """
+    common = (det.get("common_name") or "").strip()
+    if not common:
+        return None
+    sci = (det.get("scientific_name") or "").strip()
+    blob = f"{common} {sci}".lower()
+    if any(bad in blob for bad in NON_CORVID_TERMS):
+        return None
+    if sci:
+        genus = sci.split()[0].lower()
+        return common if genus in CORVID_GENERA else None
+    tokens = {tok for tok in _WORD_SPLIT.split(common.lower()) if tok}
+    return common if (tokens & CORVID_WORDS) else None
 
 
 def raptor_name(det):
@@ -638,20 +675,26 @@ def analyze(path: Path, lat=None, lon=None, when=None):
 
 
 def group_regions(windows):
-    """Fuse same-species windows within REGION_GAP into one call region (pooling
-    needs several 3s segments to see temporal spread)."""
-    regions = []
+    """Fuse same-species windows within REGION_GAP into one call region.
+
+    Partitions by `(species, candidate)` first so an interleaved detection of
+    another species never shatters a continuous bout into 3s fragments.
+    """
+    buckets = {}
     for w in windows:
-        last = regions[-1][-1] if regions else None
-        # Candidates never fuse with confident windows. A region is one thing or
-        # the other, or a single uncertain window would drag a confirmed call
-        # into the maybe pile — or worse, borrow its confidence.
-        if (last and w["species"] == last["species"]
-                and w["candidate"] == last["candidate"]
-                and w["start"] - last["end"] <= REGION_GAP):
-            regions[-1].append(w)
-        else:
-            regions.append([w])
+        buckets.setdefault((w["species"], w["candidate"]), []).append(w)
+    regions = []
+    for bucket in buckets.values():
+        bucket.sort(key=lambda w: w["start"])
+        grouped = []
+        for w in bucket:
+            last = grouped[-1][-1] if grouped else None
+            if last and w["start"] - last["end"] <= REGION_GAP:
+                grouped[-1].append(w)
+            else:
+                grouped.append([w])
+        regions.extend(grouped)
+    regions.sort(key=lambda r: (r[0]["start"], r[0]["species"]))
     return regions
 
 

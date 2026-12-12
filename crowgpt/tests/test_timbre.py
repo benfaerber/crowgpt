@@ -61,7 +61,8 @@ class TestFrameStitch:
         assert off_grid < on_grid - 6.0
 
     def test_silence_does_not_raise(self):
-        assert np.isnan(FrameStitch().measure(np.zeros(64, dtype=np.float32), SR)["stitch_db"])
+        # Full 1s of silence so STFT/FFT actually runs and exercises the zero-spectrum guard.
+        assert np.isnan(FrameStitch().measure(np.zeros(SR, dtype=np.float32), SR)["stitch_db"])
 
 
 class TestOnsetSharpness:

@@ -118,9 +118,46 @@ def test_it_stops_at_the_frame_cap(stub, prompt):
 
 def test_a_stated_duration_is_used_verbatim(stub, prompt):
     """Left None the bucket is sampled; given, it is the caller's to state."""
+    seen = []
+    inner = stub.model
+
+    class _Spy:
+        def empty_cache(self):
+            return inner.empty_cache()
+
+        def __call__(self, idx, cache=None, offset=0):
+            seen.append(idx.detach().cpu().tolist())
+            return inner(idx, cache=cache, offset=offset)
+
+    stub.model = _Spy()
     out = stub.continue_from("rook", prompt, seed=0, max_frames=PROMPT_FRAMES + 4,
                              seconds=2.5)
     assert out.size % K == 0
+    # Second forward call is `head = [[duration] + seeded]`
+    assert seen[1][0][0] == stub.vocabulary.duration_token(2.5)
+
+
+def test_real_crowgpt_kv_cache_matches_uncached_on_multitoken_prefill():
+    """Prefilling a multi-token prompt into a non-empty cache must stay causal."""
+    from crowgpt.model import Config, CrowGPT
+
+    torch.manual_seed(0)
+    cfg = Config(vocab_size=64, n_codebooks=4, block_size=64, n_layer=2, n_head=4, n_embd=32, dropout=0.0)
+    model = CrowGPT(cfg).eval()
+    prefix = torch.tensor([[1, 2]])
+    head = torch.tensor([[3, 4, 5, 6, 7, 8, 9, 10]])
+    nxt = torch.tensor([[11]])
+    full = torch.cat([prefix, head, nxt], dim=1)
+
+    with torch.no_grad():
+        ref_logits, _ = model(full)
+        cache = model.empty_cache()
+        model(prefix, cache=cache, offset=0)
+        head_logits, _ = model(head, cache=cache, offset=prefix.size(1))
+        next_logits, _ = model(nxt, cache=cache, offset=prefix.size(1) + head.size(1))
+
+    assert torch.allclose(head_logits, ref_logits[:, 2:10], atol=1e-5)
+    assert torch.allclose(next_logits, ref_logits[:, 10:11], atol=1e-5)
 
 
 def test_a_wrong_shaped_prompt_is_refused(stub):

@@ -181,17 +181,83 @@ def test_dualar_cached_step_matches_uncached_forward():
 
 
 def test_min_p_and_repeat_penalty_behave_cleanly():
-    logits = torch.tensor([[5.0, 4.9, -10.0, -20.0]])
-    for _ in range(20):
-        tok = int(draw_from_logits(logits, top_k=0, min_p=0.1).item())
-        assert tok in (0, 1)
+    # Token 2 has raw prob ~0.07 (< 0.3 * 0.46), so without min_p it would appear
+    # ~7 times in 100 draws; with min_p=0.3 it must be dropped completely.
+    min_p_logits = torch.tensor([[2.0, 1.9, 0.1, -0.5]])
+    torch.manual_seed(0)
+    picks = [int(draw_from_logits(min_p_logits, temperature=1.0, top_k=0, min_p=0.3).item()) for _ in range(100)]
+    assert all(tok in (0, 1) for tok in picks)
     # Strong repeat penalty suppresses token 0 in favor of token 1.
+    repeat_logits = torch.tensor([[5.0, 4.9, -10.0, -20.0]])
     torch.manual_seed(0)
     picks = [
-        int(draw_from_logits(logits, temperature=0.5, top_k=0, repeat_token=0, repeat_penalty=2.0).item())
+        int(draw_from_logits(repeat_logits, temperature=0.5, top_k=0, repeat_token=0, repeat_penalty=2.0).item())
         for _ in range(30)
     ]
     assert picks.count(1) > 25
+
+
+def test_dac_codec_decode_does_not_zero_pad_dropped_stages():
+    """DacCodec.decode must pass only the K retained stages to from_codes."""
+    from crowgpt.dac_codec import DacCodec
+
+    seen_shapes = []
+
+    class _FakeQuantizer:
+        def from_codes(self, codes):
+            seen_shapes.append(tuple(codes.shape))
+            return torch.zeros(codes.shape[0], 16, codes.shape[2]), None, None
+
+    class _FakeModel:
+        n_codebooks = 32
+        quantizer = _FakeQuantizer()
+
+        def decode(self, latents):
+            return torch.zeros(latents.shape[0], 1, latents.shape[2] * 320)
+
+    codec = object.__new__(DacCodec)
+    codec.device = "cpu"
+    codec.n_codebooks = 8
+    codec.model = _FakeModel()
+
+    codes = torch.randint(0, 1024, (1, 8, 10))
+    codec.decode(codes)
+    assert seen_shapes == [(1, 8, 10)], f"dropped stages must not be zero-padded: {seen_shapes}"
+
+
+def test_judge_memorisation_respects_manifest_prefix_len():
+    """Verbatim copies must register 100% overlap even when prefix_len > 2."""
+    from crowgpt.judge import Judgement
+
+    k = 4
+    n_frames = 12
+    body = np.arange(n_frames * k, dtype=np.int64) % 1024
+    body = body + (np.arange(n_frames * k) % k) * 1024
+    full_seq = np.concatenate([[9000, 9001, 9002], body, [9999]])
+
+    class _FakeDS:
+        manifest = {"prefix_len": 3}
+        records = [{"canonical": True}]
+
+        def __len__(self):
+            return 1
+
+        def sequence(self, _i):
+            return full_seq
+
+    class _FakeVocab:
+        n_codebooks = k
+
+    class _FakeSampler:
+        vocabulary = _FakeVocab()
+
+    j = object.__new__(Judgement)
+    j.train_set = _FakeDS()
+    j.test_set = _FakeDS()
+    j.sampler = _FakeSampler()
+    res = j._memorisation(generated=[body])
+    assert res["codebook_0"]["generated"]["8_frames"] == 1.0
+    assert res["all_codebooks"]["generated"]["8_frames"] == 1.0
 
 
 def test_dualar_cfg_sampler_matches_unguided_at_scale_1():
@@ -215,9 +281,11 @@ def test_dualar_cfg_sampler_matches_unguided_at_scale_1():
     sampler.manifest = {"species": ["american-crow"], "channels": list(channels)}
 
     plain = sampler.tokens("american-crow", channel="q4_crisp", max_frames=4, seed=42, guidance_scale=1.0)
+    # Use 1.0 + 1e-4 (> 1e-6 threshold) so use_cfg=True actually executes the
+    # batch-2 CFG path and still produces near-identical / matching tokens.
     guided_eq = sampler.tokens(
         "american-crow", channel="q4_crisp", max_frames=4, seed=42,
-        guidance_scale=1.0 + 1e-8, uncond_channel="q_unknown",
+        guidance_scale=1.0 + 1e-4, uncond_channel="q_unknown",
     )
     assert np.array_equal(plain, guided_eq)
 
@@ -226,5 +294,8 @@ def test_dualar_cfg_sampler_matches_unguided_at_scale_1():
         "american-crow", channel="q4_crisp", max_frames=4, seed=42,
         guidance_scale=2.0, uncond_channel="q_unknown",
     )
-    assert guided.size % 8 == 0
+    assert guided.size > 0 and guided.size % 8 == 0
+    for pos, tok in enumerate(guided):
+        stage = pos % 8
+        assert stage * 1024 <= tok < (stage + 1) * 1024
 

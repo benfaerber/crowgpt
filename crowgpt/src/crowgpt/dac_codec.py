@@ -72,18 +72,15 @@ class DacCodec:
 
     @torch.no_grad()
     def decode(self, codes):
-        """codes [B, K, frames] -> waveform [B, T] float."""
+        """codes [B, K, frames] -> waveform [B, T] float.
+
+        `ResidualVectorQuantize.from_codes` loops over `range(codes.shape[1])`
+        natively, so dropped RVQ stages must NOT be padded with code 0 (code 0
+        is learned codebook entry #0, not a zero vector).
+        """
         if codes.dim() == 2:
             codes = codes.unsqueeze(0)
         codes = codes.to(self.device).long()
-        if codes.shape[1] < self.model.n_codebooks:
-            # from_codes wants every stage; the ones we dropped contribute
-            # nothing, and zero is the code that says so.
-            pad = torch.zeros(
-                codes.shape[0], self.model.n_codebooks - codes.shape[1], codes.shape[2],
-                dtype=torch.long, device=self.device,
-            )
-            codes = torch.cat([codes, pad], dim=1)
         latents, _, _ = self.model.quantizer.from_codes(codes)
         return self.model.decode(latents).squeeze(1).cpu().numpy()
 

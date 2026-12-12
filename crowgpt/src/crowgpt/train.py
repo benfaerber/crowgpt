@@ -129,9 +129,10 @@ class Batcher:
         self.rng = np.random.default_rng(seed)
         self.vocabulary = vocabulary
         self.channels = channels
+        extra_prefix = 1 if (channels and vocabulary and vocabulary.channels) else 0
         self.usable = [
             i for i in range(len(dataset))
-            if dataset.records[i]["length"] <= block_size + 1
+            if dataset.records[i]["length"] + extra_prefix <= block_size + 1
             and (not canonical_only or dataset.records[i].get("canonical", True))
             # SUBSET BY RECORDING GROUP, NEVER BY BOUT. Bouts from one recording
             # are near-duplicates — it is why the split is grouped at all — so
@@ -568,7 +569,7 @@ class Trainer:
                     # Kept because it is what every earlier history recorded, so
                     # old and new runs can still be lined up — but it is a single
                     # dropout-active minibatch and is not the training loss.
-                    "train_minibatch": round(loss.item(), 4),
+                    "train_minibatch": round(loss.item() * self.accumulate, 4),
                 })
                 print(
                     f"   step {step+1:5d}  train {train_loss:.4f}  val {val:.4f}  "

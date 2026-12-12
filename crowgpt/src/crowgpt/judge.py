@@ -116,9 +116,17 @@ class BirdNetJudge:
         self.crow_min = crow_min
         return values
 
+    def confidences_with_species(self, clips):
+        """(score, species common name) per clip, in order."""
+        if hasattr(self.birdnet, "confidence_with_species"):
+            pairs, crow_min = self.birdnet.confidence_with_species(clips)
+            self.crow_min = crow_min
+            return pairs
+        return [(v, None) for v in self.confidences(clips)]
+
     def confidence(self, samples, sr=SAMPLE_RATE):
-        value = self.confidences([samples])[0]
-        return (value if value is not None else 0.0), None
+        value, species = self.confidences_with_species([samples])[0]
+        return (value if value is not None else 0.0), species
 
 
 class NgramIndex:
@@ -259,13 +267,15 @@ class Judgement:
         results = {}
         for name, entries in arms.items():
             scores, correct = [], 0
-            batch = self.judge.confidences([samples for _, samples in entries])
-            for (slug, samples), confidence in zip(entries, batch):
+            batch = self.judge.confidences_with_species([samples for _, samples in entries])
+            for (slug, samples), (confidence, called) in zip(entries, batch):
                 confidence = confidence if confidence is not None else 0.0
                 scores.append(confidence)
+                if called and called.lower().replace(" ", "-") == slug.lower():
+                    correct += 1
                 if name in ("A_real", "C_generated"):
                     clips.append({"arm": name, "species": slug, "audio": samples,
-                                  "conf": round(confidence, 3), "called": None})
+                                  "conf": round(confidence, 3), "called": called})
             scores = np.array(scores)
             results[name] = {
                 "n": len(entries),
@@ -287,12 +297,14 @@ class Judgement:
         copying; generated at or below it is not.
         """
         n_codebooks = self.sampler.vocabulary.n_codebooks
+        train_prefix = int(self.train_set.manifest.get("prefix_len", 2))
+        test_prefix = int(self.test_set.manifest.get("prefix_len", train_prefix))
         canonical = [
-            self.train_set.sequence(i)[2:-1]
+            self.train_set.sequence(i)[train_prefix:-1]
             for i in range(len(self.train_set))
             if self.train_set.records[i]["canonical"]
         ]
-        held_out = [self.test_set.sequence(i)[2:-1] for i in range(len(self.test_set))]
+        held_out = [self.test_set.sequence(i)[test_prefix:-1] for i in range(len(self.test_set))]
         if generated is None:
             generated = [
                 self.sampler.tokens(slug, seed=int(self.rng.integers(2**31)),

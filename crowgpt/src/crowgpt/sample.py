@@ -288,13 +288,17 @@ class Sampler:
                 nxt = torch.tensor([[token]], device=self.device, dtype=torch.long)
             else:
                 window = sequence[:, -self.config.block_size:]
-                logits, _ = self.model(window)
+                offset = max(0, sequence.size(1) - self.config.block_size)
+                logits, _ = self.model(window, offset=offset) if offset else self.model(window)
                 step = logits[:, -1, :].float()
-                step = step.masked_fill(self.legal.forbidden[window.size(1)], float("-inf"))
-                # EOS is legal at frame boundaries and must not be taken: the
-                # length is the coarse stream's to decide, and an early stop here
-                # would truncate audio whose structure was already fixed.
-                step[:, self.vocabulary.eos] = float("-inf")
+                # Mask explicitly to the current codebook stage rather than
+                # indexing `forbidden[window.size(1)]`, which pins to one stage
+                # once `sequence` reaches `block_size`.
+                lo = stage * CODEBOOK_SIZE
+                hi = lo + CODEBOOK_SIZE
+                allowed = torch.zeros(step.size(-1), dtype=torch.bool, device=self.device)
+                allowed[lo:hi] = True
+                step = step.masked_fill(~allowed, float("-inf"))
                 step = step / max(temperature, 1e-5)
                 if top_k:
                     kept = min(top_k, int((~torch.isinf(step)).sum().item()))
@@ -501,9 +505,12 @@ class Sampler:
             raise SystemExit("unigram control needs token_dir")
         dataset = TokenDataset(self.token_dir, "train")
         n_codebooks = self.vocabulary.n_codebooks
+        # Stored TokenDataset sequences do not contain spliced channel tokens,
+        # so slice using the disk manifest's prefix_len rather than the checkpoint's.
+        stored_prefix = int(dataset.manifest.get("prefix_len", 2))
         counts = np.ones((n_codebooks, 1024))
         for i in range(min(len(dataset), 4000)):
-            sequence = dataset.sequence(i)[self.vocabulary.prefix_len : -1]
+            sequence = dataset.sequence(i)[stored_prefix : -1]
             usable = (sequence.size // n_codebooks) * n_codebooks
             if usable == 0:
                 continue

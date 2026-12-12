@@ -58,25 +58,37 @@ class Evaluation:
         self.ambience.rng = np.random.default_rng(condition["ambience"])
         return self.ambience.place(clip)
 
-    def real_arm(self):
+    def _raw_real_bouts(self):
         held = {row["group_key"] for row in self.test.records}
         by_species = {}
         for row in self.store.index:
             if row["group_key"] in held:
                 by_species.setdefault(row["species"], []).append(row)
-        clips = []
+        bouts = []
         for condition in self.conditions.items:
             pool = by_species.get(condition["species"]) or []
             if not pool:
-                clips.append(None)
+                bouts.append(None)
                 continue
             row = pool[condition["seed"] % len(pool)]
-            clips.append(self._place(normalise(self.store.audio(row)), condition))
-        return clips
+            bouts.append(normalise(self.store.audio(row)))
+        return bouts
 
-    def codec_arm(self, codec, real_clips):
-        return [None if c is None else self._place(codec.roundtrip(c)[0][: c.size], cond)
-                for c, cond in zip(real_clips, self.conditions.items)]
+    def real_arm(self):
+        self._last_raw_bouts = self._raw_real_bouts()
+        return [
+            None if b is None else self._place(b, cond)
+            for b, cond in zip(self._last_raw_bouts, self.conditions.items)
+        ]
+
+    def codec_arm(self, codec, real_clips=None):
+        # Roundtrip raw normalised bouts BEFORE placing in ambience once, so Arm B
+        # does not get double-placed ambience on top of already-placed Arm A clips.
+        raw = getattr(self, "_last_raw_bouts", None) or self._raw_real_bouts()
+        return [
+            None if b is None else self._place(codec.roundtrip(b)[0][: b.size], cond)
+            for b, cond in zip(raw, self.conditions.items)
+        ]
 
     def model_arm(self, sampler, on_progress=None):
         clips = []
@@ -133,7 +145,11 @@ def compare(results, key="mean_conf_values"):
     models = {n: v for n, v in results.items() if key in v}
     if len(models) < 2:
         return {}
-    best = max(models, key=lambda n: np.mean(models[n][key]))
+    def _mean(vals):
+        present = [v for v in vals if v is not None]
+        return float(np.mean(present)) if present else float("-inf")
+
+    best = max(models, key=lambda n: _mean(models[n][key]))
     out = {"best": best, "against": {}}
     for name, value in models.items():
         if name == best:

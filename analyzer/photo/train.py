@@ -131,8 +131,14 @@ class Validation:
         self.atlas = atlas
 
     def metrics(self):
-        folds = StratifiedKFold(n_splits=FOLDS, shuffle=True, random_state=0)
-        image = np.log(cross_val_predict(new_classifier(), self.vectors, self.labels, cv=folds, method="predict_proba"))
+        from sklearn.model_selection import StratifiedGroupKFold
+
+        groups = np.array([p.recordist or f"anon:{p.asset_id}" for p in self.photos])
+        folds = StratifiedGroupKFold(n_splits=FOLDS, shuffle=True, random_state=0)
+        image = cross_val_predict(
+            new_classifier(), self.vectors, self.labels,
+            cv=folds, groups=groups, method="predict_log_proba",
+        )
         location = np.array([self._location(p) for p in self.photos])
         return {
             "photos_per_species": {c: int(np.sum(self.labels == i)) for i, c in enumerate(self.classes)},

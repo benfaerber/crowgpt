@@ -106,16 +106,17 @@ def _crow_grid(path, duration):
     return grid, window
 
 
-def _keepable(y, sr, grid, window, meta, offset=0.0, own_until=float("inf"),
-              tail_cut=float("inf")):
+def _keepable(y, sr, grid, window, meta, offset=0.0, own_from=0.0,
+              own_until=float("inf"), tail_cut=float("inf")):
     """Bouts from one loaded span, filtered and cut.
 
     `y` and `grid` cover the same span; bout times from the segmenter are
     local to it. `offset` places the span in recording time — bout records
-    carry GLOBAL start times, and ownership (`own_until`) and the tail trim
-    are judged globally so a sliced file behaves like a whole one. A bout
-    whose global midpoint falls at or past `own_until` is left for the next
-    slice, which holds it in full thanks to the overlap.
+    carry GLOBAL start times, and ownership (`[own_from, own_until)`) and the
+    tail trim are judged globally so a sliced file behaves like a whole one.
+    Each slice loads lead-in and trailing overlap, so every bout whose global
+    midpoint lands in `[own_from, own_until)` is seen whole by its single
+    owning slice and never duplicated or truncated.
     """
     # The cap is overridable for the long-context arm (0067): 3 s bouts
     # discard between-call structure by construction, and raising the cap at
@@ -129,7 +130,7 @@ def _keepable(y, sr, grid, window, meta, offset=0.0, own_until=float("inf"),
     dropped_conf = dropped_tail = 0
     for start, end in bouts:
         g_mid = (start + end) / 2 + offset
-        if g_mid >= own_until:
+        if g_mid < own_from or g_mid >= own_until:
             continue
         idx = min(int(((start + end) / 2) // window), len(grid) - 1)
         if grid[idx] < CONF["CROW_MIN_CONF"]:
@@ -186,19 +187,20 @@ def _analyse_sliced(path, duration, meta):
         else duration
     totals = {"kept": [], "audio": [], "n_units": 0, "n_bouts": 0,
               "dropped_conf": 0, "dropped_tail": 0}
-    offset = 0.0
-    while offset < duration:
-        span = min(SLICE_SEC + SLICE_OVERLAP_SEC, duration - offset)
+    own_from = 0.0
+    while own_from < duration:
+        own_until = float("inf") if own_from + SLICE_SEC >= duration else own_from + SLICE_SEC
+        load_from = max(0.0, own_from - SLICE_OVERLAP_SEC)
+        load_until = min(duration, (duration if own_until == float("inf") else own_until) + SLICE_OVERLAP_SEC)
+        span = load_until - load_from
         try:
             y, sr = librosa.load(path, sr=ANALYSIS_SR, mono=True,
-                                 offset=offset, duration=span)
+                                 offset=load_from, duration=span)
         except Exception as exc:
             return {"recording_id": meta["recording_id"],
                     "species": meta["species"], "error": str(exc)}
         if y.size == 0:
             break
-        last = offset + span >= duration
-        own_until = float("inf") if last else offset + SLICE_SEC
         try:
             with tempfile.NamedTemporaryFile(suffix=".wav") as slice_file:
                 sf.write(slice_file.name, y, int(sr), subtype="PCM_16")
@@ -206,11 +208,11 @@ def _analyse_sliced(path, duration, meta):
         except Exception as exc:
             return {"recording_id": meta["recording_id"],
                     "species": meta["species"], "error": str(exc)}
-        part = _keepable(y, sr, grid, window, meta, offset=offset,
-                         own_until=own_until, tail_cut=tail_cut)
+        part = _keepable(y, sr, grid, window, meta, offset=load_from,
+                         own_from=own_from, own_until=own_until, tail_cut=tail_cut)
         for key in totals:
             totals[key] += part[key]
-        offset += SLICE_SEC
+        own_from += SLICE_SEC
     return {
         "recording_id": meta["recording_id"],
         "species": meta["species"],

@@ -113,7 +113,10 @@ class TestFrozenEval:
     @pytest.fixture
     def model(self):
         torch.manual_seed(0)
-        return FlowDiT(Config(dim=8, n_layer=1, n_head=2, n_embd=16, max_frames=32))
+        m = FlowDiT(Config(dim=8, n_layer=1, n_head=2, n_embd=16, max_frames=32))
+        for parameter in m.parameters():
+            torch.nn.init.normal_(parameter, std=0.05)
+        return m
 
     @pytest.fixture
     def evaluator(self, batcher):

@@ -23,6 +23,24 @@ BIRDNET_VERSION = "2.4"
 ANALYSIS_FILTER = "hp300"
 
 CROW_TERMS = ("crow", "raven", "corvus", "jackdaw", "rook", "magpie")
+#: True Corvidae genera for crows, ravens, jackdaws, rooks, and magpies
+#: (excludes Bucorvus ground-hornbills, non-corvid "crowned" birds, fruitcrows,
+#: magpie-robins, magpie goose/tanager, and Brooks's Leaf Warbler).
+CORVID_GENERA = frozenset({
+    "corvus", "coloeus", "pica", "urocissa", "cissa", "cyanopica",
+    "dendrocitta", "crypsirina", "temnurus", "platysmurus", "ptilostomus",
+    "zavattariornis",
+})
+CORVID_WORDS = frozenset({"crow", "raven", "jackdaw", "rook", "magpie"})
+NON_CORVID_TERMS = (
+    "crowned", "fruitcrow", "firecrown", "drongo", "magpie-robin",
+    "magpie robin", "magpie goose", "magpie tanager", "magpie-lark",
+    "magpie lark", "magpie shrike", "bucorvus", "brooks",
+)
+#: Minimum probability for a multi-label OvR head to assign a headline call_type.
+#: Below this floor, all binary heads voted "not present" so predict() abstains
+#: (`None`) rather than argmaxing a ~0.07 noise score into a call type.
+MULTI_LABEL_MIN = 0.50
 CROW_MIN_CONF = 0.25
 # Below the gate but worth a human's three seconds.
 #

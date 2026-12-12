@@ -141,18 +141,32 @@ class SelfAttention(nn.Module):
             else:
                 q, k = apply_rope(q, k, positions=rope_pos, base=self.rope_base)
 
+        attn_mask = None
         if cache is not None:
             if cache:
                 k = torch.cat([cache[0], k], dim=2)
                 v = torch.cat([cache[1], v], dim=2)
             cache[:] = [k, v]
-            # Square only on the priming pass, when q and k are the same length.
-            causal = q.size(2) == k.size(2) and q.size(2) > 1
+            t_q, t_k = q.size(2), k.size(2)
+            if t_q == 1:
+                causal = False
+            elif t_q == t_k:
+                causal = True
+            else:
+                # Multi-token prefill into a non-empty KV cache needs a
+                # rectangular lower-triangular mask so query i only attends
+                # to keys 0 .. (t_past + i), never to future tokens in the chunk.
+                t_past = t_k - t_q
+                q_pos = torch.arange(t_past, t_k, device=q.device)[:, None]
+                k_pos = torch.arange(t_k, device=q.device)[None, :]
+                attn_mask = k_pos <= q_pos
+                causal = False
         else:
             causal = True
 
         out = F.scaled_dot_product_attention(
-            q, k, v, dropout_p=self.dropout if self.training else 0.0, is_causal=causal
+            q, k, v, attn_mask=attn_mask,
+            dropout_p=self.dropout if self.training else 0.0, is_causal=causal,
         )
         out = out.transpose(1, 2).contiguous().view(batch, time, channels)
         return self.resid_drop(self.proj(out))

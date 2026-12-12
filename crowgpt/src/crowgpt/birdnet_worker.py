@@ -58,8 +58,25 @@ def constants():
     # thresholds, not birdnet: no model load, so no muted stdout either.
     sys.path.insert(0, str(REPO))
     from analyzer import thresholds
-    return (thresholds.CROW_TERMS, thresholds.CROW_MIN_CONF,
+    return (thresholds.CORVID_GENERA, thresholds.CORVID_WORDS,
+            thresholds.NON_CORVID_TERMS, thresholds.CROW_MIN_CONF,
             thresholds.CANDIDATE_MIN_CONF)
+
+
+def _is_corvid(detection, genera, words, non_corvid):
+    import re
+
+    common = (detection.get("common_name") or "").strip()
+    if not common:
+        return False
+    sci = (detection.get("scientific_name") or "").strip()
+    blob = f"{common} {sci}".lower()
+    if any(bad in blob for bad in non_corvid):
+        return False
+    if sci:
+        return sci.split()[0].lower() in genera
+    tokens = {tok for tok in re.split(r"[^a-z]+", common.lower()) if tok}
+    return bool(tokens & words)
 
 
 def wavs_in(directory):
@@ -70,7 +87,7 @@ def wavs_in(directory):
 def cmd_confidence(args):
     from birdnetlib import Recording
 
-    terms, crow_min, candidate_min = constants()
+    genera, words, non_corvid, crow_min, candidate_min = constants()
     out = []
     for path in wavs_in(args.dir):
         with open(os.devnull, "w") as null, contextlib.redirect_stdout(null):
@@ -78,8 +95,7 @@ def cmd_confidence(args):
             recording.analyze()
         best, species = 0.0, None
         for detection in recording.detections:
-            name = f"{detection.get('common_name','')} {detection.get('scientific_name','')}".lower()
-            if any(term in name for term in terms) and float(detection["confidence"]) > best:
+            if _is_corvid(detection, genera, words, non_corvid) and float(detection["confidence"]) > best:
                 best, species = float(detection["confidence"]), detection.get("common_name")
         out.append({"file": path.name, "confidence": best, "species": species})
     return {"crow_min": crow_min, "results": out}

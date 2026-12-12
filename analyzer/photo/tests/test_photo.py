@@ -133,9 +133,15 @@ def test_crop_is_a_square_with_a_margin_around_the_bird():
 
 
 def test_crop_stays_inside_the_frame_for_a_bird_at_the_edge():
-    image = Image.new("RGB", (1200, 800))
-    assert square_crop(image, BirdBox(0, 0, 100, 200, 0.9, 1)).size == (240, 240)
-    assert square_crop(image, BirdBox(100, 0, 300, 790, 0.9, 1)).size == (800, 800)
+    # Fill with a non-black color so out-of-frame Pillow black padding is caught.
+    image = Image.new("RGB", (1200, 800), color=(42, 128, 200))
+    corner = square_crop(image, BirdBox(0, 0, 100, 200, 0.9, 1))
+    assert corner.size == (240, 240)
+    assert corner.getpixel((0, 0)) == (42, 128, 200)
+    tall = square_crop(image, BirdBox(100, 0, 300, 790, 0.9, 1))
+    assert tall.size == (800, 800)
+    assert tall.getpixel((0, 0)) == (42, 128, 200)
+    assert tall.getpixel((799, 799)) == (42, 128, 200)
 
 
 def test_no_bird_means_the_whole_frame():
