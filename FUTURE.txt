@@ -23,17 +23,22 @@ when it has a shape and a reason to happen now.
     0.916, food 0.873, sky 0.944; flying-versus-perched (0.978, 8 flying) and
     arrival (0.956, 5 arrivals) underpowered. In order:
 
-      - Take-off shortens the caw, within-clip: TRIED, NOT ANSWERED (0130,
-        2026-12-11). The index's take-off candidates were checked on blind
-        contact sheets and 7 of 109 were real (decoys held an event 8% of
-        the time), leaving three take-offs with caws on both sides. The
-        question stays open. What it needs first is a take-off finder that
-        beats the decoy rate, tuned on 0130's 269 double-coded sheets (19
-        verified events, `experiments/0130-takeoff-within-clip/labels.json`):
-        a track that leaves its perch by several body lengths with the
-        flying reading held, not a flicker in the crop reading. Only then
-        render sheets again. Inside a clip a caw measures 1.4 ms wider per
-        dB louder, which the test must subtract.
+      - Take-off shortens the caw, within-clip: TRIED TWICE, NOT ANSWERED
+        (0130 on 2026-12-11, 0131 on 2026-12-12). 0129's take-off reading
+        was right 6% of the time. 0131's box-reading finder
+        (`experiments/0131-takeoff-finder/finder.py`: a track holds still,
+        travels, leaves its place empty) is right 27% of the time on fresh
+        blind sheets, and on another 28% the bird did fly but came down
+        again within six seconds. Verified take-offs with caws on both
+        sides: 12, from 7 uploaders; the test needs 20 uploaders. The
+        limit is now the corpus: every event the finder proposes with caws
+        both sides comes from 21 uploaders. Next, in this order: decide
+        whether a hop-flight counts as a take-off for this question; then
+        either drop the steady-camera restriction (it removes two thirds
+        of the clips, and needs the camera's movement taken out of the
+        boxes) or fit a finder on the 511 double-coded sheets (65 verified
+        events) for recall. Inside a clip a caw measures 1.4-1.8 ms wider
+        per dB louder, which the test must subtract.
       - Check the other index event lists the same way before building on
         them: the 1,195 steady-camera arrivals and the 58 raptor entries
         have never been looked at either. Sixty sheets each, double coded,

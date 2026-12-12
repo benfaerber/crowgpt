@@ -1,0 +1,195 @@
+{
+ "finder": "partly",
+ "sheets": {
+  "sample takeoff": {
+   "sheets": 60,
+   "uploaders": 44,
+   "verified_as_proposed": 16,
+   "verified_uploaders": 15,
+   "verified_as_the_other_kind": 0,
+   "either_coder_saw_an_event": 35,
+   "both_coders_saw_nothing": 20
+  },
+  "sample landing": {
+   "sheets": 40,
+   "uploaders": 34,
+   "verified_as_proposed": 10,
+   "verified_uploaders": 9,
+   "verified_as_the_other_kind": 1,
+   "either_coder_saw_an_event": 29,
+   "both_coders_saw_nothing": 10
+  },
+  "heard takeoff": {
+   "sheets": 43,
+   "uploaders": 21,
+   "verified_as_proposed": 16,
+   "verified_uploaders": 9,
+   "verified_as_the_other_kind": 0,
+   "either_coder_saw_an_event": 32,
+   "both_coders_saw_nothing": 6
+  },
+  "heard landing": {
+   "sheets": 49,
+   "uploaders": 26,
+   "verified_as_proposed": 16,
+   "verified_uploaders": 10,
+   "verified_as_the_other_kind": 1,
+   "either_coder_saw_an_event": 27,
+   "both_coders_saw_nothing": 15
+  },
+  "decoy": {
+   "sheets": 50,
+   "either_coder_saw_an_event": 7,
+   "verified_event": 5
+  },
+  "coders_agree_on_event": 0.9338842975206612
+ },
+ "loudness_slope_ms_per_db": 1.8448574236337003,
+ "control_clips_with_caws": 542,
+ "takeoff_caw_width": {
+  "events_verified": 38,
+  "events_with_caws_both_sides": 12,
+  "loudness_change_db": 0.02000000000000135,
+  "paired": {
+   "uploaders": 7,
+   "median": -0.009949999999999987,
+   "mean": -0.02746857142857143,
+   "share_below_zero": 0.7142857142857143,
+   "interval": [
+    -0.08480000000000001,
+    0.0
+   ],
+   "p": 0.109375
+  },
+  "against_drift": {
+   "pretend_median": 0.0,
+   "pretend_uploaders": 137,
+   "p": 0.001998001998001998
+  },
+  "loudness_out": {
+   "uploaders": 7,
+   "median": -0.005485445034806436,
+   "mean": -0.02763078710632094,
+   "share_below_zero": 0.7142857142857143,
+   "interval": [
+    -0.08782556617475927,
+    0.0017055112574676477
+   ],
+   "p": 0.1484375
+  },
+  "verdict": "underpowered"
+ },
+ "landing_caw_width": {
+  "events_verified": 27,
+  "events_with_caws_both_sides": 8,
+  "loudness_change_db": -1.7908333333333335,
+  "paired": {
+   "uploaders": 6,
+   "median": 0.002491666666666663,
+   "mean": -0.004161111111111111,
+   "share_below_zero": 0.5,
+   "interval": [
+    -0.044875,
+    0.029900000000000003
+   ],
+   "p": 0.5
+  },
+  "against_drift": {
+   "pretend_median": 0.0,
+   "pretend_uploaders": 134,
+   "p": 0.2627372627372627
+  },
+  "loudness_out": {
+   "uploaders": 6,
+   "median": -0.0023864438376581107,
+   "mean": -0.00425899104664279,
+   "share_below_zero": 0.5,
+   "interval": [
+    -0.04757771612562337,
+    0.03718718682335312
+   ],
+   "p": 0.578125
+  },
+  "verdict": "underpowered"
+ },
+ "takeoff_other_measures": {
+  "dur_s": {
+   "paired": {
+    "uploaders": 7,
+    "median": 4.999999999999449e-05,
+    "mean": -0.019369285714285707,
+    "share_below_zero": 0.42857142857142855,
+    "interval": [
+     -0.07979999999999998,
+     0.01999999999999999
+    ],
+    "p": 0.6875,
+    "p_holm": 1.0
+   },
+   "loudness_out": {
+    "uploaders": 7,
+    "median": -0.002344840650865077,
+    "mean": -0.019456074977086926,
+    "share_below_zero": 0.5714285714285714,
+    "interval": [
+     -0.07044283431439684,
+     0.01998025914412319
+    ],
+    "p": 0.578125
+   },
+   "slope_per_db": 0.0009870427938399946
+  },
+  "f0_med_hz": {
+   "paired": {
+    "uploaders": 7,
+    "median": -29.100000000000023,
+    "mean": 31.14928571428578,
+    "share_below_zero": 0.5714285714285714,
+    "interval": [
+     -67.59999999999991,
+     137.30000000000007
+    ],
+    "p": 0.6875,
+    "p_holm": 1.0
+   },
+   "loudness_out": {
+    "uploaders": 7,
+    "median": -4.087317163750285,
+    "mean": 30.766924044434553,
+    "share_below_zero": 0.5714285714285714,
+    "interval": [
+     -81.37575887680357,
+     137.21302902716633
+    ],
+    "p": 0.6875
+   },
+   "slope_per_db": 4.348548641687377
+  },
+  "harmonic_ratio": {
+   "paired": {
+    "uploaders": 7,
+    "median": 0.025250000000000106,
+    "mean": 0.0780664285714286,
+    "share_below_zero": 0.14285714285714285,
+    "interval": [
+     0.004125000000000045,
+     0.10310000000000002
+    ],
+    "p": 0.046875,
+    "p_holm": 0.140625
+   },
+   "loudness_out": {
+    "uploaders": 7,
+    "median": 0.02282994091043466,
+    "mean": 0.07815435928982455,
+    "share_below_zero": 0.14285714285714285,
+    "interval": [
+     0.002058156709434304,
+     0.0936197685251734
+    ],
+    "p": 0.046875
+   },
+   "slope_per_db": -0.0010000244171758038
+  }
+ }
+}
