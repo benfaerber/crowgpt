@@ -69,13 +69,13 @@ class Evidence:
     """Everything the tests draw on: caws by clip, the index's events by
     clip, the control clips and the loudness slopes fitted inside them."""
 
-    def __init__(self):
+    def __init__(self, clips: list[dict] | None = None):
         heard = json.loads((OUT_DIR / "caws.json").read_text())
         self.caws = {key: ClipCaws(row["caws"]) for key, row in heard.items()}
-        candidates = Candidates.load()
-        self.index_events = {clip["key"]: [moment["t"] for moment in clip["events"]] for clip in candidates.clips}
-        self.seconds = {clip["key"]: clip["seconds"] for clip in candidates.clips}
-        self.controls = [clip for clip in candidates.controls if len(self.caws.get(clip["key"], ()))]
+        clips = Candidates.load().clips if clips is None else clips
+        self.index_events = {clip["key"]: [moment["t"] for moment in clip["events"]] for clip in clips}
+        self.seconds = {clip["key"]: clip["seconds"] for clip in clips}
+        self.controls = [clip for clip in clips if not clip["events"] and len(self.caws.get(clip["key"], ()))]
         self.slopes = {name: self._slope(name) for name in (PRIMARY, *OTHER_MEASURES)}
 
     def _slope(self, name: str) -> float:
@@ -158,9 +158,9 @@ class Comparison:
 
 
 class Report:
-    def __init__(self):
-        self.codings = Codings.load()
-        self.evidence = Evidence()
+    def __init__(self, codings: Codings | None = None, evidence: Evidence | None = None):
+        self.codings = codings or Codings.load()
+        self.evidence = evidence or Evidence()
 
     def three_tests(self, kind: str, direction: str, rules: Rules = Rules(), events=None) -> dict:
         events = self.codings.verified(kind) if events is None else events
