@@ -50,6 +50,7 @@ RATE = 22050
 F0_MEDIAN, HARMONIC_RATIO = 3, 13
 EDGE_S = 0.06
 REPORT_EVERY_S = 20
+QUIETEST = 1e-4
 
 
 class CrowBand:
@@ -67,8 +68,8 @@ class CrowBand:
         around = self.envelope[int(window[0] * self.per_second):int(window[1] * self.per_second)]
         if not len(caw) or not len(around):
             return 0.0
-        floor = max(float(np.percentile(around, 10)), 1e-7)
-        return round(20.0 * float(np.log10(max(float(caw.max()), 1e-7) / floor)), 2)
+        floor = max(float(np.percentile(around, 10)), QUIETEST)
+        return round(20.0 * float(np.log10(max(float(caw.max()), QUIETEST) / floor)), 2)
 
 
 class Listener:
