@@ -60,7 +60,13 @@ def main(argv=None) -> int:
                 "SELECT key, core_mapping FROM label_defs WHERE trains = 1")}
     rows = con.execute(
         "SELECT m.storage_ref AS ref, l.call_type AS call_type "
-        "FROM labels l JOIN media m ON l.media_id = m.id WHERE l.species = ?",
+        "FROM labels l "
+        "JOIN media m ON l.media_id = m.id "
+        "JOIN captures c ON l.capture_id = c.id "
+        "WHERE l.species = ? "
+        "  AND COALESCE(c.generator_excluded, 0) = 0 "
+        "  AND COALESCE(l.label_source, 'human') != 'visitor' "
+        "  AND NOT EXISTS (SELECT 1 FROM capture_merges cm WHERE cm.part_capture_id = c.id)",
         (common_name,)).fetchall()
     con.close()
 
@@ -103,14 +109,18 @@ def main(argv=None) -> int:
     manifest = ({"recordings": []} if not manifest_path.exists()
                 else json.loads(manifest_path.read_text()))
     manifest.setdefault("slug", args.slug)
-    seen = {rec["path"] for rec in manifest.get("recordings", [])}
-    added = [r for r in field_recs if r["path"] not in seen]
-    manifest.setdefault("recordings", []).extend(added)
+    by_path = {rec["path"]: rec for rec in manifest.get("recordings", [])}
+    added = 0
+    for rec in field_recs:
+        if rec["path"] not in by_path:
+            added += 1
+        by_path[rec["path"]] = rec
+    manifest["recordings"] = list(by_path.values())
     meta = {k: v for k, v in manifest.items() if k != "recordings"}
     manifest_mod.write(manifest_path, manifest["recordings"], **meta)
 
     print(f"export {args.slug} ({common_name}): {len(field_recs)} labelled files, "
-          f"{len(added)} new -> {manifest_path}")
+          f"{added} new -> {manifest_path}")
     print(f"  manifest now has {len(manifest['recordings'])} recordings")
     print(f"  next: make train SLUG={args.slug}")
     return 0

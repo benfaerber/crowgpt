@@ -74,8 +74,9 @@ def build():
 
 
 def main():
+    from sklearn.pipeline import make_pipeline
+
     X, y, groups, classes, avg_events = build()
-    Xs = StandardScaler().fit_transform(X)
     n_splits = min(5, len(set(groups[np.isin(y, classes)])))
     cv = GroupKFold(n_splits=min(5, n_splits))
 
@@ -86,8 +87,8 @@ def main():
     }
 
     pred = cross_val_predict(
-        LogisticRegression(max_iter=3000, class_weight="balanced"),
-        Xs, y, cv=cv, groups=groups,
+        make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, class_weight="balanced")),
+        X, y, cv=cv, groups=groups,
     )
     out["multiclass"] = {
         "accuracy": round(float(accuracy_score(y, pred)), 3),
@@ -101,8 +102,8 @@ def main():
     for c in classes:
         yb = (y == c).astype(int)
         proba = cross_val_predict(
-            LogisticRegression(max_iter=3000, class_weight="balanced"),
-            Xs, yb, cv=cv, groups=groups, method="predict_proba",
+            make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, class_weight="balanced")),
+            X, yb, cv=cv, groups=groups, method="predict_proba",
         )[:, 1]
         ovr[c] = round(float(roc_auc_score(yb, proba)), 3)
     out["one_vs_rest_auc"] = ovr

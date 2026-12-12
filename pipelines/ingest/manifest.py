@@ -25,8 +25,10 @@ changed by the same commit. The tooling's vendored copy keeps its own stamp
 values; this side treats every non-field stamp as opaque.
 """
 
+import fcntl
 import json
 import os
+import tempfile
 from pathlib import Path
 
 FIELD = "field"
@@ -95,7 +97,21 @@ def write(path: Path, records, **meta):
     reader gets either the old manifest or the new one and never a fragment.
     """
     path.parent.mkdir(parents=True, exist_ok=True)
-    staging = path.with_name(path.name + ".incoming")
-    staging.write_text(json.dumps({**meta, "recordings": records}, indent=2))
-    os.replace(staging, path)
+    payload = json.dumps({**meta, "recordings": records}, indent=2)
+    dir_fd = os.open(path.parent, os.O_RDONLY)
+    try:
+        fcntl.flock(dir_fd, fcntl.LOCK_EX)
+        fd, staging = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as handle:
+                handle.write(payload)
+            os.replace(staging, path)
+        except Exception:
+            try:
+                os.unlink(staging)
+            except OSError:
+                pass
+            raise
+    finally:
+        os.close(dir_fd)
     return path

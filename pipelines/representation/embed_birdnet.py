@@ -93,21 +93,23 @@ def embed_all():
 
 
 def evaluate(X, y):
+    from sklearn.pipeline import make_pipeline
+
     classes = sorted(set(y))
-    Xs = StandardScaler().fit_transform(X)
     n_splits = min(5, min((y == c).sum() for c in classes))
     cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=0)
     out = {"embedder": "BirdNET", "n_clips": int(len(y)), "dim": int(X.shape[1]),
            "classes": {c: int((y == c).sum()) for c in classes}}
     for name, clf in [
-        ("knn", KNeighborsClassifier(n_neighbors=5)),
-        ("logreg", LogisticRegression(max_iter=3000, class_weight="balanced")),
+        ("knn", make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=5))),
+        ("logreg", make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, class_weight="balanced"))),
     ]:
-        pred = cross_val_predict(clf, Xs, y, cv=cv)
+        pred = cross_val_predict(clf, X, y, cv=cv)
         out[name] = {"accuracy": round(float(accuracy_score(y, pred)), 3),
                      "macro_f1": round(float(f1_score(y, pred, average="macro")), 3)}
     out["baseline_majority_acc"] = round(
         float(max((y == c).sum() for c in classes) / len(y)), 3)
+    Xs = StandardScaler().fit_transform(X)
     km = KMeans(n_clusters=len(classes), n_init=10, random_state=0).fit(Xs)
     out["silhouette_true_labels"] = round(float(silhouette_score(Xs, y)), 3)
     out["kmeans_ari"] = round(float(adjusted_rand_score(y, km.labels_)), 3)
@@ -115,8 +117,8 @@ def evaluate(X, y):
     for c in classes:
         yb = (y == c).astype(int)
         proba = cross_val_predict(
-            LogisticRegression(max_iter=3000, class_weight="balanced"),
-            Xs, yb, cv=cv, method="predict_proba")[:, 1]
+            make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, class_weight="balanced")),
+            X, yb, cv=cv, method="predict_proba")[:, 1]
         ovr[c] = round(float(roc_auc_score(yb, proba)), 3)
     out["one_vs_rest_auc"] = ovr
     return out

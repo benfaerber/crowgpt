@@ -180,15 +180,16 @@ def build_dataset():
 
 
 def separability(X, y, classes):
-    Xs = StandardScaler().fit_transform(X)
+    from sklearn.pipeline import make_pipeline
+
     n_splits = min(5, min((y == c).sum() for c in classes))
     cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=0)
     results = {}
     for name, clf in [
-        ("knn", KNeighborsClassifier(n_neighbors=5)),
-        ("logreg", LogisticRegression(max_iter=3000, class_weight="balanced")),
+        ("knn", make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=5))),
+        ("logreg", make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, class_weight="balanced"))),
     ]:
-        pred = cross_val_predict(clf, Xs, y, cv=cv)
+        pred = cross_val_predict(clf, X, y, cv=cv)
         results[name] = {
             "accuracy": round(float(accuracy_score(y, pred)), 3),
             "macro_f1": round(float(f1_score(y, pred, average="macro")), 3),
@@ -197,6 +198,7 @@ def separability(X, y, classes):
     results["baseline_majority_acc"] = round(
         float(max((y == c).sum() for c in classes) / len(y)), 3
     )
+    Xs = StandardScaler().fit_transform(X)
     km = KMeans(n_clusters=len(classes), n_init=10, random_state=0).fit(Xs)
     results["silhouette_true_labels"] = round(float(silhouette_score(Xs, y)), 3)
     results["kmeans_ari"] = round(float(adjusted_rand_score(y, km.labels_)), 3)

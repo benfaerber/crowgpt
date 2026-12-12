@@ -51,18 +51,30 @@ def to_wav(src: Path) -> Path:
     `analyzer` risks importing birdnet) or `fieldserver.core.transcode` (no rate
     or channel arguments, and this package must not import the server).
     """
+    formats = "wav,mp3,mov,matroska,ogg,flac,aac"
     probe = subprocess.run(
-        ["ffprobe", "-v", "quiet", "-show_streams", "-select_streams", "a",
+        ["ffprobe", "-v", "error", "-protocol_whitelist", "file",
+         "-format_whitelist", formats,
+         "-show_streams", "-select_streams", "a",
          "-of", "csv=p=0", str(src)],
-        capture_output=True, text=True)
+        capture_output=True, text=True, timeout=60)
+    if probe.returncode != 0:
+        raise ValueError(
+            f"ffprobe could not read {src.name}: "
+            f"{probe.stderr.strip()[:200] or f'exit {probe.returncode}'}")
     if not probe.stdout.strip():
         raise NoAudioTrack(f"{src.name} has no audio stream")
     tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
     tmp.close()
-    subprocess.run(
-        ["ffmpeg", "-v", "quiet", "-y", "-i", str(src),
-         "-ac", "1", "-ar", str(SAMPLE_RATE), tmp.name],
-        check=True)
+    try:
+        subprocess.run(
+            ["ffmpeg", "-nostdin", "-v", "error", "-y",
+             "-protocol_whitelist", "file", "-format_whitelist", formats,
+             "-i", str(src), "-ac", "1", "-ar", str(SAMPLE_RATE), tmp.name],
+            check=True, capture_output=True, timeout=180)
+    except Exception:
+        Path(tmp.name).unlink(missing_ok=True)
+        raise
     return Path(tmp.name)
 
 
@@ -126,6 +138,7 @@ class Model:
                 task="transcribe",
                 return_timestamps=True,
                 return_dict_in_generate=True,
+                output_logits=True,
                 output_scores=True,
                 # Whisper's own hallucination brakes. `condition_on_prev_tokens`
                 # off is the important one: it is the single biggest cause of the
@@ -155,26 +168,51 @@ class Model:
 
 
 def _mean_logprob(output) -> float | None:
-    """Whisper's own confidence, averaged over the decode.
+    """Whisper's own confidence, averaged over the decoded tokens.
 
-    Recorded so a bad transcript is visible in the data rather than only to
-    somebody who reads the words and thinks "that is not what I said".
-
-    The long-form path reports it per segment, which is the useful one — a memo
-    whose last twenty seconds were mumbled averages down and says so. Entirely
-    best-effort: `generate` hands scores back in more than one shape depending on
-    flags, and a missing confidence must never fail a job whose transcript is
-    perfectly good.
+    In HuggingFace `transformers` long-form generation, `output["segments"]`
+    carries `{"start", "end", "tokens", "idxs", "result"}` (not openai-whisper's
+    `avg_logprob` key), where `result` holds `sequences` and per-step `logits` /
+    `scores`. We also fall back to `avg_logprob` and `sequences_scores` if a
+    caller or future version provides them directly.
     """
     try:
         if isinstance(output, dict) and output.get("segments"):
-            # `segments` is a list per batch item; each segment carries its own
-            # average log-probability.
-            per_segment = [float(seg["avg_logprob"])
-                           for batch in output["segments"] for seg in batch
-                           if seg.get("avg_logprob") is not None]
-            if per_segment:
-                return sum(per_segment) / len(per_segment)
+            direct = [float(seg["avg_logprob"])
+                      for batch in output["segments"] for seg in batch
+                      if seg.get("avg_logprob") is not None]
+            if direct:
+                return sum(direct) / len(direct)
+            total_lp, total_toks = 0.0, 0
+            for batch in output["segments"]:
+                for seg in batch:
+                    res = seg.get("result")
+                    if not isinstance(res, dict):
+                        continue
+                    if res.get("sequences_scores") is not None:
+                        total_lp += float(res["sequences_scores"])
+                        total_toks += 1
+                        continue
+                    step_logits = res.get("logits") or res.get("scores")
+                    seqs = res.get("sequences")
+                    idxs = seg.get("idxs")
+                    if not step_logits or seqs is None or not idxs:
+                        continue
+                    seq_1d = seqs[0] if getattr(seqs, "ndim", 1) == 2 else seqs
+                    prompt_len = int(seq_1d.shape[-1]) - len(step_logits)
+                    lo, hi = idxs
+                    for pos in range(lo, hi):
+                        step = pos - prompt_len
+                        if 0 <= step < len(step_logits):
+                            logits = step_logits[step]
+                            if getattr(logits, "ndim", 1) == 2:
+                                logits = logits[0]
+                            lp = torch.nn.functional.log_softmax(logits.float(), dim=-1)
+                            tok = int(seq_1d[pos].item())
+                            total_lp += float(lp[tok].item())
+                            total_toks += 1
+            if total_toks > 0:
+                return total_lp / total_toks
         scores = getattr(output, "sequences_scores", None)
         if scores is not None and len(scores):
             return float(scores.mean())

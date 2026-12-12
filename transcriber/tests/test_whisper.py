@@ -62,15 +62,54 @@ class TestRendering:
             rendered.unlink(missing_ok=True)
 
     def test_a_file_with_no_sound_says_so(self, tmp_path):
-        """Its own exception type, for the reason the analyzer's has one: a
-        silent file failing as a raw subprocess error reads as 'the transcriber
-        crashed' when the truth is 'there is nothing here to listen to'."""
+        """A real video container with no audio stream raises NoAudioTrack,
+        whereas corrupt garbage raises ValueError (not misdiagnosed as silent)."""
         from transcriber import whisper
+
+        muted = tmp_path / "muted.mp4"
+        subprocess.run(
+            ["ffmpeg", "-nostdin", "-v", "error", "-y",
+             "-f", "lavfi", "-i", "color=c=black:s=16x16:d=0.2",
+             "-an", str(muted)],
+            check=True,
+        )
+        with pytest.raises(whisper.NoAudioTrack):
+            whisper.to_wav(muted)
 
         junk = tmp_path / "notaudio.wav"
         junk.write_bytes(b"this is not a RIFF file")
-        with pytest.raises(whisper.NoAudioTrack):
+        with pytest.raises(ValueError, match="ffprobe could not read"):
             whisper.to_wav(junk)
+
+
+class TestMeanLogprob:
+    def test_extracts_mean_logprob_from_hf_transformers_segment_results(self):
+        import torch
+        from transcriber import whisper
+
+        # Shape produced by transformers >= 4.40 / 5.x long-form generation:
+        # segments carry {start, end, tokens, idxs, result} with no avg_logprob key.
+        logits_step0 = torch.tensor([0.0, 4.0, 0.0])  # picks token 1
+        logits_step1 = torch.tensor([0.0, 0.0, 4.0])  # picks token 2
+        expected = float((
+            torch.log_softmax(logits_step0, dim=-1)[1]
+            + torch.log_softmax(logits_step1, dim=-1)[2]
+        ) / 2.0)
+        output = {
+            "sequences": torch.tensor([[0, 1, 2]]),
+            "segments": [[{
+                "start": 0.0,
+                "end": 1.0,
+                "tokens": torch.tensor([1, 2]),
+                "idxs": (1, 3),
+                "result": {
+                    "sequences": torch.tensor([0, 1, 2]),
+                    "logits": (logits_step0, logits_step1),
+                },
+            }]],
+        }
+        got = whisper._mean_logprob(output)
+        assert got == pytest.approx(expected, rel=1e-5)
 
 
 class TestLongForm:

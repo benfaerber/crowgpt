@@ -75,7 +75,9 @@ def _embed(item):
     return vec, sorted(labels)
 
 
-def per_class_auc(X, Y):
+def per_class_auc(X, Y, groups=None):
+    from sklearn.model_selection import StratifiedGroupKFold
+
     out = {}
     for c in CORE:
         yb = np.array([1 if c in s else 0 for s in Y])
@@ -83,11 +85,18 @@ def per_class_auc(X, Y):
         if pos < MIN_PER_CLASS or pos == len(yb):
             out[c] = None
             continue
-        n_splits = min(5, pos, len(yb) - pos)
-        cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=0)
-        clf = make_pipeline(StandardScaler(),
-                            LogisticRegression(max_iter=5000, class_weight="balanced"))
-        proba = cross_val_predict(clf, X, yb, cv=cv, method="predict_proba")[:, 1]
+        if groups is not None and len(set(groups[yb == 1])) >= 2 and len(set(groups[yb == 0])) >= 2:
+            n_splits = min(5, len(set(groups[yb == 1])), len(set(groups[yb == 0])))
+            cv = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=0)
+            clf = make_pipeline(StandardScaler(),
+                                LogisticRegression(max_iter=5000, class_weight="balanced"))
+            proba = cross_val_predict(clf, X, yb, cv=cv, groups=groups, method="predict_proba")[:, 1]
+        else:
+            n_splits = min(5, pos, len(yb) - pos)
+            cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=0)
+            clf = make_pipeline(StandardScaler(),
+                                LogisticRegression(max_iter=5000, class_weight="balanced"))
+            proba = cross_val_predict(clf, X, yb, cv=cv, method="predict_proba")[:, 1]
         out[c] = round(float(roc_auc_score(yb, proba)), 3)
     return out
 
@@ -106,33 +115,43 @@ def main():
             f"pointed here."
         )
     recs = json.loads(manifest_path.read_text())["recordings"]
-    items = [(r["path"], r["type"]) for r in recs if Path(r["path"]).exists()]
+    items = [(r["path"], r["type"], r.get("recordist") or r["path"])
+             for r in recs if Path(r["path"]).exists()]
     run = Run(f"train {args.slug}", ["embed"])
     print(f"train {args.slug}: embedding {len(items)} clips — {args.jobs} worker(s)",
           flush=True)
 
-    X, Y = [], []
-    if args.jobs <= 1:
-        _worker_init()
-        results = map(_embed, items)
-    else:
-        ex = ProcessPoolExecutor(max_workers=args.jobs, initializer=_worker_init)
-        results = ex.map(_embed, items, chunksize=4)
+    X, Y, G = [], [], []
     done = 0
     with run.stage("embed") as stage:
         stage.say(f"{len(items)} clips — {args.jobs} worker(s)")
-        for r in results:
-            done += 1
-            if r is not None:
-                X.append(r[0])
-                Y.append(r[1])
-            if done % 100 == 0:
-                stage.update(done, len(items))
+        if args.jobs <= 1:
+            _worker_init()
+            for path, typ, group in items:
+                r = _embed((path, typ))
+                done += 1
+                if r is not None:
+                    X.append(r[0])
+                    Y.append(r[1])
+                    G.append(group)
+                if done % 100 == 0:
+                    stage.update(done, len(items))
+        else:
+            with ProcessPoolExecutor(max_workers=args.jobs, initializer=_worker_init) as ex:
+                for (_, _, group), r in zip(items, ex.map(_embed, [(p, t) for p, t, _ in items], chunksize=4)):
+                    done += 1
+                    if r is not None:
+                        X.append(r[0])
+                        Y.append(r[1])
+                        G.append(group)
+                    if done % 100 == 0:
+                        stage.update(done, len(items))
     X = np.array(X)
+    groups = np.array(G)
     if len(X) < MIN_PER_CLASS * 2:
         sys.exit(f"Only {len(X)} labelled clips — too few to train a head.")
 
-    auc = per_class_auc(X, Y)
+    auc = per_class_auc(X, Y, groups=groups)
 
     # Final shippable model: multiclass logreg on the clean single-label subset.
     single = [(x, next(iter(s))) for x, s in zip(X, Y) if len(s) == 1]

@@ -58,18 +58,28 @@ def _worker_init():
         _ANALYZER = Analyzer()
 
 
-def window_for(by_start, second):
+def window_key_for(by_start, second):
     aligned = 3 * (second // 3)
     if aligned in by_start:
-        return by_start[aligned]
+        return aligned
     if not by_start:
         return None
     nearest = min(by_start, key=lambda w: abs(w - second))
-    return by_start[nearest] if abs(nearest - second) <= 3 else None
+    return nearest if abs(nearest - second) <= 3 else None
+
+
+def window_for(by_start, second):
+    key = window_key_for(by_start, second)
+    return by_start[key] if key is not None else None
 
 
 def _embed_file(item):
-    """(path, [(second, labels)]) -> [(pooled_vec, labels)] for that file."""
+    """(path, [(second, labels)]) -> [(pooled_vec, union_labels)] for that file.
+
+    Multiple 1s annotations falling into the same 3s BirdNET window are merged
+    into one row with the union of their labels, avoiding duplicate identical
+    feature vectors carrying conflicting labels.
+    """
     path, seglist = item
     try:
         with contextlib.redirect_stdout(DEVNULL):
@@ -80,14 +90,17 @@ def _embed_file(item):
         return []
     by_start = {int(round(s["start_time"])): np.array(s["embeddings"])
                 for s in rec.embeddings}
-    out = []
+    merged = defaultdict(set)
     for second, labels in seglist:
-        window = window_for(by_start, second)
-        if window is None:
+        key = window_key_for(by_start, second)
+        if key is None:
             continue
-        vec = pool(window)
+        merged[key].update(labels)
+    out = []
+    for key in sorted(merged):
+        vec = pool(by_start[key])
         if np.isfinite(vec).all():
-            out.append((vec, labels))
+            out.append((vec, sorted(merged[key])))
     return out
 
 
