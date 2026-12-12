@@ -114,6 +114,9 @@ def _process_alive(pid) -> bool:
         return False
     try:
         os.kill(int(pid), 0)
+    except PermissionError:
+        # EPERM means the process exists, just owned by another user.
+        return True
     except (OSError, TypeError, ValueError):
         return False
     return True
@@ -186,8 +189,10 @@ class CrawlStore(Database):
                 and (r["pid"] is not None or (r["created_at"] or "") < cutoff)
             ]
             conn.executemany(
-                "UPDATE jobs SET status = ?, error = ?, finished_at = ? WHERE id = ?",
-                [(ERROR, "interrupted — the process running this job exited", utc_now(), job_id)
+                "UPDATE jobs SET status = ?, error = ?, finished_at = ? "
+                "WHERE id = ? AND status IN (?, ?)",
+                [(ERROR, "interrupted — the process running this job exited", utc_now(),
+                  job_id, PENDING, RUNNING)
                  for job_id in stale],
             )
         return len(stale)

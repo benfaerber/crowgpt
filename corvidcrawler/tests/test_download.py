@@ -91,3 +91,38 @@ def test_bytes_in_flight_are_reported(tmp_path, quick):
     downloader(session).fetch("http://x/1", tmp_path / "1.mp3", on_bytes=lambda d, t: seen.append((d, t)))
 
     assert seen == [(6, 6)]
+
+
+def test_200_response_with_leftover_part_resets_progress_and_total(tmp_path, quick):
+    dest = tmp_path / "1.mp3"
+    (tmp_path / "1.mp3.part").write_bytes(b"OLD")
+    session = ScriptedSession([FakeResponse(status_code=200, body=b"NEWBODY", headers={"Content-Length": "7"})])
+    seen = []
+
+    assert downloader(session).fetch("http://x/1", dest, on_bytes=lambda d, t: seen.append((d, t))) is True
+    assert dest.read_bytes() == b"NEWBODY"
+    assert seen == [(7, 7)]
+
+
+def test_truncated_response_is_retried_not_promoted(tmp_path, quick):
+    dest = tmp_path / "1.mp3"
+    session = ScriptedSession([
+        FakeResponse(status_code=200, body=b"ID3", headers={"Content-Length": "10"}),
+        FakeResponse(status_code=206, body=b"1234567", headers={"Content-Length": "7"}),
+    ])
+
+    assert downloader(session).fetch("http://x/1", dest) is True
+    assert dest.read_bytes() == b"ID31234567"
+    assert len(session.calls) == 2
+
+
+def test_206_html_error_appended_to_part_is_rejected(tmp_path, quick):
+    dest = tmp_path / "1.mp3"
+    (tmp_path / "1.mp3.part").write_bytes(b"ID3")
+    session = ScriptedSession([
+        FakeResponse(status_code=206, body=b"<html>502</html>"),
+        FakeResponse(status_code=200, body=b"ID3FULL", headers={"Content-Length": "7"}),
+    ])
+
+    assert downloader(session).fetch("http://x/1", dest) is True
+    assert dest.read_bytes() == b"ID3FULL"

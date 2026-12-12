@@ -8,7 +8,10 @@ Neither archive publishes a rate limit. An unstated limit means we do not
 know, so both run well under a request a second.
 """
 
+import fcntl
 import json
+import os
+import tempfile
 import time
 from pathlib import Path
 from urllib.parse import urlparse
@@ -57,30 +60,56 @@ class Bucket:
         except (OSError, ValueError, AttributeError):
             return []
 
+    def _write_atomic(self, path: Path, payload: str) -> None:
+        fd, tmp = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as handle:
+                handle.write(payload)
+            os.replace(tmp, path)
+        except OSError:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+
     def wait(self, url) -> float:
         """Block until another request to this host is within budget.
 
         Returns the seconds waited, so a caller can report throttling instead
-        of merely looking slow.
+        of merely looking slow. Uses an advisory file lock + atomic replace so
+        concurrent crawlers share one clock without lost updates.
         """
         policy = policy_for(url)
         path = self._path(policy["host"])
         path.parent.mkdir(parents=True, exist_ok=True)
+        lock_path = path.with_suffix(path.suffix + ".lock")
 
-        now = time.time()
         allowed = max(1, int(policy["per_minute"]))
-        times = [t for t in self._read(path) if now - t < WINDOW_SECONDS]
         waited = 0.0
-        if len(times) >= allowed:
-            sleep_for = WINDOW_SECONDS - (now - min(times))
-            if sleep_for > 0:
-                self.sleeper(sleep_for)
-                waited = sleep_for
+        while True:
+            sleep_for = 0.0
+            with open(lock_path, "a+", encoding="utf-8") as lock_file:
+                fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
                 now = time.time()
-                times = [t for t in times if now - t < WINDOW_SECONDS]
-        times.append(now)
-        try:
-            path.write_text(json.dumps({"times": times[-allowed * 2:]}), encoding="utf-8")
-        except OSError:
-            pass
-        return waited
+                times = [t for t in self._read(path) if now - t < WINDOW_SECONDS]
+                if len(times) < allowed:
+                    times.append(now)
+                    self._write_atomic(path, json.dumps({"times": times[-allowed * 2:]}))
+                    return waited
+                sleep_for = max(0.0, WINDOW_SECONDS - (now - min(times)))
+            if sleep_for <= 0:
+                continue
+            before = time.time()
+            self.sleeper(sleep_for)
+            waited += sleep_for
+            after = time.time()
+            # If the sleeper did not advance wall-clock time (injected test fake),
+            # record the request and return instead of spinning forever.
+            if after - before < sleep_for * 0.5:
+                with open(lock_path, "a+", encoding="utf-8") as lock_file:
+                    fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+                    now = time.time()
+                    times = [t for t in self._read(path) if now - t < WINDOW_SECONDS]
+                    times.append(now)
+                    self._write_atomic(path, json.dumps({"times": times[-allowed * 2:]}))
+                return waited

@@ -115,14 +115,22 @@ def test_the_manifest_is_flushed_as_the_crawl_runs(tmp_path, manifest):
     job = crawl(tmp_path, manifest, [xc(i) for i in range(1, 6)], flush_every=2)
     original = job._flush
 
-    def spy(records):
-        seen.append(len(records))
-        return original(records)
+    def spy(records, **kwargs):
+        seen.append((len(records), bool(kwargs.get("partial"))))
+        return original(records, **kwargs)
 
     job._flush = spy
     job.run()
 
-    assert seen == [2, 4, 5]
+    assert seen == [(2, True), (4, True), (5, False)]
+
+
+def test_mid_crawl_flush_does_not_wipe_existing_records_from_same_source(tmp_path, manifest):
+    crawl(tmp_path, manifest, [xc(1), xc(2), xc(3)]).run()
+    job = crawl(tmp_path, manifest, [xc(10)])
+    job._flush([manifest.record("10", job.out_dir / "10.mp3", XENO_STAMP)], partial=True)
+    written = json.loads((tmp_path / "species" / "carrion-crow" / "manifest.json").read_text())
+    assert {"1", "2", "3", "10"}.issubset({r["id"] for r in written["recordings"]})
 
 
 def test_one_archive_leaves_the_others_records_alone(tmp_path, manifest):

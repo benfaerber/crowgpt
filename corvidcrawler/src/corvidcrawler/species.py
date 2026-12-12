@@ -78,7 +78,11 @@ class SpeciesCrawl:
         return source, query, total, XENO_STAMP
 
     def _plan_macaulay(self, source):
-        source = source or MacaulaySource(cache_dir=self.data / "cache", on_page=self._searched)
+        source = source or MacaulaySource(
+            downloader=self.downloader,
+            cache_dir=self.data / "cache",
+            on_page=self._searched,
+        )
         if self.csv:
             return source, self.csv, min(self.limit, source.count(self.csv)), MACAULAY_STAMP
         code = self.taxon or ebird_code(self.slug)
@@ -104,9 +108,21 @@ class SpeciesCrawl:
     def manifest_path(self) -> Path:
         return self.data / "species" / self.slug / "manifest.json"
 
-    def _flush(self, records):
+    def _flush(self, records, *, partial=False):
         previous = self.manifest.load(self.manifest_path).get("recordings", [])
-        merged, kept = self.manifest.merge_archive(previous, records, self.out_dir,
+        if partial:
+            # Mid-crawl checkpoint: upsert newly downloaded rows without wiping
+            # earlier records from this same source if the crawl gets killed.
+            fresh_keys = {(r.get("id"), r.get("path")) for r in records}
+            same_source_old = [
+                r for r in previous
+                if self.manifest.source_of(r, self.out_dir) == self.stamp
+                and (r.get("id"), r.get("path")) not in fresh_keys
+            ]
+            combined = list(records) + same_source_old
+        else:
+            combined = records
+        merged, kept = self.manifest.merge_archive(previous, combined, self.out_dir,
                                                    stamp=self.stamp)
         self.manifest.write(self.manifest_path, merged, slug=self.slug, gen=self.gen,
                             sp=self.sp, query=str(self.query))
@@ -152,10 +168,12 @@ class SpeciesCrawl:
                 ))
                 summary["records"] = len(records)
                 if len(records) % self.flush_every == 0:
-                    self._flush(records)
+                    self._flush(records, partial=True)
                 report.update(len(records), summary["downloaded"], self.total,
                               detail=self._detail(summary))
-            merged, kept = self._flush(records)
+            # If every download failed and zero records succeeded, do not wipe
+            # prior records for this source from the manifest.
+            merged, kept = self._flush(records, partial=(not records and summary["failed"] > 0))
             summary["in_manifest"], summary["from_other_sources"] = len(merged), len(kept)
             report.note(self.describe(summary))
         return summary

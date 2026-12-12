@@ -79,11 +79,18 @@ class Downloader:
                     return False
                 mode = "ab" if response.status_code == 206 and resume_from else "wb"
                 declared = response.headers.get("Content-Length")
-                total = (int(declared) + resume_from) if declared and declared.isdigit() else None
-                done = resume_from
+                declared_bytes = int(declared) if declared and declared.isdigit() else None
+                base = resume_from if mode == "ab" else 0
+                total = (declared_bytes + base) if declared_bytes is not None else None
+                done = base
+                first_chunk_head = b""
                 try:
                     with open(part, mode) as out:
                         for chunk in response.iter_content(chunk_size=65536):
+                            if not chunk:
+                                continue
+                            if len(first_chunk_head) < 64:
+                                first_chunk_head += chunk[: 64 - len(first_chunk_head)]
                             out.write(chunk)
                             done += len(chunk)
                             if on_bytes:
@@ -92,13 +99,19 @@ class Downloader:
                     self._backoff(attempt)
                     continue
 
-            if part.stat().st_size == 0:
+            size_now = part.stat().st_size if part.exists() else 0
+            if size_now == 0:
                 part.unlink(missing_ok=True)
                 return False
-            if self._is_error_page(part):
-                # A server under strain answers 200 with an HTML error body.
-                # No audio format starts with '<'.
+            if self._is_error_page(part) or first_chunk_head.lstrip()[:1] == b"<":
+                # A server under strain answers 200 (or even 206) with an HTML
+                # error body. No audio format starts with '<'.
                 part.unlink(missing_ok=True)
+                self._backoff(attempt)
+                continue
+            if total is not None and size_now < total:
+                # Truncated stream without raising — keep .part for resume on the
+                # next attempt instead of promoting a half-written file to dest.
                 self._backoff(attempt)
                 continue
             part.replace(dest)

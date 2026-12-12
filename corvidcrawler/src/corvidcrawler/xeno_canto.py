@@ -8,6 +8,7 @@ import requests
 
 from .download import default_user_agent
 from .errors import SourceError
+from .politeness import Bucket
 
 API_URL = "https://xeno-canto.org/api/3/recordings"
 
@@ -73,9 +74,10 @@ def build_query(params: dict) -> str:
 class XenoCantoSource:
     id = "xeno_canto"
 
-    def __init__(self, api_url=None, key=None):
+    def __init__(self, api_url=None, key=None, bucket=None):
         self.api_url = api_url or os.environ.get("XENOCANTO_API", API_URL)
         self.key = key if key is not None else os.environ.get("XENOCANTO_KEY", "")
+        self.bucket = bucket if bucket is not None else Bucket()
         self._cached_query = None
         self._cached_page_one = {}
 
@@ -88,6 +90,7 @@ class XenoCantoSource:
                 "No Xeno-canto API key configured. Get a free key at "
                 "https://xeno-canto.org/account and set XENOCANTO_KEY."
             )
+        self.bucket.wait(self.api_url)
         # The key rides in the query string, so it rides into the message of
         # every exception urllib3 raises on the way back. Raising *outside* the
         # except block leaves no unredacted original on __context__ for a

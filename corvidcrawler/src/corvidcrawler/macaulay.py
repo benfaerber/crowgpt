@@ -18,6 +18,7 @@ import requests
 from .download import Downloader, default_user_agent
 from .errors import SourceError
 from .pagecache import PageCache
+from .politeness import Bucket
 from .taxonomy import ebird_code
 
 SEARCH_URL = "https://search.macaulaylibrary.org/api/v2/search"
@@ -80,7 +81,8 @@ class MacaulaySearch:
     """
 
     def __init__(self, delay=1.0, retries=4, timeout=30, page_size=100,
-                 user_agent=None, session=None, cache_dir=None, on_page=None):
+                 user_agent=None, session=None, cache_dir=None, on_page=None,
+                 bucket=None):
         self.delay = delay
         self.retries = retries
         self.timeout = timeout
@@ -89,6 +91,7 @@ class MacaulaySearch:
         self.user_agent = user_agent or default_user_agent()
         self.cache_dir = Path(cache_dir) if cache_dir else None
         self.on_page = on_page
+        self.bucket = bucket if bucket is not None else Bucket()
 
     def _page(self, taxon_code, cursor, count=None) -> list:
         params = {
@@ -100,6 +103,7 @@ class MacaulaySearch:
         if cursor:
             params["initialCursorMark"] = cursor
         for attempt in range(self.retries):
+            self.bucket.wait(SEARCH_URL)
             try:
                 response = self.session.get(
                     SEARCH_URL, params=params,
