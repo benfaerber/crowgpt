@@ -1,0 +1,1729 @@
+{
+  "prereg_readme_sha256": "b304966bc566a403e87d402d2d15255c10cb63ef69aaacae4beafe8b4ebc1552",
+  "crowgpt_count_cut": {
+    "representation": "crowgpt_b4",
+    "threshold_p_several": 0.652,
+    "segments_below": 1897,
+    "segments": 2479,
+    "one_crow_precision_below": 0.9004,
+    "one_crow_recall": 0.8975
+  },
+  "primary1_background": {
+    "PRIMARY_bg_subtracted": {
+      "n": 36,
+      "pos": 21,
+      "neg": 15,
+      "groups": 35,
+      "auc": 0.7016,
+      "perm_p": 0.0574,
+      "perm_mean": 0.4817,
+      "n_perm_valid": 400
+    },
+    "pure_crow_matched_subset": {
+      "n": 36,
+      "pos": 21,
+      "neg": 15,
+      "groups": 35,
+      "auc": 0.7746,
+      "perm_p": 0.0175,
+      "perm_mean": 0.4935,
+      "n_perm_valid": 400
+    },
+    "crow_free_bg_only": {
+      "n": 36,
+      "pos": 21,
+      "neg": 15,
+      "groups": 35,
+      "auc": 0.6762,
+      "perm_p": 0.0823,
+      "perm_mean": 0.4907,
+      "n_perm_valid": 400
+    },
+    "s3_silent_bg_only": {
+      "n": 26,
+      "pos": 15,
+      "neg": 11,
+      "groups": 25,
+      "auc": 0.6182,
+      "perm_p": 0.202,
+      "perm_mean": 0.4896,
+      "n_perm_valid": 400
+    },
+    "s3_silent_bg_subtracted": {
+      "n": 26,
+      "pos": 15,
+      "neg": 11,
+      "groups": 25,
+      "auc": 0.6424,
+      "perm_p": 0.1496,
+      "perm_mean": 0.4875,
+      "n_perm_valid": 400
+    },
+    "s3_crow_probe_scored_on_bg_oof": {
+      "n": 36,
+      "pos": 21,
+      "neg": 15,
+      "groups": 35,
+      "auc": 0.7619,
+      "ci95": [
+        0.5871,
+        0.898
+      ],
+      "mw_p": 0.008509,
+      "pos_median": 1.0773,
+      "neg_median": -0.4915
+    },
+    "s3_bg_probe_scored_on_crow_oof": {
+      "n": 36,
+      "pos": 21,
+      "neg": 15,
+      "groups": 35,
+      "auc": 0.7587,
+      "ci95": [
+        0.5905,
+        0.906
+      ],
+      "mw_p": 0.009347,
+      "pos_median": -0.6184,
+      "neg_median": -1.2937
+    },
+    "s3_0104_single_bird_only": {
+      "n": 40,
+      "pos": 20,
+      "neg": 20,
+      "groups": 39,
+      "auc": 0.6925,
+      "perm_p": 0.0524,
+      "perm_mean": 0.5007,
+      "n_perm_valid": 400
+    },
+    "s3_0104_all48_crowd_residualised": {
+      "n": 48,
+      "pos": 27,
+      "neg": 21,
+      "groups": 47,
+      "auc": 0.8466,
+      "perm_p": 0.005,
+      "perm_mean": 0.5096,
+      "n_perm_valid": 400
+    }
+  },
+  "primary2_cross_transfer": {
+    "PRIMARY_0104_hawk_probe_to_0110_nonpred_perched_vs_flight_birdnet": {
+      "n": 104,
+      "pos": 69,
+      "neg": 35,
+      "groups": 89,
+      "auc": 0.5507,
+      "ci95": [
+        0.4398,
+        0.6654
+      ],
+      "mw_p": 0.401321,
+      "pos_median": -0.0754,
+      "neg_median": -0.2996
+    },
+    "food_only_vs_flight_birdnet": {
+      "n": 57,
+      "pos": 22,
+      "neg": 35,
+      "groups": 49,
+      "auc": 0.6221,
+      "ci95": [
+        0.4466,
+        0.7912
+      ],
+      "mw_p": 0.125356,
+      "pos_median": 1.0506,
+      "neg_median": -0.2996
+    },
+    "roost_only_vs_flight_birdnet": {
+      "n": 82,
+      "pos": 47,
+      "neg": 35,
+      "groups": 74,
+      "auc": 0.5173,
+      "ci95": [
+        0.3921,
+        0.6352
+      ],
+      "mw_p": 0.792936,
+      "pos_median": -0.1379,
+      "neg_median": -0.2996
+    },
+    "raptor_mobbing_vs_flight_birdnet": {
+      "n": 102,
+      "pos": 67,
+      "neg": 35,
+      "groups": 75,
+      "auc": 0.5407,
+      "ci95": [
+        0.4272,
+        0.6514
+      ],
+      "mw_p": 0.503103,
+      "pos_median": 0.0869,
+      "neg_median": -0.2996
+    },
+    "raptor_mobbing_vs_roost_birdnet": {
+      "n": 114,
+      "pos": 67,
+      "neg": 47,
+      "groups": 88,
+      "auc": 0.5237,
+      "ci95": [
+        0.4131,
+        0.6315
+      ],
+      "mw_p": 0.670124,
+      "pos_median": 0.0869,
+      "neg_median": -0.1379
+    },
+    "s1_perch_nonpred_perched_vs_flight": {
+      "n": 104,
+      "pos": 69,
+      "neg": 35,
+      "groups": 89,
+      "auc": 0.5449,
+      "ci95": [
+        0.407,
+        0.6751
+      ],
+      "mw_p": 0.457509,
+      "pos_median": 0.8622,
+      "neg_median": 0.6199
+    },
+    "s1_perch_food_only_vs_flight": {
+      "n": 57,
+      "pos": 22,
+      "neg": 35,
+      "groups": 49,
+      "auc": 0.639,
+      "ci95": [
+        0.4544,
+        0.8099
+      ],
+      "mw_p": 0.08085,
+      "pos_median": 1.2671,
+      "neg_median": 0.6199
+    },
+    "score_distributions_0110_and_0111": {
+      "raptor_mobbing": {
+        "n_events": 67,
+        "median_logit": 0.0869,
+        "iqr": [
+          -1.0106,
+          1.356
+        ],
+        "frac_perched_gt0": 0.5224
+      },
+      "roost_gathering": {
+        "n_events": 47,
+        "median_logit": -0.1379,
+        "iqr": [
+          -0.9813,
+          0.9243
+        ],
+        "frac_perched_gt0": 0.4043
+      },
+      "food_foraging": {
+        "n_events": 22,
+        "median_logit": 1.0506,
+        "iqr": [
+          -0.8775,
+          2.1821
+        ],
+        "frac_perched_gt0": 0.6364
+      },
+      "flight_contact": {
+        "n_events": 35,
+        "median_logit": -0.2996,
+        "iqr": [
+          -1.1314,
+          1.2233
+        ],
+        "frac_perched_gt0": 0.4571
+      },
+      "begging": {
+        "n_events": 33,
+        "median_logit": 1.9914,
+        "iqr": [
+          0.8218,
+          3.3568
+        ],
+        "frac_perched_gt0": 0.8788
+      },
+      "everyday_0111_seasonal": {
+        "n_recordings": 598,
+        "median_logit": 0.7802,
+        "iqr": [
+          -0.5133,
+          2.0522
+        ],
+        "frac_perched_gt0": 0.6455
+      }
+    }
+  },
+  "primary3_three_way_archive": {
+    "PRIMARY_birdnet_3way_and_pairs": {
+      "three_way_raw": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.6587,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6273,
+          "flying_predator": 0.6574,
+          "non_predator_adult": 0.6914
+        },
+        "perm_p": 0.015,
+        "perm_mean": 0.5044,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.6722,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6135,
+          "flying_predator": 0.7,
+          "non_predator_adult": 0.7031
+        },
+        "perm_p": 0.01,
+        "perm_mean": 0.5038,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.5445,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.5265,
+          "flying_predator": 0.5194,
+          "non_predator_adult": 0.5875
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.6301,
+            "perm_p": 0.1247,
+            "perm_mean": 0.4926,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.6602,
+            "perm_p": 0.0998,
+            "perm_mean": 0.491,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.4925,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.6223,
+            "perm_p": 0.0873,
+            "perm_mean": 0.4933,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.6334,
+            "perm_p": 0.0773,
+            "perm_mean": 0.4959,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.5594,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6472,
+            "perm_p": 0.1322,
+            "perm_mean": 0.5081,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6699,
+            "perm_p": 0.0973,
+            "perm_mean": 0.5074,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s1_perch_3way_and_pairs": {
+      "three_way_raw": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.7525,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.8353,
+          "flying_predator": 0.6815,
+          "non_predator_adult": 0.7407
+        },
+        "perm_p": 0.0025,
+        "perm_mean": 0.5004,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.7559,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.8485,
+          "flying_predator": 0.6648,
+          "non_predator_adult": 0.7545
+        },
+        "perm_p": 0.0025,
+        "perm_mean": 0.498,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.5445,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.5265,
+          "flying_predator": 0.5194,
+          "non_predator_adult": 0.5875
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.7032,
+            "perm_p": 0.0399,
+            "perm_mean": 0.4891,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.6968,
+            "perm_p": 0.0349,
+            "perm_mean": 0.4879,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.4925,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.7907,
+            "perm_p": 0.005,
+            "perm_mean": 0.4905,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.8159,
+            "perm_p": 0.0025,
+            "perm_mean": 0.4921,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.5594,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6569,
+            "perm_p": 0.0973,
+            "perm_mean": 0.5024,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6211,
+            "perm_p": 0.1546,
+            "perm_mean": 0.5034,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s1_crowgpt_b4_3way_and_pairs": {
+      "three_way_raw": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.7172,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.7235,
+          "flying_predator": 0.75,
+          "non_predator_adult": 0.6782
+        },
+        "perm_p": 0.0025,
+        "perm_mean": 0.5017,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.7099,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.7154,
+          "flying_predator": 0.7583,
+          "non_predator_adult": 0.6559
+        },
+        "perm_p": 0.0025,
+        "perm_mean": 0.5006,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 87,
+        "counts": {
+          "perched_predator": 31,
+          "flying_predator": 15,
+          "non_predator_adult": 41
+        },
+        "groups": 70,
+        "macro_ovr_auc": 0.5445,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.5265,
+          "flying_predator": 0.5194,
+          "non_predator_adult": 0.5875
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.7914,
+            "perm_p": 0.005,
+            "perm_mean": 0.5008,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.7828,
+            "perm_p": 0.01,
+            "perm_mean": 0.4987,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 46,
+            "pos": 31,
+            "neg": 15,
+            "groups": 44,
+            "auc": 0.4925,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.6806,
+            "perm_p": 0.0374,
+            "perm_mean": 0.5015,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.6798,
+            "perm_p": 0.0299,
+            "perm_mean": 0.504,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 72,
+            "pos": 31,
+            "neg": 41,
+            "groups": 58,
+            "auc": 0.5594,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6602,
+            "perm_p": 0.1421,
+            "perm_mean": 0.5131,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6699,
+            "perm_p": 0.1247,
+            "perm_mean": 0.5132,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 56,
+            "pos": 15,
+            "neg": 41,
+            "groups": 46,
+            "auc": 0.6,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s2_hardest_foils": {
+      "perched_pred_vs_roost_birdnet": {
+        "raw": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.7903,
+          "perm_p": 0.0224,
+          "perm_mean": 0.5066,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.6756,
+          "perm_p": 0.0898,
+          "perm_mean": 0.5028,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.6953,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "perched_pred_vs_roost_perch": {
+        "raw": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.8889,
+          "perm_p": 0.005,
+          "perm_mean": 0.4998,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.8047,
+          "perm_p": 0.0125,
+          "perm_mean": 0.501,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 49,
+          "pos": 31,
+          "neg": 18,
+          "groups": 43,
+          "auc": 0.6953,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "flying_pred_vs_flight_contact_birdnet": {
+        "raw": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.7667,
+          "perm_p": 0.0549,
+          "perm_mean": 0.5031,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.4167,
+          "perm_p": 0.6484,
+          "perm_mean": 0.4956,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.8833,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "flying_pred_vs_flight_contact_perch": {
+        "raw": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.7833,
+          "perm_p": 0.0499,
+          "perm_mean": 0.5335,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.3167,
+          "perm_p": 0.9052,
+          "perm_mean": 0.5275,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 23,
+          "pos": 15,
+          "neg": 8,
+          "groups": 21,
+          "auc": 0.8833,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "flying_pred_vs_food_birdnet": {
+        "raw": {
+          "n": 30,
+          "pos": 15,
+          "neg": 15,
+          "groups": 27,
+          "auc": 0.5956,
+          "perm_p": 0.2743,
+          "perm_mean": 0.4987,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 30,
+          "pos": 15,
+          "neg": 15,
+          "groups": 27,
+          "auc": 0.3422,
+          "perm_p": 0.8728,
+          "perm_mean": 0.4951,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 30,
+          "pos": 15,
+          "neg": 15,
+          "groups": 27,
+          "auc": 0.7511,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "flying_pred_vs_roost_birdnet": {
+        "raw": {
+          "n": 33,
+          "pos": 15,
+          "neg": 18,
+          "groups": 29,
+          "auc": 0.8,
+          "perm_p": 0.01,
+          "perm_mean": 0.4717,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 33,
+          "pos": 15,
+          "neg": 18,
+          "groups": 29,
+          "auc": 0.7778,
+          "perm_p": 0.02,
+          "perm_mean": 0.4775,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 33,
+          "pos": 15,
+          "neg": 18,
+          "groups": 29,
+          "auc": 0.6037,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "perched_pred_vs_food_birdnet": {
+        "raw": {
+          "n": 46,
+          "pos": 31,
+          "neg": 15,
+          "groups": 39,
+          "auc": 0.5785,
+          "perm_p": 0.2943,
+          "perm_mean": 0.497,
+          "n_perm_valid": 400
+        },
+        "crowd_residualised": {
+          "n": 46,
+          "pos": 31,
+          "neg": 15,
+          "groups": 39,
+          "auc": 0.3527,
+          "perm_p": 0.8653,
+          "perm_mean": 0.4936,
+          "n_perm_valid": 400
+        },
+        "crowd_only_null": {
+          "n": 46,
+          "pos": 31,
+          "neg": 15,
+          "groups": 39,
+          "auc": 0.8,
+          "perm_p": null,
+          "perm_mean": null
+        }
+      },
+      "ext0102_flying_pred_vs_flight_contact_24": {
+        "n": 36,
+        "pos": 20,
+        "neg": 16,
+        "groups": 31,
+        "auc": 0.825,
+        "perm_p": 0.0025,
+        "perm_mean": 0.4705,
+        "n_perm_valid": 400
+      },
+      "ext0102_flying_pred_vs_all_adult_nonpred": {
+        "n": 237,
+        "pos": 20,
+        "neg": 217,
+        "groups": 137,
+        "auc": 0.7592,
+        "perm_p": 0.0075,
+        "perm_mean": 0.5022,
+        "n_perm_valid": 400
+      },
+      "ext0102_perched_pred_vs_all_adult_nonpred": {
+        "n": 250,
+        "pos": 33,
+        "neg": 217,
+        "groups": 144,
+        "auc": 0.7601,
+        "perm_p": 0.0025,
+        "perm_mean": 0.4983,
+        "n_perm_valid": 400
+      }
+    },
+    "s2_everyday_and_0110_3way_projection": {
+      "everyday_0111_seasonal": {
+        "n": 598,
+        "argmax_shares": {
+          "perched_predator": 0.2709,
+          "flying_predator": 0.311,
+          "non_predator_adult": 0.4181
+        },
+        "median_probs": {
+          "perched_predator": 0.3734,
+          "flying_predator": 0.4934,
+          "non_predator_adult": 0.4841
+        }
+      },
+      "0110_raptor_mobbing": {
+        "n": 67,
+        "argmax_shares": {
+          "perched_predator": 0.3881,
+          "flying_predator": 0.3134,
+          "non_predator_adult": 0.2985
+        },
+        "median_probs": {
+          "perched_predator": 0.5353,
+          "flying_predator": 0.4851,
+          "non_predator_adult": 0.3391
+        }
+      },
+      "0110_roost_gathering": {
+        "n": 47,
+        "argmax_shares": {
+          "perched_predator": 0.0851,
+          "flying_predator": 0.2128,
+          "non_predator_adult": 0.7021
+        },
+        "median_probs": {
+          "perched_predator": 0.1995,
+          "flying_predator": 0.3597,
+          "non_predator_adult": 0.7407
+        }
+      },
+      "0110_food_foraging": {
+        "n": 22,
+        "argmax_shares": {
+          "perched_predator": 0.1364,
+          "flying_predator": 0.1364,
+          "non_predator_adult": 0.7273
+        },
+        "median_probs": {
+          "perched_predator": 0.173,
+          "flying_predator": 0.2932,
+          "non_predator_adult": 0.8735
+        }
+      },
+      "0110_flight_contact": {
+        "n": 35,
+        "argmax_shares": {
+          "perched_predator": 0.2,
+          "flying_predator": 0.5143,
+          "non_predator_adult": 0.2857
+        },
+        "median_probs": {
+          "perched_predator": 0.4621,
+          "flying_predator": 0.6458,
+          "non_predator_adult": 0.3003
+        }
+      },
+      "0110_begging": {
+        "n": 33,
+        "argmax_shares": {
+          "perched_predator": 0.1212,
+          "flying_predator": 0.0303,
+          "non_predator_adult": 0.8485
+        },
+        "median_probs": {
+          "perched_predator": 0.0849,
+          "flying_predator": 0.1128,
+          "non_predator_adult": 0.9869
+        }
+      }
+    },
+    "s3_archive_single_bird_3way": {
+      "three_way_raw": {
+        "n": 54,
+        "counts": {
+          "perched_predator": 20,
+          "flying_predator": 8,
+          "non_predator_adult": 26
+        },
+        "groups": 46,
+        "macro_ovr_auc": 0.4776,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.4382,
+          "flying_predator": 0.5,
+          "non_predator_adult": 0.4945
+        },
+        "perm_p": 0.586,
+        "perm_mean": 0.4995,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 54,
+        "counts": {
+          "perched_predator": 20,
+          "flying_predator": 8,
+          "non_predator_adult": 26
+        },
+        "groups": 46,
+        "macro_ovr_auc": 0.4126,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.4029,
+          "flying_predator": 0.4076,
+          "non_predator_adult": 0.4272
+        },
+        "perm_p": 0.8753,
+        "perm_mean": 0.4991,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 54,
+        "counts": {
+          "perched_predator": 20,
+          "flying_predator": 8,
+          "non_predator_adult": 26
+        },
+        "groups": 46,
+        "macro_ovr_auc": 0.6609,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.7015,
+          "flying_predator": 0.5435,
+          "non_predator_adult": 0.7376
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 28,
+            "pos": 20,
+            "neg": 8,
+            "groups": 27,
+            "auc": 0.4625,
+            "perm_p": 0.5561,
+            "perm_mean": 0.4849,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 28,
+            "pos": 20,
+            "neg": 8,
+            "groups": 27,
+            "auc": 0.4625,
+            "perm_p": 0.5536,
+            "perm_mean": 0.4862,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 28,
+            "pos": 20,
+            "neg": 8,
+            "groups": 27,
+            "auc": 0.3188,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 46,
+            "pos": 20,
+            "neg": 26,
+            "groups": 38,
+            "auc": 0.2615,
+            "perm_p": 0.9726,
+            "perm_mean": 0.4911,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 46,
+            "pos": 20,
+            "neg": 26,
+            "groups": 38,
+            "auc": 0.3038,
+            "perm_p": 0.9227,
+            "perm_mean": 0.4942,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 46,
+            "pos": 20,
+            "neg": 26,
+            "groups": 38,
+            "auc": 0.7904,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 34,
+            "pos": 8,
+            "neg": 26,
+            "groups": 31,
+            "auc": 0.5481,
+            "perm_p": 0.3791,
+            "perm_mean": 0.498,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 34,
+            "pos": 8,
+            "neg": 26,
+            "groups": 31,
+            "auc": 0.3077,
+            "perm_p": 0.9102,
+            "perm_mean": 0.5008,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 34,
+            "pos": 8,
+            "neg": 26,
+            "groups": 31,
+            "auc": 0.6683,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s3_archive_bg_only_perched_vs_flying_underpowered": {
+      "n": 23,
+      "pos": 18,
+      "neg": 5,
+      "groups": 21,
+      "auc": 0.4667,
+      "perm_p": 0.611,
+      "perm_mean": 0.5079,
+      "n_perm_valid": 400
+    },
+    "s4_bout_syntax_28d": {
+      "three_way_raw": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.6543,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.781,
+          "flying_predator": 0.4524,
+          "non_predator_adult": 0.7295
+        },
+        "perm_p": 0.0175,
+        "perm_mean": 0.4986,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.6305,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.7436,
+          "flying_predator": 0.4554,
+          "non_predator_adult": 0.6924
+        },
+        "perm_p": 0.0623,
+        "perm_mean": 0.4998,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.6614,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6825,
+          "flying_predator": 0.5625,
+          "non_predator_adult": 0.7391
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5461,
+            "perm_p": 0.3741,
+            "perm_mean": 0.4936,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5461,
+            "perm_p": 0.3741,
+            "perm_mean": 0.4941,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5263,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.8719,
+            "perm_p": 0.0025,
+            "perm_mean": 0.4954,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.8284,
+            "perm_p": 0.0025,
+            "perm_mean": 0.4998,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.7597,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.4293,
+            "perm_p": 0.6534,
+            "perm_mean": 0.4912,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.4348,
+            "perm_p": 0.616,
+            "perm_mean": 0.4879,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.6576,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s4_cadence_10d": {
+      "three_way_raw": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.5592,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6537,
+          "flying_predator": 0.3958,
+          "non_predator_adult": 0.628
+        },
+        "perm_p": 0.2494,
+        "perm_mean": 0.4992,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_residualised": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.5598,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6282,
+          "flying_predator": 0.4345,
+          "non_predator_adult": 0.6167
+        },
+        "perm_p": 0.2369,
+        "perm_mean": 0.4989,
+        "n_perm_valid": 400
+      },
+      "three_way_crowd_only_null": {
+        "n": 50,
+        "counts": {
+          "perched_predator": 19,
+          "flying_predator": 8,
+          "non_predator_adult": 23
+        },
+        "groups": 44,
+        "macro_ovr_auc": 0.6614,
+        "per_class_ovr_auc": {
+          "perched_predator": 0.6825,
+          "flying_predator": 0.5625,
+          "non_predator_adult": 0.7391
+        },
+        "perm_p": null,
+        "perm_mean": null
+      },
+      "pairwise": {
+        "perched_predator_vs_flying_predator": {
+          "raw": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5461,
+            "perm_p": 0.409,
+            "perm_mean": 0.5034,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5987,
+            "perm_p": 0.2569,
+            "perm_mean": 0.4991,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 27,
+            "pos": 19,
+            "neg": 8,
+            "groups": 26,
+            "auc": 0.5263,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "perched_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.7529,
+            "perm_p": 0.0175,
+            "perm_mean": 0.4887,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.7025,
+            "perm_p": 0.0374,
+            "perm_mean": 0.489,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 42,
+            "pos": 19,
+            "neg": 23,
+            "groups": 36,
+            "auc": 0.7597,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        },
+        "flying_predator_vs_non_predator_adult": {
+          "raw": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.4674,
+            "perm_p": 0.5486,
+            "perm_mean": 0.4828,
+            "n_perm_valid": 400
+          },
+          "crowd_residualised": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.3967,
+            "perm_p": 0.7032,
+            "perm_mean": 0.4826,
+            "n_perm_valid": 400
+          },
+          "crowd_only_null": {
+            "n": 31,
+            "pos": 8,
+            "neg": 23,
+            "groups": 28,
+            "auc": 0.6576,
+            "perm_p": null,
+            "perm_mean": null
+          }
+        }
+      }
+    },
+    "s4_bout_medians_by_class": {
+      "perched_predator": {
+        "n": 19,
+        "bout_len_mean": 4.5,
+        "ici_median": 0.5488,
+        "caw_dur_s": 0.2368,
+        "f0_med_hz": 1307.9054,
+        "caw_rate": 1.1746
+      },
+      "flying_predator": {
+        "n": 8,
+        "bout_len_mean": 4.6667,
+        "ici_median": 0.5338,
+        "caw_dur_s": 0.229,
+        "f0_med_hz": 1403.8148,
+        "caw_rate": 1.3333
+      },
+      "non_predator_adult": {
+        "n": 23,
+        "bout_len_mean": 4.6667,
+        "ici_median": 0.4889,
+        "caw_dur_s": 0.2145,
+        "f0_med_hz": 1325.605,
+        "caw_rate": 1.0833
+      }
+    }
+  },
+  "primary4_prosody": {
+    "n_clips_perched": 27,
+    "n_clips_flying": 19,
+    "n_caws_perched": 478,
+    "n_caws_flying": 262,
+    "PRIMARY_rec_mean_prosody_15d_zero_mfcc": {
+      "n": 46,
+      "pos": 27,
+      "neg": 19,
+      "groups": 45,
+      "auc": 0.6238,
+      "perm_p": 0.1147,
+      "perm_mean": 0.4769,
+      "n_perm_valid": 400
+    },
+    "rec_mean_core_5d": {
+      "n": 46,
+      "pos": 27,
+      "neg": 19,
+      "groups": 45,
+      "auc": 0.6472,
+      "perm_p": 0.0823,
+      "perm_mean": 0.4715,
+      "n_perm_valid": 400
+    },
+    "rec_mean_caw_44d": {
+      "n": 46,
+      "pos": 27,
+      "neg": 19,
+      "groups": 45,
+      "auc": 0.6452,
+      "perm_p": 0.0998,
+      "perm_mean": 0.4858,
+      "n_perm_valid": 400
+    },
+    "per_caw_prosody_15d": {
+      "n_caws": 740,
+      "n_recordings": 46,
+      "n_pos_recs": 27,
+      "n_neg_recs": 19,
+      "n_groups": 45,
+      "primary_weighted_per_caw_auc": 0.608,
+      "weighted_bal_acc": 0.5919,
+      "exploratory_unweighted_per_caw_auc": 0.5384,
+      "exploratory_rec_mean_caw_auc": 0.6472,
+      "perm_p": 0.0673,
+      "perm_mean": 0.4824
+    },
+    "per_caw_caw_44d": {
+      "n_caws": 740,
+      "n_recordings": 46,
+      "n_pos_recs": 27,
+      "n_neg_recs": 19,
+      "n_groups": 45,
+      "primary_weighted_per_caw_auc": 0.6724,
+      "weighted_bal_acc": 0.6166,
+      "exploratory_unweighted_per_caw_auc": 0.6375,
+      "exploratory_rec_mean_caw_auc": 0.6901,
+      "perm_p": 0.0125,
+      "perm_mean": 0.493
+    },
+    "descriptive_smds_perched_minus_flying": {
+      "caw_dur_s": {
+        "pos_median": 0.2503,
+        "neg_median": 0.2294,
+        "smd": 0.2143,
+        "ci95": [
+          -0.3207,
+          0.7257
+        ]
+      },
+      "attack_frac": {
+        "pos_median": 0.3939,
+        "neg_median": 0.4152,
+        "smd": -0.6358,
+        "ci95": [
+          -1.0387,
+          -0.1053
+        ]
+      },
+      "peak_to_mean_rms": {
+        "pos_median": 1.7281,
+        "neg_median": 1.6996,
+        "smd": 0.4268,
+        "ci95": [
+          -0.1594,
+          0.9029
+        ]
+      },
+      "f0_med_hz": {
+        "pos_median": 1341.4528,
+        "neg_median": 1167.0781,
+        "smd": 0.2071,
+        "ci95": [
+          -0.3489,
+          0.8581
+        ]
+      },
+      "f0_iqr_hz": {
+        "pos_median": 379.3344,
+        "neg_median": 380.5061,
+        "smd": -0.1139,
+        "ci95": [
+          -0.6974,
+          0.4948
+        ]
+      },
+      "f0_slope_hz_s": {
+        "pos_median": 757.4935,
+        "neg_median": 360.3837,
+        "smd": 0.2407,
+        "ci95": [
+          -0.3602,
+          0.8548
+        ]
+      },
+      "voiced_frac": {
+        "pos_median": 0.9737,
+        "neg_median": 0.9367,
+        "smd": 0.4241,
+        "ci95": [
+          -0.1775,
+          0.9411
+        ]
+      },
+      "spectral_centroid_hz": {
+        "pos_median": 2097.8541,
+        "neg_median": 1978.3766,
+        "smd": 0.4442,
+        "ci95": [
+          -0.1115,
+          0.9239
+        ]
+      },
+      "spectral_bandwidth_hz": {
+        "pos_median": 1080.9037,
+        "neg_median": 1046.2051,
+        "smd": 0.4033,
+        "ci95": [
+          -0.1718,
+          0.9118
+        ]
+      },
+      "spectral_flatness": {
+        "pos_median": 0.0,
+        "neg_median": 0.0,
+        "smd": 0.3297,
+        "ci95": [
+          -0.2373,
+          0.7757
+        ]
+      },
+      "harm_ratio": {
+        "pos_median": 0.5094,
+        "neg_median": 0.4773,
+        "smd": 0.3936,
+        "ci95": [
+          -0.1705,
+          0.8641
+        ]
+      },
+      "low_mid_ratio": {
+        "pos_median": 0.3853,
+        "neg_median": 0.4175,
+        "smd": 0.2868,
+        "ci95": [
+          -0.2931,
+          0.8014
+        ]
+      },
+      "duty_cycle": {
+        "pos_median": 0.3093,
+        "neg_median": 0.1961,
+        "smd": 0.6161,
+        "ci95": [
+          0.13,
+          1.1398
+        ]
+      }
+    }
+  },
+  "co_primary_family_holm": {
+    "raw_p": {
+      "P1_bg_subtracted_posture": 0.0574,
+      "P2_zero_shot_0104_to_0110_nonpred_perched_vs_flight": 0.401321,
+      "P3_archive_3way_crowd_residualised_macro_ovr": 0.01,
+      "P4_0104_hawk_prosody_15d_zero_mfcc": 0.1147
+    },
+    "holm_p": {
+      "P1_bg_subtracted_posture": 0.1722,
+      "P2_zero_shot_0104_to_0110_nonpred_perched_vs_flight": 0.4013,
+      "P3_archive_3way_crowd_residualised_macro_ovr": 0.04,
+      "P4_0104_hawk_prosody_15d_zero_mfcc": 0.2294
+    }
+  }
+}
