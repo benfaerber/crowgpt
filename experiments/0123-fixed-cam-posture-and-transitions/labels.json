@@ -1,0 +1,1103 @@
+{
+  "02215c70b5": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed snowy Ontario FeederWatch camera showing multiple American Crows perching and interacting on the platform feeder (#2-#15) with no raptor visible."
+  },
+  "03de093668": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_flying",
+        "t_s": 24.9,
+        "continuous_shot": true
+      },
+      {
+        "type": "absent_to_perched",
+        "t_s": 73.8,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed nest cam showing a Great Horned Owl perched on rim (#1-#3) flying off continuously (#3-#4), a 13-min time jump (#4-#5) to empty nest (#5-#9), and continuous return (#9-#10) staying perched (#10-#16)."
+  },
+  "07650a091b": {
+    "fixed_cam": false,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Blurry handheld footage of bare winter trees and brush ending on a car window frame where neither a hawk nor a crow can be visually confirmed."
+  },
+  "0e240af456": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed backyard feeder camera showing two to three American crows perched and feeding on a snowy platform tray (#1-#13) before departing; no raptor visible."
+  },
+  "0faf9d4c28": {
+    "fixed_cam": false,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Handheld footage aimed up at a treetop where crows perch and fly around; no red-tailed hawk visually confirmable."
+  },
+  "11bc8d6231": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 15.8,
+        "continuous_shot": true
+      },
+      {
+        "type": "perched_to_flying",
+        "t_s": 288.9,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed-mount IR PTZ nest cam where an adult Bald Eagle arrives onto empty outer branches between #1 and #3, is mobbed by perched and flying crows (#3-#11), is joined by a second eagle in #13, and one departs before #16."
+  },
+  "13867be269": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed-mount PTZ nest cam with brief opening cross-fade showing a second Bald Eagle lifting off (#1) while an eagle remains perched on the nest (#1-#10), then panning to sea stack with ravens flying overhead."
+  },
+  "158492dce7": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ nest-cam close-up of an adult bald eagle remaining perched on a pine branch throughout all 16 frames with no crows visible."
+  },
+  "15e867b455": {
+    "fixed_cam": true,
+    "predator_seen": "osprey",
+    "predator_group": "hawk",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_flying",
+        "t_s": 203.9,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed SF Bay crane nest cam showing an osprey perched on the nest (#1-#15) while a raven perches on adjacent cables and nest edge, with both birds departing between t=192.9s and t=206.2s."
+  },
+  "19cb359028": {
+    "fixed_cam": true,
+    "predator_seen": "osprey",
+    "predator_group": "hawk",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed Savannah nest cam showing two ospreys remaining perched on the nest (#1-#13) while a crow lands, perches, and departs."
+  },
+  "1b69203aa0": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_flying",
+        "t_s": 10.4,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous timestamped fixed Big Bear Bald Eagle nest cam showing an adult standing on the snowy nest rim in #1 and departing before #2, leaving downy eaglets alone for #2-#16 with no crows visible."
+  },
+  "1c846dd194": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed bird-cam close-up of a single American Crow perched and calling on a dead branch (#1-#15), Cornell Lab end card (#16); no predator visible."
+  },
+  "2195f62ad3": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed backyard bird-feeder camera showing a family of American crows perched and feeding on a tray feeder with no raptor visible."
+  },
+  "25bfc38f9c": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ nest cam on an empty Great Horned Owl nest containing an abandoned egg; a crow perches on the nest investigating the egg with no owl visible."
+  },
+  "28fa001811": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle FOBBV nest-cam clip switching views with non-monotonic timestamps."
+  },
+  "297a598d49": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous timestamped fixed Big Bear Bald Eagle nest cam showing an empty eagle nest with no raptor present while one to two Common Ravens perch and explore the nest across all 16 frames."
+  },
+  "29d7877b3f": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited fixed nest-cam clip of a Great Horned Owl with a ~54-minute jump cut between #3 and #4."
+  },
+  "39973d8fc8": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ wildlife camera showing a great horned owl perched continuously on a moss-draped tree limb as the camera zooms in, with no crows visible."
+  },
+  "3b34d1155a": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "flying_to_perched",
+        "t_s": 5.9,
+        "continuous_shot": true
+      },
+      {
+        "type": "perched_to_absent",
+        "t_s": 85.5,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed Hornby Island territory cam running continuously as a distant bald eagle flies in (#1), perches near the top of the tall central tree (#2-#11) with a crow flying nearby (#5), and departs between t=81.5s and t=89.3s."
+  },
+  "3d1d4c7aa4": {
+    "fixed_cam": false,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Outdoor video pointed at backlit oak treeline where crows mob an unseen black snake; no predator visible."
+  },
+  "3e54fe8f22": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited narrated raven nest-cam video with music/caption overlays, zoomed-in cuts, and credits showing a raven returning to perch over its eggs (#5-#16) with no raptor."
+  },
+  "3fe1025e34": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed cam showing a Great Horned Owl perched motionless on an upper pine branch while a Red-shouldered Hawk lands on a lower branch (#4-#9), swoops off (#9-#10), and swoops past again (#14)."
+  },
+  "4e8e907a3b": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ camera showing an adult bald eagle perched continuously on a branch eating prey while a crow perches closely behind it in early frames."
+  },
+  "530ca788bf": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Fixed Big Bear eagle nest cam with multi-hour jump cuts (09:06 to 11:08 AM)."
+  },
+  "55bda21e6d": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "flying",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited West End PTZ nest-cam highlight clip with text overlays, arrows, and a '10 min later' time jump."
+  },
+  "5b67096aea": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed nest camera showing an adult Bald Eagle standing perched on the nest alongside two dark juvenile eaglets across all 16 frames with no crows visible."
+  },
+  "5d53381f3c": {
+    "fixed_cam": true,
+    "predator_seen": "other_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed-mount PTZ wildlife cam panning from a White-tailed Eagle chick in the nest to an adult perched and calling on a nearby branch (#3-#16)."
+  },
+  "5e8bf31b82": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ osprey-platform camera closely framing an American crow perched and calling on a wooden railing with no raptor visible."
+  },
+  "6347f46dad": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed West End nest cam showing a wing-tagged bald eagle remaining on its cliffside nest across all 16 frames, spreading its wings defensively as ravens swoop overhead (#1, #3)."
+  },
+  "64f41dafca": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed Humboldt Bay nest cam showing an adult bald eagle remaining on the nest with a chick throughout all 16 frames flaring wings defensively."
+  },
+  "6ce3f1fcfa": {
+    "fixed_cam": true,
+    "predator_seen": "other_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 117.1,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed Smola Norway White-tailed Eagle nest cam where two chicks sit alone in #1-#6 until the adult lands on the nest before #7 and stays perched through #16, with a crow visibly dive-bombing in the upper-left of #10."
+  },
+  "6cf5ea2c94": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed nest cam showing an unattended raptor nest with two eggs and no predator present while crows repeatedly perch on the nest and peck at the eggs."
+  },
+  "6dfc1ca423": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed bald eagle nest camera showing an empty nest with eggs and no eagles present while a common raven lands with spread wings and walks on the nest."
+  },
+  "6ea06282ac": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited Big Bear nest cam highlight clip with jump cuts and cartoon speech-bubble overlays."
+  },
+  "6fa030db0b": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_flying",
+        "t_s": 25.4,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Decorah PTZ nest cam following two bald eagles perched in a pine tree (#1) as one departs (#2) and flies over trees (#4) before panning back to an eagle perched on the nest (#9-#16)."
+  },
+  "6fedea94c2": {
+    "fixed_cam": true,
+    "predator_seen": "other",
+    "predator_group": "none",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed cliff camera showing a California Condor perched on a rocky ledge flaring its wings defensively while a Common Raven perches nearby and swoops around it in #7-#9."
+  },
+  "72a5bb5827": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed-mount PTZ territory cam showing distant conifers over water with crows flying near the treetop; title mentions an eagle but none is visually confirmed."
+  },
+  "73ef59bfd3": {
+    "fixed_cam": false,
+    "predator_seen": "red_tailed_hawk",
+    "predator_group": "hawk",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Handheld footage looking up through green tree foliage at a red-tailed hawk perched steadily on a branch across all 16 frames with no crows visible."
+  },
+  "7a8548d645": {
+    "fixed_cam": false,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle Eagle Country compilation cutting back and forth between two camera views."
+  },
+  "7b367e3c19": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed White Rock nest-cam close-up showing an adult bald eagle perched on the nest tending two eaglets throughout."
+  },
+  "7c5dcebfb9": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous timestamped fixed Big Bear Bald Eagle nest cam showing an adult Bald Eagle perched motionless on the back nest rim across all 16 frames while a raven perches on the front rim in #8."
+  },
+  "7cceeb0bf0": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Heavily edited fixed PTZ nest-cam highlight clip with page-curl wipe and '20 min later' jump cut."
+  },
+  "7e0c87b876": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed nest camera showing an adult bald eagle perched continuously beside the nest while crows swoop past it in frames 6-7 and perch on upper branches in frames 9-10."
+  },
+  "8440b96b02": {
+    "fixed_cam": true,
+    "predator_seen": "other_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed Smola Norway nest cam showing a juvenile white-tailed eagle perched in the nest across all 16 frames while a hooded crow briefly perches on an upper-left pine branch (#5)."
+  },
+  "89eb136ef8": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 208.9,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed Decorah nest cam showing crows perched on branches and scavenging the empty snowy nest (#1-#10) before scattering (#11) as a bald eagle arrives between t=196.9s and t=215.6s and remains perched (#12-#16)."
+  },
+  "8a7ddd3d8d": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle Big Bear nest-cam compilation with large timestamp jump-cuts from 08:20 to 14:04."
+  },
+  "8f4eaaadee": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed nest-cam footage of a female Great Horned Owl sitting on her nest across all 16 frames looking upward alertly; no crows visible."
+  },
+  "91501f5bcb": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_absent",
+        "t_s": 21.5,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed PTZ territory camera showing a bald eagle perched atop a tall conifer in frame 1 before departing by frame 2, and later perched on another conifer top in frames 14-16 after panning."
+  },
+  "92a1897662": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle SWFL Eagles compilation with color and monochrome jump cuts."
+  },
+  "95193f91ee": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "mixed",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Duplicate upload of the exact same Jan 25, 2019 Decorah nest-cam event as 89eb136ef8; excluded as duplicate (keeping sorted key 89eb136ef8)."
+  },
+  "9732457d8a": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed Ontario FeederWatch camera (with an outro card in #16) showing American Crows perching on the platform feeder to gather peanuts with no raptor visible."
+  },
+  "9859adb095": {
+    "fixed_cam": true,
+    "predator_seen": "osprey",
+    "predator_group": "hawk",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 133.4,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed Osprey nest cam showing three chicks alone (#1-#8), a crow perching on the upper nest rim (#6-#7), and the adult Osprey returning onto the nest between #8 and #9 and remaining perched (#9-#16)."
+  },
+  "98b7d6063a": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "perched_to_flying",
+        "t_s": 88.4,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed PTZ nest camera showing two bald eagles until the incubating eagle rises in frame 5 and departs the nest by frame 6, after which the camera zooms onto two unattended eggs."
+  },
+  "990cbcdbff": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 19.0,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed PTZ Hornby Island territory cam running continuously from 11:58 to 12:00 noon as a distant bald eagle arrives onto the tall central spruce tree during 11:59 before camera zooms in."
+  },
+  "9d2311eb71": {
+    "fixed_cam": true,
+    "predator_seen": "osprey",
+    "predator_group": "hawk",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed Savannah perch cam showing an osprey remaining perched on a snag with a fish (#1-#15) while an American crow perches right beside it."
+  },
+  "9e57731a69": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous timestamped fixed nest camera showing a Great Horned Owl brooding on the nest in all 16 frames and puffing up/spreading wings defensively in #3-#6, with no crows visible."
+  },
+  "a02c099708": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed Decorah nest-cam footage showing a Bald Eagle sitting on its nest across all 16 frames turning its head and looking skyward; no crows visible."
+  },
+  "a0d19869fc": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-camera highlight compilation of Big Bear bald eagles with text captions and large time jumps spanning five hours."
+  },
+  "a1525ea011": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed Eagle Country nest cam showing a Great Horned Owl remaining seated on the nest across all 16 frames while crows fly through (#7) and perch (#11) in the upper branches."
+  },
+  "a48e8fdaca": {
+    "fixed_cam": false,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle Eagle Country nest-cam clip with narrative captions cutting between camera angles."
+  },
+  "a4b8d53faa": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous timestamped fixed close-up nest camera showing two downy Great Horned Owl nestlings seated in front of a perched adult owl across all 16 frames with no crows visible."
+  },
+  "a63b36c6a4": {
+    "fixed_cam": false,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Handheld panning footage of conifer treetops showing crows flying and perched; Red-tailed Hawk not visually confirmed."
+  },
+  "a83f74ae29": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Jump-cut edited footage from a fixed PTZ nest camera compressing nearly 12 minutes into 5."
+  },
+  "ac2fbba313": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "flying_to_perched",
+        "t_s": 10.9,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed Hornby Island territory cam showing a bald eagle flying into the top of the tall central spruce tree (#7) and perching there (#8-#16) while crows scatter in flight (#7, #8, #12)."
+  },
+  "ac378330a8": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 253.4,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed West End nest cam showing ravens perching and flying at the unattended cliff nest (#2-#12) before departing (#13) as bald eagle Thunder flies in and lands on the nest around t=253.1s, remaining perched (#15-#16)."
+  },
+  "acd0fa2dce": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous timestamped fixed Ontario FeederWatch camera showing American Crows perching on the wooden platform feeder to collect peanuts with no raptor visible."
+  },
+  "b462e91bab": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed FeederWatch cam showing one to two American Crows perched and foraging on a wooden platform bird feeder; no predator visible."
+  },
+  "b4fc7a030a": {
+    "fixed_cam": true,
+    "predator_seen": "barred_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed nest-box camera showing a barred owl perched continuously in the box entrance across all 16 frames while a crow perches on the outside wooden structure in frames 12-13."
+  },
+  "b714091b62": {
+    "fixed_cam": true,
+    "predator_seen": "other_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed nest-box camera showing a mother barn owl remaining seated inside the box across all 16 frames looking upward alertly."
+  },
+  "b9bf9b920f": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle FOBBV clip with captions, forward time jump, and rewind."
+  },
+  "bca5c49b91": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed West End Bald Eagle nest cam (intro card in #1, continuous #2-#16) showing an incubating adult Bald Eagle remaining on the nest while flaring wings defensively as a raven flies past."
+  },
+  "c33e29995f": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed nest-cam footage of a Great Horned Owlet puffing up defensively and sitting upright on the nest across all 16 frames."
+  },
+  "c3f0f69072": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed PTZ territory camera panning from a hillside view to a subadult bald eagle perched continuously on a bare snag while crows perch on an upper branch above it."
+  },
+  "c5bd9033e1": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed monochrome SWFL Eagles camera showing a juvenile bald eagle perched on a branch across all 16 frames eating a dead crow held in its talons."
+  },
+  "c8156dc446": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle FOBBV clip with text boxes, arrows, and camera rewind."
+  },
+  "cbaf86c082": {
+    "fixed_cam": true,
+    "predator_seen": "barred_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed nest-box camera showing a Barred Owl perched/incubating inside the cavity looking upward throughout all 16 frames with no crows visible."
+  },
+  "cdb821623f": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited two-angle fixed nest-cam clip with narrative text overlays cutting from Cam 1 to Cam 2."
+  },
+  "d218375a22": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Jump-cut edited fixed nest-camera compilation spanning over two hours from pre-dawn IR to daylight."
+  },
+  "d4c82eb74c": {
+    "fixed_cam": false,
+    "predator_seen": "peregrine_falcon",
+    "predator_group": "falcon",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle SF Bay crane-cam compilation spanning 2.5 hours."
+  },
+  "d51b804d53": {
+    "fixed_cam": false,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle Eagle Country highlight compilation with slide and page-curl transitions."
+  },
+  "d61da355dc": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "flying_to_perched",
+        "t_s": 90.2,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Fixed-mount PTZ West End Overlook camera panning from the ridge to track a Bald Eagle flying in (#5) and landing on a driftwood perch (#6-#16)."
+  },
+  "dbf989b041": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "mixed",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Multi-hour jump-cut highlight reel from fixed FOBBV nest cam spanning 11:54 to 15:28."
+  },
+  "dedda3b190": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-camera compilation with outro text credits showing a fledgling bald eagle perched from multiple angles."
+  },
+  "df72a4bdff": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed Savannah nest cam showing an empty raptor nest visited by two to three perched fish crows (#1-#15) that depart by #16, with no raptor visible."
+  },
+  "e3597404d9": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed-mount HWF Surrey Reserve PTZ cam zooming in and out on an adult bald eagle that stays perched on the same leafy tree branch from #2 through #16."
+  },
+  "e6de08515f": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "mixed",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Handheld ground-level wildlife footage looking up into leafy trees showing an adult Bald Eagle perched on a branch throughout while a crow perches nearby and swoops beneath its tail."
+  },
+  "ea4418c6e0": {
+    "fixed_cam": true,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "perched",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed wildlife cam showing a Great Horned Owl perched on a pine branch across all 16 frames while a crow perches closely beside it (#6-#14)."
+  },
+  "ead40c1241": {
+    "fixed_cam": false,
+    "predator_seen": "barred_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Multi-camera, multi-day DVR screen-recording compilation with playback scrub bars."
+  },
+  "ee3f81b114": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle SWFL Eagles highlight clip cutting from dawn monochrome to later daylight views."
+  },
+  "f0cb51c4bd": {
+    "fixed_cam": true,
+    "predator_seen": "barred_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [
+      {
+        "type": "absent_to_perched",
+        "t_s": 3.0,
+        "continuous_shot": true
+      }
+    ],
+    "note": "Continuous fixed nest-box cam showing an empty box (#1) before barred owl Roxy flies through the entrance around t=3.6s and perches inside (#3-#16)."
+  },
+  "f0d2aaab97": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "not_visible",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Stationary roadside camera recording a falconry crow-hawking field with a human falconer walking across the pasture."
+  },
+  "f160513099": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "absent",
+    "crow_state": "perched",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed FeederWatch cam showing an American Crow perched, foraging, and displaying on a platform feeder; no predator visible."
+  },
+  "f3f8b43856": {
+    "fixed_cam": true,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "perched",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous fixed PTZ territory camera settling on twin conifers over water where a bald eagle visibly arrives and perches on the upper-left crown between frames 9 and 10."
+  },
+  "f4a846e731": {
+    "fixed_cam": true,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "flying",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Fixed West End Overlook cam showing a distant bald eagle perched on the upper-left rocky ridge (#1-#11) before departing between t=191.5s and t=209.7s."
+  },
+  "f7a32a68fa": {
+    "fixed_cam": false,
+    "predator_seen": "other",
+    "predator_group": "none",
+    "predator_state": "on_ground",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Multi-species live-cam highlight compilation across unrelated animals."
+  },
+  "f84844b369": {
+    "fixed_cam": false,
+    "predator_seen": "bald_eagle",
+    "predator_group": "eagle",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Edited multi-angle SWFL Eagles compilation splicing dusk color pond shots with monochrome IR nest-tree footage."
+  },
+  "f8774f7c22": {
+    "fixed_cam": false,
+    "predator_seen": "not_visible",
+    "predator_group": "none",
+    "predator_state": "not_visible",
+    "crow_state": "not_visible",
+    "clean_wildlife": true,
+    "transitions": [],
+    "note": "Continuous handheld video panning around a backyard deck and overcast sky; neither owl nor crows visible."
+  },
+  "f8d0f98197": {
+    "fixed_cam": false,
+    "predator_seen": "great_horned_owl",
+    "predator_group": "owl",
+    "predator_state": "mixed",
+    "crow_state": "perched",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Multi-angle edited nest-camera video with a mid-clip time jump and backward-in-time replay."
+  },
+  "f934cae8a1": {
+    "fixed_cam": false,
+    "predator_seen": "other_falcon",
+    "predator_group": "falcon",
+    "predator_state": "on_ground",
+    "crow_state": "flying",
+    "clean_wildlife": false,
+    "transitions": [],
+    "note": "Handheld falconry video with captive hybrid falcon."
+  }
+}
