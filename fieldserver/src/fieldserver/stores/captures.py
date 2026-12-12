@@ -96,7 +96,10 @@ class CaptureStore(Database):
                 )
             except sqlite3.IntegrityError:
                 # Two syncs raced on the same uuid; the loser reads the winner's row.
-                return self._by_client_uuid(conn, contributor_id, client_uuid)
+                existing = self._by_client_uuid(conn, contributor_id, client_uuid) if client_uuid else None
+                if existing is not None:
+                    return existing
+                raise
             return self._row(conn, cur.lastrowid)
 
     @staticmethod
@@ -130,7 +133,7 @@ class CaptureStore(Database):
                # captures already up here to stop carrying coordinates too.
                "region")
 
-    def update(self, capture_id, **fields):
+    def update(self, capture_id, *, clear_coords: bool = False, **fields):
         """Apply an edit made after the capture was first uploaded.
 
         Assigning a family to a capture already on the server used to be
@@ -138,6 +141,10 @@ class CaptureStore(Database):
         capture tagged afterwards kept syncing and silently stayed unassigned.
         """
         changes = {k: v for k, v in fields.items() if k in self.MUTABLE and v is not None}
+        if clear_coords:
+            changes["latitude"] = None
+            changes["longitude"] = None
+            changes["coord_fuzz_miles"] = None
         if not changes:
             return self.get(capture_id)
         assignments = ", ".join(f"{column} = ?" for column in changes)

@@ -245,3 +245,25 @@ class TestTheServerMasksCoordinatesOnRead:
         row = next(r for r in board.families() if r["id"] == family["id"])
         assert row["latitude"] is None, \
             "a one-capture family's centroid is that capture's exact fix"
+
+    def test_operator_reading_capture_route_cannot_bypass_censor_coords(
+            self, client, operator, censored_capture):
+        """GET /api/captures/<id> must mask coordinates for an operator too."""
+        resp = client.get(f"/api/captures/{censored_capture}", headers=operator.headers)
+        assert resp.status_code == 200
+        body = resp.get_json()
+        assert body["latitude"] is None and body["longitude"] is None
+
+    def test_switching_to_region_clears_existing_coordinates_on_patch(
+            self, client, recordist):
+        cid = client.post("/api/captures",
+                          json={"client_uuid": "c-clear", "latitude": 40.76,
+                                "longitude": -111.89},
+                          headers=recordist.headers).get_json()["id"]
+        client.patch("/api/me/location-precision",
+                     json={"location_precision": "region"},
+                     headers=recordist.headers)
+        updated = client.patch(f"/api/captures/{cid}",
+                               json={"region": "Utah, US"},
+                               headers=recordist.headers).get_json()
+        assert updated["latitude"] is None and updated["longitude"] is None

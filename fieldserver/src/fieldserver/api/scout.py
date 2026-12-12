@@ -13,6 +13,7 @@ import math
 from flask import abort, jsonify, request, send_file
 
 from ..stores.contributors import FLEET_ROLES
+from .validate import number
 
 VISIT_KINDS = ("tree", "target", "spot")
 VISIT_OUTCOMES = ("crows", "nothing")
@@ -109,18 +110,26 @@ def register(app, d) -> None:
     def create_scout_visit():
         device, contributor = current_actor()
         body = request.get_json(silent=True) or {}
-        for key in ("client_uuid", "latitude", "longitude", "visited_at"):
+        for key in ("client_uuid", "visited_at"):
             if not body.get(key):
                 abort(400, f"{key} is required")
+        for key in ("latitude", "longitude"):
+            if body.get(key) is None:
+                abort(400, f"{key} is required")
+        latitude = number(body, "latitude", minimum=-90, maximum=90)
+        longitude = number(body, "longitude", minimum=-180, maximum=180)
         if body.get("kind") not in VISIT_KINDS:
             abort(400, f"kind must be one of: {', '.join(VISIT_KINDS)}")
         if body.get("outcome") not in VISIT_OUTCOMES:
             abort(400, f"outcome must be one of: {', '.join(VISIT_OUTCOMES)}")
-        row = scout_visits.record(
-            body["client_uuid"], body["kind"], body["latitude"],
-            body["longitude"], body["outcome"], body["visited_at"],
-            note=(body.get("note") or "").strip() or None,
-            contributor_id=contributor["id"], device_id=device["id"])
+        try:
+            row = scout_visits.record(
+                body["client_uuid"], body["kind"], latitude,
+                longitude, body["outcome"], body["visited_at"],
+                note=(body.get("note") or "").strip() or None,
+                contributor_id=contributor["id"], device_id=device["id"])
+        except ValueError as error:
+            abort(409, str(error))
         return jsonify(row), 201
 
     def list_scout_visits():

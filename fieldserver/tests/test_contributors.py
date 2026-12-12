@@ -465,9 +465,20 @@ class TestMergeMovesEveryReference:
     def test_nothing_is_left_pointing_at_the_deleted_row(
             self, db_path, merged, recordist):
         gone = recordist.contributor["id"]
+        covered = {(t, "contributor_id") for t in ContributorStore.REFERENCING_TABLES} | set(
+            ContributorStore.EXTRA_FOREIGN_KEYS
+        )
         with sqlite3.connect(db_path) as conn:
-            for table in ContributorStore.REFERENCING_TABLES:
+            tables = [r[0] for r in conn.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'")]
+            discovered = set()
+            for table in tables:
+                for fk in conn.execute(f"PRAGMA foreign_key_list({table})"):
+                    if fk[2] == "contributors":
+                        discovered.add((table, fk[3]))
+            assert discovered <= covered, f"merge() missing contributor FKs: {discovered - covered}"
+            for table, column in discovered:
                 left = conn.execute(
-                    f"SELECT COUNT(*) FROM {table} WHERE contributor_id = ?",
+                    f"SELECT COUNT(*) FROM {table} WHERE {column} = ?",
                     (gone,)).fetchone()[0]
-                assert left == 0, table
+                assert left == 0, f"{table}.{column}"

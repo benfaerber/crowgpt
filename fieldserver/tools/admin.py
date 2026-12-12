@@ -45,6 +45,7 @@ def db_path() -> Path:
 def connect():
     conn = sqlite3.connect(db_path())
     conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA foreign_keys = ON")
     return conn
 
 
@@ -233,7 +234,8 @@ def cmd_prune(args) -> int:
     # them, because api.rest leaves a few behind every time it is run.
     holds_a_capture = (
         """EXISTS (SELECT 1 FROM captures c WHERE c.contributor_id = ct.id
-                    AND (c.notes IS NOT NULL
+                    AND (c.keep = 1
+                         OR c.notes IS NOT NULL
                          OR (SELECT COALESCE(SUM(m.bytes), 0) FROM media m
                               WHERE m.capture_id = c.id) > 0))"""
         if args.shells else
@@ -249,7 +251,12 @@ def cmd_prune(args) -> int:
             WHERE NOT {holds_a_capture}
               AND NOT EXISTS (SELECT 1 FROM labels l WHERE l.contributor_id = ct.id)
               AND NOT EXISTS (SELECT 1 FROM observations o WHERE o.contributor_id = ct.id)
-              AND ct.role != 'admin'
+              AND NOT EXISTS (SELECT 1 FROM families f WHERE f.contributor_id = ct.id)
+              AND NOT EXISTS (SELECT 1 FROM dictations dc WHERE dc.contributor_id = ct.id)
+              AND NOT EXISTS (SELECT 1 FROM scout_visits sv WHERE sv.contributor_id = ct.id)
+              AND NOT EXISTS (SELECT 1 FROM generations g WHERE g.requested_by = ct.id)
+              AND NOT EXISTS (SELECT 1 FROM photo_identifications pi WHERE pi.requested_by = ct.id)
+              AND ct.role NOT IN ('admin', 'operator')
             ORDER BY ct.id
             """).fetchall()
 
@@ -297,7 +304,9 @@ def _superseded_captures(absorb, keep) -> list[int]:
             """, (*absorb, keep)).fetchall()
         for (uuid,) in duplicated:
             ids = [r[0] for r in conn.execute(
-                "SELECT id FROM captures WHERE client_uuid = ? ORDER BY id", (uuid,))]
+                f"SELECT id FROM captures WHERE client_uuid = ? "
+                f"AND contributor_id IN ({placeholders},?) ORDER BY id",
+                (uuid, *absorb, keep))]
             losers.extend(ids[1:])
     return sorted(losers)
 

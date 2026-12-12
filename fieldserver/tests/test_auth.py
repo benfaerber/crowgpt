@@ -93,6 +93,35 @@ class TestFleetRoutes:
                                headers={"Authorization": "Bearer not-a-real-token"})
         assert response.status_code == 401
 
+    def test_every_registered_fleet_route_refuses_contributors_and_strangers(
+            self, app, client, recordist):
+        """Introspect app.url_map so newly added /api/fleet/* routes cannot ship open."""
+        checked = 0
+        for rule in app.url_map.iter_rules():
+            if not rule.rule.startswith("/api/fleet/"):
+                continue
+            path = rule.rule
+            for arg in rule.arguments:
+                path = path.replace(f"<int:{arg}>", "1").replace(f"<{arg}>", "test")
+            for method in sorted(rule.methods - {"HEAD", "OPTIONS"}):
+                assert client.open(path, method=method).status_code == 401, (method, rule.rule)
+                assert client.open(path, method=method, headers=recordist.headers).status_code == 403, (
+                    method, rule.rule)
+                checked += 1
+        assert checked >= 20
+
+    def test_dashboard_session_cannot_be_hijacked_by_renaming(self, client, recordist):
+        """A contributor renaming to 'Operator dashboard' must not hijack operator login."""
+        rename = client.patch("/api/me", json={"display_name": "Operator dashboard"},
+                              headers=recordist.headers)
+        assert rename.status_code == 400
+        session = client.post("/api/operator/session",
+                              json={"operator_token": DEFAULT_OPERATOR_TOKEN})
+        assert session.status_code == 201
+        body = session.get_json()
+        assert body["contributor"]["id"] != recordist.contributor["id"]
+        assert body["contributor"]["role"] == "operator"
+
 
 class TestCaptureVisibility:
     @pytest.fixture

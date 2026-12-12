@@ -59,7 +59,10 @@ class FamilyStore(Database):
                      utc_now()),
                 )
             except sqlite3.IntegrityError:
-                return self._by_client_uuid(conn, contributor_id, client_uuid)
+                existing = self._by_client_uuid(conn, contributor_id, client_uuid) if client_uuid else None
+                if existing is not None:
+                    return existing
+                raise
             return self._row(conn, cur.lastrowid)
 
     def get(self, family_id):

@@ -76,6 +76,7 @@ class DeviceStore(Database):
             else:
                 conn.execute("UPDATE devices SET last_seen_at = ? WHERE id = ?",
                              (utc_now(), row["id"]))
+            seen.pop("token_hash", None)
             return seen
 
     def rotate_token(self, device_id):

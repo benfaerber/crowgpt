@@ -93,8 +93,11 @@ def register(app, d) -> None:
             abort(403, "invalid enrollment token")
         fresh_claim_code = None
         if not contributor:
+            requested_name = (body.get("contributor_name") or "").strip() or None
+            if not is_operator and requested_name == DASHBOARD_CONTRIBUTOR:
+                abort(400, f"{DASHBOARD_CONTRIBUTOR!r} is a reserved name")
             contributor, fresh_claim_code = contributors.create(
-                body.get("contributor_name"),
+                requested_name,
                 role="operator" if is_operator else "contributor",
                 access_request_id=invite["id"] if invite else None,
             )
@@ -129,6 +132,9 @@ def register(app, d) -> None:
     def rename_me():
         _, contributor = current_actor()
         b = request.get_json(silent=True) or {}
+        proposed = (b.get("display_name") or "").strip()
+        if proposed == DASHBOARD_CONTRIBUTOR and contributor["role"] not in FLEET_ROLES:
+            abort(400, f"{DASHBOARD_CONTRIBUTOR!r} is a reserved name")
         try:
             return jsonify(contributors.rename(contributor["id"], b.get("display_name")))
         except ValueError as error:
@@ -236,8 +242,13 @@ def register(app, d) -> None:
         them held a live token forever. GitHub gets its own row so signing in on
         the phone with it does not evict a laptop signed in with the token.
         """
-        operator = next((c for c in contributors.list_all()
-                         if c["display_name"] == DASHBOARD_CONTRIBUTOR), None)
+        operator = next(
+            (c for c in contributors.list_all()
+             if c["display_name"] == DASHBOARD_CONTRIBUTOR
+             and c["role"] in FLEET_ROLES
+             and c["status"] == "active"),
+            None,
+        )
         if not operator:
             operator, _ = contributors.create(DASHBOARD_CONTRIBUTOR, role="operator")
         existing = devices.find(operator["id"], platform)

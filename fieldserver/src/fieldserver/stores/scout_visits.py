@@ -23,9 +23,14 @@ class ScoutVisitStore(Database):
                      visited_at, utc_now()))
                 row_id = cur.lastrowid
             except sqlite3.IntegrityError:
-                row_id = conn.execute(
-                    "SELECT id FROM scout_visits WHERE client_uuid = ?",
-                    (client_uuid,)).fetchone()["id"]
+                existing = conn.execute(
+                    "SELECT id, contributor_id FROM scout_visits WHERE client_uuid = ?",
+                    (client_uuid,)).fetchone()
+                if existing is None:
+                    raise
+                if contributor_id is not None and existing["contributor_id"] != contributor_id:
+                    raise ValueError("client_uuid already belongs to another contributor")
+                row_id = existing["id"]
             return self._row(conn, row_id)
 
     def list(self, contributor_id=None) -> list[dict]:

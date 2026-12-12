@@ -397,12 +397,13 @@ class DashboardQueries(Database):
                 """.format(kept=kept))]
             contexts = [dict(r) for r in conn.execute(
                 """
-                SELECT key, COUNT(DISTINCT capture_id) AS captures,
-                       COUNT(DISTINCT label_id) AS labelled_calls
-                FROM context_events
-                WHERE label_id IS NOT NULL
-                GROUP BY key ORDER BY captures DESC
-                """)]
+                SELECT ce.key, COUNT(DISTINCT ce.capture_id) AS captures,
+                       COUNT(DISTINCT ce.label_id) AS labelled_calls
+                FROM context_events ce
+                JOIN captures c ON c.id = ce.capture_id
+                WHERE ce.label_id IS NOT NULL {kept}
+                GROUP BY ce.key ORDER BY captures DESC
+                """.format(kept=kept))]
             # The denominator: situations a human watched happen on a recording
             # confirmed to contain no crow calls at all.
             #
@@ -433,8 +434,10 @@ class DashboardQueries(Database):
             unlabelled = conn.execute(
                 """
                 SELECT COUNT(*) FROM labels l
+                JOIN captures c ON c.id = l.capture_id
                 WHERE NOT EXISTS (SELECT 1 FROM context_events ce WHERE ce.label_id = l.id)
-                """).fetchone()[0]
+                  {kept}
+                """.format(kept=kept)).fetchone()[0]
         return {"pairs": pairs, "contexts": contexts,
                 "silent_contexts": silent, "silent_captures": silent_captures,
                 "contexts_awaiting_labels": unlabelled, "kept_only": kept_only}

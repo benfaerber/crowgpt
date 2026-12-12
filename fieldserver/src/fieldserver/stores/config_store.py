@@ -121,13 +121,14 @@ class ConfigStore(Database):
             for key in retired:
                 # Stamped only on the way out, so re-running this does not keep
                 # moving the version a tag was retired at.
-                conn.execute(
+                cur = conn.execute(
                     "UPDATE context_defs SET active = 0, version_retired = "
                     "COALESCE(version_retired, "
                     "  (SELECT COALESCE(MAX(version), 0) + 1 FROM config_versions)) "
                     "WHERE key = ? AND active = 1",
                     (key,))
-                changed = True
+                if cur.rowcount:
+                    changed = True
             held = {r["key"]: r["part"]
                     for r in conn.execute("SELECT key, part FROM guide_sections")}
             for i, (key, part) in enumerate(SEED_GUIDE):
@@ -147,10 +148,11 @@ class ConfigStore(Database):
                     conn.execute(
                         "UPDATE guide_sections SET sort_order = ? WHERE key = ?", (i, key))
             for key in set(held) - {key for key, _ in SEED_GUIDE}:
-                conn.execute(
+                cur = conn.execute(
                     "UPDATE guide_sections SET active = 0 WHERE key = ? AND active = 1",
                     (key,))
-                changed = True
+                if cur.rowcount:
+                    changed = True
             for namespace in ("guide_title", "guide_body"):
                 for key, by_locale in SEED_TRANSLATIONS[namespace].items():
                     for locale, text in by_locale.items():
@@ -176,8 +178,11 @@ class ConfigStore(Database):
                         (key, i))
                     changed = True
             for key in known - set(SEED_CALLER_ROLES):
-                conn.execute("UPDATE caller_roles SET active = 0 WHERE key = ?", (key,))
-                changed = True
+                cur = conn.execute(
+                    "UPDATE caller_roles SET active = 0 WHERE key = ? AND active = 1",
+                    (key,))
+                if cur.rowcount:
+                    changed = True
             for key, by_locale in SEED_TRANSLATIONS["caller_role"].items():
                 for locale, text in by_locale.items():
                     conn.execute(
@@ -194,8 +199,11 @@ class ConfigStore(Database):
                         (key, i))
                     changed = True
             for key in known - set(SEED_OBSERVER_ROLES):
-                conn.execute("UPDATE observer_roles SET active = 0 WHERE key = ?", (key,))
-                changed = True
+                cur = conn.execute(
+                    "UPDATE observer_roles SET active = 0 WHERE key = ? AND active = 1",
+                    (key,))
+                if cur.rowcount:
+                    changed = True
             for key, by_locale in SEED_TRANSLATIONS["observer_role"].items():
                 for locale, text in by_locale.items():
                     conn.execute(

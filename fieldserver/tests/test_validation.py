@@ -108,12 +108,48 @@ class TestLabelSpans:
 
 class TestFleetPaging:
     def test_an_absurd_limit_is_served_capped_rather_than_run(
-            self, client, operator):
+            self, client, operator, recordist):
+        for i in range(3):
+            client.post("/api/captures", json={"client_uuid": f"pg-{i}"},
+                        headers=recordist.headers)
         response = client.get("/api/fleet/captures?limit=100000000",
                               headers=operator.headers)
         assert response.status_code == 200
+        assert len(response.get_json()) == 3
 
-    def test_a_negative_limit_is_a_page_not_an_error(self, client, operator):
+    def test_a_negative_limit_is_a_page_not_an_error(self, client, operator, recordist):
+        for i in range(3):
+            client.post("/api/logs", json={"entries": [{
+                "client_uuid": f"lg-{i}", "at": "2026-07-30T10:00:00Z",
+                "level": "info", "tag": "t", "message": "m",
+            }]}, headers=recordist.headers)
         response = client.get("/api/fleet/logs?limit=-5",
                               headers=operator.headers)
         assert response.status_code == 200
+        assert len(response.get_json()) == 1
+
+    def test_nan_and_infinity_numbers_are_refused(self, client, recordist):
+        response = client.post(
+            "/api/captures",
+            data='{"client_uuid": "nan-cap", "latitude": NaN, "longitude": 10}',
+            content_type="application/json",
+            headers=recordist.headers,
+        )
+        assert response.status_code == 400
+
+    def test_foreign_media_id_on_label_is_refused_without_clearing_silence(
+            self, client, recordist):
+        cap = client.post("/api/captures", json={"client_uuid": "sil-cap"},
+                          headers=recordist.headers).get_json()
+        client.patch(f"/api/captures/{cap['id']}", json={"silent": True},
+                     headers=recordist.headers)
+        bad = client.post(
+            f"/api/captures/{cap['id']}/labels",
+            json={"client_uuid": "bad-lab", "call_type": "alarm call",
+                  "media_id": 999999, "start_sec": 0.0, "end_sec": 1.0},
+            headers=recordist.headers,
+        )
+        assert bad.status_code == 400
+        still_silent = client.get(f"/api/captures/{cap['id']}",
+                                  headers=recordist.headers).get_json()
+        assert still_silent["silent_confirmed_at"] is not None

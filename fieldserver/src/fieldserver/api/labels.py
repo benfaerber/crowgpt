@@ -43,6 +43,10 @@ def register(app, d) -> None:
             if not audio:
                 abort(409, "no uploaded audio to label; pass media_id")
             media_id = audio["id"]
+        else:
+            slot = media.get(media_id)
+            if not slot or slot["capture_id"] != capture_id:
+                abort(400, "unknown media_id for this capture")
         start_sec, end_sec = span(b, "start_sec", "end_sec")
         # Which bird was watched making this call. Optional and never defaulted:
         # most calls have no visible caller, and turning "nobody looked" into

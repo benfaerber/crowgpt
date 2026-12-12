@@ -9,6 +9,8 @@ number. The phone always sends real numbers; anything else is a bug worth a
 Same idiom as counts() in app.py: a bool is not a number, absent is fine.
 """
 
+import math
+
 from flask import abort
 
 
@@ -19,6 +21,8 @@ def number(body, key, minimum=None, maximum=None):
         return None
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         abort(400, f"{key} must be a number")
+    if not math.isfinite(value):
+        abort(400, f"{key} must be a finite number")
     if minimum is not None and value < minimum:
         abort(400, f"{key} must be at least {minimum}")
     if maximum is not None and value > maximum:

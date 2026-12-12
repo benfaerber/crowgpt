@@ -27,7 +27,7 @@ def slot(client, recordist):
 
 def put(client, who, slot, data, content_range=None):
     headers = dict(who.headers)
-    if content_range:
+    if content_range is not None:
         headers["Content-Range"] = content_range
     return client.put(f"/api/media/{slot['id']}", data=data, headers=headers)
 

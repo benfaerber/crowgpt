@@ -34,7 +34,7 @@ import sqlite3
 from pathlib import Path
 
 from .db_base import Database, utc_now
-from .media import MEDIA_FORMAT
+from .media import MEDIA_FORMAT, file_sha256
 
 log = logging.getLogger(__name__)
 
@@ -94,18 +94,30 @@ class DictationStore(Database):
                      None if duration_sec is None else float(duration_sec),
                      recorded_at, locale, utc_now()))
             except sqlite3.IntegrityError:
-                return self._by_client_uuid(conn, capture_id, client_uuid)
+                existing = self._by_client_uuid(conn, capture_id, client_uuid) if client_uuid else None
+                if existing is not None:
+                    return existing
+                raise
             return self._row(conn, cur.lastrowid)
 
     def append(self, dictation_id, data: bytes, offset: int) -> dict:
         """Write `data` at byte `offset` (resumable). Raw bytes, no transcode.
 
-        Refuses to leave a hole, for the reason `MediaStore.append` gives: a
-        sparse file's recorded length is whatever the client asked for, and
-        `finalize` reads the whole of it back to hash it.
+        Refuses to leave a hole or overwrite a completed upload, for the same
+        reason `MediaStore.append` does: once finalized, sha256 and any
+        transcript belong to the sealed audio bytes.
         """
         row = self.get(dictation_id)
         dest = self.path(row)
+        if row["upload_state"] == "complete":
+            # Allow idempotent retry of identical bytes on a flaky link, but
+            # refuse any write that would alter sealed/finalized audio.
+            if dest.exists() and offset >= 0:
+                with open(dest, "rb") as fh:
+                    fh.seek(offset)
+                    if fh.read(len(data)) == data:
+                        return row
+            raise ValueError("this dictation upload is already complete and cannot be modified")
         stored = dest.stat().st_size if dest.exists() else 0
         if offset < 0 or offset > stored:
             raise ValueError(
@@ -130,7 +142,7 @@ class DictationStore(Database):
         failure mode for a saving nobody has measured wanting.
         """
         row = self.get(dictation_id)
-        digest = hashlib.sha256(self.path(row).read_bytes()).hexdigest()
+        digest = file_sha256(self.path(row))
         with self._connect() as conn:
             conn.execute(
                 "UPDATE dictations SET sha256 = ?, upload_state = 'complete', "

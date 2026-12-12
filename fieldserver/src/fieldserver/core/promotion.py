@@ -133,7 +133,8 @@ class ScanPromotion:
             wav = Path(scratch) / "audio.wav"
             run_ffmpeg(["-y", "-i", str(source), "-map", "0:a:0", "-ac", "1", "-ar", "48000",
                         "-c:a", "pcm_s16le", str(wav)],
-                       "could not read the kept file's audio")
+                       "could not read the kept file's audio",
+                       formats="mov,matroska,mp3,wav,flac,ogg,aac")
             return self._write(slot, wav)
 
     def _original(self, contribution, capture_id, source: Path):

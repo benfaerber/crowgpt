@@ -144,6 +144,10 @@ def register(app, d) -> None:
         if key not in MENU:
             abort(404, "not on the menu")
         request.max_content_length = 8192
+        caller = request.remote_addr or "?"
+        if d.bans.banned(caller):
+            refuse(key, demo_usage.UNVERIFIED, 403,
+                   "requests from this address are not being accepted")
         token = request.form.get("cf-turnstile-response", "")
         # Staging accepts the old deployed page until Ben deploys the new one.
         # Any supplied token is verified even in staging; enforcement follows

@@ -54,8 +54,12 @@ FFMPEG_MEMORY_MB = int(os.environ.get("FIELD_FFMPEG_MEMORY_MB", "4096"))
 #:
 #: `-nostdin` because ffmpeg reads stdin for interactive keypresses, and a
 #: child inheriting the terminal a worker was started from can swallow input
-#: meant for its parent.
-BASE_FLAGS = ("-nostdin", "-v", "error")
+#: meant for its parent. `-protocol_whitelist file,pipe` blocks network/playlist
+#: protocol smuggling when decoding uploads inside the web server.
+BASE_FLAGS = ("-nostdin", "-v", "error", "-protocol_whitelist", "file,pipe")
+
+#: Upper bound on decoded PCM bytes hashed by `pcm_sha256` (~2 hours of 48 kHz stereo).
+MAX_PCM_BYTES = int(os.environ.get("FIELD_MAX_PCM_BYTES", str(2 * 1024 * 1024 * 1024)))
 
 # Built once, at import. `_cap_memory` runs after fork and before exec, where
 # the less it does the better: Flask serves threaded, and CPython documents
@@ -74,7 +78,8 @@ class TranscodeError(RuntimeError):
     """The audio did not survive, so nothing is deleted and nothing is changed."""
 
 
-def run_ffmpeg(args: list[str], failed: str, *, capture: bool = True):
+def run_ffmpeg(args: list[str], failed: str, *, capture: bool = True,
+               formats: str | None = None):
     """Run ffmpeg under a timeout and a memory ceiling, or raise TranscodeError.
 
     Every failure mode arrives as one exception type because every caller's
@@ -87,9 +92,13 @@ def run_ffmpeg(args: list[str], failed: str, *, capture: bool = True):
     file would give it a database, a job queue and two shared secrets. The
     duplication is six lines; the coupling would not be.
     """
+    cmd = ["ffmpeg", *BASE_FLAGS]
+    if formats:
+        cmd.extend(["-format_whitelist", formats])
+    cmd.extend(args)
     try:
         return subprocess.run(
-            ["ffmpeg", *BASE_FLAGS, *args],
+            cmd,
             check=True, capture_output=capture,
             timeout=FFMPEG_TIMEOUT_SEC,
             preexec_fn=_cap_memory if FFMPEG_MEMORY_MB else None,
@@ -102,18 +111,49 @@ def run_ffmpeg(args: list[str], failed: str, *, capture: bool = True):
 
 
 def pcm_sha256(path: Path) -> str:
-    """Hash of the samples, with the container taken out of the question.
+    """Hash of the samples, streamed in 1 MiB chunks so long files don't OOM.
 
     Decoded through the same tool on both sides, so a WAV header carrying a
     LIST chunk is not mistaken for a difference in the audio.
     """
-    raw = run_ffmpeg(
-        ["-i", str(path), "-f", "s16le", "-acodec", "pcm_s16le", "-"],
-        f"could not decode {path.name}",
-    ).stdout
-    if not raw:
+    suffix = path.suffix.lower().lstrip(".")
+    formats = suffix if suffix in ("wav", "flac") else "mov,matroska,mp3,wav,flac,ogg,aac"
+    cmd = ["ffmpeg", *BASE_FLAGS, "-format_whitelist", formats,
+           "-i", str(path), "-f", "s16le", "-acodec", "pcm_s16le", "-"]
+    try:
+        proc = subprocess.Popen(
+            cmd,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            preexec_fn=_cap_memory if FFMPEG_MEMORY_MB else None,
+        )
+    except FileNotFoundError as error:
+        raise TranscodeError(f"could not decode {path.name}: {error}") from error
+
+    digest = hashlib.sha256()
+    seen = 0
+    try:
+        assert proc.stdout is not None
+        while chunk := proc.stdout.read(1024 * 1024):
+            seen += len(chunk)
+            if MAX_PCM_BYTES and seen > MAX_PCM_BYTES:
+                proc.kill()
+                proc.wait()
+                raise TranscodeError(f"{path.name} exceeded PCM size ceiling")
+            digest.update(chunk)
+        _, stderr = proc.communicate(timeout=FFMPEG_TIMEOUT_SEC)
+    except subprocess.TimeoutExpired as error:
+        proc.kill()
+        proc.wait()
+        raise TranscodeError(
+            f"could not decode {path.name}: still running after {FFMPEG_TIMEOUT_SEC:.0f}s"
+        ) from error
+    if proc.returncode != 0:
+        detail = (stderr or b"").decode("utf-8", errors="replace").strip()
+        raise TranscodeError(f"could not decode {path.name}: {detail or proc.returncode}")
+    if seen == 0:
         raise TranscodeError(f"{path.name} decoded to no audio at all")
-    return hashlib.sha256(raw).hexdigest()
+    return digest.hexdigest()
 
 
 def to_flac(source: Path, target: Path) -> str:
@@ -129,6 +169,7 @@ def to_flac(source: Path, target: Path) -> str:
             ["-y", "-i", str(source),
              "-compression_level", str(COMPRESSION_LEVEL), str(target)],
             f"could not encode {source.name}",
+            formats="wav",
         )
     except TranscodeError:
         target.unlink(missing_ok=True)
@@ -144,22 +185,28 @@ def to_flac(source: Path, target: Path) -> str:
     return after
 
 
-def to_wav(source: Path, target: Path) -> Path:
-    """Render back to WAV, for a client that only speaks it.
+def to_wav(source: Path, target: Path, *, formats: str = "flac") -> Path:
+    """Render back to WAV atomically, for a client that only speaks it.
 
     The phone parses RIFF headers directly to draw waveforms, to normalise
     playback and to crop before upload, so restoring a capture to a handset
-    means handing it something it can read. Cheap and rare: restore is a
-    deliberate act, not a background one.
+    means handing it something it can read. Writes via a sibling temp file and
+    replaces atomically so concurrent requests never read a partial WAV.
     """
+    staging = target.with_name(f".{target.name}.{os.getpid()}.{id(target)}.tmp.wav")
     try:
         run_ffmpeg(
-            ["-y", "-i", str(source), "-acodec", "pcm_s16le", str(target)],
+            ["-y", "-i", str(source), "-acodec", "pcm_s16le", str(staging)],
             f"could not render {source.name} as WAV",
+            formats=formats,
         )
+        os.replace(staging, target)
     except TranscodeError:
-        target.unlink(missing_ok=True)
+        staging.unlink(missing_ok=True)
         raise
+    except OSError as error:
+        staging.unlink(missing_ok=True)
+        raise TranscodeError(f"could not render {source.name} as WAV: {error}") from error
     return target
 
 

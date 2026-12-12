@@ -97,9 +97,21 @@ class TestStore:
         store.path({"storage_ref": ref}).write_bytes(b"RIFF")
         store.complete(row["id"], ref, 3.0, "model-calltype", 1.0, 200)
 
+        # Demo shelf rows share the table and must survive clearing Crow Chat.
+        demo_row = store.request("alarm call")
+        with store._connect() as conn:
+            conn.execute("UPDATE generations SET source = 'demo' WHERE id = ?",
+                         (demo_row["id"],))
+        store.claim_next()
+        demo_ref = store.allocate_ref()
+        store.path({"storage_ref": demo_ref}).write_bytes(b"RIFF")
+        store.complete(demo_row["id"], demo_ref, 3.0, "model-calltype", 1.0, 200)
+
         assert store.forget() == 1
         assert store.recent() == []
         assert not store.path({"storage_ref": ref}).exists()
+        assert store.get(demo_row["id"]) is not None
+        assert store.path({"storage_ref": demo_ref}).exists()
 
     def test_complete_after_forget_leaves_no_orphan(self, store):
         row = store.request("song")

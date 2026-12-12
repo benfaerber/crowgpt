@@ -195,17 +195,18 @@ class ContributorStore(Database):
                     conn.execute("SELECT id FROM contributors ORDER BY created_at")]
 
     OWNED_TABLES = ("captures", "families", "labels", "observations",
-                    "context_events", "sightings")
+                    "context_events", "sightings", "crows", "dictations",
+                    "capture_merges", "scout_visits")
 
     # Every table with a contributor_id — what merge() must move before the
-    # absorbed row can be deleted. OWNED_TABLES plus the two that ownership
-    # transfer has no business touching: devices (kept on purpose, see merge())
-    # and device_logs, where the column is NOT NULL. With foreign keys
-    # enforced, a table missing from this list does not orphan rows — it
-    # aborts the DELETE and rolls the whole merge back, which is how merging
-    # anyone who had ever tagged a context, logged a sighting or synced a log
-    # line failed outright.
+    # absorbed row can be deleted. OWNED_TABLES plus devices and device_logs.
+    # Tables whose FK column has another name live in EXTRA_FOREIGN_KEYS below.
     REFERENCING_TABLES = ("devices", "device_logs", *OWNED_TABLES)
+    EXTRA_FOREIGN_KEYS = (
+        ("dictations", "confirmed_by"),
+        ("generations", "requested_by"),
+        ("photo_identifications", "requested_by"),
+    )
 
     def merge(self, keep_id, absorb_ids) -> dict:
         """Move everything owned by `absorb_ids` onto `keep_id` and delete them.
@@ -229,6 +230,12 @@ class ContributorStore(Database):
                     f"WHERE contributor_id IN ({placeholders})",
                     (keep_id, *absorb))
                 moved[table] = cur.rowcount
+            for table, column in self.EXTRA_FOREIGN_KEYS:
+                cur = conn.execute(
+                    f"UPDATE {table} SET {column} = ? "
+                    f"WHERE {column} IN ({placeholders})",
+                    (keep_id, *absorb))
+                moved[f"{table}.{column}"] = cur.rowcount
             conn.execute(f"DELETE FROM contributors WHERE id IN ({placeholders})", absorb)
         return {"kept": keep_id, "absorbed": absorb, "moved": moved}
 

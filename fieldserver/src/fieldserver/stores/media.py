@@ -96,7 +96,10 @@ class MediaStore(Database):
                      utc_now()),
                 )
             except sqlite3.IntegrityError:
-                return self._by_client_uuid(conn, capture_id, client_uuid)
+                existing = self._by_client_uuid(conn, capture_id, client_uuid) if client_uuid else None
+                if existing is not None:
+                    return existing
+                raise
             return self._row(conn, cur.lastrowid)
 
     def for_capture(self, capture_id) -> list[dict]:
@@ -244,12 +247,14 @@ class MediaStore(Database):
         only things that are somebody's actual recording.
         """
         stored = self.path(media_row)
-        if media_row["format"] != "flac":
+        if media_row["format"] == "wav":
             return stored
         self.backups.mkdir(parents=True, exist_ok=True)
         rendered = self.backups / f"{Path(media_row['storage_ref']).stem}.rendered.wav"
         if not rendered.exists():
-            transcode.to_wav(stored, rendered)
+            formats = ("flac" if media_row["format"] == "flac"
+                       else "mov,matroska,mp3,wav,flac,ogg,aac")
+            transcode.to_wav(stored, rendered, formats=formats)
         return rendered
 
     @staticmethod

@@ -110,8 +110,8 @@ class GenerationStore(Database):
         """
         with self._connect() as conn:
             rows = [dict(r) for r in conn.execute(
-                "SELECT storage_ref FROM generations")]
-            conn.execute("DELETE FROM generations")
+                "SELECT storage_ref FROM generations WHERE source = 'chat'")]
+            conn.execute("DELETE FROM generations WHERE source = 'chat'")
         for row in rows:
             if row["storage_ref"]:
                 self.path(row).unlink(missing_ok=True)

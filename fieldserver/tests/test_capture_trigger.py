@@ -43,8 +43,9 @@ class TestImmutability:
         # could rewrite it could launder an auto capture into a witnessed one.
         created = capture(trigger="auto").get_json()
         client.patch(f"/api/captures/{created['id']}",
-                     json={"trigger": None, "name": "renamed"},
+                     json={"trigger": "manual", "name": "renamed"},
                      headers=recordist.headers)
         fetched = client.get(f"/api/captures/{created['id']}",
                              headers=recordist.headers).get_json()
         assert fetched["trigger"] == "auto"
+        assert fetched["name"] == "renamed"

@@ -75,9 +75,14 @@ class TestScoring:
         assert meters_apart(away, {"lat": RICH[0], "lon": RICH[1]}) < 1000
 
     def test_taller_stands_score_higher(self):
-        short = scorer(green=[], inat=[], trees=[(*RICH, 18)]).targets()
-        tall = scorer(green=[], inat=[], trees=[(*RICH, 30)]).targets()
-        assert tall[0]["score"] >= short[0]["score"]
+        # Both stands must live in the SAME grid so per-layer normalisation
+        # preserves their relative height difference rather than cancelling it.
+        short_pt = (RICH[0], RICH[1] - 0.004)
+        tall_pt = (RICH[0], RICH[1] + 0.004)
+        targets = scorer(green=[], inat=[], trees=[(*short_pt, 18), (*tall_pt, 30)]).targets()
+        near_tall = min(targets, key=lambda t: meters_apart(t, {"lat": tall_pt[0], "lon": tall_pt[1]}))
+        near_short = min(targets, key=lambda t: meters_apart(t, {"lat": short_pt[0], "lon": short_pt[1]}))
+        assert near_tall["score"] > near_short["score"]
 
     def test_empty_district_gets_a_floor_pin(self):
         district = Region(

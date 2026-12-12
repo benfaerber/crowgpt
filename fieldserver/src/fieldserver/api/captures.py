@@ -77,6 +77,7 @@ def register(app, d) -> None:
     name in the room.
     """
     config = d.config
+    contributors = d.contributors
     families = d.families
     captures = d.captures
     media = d.media
@@ -85,6 +86,13 @@ def register(app, d) -> None:
     merges = d.merges
     counts = d.counts
     quota = d.quota
+
+    def _present_capture(row, viewer):
+        if row and row["contributor_id"] != viewer["id"]:
+            owner = contributors.get(row["contributor_id"])
+            if owner and owner.get("censor_coords"):
+                return {**row, "latitude": None, "longitude": None}
+        return row
 
     # --- authenticated ingest ---
 
@@ -186,7 +194,7 @@ def register(app, d) -> None:
     @app.get("/api/captures/<int:capture_id>")
     def get_capture(capture_id):
         _, contributor = current_actor()
-        return jsonify(owned_capture(capture_id, contributor))
+        return jsonify(_present_capture(owned_capture(capture_id, contributor), contributor))
 
     @app.patch("/api/captures/<int:capture_id>")
     def update_capture(capture_id):
@@ -197,10 +205,12 @@ def register(app, d) -> None:
         re-synced forever without ever landing.
         """
         _, contributor = current_actor()
-        owned_capture(capture_id, contributor)
+        cap = owned_capture(capture_id, contributor)
+        owner = (contributor if cap["contributor_id"] == contributor["id"]
+                 else contributors.get(cap["contributor_id"]) or contributor)
         b = request.get_json(silent=True) or {}
         family_id = b.get("family_id")
-        if family_id is not None and not families.owned_by(family_id, contributor["id"]):
+        if family_id is not None and not families.owned_by(family_id, owner["id"]):
             abort(400, "unknown family_id for this contributor")
         role = b.get("observer_role")
         if role is not None and not config.observer_role_exists(role):
@@ -213,13 +223,19 @@ def register(app, d) -> None:
         # contributor's coordinates were refused on the way in and then accepted
         # by an edit a moment later, which honours the setting exactly until
         # somebody taps twice.
-        latitude, longitude, coord_fuzz_miles = honoured_coords(contributor, b)
+        latitude, longitude, coord_fuzz_miles = honoured_coords(owner, b)
+        clear_coords = (
+            owner.get("location_precision") == "region"
+            or ("latitude" in b and b["latitude"] is None)
+            or ("longitude" in b and b["longitude"] is None)
+        )
         updated = captures.update(
             capture_id, name=b.get("name"), family_id=family_id, notes=b.get("notes"),
             keep=None if b.get("keep") is None else int(bool(b["keep"])),
             location_name=b.get("location_name"), observer_role=role,
             latitude=latitude, longitude=longitude,
             coord_fuzz_miles=coord_fuzz_miles,
+            clear_coords=clear_coords,
             behavior_guess=b.get("behavior_guess"), distance_band=band,
             region=b.get("region"),
             **counts(b),
@@ -231,7 +247,7 @@ def register(app, d) -> None:
         if b.get("nothing_to_label") is not None:
             updated = captures.mark_nothing_to_label(
                 capture_id, bool(b["nothing_to_label"]))
-        return jsonify(updated)
+        return jsonify(_present_capture(updated, contributor))
 
     @app.post("/api/captures/<int:capture_id>/media")
     def create_media(capture_id):

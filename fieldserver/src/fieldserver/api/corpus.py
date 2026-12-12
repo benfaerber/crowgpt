@@ -183,8 +183,13 @@ def register(app, deps) -> None:
             params.append(request.args["tier"])
 
         order = SORTS.get(request.args.get("sort", "caw"), SORTS["caw"])
-        limit = min(int(request.args.get("limit", 50)), MAX_PAGE)
-        offset = max(int(request.args.get("offset", 0)), 0)
+        try:
+            raw_limit = int(request.args.get("limit", 50))
+            raw_offset = int(request.args.get("offset", 0))
+        except ValueError:
+            abort(400, "limit and offset must be integers")
+        limit = max(1, min(raw_limit, MAX_PAGE))
+        offset = max(raw_offset, 0)
         where = " AND ".join(clauses)
 
         with conn:
