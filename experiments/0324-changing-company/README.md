@@ -3,10 +3,15 @@
 **This table cannot tell us.** Six captive crows were usably recorded before and
 after a change of company, in four regroupings across three cages. Their calls
 per sequence shifted by 5.7% on average beyond the cages that stayed the same.
-The unchanged cages shifted by 10.3% among themselves over the same weeks
+The unchanged cages, scored the same way, shifted by 10.3% over the same weeks
 (p = .74). The test could only have caught a change somewhere between 50% and
 75%, so this is an **underpowered** miss. It is not evidence that company makes
-no difference.
+no difference, or that the change was small: the 5.7% rises to as much as 26%
+if each bird needs more than three dates a side, still without passing.
+
+*An [audit](AUDIT.md) reproduced the numbers and upheld the conclusion. It
+reworded the last two sentences above and changed the passages marked "audit"
+below.*
 
 [Plan](PLAN.md) · [Results](results.json) · [Source table](../0256-independent-sequences/README.md)
 · Run `run.py` (25 seconds, CPU)
@@ -40,18 +45,24 @@ comparison (81 for spacing, where one cage had too few multi-call days).
 
 In all four regroupings the birds gave slightly shorter sequences in the larger
 company, 5.4% on average. A t interval over the four runs from −9.4% to −1.3%,
-which seems to exclude zero. Three reasons not to believe it:
+which seems to exclude zero. Two reasons not to believe it,
+and a third that the audit withdrew:
 
 * Four matching signs happen by chance one time in eight (p = .125). That is
   the smallest p four regroupings can give.
 * The four values happen to lie close together, so that interval is too narrow.
   Using the drift actually seen in unchanged cages it runs from **−25% to
   +19%** (added after seeing the result).
-* With season held fixed the direction falls apart. From January–April 2013 to
-  January–April 2014 the HL birds went from a group of four to a pair and rose
-  8.5%. The HR birds went from a pair to a group of four and rose 8.7%. The VL
-  pair, whose company stayed the same, fell 4.0%. Opposite changes in company,
-  same change in calling.
+* *Withdrawn by the audit.* This README first argued that the direction falls
+  apart with season held fixed. From January–April 2013 to January–April 2014
+  the HL birds (four to a pair) rose 8.5% and the HR birds (a pair to four) rose
+  8.7%, while the VL pair fell 4.0%. Those are averages of two birds that
+  disagree (greenz +58%, white −25%; ibiza −0.5%, martinez +19%), with ranges of
+  −22% to +51% and −9% to +30%. They say nothing either way.
+
+The audit found the same direction at every minimum number of dates from one to
+seven, by 5% to 20%. The best of those seven looks this good in 11% of tables
+with company removed, so it is still not a finding.
 
 ## Controls
 
@@ -67,7 +78,8 @@ which seems to exclude zero. Three reasons not to believe it:
   from the typed date, often by a year. For seven of those files, 83 sequences,
   the file-name date puts the birds in a different company. The main test drops
   all 235.
-* **Other choices give the same answer.** p is .94 with dates taken from file
+* **No other choice passes either** (audit: the p-values agree, but the sizes
+  run from 3% to 13%). p is .94 with dates taken from file
   names, .95 with typed dates, .81 on files with plain names only, .78 with
   flagged sequences kept, and .96 after joining sequences less than two seconds
   apart.
@@ -118,5 +130,6 @@ than across a regrouping. Anyone using the table again should take dates from
 file names and distrust the group label where the two disagree. An answer needs
 repeated swaps. At this amount of recording, about 10 independent regroupings
 would show a consistent 20% change in calls per sequence and about 31 would
-show 10%. Swapping company back and forth within a season would need fewer,
-because each bird would supply its own baseline.
+show 10%. Those counts are rough: the audit puts the first between 6 and 50.
+Swapping company back and forth within a season would need fewer, because each
+bird would supply its own baseline.
