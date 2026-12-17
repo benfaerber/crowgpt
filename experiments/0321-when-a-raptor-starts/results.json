@@ -1,0 +1,380 @@
+{
+ "estimator": "wide|clear|0.2",
+ "verdict": "underpowered",
+ "raptor_species": {
+  "Red-shouldered Hawk": 17,
+  "Black Kite": 5,
+  "Common Buzzard": 4,
+  "Eurasian Kestrel": 3,
+  "Osprey": 2,
+  "Barred Owl": 2,
+  "Bald Eagle": 2,
+  "Golden Eagle": 1,
+  "Cooper's Hawk": 1,
+  "Great Horned Owl": 1,
+  "Merlin": 1,
+  "Broad-winged Hawk": 1,
+  "Red-tailed Hawk": 1
+ },
+ "crow_species": {
+  "american-crow": 28,
+  "hooded-crow": 4,
+  "common-raven": 3,
+  "house-crow": 2,
+  "torresian-crow": 2,
+  "rook": 1,
+  "carrion-crow": 1
+ },
+ "placebo_species": {
+  "House Finch": 13,
+  "American Goldfinch": 10,
+  "Tufted Titmouse": 9,
+  "White-breasted Nuthatch": 9,
+  "Black-capped Chickadee": 9,
+  "Yellow-rumped Warbler": 8,
+  "Eurasian Blue Tit": 8,
+  "Short-toed Treecreeper": 8,
+  "White-throated Sparrow": 8,
+  "Carolina Chickadee": 7,
+  "Eurasian Siskin": 7,
+  "Great Tit": 7,
+  "Golden-crowned Kinglet": 7,
+  "Great Crested Flycatcher": 6,
+  "Pine Siskin": 6,
+  "Common Chaffinch": 6,
+  "Common Grackle": 5,
+  "California Towhee": 5,
+  "Marsh Tit": 5,
+  "European Goldfinch": 5
+ },
+ "placebo_events": 399,
+ "placebo_people": 254,
+ "primary": {
+  "events": 41,
+  "people": 36,
+  "raptor": -0.5894005946701659,
+  "placebo": -0.5584948228067546,
+  "difference": -0.0309057718634113,
+  "interval": [
+   -0.4073471240531509,
+   0.32744194216130534
+  ],
+  "p": 0.8523147685231477
+ },
+ "corrected_for_overlay_artefact": {
+  "raptor_overlay": {
+   "mixtures": 44,
+   "masking": {
+    "mean": 0.02243761968786319,
+    "interval": [
+     -0.0363524849974447,
+     0.08891070559741536
+    ]
+   },
+   "whole": {
+    "mean": -0.1798679505093349,
+    "interval": [
+     -0.4293053196170629,
+     0.06004651649937112
+    ]
+   }
+  },
+  "songbird_overlay": {
+   "mixtures": 48,
+   "masking": {
+    "mean": 0.01323344160682377,
+    "interval": [
+     -0.054044485392590325,
+     0.06491049809797839
+    ]
+   },
+   "whole": {
+    "mean": -0.1368161155689818,
+    "interval": [
+     -0.3460697333473628,
+     0.08260650384254856
+    ]
+   }
+  },
+  "artefact": -0.04305183494035311,
+  "difference": 0.012146063076941813,
+  "interval": [
+   -0.47855331222073955,
+   0.5028454383746231
+  ]
+ },
+ "secondary": {
+  "duration": {
+   "events": 29,
+   "people": 27,
+   "raptor": -0.020866912509340342,
+   "placebo": -0.011210256914240931,
+   "difference": -0.009656655595099414,
+   "interval": [
+    -0.12167405088550291,
+    0.10299809466997421
+   ],
+   "p": 0.8527147285271472,
+   "p_holm": 1.0
+  },
+  "interval": {
+   "events": 25,
+   "people": 24,
+   "raptor": -0.029713409111189262,
+   "placebo": 0.010769549056194564,
+   "difference": -0.04048295816738381,
+   "interval": [
+    -0.1648091575095699,
+    0.07261941243090526
+   ],
+   "p": 0.5008499150084992,
+   "p_holm": 1.0
+  },
+  "peak_hz": {
+   "events": 29,
+   "people": 27,
+   "raptor": -0.021196974313413067,
+   "placebo": 0.008989491401610998,
+   "difference": -0.030186465715024063,
+   "interval": [
+    -0.09554188335826813,
+    0.023114804614527945
+   ],
+   "p": 0.3107689231076892,
+   "p_holm": 1.0
+  },
+  "harshness": {
+   "events": 29,
+   "people": 27,
+   "raptor": 0.009324310978246826,
+   "placebo": -0.07327822087621096,
+   "difference": 0.08260253185445779,
+   "interval": [
+    -0.1041380744877468,
+    0.25941502491382257
+   ],
+   "p": 0.386961303869613,
+   "p_holm": 1.0
+  },
+  "loudness": {
+   "events": 29,
+   "people": 27,
+   "raptor": -0.8832481481481479,
+   "placebo": -0.2737808641975311,
+   "difference": -0.6094672839506167,
+   "interval": [
+    -2.099393449074074,
+    0.9093695833333328
+   ],
+   "p": 0.48655134486551344,
+   "p_holm": 1.0
+  },
+  "crowd_change": {
+   "events": 38,
+   "people": 34,
+   "raptor": -0.04254145741443143,
+   "placebo": -0.06368260802056026,
+   "difference": 0.02114115060612883,
+   "interval": [
+    -0.05262089985641697,
+    0.0967088168330481
+   ],
+   "p": 0.50994900509949,
+   "p_holm": 1.0
+  }
+ },
+ "controls": {
+  "background_change_db": {
+   "events": 41,
+   "people": 36,
+   "raptor": 0.3948361167201289,
+   "placebo": -0.07120744092964829,
+   "difference": 0.4660435576497771,
+   "interval": [
+    -0.29440741774476603,
+    1.2546336828926459
+   ],
+   "p": 0.192980701929807
+  },
+  "crow_window_share_change": {
+   "events": 41,
+   "people": 36,
+   "raptor": -0.30479129923574366,
+   "placebo": -0.1948235106799921,
+   "difference": -0.10996778855575151,
+   "interval": [
+    -0.22431432796884185,
+    0.004795386904761847
+   ],
+   "p": 0.025997400259974
+  },
+  "american_crow_only": {
+   "events": 28,
+   "people": 24,
+   "raptor": -0.7288503736592651,
+   "placebo": -0.5373219997826773,
+   "difference": -0.1915283738765879,
+   "interval": [
+    -0.6941286875284235,
+    0.2558156685749596
+   ],
+   "p": 0.3715628437156284
+  },
+  "other_corvus_only": {
+   "events": 13,
+   "people": 12,
+   "raptor": -0.3105010366919676,
+   "placebo": -0.49528095161833835,
+   "difference": 0.18477991492637083,
+   "interval": [
+    -0.3820254128317553,
+    0.6991853365361396
+   ],
+   "p": 0.45735426457354267
+  },
+  "confidence_0.7": {
+   "events": 39,
+   "people": 35,
+   "raptor": -0.5594804692802378,
+   "placebo": -0.5857200912240751,
+   "difference": 0.026239621943837263,
+   "interval": [
+    -0.36506953264591496,
+    0.3742741387027306
+   ],
+   "p": 0.8894110588941105
+  },
+  "with_unsure": {
+   "events": 62,
+   "people": 52,
+   "raptor": -0.5189447017408989,
+   "placebo": -0.5243310680019644,
+   "difference": 0.00538636626106562,
+   "interval": [
+    -0.3350335736131849,
+    0.31685898033730714
+   ],
+   "p": 0.972002799720028
+  },
+  "with_jays": {
+   "events": 52,
+   "people": 45,
+   "raptor": -0.6181736845673373,
+   "placebo": -0.5001476101897508,
+   "difference": -0.11802607437758648,
+   "interval": [
+    -0.487857622880049,
+    0.23912642362680342
+   ],
+   "p": 0.43415658434156584
+  },
+  "placebo_as_raptor": {
+   "rounds": 200,
+   "share_below_0.05": 0.045
+  }
+ },
+ "exploratory": {
+  "owls": {
+   "events": 3,
+   "people": 3,
+   "raptor": -1.3980202399738897,
+   "placebo": -0.4214761955517589,
+   "difference": -0.9765440444221306,
+   "interval": [
+    -3.762711843683399,
+    0.7908782248082687
+   ],
+   "p": 0.21927807219278073
+  },
+  "hawks_eagles_falcons": {
+   "events": 38,
+   "people": 33,
+   "raptor": -0.515889717824373,
+   "placebo": -0.5628193798853223,
+   "difference": 0.046929662060949354,
+   "interval": [
+    -0.29244382501879845,
+    0.3856564629640654
+   ],
+   "p": 0.76992300769923
+  }
+ },
+ "course": {
+  "raptor": {
+   "bin_start_s": [
+    -15.0,
+    -12.0,
+    -9.0,
+    -6.0,
+    -3.0,
+    0.0,
+    3.0,
+    6.0,
+    9.0,
+    12.0
+   ],
+   "caws_per_s": [
+    0.5855,
+    0.7778,
+    0.8194,
+    0.804,
+    0.696,
+    0.216,
+    0.412,
+    0.5386,
+    0.5759,
+    0.4658
+   ],
+   "people": [
+    26,
+    30,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    30,
+    26
+   ]
+  },
+  "placebo": {
+   "bin_start_s": [
+    -15.0,
+    -12.0,
+    -9.0,
+    -6.0,
+    -3.0,
+    0.0,
+    3.0,
+    6.0,
+    9.0,
+    12.0
+   ],
+   "caws_per_s": [
+    0.5654,
+    0.56,
+    0.5447,
+    0.5675,
+    0.6205,
+    0.2455,
+    0.4534,
+    0.4428,
+    0.501,
+    0.4898
+   ],
+   "people": [
+    166,
+    211,
+    254,
+    254,
+    254,
+    254,
+    254,
+    254,
+    211,
+    166
+   ]
+  }
+ }
+}
