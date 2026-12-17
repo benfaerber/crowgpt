@@ -1,0 +1,615 @@
+{
+ "test": {
+  "kept": {
+   "bout": 494,
+   "free": 328
+  },
+  "copies_dropped": 13,
+  "near_copies_0.9_to_0.95": 258,
+  "primary": {
+   "value": 0.0419,
+   "interval": [
+    -0.0433,
+    0.1264
+   ],
+   "p": 0.344,
+   "se": 0.0432,
+   "people": [
+    182,
+    142
+   ]
+  },
+  "at_bouts": {
+   "value": 0.0093,
+   "interval": [
+    -0.0493,
+    0.0672
+   ],
+   "p": 0.758,
+   "se": 0.0296,
+   "people": 182
+  },
+  "at_call_free": {
+   "value": -0.0326,
+   "interval": [
+    -0.0853,
+    0.0188
+   ],
+   "p": 0.2132,
+   "se": 0.0265,
+   "people": 142
+  },
+  "songless_placebo": {
+   "value": 0.008,
+   "interval": [
+    -0.0821,
+    0.0994
+   ],
+   "p": 0.859,
+   "se": 0.0467,
+   "people": [
+    296,
+    213
+   ]
+  },
+  "strong_songbird": {
+   "value": 0.1084,
+   "interval": [
+    0.0047,
+    0.214
+   ],
+   "p": 0.0402,
+   "se": 0.0532,
+   "people": [
+    125,
+    100
+   ]
+  },
+  "notes_per_second": {
+   "bout kept": {
+    "before": 1.047,
+    "after": 1.085,
+    "moments": 494,
+    "people": 190
+   },
+   "bout songless": {
+    "before": 0.552,
+    "after": 0.547,
+    "moments": 959,
+    "people": 359
+   },
+   "free kept": {
+    "before": 1.169,
+    "after": 1.143,
+    "moments": 328,
+    "people": 146
+   },
+   "free songless": {
+    "before": 0.65,
+    "after": 0.657,
+    "moments": 621,
+    "people": 254
+   }
+  },
+  "notes_where_songbird_named": {
+   "0.25 or more": {
+    "without": 0.795,
+    "with": 1.257,
+    "people": 151,
+    "share_left": 0.632,
+    "share_left_interval": [
+     0.546,
+     0.724
+    ]
+   },
+   "0.5 or more": {
+    "without": 0.823,
+    "with": 1.426,
+    "people": 104,
+    "share_left": 0.577,
+    "share_left_interval": [
+     0.482,
+     0.683
+    ]
+   }
+  },
+  "songbird_only_hush": {
+   "value": -0.2668,
+   "interval": [
+    -0.3526,
+    -0.1784
+   ],
+   "p": 0.0,
+   "se": 0.0443,
+   "people": 113,
+   "bouts": 375
+  }
+ },
+ "development": {
+  "kept": {
+   "bout": 392,
+   "free": 374
+  },
+  "copies_dropped": 8,
+  "near_copies_0.9_to_0.95": 194,
+  "primary": {
+   "value": 0.0342,
+   "interval": [
+    -0.081,
+    0.1461
+   ],
+   "p": 0.5368,
+   "se": 0.0575,
+   "people": [
+    94,
+    66
+   ]
+  },
+  "at_bouts": {
+   "value": 0.0265,
+   "interval": [
+    -0.0465,
+    0.0997
+   ],
+   "p": 0.4838,
+   "se": 0.0377,
+   "people": 94
+  },
+  "at_call_free": {
+   "value": -0.0076,
+   "interval": [
+    -0.0796,
+    0.068
+   ],
+   "p": 0.8444,
+   "se": 0.0375,
+   "people": 66
+  },
+  "songless_placebo": {
+   "value": 0.0187,
+   "interval": [
+    -0.1092,
+    0.1521
+   ],
+   "p": 0.7736,
+   "se": 0.066,
+   "people": [
+    135,
+    106
+   ]
+  },
+  "strong_songbird": {
+   "value": 0.0616,
+   "interval": [
+    -0.0505,
+    0.1788
+   ],
+   "p": 0.2998,
+   "se": 0.0589,
+   "people": [
+    80,
+    50
+   ]
+  },
+  "notes_per_second": {
+   "bout kept": {
+    "before": 1.247,
+    "after": 1.292,
+    "moments": 392,
+    "people": 97
+   },
+   "bout songless": {
+    "before": 0.651,
+    "after": 0.65,
+    "moments": 1009,
+    "people": 155
+   },
+   "free kept": {
+    "before": 1.274,
+    "after": 1.208,
+    "moments": 374,
+    "people": 66
+   },
+   "free songless": {
+    "before": 0.737,
+    "after": 0.741,
+    "moments": 1011,
+    "people": 121
+   }
+  },
+  "notes_where_songbird_named": {
+   "0.25 or more": {
+    "without": 0.805,
+    "with": 1.552,
+    "people": 81,
+    "share_left": 0.519,
+    "share_left_interval": [
+     0.447,
+     0.601
+    ]
+   },
+   "0.5 or more": {
+    "without": 0.947,
+    "with": 1.956,
+    "people": 60,
+    "share_left": 0.484,
+    "share_left_interval": [
+     0.407,
+     0.572
+    ]
+   }
+  },
+  "songbird_only_hush": {
+   "value": -0.2992,
+   "interval": [
+    -0.3965,
+    -0.1986
+   ],
+   "p": 0.0,
+   "se": 0.0504,
+   "people": 70,
+   "bouts": 355
+  }
+ },
+ "part_two": {
+  "songbird_score": {
+   "value": 0.1154,
+   "interval": [
+    -0.017,
+    0.2463
+   ],
+   "p": 0.0914,
+   "se": 0.0672,
+   "people": [
+    190,
+    146
+   ]
+  },
+  "alarm_like_bouts": [
+   268,
+   226
+  ],
+  "alarm_notes": {
+   "value": 0.0125,
+   "interval": [
+    -0.1065,
+    0.1355
+   ],
+   "p": 0.866,
+   "se": 0.0624,
+   "people": 182,
+   "moments": 462
+  },
+  "alarm_songbird_score": {
+   "value": -0.1842,
+   "interval": [
+    -0.3709,
+    0.0119
+   ],
+   "p": 0.073,
+   "se": 0.0961,
+   "people": 190,
+   "moments": 494
+  },
+  "label_check": {
+   "bouts_in_recordings_that_trained_the_head": 77,
+   "labelled_bouts_kept_or_not": 55,
+   "people": 47,
+   "labelled_alarm_like": 24,
+   "auc_person_left_out": 0.917,
+   "hit_rate": 0.917,
+   "false_rate": 0.258,
+   "agrees_as_used": 0.873
+  },
+  "songbird_score_by_alarm": {
+   "test": {
+    "difference": {
+     "value": -0.1842,
+     "interval": [
+      -0.3676,
+      0.0186
+     ],
+     "p": 0.0756,
+     "se": 0.0989,
+     "people": 190,
+     "moments": 494
+    },
+    "per_sd": {
+     "value": -0.0804,
+     "interval": [
+      -0.1766,
+      0.0215
+     ],
+     "p": 0.117,
+     "se": 0.0509,
+     "people": 190,
+     "moments": 494
+    },
+    "top_less_bottom_third": {
+     "value": -0.1275,
+     "interval": [
+      -0.3512,
+      0.1196
+     ],
+     "p": 0.3218,
+     "se": 0.1194,
+     "people": 145,
+     "moments": 330
+    },
+    "call_free_same_recordings": {
+     "value": -0.0196,
+     "interval": [
+      -0.2915,
+      0.2579
+     ],
+     "p": 0.9374,
+     "se": 0.1399,
+     "people": 82,
+     "moments": 200
+    },
+    "alarm_like_bouts": 268,
+    "after alarm-like": {
+     "value": 0.0567,
+     "interval": [
+      -0.0628,
+      0.1764
+     ],
+     "p": 0.3606,
+     "se": 0.0608,
+     "people": 115
+    },
+    "after other": {
+     "value": 0.1683,
+     "interval": [
+      0.0494,
+      0.2847
+     ],
+     "p": 0.0066,
+     "se": 0.0602,
+     "people": 111
+    }
+   },
+   "development": {
+    "difference": {
+     "value": -0.1321,
+     "interval": [
+      -0.6254,
+      0.3871
+     ],
+     "p": 0.6222,
+     "se": 0.2581,
+     "people": 97,
+     "moments": 392
+    },
+    "per_sd": {
+     "value": 0.0185,
+     "interval": [
+      -0.122,
+      0.1418
+     ],
+     "p": 0.7964,
+     "se": 0.0674,
+     "people": 97,
+     "moments": 392
+    },
+    "top_less_bottom_third": {
+     "value": -0.0618,
+     "interval": [
+      -0.3278,
+      0.2231
+     ],
+     "p": 0.6882,
+     "se": 0.1419,
+     "people": 74,
+     "moments": 262
+    },
+    "call_free_same_recordings": {
+     "value": 0.1105,
+     "interval": [
+      -0.4241,
+      0.7928
+     ],
+     "p": 0.7152,
+     "se": 0.3171,
+     "people": 47,
+     "moments": 220
+    },
+    "alarm_like_bouts": 24,
+    "after alarm-like": {
+     "value": -0.1378,
+     "interval": [
+      -0.4734,
+      0.205
+     ],
+     "p": 0.4152,
+     "se": 0.1717,
+     "people": 12
+    },
+    "after other": {
+     "value": 0.057,
+     "interval": [
+      -0.0761,
+      0.1877
+     ],
+     "p": 0.3854,
+     "se": 0.0668,
+     "people": 93
+    }
+   }
+  },
+  "hush: everything removed": {
+   "question_1": {
+    "0.0": {
+     "change": 0.003,
+     "found": 0.02
+    },
+    "0.1": {
+     "change": -0.091,
+     "found": 0.56
+    },
+    "0.2": {
+     "change": -0.187,
+     "found": 0.99
+    },
+    "0.3": {
+     "change": -0.285,
+     "found": 1.0
+    },
+    "0.4": {
+     "change": -0.382,
+     "found": 1.0
+    },
+    "0.5": {
+     "change": -0.483,
+     "found": 1.0
+    },
+    "0.7": {
+     "change": -0.68,
+     "found": 1.0
+    },
+    "1.0": {
+     "change": -0.998,
+     "found": 1.0
+    }
+   },
+   "question_2": {
+    "0.0": {
+     "difference": 0.014,
+     "found": 0.02
+    },
+    "0.3": {
+     "difference": -0.276,
+     "found": 0.97
+    },
+    "0.5": {
+     "difference": -0.476,
+     "found": 1.0
+    },
+    "0.7": {
+     "difference": -0.678,
+     "found": 1.0
+    },
+    "1.0": {
+     "difference": -0.989,
+     "found": 1.0
+    }
+   }
+  },
+  "hush: by eye": {
+   "question_1": {
+    "0.0": {
+     "change": 0.003,
+     "found": 0.02
+    },
+    "0.1": {
+     "change": -0.053,
+     "found": 0.28
+    },
+    "0.2": {
+     "change": -0.109,
+     "found": 0.68
+    },
+    "0.3": {
+     "change": -0.166,
+     "found": 0.96
+    },
+    "0.4": {
+     "change": -0.221,
+     "found": 1.0
+    },
+    "0.5": {
+     "change": -0.277,
+     "found": 1.0
+    },
+    "0.7": {
+     "change": -0.391,
+     "found": 1.0
+    },
+    "1.0": {
+     "change": -0.566,
+     "found": 1.0
+    }
+   },
+   "question_2": {
+    "0.0": {
+     "difference": 0.014,
+     "found": 0.02
+    },
+    "0.3": {
+     "difference": -0.156,
+     "found": 0.62
+    },
+    "0.5": {
+     "difference": -0.269,
+     "found": 0.96
+    },
+    "0.7": {
+     "difference": -0.39,
+     "found": 1.0
+    },
+    "1.0": {
+     "difference": -0.56,
+     "found": 1.0
+    }
+   }
+  },
+  "hush: songless moment of the same person": {
+   "question_1": {
+    "0.0": {
+     "change": 0.003,
+     "found": 0.02
+    },
+    "0.1": {
+     "change": -0.042,
+     "found": 0.22
+    },
+    "0.2": {
+     "change": -0.088,
+     "found": 0.55
+    },
+    "0.3": {
+     "change": -0.134,
+     "found": 0.9
+    },
+    "0.4": {
+     "change": -0.178,
+     "found": 0.98
+    },
+    "0.5": {
+     "change": -0.225,
+     "found": 1.0
+    },
+    "0.7": {
+     "change": -0.317,
+     "found": 1.0
+    },
+    "1.0": {
+     "change": -0.463,
+     "found": 1.0
+    }
+   },
+   "question_2": {
+    "0.0": {
+     "difference": 0.014,
+     "found": 0.02
+    },
+    "0.3": {
+     "difference": -0.124,
+     "found": 0.47
+    },
+    "0.5": {
+     "difference": -0.216,
+     "found": 0.87
+    },
+    "0.7": {
+     "difference": -0.309,
+     "found": 1.0
+    },
+    "1.0": {
+     "difference": -0.446,
+     "found": 1.0
+    }
+   }
+  }
+ }
+}

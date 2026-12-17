@@ -4,15 +4,20 @@
 before American Crows called and 1.09 in the six seconds after (4% more, 95%
 interval 5% fewer to 13% more). Against call-free moments in the same
 recordings the change was +0.04 on a scale from −1 (silent) to +1 (−0.04 to
-+0.13, p = 0.33, 183 people). **Alarm-like calls did no more than other calls**
-(+0.02, −0.11 to +0.14).
++0.13, p = 0.33, 183 people). **Whether alarm-like calls do more is open**:
++0.02 (−0.11 to +0.14) in notes, −0.18 (−0.37 to +0.02) in BirdNET's songbird
+score.
 
 By the rule written beforehand question 1 is *underpowered*, not a null: the
 interval had to stay inside ±0.12 and its upper end is +0.13. The open side is
-more singing. On the side we asked about, a full hush after more than about
-one bout in fourteen is excluded. The alarm question is weaker. It could only
-have found a difference of about 0.18, roughly what stopping half of the
-singing does.
+more singing. On the side we asked about, a full hush after more than about one
+bout in four to nine is excluded. A rarer hush would have been missed.
+
+**[An audit](AUDIT.md) changed this headline.** The main number was reproduced.
+But a third to a half of the counted notes are clicks and other sounds that
+would carry on through a hush, so the first version ("one bout in fourteen")
+claimed about twice the sharpness the test has. It also left out the songbird
+score for the alarm question and said alarm-like calls "did no more".
 
 2026-12-17 · CPU · [Plan](PLAN.md) · [Results](results.json) ·
 [Known answers](settings.json) · [Later looks](exploratory.json)
@@ -45,6 +50,7 @@ only, and committed before any real bout was scored.
 |---|---:|---:|---:|---:|
 | **Same loudness, crowd, length and caw count** | 183 | **+0.017** | −0.105 to +0.142 | 0.80 |
 | Call-free moments of the same recordings | 82 | +0.007 | −0.147 to +0.160 | 0.90 |
+| BirdNET's songbird score in place of notes (added by the audit) | 190 | −0.184 | −0.368 to +0.019 | 0.08 |
 | Per standard deviation of the alarm score | 183 | +0.013 | −0.052 to +0.076 | 0.69 |
 | Per standard deviation of loudness | 183 | −0.011 | −0.079 to +0.056 | 0.76 |
 
@@ -55,21 +61,26 @@ only, and committed before any real bout was scored.
 
 | Known answer | D |
 |---|---:|
-| Songbirds removed completely after the gap | −0.93 |
-| Songbirds removed in half of the seconds | −0.18 |
+| Every sound above the background removed after the gap | −0.93 |
+| The same in half of the seconds | −0.18 |
+| Only the songbirds silenced, other sounds left (audit) | −0.27 to −0.57 |
 | Real crow bouts added where no bird could react (153 mixtures) | +0.020 (−0.001 to +0.040) |
 | The same, with a recorder that turns itself down after loud calls | +0.034 (+0.005 to +0.065) |
 
 So the detector does not create a hush. If anything it hides a small one, and
-the second row of the first table takes that out. In a simulation, a complete
-hush after 10% of bouts was found 67% of the time and after 15%, 97%.
+the second row of the first table takes that out. With only the songbirds
+silenced, a complete hush after 10% of bouts is found 22 to 28% of the time,
+after 20%, 55 to 68%, and after 30%, 90 to 96%. (The first version gave 67% for
+10%, which assumed every other sound stopped too.)
 
 The alarm-like score was trained on hand-labelled segments, mobbing and
 scolding against everything else, using caws cut out and placed in silence so
 that the songbirds could not leak into it. On unseen recordists with one crow
 calling it scores AUC 0.93, and 0.91 against alert calls alone, on the 1,282 of
-2,495 segments where a caw is recognised by itself. The calls were told apart.
-The songbirds did not measurably treat them differently.
+2,495 segments where a caw is recognised by itself. On 55 bouts with a
+hand label, with that person left out of training, it scores 0.92. The calls
+were told apart. A hush after 30% of the alarm-like bouts would have been found
+only about half of the time.
 
 ## Other checks, American Crow
 
@@ -96,7 +107,8 @@ little too often. That would favour a false positive, and there was none.
 * Six seconds, or nine at most. A slower change was not tested.
 * The crow was there before it called, and these songbirds may be used to it.
   This says nothing about a crow arriving.
-* Any sound above 2.5 kHz counts as a note. If birds swapped song for alarm
+* Any sound above 2.5 kHz counts as a note, and about a third or more of them
+  are not birds. If birds swapped song for alarm
   notes at the same rate, the count would not move.
 * A hawk or a person can set off crows and silence small birds together. That
   would have looked like a hush, and no hush appeared.
@@ -120,9 +132,11 @@ afterwards.
 
 ## What changed
 
-Songbirds in these recordings cannot serve as a label-free judge of what a
-crow call means, and nothing should be built on them going quiet. Repeating
-this with more archive audio is not worth it for the hush. The alarm
+No build decision. Songbirds going quiet is not a common or strong enough
+signal here to use as a label-free judge of what a crow call means, and nothing
+should be built on it as it stands. An occasional hush, and a difference after
+alarm-like calls, are still possible. Counting notes is too blunt to settle it: a
+repeat should count only sounds BirdNET names as songbirds. The alarm
 comparison would need about 400 people with usable bouts to find a difference
 of 0.12, and this scan of 5,161 recordings gave 183. The sharper test is
 playback: the same alarm and ordinary calls from a speaker, with no crow and
