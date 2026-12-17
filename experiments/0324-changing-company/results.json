@@ -1,0 +1,3128 @@
+{
+ "coverage": {
+  "all": {
+   "sequences": 4908,
+   "birds": 33,
+   "dates": 192,
+   "files": 417
+  },
+  "clean": {
+   "sequences": 4654,
+   "birds": 33,
+   "dates": 191,
+   "files": 414
+  },
+  "clean_and_date_agrees": {
+   "sequences": 4419,
+   "birds": 33,
+   "dates": 179,
+   "files": 385
+  },
+  "plain_file_names_only": {
+   "sequences": 3440,
+   "birds": 33,
+   "dates": 165,
+   "files": 310
+  }
+ },
+ "sensitivity": {
+  "count": {
+   "drift_sd_log": 0.14941659238908034,
+   "drift_df": 5,
+   "power_by_change": {
+    "0%": 0.049,
+    "5%": 0.054,
+    "10%": 0.0735,
+    "15%": 0.106,
+    "20%": 0.1575,
+    "30%": 0.3115,
+    "40%": 0.543,
+    "50%": 0.7155,
+    "75%": 0.944,
+    "100%": 0.995,
+    "150%": 1.0
+   },
+   "change_seen_four_times_in_five": "75%"
+  },
+  "duration": {
+   "drift_sd_log": 0.07750465147188255,
+   "drift_df": 5,
+   "power_by_change": {
+    "0%": 0.049,
+    "5%": 0.07,
+    "10%": 0.1535,
+    "15%": 0.3285,
+    "20%": 0.567,
+    "30%": 0.884,
+    "40%": 0.9885,
+    "50%": 0.999,
+    "75%": 1.0,
+    "100%": 1.0,
+    "150%": 1.0
+   },
+   "change_seen_four_times_in_five": "30%"
+  },
+  "spacing": {
+   "drift_sd_log": 0.17622358126335164,
+   "drift_df": 4,
+   "power_by_change": {
+    "0%": 0.047,
+    "5%": 0.0575,
+    "10%": 0.0565,
+    "15%": 0.094,
+    "20%": 0.12,
+    "30%": 0.22,
+    "40%": 0.342,
+    "50%": 0.4895,
+    "75%": 0.783,
+    "100%": 0.9435,
+    "150%": 0.997
+   },
+   "change_seen_four_times_in_five": "100%"
+  }
+ },
+ "primary_passed": false,
+ "company": {
+  "count": {
+   "mean_absolute_change": 0.055514882386969604,
+   "p": 0.7407407407407407,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.05903490751443763,
+    "HL three to pairs": -0.035593884457047927,
+    "HR pair to four": -0.063598078939088,
+    "KG four to three": -0.011743056538377657
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.02724060897915035,
+     "HL three to pairs": -0.08885234583679982,
+     "HR pair to four": -0.041648618736625585,
+     "KG four to three": -0.06431795599530266
+    },
+    "mean": -0.055514882386969604,
+    "t_interval_regroupings": [
+     -0.09841488399625055,
+     -0.012614880777688658
+    ],
+    "t_interval_cages": [
+     -0.083749227236512,
+     -0.02559280752342355
+    ],
+    "p_sign_flip": 0.125
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.08915750658751076,
+      "VL": 0.04851302168516797,
+      "VR": 0.07532077353155284
+     },
+     "relative_change": [
+      0.02724060897915035,
+      -0.03372611837436384,
+      0.0064855093952134665
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.10733452933692528,
+      "HR": 0.11984259677653031,
+      "VL": -0.0828782297762794
+     },
+     "relative_change": [
+      0.08885234583679982,
+      0.10761444699620736,
+      -0.19646679283300722
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.03977733047894516,
+      "VL": -0.009537615227680596,
+      "VR": 0.01328019174304144
+     },
+     "relative_change": [
+      -0.041648618736625585,
+      0.003710954140271265,
+      0.037937664596354316
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.04839550145502358,
+      "BP": 0.030295334795931605,
+      "FT": -0.24790325209745295,
+      "RO": 0.16984055368068413
+     },
+     "relative_change": [
+      0.06431795599530266,
+      0.04018440044984669,
+      -0.3307470487413327,
+      0.22624469229618338
+     ]
+    }
+   }
+  },
+  "duration": {
+   "mean_absolute_change": 0.0328713333118415,
+   "p": 0.9351851851851852,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.03694071332353612,
+    "HL three to pairs": -0.025402083349610097,
+    "HR pair to four": -0.05656848714301684,
+    "KG four to three": -0.0811190514941595
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.029028761675634535,
+     "HL three to pairs": 0.00017899866690379747,
+     "HR pair to four": -0.023485483807924964,
+     "KG four to three": 0.07879208909690272
+    },
+    "mean": 0.006614210570061754,
+    "t_interval_regroupings": [
+     -0.07256131398422763,
+     0.08578973512435115
+    ],
+    "t_interval_cages": [
+     -0.12701459450613453,
+     0.15426907702920947
+    ],
+    "p_sign_flip": 0.875
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.11299546133746663,
+      "VL": 0.005142061651599611,
+      "VR": 0.16279133767206458
+     },
+     "relative_change": [
+      0.029028761675634535,
+      -0.132751337853166,
+      0.10372257617753146
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.024542061600595938,
+      "HR": -0.057947662351430985,
+      "VL": 0.10738978288643045
+     },
+     "relative_change": [
+      -0.00017899866690379747,
+      -0.12391358459494417,
+      0.12409258326184797
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": 0.004866993278876908,
+      "VL": 0.06422604887959987,
+      "VR": -0.007521094705996119
+     },
+     "relative_change": [
+      -0.023485483807924964,
+      0.06555309959315947,
+      -0.042067615785234505
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.09851563412193687,
+      "BP": 0.18991427792608673,
+      "FT": 0.14725830569061232,
+      "RO": 0.19475058603981976
+     },
+     "relative_change": [
+      -0.07879208909690272,
+      0.04307276930863043,
+      -0.013801860338668778,
+      0.04952118012694114
+     ]
+    }
+   },
+   "p_holm": 1.0
+  },
+  "spacing": {
+   "mean_absolute_change": 0.10652172439649034,
+   "p": 0.9012345679012346,
+   "assignments": 81,
+   "leave_one_out": {
+    "HL four to three": -0.10783856238950283,
+    "HL three to pairs": -0.06459576561399202,
+    "HR pair to four": -0.03165161091395591,
+    "KG four to three": -0.0908031213361482
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.12899542255315682,
+     "HL three to pairs": -0.08840658173279244,
+     "HR pair to four": 0.03605991895328182,
+     "KG four to three": 0.1726249743467303
+    },
+    "mean": -0.0021792777464842844,
+    "t_interval_regroupings": [
+     -0.2186796856721343,
+     0.21432113017916576
+    ],
+    "t_interval_cages": [
+     -0.31614769466612014,
+     0.3828036221041451
+    ],
+    "p_sign_flip": 1.0
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.031263867774321365,
+      "VL": -0.030819024353337304,
+      "VR": -0.16464408520433363
+     },
+     "relative_change": [
+      0.12899542255315682,
+      0.03587108436166883,
+      -0.16486650691482563
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.05398321725250249,
+      "HR": -0.16076226124323348,
+      "VL": 0.09191553228265359
+     },
+     "relative_change": [
+      0.08840658173279244,
+      -0.23371163601081152,
+      0.14530505427801907
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.0939922799590108,
+      "VL": 0.027277232064382727,
+      "VR": -0.287381629888968
+     },
+     "relative_change": [
+      0.03605991895328182,
+      0.2179641869883721,
+      -0.254024105941654
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.0920451506653848,
+      "BP": 0.1346003446175253,
+      "FT": 0.39473990540670495,
+      "RO": null
+     },
+     "relative_change": [
+      -0.1726249743467303,
+      -0.10879218341851955,
+      0.28141715776524995
+     ]
+    }
+   },
+   "p_holm": 1.0
+  }
+ },
+ "period_means": {
+  "alicante HL:4": {
+   "count": 2.163527821789324,
+   "count_dates": 18,
+   "duration": 0.5307624764395893,
+   "duration_dates": 18,
+   "spacing": 0.9173982220494175,
+   "spacing_dates": 17
+  },
+  "baerchen BaerchenPeter:2": {
+   "count": 2.5805397979188913,
+   "count_dates": 51,
+   "duration": 0.5616158117088865,
+   "duration_dates": 51,
+   "spacing": 0.803946997655192,
+   "spacing_dates": 51
+  },
+  "bluepoint VR:7": {
+   "count": 1.7397293053707583,
+   "count_dates": 9,
+   "duration": 0.45681747628050046,
+   "duration_dates": 9,
+   "spacing": 0.8680879357500456,
+   "spacing_dates": 8
+  },
+  "bluestripes VR:7": {
+   "count": 2.6564024798866686,
+   "count_dates": 6,
+   "duration": 0.4741433812980703,
+   "duration_dates": 6,
+   "spacing": 0.8332807414488345,
+   "spacing_dates": 6
+  },
+  "cabezon VL:2": {
+   "count": 2.8321838984866106,
+   "count_dates": 38,
+   "duration": 0.659174195458811,
+   "duration_dates": 38,
+   "spacing": 0.9755611065646178,
+   "spacing_dates": 38
+  },
+  "franz FranzToeffel:2": {
+   "count": 2.0523000258086226,
+   "count_dates": 19,
+   "duration": 0.5092530653199259,
+   "duration_dates": 19,
+   "spacing": 0.949676712060469,
+   "spacing_dates": 18
+  },
+  "gabi Gabi:1": {
+   "count": 1.9072424807792525,
+   "count_dates": 4,
+   "duration": 0.49090751735879434,
+   "duration_dates": 4,
+   "spacing": 0.8193184248531534,
+   "spacing_dates": 4
+  },
+  "gabi HugoKlausGabiResa:4": {
+   "count": 2.694270445530373,
+   "count_dates": 12,
+   "duration": 0.45330236221106135,
+   "duration_dates": 12,
+   "spacing": 0.7283283504863175,
+   "spacing_dates": 12
+  },
+  "gabi KlausGabiResa:3": {
+   "count": 2.8278676936055316,
+   "count_dates": 15,
+   "duration": 0.5002335068964191,
+   "duration_dates": 15,
+   "spacing": 0.7985496366308404,
+   "spacing_dates": 15
+  },
+  "gertrude WalterGertrude:2": {
+   "count": 1.6133381653884176,
+   "count_dates": 7,
+   "duration": 0.607862105536753,
+   "duration_dates": 7,
+   "spacing": 1.0145730493716942,
+   "spacing_dates": 5
+  },
+  "greeno GreenOWhiteStripes:2": {
+   "count": 2.5446628533317925,
+   "count_dates": 1,
+   "duration": 0.33122722497515356,
+   "duration_dates": 1,
+   "spacing": 0.3700467339818888,
+   "spacing_dates": 1
+  },
+  "greeno HL:4": {
+   "count": 2.3116748032621426,
+   "count_dates": 12,
+   "duration": 0.35599254867373603,
+   "duration_dates": 12,
+   "spacing": 0.590775515254437,
+   "spacing_dates": 12
+  },
+  "greeno HL3:3": {
+   "count": 2.9806843305241153,
+   "count_dates": 21,
+   "duration": 0.40149065367664677,
+   "duration_dates": 21,
+   "spacing": 0.6290940493974722,
+   "spacing_dates": 21
+  },
+  "greenz GreenZ&White:2": {
+   "count": 3.4560499676319694,
+   "count_dates": 7,
+   "duration": 0.6098245416105101,
+   "duration_dates": 7,
+   "spacing": 1.0005807523964487,
+   "spacing_dates": 7
+  },
+  "greenz HL:4": {
+   "count": 2.0526641331773097,
+   "count_dates": 12,
+   "duration": 0.5004969575039061,
+   "duration_dates": 12,
+   "spacing": 0.9624678220834602,
+   "spacing_dates": 10
+  },
+  "greenz HL3:3": {
+   "count": 2.382547965328778,
+   "count_dates": 11,
+   "duration": 0.5828160403276264,
+   "duration_dates": 11,
+   "spacing": 0.9785526440527041,
+   "spacing_dates": 10
+  },
+  "hugo HugoKlausGabiResa:4": {
+   "count": 3.437238405632448,
+   "count_dates": 5,
+   "duration": 0.41037922298265495,
+   "duration_dates": 5,
+   "spacing": 0.745668693032281,
+   "spacing_dates": 5
+  },
+  "ibiza HR:2": {
+   "count": 3.3167526284779947,
+   "count_dates": 32,
+   "duration": 0.37912761612125695,
+   "duration_dates": 32,
+   "spacing": 0.6233075120731864,
+   "spacing_dates": 32
+  },
+  "ibiza HR4:4": {
+   "count": 3.17334459306945,
+   "count_dates": 23,
+   "duration": 0.40308927137694517,
+   "duration_dates": 23,
+   "spacing": 0.5574568681622624,
+   "spacing_dates": 23
+  },
+  "klaus KlausGabi:2": {
+   "count": 2.5249495715968964,
+   "count_dates": 14,
+   "duration": 0.583049448395296,
+   "duration_dates": 14,
+   "spacing": 0.9698632014049469,
+   "spacing_dates": 13
+  },
+  "klaus KlausGabiResa:3": {
+   "count": 2.5741989942090795,
+   "count_dates": 8,
+   "duration": 0.5245115295820777,
+   "duration_dates": 8,
+   "spacing": 0.8874845448721752,
+   "spacing_dates": 8
+  },
+  "martinez HR:2": {
+   "count": 2.383568820467136,
+   "count_dates": 21,
+   "duration": 0.6747189393146777,
+   "duration_dates": 21,
+   "spacing": 1.0265332054008645,
+   "spacing_dates": 21
+  },
+  "martinez HR4:4": {
+   "count": 2.3007709902707103,
+   "count_dates": 23,
+   "duration": 0.6408176995805077,
+   "duration_dates": 23,
+   "spacing": 0.9510939859554229,
+   "spacing_dates": 23
+  },
+  "munin MomoMuninWilli:3": {
+   "count": 1.2599210498948732,
+   "count_dates": 3,
+   "duration": 0.49082071927724685,
+   "duration_dates": 3,
+   "spacing": 0.5906838599723154,
+   "spacing_dates": 2
+  },
+  "nino Nino:1": {
+   "count": 2.099415177470756,
+   "count_dates": 1,
+   "duration": 0.3929988944059039,
+   "duration_dates": 1,
+   "spacing": 0.7241699968094453,
+   "spacing_dates": 1
+  },
+  "olaf RuedigerOlaf:2": {
+   "count": 2.104636735008376,
+   "count_dates": 5,
+   "duration": 0.5562475239791311,
+   "duration_dates": 5,
+   "spacing": 0.9575121978081886,
+   "spacing_dates": 5
+  },
+  "peter BaerchenPeter:2": {
+   "count": 1.7296677628795616,
+   "count_dates": 9,
+   "duration": 0.6778708470256996,
+   "duration_dates": 9,
+   "spacing": 1.029875933145708,
+   "spacing_dates": 7
+  },
+  "pobla VL:2": {
+   "count": 2.65441651145555,
+   "count_dates": 44,
+   "duration": 0.4344847925827208,
+   "duration_dates": 44,
+   "spacing": 0.6091884191715261,
+   "spacing_dates": 43
+  },
+  "redcross VR:7": {
+   "count": 1.7236011762970904,
+   "count_dates": 15,
+   "duration": 0.433153480771761,
+   "duration_dates": 15,
+   "spacing": 0.5547699289121055,
+   "spacing_dates": 10
+  },
+  "redpoint VR:7": {
+   "count": 2.859034228581904,
+   "count_dates": 20,
+   "duration": 0.55074908495572,
+   "duration_dates": 20,
+   "spacing": 0.8138769907268414,
+   "spacing_dates": 20
+  },
+  "redstripes VR:7": {
+   "count": 2.0,
+   "count_dates": 1,
+   "duration": 0.43167990554115243,
+   "duration_dates": 1,
+   "spacing": 0.7861299999999574,
+   "spacing_dates": 1
+  },
+  "resa HugoKlausGabiResa:4": {
+   "count": 1.189207115002721,
+   "count_dates": 8,
+   "duration": 1.1156997998122724,
+   "duration_dates": 8,
+   "spacing": 0.7096594574554007,
+   "spacing_dates": 2
+  },
+  "ruediger RuedigerOlaf:2": {
+   "count": 1.1918054199008048,
+   "count_dates": 8,
+   "duration": 0.7951036244052321,
+   "duration_dates": 8,
+   "spacing": 0.7935176047112372,
+   "spacing_dates": 4
+  },
+  "toeffel FranzToeffel:2": {
+   "count": 2.105513125898756,
+   "count_dates": 16,
+   "duration": 0.43654295553758243,
+   "duration_dates": 16,
+   "spacing": 0.7954955754061848,
+   "spacing_dates": 12
+  },
+  "valencia HR4:4": {
+   "count": 2.3333704685477543,
+   "count_dates": 17,
+   "duration": 0.4422606358783111,
+   "duration_dates": 17,
+   "spacing": 0.6728561829801745,
+   "spacing_dates": 17
+  },
+  "walter WalterBaerbel:2": {
+   "count": 4.019163030844055,
+   "count_dates": 9,
+   "duration": 0.5390217221839391,
+   "duration_dates": 9,
+   "spacing": 0.8309600392135364,
+   "spacing_dates": 9
+  },
+  "walter WalterGertrude:2": {
+   "count": 2.798617496031881,
+   "count_dates": 17,
+   "duration": 0.5557326159116259,
+   "duration_dates": 17,
+   "spacing": 0.9305291817463313,
+   "spacing_dates": 17
+  },
+  "white GreenZ&White:2": {
+   "count": 2.0672352907409928,
+   "count_dates": 4,
+   "duration": 0.5142168263906333,
+   "duration_dates": 4,
+   "spacing": 0.8707956018779528,
+   "spacing_dates": 3
+  },
+  "white HL:4": {
+   "count": 2.771085001054971,
+   "count_dates": 18,
+   "duration": 0.47934410638989644,
+   "duration_dates": 18,
+   "spacing": 0.7878668715491628,
+   "spacing_dates": 17
+  },
+  "white HL3:3": {
+   "count": 2.419349900480764,
+   "count_dates": 16,
+   "duration": 0.5122744808532619,
+   "duration_dates": 16,
+   "spacing": 0.7992726453777705,
+   "spacing_dates": 15
+  },
+  "whitecross VR:7": {
+   "count": 1.9421497234037028,
+   "count_dates": 6,
+   "duration": 0.525231931706427,
+   "duration_dates": 6,
+   "spacing": 0.7289016619041102,
+   "spacing_dates": 4
+  },
+  "whitecross Wild:1": {
+   "count": 2.1111001188884813,
+   "count_dates": 3,
+   "duration": 0.576844880907331,
+   "duration_dates": 3,
+   "spacing": 0.8336757277633009,
+   "spacing_dates": 3
+  },
+  "whitepoint VR:7": {
+   "count": 1.2510334048590739,
+   "count_dates": 8,
+   "duration": 0.4722748210952091,
+   "duration_dates": 8,
+   "spacing": 0.9929412289114943,
+   "spacing_dates": 2
+  },
+  "whitestripes VR:2": {
+   "count": 1.0,
+   "count_dates": 1,
+   "duration": 0.6192420586110462,
+   "duration_dates": 1
+  },
+  "whitestripes VR:7": {
+   "count": 1.1261730808923576,
+   "count_dates": 7,
+   "duration": 0.4758939596273022,
+   "duration_dates": 7,
+   "spacing": 0.7483615169154554,
+   "spacing_dates": 2
+  },
+  "willi MomoMuninWilli:3": {
+   "count": 1.2968395546510096,
+   "count_dates": 2,
+   "duration": 0.5657565299479514,
+   "duration_dates": 2,
+   "spacing": 1.2038925444846915,
+   "spacing_dates": 1
+  },
+  "willi WilliToeffel:2": {
+   "count": 2.937404972442593,
+   "count_dates": 2,
+   "duration": 0.6626844098011395,
+   "duration_dates": 2,
+   "spacing": 0.9403865839048627,
+   "spacing_dates": 2
+  },
+  "xufa HR4:4": {
+   "count": 1.1079028164857958,
+   "count_dates": 6,
+   "duration": 0.46819264451107934,
+   "duration_dates": 6,
+   "spacing": 1.116702523484158,
+   "spacing_dates": 1
+  }
+ },
+ "variants": {
+  "dates_corrected_from_file_names": {
+   "mean_absolute_change": 0.06570258277964433,
+   "p": 0.9444444444444444,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.10558312915565567,
+    "HL three to pairs": -0.06189584909221123,
+    "HR pair to four": -0.08093982958579127,
+    "KG four to three": -0.08247392750939678
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.02943369265316341,
+     "HL three to pairs": -0.02547049224698937,
+     "HR pair to four": -0.11795328771364508,
+     "KG four to three": -0.08995285850477948
+    },
+    "mean": -0.06570258277964433,
+    "t_interval_regroupings": [
+     -0.13834481299668816,
+     0.006939647437399513
+    ],
+    "t_interval_cages": [
+     -0.19355188403733992,
+     0.036646391591672614
+    ],
+    "p_sign_flip": 0.125
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.08836538099803067,
+      "VL": 0.02988032799203305,
+      "VR": 0.08798304869770146
+     },
+     "relative_change": [
+      0.02943369265316341,
+      -0.05829388685583301,
+      0.028860194202669602
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.048918626376510344,
+      "HR": 0.13723192100512802,
+      "VL": -0.09033565274608607
+     },
+     "relative_change": [
+      0.02547049224698937,
+      0.15794043418991588,
+      -0.18341092643690526
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.009973808894207792,
+      "VL": -0.029371544046780218,
+      "VR": 0.2453305016856548
+     },
+     "relative_change": [
+      -0.11795328771364508,
+      -0.14704989044250372,
+      0.2650031781561488
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.04839550145502358,
+      "BP": 0.023795543025127874,
+      "FT": -0.24790325209745295,
+      "RO": 0.0994356379230574
+     },
+     "relative_change": [
+      0.08995285850477948,
+      0.0571529139315852,
+      -0.3051121462318559,
+      0.15800637379549123
+     ]
+    }
+   }
+  },
+  "dates_as_typed": {
+   "mean_absolute_change": 0.08376350788894343,
+   "p": 0.9537037037037037,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.06575104207307916,
+    "HL three to pairs": -0.0671845283036677,
+    "HR pair to four": -0.057573255711483126,
+    "KG four to three": -0.05659521611344491
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.006194953813022291,
+     "HL three to pairs": -0.09807783989443072,
+     "HR pair to four": -0.13775209986677897,
+     "KG four to three": -0.09302913798154173
+    },
+    "mean": -0.08376350788894343,
+    "t_interval_regroupings": [
+     -0.17198866786243563,
+     0.004461652084548767
+    ],
+    "t_interval_cages": [
+     -0.20068194284408886,
+     0.012070186376057362
+    ],
+    "p_sign_flip": 0.125
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.08251829725951527,
+      "VL": 0.038959430249519866,
+      "VR": 0.11368725664346613
+     },
+     "relative_change": [
+      0.006194953813022291,
+      -0.05914334670197082,
+      0.05294839288894857
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.11504826582149108,
+      "HR": 0.11272262405046207,
+      "VL": -0.07878177219634136
+     },
+     "relative_change": [
+      0.09807783989443072,
+      0.09458937723788721,
+      -0.19266721713231794
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.014073380486538944,
+      "VL": -0.017745530575762947,
+      "VR": 0.265102969336243
+     },
+     "relative_change": [
+      -0.13775209986677897,
+      -0.14326032500061497,
+      0.281012424867394
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.04839550145502358,
+      "BP": 0.023795543025127874,
+      "FT": -0.24790325209745295,
+      "RO": 0.09020679949277058
+     },
+     "relative_change": [
+      0.09302913798154173,
+      0.060229193408347474,
+      -0.30203586675509364,
+      0.1487775353652044
+     ]
+    }
+   }
+  },
+  "plain_file_names_only": {
+   "mean_absolute_change": 0.11843884027227365,
+   "p": 0.8055555555555556,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.08265028189085924,
+    "HL three to pairs": -0.09326963260464463,
+    "HR pair to four": -0.05385842422346298,
+    "KG four to three": -0.047518790442574316
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.003526780485827016,
+     "HL three to pairs": -0.08837930868557056,
+     "HR pair to four": -0.31753131592239436,
+     "KG four to three": -0.06431795599530266
+    },
+    "mean": -0.11843884027227365,
+    "t_interval_regroupings": [
+     -0.33714808925012435,
+     0.10027040870557706
+    ],
+    "t_interval_cages": [
+     -0.519624130018941,
+     0.2344225856833439
+    ],
+    "p_sign_flip": 0.125
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.017591625817138596,
+      "VL": -0.00785053065188207,
+      "VR": 0.035980221314505234
+     },
+     "relative_change": [
+      0.003526780485827016,
+      -0.034636454217703984,
+      0.031109673731876973
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.12807875456357082,
+      "HR": 0.09694447256678547,
+      "VL": -0.017545580810784944
+     },
+     "relative_change": [
+      0.08837930868557056,
+      0.04167788569039255,
+      -0.13005719437596308
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.04687508626238651,
+      "VL": -0.018179218615689885,
+      "VR": 0.5594916779357055
+     },
+     "relative_change": [
+      -0.31753131592239436,
+      -0.2744875144523494,
+      0.5920188303747438
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.04839550145502358,
+      "BP": 0.030295334795931605,
+      "FT": -0.24790325209745295,
+      "RO": 0.16984055368068413
+     },
+     "relative_change": [
+      0.06431795599530266,
+      0.04018440044984669,
+      -0.3307470487413327,
+      0.22624469229618338
+     ]
+    }
+   }
+  },
+  "flagged_sequences_kept": {
+   "mean_absolute_change": 0.06571868996834303,
+   "p": 0.7777777777777778,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.0674912711219693,
+    "HL three to pairs": -0.05390421859927559,
+    "HR pair to four": -0.06712414844757648,
+    "KG four to three": -0.025112886216701817
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": 0.022096292388108344,
+     "HL three to pairs": -0.11447452152176002,
+     "HR pair to four": -0.049630042929448,
+     "KG four to three": -0.07667390303405573
+    },
+    "mean": -0.05467054377428886,
+    "t_interval_regroupings": [
+     -0.14644434131599338,
+     0.03710325376741566
+    ],
+    "t_interval_cages": [
+     -0.09897277803148728,
+     -0.01602259565539911
+    ],
+    "p_sign_flip": 0.25
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.044730904947487216,
+      "VL": 0.0446571950637798,
+      "VR": 0.08899719960741133
+     },
+     "relative_change": [
+      -0.022096292388108344,
+      -0.02220685721366947,
+      0.04430314960177782
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.1545332741790934,
+      "HR": 0.15098834606363767,
+      "VL": -0.07087084074897093
+     },
+     "relative_change": [
+      0.11447452152176002,
+      0.10915712934857642,
+      -0.22363165087033648
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.02056807322850196,
+      "VL": -0.01219811161388179,
+      "VR": 0.07032205101577386
+     },
+     "relative_change": [
+      -0.049630042929448,
+      -0.03707510050751774,
+      0.08670514343696574
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.037104076022448695,
+      "BP": -0.025565528476859223,
+      "FT": -0.28582862753275556,
+      "RO": 0.19268467497479366
+     },
+     "relative_change": [
+      0.07667390303405573,
+      -0.006885569631688154,
+      -0.35390303503954995,
+      0.2841147016371824
+     ]
+    }
+   }
+  },
+  "joined_across_two_second_pauses": {
+   "mean_absolute_change": 0.030018095224306495,
+   "p": 0.9629629629629629,
+   "assignments": 108,
+   "leave_one_out": {
+    "HL four to three": -0.06894547588112013,
+    "HL three to pairs": -0.05620523662506999,
+    "HR pair to four": -0.07710541306478724,
+    "KG four to three": -0.020569745154842084
+   },
+   "toward_larger_company": {
+    "by_regrouping": {
+     "HL four to three": -0.014435325155754276,
+     "HL three to pairs": -0.08221613062744879,
+     "HR pair to four": -0.016980736937084594,
+     "KG four to three": -0.006440188176938329
+    },
+    "mean": -0.030018095224306495,
+    "t_interval_regroupings": [
+     -0.08584976017273634,
+     0.02581356972412335
+    ],
+    "t_interval_cages": [
+     -0.0780371728462254,
+     0.03020607084247576
+    ],
+    "p_sign_flip": 0.125
+   },
+   "comparisons": {
+    "HL four to three": {
+     "raw_change": {
+      "HL": 0.08194290717734716,
+      "VL": 0.047224403196117315,
+      "VR": 0.08779076084706847
+     },
+     "relative_change": [
+      0.014435325155754276,
+      -0.03764243081609049,
+      0.023207105660336236
+     ]
+    },
+    "HL three to pairs": {
+     "raw_change": {
+      "HL": 0.1001142462060925,
+      "HR": 0.10884897656401589,
+      "VL": -0.07305274540672846
+     },
+     "relative_change": [
+      0.08221613062744879,
+      0.09531822616433389,
+      -0.17753435679178264
+     ]
+    },
+    "HR pair to four": {
+     "raw_change": {
+      "HR": -0.01952831444594383,
+      "VL": -0.0068272339220893374,
+      "VR": 0.0017320789043708633
+     },
+     "relative_change": [
+      -0.016980736937084594,
+      0.0020708838486971437,
+      0.014909853088387444
+     ]
+    },
+    "KG four to three": {
+     "raw_change": {
+      "KG": 0.010432616588991417,
+      "BP": 0.023168109682530025,
+      "FT": -0.18531402147807463,
+      "RO": 0.17412319703170387
+     },
+     "relative_change": [
+      0.006440188176938329,
+      0.023420845634989806,
+      -0.2545553292458164,
+      0.22469429543388827
+     ]
+    }
+   }
+  }
+ },
+ "drift": {
+  "count": {
+   "across": [
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      12,
+      21
+     ],
+     "before": 0.8379722848886592,
+     "after": 1.092152915269303,
+     "change": 0.25418063038064387
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      12,
+      11
+     ],
+     "before": 0.7191385265904896,
+     "after": 0.868170488695625,
+     "change": 0.14903196210513536
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      18,
+      16
+     ],
+     "before": 1.0192389406377105,
+     "after": 0.8834988679144635,
+     "change": -0.13574007272324695
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      11,
+      7
+     ],
+     "before": 0.868170488695625,
+     "after": 1.240126309064133,
+     "change": 0.37195582036850805
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      16,
+      4
+     ],
+     "before": 0.8834988679144635,
+     "after": 0.726212106219806,
+     "change": -0.1572867616946575
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      32,
+      23
+     ],
+     "before": 1.1989861803005915,
+     "after": 1.1547861083650406,
+     "change": -0.044200071935550866
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      21,
+      23
+     ],
+     "before": 0.8685988689472427,
+     "after": 0.8332442799249032,
+     "change": -0.035354589022339455
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "regrouping": "KG four to three",
+     "dates": [
+      12,
+      15
+     ],
+     "before": 0.9911274610455315,
+     "after": 1.039522962500555,
+     "change": 0.04839550145502358
+    }
+   ],
+   "within": [
+    {
+     "bird": "alicante",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 18,
+     "apart_days": 39.66666666662786,
+     "change": 0.011149847625995357
+    },
+    {
+     "bird": "baerchen",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 51,
+     "apart_days": 940.5830769231543,
+     "change": -0.20485085231695022
+    },
+    {
+     "bird": "bluepoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 9,
+     "apart_days": 184.80000000004657,
+     "change": -0.001418786910072245
+    },
+    {
+     "bird": "bluestripes",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 6,
+     "apart_days": 57.33333333337214,
+     "change": -0.2432790648648986
+    },
+    {
+     "bird": "cabezon",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 38,
+     "apart_days": 271.05263157887384,
+     "change": 0.023977527041347146
+    },
+    {
+     "bird": "franz",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 19,
+     "apart_days": 481.66666666662786,
+     "change": -0.18791773339121431
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "HugoKlausGabiResa:4",
+     "dates": 12,
+     "apart_days": 109.33333333325572,
+     "change": -0.6437033961303825
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 15,
+     "apart_days": 200.69642857147846,
+     "change": 0.3962334946230388
+    },
+    {
+     "bird": "gertrude",
+     "cage": "WG",
+     "company": "WalterGertrude:2",
+     "dates": 7,
+     "apart_days": 277.33333333337214,
+     "change": -0.2463710000803857
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 12,
+     "apart_days": 47.33333333337214,
+     "change": 0.6322050280187186
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 21,
+     "apart_days": 96.2727272727061,
+     "change": -0.06095003034940816
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "GreenZ&White:2",
+     "dates": 7,
+     "apart_days": 28.16666666662786,
+     "change": 0.027945637212994923
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 12,
+     "apart_days": 23.0,
+     "change": 0.25102168844474504
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 11,
+     "apart_days": 100.96666666667443,
+     "change": 0.524199237879663
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 32,
+     "apart_days": 46.125,
+     "change": 0.6993947341237922
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 187.7196969697252,
+     "change": 0.05982023341094811
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabi:2",
+     "dates": 14,
+     "apart_days": 146.0,
+     "change": -0.3054309190320087
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 8,
+     "apart_days": 67.0,
+     "change": 0.27832870704562396
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 21,
+     "apart_days": 53.75454545463435,
+     "change": -0.022033906321927366
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 195.7575757575687,
+     "change": 0.37454208258810073
+    },
+    {
+     "bird": "peter",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 9,
+     "apart_days": 1562.3499999999767,
+     "change": -0.3225771891124598
+    },
+    {
+     "bird": "pobla",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 44,
+     "apart_days": 278.2727272728225,
+     "change": -0.04305275749670823
+    },
+    {
+     "bird": "redcross",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 15,
+     "apart_days": 131.66071428568102,
+     "change": -0.28879421165221697
+    },
+    {
+     "bird": "redpoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 20,
+     "apart_days": 166.69999999995343,
+     "change": 0.5407090630516664
+    },
+    {
+     "bird": "resa",
+     "cage": "KG",
+     "company": "HugoKlausGabiResa:4",
+     "dates": 8,
+     "apart_days": 223.5,
+     "change": 0.0
+    },
+    {
+     "bird": "ruediger",
+     "cage": "RO",
+     "company": "RuedigerOlaf:2",
+     "dates": 8,
+     "apart_days": 536.25,
+     "change": 0.0714908605856017
+    },
+    {
+     "bird": "toeffel",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 16,
+     "apart_days": 607.75,
+     "change": -0.2029302260107353
+    },
+    {
+     "bird": "valencia",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 17,
+     "apart_days": 171.2777777777519,
+     "change": -0.054804893574506575
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterBaerbel:2",
+     "dates": 9,
+     "apart_days": 32.699999999953434,
+     "change": 0.001753380664942794
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterGertrude:2",
+     "dates": 17,
+     "apart_days": 264.91666666662786,
+     "change": -0.06490415606556776
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 18,
+     "apart_days": 38.555555555503815,
+     "change": 0.287573636625177
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 16,
+     "apart_days": 87.375,
+     "change": -0.28287420045367195
+    },
+    {
+     "bird": "whitecross",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 6,
+     "apart_days": 81.33333333337214,
+     "change": 0.8654928084817017
+    },
+    {
+     "bird": "whitepoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 8,
+     "apart_days": 144.25,
+     "change": 0.44793986730701374
+    },
+    {
+     "bird": "whitestripes",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 7,
+     "apart_days": 251.58333333337214,
+     "change": -0.19639170115865115
+    },
+    {
+     "bird": "xufa",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 6,
+     "apart_days": 168.33333333337214,
+     "change": -0.2049377474507742
+    }
+   ],
+   "cage_mean_absolute_across": 0.0711662169646012,
+   "cage_mean_absolute_within": 0.17257486382197768,
+   "within_cages": 15,
+   "bird_mean_absolute_across": 0.1495181762106382,
+   "bird_mean_absolute_within_same_birds": 0.3278844081678899
+  },
+  "duration": {
+   "across": [
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      12,
+      21
+     ],
+     "before": -1.0328454790409094,
+     "after": -0.9125710243802252,
+     "change": 0.1202744546606842
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      12,
+      11
+     ],
+     "before": -0.692153759158613,
+     "after": -0.5398836821715669,
+     "change": 0.1522700769870461
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      18,
+      16
+     ],
+     "before": -0.7353365545385825,
+     "after": -0.6688947021739129,
+     "change": 0.0664418523646696
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      11,
+      7
+     ],
+     "before": -0.5398836821715669,
+     "after": -0.4945839998942329,
+     "change": 0.045299682277334
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      16,
+      4
+     ],
+     "before": -0.6688947021739129,
+     "after": -0.665110261250055,
+     "change": 0.003784440923857879
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      32,
+      23
+     ],
+     "before": -0.969882412578454,
+     "after": -0.9085972245023562,
+     "change": 0.06128518807609773
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      21,
+      23
+     ],
+     "before": -0.3934590610228902,
+     "after": -0.4450102625412341,
+     "change": -0.051551201518343914
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "regrouping": "KG four to three",
+     "dates": [
+      12,
+      15
+     ],
+     "before": -0.7911959099060449,
+     "after": -0.6926802757841081,
+     "change": 0.09851563412193687
+    }
+   ],
+   "within": [
+    {
+     "bird": "alicante",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 18,
+     "apart_days": 39.66666666662786,
+     "change": 0.3711006291081186
+    },
+    {
+     "bird": "baerchen",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 51,
+     "apart_days": 940.5830769231543,
+     "change": 0.27785607025156966
+    },
+    {
+     "bird": "bluepoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 9,
+     "apart_days": 184.80000000004657,
+     "change": -0.13700213825076157
+    },
+    {
+     "bird": "bluestripes",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 6,
+     "apart_days": 57.33333333337214,
+     "change": -0.27736293927962075
+    },
+    {
+     "bird": "cabezon",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 38,
+     "apart_days": 271.05263157887384,
+     "change": 0.08055214878170947
+    },
+    {
+     "bird": "franz",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 19,
+     "apart_days": 481.66666666662786,
+     "change": 0.09557993176423885
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "HugoKlausGabiResa:4",
+     "dates": 12,
+     "apart_days": 109.33333333325572,
+     "change": 0.4627456020421036
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 15,
+     "apart_days": 200.69642857147846,
+     "change": -0.17342960413123742
+    },
+    {
+     "bird": "gertrude",
+     "cage": "WG",
+     "company": "WalterGertrude:2",
+     "dates": 7,
+     "apart_days": 277.33333333337214,
+     "change": -0.0835470854680409
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 12,
+     "apart_days": 47.33333333337214,
+     "change": 0.08514827094499378
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 21,
+     "apart_days": 96.2727272727061,
+     "change": 0.025076801545427352
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "GreenZ&White:2",
+     "dates": 7,
+     "apart_days": 28.16666666662786,
+     "change": -0.09471768395853236
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 12,
+     "apart_days": 23.0,
+     "change": 0.23368029009609814
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 11,
+     "apart_days": 100.96666666667443,
+     "change": -0.12433461457099321
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 32,
+     "apart_days": 46.125,
+     "change": -0.40332134443791523
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 187.7196969697252,
+     "change": 0.03927829079082046
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabi:2",
+     "dates": 14,
+     "apart_days": 146.0,
+     "change": 0.20126878529142028
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 8,
+     "apart_days": 67.0,
+     "change": -0.010360377633087725
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 21,
+     "apart_days": 53.75454545463435,
+     "change": -0.004326663754877613
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 195.7575757575687,
+     "change": -0.1290374815158321
+    },
+    {
+     "bird": "peter",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 9,
+     "apart_days": 1562.3499999999767,
+     "change": 0.18323717735482514
+    },
+    {
+     "bird": "pobla",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 44,
+     "apart_days": 278.2727272728225,
+     "change": 0.04789994897749028
+    },
+    {
+     "bird": "redcross",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 15,
+     "apart_days": 131.66071428568102,
+     "change": 0.048780748902998106
+    },
+    {
+     "bird": "redpoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 20,
+     "apart_days": 166.69999999995343,
+     "change": -0.09006457738501539
+    },
+    {
+     "bird": "resa",
+     "cage": "KG",
+     "company": "HugoKlausGabiResa:4",
+     "dates": 8,
+     "apart_days": 223.5,
+     "change": -0.06779829946288413
+    },
+    {
+     "bird": "ruediger",
+     "cage": "RO",
+     "company": "RuedigerOlaf:2",
+     "dates": 8,
+     "apart_days": 536.25,
+     "change": 0.1652704654671131
+    },
+    {
+     "bird": "toeffel",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 16,
+     "apart_days": 607.75,
+     "change": 0.10746537453152916
+    },
+    {
+     "bird": "valencia",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 17,
+     "apart_days": 171.2777777777519,
+     "change": -0.0032612323268541576
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterBaerbel:2",
+     "dates": 9,
+     "apart_days": 32.699999999953434,
+     "change": -0.11958259074365274
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterGertrude:2",
+     "dates": 17,
+     "apart_days": 264.91666666662786,
+     "change": 0.11996479396506321
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 18,
+     "apart_days": 38.555555555503815,
+     "change": 0.0060731399775796335
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 16,
+     "apart_days": 87.375,
+     "change": -0.009007923897591419
+    },
+    {
+     "bird": "whitecross",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 6,
+     "apart_days": 81.33333333337214,
+     "change": -0.4447367754475892
+    },
+    {
+     "bird": "whitepoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 8,
+     "apart_days": 144.25,
+     "change": 0.28873669328944374
+    },
+    {
+     "bird": "whitestripes",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 7,
+     "apart_days": 251.58333333337214,
+     "change": 0.11264073207733494
+    },
+    {
+     "bird": "xufa",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 6,
+     "apart_days": 168.33333333337214,
+     "change": -0.23844394921990653
+    }
+   ],
+   "cage_mean_absolute_across": 0.060230037584719086,
+   "cage_mean_absolute_within": 0.12351856667398048,
+   "within_cages": 15,
+   "bird_mean_absolute_across": 0.07492781636624629,
+   "bird_mean_absolute_within_same_birds": 0.13770597782030786
+  },
+  "spacing": {
+   "across": [
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      12,
+      21
+     ],
+     "before": -0.5263191725580577,
+     "after": -0.46347451136446044,
+     "change": 0.06284466119359727
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      10,
+      10
+     ],
+     "before": -0.03825464498064609,
+     "after": -0.021680692823972808,
+     "change": 0.01657395215667328
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL four to three",
+     "dates": [
+      17,
+      15
+     ],
+     "before": -0.23842614813159216,
+     "after": -0.22405315815889862,
+     "change": 0.01437298997269354
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      10,
+      7
+     ],
+     "before": -0.021680692823972808,
+     "after": 0.0005805838250380395,
+     "change": 0.02226127664901085
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "regrouping": "HL three to pairs",
+     "dates": [
+      15,
+      3
+     ],
+     "before": -0.22405315815889862,
+     "after": -0.13834800030290448,
+     "change": 0.08570515785599414
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      32,
+      23
+     ],
+     "before": -0.4727152831411511,
+     "after": -0.5843701451658971,
+     "change": -0.11165486202474606
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "regrouping": "HR pair to four",
+     "dates": [
+      21,
+      23
+     ],
+     "before": 0.026187305127907217,
+     "after": -0.05014239276536833,
+     "change": -0.07632969789327555
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "regrouping": "KG four to three",
+     "dates": [
+      12,
+      15
+     ],
+     "before": -0.3170033015815094,
+     "after": -0.22495815091612462,
+     "change": 0.0920451506653848
+    }
+   ],
+   "within": [
+    {
+     "bird": "alicante",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 17,
+     "apart_days": 36.305555555503815,
+     "change": 0.20393888631325274
+    },
+    {
+     "bird": "baerchen",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 51,
+     "apart_days": 940.5830769231543,
+     "change": 0.1715914723616073
+    },
+    {
+     "bird": "bluepoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 8,
+     "apart_days": 172.0,
+     "change": -0.14417123881687965
+    },
+    {
+     "bird": "bluestripes",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 6,
+     "apart_days": 57.33333333337214,
+     "change": -0.34721586192202036
+    },
+    {
+     "bird": "cabezon",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 38,
+     "apart_days": 271.05263157887384,
+     "change": 0.08871271438649829
+    },
+    {
+     "bird": "franz",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 18,
+     "apart_days": 485.44444444437977,
+     "change": 0.38671819446015565
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "HugoKlausGabiResa:4",
+     "dates": 12,
+     "apart_days": 109.33333333325572,
+     "change": 0.5343568389057882
+    },
+    {
+     "bird": "gabi",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 15,
+     "apart_days": 200.69642857147846,
+     "change": -0.4096156289498931
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 12,
+     "apart_days": 47.33333333337214,
+     "change": 0.03295266415584319
+    },
+    {
+     "bird": "greeno",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 21,
+     "apart_days": 96.2727272727061,
+     "change": -0.13867256957882323
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "GreenZ&White:2",
+     "dates": 7,
+     "apart_days": 28.16666666662786,
+     "change": 0.07328927242614736
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 10,
+     "apart_days": 21.0,
+     "change": 0.14972427613175832
+    },
+    {
+     "bird": "greenz",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 10,
+     "apart_days": 86.40000000002328,
+     "change": -0.0635421292342415
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 32,
+     "apart_days": 46.125,
+     "change": -0.6622864867074398
+    },
+    {
+     "bird": "ibiza",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 187.7196969697252,
+     "change": -0.030229305566952025
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabi:2",
+     "dates": 13,
+     "apart_days": 157.57142857147846,
+     "change": 0.11740739262194186
+    },
+    {
+     "bird": "klaus",
+     "cage": "KG",
+     "company": "KlausGabiResa:3",
+     "dates": 8,
+     "apart_days": 67.0,
+     "change": -0.039850439729694376
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR:2",
+     "dates": 21,
+     "apart_days": 53.75454545463435,
+     "change": -0.04498264849605976
+    },
+    {
+     "bird": "martinez",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 23,
+     "apart_days": 195.7575757575687,
+     "change": -0.24392247101919998
+    },
+    {
+     "bird": "peter",
+     "cage": "BP",
+     "company": "BaerchenPeter:2",
+     "dates": 7,
+     "apart_days": 1516.1666666666279,
+     "change": 0.1335452177453485
+    },
+    {
+     "bird": "pobla",
+     "cage": "VL",
+     "company": "VL:2",
+     "dates": 43,
+     "apart_days": 272.6969696970191,
+     "change": -0.03622799967236101
+    },
+    {
+     "bird": "redcross",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 10,
+     "apart_days": 76.20000000006985,
+     "change": -0.12016595618957615
+    },
+    {
+     "bird": "redpoint",
+     "cage": "VR",
+     "company": "VR:7",
+     "dates": 20,
+     "apart_days": 166.69999999995343,
+     "change": -0.26404132739206465
+    },
+    {
+     "bird": "toeffel",
+     "cage": "FT",
+     "company": "FranzToeffel:2",
+     "dates": 12,
+     "apart_days": 594.6666666667443,
+     "change": 0.32847650518792887
+    },
+    {
+     "bird": "valencia",
+     "cage": "HR",
+     "company": "HR4:4",
+     "dates": 17,
+     "apart_days": 171.2777777777519,
+     "change": -0.06157012552856078
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterBaerbel:2",
+     "dates": 9,
+     "apart_days": 32.699999999953434,
+     "change": -0.16814971747304625
+    },
+    {
+     "bird": "walter",
+     "cage": "WG",
+     "company": "WalterGertrude:2",
+     "dates": 17,
+     "apart_days": 264.91666666662786,
+     "change": 0.019241764986355228
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL:4",
+     "dates": 17,
+     "apart_days": 36.180555555503815,
+     "change": -0.07191741357421916
+    },
+    {
+     "bird": "white",
+     "cage": "HL",
+     "company": "HL3:3",
+     "dates": 15,
+     "apart_days": 84.07142857147846,
+     "change": 0.16649275296942878
+    }
+   ],
+   "cage_mean_absolute_across": 0.06782112891280487,
+   "cage_mean_absolute_within": 0.17490060399373725,
+   "within_cages": 14,
+   "bird_mean_absolute_across": 0.06022346855142194,
+   "bird_mean_absolute_within_same_birds": 0.20169111213198423
+  }
+ },
+ "season_matched": {
+  "count": {
+   "HL four to pair, same months": {
+    "raw_change": {
+     "HL": 0.08129235918284727,
+     "VL": -0.04062941286731225
+    },
+    "birds": {
+     "HL": {
+      "greenz": [
+       11,
+       7
+      ],
+      "white": [
+       18,
+       4
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       11
+      ]
+     }
+    }
+   },
+   "HR pair to four, same months": {
+    "raw_change": {
+     "HR": 0.08362706027531053,
+     "VL": -0.04062941286731225
+    },
+    "birds": {
+     "HR": {
+      "ibiza": [
+       30,
+       11
+      ],
+      "martinez": [
+       19,
+       11
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       11
+      ]
+     }
+    }
+   }
+  },
+  "duration": {
+   "HL four to pair, same months": {
+    "raw_change": {
+     "HL": 0.12365546122650703,
+     "VL": 0.11754394500870655
+    },
+    "birds": {
+     "HL": {
+      "greenz": [
+       11,
+       7
+      ],
+      "white": [
+       18,
+       4
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       11
+      ]
+     }
+    }
+   },
+   "HR pair to four, same months": {
+    "raw_change": {
+     "HR": -0.06088398653065172,
+     "VL": 0.11754394500870655
+    },
+    "birds": {
+     "HR": {
+      "ibiza": [
+       30,
+       11
+      ],
+      "martinez": [
+       19,
+       11
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       11
+      ]
+     }
+    }
+   }
+  },
+  "spacing": {
+   "HL four to pair, same months": {
+    "raw_change": {
+     "HL": 0.0694566883171859,
+     "VL": 0.06210357774553771
+    },
+    "birds": {
+     "HL": {
+      "greenz": [
+       10,
+       7
+      ],
+      "white": [
+       17,
+       3
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       10
+      ]
+     }
+    }
+   },
+   "HR pair to four, same months": {
+    "raw_change": {
+     "HR": -0.20450311746609912,
+     "VL": 0.06210357774553771
+    },
+    "birds": {
+     "HR": {
+      "ibiza": [
+       30,
+       11
+      ],
+      "martinez": [
+       19,
+       11
+      ]
+     },
+     "VL": {
+      "cabezon": [
+       17,
+       8
+      ],
+      "pobla": [
+       19,
+       10
+      ]
+     }
+    }
+   }
+  }
+ },
+ "dropped": {
+  "HL four to three": {
+   "alicante": {
+    "before": {
+     "sequences": 61,
+     "flagged": 4,
+     "mean_length_flagged": 1.5,
+     "mean_length_clean": 2.1578947368421053
+    }
+   },
+   "greeno": {
+    "before": {
+     "sequences": 120,
+     "flagged": 4,
+     "mean_length_flagged": 2.0,
+     "mean_length_clean": 2.1206896551724137
+    },
+    "after": {
+     "sequences": 166,
+     "flagged": 4,
+     "mean_length_flagged": 2.75,
+     "mean_length_clean": 3.246913580246914
+    }
+   },
+   "greenz": {
+    "before": {
+     "sequences": 99,
+     "flagged": 4,
+     "mean_length_flagged": 3.0,
+     "mean_length_clean": 1.5263157894736843
+    },
+    "after": {
+     "sequences": 64,
+     "flagged": 2,
+     "mean_length_flagged": 1.5,
+     "mean_length_clean": 2.8225806451612905
+    }
+   },
+   "white": {
+    "before": {
+     "sequences": 139,
+     "flagged": 7,
+     "mean_length_flagged": 2.4285714285714284,
+     "mean_length_clean": 2.803030303030303
+    },
+    "after": {
+     "sequences": 97,
+     "flagged": 9,
+     "mean_length_flagged": 2.0,
+     "mean_length_clean": 2.4431818181818183
+    }
+   }
+  },
+  "HL three to pairs": {
+   "greeno": {
+    "before": {
+     "sequences": 166,
+     "flagged": 4,
+     "mean_length_flagged": 2.75,
+     "mean_length_clean": 3.246913580246914
+    },
+    "after": {
+     "sequences": 20,
+     "flagged": 0,
+     "mean_length_flagged": null,
+     "mean_length_clean": 2.95
+    }
+   },
+   "greenz": {
+    "before": {
+     "sequences": 64,
+     "flagged": 2,
+     "mean_length_flagged": 1.5,
+     "mean_length_clean": 2.8225806451612905
+    },
+    "after": {
+     "sequences": 70,
+     "flagged": 3,
+     "mean_length_flagged": 2.3333333333333335,
+     "mean_length_clean": 3.537313432835821
+    }
+   },
+   "white": {
+    "before": {
+     "sequences": 97,
+     "flagged": 9,
+     "mean_length_flagged": 2.0,
+     "mean_length_clean": 2.4431818181818183
+    },
+    "after": {
+     "sequences": 18,
+     "flagged": 0,
+     "mean_length_flagged": null,
+     "mean_length_clean": 1.7222222222222223
+    }
+   }
+  },
+  "HR pair to four": {
+   "ibiza": {
+    "before": {
+     "sequences": 340,
+     "flagged": 5,
+     "mean_length_flagged": 1.6,
+     "mean_length_clean": 2.9492537313432834
+    },
+    "after": {
+     "sequences": 208,
+     "flagged": 20,
+     "mean_length_flagged": 3.6,
+     "mean_length_clean": 3.765957446808511
+    }
+   },
+   "martinez": {
+    "before": {
+     "sequences": 108,
+     "flagged": 1,
+     "mean_length_flagged": 2.0,
+     "mean_length_clean": 3.0373831775700935
+    },
+    "after": {
+     "sequences": 169,
+     "flagged": 6,
+     "mean_length_flagged": 2.3333333333333335,
+     "mean_length_clean": 3.061349693251534
+    }
+   },
+   "valencia": {
+    "after": {
+     "sequences": 181,
+     "flagged": 15,
+     "mean_length_flagged": 4.066666666666666,
+     "mean_length_clean": 3.1506024096385543
+    }
+   },
+   "xufa": {
+    "after": {
+     "sequences": 23,
+     "flagged": 4,
+     "mean_length_flagged": 1.0,
+     "mean_length_clean": 1.4210526315789473
+    }
+   }
+  },
+  "KG four to three": {
+   "gabi": {
+    "before": {
+     "sequences": 134,
+     "flagged": 2,
+     "mean_length_flagged": 3.5,
+     "mean_length_clean": 2.6363636363636362
+    },
+    "after": {
+     "sequences": 98,
+     "flagged": 5,
+     "mean_length_flagged": 2.2,
+     "mean_length_clean": 3.3763440860215055
+    }
+   },
+   "hugo": {
+    "before": {
+     "sequences": 16,
+     "flagged": 2,
+     "mean_length_flagged": 3.0,
+     "mean_length_clean": 3.857142857142857
+    }
+   },
+   "klaus": {
+    "after": {
+     "sequences": 91,
+     "flagged": 2,
+     "mean_length_flagged": 2.0,
+     "mean_length_clean": 3.202247191011236
+    }
+   }
+  }
+ },
+ "traits": [
+  {
+   "measure": "count",
+   "trait": "dominance",
+   "birds": 29,
+   "rho": 0.2794592272105037,
+   "p": 0.14966850331496684,
+   "within_cage": {
+    "birds": 29,
+    "rho": 0.4160191273161985,
+    "p": 0.06362936370636293
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.31862745098039214
+    },
+    "austria": {
+     "birds": 12,
+     "rho": 0.22377622377622378
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "count",
+   "trait": "sociability",
+   "birds": 29,
+   "rho": 0.29719501689996203,
+   "p": 0.12389876101238988,
+   "within_cage": {
+    "birds": 29,
+    "rho": 0.25750640288915916,
+    "p": 0.25644743552564475
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.22303921568627458
+    },
+    "austria": {
+     "birds": 12,
+     "rho": 0.4028027192945491
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "count",
+   "trait": "sex",
+   "birds": 31,
+   "rho": 0.28901740546995525,
+   "p": 0.12106878931210688,
+   "within_cage": {
+    "birds": 31,
+    "rho": 0.38361072799838575,
+    "p": 0.08750912490875092
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.21957751641341994
+    },
+    "austria": {
+     "birds": 14,
+     "rho": 0.3721042037676254
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "count",
+   "trait": "age",
+   "birds": 31,
+   "rho": 0.3123025037337024,
+   "p": 0.09270907290927091,
+   "within_cage": {
+    "birds": 31,
+    "rho": -0.018352897665995252,
+    "p": 0.942290577094229
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.4640555690747389
+    },
+    "austria": {
+     "birds": 14,
+     "rho": 0.1298130598507645
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "duration",
+   "trait": "dominance",
+   "birds": 29,
+   "rho": 0.3438483597957613,
+   "p": 0.07355926440735593,
+   "within_cage": {
+    "birds": 29,
+    "rho": 0.22175732217573219,
+    "p": 0.3329466705332947
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.6053921568627452
+    },
+    "austria": {
+     "birds": 12,
+     "rho": -0.027972027972027965
+    }
+   },
+   "p_holm": 0.8827111728882711
+  },
+  {
+   "measure": "duration",
+   "trait": "sociability",
+   "birds": 29,
+   "rho": -0.06674551209754716,
+   "p": 0.7347826521734783,
+   "within_cage": {
+    "birds": 29,
+    "rho": -0.07022901896977068,
+    "p": 0.7594624053759462
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.1372549019607843
+    },
+    "austria": {
+     "birds": 12,
+     "rho": -0.3572684988525566
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "duration",
+   "trait": "sex",
+   "birds": 31,
+   "rho": 0.19410200137473185,
+   "p": 0.3008969910300897,
+   "within_cage": {
+    "birds": 31,
+    "rho": 0.19180536399919287,
+    "p": 0.4028659713402866
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.3415650255319866
+    },
+    "austria": {
+     "birds": 14,
+     "rho": 0.017719247798458345
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "duration",
+   "trait": "age",
+   "birds": 31,
+   "rho": 0.1700857053426126,
+   "p": 0.36586634133658663,
+   "within_cage": {
+    "birds": 31,
+    "rho": 0.19122535310053165,
+    "p": 0.3994560054399456
+   },
+   "by_population": {
+    "spain": {
+     "birds": 17,
+     "rho": 0.2804186059114733
+    },
+    "austria": {
+     "birds": 14,
+     "rho": 0.03740376300784742
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "spacing",
+   "trait": "dominance",
+   "birds": 24,
+   "rho": 0.22918807810894146,
+   "p": 0.29091709082909173,
+   "within_cage": {
+    "birds": 23,
+    "rho": 0.25163453478625314,
+    "p": 0.3400365996340037
+   },
+   "by_population": {
+    "spain": {
+     "birds": 14,
+     "rho": 0.5428571428571428
+    },
+    "austria": {
+     "birds": 10,
+     "rho": -0.21212121212121204
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "spacing",
+   "trait": "sociability",
+   "birds": 24,
+   "rho": -0.035457348406988734,
+   "p": 0.8698013019869801,
+   "within_cage": {
+    "birds": 23,
+    "rho": 0.04308466051969824,
+    "p": 0.8735712642873571
+   },
+   "by_population": {
+    "spain": {
+     "birds": 14,
+     "rho": 0.09010989010989005
+    },
+    "austria": {
+     "birds": 10,
+     "rho": -0.21212121212121213
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "spacing",
+   "trait": "sex",
+   "birds": 26,
+   "rho": 0.14251033262081464,
+   "p": 0.4990750092499075,
+   "within_cage": {
+    "birds": 25,
+    "rho": 0.15255166168289983,
+    "p": 0.5609943900560994
+   },
+   "by_population": {
+    "spain": {
+     "birds": 14,
+     "rho": 0.46225016352102427
+    },
+    "austria": {
+     "birds": 12,
+     "rho": -0.22034393241350794
+    }
+   },
+   "p_holm": 1.0
+  },
+  {
+   "measure": "spacing",
+   "trait": "age",
+   "birds": 26,
+   "rho": -0.03431735436060739,
+   "p": 0.8688413115868842,
+   "within_cage": {
+    "birds": 25,
+    "rho": -0.1629637598190389,
+    "p": 0.5248647513524864
+   },
+   "by_population": {
+    "spain": {
+     "birds": 14,
+     "rho": 0.20223470623138445
+    },
+    "austria": {
+     "birds": 12,
+     "rho": -0.3082316460688724
+    }
+   },
+   "p_holm": 1.0
+  }
+ ],
+ "exploratory": {
+  "date_conflicts": {
+   "sequences": 235,
+   "files": 30,
+   "sequences_with_another_company": 83,
+   "files_with_another_company": 7
+  },
+  "matched_drift": {
+   "count": {
+    "dates_each_side": 5,
+    "birds": [
+     {
+      "bird": "greeno",
+      "regrouping": "HL four to three",
+      "shift": 0.21735829847938115,
+      "placebo_cuts": 15,
+      "placebo_mean_absolute": 0.31203350341310415,
+      "placebo_share_as_large": 0.5333333333333333
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL four to three",
+      "shift": -0.2325430813220407,
+      "placebo_cuts": 5,
+      "placebo_mean_absolute": 0.26929523779414827,
+      "placebo_share_as_large": 0.4
+     },
+     {
+      "bird": "white",
+      "regrouping": "HL four to three",
+      "shift": 0.018591789910271217,
+      "placebo_cuts": 16,
+      "placebo_mean_absolute": 0.2504525598005991,
+      "placebo_share_as_large": 1.0
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL three to pairs",
+      "shift": 0.1487097667125974,
+      "placebo_cuts": 5,
+      "placebo_mean_absolute": 0.26929523779414827,
+      "placebo_share_as_large": 0.8
+     },
+     {
+      "bird": "ibiza",
+      "regrouping": "HR pair to four",
+      "shift": -0.13037400959156642,
+      "placebo_cuts": 37,
+      "placebo_mean_absolute": 0.28204329586067706,
+      "placebo_share_as_large": 0.8378378378378378
+     },
+     {
+      "bird": "martinez",
+      "regrouping": "HR pair to four",
+      "shift": -0.38637731576685685,
+      "placebo_cuts": 26,
+      "placebo_mean_absolute": 0.16360103621918387,
+      "placebo_share_as_large": 0.11538461538461539
+     },
+     {
+      "bird": "gabi",
+      "regrouping": "KG four to three",
+      "shift": 0.21841233317569808,
+      "placebo_cuts": 9,
+      "placebo_mean_absolute": 0.35547111287228805,
+      "placebo_share_as_large": 0.6666666666666666
+     }
+    ],
+    "mean_absolute_shift": 0.1931952278512017,
+    "mean_absolute_placebo": 0.27174171196487845
+   },
+   "duration": {
+    "dates_each_side": 5,
+    "birds": [
+     {
+      "bird": "greeno",
+      "regrouping": "HL four to three",
+      "shift": 0.009994311833286362,
+      "placebo_cuts": 15,
+      "placebo_mean_absolute": 0.1767996801463171,
+      "placebo_share_as_large": 1.0
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL four to three",
+      "shift": 0.06988655239629243,
+      "placebo_cuts": 5,
+      "placebo_mean_absolute": 0.1376518021986204,
+      "placebo_share_as_large": 0.8
+     },
+     {
+      "bird": "white",
+      "regrouping": "HL four to three",
+      "shift": -0.10124117387130671,
+      "placebo_cuts": 16,
+      "placebo_mean_absolute": 0.16333387901706276,
+      "placebo_share_as_large": 0.875
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL three to pairs",
+      "shift": 0.11139970302721858,
+      "placebo_cuts": 5,
+      "placebo_mean_absolute": 0.1376518021986204,
+      "placebo_share_as_large": 0.6
+     },
+     {
+      "bird": "ibiza",
+      "regrouping": "HR pair to four",
+      "shift": 0.024563120116512627,
+      "placebo_cuts": 37,
+      "placebo_mean_absolute": 0.19516673743757518,
+      "placebo_share_as_large": 0.9459459459459459
+     },
+     {
+      "bird": "martinez",
+      "regrouping": "HR pair to four",
+      "shift": 0.05982934819408725,
+      "placebo_cuts": 26,
+      "placebo_mean_absolute": 0.18638710556633342,
+      "placebo_share_as_large": 0.8076923076923077
+     },
+     {
+      "bird": "gabi",
+      "regrouping": "KG four to three",
+      "shift": -0.09614085233305825,
+      "placebo_cuts": 9,
+      "placebo_mean_absolute": 0.289015165940783,
+      "placebo_share_as_large": 1.0
+     }
+    ],
+    "mean_absolute_shift": 0.06757929453882318,
+    "mean_absolute_placebo": 0.1837151675007589
+   },
+   "spacing": {
+    "dates_each_side": 5,
+    "birds": [
+     {
+      "bird": "greeno",
+      "regrouping": "HL four to three",
+      "shift": 0.03410932642680009,
+      "placebo_cuts": 15,
+      "placebo_mean_absolute": 0.17830664801319335,
+      "placebo_share_as_large": 0.8
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL four to three",
+      "shift": -0.02651712129208513,
+      "placebo_cuts": 2,
+      "placebo_mean_absolute": 0.10663320268299992,
+      "placebo_share_as_large": 1.0
+     },
+     {
+      "bird": "white",
+      "regrouping": "HL four to three",
+      "shift": -0.21492915269460328,
+      "placebo_cuts": 14,
+      "placebo_mean_absolute": 0.30359897971899225,
+      "placebo_share_as_large": 0.7142857142857143
+     },
+     {
+      "bird": "greenz",
+      "regrouping": "HL three to pairs",
+      "shift": 0.05569695099909149,
+      "placebo_cuts": 2,
+      "placebo_mean_absolute": 0.10663320268299992,
+      "placebo_share_as_large": 1.0
+     },
+     {
+      "bird": "ibiza",
+      "regrouping": "HR pair to four",
+      "shift": -0.03320988278751624,
+      "placebo_cuts": 37,
+      "placebo_mean_absolute": 0.26306532561616436,
+      "placebo_share_as_large": 0.972972972972973
+     },
+     {
+      "bird": "martinez",
+      "regrouping": "HR pair to four",
+      "shift": 0.1226062677187599,
+      "placebo_cuts": 26,
+      "placebo_mean_absolute": 0.1766253199250508,
+      "placebo_share_as_large": 0.4230769230769231
+     },
+     {
+      "bird": "gabi",
+      "regrouping": "KG four to three",
+      "shift": 0.016564047324895526,
+      "placebo_cuts": 9,
+      "placebo_mean_absolute": 0.33208915195044053,
+      "placebo_share_as_large": 0.8888888888888888
+     }
+    ],
+    "mean_absolute_shift": 0.07194753560625022,
+    "mean_absolute_placebo": 0.20956454722712015
+   }
+  },
+  "signed": {
+   "count": {
+    "mean_toward_larger_company": -0.055514882386969604,
+    "p_over_assignments": 0.37037037037037035,
+    "interval_from_stable_cage_drift": [
+     -0.2874297907714763,
+     0.17640002599753707
+    ]
+   },
+   "duration": {
+    "mean_toward_larger_company": 0.006614210570061754,
+    "p_over_assignments": 0.8796296296296297,
+    "interval_from_stable_cage_drift": [
+     -0.11368356799705523,
+     0.12691198913717874
+    ]
+   },
+   "spacing": {
+    "mean_toward_larger_company": -0.0021792777464842844,
+    "p_over_assignments": 0.9876543209876543,
+    "interval_from_stable_cage_drift": [
+     -0.30179786222551,
+     0.29743930673254143
+    ]
+   }
+  },
+  "regroupings_needed": {
+   "count": {
+    "10%": 31,
+    "20%": 10,
+    "30%": 7,
+    "50%": 4
+   },
+   "duration": {
+    "10%": 10,
+    "20%": 5,
+    "30%": 4,
+    "50%": 3
+   },
+   "spacing": {
+    "10%": 43,
+    "20%": 14,
+    "30%": 8,
+    "50%": 5
+   }
+  }
+ }
+}

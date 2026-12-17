@@ -92,7 +92,9 @@ class Sequence:
         return {
             "count": np.log(self.length),
             "duration": np.mean(np.log(self.off - self.on)),
-            "spacing": np.mean(np.log(starts)) if len(starts) else np.nan,
+            "spacing": np.mean(np.log(starts))
+            if len(starts) and starts.min() > 0
+            else np.nan,
         }
 
 

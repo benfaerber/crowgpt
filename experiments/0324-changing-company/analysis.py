@@ -6,6 +6,7 @@ from datetime import date
 
 import numpy as np
 from company import CAGE_OF, CAGES, MEASURES, Table, grouped, read, regroupings, season_matched
+from exploratory import explore
 
 SEED = 324
 LEAST = 3
@@ -284,6 +285,15 @@ class Traits:
         return {"birds": len(rows), "rho": float(x @ y / scale) if scale else None}
 
 
+def finite(x):
+    """Missing changes become null, which strict JSON allows."""
+    if isinstance(x, dict):
+        return {k: finite(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)):
+        return [finite(v) for v in x]
+    return None if isinstance(x, float) and not np.isfinite(x) else x
+
+
 def holm(rows):
     ranked, floor = sorted(rows, key=lambda r: r["p"]), 0.0
     for i, r in enumerate(ranked):
@@ -385,7 +395,8 @@ class Analysis:
             "dropped": self.dropped(),
             "traits": traits.result(),
         }
-        path.write_text(json.dumps(result, indent=1, default=str) + "\n")
+        result["exploratory"] = explore(self, result["sensitivity"])
+        path.write_text(json.dumps(finite(result), indent=1, allow_nan=False) + "\n")
         for m, t in tests.items():
             print(m, {k: t[k] for k in ("mean_absolute_change", "p", "assignments")})
             print("   ", t["toward_larger_company"])
