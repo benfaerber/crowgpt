@@ -171,3 +171,12 @@ still before any crow count:
   raptor is already there.
 * Review is done in batches as scans finish. The first batch (57 raptor
   candidates) gave 36 yes, 8 no, 13 unsure.
+
+Final counts, 2026-12-16 23:55, still before any crow count at a raptor
+onset: 9,673 recordings scanned, 115 raptor candidates less one repost, 7 of
+them dropped because the raptor is visible in an earlier window. The chosen
+counter is the 600-4500 Hz band, calls per uncovered second, pass score 0.2
+(settings.json). With 40 people and three matches each, an effect has to be
+about 0.46 log units, 58% more or 37% fewer calls, to be found four times in
+five. The plan's null band of 0.22 cannot be reached with this sample, so a
+result that does not pass will be reported as underpowered for small effects.
