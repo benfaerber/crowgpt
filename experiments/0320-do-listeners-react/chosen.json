@@ -1,0 +1,115 @@
+{
+ "window": "first",
+ "after": [
+  0.1,
+  0.9
+ ],
+ "sign": 1,
+ "development": {
+  "first": {
+   "after": [
+    0.1,
+    0.9
+   ],
+   "listeners": {
+    "value": 0.1347,
+    "low": -0.1004,
+    "high": 0.359,
+    "p": 0.2551,
+    "people": 33
+   },
+   "everyone": {
+    "value": 0.1696,
+    "low": 0.0433,
+    "high": 0.293,
+    "p": 0.0117,
+    "people": 33
+   },
+   "caller_alone": {
+    "value": 0.2223,
+    "low": 0.0904,
+    "high": 0.3611,
+    "p": 0.0005,
+    "people": 40
+   },
+   "phantoms": {
+    "value": 0.0318,
+    "low": -0.0695,
+    "high": 0.1289,
+    "p": 0.5435,
+    "people": 32
+   },
+   "strength": 1.149
+  },
+  "second and a half": {
+   "after": [
+    0.1,
+    1.6
+   ],
+   "listeners": {
+    "value": 0.0916,
+    "low": -0.1174,
+    "high": 0.3,
+    "p": 0.3893,
+    "people": 33
+   },
+   "everyone": {
+    "value": 0.132,
+    "low": 0.0184,
+    "high": 0.2447,
+    "p": 0.0237,
+    "people": 33
+   },
+   "caller_alone": {
+    "value": 0.1929,
+    "low": 0.0744,
+    "high": 0.3189,
+    "p": 0.0009,
+    "people": 40
+   },
+   "phantoms": {
+    "value": 0.0234,
+    "low": -0.0715,
+    "high": 0.113,
+    "p": 0.6277,
+    "people": 32
+   },
+   "strength": 0.86
+  },
+  "later": {
+   "after": [
+    0.3,
+    2.3
+   ],
+   "listeners": {
+    "value": 0.0324,
+    "low": -0.1742,
+    "high": 0.2322,
+    "p": 0.7555,
+    "people": 33
+   },
+   "everyone": {
+    "value": 0.0858,
+    "low": -0.0239,
+    "high": 0.1905,
+    "p": 0.1221,
+    "people": 33
+   },
+   "caller_alone": {
+    "value": 0.1664,
+    "low": 0.0238,
+    "high": 0.3073,
+    "p": 0.0243,
+    "people": 40
+   },
+   "phantoms": {
+    "value": 0.0102,
+    "low": -0.0925,
+    "high": 0.1046,
+    "p": 0.8329,
+    "people": 32
+   },
+   "strength": 0.313
+  }
+ }
+}
