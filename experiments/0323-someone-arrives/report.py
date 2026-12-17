@@ -34,6 +34,53 @@ class Loudness:
         return float((loud * value).sum() / (loud ** 2).sum())
 
 
+class LevelFall:
+    """Not in the plan. Asked after calls came out quieter once a bird had
+    arrived: is it the recording, a few people, or the caller?"""
+
+    FEW_S = 4.5
+
+    def __init__(self, events: list[Listened], controls: Controls):
+        self.events, self.controls = events, controls.keep(lambda row: row.before and row.after)
+
+    def all(self) -> dict:
+        change = lambda e: e.change("db")  # noqa: E731
+        enough = lambda e: min(e.before, e.after) >= 2  # noqa: E731
+        subsets = {
+            "first half of people": lambda e: int(e.uploader, 16) % 2 == 0,
+            "second half of people": lambda e: int(e.uploader, 16) % 2 == 1,
+            "newcomer flew in": lambda e: e.row["how"] == "flew",
+            "newcomer walked in": lambda e: e.row["how"] == "walked",
+            "no food or person seen": lambda e: not e.row["lure"],
+            "no person heard": lambda e: e.person < PERSON}
+        return {name: Contrast.of([e for e in self.events if test(e)], self.controls, change).result()
+                for name, test in subsets.items()} | {
+            "two calls or more each side": Contrast.of([e for e in self.events if enough(e)], self.controls.keep(enough), change).result(),
+            "above that side's background": self._of(self.above_background),
+            "loudest call each side": self._of(self.loudest),
+            "same clip": Contrast.of(self.events, self.controls, change, same_clip=True).result(),
+            "within the seconds before": self._of(lambda e: self.within(e, after=False)),
+            "within the seconds after": self._of(lambda e: self.within(e, after=True))}
+
+    def _of(self, read) -> dict:
+        return Contrast.of(self.events, self.controls, read).result()
+
+    @staticmethod
+    def above_background(e: Listened) -> float | None:
+        return None if e.change("db") is None else e.change("db") - e.floor_rise
+
+    @staticmethod
+    def loudest(e: Listened) -> float | None:
+        return float(e.side("db", True).max() - e.side("db", False).max()) if e.before and e.after else None
+
+    def within(self, e: Listened, after: bool) -> float | None:
+        """Later less earlier calls on one side of the moment."""
+        onset, level = e.side("onset", after), e.side("db", after)
+        cut = self.FEW_S if after else -self.FEW_S
+        early, late = level[onset < cut], level[onset >= cut]
+        return float(np.median(late) - np.median(early)) if len(early) and len(late) else None
+
+
 class Report:
     def __init__(self):
         self.controls = Controls.load(spoiled=Marks().spoiled())
@@ -55,6 +102,7 @@ class Report:
                 "background_rise_db": Contrast.of(self.heard, self.controls, lambda e: e.floor_rise).result(),
                 "approach": Contrast.of(self.heard, self.controls, lambda e: e.approach).result(),
                 "sound_of_calls": self.sounds(),
+                "exploratory_level": LevelFall(self.heard, self.controls).all(),
                 "raptors": self.raptor_entries(),
                 "profile_calls_per_s": self.profile()}
 

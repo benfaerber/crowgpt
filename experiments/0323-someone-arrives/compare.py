@@ -23,6 +23,7 @@ SEED = 323
 ROUNDS, RESAMPLES = 5000, 4000
 MATCHES = 20
 PERSON = 0.25
+FEWEST_TO_SWAP = 5
 MEASURES = {"duration_ms": "fwhm_s", "pitch_hz": "f0", "harmonic_share": "harmonic", "level_db": "db"}
 APPROACH_S = 3.0
 
@@ -148,6 +149,15 @@ class Contrast:
             by[pair.person].append(value(pair))
         return np.array([np.mean(by[person]) for person in self.people])
 
+    def _null(self, difference: np.ndarray) -> tuple[np.ndarray, str]:
+        """Swaps each event for one of its own matched moments. With only one
+        or two to swap for that can hardly move, so signs are flipped instead."""
+        if min(len(pair.matched) for pair in self.pairs) >= FEWEST_TO_SWAP:
+            return np.array([self.per_person(lambda p: self.draw.choice(p.matched) - p.matched.mean()).mean()
+                             for _ in range(ROUNDS)]), "swap"
+        signs = self.draw.choice([-1, 1], (ROUNDS, len(difference)))
+        return (signs * difference).mean(axis=1), "sign flip"
+
     def result(self) -> dict:
         people = len(self.people)
         out = {"events": len(self.pairs), "people": people}
@@ -155,15 +165,15 @@ class Contrast:
             return out | {"event_mean": float(np.mean([p.event for p in self.pairs])) if self.pairs else None, "p": None}
         difference = self.per_person(lambda p: p.event - p.matched.mean())
         estimate = float(difference.mean())
-        null = np.array([self.per_person(lambda p: self.draw.choice(p.matched) - p.matched.mean()).mean()
-                         for _ in range(ROUNDS)])
+        null, how = self._null(difference)
         boots = np.array([self.draw.choice(difference, people).mean() for _ in range(RESAMPLES)])
         return out | {"event_mean": float(self.per_person(lambda p: p.event).mean()),
                       "matched_mean": float(self.per_person(lambda p: p.matched.mean()).mean()),
-                      "difference": estimate,
+                      "difference": estimate, "median_difference": float(np.median(difference)),
+                      "without_three_furthest": float(np.sort(np.sign(estimate) * difference)[:-3].mean() * np.sign(estimate)),
                       "interval": [float(np.quantile(boots, 0.025)), float(np.quantile(boots, 0.975))],
                       "p": float((1 + (np.abs(null) >= abs(estimate)).sum()) / (1 + ROUNDS)),
-                      "p_signed_rank": float(wilcoxon(difference).pvalue) if np.any(difference) else 1.0,
+                      "p_from": how, "p_signed_rank": float(wilcoxon(difference).pvalue) if np.any(difference) else 1.0,
                       "people_above_zero": float((difference > 0).mean())}
 
 

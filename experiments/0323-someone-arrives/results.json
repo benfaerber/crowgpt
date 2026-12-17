@@ -1,0 +1,677 @@
+{
+ "marks": {
+  "arrival": {
+   "strips": 144,
+   "verified": 69,
+   "answers": {
+    "y": 78,
+    "c": 20,
+    "u": 9,
+    "n": 9,
+    "x": 28
+   }
+  },
+  "pretend": {
+   "strips": 36,
+   "verified": 0,
+   "answers": {
+    "x": 2,
+    "n": 33,
+    "c": 1
+   }
+  },
+  "raptor": {
+   "strips": 58,
+   "verified": 1,
+   "answers": {
+    "n": 38,
+    "c": 4,
+    "x": 14,
+    "u": 1,
+    "y": 1
+   }
+  }
+ },
+ "arrivals_verified": 69,
+ "arrivals_with_calls": 67,
+ "arrivals_with_calls_both_sides": 41,
+ "primary_shift": {
+  "events": 67,
+  "people": 61,
+  "event_mean": -0.14195031701959582,
+  "matched_mean": -0.08600034023778247,
+  "difference": -0.055949976781813335,
+  "median_difference": -0.06928571428571428,
+  "without_three_furthest": 0.0058255991317710375,
+  "interval": [
+   -0.23258640498563404,
+   0.12699044536305093
+  ],
+  "p": 0.49090181963607277,
+  "p_from": "swap",
+  "p_signed_rank": 0.5438877155128367,
+  "people_above_zero": 0.47540983606557374,
+  "verdict": "null"
+ },
+ "same_clip": {
+  "events": 27,
+  "people": 24,
+  "event_mean": -0.02456638383689468,
+  "matched_mean": -0.20985359192931874,
+  "difference": 0.18528720809242408,
+  "median_difference": 0.010695187165775416,
+  "without_three_furthest": -0.010862238370562972,
+  "interval": [
+   -0.12120601137425158,
+   0.4958527594902468
+  ],
+  "p": 0.2735452909418116,
+  "p_from": "sign flip",
+  "p_signed_rank": 0.3806874719849025,
+  "people_above_zero": 0.5
+ },
+ "halves": {
+  "0": {
+   "events": 30,
+   "people": 27,
+   "event_mean": -0.024701134014859495,
+   "matched_mean": -0.0800300501354268,
+   "difference": 0.05532891612056728,
+   "median_difference": 0.016785714285714293,
+   "without_three_furthest": -0.08409906508345748,
+   "interval": [
+    -0.22141287866208179,
+    0.3229237353321083
+   ],
+   "p": 0.6630673865226955,
+   "p_from": "swap",
+   "p_signed_rank": 0.7317177355289459,
+   "people_above_zero": 0.5185185185185185
+  },
+  "1": {
+   "events": 37,
+   "people": 34,
+   "event_mean": -0.23505996234688642,
+   "matched_mean": -0.09074145296612374,
+   "difference": -0.1443185093807627,
+   "median_difference": -0.11511832454296805,
+   "without_three_furthest": -0.0408240337955374,
+   "interval": [
+    -0.3759385196866299,
+    0.08403267266846949
+   ],
+   "p": 0.20215956808638272,
+   "p_from": "swap",
+   "p_signed_rank": 0.3257509130053222,
+   "people_above_zero": 0.4411764705882353
+  }
+ },
+ "checks": {
+  "no person heard": {
+   "events": 65,
+   "people": 59,
+   "event_mean": -0.15806162720105102,
+   "matched_mean": -0.061491657318456246,
+   "difference": -0.09656996988259478,
+   "median_difference": -0.10884984167878903,
+   "without_three_furthest": -0.03416895636440045,
+   "interval": [
+    -0.27008824391099473,
+    0.08208723358147453
+   ],
+   "p": 0.26094781043791243,
+   "p_from": "swap",
+   "p_signed_rank": 0.2838042177586604,
+   "people_above_zero": 0.423728813559322
+  },
+  "no food or person seen": {
+   "events": 41,
+   "people": 39,
+   "event_mean": -0.18725977325048532,
+   "matched_mean": -0.08664762220259929,
+   "difference": -0.10061215104788603,
+   "median_difference": -0.09688794865265452,
+   "without_three_furthest": -0.012373721595767863,
+   "interval": [
+    -0.3009792176479561,
+    0.09997552523010404
+   ],
+   "p": 0.356128774245151,
+   "p_from": "swap",
+   "p_signed_rank": 0.3796368797266041,
+   "people_above_zero": 0.46153846153846156
+  },
+  "one bird joined by another": {
+   "events": 31,
+   "people": 30,
+   "event_mean": -0.11830035650623884,
+   "matched_mean": -0.11314813040525382,
+   "difference": -0.005152226100985058,
+   "median_difference": 0.10036030902735708,
+   "without_three_furthest": 0.11377052104967778,
+   "interval": [
+    -0.26329548664657393,
+    0.2577696170998229
+   ],
+   "p": 0.9646070785842832,
+   "p_from": "swap",
+   "p_signed_rank": 0.9515264742076397,
+   "people_above_zero": 0.5666666666666667
+  },
+  "newcomer flew in": {
+   "events": 43,
+   "people": 40,
+   "event_mean": -0.12956980016887137,
+   "matched_mean": -0.06937915642800178,
+   "difference": -0.06019064374086959,
+   "median_difference": -0.0830868314691844,
+   "without_three_furthest": 0.03589750226212293,
+   "interval": [
+    -0.2864380560005503,
+    0.17922509343674534
+   ],
+   "p": 0.5518896220755849,
+   "p_from": "swap",
+   "p_signed_rank": 0.6558992899281293,
+   "people_above_zero": 0.475
+  },
+  "calls on both sides": {
+   "events": 41,
+   "people": 37,
+   "event_mean": 0.01560525130184573,
+   "matched_mean": -0.057849458836462246,
+   "difference": 0.07345471013830797,
+   "median_difference": 0.06290583342414008,
+   "without_three_furthest": 0.013097938913653507,
+   "interval": [
+    -0.03420931476670843,
+    0.18442403073763977
+   ],
+   "p": 0.16936612677464508,
+   "p_from": "swap",
+   "p_signed_rank": 0.3537975624203682,
+   "people_above_zero": 0.5405405405405406
+  },
+  "background no louder": {
+   "events": 54,
+   "people": 51,
+   "event_mean": -0.1997762145649598,
+   "matched_mean": -0.08567896250709178,
+   "difference": -0.11409725205786798,
+   "median_difference": -0.006650432900432879,
+   "without_three_furthest": -0.03539319322634768,
+   "interval": [
+    -0.3069473925414213,
+    0.08041300362510061
+   ],
+   "p": 0.19716056788642272,
+   "p_from": "swap",
+   "p_signed_rank": 0.32042108065289154,
+   "people_above_zero": 0.49019607843137253
+  },
+  "window-level counter": {
+   "events": 67,
+   "people": 61,
+   "event_mean": -0.14100578474912334,
+   "matched_mean": -0.08069928585471461,
+   "difference": -0.06030649889440869,
+   "median_difference": -0.06833515518298128,
+   "without_three_furthest": 0.002146175355442615,
+   "interval": [
+    -0.23115463806722886,
+    0.11920796260813545
+   ],
+   "p": 0.46090781843631273,
+   "p_from": "swap",
+   "p_signed_rank": 0.5064300141767835,
+   "people_above_zero": 0.47540983606557374
+  }
+ },
+ "background_rise_db": {
+  "events": 67,
+  "people": 61,
+  "event_mean": -0.22344262295082065,
+  "matched_mean": -0.3153647540983606,
+  "difference": 0.09192213114754001,
+  "median_difference": -0.26849999999999846,
+  "without_three_furthest": -0.3224267241379323,
+  "interval": [
+   -0.6503001024590178,
+   0.8734546106557367
+  ],
+  "p": 0.8472305538892222,
+  "p_from": "swap",
+  "p_signed_rank": 0.8377994050590551,
+  "people_above_zero": 0.4426229508196721
+ },
+ "approach": {
+  "events": 59,
+  "people": 53,
+  "event_mean": -0.18419737316960688,
+  "matched_mean": -0.292689358143497,
+  "difference": 0.10849198497389012,
+  "median_difference": -0.029033473643100327,
+  "without_three_furthest": 0.02321886018927394,
+  "interval": [
+   -0.06798731024828482,
+   0.28885564016022003
+  ],
+  "p": 0.21095780843831233,
+  "p_from": "swap",
+  "p_signed_rank": 0.5442376522133978,
+  "people_above_zero": 0.49056603773584906
+ },
+ "sound_of_calls": {
+  "duration_ms": {
+   "events": 41,
+   "people": 37,
+   "event_mean": 0.0007378378378378355,
+   "matched_mean": 0.004753986486486487,
+   "difference": -0.004016148648648653,
+   "median_difference": 0.0010075000000000058,
+   "without_three_furthest": 0.0037601470588235282,
+   "interval": [
+    -0.020229005912162163,
+    0.011902238175675673
+   ],
+   "p": 0.6264747050589882,
+   "p_from": "swap",
+   "p_signed_rank": 0.6224952509219293,
+   "people_above_zero": 0.5405405405405406,
+   "p_holm": 1.0,
+   "per_db": 0.002227328944227142,
+   "loudness_out": {
+    "events": 41,
+    "people": 37,
+    "event_mean": 0.0063401721133648364,
+    "matched_mean": 0.0029911910728097455,
+    "difference": 0.003348981040555091,
+    "median_difference": 0.0025506355078967115,
+    "without_three_furthest": -0.004351244987939911,
+    "interval": [
+     -0.011489730337324,
+     0.017494988238689453
+    ],
+    "p": 0.672865426914617,
+    "p_from": "swap",
+    "p_signed_rank": 0.7428852407174418,
+    "people_above_zero": 0.5405405405405406
+   }
+  },
+  "pitch_hz": {
+   "events": 41,
+   "people": 37,
+   "event_mean": 33.295945945945945,
+   "matched_mean": 10.123614864864864,
+   "difference": 23.172331081081083,
+   "median_difference": -2.3700000000000117,
+   "without_three_furthest": -63.33988970588237,
+   "interval": [
+    -118.61204560810806,
+    162.9662567567568
+   ],
+   "p": 0.7160567886422715,
+   "p_from": "swap",
+   "p_signed_rank": 0.893285383383045,
+   "people_above_zero": 0.43243243243243246,
+   "p_holm": 1.0,
+   "per_db": 2.3852794833933686,
+   "loudness_out": {
+    "events": 41,
+    "people": 37,
+    "event_mean": 39.29556851681092,
+    "matched_mean": 8.235811204538406,
+    "difference": 31.059757312272502,
+    "median_difference": -10.366649468076297,
+    "without_three_furthest": -55.10422120251428,
+    "interval": [
+     -108.9932877105946,
+     171.06304783309764
+    ],
+    "p": 0.6274745050989802,
+    "p_from": "swap",
+    "p_signed_rank": 0.9405941720615374,
+    "people_above_zero": 0.4594594594594595
+   }
+  },
+  "harmonic_share": {
+   "events": 41,
+   "people": 37,
+   "event_mean": -0.05622567567567568,
+   "matched_mean": -0.023958952702702704,
+   "difference": -0.03226672297297297,
+   "median_difference": -0.03376999999999996,
+   "without_three_furthest": -0.014091507352941172,
+   "interval": [
+    -0.06709740287162161,
+    0.00358635135135139
+   ],
+   "p": 0.10377924415116976,
+   "p_from": "swap",
+   "p_signed_rank": 0.06525351655727718,
+   "people_above_zero": 0.3783783783783784,
+   "p_holm": 0.31133773245350926,
+   "per_db": 0.002659589963124964,
+   "loudness_out": {
+    "events": 41,
+    "people": 37,
+    "event_mean": -0.04953608811031825,
+    "matched_mean": -0.02606385642669403,
+    "difference": -0.023472231683624212,
+    "median_difference": -0.011461324741216063,
+    "without_three_furthest": -0.0044693259802491316,
+    "interval": [
+     -0.0599817424266585,
+     0.014138048133015639
+    ],
+    "p": 0.22075584883023394,
+    "p_from": "swap",
+    "p_signed_rank": 0.2022527121589519,
+    "people_above_zero": 0.40540540540540543
+   }
+  },
+  "level_db": {
+   "events": 41,
+   "people": 37,
+   "event_mean": -2.5152702702702707,
+   "matched_mean": 0.7914391891891895,
+   "difference": -3.3067094594594595,
+   "median_difference": -1.5390000000000004,
+   "without_three_furthest": -1.5261801470588239,
+   "interval": [
+    -5.893227364864865,
+    -1.0258114864864867
+   ],
+   "p": 0.0061987602479504095,
+   "p_from": "swap",
+   "p_signed_rank": 0.01056193743715994,
+   "people_above_zero": 0.35135135135135137,
+   "p_holm": 0.024795040991801638
+  }
+ },
+ "exploratory_level": {
+  "first half of people": {
+   "events": 19,
+   "people": 17,
+   "event_mean": -4.575882352941177,
+   "matched_mean": 0.9221250000000002,
+   "difference": -5.498007352941177,
+   "median_difference": -2.7657500000000006,
+   "without_three_furthest": -1.643428571428572,
+   "interval": [
+    -10.413870220588237,
+    -1.1867863970588224
+   ],
+   "p": 0.005198960207958408,
+   "p_from": "swap",
+   "p_signed_rank": 0.0395355224609375,
+   "people_above_zero": 0.29411764705882354
+  },
+  "second half of people": {
+   "events": 22,
+   "people": 20,
+   "event_mean": -0.7637500000000003,
+   "matched_mean": 0.6803562500000006,
+   "difference": -1.444106250000001,
+   "median_difference": -1.255750000000003,
+   "without_three_furthest": -0.34524264705882446,
+   "interval": [
+    -3.2610740624999996,
+    0.42598093749999894
+   ],
+   "p": 0.371125774845031,
+   "p_from": "swap",
+   "p_signed_rank": 0.1230926513671875,
+   "people_above_zero": 0.4
+  },
+  "newcomer flew in": {
+   "events": 26,
+   "people": 23,
+   "event_mean": -1.7898913043478262,
+   "matched_mean": 1.0283315217391307,
+   "difference": -2.818222826086957,
+   "median_difference": -1.3457500000000047,
+   "without_three_furthest": -0.7917375000000005,
+   "interval": [
+    -5.690055434782609,
+    -0.19721372282608726
+   ],
+   "p": 0.0611877624475105,
+   "p_from": "swap",
+   "p_signed_rank": 0.05625271797180176,
+   "people_above_zero": 0.2608695652173913
+  },
+  "newcomer walked in": {
+   "events": 12,
+   "people": 12,
+   "event_mean": -4.9175,
+   "matched_mean": 0.25083333333333346,
+   "difference": -5.168333333333334,
+   "median_difference": -3.9245,
+   "without_three_furthest": -1.2971111111111118,
+   "interval": [
+    -10.830441666666669,
+    -0.6022411458333334
+   ],
+   "p": 0.02559488102379524,
+   "p_from": "swap",
+   "p_signed_rank": 0.0771484375,
+   "people_above_zero": 0.3333333333333333
+  },
+  "no food or person seen": {
+   "events": 25,
+   "people": 24,
+   "event_mean": -3.2766666666666673,
+   "matched_mean": 0.8503177083333336,
+   "difference": -4.126984375,
+   "median_difference": -2.118625000000001,
+   "without_three_furthest": -1.3614047619047622,
+   "interval": [
+    -7.712609635416666,
+    -1.1310536458333316
+   ],
+   "p": 0.0065986802639472104,
+   "p_from": "swap",
+   "p_signed_rank": 0.010507822036743164,
+   "people_above_zero": 0.2916666666666667
+  },
+  "no person heard": {
+   "events": 40,
+   "people": 36,
+   "event_mean": -2.543194444444445,
+   "matched_mean": 0.7902708333333337,
+   "difference": -3.333465277777778,
+   "median_difference": -1.4423750000000024,
+   "without_three_furthest": -1.501412878787879,
+   "interval": [
+    -5.980358159722222,
+    -1.0126395833333324
+   ],
+   "p": 0.006998600279944011,
+   "p_from": "swap",
+   "p_signed_rank": 0.014591872226446867,
+   "people_above_zero": 0.3611111111111111
+  },
+  "two calls or more each side": {
+   "events": 32,
+   "people": 29,
+   "event_mean": -3.5164655172413797,
+   "matched_mean": 0.49840517241379345,
+   "difference": -4.014870689655172,
+   "median_difference": -1.3457500000000047,
+   "without_three_furthest": -1.3684038461538466,
+   "interval": [
+    -7.742466163793104,
+    -0.7592318965517253
+   ],
+   "p": 0.0057988402319536095,
+   "p_from": "swap",
+   "p_signed_rank": 0.08367564529180527,
+   "people_above_zero": 0.41379310344827586
+  },
+  "above that side's background": {
+   "events": 41,
+   "people": 37,
+   "event_mean": -2.4095945945945942,
+   "matched_mean": 0.9844054054054054,
+   "difference": -3.3940000000000006,
+   "median_difference": -1.481249999999993,
+   "without_three_furthest": -1.5941580882352941,
+   "interval": [
+    -6.121585895270271,
+    -0.9109759290540543
+   ],
+   "p": 0.016996600679864027,
+   "p_from": "swap",
+   "p_signed_rank": 0.011064192251069471,
+   "people_above_zero": 0.32432432432432434
+  },
+  "loudest call each side": {
+   "events": 41,
+   "people": 37,
+   "event_mean": -1.9428378378378377,
+   "matched_mean": 0.09314189189189179,
+   "difference": -2.0359797297297297,
+   "median_difference": -1.4599999999999986,
+   "without_three_furthest": -0.7011249999999999,
+   "interval": [
+    -3.894570270270271,
+    -0.40326790540540497
+   ],
+   "p": 0.030393921215756847,
+   "p_from": "swap",
+   "p_signed_rank": 0.04226187513268087,
+   "people_above_zero": 0.35135135135135137
+  },
+  "same clip": {
+   "events": 15,
+   "people": 13,
+   "event_mean": 0.1446153846153851,
+   "matched_mean": 0.22084615384615464,
+   "difference": -0.07623076923076968,
+   "median_difference": -0.6049999999999969,
+   "without_three_furthest": 2.0034166666666664,
+   "interval": [
+    -2.9175977564102573,
+    2.824256730769229
+   ],
+   "p": 0.9548090381923615,
+   "p_from": "sign flip",
+   "p_signed_rank": 0.946044921875,
+   "people_above_zero": 0.46153846153846156
+  },
+  "within the seconds before": {
+   "events": 34,
+   "people": 32,
+   "event_mean": -0.8475781250000003,
+   "matched_mean": 1.0263046875000001,
+   "difference": -1.8738828125,
+   "median_difference": -0.461125000000002,
+   "without_three_furthest": 0.5834827586206895,
+   "interval": [
+    -5.873028320312499,
+    1.9414755859374995
+   ],
+   "p": 0.24875024995001,
+   "p_from": "swap",
+   "p_signed_rank": 0.4653229475952685,
+   "people_above_zero": 0.46875
+  },
+  "within the seconds after": {
+   "events": 28,
+   "people": 26,
+   "event_mean": 0.3497115384615386,
+   "matched_mean": 2.235567307692308,
+   "difference": -1.8858557692307696,
+   "median_difference": -2.5389375000000003,
+   "without_three_furthest": 0.4140108695652173,
+   "interval": [
+    -5.508068990384613,
+    1.7735500000000013
+   ],
+   "p": 0.32733453309338134,
+   "p_from": "swap",
+   "p_signed_rank": 0.2078540325164795,
+   "people_above_zero": 0.38461538461538464
+  }
+ },
+ "raptors": {
+  "verified_and_heard": 1,
+  "with_calls": 0,
+  "counts": [
+   {
+    "before": 0,
+    "after": 0,
+    "reach": 9.0
+   }
+  ],
+  "shift": {
+   "events": 0,
+   "people": 0,
+   "event_mean": null,
+   "p": null
+  }
+ },
+ "profile_calls_per_s": {
+  "seconds": [
+   -9,
+   -8,
+   -7,
+   -6,
+   -5,
+   -4,
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "arrivals": [
+   1.011,
+   0.66,
+   0.628,
+   0.606,
+   0.617,
+   0.5,
+   0.596,
+   0.713,
+   0.596,
+   0.543,
+   0.511,
+   0.404,
+   0.5,
+   0.628,
+   0.532,
+   0.574,
+   0.596,
+   0.511
+  ],
+  "matched": [
+   0.526,
+   0.537,
+   0.548,
+   0.518,
+   0.528,
+   0.456,
+   0.477,
+   0.504,
+   0.403,
+   0.461,
+   0.53,
+   0.485,
+   0.481,
+   0.431,
+   0.502,
+   0.472,
+   0.37,
+   0.328
+  ]
+ }
+}
