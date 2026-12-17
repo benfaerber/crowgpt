@@ -57,9 +57,31 @@ class Marks:
                 raise SystemExit(f"{len(missing)} {name} without a mark: {missing[:10]}")
             labels[name] = [{**{k: key[sheet][k] for k in ("sheet", "key", "uploader", "kind", "t", "seconds")},
                              "mark": marks[sheet]} for sheet in sorted(key)]
+        labels["reread"] = cls.second_reading(labels["arrivals"])
         cls.LABELS.write_text(json.dumps(labels, indent=1) + "\n")
         (HERE / "events.json").write_text(json.dumps(cls().events(), indent=1) + "\n")
-        print(hashlib.sha256(cls.LABELS.read_bytes()).hexdigest(), cls().summary())
+        print(hashlib.sha256(cls.LABELS.read_bytes()).hexdigest(), cls().summary(), json.dumps(cls().repeatability(), indent=1))
+
+    @classmethod
+    def second_reading(cls, first: list[dict]) -> list[dict]:
+        marks, before = cls.read("reread"), {row["sheet"]: row for row in first}
+        return [{**before[row["first"]], "sheet": row["sheet"], "first": row["first"],
+                 "first_mark": before[row["first"]]["mark"], "mark": marks[row["sheet"]]}
+                for row in json.loads((OUT_DIR / "sheet_key-reread.json").read_text())]
+
+    def repeatability(self) -> dict:
+        """How often two readings of one strip agree, and Cohen's kappa for
+        the one thing the test uses: verified or not."""
+        pairs = [(self.verified(row), self.verified({**row, "mark": row["first_mark"]})) for row in self.labels["reread"]]
+        agree = sum(a == b for a, b in pairs) / len(pairs)
+        rates = [sum(side) / len(pairs) for side in zip(*pairs)]
+        chance = rates[0] * rates[1] + (1 - rates[0]) * (1 - rates[1])
+        apart = [abs(row["mark"]["t"] - row["first_mark"]["t"]) for row, (a, b) in zip(self.labels["reread"], pairs) if a and b]
+        return {"strips": len(pairs), "same_answer": sum(row["mark"]["answer"] == row["first_mark"]["answer"] for row in self.labels["reread"]),
+                "same_verified": sum(a == b for a, b in pairs), "kappa_verified": round((agree - chance) / (1 - chance), 2),
+                "both_verified": len(apart), "largest_time_gap_s": round(max(apart), 2),
+                "disagreements": [{"strip": row["first"], "first": row["first_mark"], "second": row["mark"]}
+                                  for row in self.labels["reread"] if row["mark"]["answer"] != row["first_mark"]["answer"]]}
 
     def events(self) -> list[dict]:
         found = []

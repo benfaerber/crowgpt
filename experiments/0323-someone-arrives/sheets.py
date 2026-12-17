@@ -4,6 +4,7 @@ strip says what the index thought or what was heard.
 
     data/venvs/video-index/bin/python experiments/0323-someone-arrives/sheets.py arrivals
     data/venvs/video-index/bin/python experiments/0323-someone-arrives/sheets.py raptors
+    data/venvs/video-index/bin/python experiments/0323-someone-arrives/sheets.py reread
 """
 
 from __future__ import annotations
@@ -23,7 +24,7 @@ from moments import INDEX_DIR, OUT_DIR, WORKERS, ClipIndex, Run
 TILE_W, TILE_H, HEADER = 256, 180, 18
 ACROSS, FRAMES = 6, 12
 SEED = 323
-DECOYS, PER_PERSON = 36, 2
+DECOYS, PER_PERSON, REREAD = 36, 2, 30
 
 
 @dataclass(frozen=True)
@@ -34,7 +35,8 @@ class Layout:
     per_page: int
 
 
-LAYOUTS = {"arrivals": Layout("A", 0.4, 2.2, 4), "raptors": Layout("R", 1.0, 6.0, 4)}
+LAYOUTS = {"arrivals": Layout("A", 0.4, 2.2, 4), "raptors": Layout("R", 1.0, 6.0, 4),
+           "reread": Layout("S", 0.4, 2.2, 4)}
 
 
 class Crop:
@@ -136,6 +138,11 @@ class Choice:
         rows = [{"key": row["key"], "uploader": row["uploader"], "kind": "raptor", "t": row["raptor_enters"],
                  "seconds": row["seconds"]} for row in survey if row["raptor_enters"] is not None]
         return self._numbered(rows, "R")
+
+    def reread(self) -> list[dict]:
+        read = json.loads((OUT_DIR / "sheet_key-arrivals.json").read_text())
+        again = [{**row, "first": row["sheet"]} for row in self.draw.sample(read, REREAD)]
+        return self._numbered([{k: v for k, v in row.items() if k != "sheet"} for row in again], "S")
 
     def _numbered(self, rows: list[dict], prefix: str) -> list[dict]:
         self.draw.shuffle(rows)
