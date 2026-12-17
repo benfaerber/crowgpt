@@ -1,13 +1,13 @@
 # 0328 · When a known bird calls, does the sound of the call decide whether another bird answers?
 
-**No strong effect, and a moderate one could have been missed. Another rook
-often calls within half a second, and the sound of the call did not tell which
-calls were followed.** *(The [audit](AUDIT.md) changed this headline. It first
-read "Not in any way this test could find", without saying how much the test
-could miss.)* On 14 birds
-kept out of every choice, an answered call outscored an unanswered one by the
-same bird in the same recording 50.2% of the time (95% interval 44.7 to 54.5%,
-p = 0.46, 221 answers). Chance is 50%, and the bar was 56%. The second before
+**No strong effect, and a moderate one could have been missed. Another rook is
+several times likelier than usual to call in the half second after a call (14%
+against 2%), but the sound of the call did not tell which calls were
+followed.** *(The [audit](AUDIT.md) changed this headline. It first read "Not
+in any way this test could find", without saying how much the test could
+miss.)* On 14 birds kept out of every choice, an answered call outscored an
+unanswered one by the same bird in the same recording 50.2% of the time (95%
+interval 44.7 to 54.5%, p = 0.46, 221 answers). Chance is 50%, and the bar was 56%. The second before
 the call, with no rook labelled in it, scored 52.8%.
 
 About four in ten of the "answers" are calls that equally long quiet would also
