@@ -16,15 +16,19 @@ from dataclasses import asdict, dataclass
 import numpy as np
 from birds import RangeModel, Species
 from scan import DATA_DIR, HOP_S, OUT, TIMELINES
+from scipy.signal import fftconvolve
 
 START_CONF = 0.5
-ABSENT_CONF = 0.1
+ABSENT_CONF = 0.2
 MAX_SIDE_S = 15.0
 MIN_SIDE_S = 9.0
 ONSET_GAP_S = 1.5
 MAX_SILENCE = 0.05
 MAX_BACKGROUND_SHIFT_DB = 6.0
 JAY_WINDOW_S = 30.0
+SPLICE_DB = -100.0
+SPLICE_FRAMES = 4
+SAME_AUDIO = 0.95
 
 
 @dataclass
@@ -163,6 +167,9 @@ class Finder:
         if max(line["zero_frac"][before].mean(), line["zero_frac"][after].mean()) > MAX_SILENCE:
             self.tally[f"{kind}: digital silence"] += 1
             return None
+        if self.spliced(line, onset - side, onset + ONSET_GAP_S + side):
+            self.tally[f"{kind}: joined with silence"] += 1
+            return None
         if abs(self.background(line, onset - side, onset)
                - self.background(line, onset + ONSET_GAP_S, onset + ONSET_GAP_S + side)) > MAX_BACKGROUND_SHIFT_DB:
             self.tally[f"{kind}: background moved"] += 1
@@ -180,13 +187,51 @@ class Finder:
                      bool((np.abs(jays - onset) <= JAY_WINDOW_S).any()), self.recordings.path(rid))
 
     @staticmethod
+    def spliced(line, t0: float, t1: float) -> bool:
+        silent = line["frame_db"][int(t0 * 20):int(t1 * 20), 0] < SPLICE_DB
+        return bool((np.convolve(silent, np.ones(SPLICE_FRAMES), "valid") == SPLICE_FRAMES).any())
+
+    @staticmethod
     def background(line, t0: float, t1: float) -> float:
         return float(np.percentile(line["frame_db"][int(t0 * 20):int(t1 * 20), 0].astype(float), 10))
 
 
+class Reposts:
+    """The same sound under another id or encoding: crow-band envelopes that line up."""
+
+    def __init__(self):
+        self.kept = []
+
+    def __call__(self, event: Event) -> bool:
+        line = np.load(TIMELINES / f"r{event.id}.npz")
+        whole = line["frame_db"][:, 2].astype(float)
+        piece = whole[int((event.onset - 7) * 20):int((event.onset + 8) * 20)]
+        piece = (piece - piece.mean()) / (piece.std() + 1e-9)
+        for other in self.kept:
+            if len(other) >= len(piece) and self.best_match(piece, other) > SAME_AUDIO:
+                return True
+        self.kept.append(whole)
+        return False
+
+    @staticmethod
+    def best_match(piece: np.ndarray, whole: np.ndarray) -> float:
+        n = len(piece)
+        dot = fftconvolve(whole, piece[::-1], "valid")
+        total = np.cumsum(np.r_[0, whole])
+        square = np.cumsum(np.r_[0, whole ** 2])
+        mean = (total[n:] - total[:-n]) / n
+        spread = np.sqrt(np.maximum((square[n:] - square[:-n]) / n - mean ** 2, 1e-9))
+        return float((dot / (n * spread)).max())
+
+
 def main():
-    finder = Finder()
-    events = finder.all()
+    finder, reposts = Finder(), Reposts()
+    events = []
+    for event in sorted(finder.all(), key=lambda e: (e.kind != "raptor", e.id)):
+        if reposts(event):
+            finder.tally[f"{event.kind}: repost"] += 1
+        else:
+            events.append(event)
     (OUT / "candidates.json").write_text(json.dumps([asdict(e) for e in events], indent=1))
     people = {k: len({e.who for e in events if e.kind == k}) for k in ("raptor", "placebo")}
     (OUT / "candidate_tally.json").write_text(json.dumps({**finder.tally, "people": people}, indent=1))

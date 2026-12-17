@@ -156,3 +156,18 @@ around a real raptor onset has been seen.
 The counter was also checked against 64 recordings of Carrion Crows from 41
 people with hand-marked calls (check.py). The wide band finds 96% of marked
 calls at a pass score of 0.2 and 94% at 0.35.
+
+More changes, 2026-12-16 evening, after looking at the first 114 panels and
+still before any crow count:
+
+* **Joined recordings.** Some files are cuts joined with a second of digital
+  silence. Drop any event, of either kind, with 0.2 s or more below -100 dBFS
+  between the start of before and the end of after.
+* **Reposts.** Two panels showed one recording in two encodings. Events whose
+  crow-band envelope matches an earlier event at r > 0.95 are dropped.
+* **Absence.** Earlier windows must stay below 0.2, not 0.1, for both kinds.
+  The 0.1 rule dropped 91 recordings with a raptor at 0.5. For raptors every
+  earlier window at 0.1 to 0.2 is looked at, and the event is dropped if the
+  raptor is already there.
+* Review is done in batches as scans finish. The first batch (57 raptor
+  candidates) gave 36 yes, 8 no, 13 unsure.

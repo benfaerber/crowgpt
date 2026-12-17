@@ -47,7 +47,7 @@ MAX_READ_S = 1800.0
 MAX_OTHER_READ_S = 300.0
 CONF_FLOOR = 0.1
 LOW_FLOOR = 0.03
-WORKERS = 3
+WORKERS = int(os.environ.get("WORKERS", 3))
 BANDS = {"low": (100.0, 700.0), "crow": (700.0, 4500.0), "high": (4500.0, 12000.0)}
 
 OTHER_CORVUS = (

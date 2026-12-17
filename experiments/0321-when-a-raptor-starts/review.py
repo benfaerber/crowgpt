@@ -1,9 +1,13 @@
 """Spectrogram panels for judging by eye whether the named bird is really there.
 
-    ... review.py      writes review/sheet_XX.png and review/order.json beside the timelines
+    ... review.py <batch>     writes review/<batch>_XX.png and review/<batch>.json beside the timelines
+
+A batch holds the candidates that no earlier batch has shown. With `earlier` as the
+batch it shows, for every raptor, any window before the onset that scored 0.1 to 0.2.
 """
 
 import json
+import sys
 
 import matplotlib
 
@@ -25,7 +29,8 @@ class Panels:
         self.species = Species()
 
     def order(self) -> list[dict]:
-        events = json.loads((OUT / "candidates.json").read_text())
+        shown = {e["id"] for f in FOLDER.glob("*.json") if f.stem != "earlier" for e in json.loads(f.read_text())}
+        events = [e for e in json.loads((OUT / "candidates.json").read_text()) if e["id"] not in shown]
         raptors = [e for e in events if e["kind"] == "raptor"]
         songs = [e for e in events if e["kind"] == "placebo"]
         rng = np.random.default_rng(321)
@@ -40,6 +45,20 @@ class Panels:
         figure.tight_layout()
         figure.savefig(FOLDER / name, dpi=75)
         plt.close(figure)
+
+    def earlier(self) -> list[dict]:
+        found = []
+        for event in json.loads((OUT / "candidates.json").read_text()):
+            if event["kind"] != "raptor":
+                continue
+            line = np.load(TIMELINES / f"r{event['id']}.npz")
+            first = int(round(event["onset"] / 1.5))
+            early = self.species.raptor[line["species"]] & (line["window"] < first - 1)
+            if early.any():
+                best = np.flatnonzero(early)[np.argmax(line["confidence"][early])]
+                found.append({**event, "true_onset": event["onset"], "onset": float(line["start"][line["window"][best]]),
+                              "name": self.species.common[line["species"][best]], "confidence": float(line["confidence"][best])})
+        return found
 
     def panel(self, axis, event: dict, number: int):
         audio = Scanner.decode(event["path"])
@@ -70,15 +89,15 @@ class Panels:
         return out
 
 
-def main():
+def main(batch: str):
     FOLDER.mkdir(parents=True, exist_ok=True)
     panels = Panels()
-    order = panels.order()
-    (FOLDER / "order.json").write_text(json.dumps(order, indent=1))
+    order = panels.earlier() if batch == "earlier" else panels.order()
+    (FOLDER / f"{batch}.json").write_text(json.dumps(order, indent=1))
     for first in range(0, len(order), PER_SHEET):
-        panels.draw(order[first:first + PER_SHEET], first, f"sheet_{first // PER_SHEET:02d}.png")
+        panels.draw(order[first:first + PER_SHEET], first, f"{batch}_{first // PER_SHEET:02d}.png")
     print(len(order), "panels")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1])
