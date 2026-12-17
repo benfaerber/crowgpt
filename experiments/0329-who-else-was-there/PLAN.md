@@ -61,3 +61,10 @@ model cannot pass by hearing the hawk.
 * Files under six seconds give no window and drop out.
 * Windows come from 0119's scanner unchanged, and 0119's own files are reused
   for the recordings it already covered.
+* eBird began limiting the fetch after about 800 checklists, so the list was
+  cut to what the tests can use: outings with at least one crow window
+  (American Crow 0.25 or more) and one crow-free window (no corvid at 0.05),
+  both without a raptor, from observers with two or more such outings. That is
+  4,182 outings from 710 observers. They are fetched in turns, one per observer
+  at a time. Checklists fetched under the earlier order that are not on this
+  list are not used. Scoring waits for the whole list.
