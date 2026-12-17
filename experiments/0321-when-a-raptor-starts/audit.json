@@ -1,0 +1,305 @@
+{
+ "primary": {
+  "events": 41,
+  "difference": -0.0309057718634113,
+  "p": 0.8537146285371463,
+  "same_test_300_matching_orders": {
+   "median": -0.05647154373423499,
+   "range": [
+    -0.1352537077405406,
+    0.012593541865010709
+   ]
+  },
+  "best_possible_matching": {
+   "people": 36,
+   "raptor": -0.589,
+   "songbird": -0.544,
+   "difference": -0.045,
+   "interval": [
+    -0.413,
+    0.286
+   ]
+  },
+  "no_person_on_both_sides": {
+   "people": 36,
+   "raptor": -0.589,
+   "songbird": -0.628,
+   "difference": 0.039,
+   "interval": [
+    -0.356,
+    0.402
+   ]
+  },
+  "mean_rate_per_s_before_after": {
+   "raptor": [
+    0.733,
+    0.506
+   ],
+   "songbird": [
+    0.668,
+    0.456
+   ]
+  },
+  "ratio_of_mean_rates": 1.0100977701173446,
+  "ratio_interval": [
+   0.736,
+   1.354
+  ],
+  "onset_confidence_raptor_songbird": [
+   0.92,
+   0.85
+  ]
+ },
+ "placebo_time": {
+  "people": 36,
+  "raptor": 0.068,
+  "songbird": 0.048,
+  "difference": 0.02,
+  "interval": [
+   -0.47,
+   0.53
+  ]
+ },
+ "power": {
+  "1.0": {
+   "power": 0.03,
+   "mean_difference": 0.01
+  },
+  "0.75": {
+   "power": 0.25,
+   "mean_difference": -0.23
+  },
+  "0.6": {
+   "power": 0.73,
+   "mean_difference": -0.424
+  },
+  "0.55": {
+   "power": 0.84,
+   "mean_difference": -0.492
+  },
+  "0.5": {
+   "power": 0.94,
+   "mean_difference": -0.574
+  },
+  "0.4": {
+   "power": 1.0,
+   "mean_difference": -0.743
+  },
+  "1.25": {
+   "power": 0.19,
+   "mean_difference": 0.172
+  },
+  "1.5": {
+   "power": 0.39,
+   "mean_difference": 0.3
+  },
+  "1.7": {
+   "power": 0.59,
+   "mean_difference": 0.399
+  },
+  "2.0": {
+   "power": 0.78,
+   "mean_difference": 0.522
+  },
+  "2.5": {
+   "power": 0.97,
+   "mean_difference": 0.731
+  }
+ },
+ "recount": {
+  "from before (as published)": {
+   "events": 41,
+   "people": 36,
+   "raptor": -0.55,
+   "songbird": -0.547,
+   "difference": -0.003,
+   "interval": [
+    -0.363,
+    0.312
+   ],
+   "p": 0.984
+  },
+  "from after": {
+   "events": 41,
+   "people": 36,
+   "raptor": -0.473,
+   "songbird": -0.518,
+   "difference": 0.045,
+   "interval": [
+    -0.213,
+    0.303
+   ],
+   "p": 0.766
+  },
+  "from both sides": {
+   "events": 41,
+   "people": 36,
+   "raptor": -0.551,
+   "songbird": -0.532,
+   "difference": -0.02,
+   "interval": [
+    -0.379,
+    0.294
+   ],
+   "p": 0.902
+  },
+  "every sound 8 dB over the quieter side": {
+   "events": 41,
+   "people": 36,
+   "raptor": -0.496,
+   "songbird": -0.555,
+   "difference": 0.06,
+   "interval": [
+    -0.231,
+    0.329
+   ],
+   "p": 0.711
+  },
+  "raptor events moved by more than 1": [
+   [
+    24735,
+    [
+     29,
+     0
+    ],
+    [
+     34,
+     11
+    ]
+   ],
+   [
+    31170,
+    [
+     4,
+     0
+    ],
+    [
+     10,
+     4
+    ]
+   ]
+  ]
+ },
+ "injected": {
+  "mixtures": 87,
+  "known_change": -0.569,
+  "measured_change": -0.509,
+  "interval": [
+   -0.559,
+   -0.458
+  ]
+ },
+ "exclusions": {
+  "raptor already calling": {
+   "people": 34,
+   "raptor": -0.544,
+   "songbird": -0.521,
+   "difference": -0.024,
+   "interval": [
+    -0.364,
+    0.301
+   ]
+  },
+  "quiet caws missed": {
+   "people": 34,
+   "raptor": -0.44,
+   "songbird": -0.573,
+   "difference": 0.133,
+   "interval": [
+    -0.173,
+    0.425
+   ]
+  },
+  "both": {
+   "people": 32,
+   "raptor": -0.382,
+   "songbird": -0.456,
+   "difference": 0.074,
+   "interval": [
+    -0.223,
+    0.358
+   ]
+  }
+ },
+ "fall": {
+  "random none": {
+   "people": 257,
+   "change": -0.457,
+   "interval": [
+    -0.58,
+    -0.339
+   ],
+   "mean_rate_after_over_before": 0.823,
+   "rate_interval": [
+    0.754,
+    0.895
+   ]
+  },
+  "always raptor": {
+   "people": 29,
+   "change": -0.647,
+   "interval": [
+    -0.971,
+    -0.353
+   ],
+   "mean_rate_after_over_before": 0.622,
+   "rate_interval": [
+    0.484,
+    0.772
+   ]
+  },
+  "always placebo": {
+   "people": 31,
+   "change": -0.578,
+   "interval": [
+    -0.907,
+    -0.268
+   ],
+   "mean_rate_after_over_before": 0.628,
+   "rate_interval": [
+    0.483,
+    0.807
+   ]
+  },
+  "real raptor": {
+   "people": 36,
+   "change": -0.589,
+   "interval": [
+    -0.935,
+    -0.284
+   ],
+   "mean_rate_after_over_before": 0.69,
+   "rate_interval": [
+    0.513,
+    0.906
+   ]
+  },
+  "real songbird": {
+   "people": 254,
+   "change": -0.515,
+   "interval": [
+    -0.615,
+    -0.419
+   ],
+   "mean_rate_after_over_before": 0.721,
+   "rate_interval": [
+    0.665,
+    0.779
+   ]
+  },
+  "real raptor less random time": {
+   "difference": -0.132,
+   "interval": [
+    -0.506,
+    0.193
+   ]
+  },
+  "real songbird less random time": {
+   "difference": -0.058,
+   "interval": [
+    -0.214,
+    0.097
+   ]
+  }
+ }
+}

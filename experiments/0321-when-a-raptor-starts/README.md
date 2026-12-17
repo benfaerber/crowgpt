@@ -1,15 +1,24 @@
 # 0321 · Does crow calling change when a raptor is first heard?
 
 **Not that we can detect, and the sample is too small to rule out a modest
-change.** Crows called 45% less after the first hawk, falcon, eagle or owl
-was heard. They also called 43% less after the first ordinary songbird. The
-difference is 3% fewer calls, with a 95% interval from 33% fewer to 39%
-more (p = 0.85, 41 events, 36 people). The planned bar is not passed.
+change.** Crows called 31% less in the seconds after the first hawk, falcon,
+eagle or owl was heard, and 32% less after the first ordinary songbird. On
+the planned log scale the difference is 3% fewer calls, with a 95% interval
+from 33% fewer to 39% more (p = 0.85, 41 events, 36 people). The planned bar
+is not passed.
 
-The shared fall is most likely not a reaction to either bird. A new bird is
-easiest to detect in a lull, when the crows have just stopped, and we only
-kept recordings where crows were calling beforehand. Without the songbird
-comparison this would have looked like crows going quiet for hawks.
+The shared fall needs no reaction to either bird. We only kept recordings
+where crows were calling beforehand, so calling drops after any moment: by
+18% after random times with no new bird. A new bird is also easiest to
+detect in a lull: birds mixed in from the first second, which the crows never
+heard, were followed by about 37% fewer calls when BirdNET first caught them
+late. Without the songbird comparison this would have looked like crows going
+quiet for hawks.
+
+*Changed by the [audit](AUDIT.md), 2026-12-17. The conclusion stands. This
+section used to say 45% and 43% less, which are averages of log ratios and
+not of calling, and called the cause of the fall only likely. The sizes this
+sample could detect were also corrected, under Limits and What changed.*
 
 ## What was done
 
@@ -73,9 +82,15 @@ Real raptor calls were added to recordings whose crows never heard them.
 
 ## Limits
 
-* This sample could find a change of about 70% more or 40% fewer calls four
-  times in five. Finding a change of a quarter would take about 200 people.
-  This scan gave 36.
+* This sample could find twice as many or 45% fewer calls four times in five
+  (corrected by the audit from 70% more or 40% fewer). Finding a quarter
+  fewer would take about 160 people, and a quarter more about 310. This scan
+  gave 36.
+* The counter misses caws much quieter than the ones before the onset. Two
+  events scored as crows falling silent were not. Counting again with lower
+  thresholds gives +6% (−20% to +40%), still no difference.
+* In two or three events the raptor was already calling faintly before the
+  marked onset. Leaving them out changes nothing.
 * The crows may have seen the raptor long before it called, and some
   raptors call because crows are already chasing them. A null at the first
   sound is not a null at the first sight.
@@ -114,11 +129,12 @@ raptor in the recordist's notes, or by how busy the crows were beforehand.
 ## What changed
 
 Stop looking for raptor reactions at the first raptor sound in this archive:
-it holds about a fifth of the events needed. Any study that asks what crows
+it holds between an eighth and a quarter of the people needed. Any study that asks what crows
 do after another sound starts now needs two controls, an ordinary sound
 aligned the same way and the sound mixed into recordings where the crows
-could not have heard it. Without them this data shows a 45% fall, and a
-plain count adds another that is not real. The question itself needs a
+could not have heard it. A random moment in the same kind of recording is a
+third, and cheap. Without them this data shows calling fall by a third, and a
+plain count adds another fall that is not real. The question itself needs a
 camera or a known release time, so that the moment the crows see the bird
 is recorded. The timelines of 9,676 recordings are ready for other
 experiments.
