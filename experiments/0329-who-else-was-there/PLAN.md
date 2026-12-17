@@ -68,3 +68,12 @@ model cannot pass by hearing the hawk.
   4,182 outings from 710 observers. They are fetched in turns, one per observer
   at a time. Checklists fetched under the earlier order that are not on this
   list are not used. Scoring waits for the whole list.
+* The scoring code (`run.py`) was rehearsed on invented reports before any real
+  report was joined to a sound. With no planted effect the tight test gave 0.480
+  (0.415 to 0.544); with a planted one it was found. If about a third of outings
+  list a raptor, the tight test has some 128 held-out observers and can see an
+  AUC of about 0.595 four times in five, and the test on all complete checklists
+  0.567 with 255. A tight result just under the bar is therefore weak evidence
+  of nothing, and will be reported as such.
+* Control test: held-out observers with three or more counted outings. Sound and
+  circumstances are centred on each observer's own mean before any fitting.
