@@ -1,0 +1,686 @@
+{
+ "fidelity": {
+  "median_cosine_cache_to_audio": 1.0,
+  "lowest": 1.0,
+  "score_from_audio": 0.722
+ },
+ "narrow_band": {
+  "sealed": {
+   "score": 0.603,
+   "interval": [
+    0.464,
+    0.753
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "sealed_full_minus_this": {
+   "score": 0.722,
+   "rival": 0.603,
+   "gap": 0.119,
+   "interval": [
+    0.038,
+    0.211
+   ],
+   "standard_error": 0.044
+  },
+  "corpus_folds": {
+   "score": 0.617,
+   "interval": [
+    0.546,
+    0.689
+   ],
+   "people": [
+    135,
+    179
+   ]
+  },
+  "corpus_full_minus_this": {
+   "score": 0.724,
+   "rival": 0.617,
+   "gap": 0.107,
+   "interval": [
+    0.033,
+    0.175
+   ],
+   "standard_error": 0.036
+  }
+ },
+ "narrow_band_control_several_or_one_caller": {
+  "full": 0.651,
+  "narrow": 0.647,
+  "recordings": [
+   276,
+   287
+  ]
+ },
+ "levelled_spectrum": {
+  "sealed": {
+   "score": 0.631,
+   "interval": [
+    0.501,
+    0.767
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "sealed_full_minus_this": {
+   "score": 0.722,
+   "rival": 0.631,
+   "gap": 0.091,
+   "interval": [
+    0.013,
+    0.169
+   ],
+   "standard_error": 0.04
+  },
+  "corpus_folds": {
+   "score": 0.705,
+   "interval": [
+    0.632,
+    0.77
+   ],
+   "people": [
+    135,
+    179
+   ]
+  },
+  "corpus_full_minus_this": {
+   "score": 0.724,
+   "rival": 0.705,
+   "gap": 0.019,
+   "interval": [
+    -0.036,
+    0.076
+   ],
+   "standard_error": 0.028
+  }
+ },
+ "distance_directions": {
+  "0_directions": {
+   "distance_removed": {
+    "sealed": {
+     "score": 0.722,
+     "interval": [
+      0.598,
+      0.85
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.722,
+     "gap": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "standard_error": 0.0
+    },
+    "corpus_folds": {
+     "score": 0.724,
+     "interval": [
+      0.659,
+      0.785
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.724,
+     "gap": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "standard_error": 0.0
+    },
+    "share_of_gap_from_100_m": 0.643
+   },
+   "ordinary_variation_removed": {
+    "sealed": {
+     "score": 0.722,
+     "interval": [
+      0.598,
+      0.85
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.722,
+     "gap": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "standard_error": 0.0
+    },
+    "corpus_folds": {
+     "score": 0.724,
+     "interval": [
+      0.659,
+      0.785
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.724,
+     "gap": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "standard_error": 0.0
+    },
+    "share_of_gap_from_100_m": 0.643
+   }
+  },
+  "3_directions": {
+   "distance_removed": {
+    "sealed": {
+     "score": 0.707,
+     "interval": [
+      0.583,
+      0.837
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.707,
+     "gap": 0.015,
+     "interval": [
+      -0.021,
+      0.051
+     ],
+     "standard_error": 0.019
+    },
+    "corpus_folds": {
+     "score": 0.714,
+     "interval": [
+      0.648,
+      0.777
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.714,
+     "gap": 0.01,
+     "interval": [
+      -0.018,
+      0.039
+     ],
+     "standard_error": 0.015
+    },
+    "share_of_gap_from_100_m": 0.489
+   },
+   "ordinary_variation_removed": {
+    "sealed": {
+     "score": 0.721,
+     "interval": [
+      0.592,
+      0.856
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.721,
+     "gap": 0.001,
+     "interval": [
+      -0.047,
+      0.038
+     ],
+     "standard_error": 0.022
+    },
+    "corpus_folds": {
+     "score": 0.712,
+     "interval": [
+      0.643,
+      0.771
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.712,
+     "gap": 0.013,
+     "interval": [
+      -0.008,
+      0.036
+     ],
+     "standard_error": 0.011
+    },
+    "share_of_gap_from_100_m": 0.577
+   }
+  },
+  "10_directions": {
+   "distance_removed": {
+    "sealed": {
+     "score": 0.677,
+     "interval": [
+      0.552,
+      0.81
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.677,
+     "gap": 0.045,
+     "interval": [
+      -0.017,
+      0.108
+     ],
+     "standard_error": 0.032
+    },
+    "corpus_folds": {
+     "score": 0.71,
+     "interval": [
+      0.641,
+      0.774
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.71,
+     "gap": 0.014,
+     "interval": [
+      -0.017,
+      0.047
+     ],
+     "standard_error": 0.016
+    },
+    "share_of_gap_from_100_m": 0.404
+   },
+   "ordinary_variation_removed": {
+    "sealed": {
+     "score": 0.726,
+     "interval": [
+      0.601,
+      0.861
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.726,
+     "gap": -0.004,
+     "interval": [
+      -0.073,
+      0.051
+     ],
+     "standard_error": 0.031
+    },
+    "corpus_folds": {
+     "score": 0.698,
+     "interval": [
+      0.632,
+      0.761
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.698,
+     "gap": 0.026,
+     "interval": [
+      -0.003,
+      0.059
+     ],
+     "standard_error": 0.016
+    },
+    "share_of_gap_from_100_m": 0.508
+   }
+  },
+  "30_directions": {
+   "distance_removed": {
+    "sealed": {
+     "score": 0.702,
+     "interval": [
+      0.582,
+      0.83
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.702,
+     "gap": 0.019,
+     "interval": [
+      -0.043,
+      0.075
+     ],
+     "standard_error": 0.03
+    },
+    "corpus_folds": {
+     "score": 0.682,
+     "interval": [
+      0.614,
+      0.746
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.682,
+     "gap": 0.042,
+     "interval": [
+      0.007,
+      0.081
+     ],
+     "standard_error": 0.019
+    },
+    "share_of_gap_from_100_m": 0.254
+   },
+   "ordinary_variation_removed": {
+    "sealed": {
+     "score": 0.663,
+     "interval": [
+      0.531,
+      0.812
+     ],
+     "people": [
+      70,
+      51
+     ]
+    },
+    "sealed_full_minus_this": {
+     "score": 0.722,
+     "rival": 0.663,
+     "gap": 0.059,
+     "interval": [
+      -0.052,
+      0.143
+     ],
+     "standard_error": 0.05
+    },
+    "corpus_folds": {
+     "score": 0.605,
+     "interval": [
+      0.531,
+      0.672
+     ],
+     "people": [
+      135,
+      179
+     ]
+    },
+    "corpus_full_minus_this": {
+     "score": 0.724,
+     "rival": 0.605,
+     "gap": 0.12,
+     "interval": [
+      0.065,
+      0.18
+     ],
+     "standard_error": 0.03
+    },
+    "share_of_gap_from_100_m": 0.613
+   }
+  }
+ },
+ "apparent_distance": {
+  "gauge_reading_by_true_added_metres": {
+   "0": 0.0,
+   "50": 25.9,
+   "100": 43.2,
+   "200": 72.5
+  },
+  "rule_shift_by_true_added_metres": {
+   "0": 0.0,
+   "50": 0.358,
+   "100": 0.645,
+   "200": 1.101
+  },
+  "rule_gap_flying_minus_perched": 1.003,
+  "gauge_alone": {
+   "score": 0.586,
+   "interval": [
+    0.466,
+    0.704
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "rule_among_pairs_within_25": {
+   "score": 0.674,
+   "interval": [
+    0.5,
+    0.836
+   ],
+   "people": [
+    55,
+    36
+   ]
+  },
+  "sealed_gauge_gap": [
+   21.0,
+   -6.888,
+   49.39
+  ],
+  "sealed_share_of_rule_gap_explained": [
+   0.29,
+   0.0,
+   0.74
+  ],
+  "corpus_gauge_gap": [
+   37.9,
+   20.39,
+   55.546
+  ],
+  "corpus_share_of_rule_gap_explained": [
+   0.56,
+   0.28,
+   0.84
+  ]
+ },
+ "planned_background": {
+  "db_below_recording_median": 3.4,
+  "central_95": [
+   0.721,
+   30.685
+  ],
+  "share_using_first_or_last_second": 0.523
+ },
+ "typical_background": {
+  "call_rule": {
+   "score": 0.543,
+   "interval": [
+    0.426,
+    0.666
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "against_call_rule": {
+   "score": 0.719,
+   "rival": 0.543,
+   "gap": 0.177,
+   "interval": [
+    -0.003,
+    0.367
+   ],
+   "standard_error": 0.094
+  },
+  "background_rule": {
+   "score": 0.682,
+   "interval": [
+    0.553,
+    0.804
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "against_background_rule": {
+   "score": 0.719,
+   "rival": 0.682,
+   "gap": 0.037,
+   "interval": [
+    -0.074,
+    0.172
+   ],
+   "standard_error": 0.064
+  },
+  "calls_among_pairs_with_alike_background": {
+   "score": 0.613,
+   "interval": [
+    0.421,
+    0.819
+   ],
+   "people": [
+    61,
+    38
+   ]
+  },
+  "trained_only_where_every_call_is_known": {
+   "training_recordings": 242,
+   "background": {
+    "score": 0.482,
+    "interval": [
+     0.344,
+     0.614
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "calls": {
+    "score": 0.658,
+    "interval": [
+     0.546,
+     0.778
+    ],
+    "people": [
+     70,
+     51
+    ]
+   }
+  }
+ },
+ "corpus_background": {
+  "planned": {
+   "part_2": {
+    "score": 0.724,
+    "rival": 0.509,
+    "gap": 0.215,
+    "interval": [
+     0.122,
+     0.305
+    ],
+    "standard_error": 0.048
+   },
+   "part_3": {
+    "score": 0.724,
+    "rival": 0.624,
+    "gap": 0.1,
+    "interval": [
+     0.012,
+     0.186
+    ],
+    "standard_error": 0.046
+   }
+  },
+  "typical": {
+   "part_2": {
+    "score": 0.724,
+    "rival": 0.53,
+    "gap": 0.194,
+    "interval": [
+     0.101,
+     0.287
+    ],
+    "standard_error": 0.048
+   },
+   "part_3": {
+    "score": 0.724,
+    "rival": 0.617,
+    "gap": 0.107,
+    "interval": [
+     0.014,
+     0.193
+    ],
+    "standard_error": 0.045
+   }
+  },
+  "pooled_with_sealed_set": {
+   "part_2": [
+    0.198,
+    0.117,
+    0.279
+   ],
+   "part_3": [
+    0.093,
+    0.017,
+    0.169
+   ]
+  }
+ },
+ "power_of_part_2": {
+  "standard_error": 0.081,
+  "gap_needed_for_80_percent": 0.227,
+  "chance_to_pass": {
+   "0.1": 0.23,
+   "0.149": 0.45,
+   "0.2": 0.69,
+   "0.25": 0.87
+  }
+ }
+}

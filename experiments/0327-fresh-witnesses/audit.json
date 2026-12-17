@@ -1,0 +1,432 @@
+{
+ "reproduction": {
+  "frozen_hash_agrees": true,
+  "recordings": [
+   193,
+   136
+  ],
+  "lost": {
+   "no call cut": 9,
+   "no crow": 50
+  },
+  "training_recordings": 618,
+  "training_people": 280,
+  "primary": {
+   "score": 0.722,
+   "interval": [
+    0.598,
+    0.85
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "permutation_p_1000": 0.001,
+  "refitted_from_scratch": 0.722,
+  "refit_correlation_with_frozen": 1.0,
+  "calls_minus_background_same_rule": {
+   "score": 0.718,
+   "rival": 0.569,
+   "gap": 0.149,
+   "interval": [
+    -0.006,
+    0.309
+   ],
+   "standard_error": 0.081
+  },
+  "calls_minus_background_own_rule": {
+   "score": 0.718,
+   "rival": 0.643,
+   "gap": 0.075,
+   "interval": [
+    -0.07,
+    0.225
+   ],
+   "standard_error": 0.072
+  },
+  "width_shorter": {
+   "score": 0.59,
+   "interval": [
+    0.438,
+    0.724
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "onset_to_offset_shorter": {
+   "score": 0.615,
+   "interval": [
+    0.489,
+    0.732
+   ],
+   "people": [
+    70,
+    51
+   ]
+  }
+ },
+ "placebo_rules": {
+  "rules": 200,
+  "mean": 0.529,
+  "central_95": [
+   0.412,
+   0.648
+  ],
+  "at_least_the_real_score": 0
+ },
+ "people": {
+  "training_recordings_by_a_tested_person_under_another_spelling": 1,
+  "score_without_them": 0.722,
+  "leave_one_person_out": [
+   0.705,
+   0.757
+  ],
+  "effective_people": {
+   "flying": 46.9,
+   "perched": 25.5
+  }
+ },
+ "confounds": {
+  "same_side_of_the_atlantic": {
+   "score": 0.689,
+   "interval": [
+    0.56,
+    0.831
+   ],
+   "people": [
+    67,
+    51
+   ]
+  },
+  "raven_same_side": {
+   "score": 0.71,
+   "interval": [
+    0.424,
+    0.957
+   ],
+   "people": [
+    37,
+    12
+   ]
+  },
+  "only_tagged_call_or_flight_call": {
+   "score": 0.735,
+   "interval": [
+    0.585,
+    0.882
+   ],
+   "people": [
+    58,
+    40
+   ]
+  }
+ },
+ "summary_choices": {
+  "within_1_db": {
+   "score": 0.715,
+   "interval": [
+    0.535,
+    0.876
+   ],
+   "people": [
+    57,
+    37
+   ]
+  },
+  "within_2_db": {
+   "score": 0.712,
+   "interval": [
+    0.563,
+    0.854
+   ],
+   "people": [
+    64,
+    43
+   ]
+  },
+  "within_3_db": {
+   "score": 0.702,
+   "interval": [
+    0.562,
+    0.838
+   ],
+   "people": [
+    66,
+    46
+   ]
+  },
+  "within_6_db": {
+   "score": 0.722,
+   "interval": [
+    0.598,
+    0.85
+   ],
+   "people": [
+    70,
+    51
+   ]
+  },
+  "within_10_db": {
+   "score": 0.721,
+   "interval": [
+    0.614,
+    0.833
+   ],
+   "people": [
+    73,
+    51
+   ]
+  },
+  "species_equal_weight": {
+   "species": 6,
+   "score": 0.69
+  },
+  "without_raven": {
+   "score": 0.677,
+   "interval": [
+    0.53,
+    0.832
+   ],
+   "people": [
+    38,
+    42
+   ]
+  },
+  "different_people_only": {
+   "score": 0.722,
+   "interval": [
+    0.597,
+    0.85
+   ],
+   "people": [
+    70,
+    51
+   ]
+  }
+ },
+ "rivals": {
+  "calls_cut": {
+   "alone": {
+    "score": 0.504,
+    "interval": [
+     0.387,
+     0.625
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.724,
+    "interval": [
+     0.565,
+     0.871
+    ],
+    "people": [
+     64,
+     44
+    ]
+   }
+  },
+  "recording_length_log2": {
+   "alone": {
+    "score": 0.376,
+    "interval": [
+     0.254,
+     0.503
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.729,
+    "interval": [
+     0.538,
+     0.907
+    ],
+    "people": [
+     56,
+     39
+    ]
+   }
+  },
+  "several_callers": {
+   "alone": {
+    "score": 0.563,
+    "interval": [
+     0.429,
+     0.681
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.705,
+    "interval": [
+     0.554,
+     0.86
+    ],
+    "people": [
+     65,
+     43
+    ]
+   }
+  },
+  "call_height": {
+   "alone": {
+    "score": 0.465,
+    "interval": [
+     0.382,
+     0.548
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.712,
+    "interval": [
+     0.563,
+     0.854
+    ],
+    "people": [
+     64,
+     43
+    ]
+   }
+  },
+  "call_duration": {
+   "alone": {
+    "score": 0.385,
+    "interval": [
+     0.268,
+     0.511
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.743,
+    "interval": [
+     0.552,
+     0.911
+    ],
+    "people": [
+     61,
+     40
+    ]
+   }
+  },
+  "year": {
+   "alone": {
+    "score": 0.512,
+    "interval": [
+     0.382,
+     0.658
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.723,
+    "interval": [
+     0.574,
+     0.874
+    ],
+    "people": [
+     60,
+     39
+    ]
+   }
+  },
+  "spectral_centre": {
+   "alone": {
+    "score": 0.373,
+    "interval": [
+     0.249,
+     0.5
+    ],
+    "people": [
+     70,
+     51
+    ]
+   },
+   "rule_among_alike": {
+    "score": 0.737,
+    "interval": [
+     0.573,
+     0.896
+    ],
+    "people": [
+     51,
+     40
+    ]
+   }
+  },
+  "same_country": {
+   "rule_among_alike": {
+    "score": 0.728,
+    "interval": [
+     0.523,
+     0.906
+    ],
+    "people": [
+     34,
+     28
+    ]
+   }
+  },
+  "same_rate": {
+   "rule_among_alike": {
+    "score": 0.721,
+    "interval": [
+     0.57,
+     0.856
+    ],
+    "people": [
+     69,
+     40
+    ]
+   }
+  },
+  "same_method": {
+   "rule_among_alike": {
+    "score": 0.749,
+    "interval": [
+     0.63,
+     0.865
+    ],
+    "people": [
+     70,
+     50
+    ]
+   }
+  },
+  "party_same": {
+   "rule_among_alike": {
+    "score": 0.722,
+    "interval": [
+     0.565,
+     0.869
+    ],
+    "people": [
+     56,
+     41
+    ]
+   }
+  }
+ }
+}

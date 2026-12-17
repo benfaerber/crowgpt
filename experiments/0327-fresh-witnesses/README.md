@@ -14,6 +14,11 @@ depends on treble, which fades as a bird gets farther away. Using only 500 to
 2500 Hz, where distance matters little, it fell by 14 points (6 to 22) to 0.59.
 These recordings do not show that a crow changes its voice in flight.
 
+**Audited.** The score was reproduced with separate code and the headline stands.
+The audit adds that distance explains about a third of the gap here (none to
+three quarters), and that the background margin was too uncertain to pass
+reliably: it had a 45% chance at the gap seen. See [AUDIT.md](AUDIT.md).
+
 [Plan](PLAN.md) · [Results](results.json) · [Exploratory results](exploratory.json) · [Rule selection](development.json) · [Detector check](detector.json)
 
 ## What was tested
