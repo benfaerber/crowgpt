@@ -128,7 +128,7 @@ two of them plain to see. Keeping only calls 15 dB or more above the quiet gives
 ## 7. Things that were fine
 
 - **Copies and leakage.** All 394 kept calls compared wave against wave: one
-  missed repost between two people (match 0.64), both in development. Nobody is
+  possible missed repost between two people (match 0.64), both in development. Nobody is
   in both halves.
 - **Sound against picture.** Over 237 clips the two streams start a median of 0.02 s
   apart. In 22 clips it is over 0.05 s, and the worst is 0.25 s.
