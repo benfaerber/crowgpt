@@ -144,7 +144,7 @@ class Finder:
     @staticmethod
     def onset(window: np.ndarray, conf: np.ndarray) -> int | None:
         strong = window[conf >= START_CONF].min()
-        earlier = np.unique(window[window < strong])
+        earlier = np.unique(window[(window < strong) & (conf >= ABSENT_CONF)])
         if len(earlier) == 0:
             return int(strong)
         return int(strong - 1) if list(earlier) == [strong - 1] else None
