@@ -10,7 +10,7 @@ reading is that the question is still open. The README's headline was changed to
 say so.
 
 The code is in `audit/`. `checks.py` shares nothing with the experiment's scoring
-code but starts from the same cached frames' measurements. `planted.py` uses the
+code but starts from the same cached measurements. `planted.py` uses the
 experiment's `motion.py` on purpose, because that is what it tests.
 
 ## 1. Order of events
@@ -84,7 +84,7 @@ listener does it.
 
 The painted head turn slides a soft disc at the bird's highest dark point. In the
 six I looked at it landed on the head four or five times, so this is a rough
-guide. It is probably generous, because it uses the largest bird.
+guide to size and not a measurement of real crows.
 
 ## 5. Placebo time
 

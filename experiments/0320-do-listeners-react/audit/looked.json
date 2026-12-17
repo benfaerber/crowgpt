@@ -1,20 +1,55 @@
 {
  "what": "Forty company events kept by the gates, one a person, drawn at random from the 70 people whose footage the author had not looked at (27 of the 40 are held-out). Numbers are the event's place in the sample. One reviewer, an AI.",
  "two_separate_corvids_in_two_boxes": 38,
- "only_one_corvid": {"29": "the second box holds food on the drive"},
- "too_blurred_to_be_sure": {"4": "two dark birds at a distance"},
+ "only_one_corvid": {
+  "29": "the second box holds food on the drive"
+ },
+ "too_blurred_to_be_sure": {
+  "4": "two dark birds at a distance"
+ },
  "same_bird_counted_twice": 0,
  "boxes_drawn": 103,
- "boxes_without_a_corvid": {"6": "pigeon", "29": "food", "31": "roof, in a moving shot", "37": "paving a crow had just left"},
- "a_second_crow_inside_one_birds_rectangle": [1, 2, 8, 11, 13, 17, 20, 22, 27, 30, 40],
- "bird_only_passing_through_its_rectangle": [2, 8, 10, 28, 31, 37],
- "caption_appearing_over_the_birds_just_before_the_call": [38],
+ "boxes_without_a_corvid": {
+  "6": "pigeon",
+  "29": "food",
+  "31": "roof, in a moving shot",
+  "37": "paving a crow had just left"
+ },
+ "a_second_crow_inside_one_birds_rectangle": [
+  1,
+  2,
+  8,
+  11,
+  13,
+  17,
+  20,
+  22,
+  27,
+  30,
+  40
+ ],
+ "bird_only_passing_through_its_rectangle": [
+  2,
+  8,
+  10,
+  28,
+  31,
+  37
+ ],
+ "caption_appearing_over_the_birds_just_before_the_call": [
+  38
+ ],
  "sounds": {
   "drawn": 30,
   "corvid_call_at_the_marked_time": 29,
-  "unclear": {"6": "a single click"},
-  "an_earlier_call_inside_the_three_quiet_seconds": {"3": "faint", "10": "faint", "13": "plain, 0.9 s before", "22": "plain, 1 and 2 s before"}
- },
- "sound_against_picture": {"clips": 237, "median_start_offset_s": 0.021, "clips_over_0.05_s": 22, "largest_s": 0.248},
- "copies": {"kept_calls_compared": 394, "missed_repost_pairs_between_people": 1, "note": "wave match 0.64, both in development", "people_in_both_halves": 0}
+  "unclear": {
+   "6": "a single click"
+  },
+  "an_earlier_call_inside_the_three_quiet_seconds": {
+   "3": "faint",
+   "10": "faint",
+   "13": "plain, 0.9 s before",
+   "22": "plain, 1 and 2 s before"
+  }
+ }
 }

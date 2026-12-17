@@ -1,0 +1,37 @@
+{
+ "calls_compared": 394,
+ "lookalikes": [
+  {
+   "match": 0.53,
+   "same_clip": false,
+   "same_person": true,
+   "in_development": [
+    true,
+    true
+   ]
+  },
+  {
+   "match": 0.64,
+   "same_clip": false,
+   "same_person": false,
+   "in_development": [
+    true,
+    true
+   ]
+  },
+  {
+   "match": 0.5,
+   "same_clip": true,
+   "same_person": true,
+   "in_development": [
+    false,
+    false
+   ]
+  }
+ ],
+ "people_in_both_halves": 0,
+ "clips": 237,
+ "median_offset_s": 0.021,
+ "over_0.05_s": 22,
+ "largest_offset_s": 0.248
+}
