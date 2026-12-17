@@ -1,0 +1,211 @@
+{
+ "test": {
+  "bouts_against_no_change": {
+   "estimate": 0.010489919768968157,
+   "interval": [
+    -0.04832281566006024,
+    0.0681733670614582
+   ],
+   "p": 0.727,
+   "se": 0.02955726484443113,
+   "people": 183
+  },
+  "notes_per_second": {
+   "bouts": {
+    "before": 1.0481628155787803,
+    "after": 1.0890065841845187,
+    "ratio": 1.038967007795621,
+    "ratio_interval": [
+     0.9473996490658886,
+     1.13395910362006
+    ],
+    "people": 191
+   },
+   "call_free": {
+    "before": 1.1748224251648909,
+    "after": 1.1489535768645358,
+    "ratio": 0.9779806311607269,
+    "ratio_interval": [
+     0.911522718149036,
+     1.0459881076725952
+    ],
+    "people": 146
+   }
+  },
+  "by_songbird": {
+   "Northern Cardinal": {
+    "people": 19,
+    "change": -0.0051763368779602316
+   },
+   "Tufted Titmouse": {
+    "people": 15,
+    "change": 0.04040130076894786
+   },
+   "Black-capped Chickadee": {
+    "people": 11,
+    "change": -0.27422082925846125
+   },
+   "Carolina Wren": {
+    "people": 10,
+    "change": 0.17058455459351324
+   },
+   "House Finch": {
+    "people": 11,
+    "change": 0.33451040549311084
+   },
+   "Dark-eyed Junco": {
+    "people": 9,
+    "change": 0.051461988304093514
+   },
+   "Yellow-rumped Warbler": {
+    "people": 9,
+    "change": 0.13063839452728343
+   },
+   "American Goldfinch": {
+    "people": 7,
+    "change": -0.2233766233766233
+   },
+   "House Sparrow": {
+    "people": 9,
+    "change": -0.014153785702299335
+   },
+   "American Robin": {
+    "people": 8,
+    "change": -0.13089985994397754
+   }
+  },
+  "share_of_bouts_fully_hushed_found": {
+   "0.05": 0.17,
+   "0.1": 0.665,
+   "0.15": 0.965,
+   "0.2": 1.0,
+   "0.3": 1.0
+  },
+  "most_against_least_alarm_like_third": {
+   "estimate": 0.011667273031708322,
+   "interval": [
+    -0.13982650218008924,
+    0.15586273721513752
+   ],
+   "p": 0.854,
+   "se": 0.07550690680711918,
+   "moments": 307,
+   "people": 140
+  }
+ },
+ "development": {
+  "bouts_against_no_change": {
+   "estimate": 0.030380353332382575,
+   "interval": [
+    -0.043084444997039076,
+    0.10243876690390977
+   ],
+   "p": 0.4322,
+   "se": 0.03735983051925983,
+   "people": 96
+  },
+  "notes_per_second": {
+   "bouts": {
+    "before": 1.2371495920069895,
+    "after": 1.2872118505600383,
+    "ratio": 1.0404658085622729,
+    "ratio_interval": [
+     0.9399654942513678,
+     1.1568563077663356
+    ],
+    "people": 99
+   },
+   "call_free": {
+    "before": 1.274593620735714,
+    "after": 1.2026312338525862,
+    "ratio": 0.9435409171108278,
+    "ratio_interval": [
+     0.8494573950099161,
+     1.0523204281653118
+    ],
+    "people": 66
+   }
+  },
+  "by_songbird": {
+   "Eurasian Blue Tit": {
+    "people": 10,
+    "change": -0.19192227217227217
+   },
+   "Common Firecrest": {
+    "people": 7,
+    "change": -0.13462950305055568
+   },
+   "European Robin": {
+    "people": 7,
+    "change": 0.1326375859268192
+   },
+   "Eurasian Blackbird": {
+    "people": 7,
+    "change": 0.040059047542461985
+   },
+   "Hawfinch": {
+    "people": 5,
+    "change": -0.032956514749618214
+   },
+   "Eurasian Blackcap": {
+    "people": 6,
+    "change": 0.08266983076193607
+   },
+   "Common Chaffinch": {
+    "people": 5,
+    "change": -0.24528571428571427
+   },
+   "Great Tit": {
+    "people": 6,
+    "change": 0.05265546111128739
+   },
+   "Short-toed Treecreeper": {
+    "people": 5,
+    "change": 0.0007465550322693692
+   },
+   "Eurasian Treecreeper": {
+    "people": 5,
+    "change": 0.3347394540942928
+   }
+  },
+  "share_of_bouts_fully_hushed_found": {
+   "0.05": 0.075,
+   "0.1": 0.435,
+   "0.15": 0.77,
+   "0.2": 0.935,
+   "0.3": 1.0
+  },
+  "most_against_least_alarm_like_third": {
+   "estimate": 0.12049887110368027,
+   "interval": [
+    -0.012067142522787892,
+    0.2520457789629223
+   ],
+   "p": 0.0872,
+   "se": 0.0682566879432329,
+   "moments": 260,
+   "people": 74
+  }
+ },
+ "both_halves_question_1": {
+  "estimate": 0.04223516405373166,
+  "interval": [
+   -0.025197364889977876,
+   0.1096676929974412
+  ]
+ },
+ "both_halves_songbird_at_0.5": {
+  "estimate": 0.08766688798490069,
+  "interval": [
+   0.011933840902300874,
+   0.1633999350675005
+  ]
+ },
+ "both_halves_against_no_change": {
+  "estimate": 0.01814701098625573,
+  "interval": [
+   -0.027285919913374288,
+   0.06357994188588575
+  ]
+ }
+}

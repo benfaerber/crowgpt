@@ -166,7 +166,9 @@ class SecondQuestion:
         self.free_traits = [{k: float(np.mean([t[k] for t in by_recording[m.rid]])) for k in self.traits[0]} for m in self.free]
 
     def slope(self, moments: list[Moment], traits: list[dict], term: str, standardise: bool = False) -> dict:
-        y = np.array([self.half.rules.change(m, self.half.measure) for m in moments])
+        change = [self.half.rules.change(m, self.half.measure) for m in moments]
+        moments, traits, y = zip(*[(m, t, d) for m, t, d in zip(moments, traits, change) if np.isfinite(d)])
+        y = np.array(y)
         X = np.array([[t[term], *(t[c] for c in COVARIATES)] for t in traits])
         who = np.array([m.who for m in moments])
         X[:, 1:] = (X[:, 1:] - X[:, 1:].mean(0)) / (X[:, 1:].std(0) + 1e-9)

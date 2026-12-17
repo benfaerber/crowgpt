@@ -1,0 +1,559 @@
+{
+ "measure": "notes",
+ "test": {
+  "tally": {
+   "bout": {
+    "no songbird": 1277,
+    "background moved": 100,
+    "crow in the quiet part": 526,
+    "kept": 494,
+    "joined or silent": 95,
+    "no caw in the bout, or one in the gap": 6
+   },
+   "free": {
+    "no songbird": 816,
+    "kept": 326,
+    "crow in the quiet part": 128,
+    "no caw in the bout, or one in the gap": 5,
+    "joined or silent": 66,
+    "background moved": 53
+   },
+   "recordings_copied_across_people": 13
+  },
+  "question_1": {
+   "moments": {
+    "bout": 494,
+    "free": 326
+   },
+   "primary": {
+    "estimate": 0.04197718356648083,
+    "interval": [
+     -0.04271336455606383,
+     0.12802482590929987
+    ],
+    "p": 0.3284,
+    "se": 0.04337054054903987,
+    "at_bouts": 0.010489919768968166,
+    "at_call_free": -0.03148726379751266,
+    "people_with_bouts": 183,
+    "people_with_call_free": 142
+   },
+   "less_crow_added": {
+    "estimate": 0.022267731519498932,
+    "interval": [
+     -0.06510765462489353,
+     0.10964311766389138
+    ]
+   },
+   "same_people_paired": {
+    "estimate": 0.04534746980962354,
+    "interval": [
+     -0.0612051905476539,
+     0.15531304314387784
+    ],
+    "p": 0.4142,
+    "se": 0.05471804188670503,
+    "people": 93
+   },
+   "verdict": "underpowered",
+   "p_holm": 0.6568
+  },
+  "question_2": {
+   "alarm_like_bouts": 268,
+   "other_bouts": 226,
+   "people_with_alarm_like": 116,
+   "people_with_other": 111,
+   "difference": {
+    "estimate": 0.01654160452692873,
+    "interval": [
+     -0.10508369622715008,
+     0.14234121566927446
+    ],
+    "p": 0.8004,
+    "se": 0.06358724605587047,
+    "moments": 462,
+    "people": 183
+   },
+   "same_recordings_call_free": {
+    "estimate": 0.007379074927763079,
+    "interval": [
+     -0.14662638554549975,
+     0.15985779748029683
+    ],
+    "p": 0.8992,
+    "se": 0.07863070009717045,
+    "moments": 195,
+    "people": 82
+   },
+   "counts": false,
+   "score_per_sd": {
+    "estimate": 0.013431467496265191,
+    "interval": [
+     -0.051924762467539146,
+     0.07578090269321622
+    ],
+    "p": 0.6932,
+    "se": 0.032696035349839905,
+    "moments": 462,
+    "people": 183
+   },
+   "project_alarm_call_yes": {
+    "estimate": -0.0384343547620105,
+    "interval": [
+     -0.2309957863497145,
+     0.14602598182293236
+    ],
+    "p": 0.7256,
+    "se": 0.09465248792680313,
+    "moments": 462,
+    "people": 183
+   },
+   "loudness_per_sd": {
+    "estimate": -0.011309348674494301,
+    "interval": [
+     -0.07860996321903295,
+     0.05638588227175116
+    ],
+    "p": 0.7604,
+    "se": 0.03471902621390707,
+    "moments": 462,
+    "people": 183
+   },
+   "bouts_at_change": {
+    "alarm_like": {
+     "estimate": 0.011274368243129869,
+     "interval": [
+      -0.06425861713643855,
+      0.08509001095034847
+     ],
+     "p": 0.7682,
+     "se": 0.03782878732834488,
+     "people": 114
+    },
+    "other": {
+     "estimate": 0.005067135733574053,
+     "interval": [
+      -0.06990831938554203,
+      0.08206401445001196
+     ],
+     "p": 0.895,
+     "se": 0.03867187431390679,
+     "people": 104
+    }
+   },
+   "p_holm": 0.8004
+  },
+  "controls": {
+   "other_measures": {
+    "named": {
+     "estimate": 0.11682807786719965,
+     "interval": [
+      -0.014910851633673929,
+      0.25115035331951635
+     ],
+     "p": 0.0848,
+     "se": 0.068036215909746,
+     "at_bouts": 0.11851438178349533,
+     "at_call_free": 0.0016863039162956794,
+     "people_with_bouts": 191,
+     "people_with_call_free": 146
+    },
+    "busy": {
+     "estimate": 0.043247999745192445,
+     "interval": [
+      -0.04529034553852066,
+      0.13667019295412555
+     ],
+     "p": 0.336,
+     "se": 0.04622570175234708,
+     "at_bouts": 0.015388646953420997,
+     "at_call_free": -0.027859352791771444,
+     "people_with_bouts": 184,
+     "people_with_call_free": 144
+    }
+   },
+   "background_db": {
+    "estimate": -0.07272685537799262,
+    "interval": [
+     -0.32674726532706677,
+     0.18691805844170375
+    ],
+    "p": 0.5724,
+    "se": 0.13231702868147857,
+    "at_bouts": -0.048043160553030616,
+    "at_call_free": 0.024683694824962004,
+    "people_with_bouts": 191,
+    "people_with_call_free": 146
+   },
+   "faint_crow_score": {
+    "estimate": 0.0017894899538964215,
+    "interval": [
+     -0.00014936980885642292,
+     0.00379237853779298
+    ],
+    "p": 0.0736,
+    "se": 0.0010020681875111265,
+    "at_bouts": 0.0015104017003375063,
+    "at_call_free": -0.00027908825355891533,
+    "people_with_bouts": 191,
+    "people_with_call_free": 146
+   },
+   "three_seconds": {
+    "estimate": 0.050830863286785925,
+    "interval": [
+     -0.06232920983013622,
+     0.16366599285015512
+    ],
+    "p": 0.3916,
+    "se": 0.05791505012177648,
+    "at_bouts": 0.04938087084006143,
+    "at_call_free": -0.0014499924467244968,
+    "people_with_bouts": 135,
+    "people_with_call_free": 111
+   },
+   "nine_seconds": {
+    "estimate": 0.04963892168267904,
+    "interval": [
+     -0.04998918461325726,
+     0.14892848129940786
+    ],
+    "p": 0.331,
+    "se": 0.05087253306989683,
+    "at_bouts": 0.03937120642260836,
+    "at_call_free": -0.01026771526007068,
+    "people_with_bouts": 107,
+    "people_with_call_free": 56
+   },
+   "no_crow_at_0.03": {
+    "estimate": 0.015836321502032482,
+    "interval": [
+     -0.07024732811060276,
+     0.10023517721118307
+    ],
+    "p": 0.7106,
+    "se": 0.0438044801872658,
+    "at_bouts": -0.007462000202020405,
+    "at_call_free": -0.023298321704052886,
+    "people_with_bouts": 159,
+    "people_with_call_free": 128
+   },
+   "songbird_at_0.5": {
+    "estimate": 0.10782926402804294,
+    "interval": [
+     0.005772073937693857,
+     0.21302733817915587
+    ],
+    "p": 0.04,
+    "se": 0.05301510938374057,
+    "at_bouts": 0.052169014215211175,
+    "at_call_free": -0.05566024981283176,
+    "people_with_bouts": 126,
+    "people_with_call_free": 100
+   },
+   "already_falling_before_the_bout": {
+    "estimate": -0.003542693845595378,
+    "interval": [
+     -0.15793097026171427,
+     0.1533928965938398
+    ],
+    "p": 0.9698,
+    "se": 0.0798284030940778,
+    "at_bouts": -0.010365189630176585,
+    "at_call_free": -0.006822495784581207,
+    "people_with_bouts": 143,
+    "people_with_call_free": 128
+   },
+   "recovering_after_the_bout": {
+    "estimate": 0.04962121136190847,
+    "interval": [
+     -0.10627502982737987,
+     0.20627321148520744
+    ],
+    "p": 0.5158,
+    "se": 0.07929315169927231,
+    "at_bouts": -0.02288926178033123,
+    "at_call_free": -0.0725104731422397,
+    "people_with_bouts": 152,
+    "people_with_call_free": 125
+   }
+  }
+ },
+ "development": {
+  "tally": {
+   "bout": {
+    "no songbird": 1223,
+    "crow in the quiet part": 838,
+    "background moved": 60,
+    "no caw in the bout, or one in the gap": 15,
+    "kept": 405,
+    "joined or silent": 1
+   },
+   "free": {
+    "no songbird": 1225,
+    "crow in the quiet part": 130,
+    "kept": 380,
+    "background moved": 49,
+    "no caw in the bout, or one in the gap": 10,
+    "joined or silent": 2
+   },
+   "recordings_copied_across_people": 2
+  },
+  "question_1": {
+   "moments": {
+    "bout": 405,
+    "free": 380
+   },
+   "primary": {
+    "estimate": 0.04267305533929214,
+    "interval": [
+     -0.07123015114531507,
+     0.15042730526853063
+    ],
+    "p": 0.4548,
+    "se": 0.05650469784241925,
+    "at_bouts": 0.030380353332382575,
+    "at_call_free": -0.012292702006909559,
+    "people_with_bouts": 96,
+    "people_with_call_free": 66
+   },
+   "less_crow_added": {
+    "estimate": 0.02296360329231024,
+    "interval": [
+     -0.08961428519248985,
+     0.13554149177711033
+    ]
+   },
+   "same_people_paired": {
+    "estimate": 0.02710638216468009,
+    "interval": [
+     -0.10472420668636942,
+     0.15218274735204992
+    ],
+    "p": 0.655,
+    "se": 0.06595685624389001,
+    "people": 53
+   },
+   "verdict": "underpowered",
+   "p_holm": 0.8472
+  },
+  "question_2": {
+   "alarm_like_bouts": 24,
+   "other_bouts": 381,
+   "people_with_alarm_like": 12,
+   "people_with_other": 95,
+   "difference": {
+    "estimate": 0.08979999953092724,
+    "interval": [
+     -0.12170268498001122,
+     0.3203774553224658
+    ],
+    "p": 0.4236,
+    "se": 0.11408286658736957,
+    "moments": 393,
+    "people": 96
+   },
+   "same_recordings_call_free": {
+    "estimate": 0.06666827037628134,
+    "interval": [
+     -0.22261914348177042,
+     0.8039383494560454
+    ],
+    "p": 0.6648,
+    "se": 0.24575202197013746,
+    "moments": 221,
+    "people": 47
+   },
+   "counts": false,
+   "score_per_sd": {
+    "estimate": 0.04552283490250572,
+    "interval": [
+     -0.011123046156783062,
+     0.11195656593688806
+    ],
+    "p": 0.1224,
+    "se": 0.03139685770095922,
+    "moments": 393,
+    "people": 96
+   },
+   "project_alarm_call_yes": {
+    "estimate": -0.025547429189266543,
+    "interval": [
+     -0.28574404183820473,
+     0.23417927110115494
+    ],
+    "p": 0.8472,
+    "se": 0.13241227678456866,
+    "moments": 393,
+    "people": 96
+   },
+   "loudness_per_sd": {
+    "estimate": -0.0563113111920983,
+    "interval": [
+     -0.12402420382811981,
+     0.0072453000795149524
+    ],
+    "p": 0.0788,
+    "se": 0.03329477231481846,
+    "moments": 393,
+    "people": 96
+   },
+   "bouts_at_change": {
+    "alarm_like": {
+     "estimate": 0.07664453727318087,
+     "interval": [
+      -0.07359213052879537,
+      0.24750938189174576
+     ],
+     "p": 0.3648,
+     "se": 0.08288416653775604,
+     "people": 12
+    },
+    "other": {
+     "estimate": 0.029107931242856672,
+     "interval": [
+      -0.047282837170283115,
+      0.10444244473839313
+     ],
+     "p": 0.4594,
+     "se": 0.03865539249739669,
+     "people": 92
+    }
+   },
+   "p_holm": 0.8472
+  },
+  "controls": {
+   "other_measures": {
+    "named": {
+     "estimate": 0.04628975739634314,
+     "interval": [
+      -0.1323766357633002,
+      0.23103552710165803
+     ],
+     "p": 0.6206,
+     "se": 0.0929397895844476,
+     "at_bouts": 0.02881676208355468,
+     "at_call_free": -0.017472995312788456,
+     "people_with_bouts": 99,
+     "people_with_call_free": 66
+    },
+    "busy": {
+     "estimate": 0.07957617287484461,
+     "interval": [
+      -0.02616049722783896,
+      0.18444833370953642
+     ],
+     "p": 0.144,
+     "se": 0.05404921651709926,
+     "at_bouts": 0.030496605830365123,
+     "at_call_free": -0.04907956704447949,
+     "people_with_bouts": 96,
+     "people_with_call_free": 66
+    }
+   },
+   "background_db": {
+    "estimate": 0.1784466026287983,
+    "interval": [
+     -0.15892530970713392,
+     0.519933173568109
+    ],
+    "p": 0.3092,
+    "se": 0.17331469353643145,
+    "at_bouts": 0.07099228176693084,
+    "at_call_free": -0.10745432086186746,
+    "people_with_bouts": 99,
+    "people_with_call_free": 66
+   },
+   "faint_crow_score": {
+    "estimate": 0.002546550253213112,
+    "interval": [
+     0.0004455042787919065,
+     0.004806491675931292
+    ],
+    "p": 0.0196,
+    "se": 0.001108037241539726,
+    "at_bouts": 0.0017146887231075593,
+    "at_call_free": -0.0008318615301055523,
+    "people_with_bouts": 99,
+    "people_with_call_free": 66
+   },
+   "three_seconds": {
+    "estimate": 0.10342064710660331,
+    "interval": [
+     -0.035485630600780665,
+     0.24783267706089063
+    ],
+    "p": 0.1524,
+    "se": 0.07263436506571852,
+    "at_bouts": 0.053734457056628375,
+    "at_call_free": -0.04968619004997494,
+    "people_with_bouts": 76,
+    "people_with_call_free": 54
+   },
+   "nine_seconds": {
+    "estimate": -0.0932207423685066,
+    "interval": [
+     -0.2237966418203157,
+     0.03192151733498417
+    ],
+    "p": 0.1466,
+    "se": 0.0652101986158761,
+    "at_bouts": -0.019171016043434467,
+    "at_call_free": 0.07404972632507213,
+    "people_with_bouts": 67,
+    "people_with_call_free": 36
+   },
+   "no_crow_at_0.03": {
+    "estimate": 0.02059596602756262,
+    "interval": [
+     -0.09064373785809389,
+     0.12734292288602228
+    ],
+    "p": 0.6934,
+    "se": 0.055344502055200584,
+    "at_bouts": 0.031497371357371066,
+    "at_call_free": 0.010901405329808449,
+    "people_with_bouts": 89,
+    "people_with_call_free": 62
+   },
+   "songbird_at_0.5": {
+    "estimate": 0.06482063358467026,
+    "interval": [
+     -0.04615471461933183,
+     0.17566780483186928
+    ],
+    "p": 0.255,
+    "se": 0.056433412268863205,
+    "at_bouts": 0.020601662272421918,
+    "at_call_free": -0.04421897131224834,
+    "people_with_bouts": 80,
+    "people_with_call_free": 50
+   },
+   "already_falling_before_the_bout": {
+    "estimate": -0.08211803728855477,
+    "interval": [
+     -0.284801883190988,
+     0.116537122852064
+    ],
+    "p": 0.4182,
+    "se": 0.10249285115665574,
+    "at_bouts": 0.07241432348859766,
+    "at_call_free": 0.15453236077715243,
+    "people_with_bouts": 82,
+    "people_with_call_free": 59
+   },
+   "recovering_after_the_bout": {
+    "estimate": 0.1661433880384359,
+    "interval": [
+     -0.038355210438022896,
+     0.36352248400007797
+    ],
+    "p": 0.1064,
+    "se": 0.10266484554875928,
+    "at_bouts": 0.07053527516634556,
+    "at_call_free": -0.09560811287209034,
+    "people_with_bouts": 83,
+    "people_with_call_free": 55
+   }
+  }
+ }
+}
