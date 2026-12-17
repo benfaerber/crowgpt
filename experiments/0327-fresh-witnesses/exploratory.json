@@ -1,0 +1,230 @@
+{
+ "swapped_background": {
+  "recordings": 224,
+  "calls_over_their_own_background": {
+   "score": 0.684,
+   "interval": [
+    0.561,
+    0.817
+   ],
+   "people": [
+    57,
+    41
+   ],
+   "recordings": [
+    122,
+    92
+   ],
+   "p": 0.001,
+   "null_mean": 0.509
+  },
+  "calls_over_both_kinds_of_background": {
+   "score": 0.672,
+   "interval": [
+    0.565,
+    0.783
+   ],
+   "people": [
+    57,
+    41
+   ],
+   "recordings": [
+    122,
+    92
+   ],
+   "p": 0.0015,
+   "null_mean": 0.507
+  },
+  "calls_over_perched_background": {
+   "score": 0.698,
+   "interval": [
+    0.585,
+    0.806
+   ],
+   "people": [
+    57,
+    41
+   ],
+   "recordings": [
+    122,
+    92
+   ]
+  },
+  "calls_over_flying_background": {
+   "score": 0.629,
+   "interval": [
+    0.518,
+    0.752
+   ],
+   "people": [
+    57,
+    41
+   ],
+   "recordings": [
+    122,
+    92
+   ]
+  },
+  "mean_score_shift_from_flying_background": -0.04,
+  "mean_score_gap_flying_minus_perched_calls": 0.776
+ },
+ "farther": {
+  "gap_flying_minus_perched": 0.863,
+  "shift_of_perched_calls": {
+   "0": 0.0,
+   "100": 0.356,
+   "200": 0.716,
+   "400": 1.302
+  }
+ },
+ "narrow_band": {
+  "score": 0.586,
+  "interval": [
+   0.449,
+   0.731
+  ],
+  "people": [
+   70,
+   51
+  ],
+  "recordings": [
+   177,
+   128
+  ],
+  "p": 0.0875,
+  "null_mean": 0.512,
+  "gap_flying_minus_perched": 0.31,
+  "shift_of_perched_calls": {
+   "0": 0.0,
+   "100": 0.017,
+   "200": 0.035,
+   "400": 0.077
+  }
+ },
+ "within_person": {
+  "same_rule": {
+   "score": 0.62,
+   "interval": [
+    0.495,
+    0.906
+   ],
+   "call_score_on_same_recordings": 0.768,
+   "call_minus_background": 0.148,
+   "difference_interval": [
+    0.047,
+    0.293
+   ]
+  },
+  "own_rule": {
+   "score": 0.701,
+   "interval": [
+    0.566,
+    0.958
+   ],
+   "call_score_on_same_recordings": 0.768,
+   "call_minus_background": 0.067,
+   "difference_interval": [
+    -0.009,
+    0.243
+   ]
+  }
+ },
+ "similar_background": {
+  "calls": {
+   "score": 0.657,
+   "interval": [
+    0.495,
+    0.836
+   ],
+   "people": [
+    63,
+    38
+   ],
+   "recordings": [
+    152,
+    103
+   ]
+  },
+  "background": {
+   "score": 0.536,
+   "interval": [
+    0.392,
+    0.687
+   ],
+   "people": [
+    63,
+    38
+   ],
+   "recordings": [
+    152,
+    103
+   ]
+  }
+ },
+ "measurements_corpus_then_sealed": {
+  "caw_dur_s": [
+   0.381,
+   0.405
+  ],
+  "attack_frac": [
+   0.553,
+   0.595
+  ],
+  "peak_to_mean_rms": [
+   0.431,
+   0.489
+  ],
+  "f0_med_hz": [
+   0.548,
+   0.539
+  ],
+  "f0_iqr_hz": [
+   0.442,
+   0.539
+  ],
+  "f0_slope_hz_s": [
+   0.463,
+   0.55
+  ],
+  "f0_voiced_frac": [
+   0.511,
+   0.476
+  ],
+  "centroid_med_hz": [
+   0.387,
+   0.373
+  ],
+  "centroid_std_hz": [
+   0.455,
+   0.468
+  ],
+  "bandwidth_med_hz": [
+   0.338,
+   0.375
+  ],
+  "rolloff_med_hz": [
+   0.346,
+   0.383
+  ],
+  "flatness_med": [
+   0.312,
+   0.411
+  ],
+  "zcr_med": [
+   0.408,
+   0.413
+  ],
+  "harmonic_ratio": [
+   0.465,
+   0.393
+  ],
+  "low_mid_ratio": [
+   0.516,
+   0.524
+  ]
+ },
+ "duration_gap_ms": {
+  "width": -12.6,
+  "onset_to_offset": -37.5
+ }
+}
