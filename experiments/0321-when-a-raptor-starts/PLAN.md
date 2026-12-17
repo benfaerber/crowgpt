@@ -1,0 +1,124 @@
+# 0321 · Does crow calling change when a raptor is first heard?
+
+Written 2026-12-16 before any crow measurement around a raptor onset. Known
+at the time of writing: 0119's cached windows hold 69 recordings from 66
+observers with crows calling before a first raptor detection at 0.5 or more
+and at least 9 s of raptor-free lead, 42 recordings at 0.7. No calling rate
+has been looked at around any of them.
+
+## Question
+
+Within one recording, do crows call more or less, or differently, once a
+hawk, eagle, falcon or large owl is first heard, beyond what happens when
+any other bird is first heard?
+
+## Data
+
+Part 1 scans every recording with BirdNET (3 s windows every 1.5 s, all
+species at 0.1, faint ones to 0.03): the 5,161 recordings of 0119, American
+Crow files over 300 s, and other Corvus files of 24 s or more. Part 2 uses
+every file scanned from those three parts. Jackdaws are scanned for others
+and left out here.
+
+## Events
+
+The same code makes both kinds, and only the species list differs.
+
+* **Raptor**: Accipiter, Astur, Buteo, Parabuteo, Falco, Haliaeetus,
+  Aquila, Clanga, Nisaetus, Circus, Milvus, Haliastur, Pandion, Bubo,
+  Strix, Asio, Tyto. No vultures, small owls, nighthawks or shrikes.
+* **Ordinary bird (placebo)**: passerines other than corvids, shrikes and
+  starlings, and no mimids, in files with no raptor of any kind at 0.1.
+* The onset window is the first at confidence 0.5 or more. No species of
+  the event's kind may reach 0.1 in an earlier window, except the window
+  just before, which then becomes the onset window. For the placebo the
+  rule applies to the species itself, since other songbirds are everywhere.
+* The species must be expected at the place by BirdNET's own range model
+  (0.03 in any week). Events without coordinates are dropped.
+* Before = the L seconds ending at the onset window's start. After = the L
+  seconds starting 1.5 s later. L is the largest value up to 15 s that fits
+  both sides, and at least 9 s.
+* At least two caws before, and a Corvus detection of 0.5 or more before.
+* Drop files where more than 5% of samples are digital silence in either
+  side, or the background (10th percentile of 50 ms frames) moves more than
+  6 dB between sides: these are cuts, fades or a turned microphone.
+* Identical decoded audio is used once. First event per recording. Kinds
+  are never mixed within a recording.
+
+**Looking at the raptors.** Every raptor candidate and an equal number of
+placebo candidates go on shuffled spectrogram panels. The question is only
+whether the named species' sound is there and is not a crow, a jay or noise.
+Answers are yes, no or unsure, and are frozen in a committed file before any
+raptor event is measured. The primary uses yes only. The panels show crow
+calls too, so the review is not blind to them. Hawk events with a jay at 0.1
+or more within 30 s of the onset are dropped from the primary as possible
+imitations.
+
+## Counting caws without being fooled by the new sound
+
+Find energy events, cut each out alone, centre it in three seconds of
+silence, and let BirdNET say whether it is a Corvus. The count is events
+that pass. The gate is set from the before side only and used on both.
+
+The settings (band, gate, pass score) are chosen on two things that contain
+no raptor event: the placebo events of the development half of people
+(hash of the name), and overlays with a known answer. They are then frozen
+in settings.json and committed.
+
+**Overlays.** Take crow recordings with no raptor, add real raptor sounds
+from other recordings (crow-free windows) starting at a random moment and
+repeating at natural gaps, at levels spanning those seen in real events.
+Run everything, including finding the onset with BirdNET. The crows cannot
+have heard it, so any change is an artefact of masking or of the onset being
+found in a lull. Do the same with songbird sounds.
+
+## Primary test
+
+For each event, D = ln((caws after + 0.5) / (caws before + 0.5)). Match each
+raptor event to five placebo events from different people, the same species
+group (American Crow, or other Corvus), nearest on log caws before, seconds
+before the onset, onset confidence, caw level over background, and 0109's
+crowd score before. The estimate is raptor D minus the mean D of its matches,
+averaged within person and then over people. The p value comes from 10,000
+random reassignments of which member of each matched set is the raptor. The
+interval is a bootstrap over people on both sides. All raptor events are
+scored once. They are not split, because the sample is too small, and no
+setting is chosen on them.
+
+**Pass bar.** p < 0.05, the 95% interval excludes zero, and it still does
+after subtracting the overlay artefact (raptor overlay D minus songbird
+overlay D). At least 30 people.
+
+* Passes: crows change their calling rate when a raptor is heard. State the
+  direction and size. Next step is single onsets with video.
+* Does not pass and the interval lies inside ±0.22 (a quarter more or a
+  fifth less): a null worth acting on. Stop looking for raptor responses
+  in this archive.
+* Does not pass and the interval is wider: underpowered. Say how many
+  events are needed, from the spread of the placebo events.
+
+## Secondary, Holm over six
+
+Same matching and same test, at least three caws on each side, caws whose
+cut-out also scores the new species at 0.1 or more left out: median caw
+duration, median interval between caw starts (gaps under 2 s), peak
+frequency, harshness (spectral flatness 500-4500 Hz), caw level, and the
+crowd score on windows free of the new species.
+
+## Controls reported with the primary
+
+1. The two overlay artefacts.
+2. Background level, after minus before, in 50 ms frames without a caw. A
+   change would mean the recordist or the place changed.
+3. Crow share of BirdNET windows instead of caw counts.
+4. American Crow alone, other Corvus alone, onset confidence 0.7 or more,
+   yes plus unsure, jays kept.
+5. Placebo against placebo: the same test with random placebo events in the
+   raptor role, to check the p value is honest.
+
+## Known limits, accepted beforehand
+
+The crows may have seen the bird long before it called. A raptor often calls
+because crows are mobbing it, so the crows may have caused the onset. Both
+pull the effect towards zero or reverse the order of cause. A pass would be
+a change in time, and no more than that.
