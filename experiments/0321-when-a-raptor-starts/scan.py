@@ -44,6 +44,7 @@ HOP_S = 1.5
 MIN_TAIL_S = 1.5
 FRAME_S = 0.05
 MAX_READ_S = 1800.0
+MAX_OTHER_READ_S = 300.0
 CONF_FLOOR = 0.1
 LOW_FLOOR = 0.03
 WORKERS = 3
@@ -53,7 +54,7 @@ OTHER_CORVUS = (
     "common-raven", "hooded-crow", "carrion-crow", "rook", "large-billed-crow", "torresian-crow",
     "house-crow", "pied-crow", "australian-raven", "fish-crow", "forest-raven", "little-raven",
     "slender-billed-crow", "brown-necked-raven", "chihuahuan-raven", "fan-tailed-raven",
-    "white-necked-raven", "western-hooded-crow", "cape-crow", "sinaloa-crow", "eurasian-jackdaw",
+    "white-necked-raven", "western-hooded-crow", "cape-crow", "sinaloa-crow",
 )
 
 
@@ -61,6 +62,7 @@ OTHER_CORVUS = (
 class Job:
     id: int
     path: str
+    read_s: float = MAX_READ_S
 
 
 class BirdNet:
@@ -130,9 +132,9 @@ class Scanner:
         cls.net = BirdNet()
 
     @staticmethod
-    def decode(path: str) -> np.ndarray:
+    def decode(path: str, read_s: float = MAX_READ_S) -> np.ndarray:
         raw = subprocess.run(
-            ["ffmpeg", "-v", "error", "-nostdin", "-t", str(MAX_READ_S), "-i", path, "-vn",
+            ["ffmpeg", "-v", "error", "-nostdin", "-t", str(read_s), "-i", path, "-vn",
              "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
         return np.frombuffer(raw, np.float32)
 
@@ -142,7 +144,7 @@ class Scanner:
         if target.exists():
             return job.id, None
         try:
-            audio = cls.decode(job.path)
+            audio = cls.decode(job.path, job.read_s)
         except subprocess.CalledProcessError as error:
             return job.id, f"decode: {error.stderr.decode(errors='replace')[:200]}"
         if len(audio) < 2 * WINDOW_S * SR:
@@ -192,9 +194,9 @@ class JobList:
         return self.select(("american-crow",), "duration_seconds > 300")
 
     def other(self) -> list[Job]:
-        return self.select(OTHER_CORVUS, "duration_seconds >= 24")
+        return self.select(OTHER_CORVUS, "duration_seconds >= 24", MAX_OTHER_READ_S)
 
-    def select(self, slugs: tuple[str, ...], condition: str) -> list[Job]:
+    def select(self, slugs: tuple[str, ...], condition: str, read_s: float = MAX_READ_S) -> list[Job]:
         marks = ",".join("?" * len(slugs))
         rows = self.db.execute(
             f"""SELECT id, file_path, content_sha256 FROM recordings
@@ -206,7 +208,7 @@ class JobList:
             if path is None or (sha and sha in seen):
                 continue
             seen.add(sha)
-            jobs.append(Job(int(rid), str(path)))
+            jobs.append(Job(int(rid), str(path), read_s))
         return jobs
 
     @staticmethod

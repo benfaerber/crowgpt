@@ -122,3 +122,30 @@ The crows may have seen the bird long before it called. A raptor often calls
 because crows are mobbing it, so the crows may have caused the onset. Both
 pull the effect towards zero or reverse the order of cause. A pass would be
 a change in time, and no more than that.
+
+## Changes made before any raptor onset was measured
+
+Added 2026-12-16, after about 600 files were scanned and after a trial on
+seven development recordings with one hawk added by hand. No crow count
+around a real raptor onset has been seen.
+
+* **Scan.** The other Corvus files are read for their first 300 s and
+  jackdaws are not scanned, to save four hours. American Crow files keep
+  the full 1,800 s.
+* **Counting.** The trial showed the plain count is badly masked: a hawk as
+  loud as the caws cut the caws found from 19 to 8 in one file and from 16
+  to 3 in another, with the crows unchanged. So twelve estimators compete:
+  events from the 600-4500 or 600-2000 Hz band (the second judged on sound
+  low-passed at 2000 Hz), a plain count or a rate over the time not covered
+  by the newcomer, and pass scores of 0.2, 0.35 and 0.5. D is the log ratio
+  of the two rates with 0.5 added to each count. A side with less than a
+  third of its time uncovered is dropped.
+* **Choosing.** Take the estimator with the smallest expected squared error
+  for 40 people: (masking shift of raptor overlays)² + (the same for
+  songbird overlays)² + (variance of D between people in the development
+  placebo events) / 40. Masking shift is D on the mixture minus D on the
+  same recording without the added sound.
+* **Overlays.** 240 mixtures per half of people, half raptors and half
+  songbirds, with the newcomer's peaks 15 and 7.5 dB below, equal to, and
+  7.5 dB above the caws' peaks. Development half chooses, the other half
+  gives the artefact that is subtracted from the primary.
