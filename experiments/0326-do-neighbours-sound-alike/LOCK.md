@@ -75,3 +75,7 @@ primary test and its bar stay exactly as planned. These choices are now fixed:
 - On 400 random excerpts, a filter tilting the spectrum by 6 dB per octave
   either way moved a recording's pitch by 0.05 of a standard deviation or
   less, and so did an echo 12 dB below the call (`channel.py`).
+- The embedding view is also shown at every distance, without a test, for
+  calls and for borrowed calls.
+
+The held-out half is scored after the commit that adds this line.

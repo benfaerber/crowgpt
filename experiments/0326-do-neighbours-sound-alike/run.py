@@ -280,6 +280,32 @@ class Study:
             per["calls_without_conditions_and_gaps"]
             - per["borrowed_without_conditions_and_gaps"]
         )
+        out["by_scale"] = self._embedding_scales(views)
+        return out
+
+    def _embedding_scales(self, views):
+        """The adjusted embedding view at every distance the measures are tested at."""
+        own, lent = (
+            self.nodes.average(views[f"{kind}_without_conditions_and_gaps"])
+            for kind in ("calls", "borrowed")
+        )
+        spans = {
+            "neighbours_beyond_region": (NEAR, REGION),
+            "pairs_1_to_5_km": ((1, 5), FAR),
+            "region_beyond_continent": (REGION, OCEAN),
+        }
+        out = {}
+        for name, (near, far) in spans.items():
+            contrast = Contrast(self.nodes, near, far)
+            judge = Judge(contrast, wide=near == REGION)
+            out[name] = {"calls": judge.verdict(own), "borrowed": judge.verdict(lent)}
+        for name, span in BINS.items():
+            contrast = Contrast(self.nodes, span, FAR)
+            judge = Judge(contrast, wide=span[0] >= 25)
+            out[f"{name} km"] = {
+                kind: judge.interval(contrast.per_anchor(v, side=1).mean(1))
+                for kind, v in (("calls", own), ("borrowed", lent))
+            }
         return out
 
     def drift(self):
