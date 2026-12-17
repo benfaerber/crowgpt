@@ -9,8 +9,8 @@ the call, with no bird in it, scored 52.8%.
 
 The answers themselves are clear. After a bird broke at least five quiet
 seconds, another bird called within two seconds 21% of the time, against 7% in
-equally long quiet gaps. Nearly all the extra comes in the first half second,
-at seven times the usual rate.
+equally long quiet gaps. About six in seven of the extra answers come in the first half
+second, at seven times the usual rate.
 
 These are captive rooks, close relatives of crows, not crows. What is new for
 this project is that a person watched the birds and wrote down who called.
@@ -44,11 +44,11 @@ trained only on other birds.
 | Any other bird within 5 s, even if the caller called again | 50.4% | 45.8 to 55.5% | 0.43 | 357 |
 | Without calls near a noted disturbance | 49.6% | 44.7 to 53.7% | 0.57 | 207 |
 | Rule from colony A, scored on colony B | 51.5% | 44.1 to 59.6% | 0.36 | 98 |
-| All 22 birds, each scored by the others | 52.8% | 47.9 to 56.2% | 0.05 | 350 |
+| Both halves, 21 birds with answers, each scored by the others | 52.8% | 47.9 to 56.2% | 0.05 | 350 |
 | Loudness alone | 51.0% | 43.4 to 57.0% | 0.35 | 221 |
 | **What was going on before the call, no sound** | **61.0%** | **52.3 to 67.7%** | **0.0005** | **221** |
 
-All four parts of the bar failed. The row for all 22 birds includes the
+All four parts of the bar failed. The row for both halves includes the
 development birds, whose 59.8% was the best of nine recipes and did not hold
 up.
 
@@ -87,8 +87,8 @@ Each bird counts once. The p values are corrected for asking four questions.
 **S1** holds in both colonies (+15 and +14 points), without calls near a noted
 disturbance (+15), and when answers by several birds at once are left out (+8,
 +3 to +13). Half of the answers within two seconds began within 0.28 s of the
-call's end and 0.66 s of its start. Two in a hundred began within a quarter
-second of its start, so most were not simultaneous outbursts. A shared trigger
+call's end and 0.66 s of its start. Calls that overlapped the first one were dropped, and there were
+only 29, so most answers were not simultaneous outbursts. A shared trigger
 could still set off one bird after another.
 
 **S2.** The caller called again within five seconds 43% of the time after an
