@@ -133,7 +133,7 @@ class Openers:
         out = defaultdict(list)
         for o in self.colony.openings:
             r, at = o.recording, o.label.start
-            present = {x.who for x in r.labels if x.named and not x.song} - {o.bird}
+            present = sorted({x.who for x in r.labels if x.named and not x.song} - {o.bird})
             moments = [b + o.quiet for b, e in r.gaps
                        if e > b + o.quiet and abs(b + o.quiet - at) <= NEAR and b + o.quiet + LATER <= r.seconds
                        and e != at]

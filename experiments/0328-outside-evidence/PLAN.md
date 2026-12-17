@@ -33,23 +33,23 @@ lead for crows, not a fact about them.
 - **Score.** The share of those comparisons in which the answered call has the
   higher score, averaged over answered openings. Chance is 0.5.
 
-Counts: 1,215 openings in Strasbourg, 277 answered; 423 in Cambridge, 102
+Counts: 1,215 openings in colony A, 277 answered; 423 in colony B, 102
 answered. 350 answered openings have a fair comparison, from 21 birds.
 
 ## Who is held out
 
-Strasbourg birds are ranked by number of usable answers and dealt ABBA.
+Colony A birds are ranked by number of usable answers and dealt ABBA.
 
 - **Development, 8 birds:** Gigi, Balbo, Brain, Pomme, Elie, Osiris, Tom,
   Braad. 129 answers.
 - **Held out, 14 birds:** Bashir, Merlin, Jolene, Feisty, Jonas, Kafka,
-  Siobhan and all 7 Cambridge birds. 221 answers.
+  Siobhan and all 7 colony B birds. 221 answers.
 
 Settings are chosen on development birds, each scored by a rule trained on the
 other development birds. The choice is committed. Then each held-out bird is
 scored once by the frozen recipe trained on every *other* bird. A bird never
 trains its own rule. The two halves share an aviary and listeners in
-Strasbourg. Cambridge alone is reported next to the total.
+colony A. Colony B alone is reported next to the total.
 
 ## Measurements
 
@@ -130,7 +130,7 @@ over birds. All 22 birds, both colonies shown separately.
 
 Any other bird within 5 s whether or not the opener called again; named
 answers only; openings near an observer's note of an outside disturbance left
-out; Strasbourg rule on Cambridge; the score of the removed covariates alone,
+out; colony A rule on colony B; the score of the removed covariates alone,
 and of loudness alone.
 
 ## What each outcome would mean
@@ -151,3 +151,8 @@ Two captive colonies. One observer timed the calls, named the callers partly by
 ear and heard the answers. The situation shorthand has no published key. An
 answer is only a sound. Nobody played these calls back, so even a pass is a
 correlation.
+
+---
+
+*Wording only, after scoring: the two colonies' place names were replaced by
+letters. Nothing else in this plan was changed since commit b79ac5b3.*

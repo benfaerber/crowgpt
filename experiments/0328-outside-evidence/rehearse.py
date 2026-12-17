@@ -35,7 +35,7 @@ REPEATS = 200
 class Callers:
     """Name the caller in recordings the model has not met."""
 
-    def __init__(self, table, colony="Strasbourg", least=25):
+    def __init__(self, table, colony="A", least=25):
         here = table.colony == colony
         names, counts = np.unique(table.bird[here], return_counts=True)
         self.rows = np.flatnonzero(here & np.isin(table.bird, names[counts >= least]))
@@ -110,7 +110,7 @@ def work(strength, seed):
 
 
 def main():
-    report = {"callers": {c: Callers(load(), c).report() for c in ("Strasbourg", "Cambridge")}}
+    report = {"callers": {c: Callers(load(), c).report() for c in "AB"}}
     print(report)
     jobs = [(s, r) for r in range(REPEATS) for s in STRENGTHS]
     run, found = Run("0328 planted answers", ["planted"]), []

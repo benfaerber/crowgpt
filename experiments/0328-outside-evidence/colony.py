@@ -1,4 +1,4 @@
-"""Label tables of the two rook colonies, openings, answers and fair comparisons."""
+"""Label tables of two rook colonies, openings, answers and fair comparisons."""
 
 import csv
 import json
@@ -145,6 +145,16 @@ class Colony:
         self.recordings = [self._read(path, seconds[path.stem])
                            for path in sorted((SOURCE / "labels" / "clean_labels").glob("*.tsv"))
                            if path.stem in seconds]
+        self._letter()
+
+    def _letter(self):
+        """Colony A is the one with more named birds."""
+        birds = defaultdict(set)
+        for r in self.recordings:
+            birds[r.colony] |= {x.who for x in r.labels if x.named}
+        letters = dict(zip(sorted(birds, key=lambda c: -len(birds[c])), "AB"))
+        for r in self.recordings:
+            r.colony = letters[r.colony]
 
     @staticmethod
     def _durations():
@@ -200,7 +210,7 @@ class Colony:
 
     def counts(self):
         return {c: dict(Counter(o.ending for o in self.openings if o.recording.colony == c))
-                for c in ("Strasbourg", "Cambridge")}
+                for c in "AB"}
 
 
 class Fair:

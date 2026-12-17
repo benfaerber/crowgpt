@@ -1,0 +1,120 @@
+{
+ "plain_score": {
+  "score_without_covariates_removed": 0.4998567725934526,
+  "answers": 221
+ },
+ "lags": {
+  "answers": 331,
+  "median_after_end": 0.28265599999940605,
+  "median_after_start": 0.6644329999999172,
+  "started_within_0.1_s_of_the_start": 0.0,
+  "started_within_0.25_s_of_the_start": 0.02416918429003021
+ },
+ "pace": [
+  {
+   "gap": 0.6,
+   "shortest": 0.0,
+   "silence_after": false,
+   "over_first": {
+    "estimate": 0.5857433288392591,
+    "low": 0.4332097652809862,
+    "high": 0.734126123915368,
+    "p": 0.2913354332283386,
+    "birds": 16,
+    "cases": 279
+   },
+   "over_previous": {
+    "estimate": 0.650422775350101,
+    "low": 0.5640249623916048,
+    "high": 0.7273531180635104,
+    "p": 0.005299735013249337,
+    "birds": 16,
+    "cases": 279
+   }
+  },
+  {
+   "gap": 1.0,
+   "shortest": 0.0,
+   "silence_after": false,
+   "over_first": {
+    "estimate": 0.6099047740853794,
+    "low": 0.48465650312484043,
+    "high": 0.726321925194922,
+    "p": 0.10274486275686216,
+    "birds": 17,
+    "cases": 366
+   },
+   "over_previous": {
+    "estimate": 0.6810878904215801,
+    "low": 0.6205797952448634,
+    "high": 0.7410610400075014,
+    "p": 9.99950002499875e-05,
+    "birds": 17,
+    "cases": 366
+   }
+  },
+  {
+   "gap": 2.0,
+   "shortest": 0.0,
+   "silence_after": false,
+   "over_first": {
+    "estimate": 0.5955216251841202,
+    "low": 0.4993979391950656,
+    "high": 0.6890961866239301,
+    "p": 0.07429628518574072,
+    "birds": 19,
+    "cases": 464
+   },
+   "over_previous": {
+    "estimate": 0.6221123395904279,
+    "low": 0.5517075253517008,
+    "high": 0.6916458756242038,
+    "p": 0.004499775011249437,
+    "birds": 19,
+    "cases": 464
+   }
+  },
+  {
+   "gap": 1.0,
+   "shortest": 0.2,
+   "silence_after": false,
+   "over_first": {
+    "estimate": 0.6322539166287305,
+    "low": 0.5006762358102731,
+    "high": 0.7488112206248729,
+    "p": 0.06129693515324234,
+    "birds": 16,
+    "cases": 307
+   },
+   "over_previous": {
+    "estimate": 0.709745747170353,
+    "low": 0.6393067861083293,
+    "high": 0.7813909897729705,
+    "p": 9.99950002499875e-05,
+    "birds": 16,
+    "cases": 307
+   }
+  },
+  {
+   "gap": 1.0,
+   "shortest": 0.0,
+   "silence_after": true,
+   "over_first": {
+    "estimate": 0.6306293044187781,
+    "low": 0.5174594834989572,
+    "high": 0.7472049987049986,
+    "p": 0.048947552622368884,
+    "birds": 15,
+    "cases": 269
+   },
+   "over_previous": {
+    "estimate": 0.6605425789285438,
+    "low": 0.5796455234174532,
+    "high": 0.7395524816314291,
+    "p": 0.002999850007499625,
+    "birds": 15,
+    "cases": 269
+   }
+  }
+ ]
+}

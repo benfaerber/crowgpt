@@ -76,8 +76,8 @@ class Sensitivity:
         return self.primary.judge(keep=self.table.sounds["height"] >= 6)
 
     def colony_transfer(self):
-        home = sorted(set(self.table.bird[self.table.colony == "Strasbourg"]))
-        away = sorted(set(self.table.bird[self.table.colony == "Cambridge"]))
+        home = sorted(set(self.table.bird[self.table.colony == "A"]))
+        away = sorted(set(self.table.bird[self.table.colony == "B"]))
         return self.primary.judge(LeaveOneBirdOut(self.table, away, home))
 
     def every_bird(self):
