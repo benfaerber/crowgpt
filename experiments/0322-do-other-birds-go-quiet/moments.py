@@ -44,6 +44,21 @@ class Moment:
     vectors: np.ndarray | None = None
     facts: dict = field(default_factory=dict)
 
+    def judged(self) -> np.ndarray:
+        return self.caws[:, 5] >= CAW
+
+    def within(self) -> np.ndarray:
+        """Judged caws that belong to the bout. Their edges move by a few ms between the two passes."""
+        peak = self.caws[:, 2]
+        return self.judged() & (peak >= self.on - GUARD_S) & (peak <= self.off + GUARD_S)
+
+    def stray(self, span: float) -> np.ndarray:
+        """Judged caws that reach into the measured seconds on either side."""
+        start, end = self.caws[:, 0], self.caws[:, 1]
+        before = (start < self.on - GUARD_S) & (end > self.on - GUARD_S - span)
+        after = (end > self.off + GUARD_S) & (start < self.off + GUARD_S + span)
+        return self.judged() & (before | after)
+
 
 class Ear:
     """BirdNET on a 3 s window, or on one sound alone in silence."""

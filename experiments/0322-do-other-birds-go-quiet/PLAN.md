@@ -143,7 +143,7 @@ Added 2026-12-17, 01:10. No D has been computed for a real bout of either half.
 
 * **Measure: `notes`.** Emptying the songbird band after the gap gives
   D = −0.93, three times its spread between people (0.30, 67 people). Crows
-  added where no bird could react leave +0.019 (−0.001 to +0.040, 147 mixtures,
+  added where no bird could react leave +0.020 (−0.001 to +0.040, 153 mixtures,
   48 people): the detector alone finds slightly more notes after a crow, not
   fewer. `named` is the second reading (sensitivity 1.4, crow-added −0.014).
   `busy` is discarded for good: with half the song removed it rises.
@@ -166,3 +166,10 @@ Added 2026-12-17, 01:10. No D has been computed for a real bout of either half.
 * **By eye.** 16 bouts and 16 call-free moments from different people were drawn.
   All 16 bout edges sit on the caws. A faint earlier crow was missed in two. A
   songbird is visible in 15 of the 16 call-free moments.
+* **A bug found in a dry run with random numbers in place of D, 01:25.** The
+  second pass over a bout redraws its caws with a slightly different loudness
+  gate, so the first caw could start 10 ms before the bout and throw the whole
+  moment out as "crow in the quiet part". Caws whose peak is within 0.3 s of
+  the bout now belong to it, and only caws that reach into the measured seconds
+  count as strays. `notes` is still chosen; the numbers above are from
+  the corrected rule.

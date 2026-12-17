@@ -7,7 +7,7 @@ from dataclasses import dataclass, field, replace
 
 import numpy as np
 from corpus import HERE, Corpus
-from moments import CAW, GUARD_S, Moment
+from moments import Moment
 
 MAX_FLOOR_SHIFT_DB = 6.0
 WINDOWS = {3.0: (0,), 6.0: (0, 1, 2), 9.0: (0, 1, 2, 3, 4)}
@@ -52,18 +52,13 @@ class Rules:
             return "joined or silent"
         if abs(moment.facts["floor_after"][0] - moment.facts["floor_before"][0]) > MAX_FLOOR_SHIFT_DB:
             return "background moved"
-        if max(w["corvus"] for side in sides.values() for w in side) >= self.crow_free or self.stray_caw(moment):
+        if max(w["corvus"] for side in sides.values() for w in side) >= self.crow_free or moment.stray(self.span).any():
             return "crow in the quiet part"
+        if moment.within().any() == (moment.kind == "free"):
+            return "no caw in the bout, or one in the gap"
         if max(self.names.best(w) for side in sides.values() for w in side) < self.present:
             return "no songbird"
         return None
-
-    def stray_caw(self, moment: Moment) -> bool:
-        caws = moment.caws[moment.caws[:, 5] >= CAW]
-        before = (caws[:, 1] > moment.on - GUARD_S - self.span) & (caws[:, 0] < moment.on - 1e-6)
-        after = (caws[:, 0] < moment.off + GUARD_S + self.span) & (caws[:, 1] > moment.off + 1e-6)
-        during = moment.kind == "free" and bool(((caws[:, 2] >= moment.on) & (caws[:, 2] <= moment.off)).any())
-        return bool(before.any() or after.any() or during)
 
     def activity(self, moment: Moment, measure: str) -> tuple[float, float]:
         if measure == "named":

@@ -16,7 +16,7 @@ import numpy as np
 from activity import Contrast, Names, Rules, by_person, one_sample, summary
 from alarm import TARGETS
 from corpus import CROW_SURE, DATA_DIR, EMBEDDINGS, HERE, OUT, Corpus, CrowTrack
-from moments import CAW, Moment
+from moments import Moment
 from scipy.signal import fftconvolve
 
 BAR, NULL_BAND, ALARM_BAR, MIN_HEAD_AUC = 0.06, 0.12, 0.12, 0.70
@@ -66,8 +66,7 @@ class CallTraits:
         self.crowd_head = joblib.load(DATA_DIR / "experiments" / "0109-crow-count" / "count_head.joblib")
 
     def __call__(self, moment: Moment) -> dict:
-        caws = moment.caws
-        mine = (caws[:, 5] >= CAW) & (caws[:, 0] >= moment.on - 1e-6) & (caws[:, 1] <= moment.off + 1e-6)
+        caws, mine = moment.caws, moment.within()
         vector = moment.vectors[mine].astype(np.float64).mean(0)[None]
         scores = {t: float(h["model"].decision_function(vector)[0]) for t, h in self.heads.items()}
         return {**scores, **{f"{t} yes": float(scores[t] >= self.heads[t]["cut"]) for t in scores},

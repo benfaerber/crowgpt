@@ -13,7 +13,7 @@ import numpy as np
 from activity import Names, Rules
 from caws import Sound
 from corpus import HOP_S, OUT, SR, WINDOW_S, Corpus, CrowTrack, Run
-from moments import CAW, GUARD_S, SONG_BAND, Dissector, Ear, Moment
+from moments import GUARD_S, SONG_BAND, Dissector, Ear, Moment
 from scan import WORKERS, Scanner
 from scipy.signal import butter, istft, sosfilt, stft
 
@@ -178,7 +178,7 @@ def tasks() -> list[dict]:
 
 
 def clean(moment: Moment) -> bool:
-    caws = moment.caws[(moment.caws[:, 5] >= CAW) & (moment.caws[:, 0] >= moment.on - 1e-6) & (moment.caws[:, 1] <= moment.off + 1e-6)]
+    caws = moment.caws[moment.within()]
     heard = any(w["songbirds"] for w in moment.windows.values())
     return len(caws) > 0 and np.median(caws[:, 4]) >= DONOR_OVER_DB and not heard
 
