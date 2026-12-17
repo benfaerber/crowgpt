@@ -16,9 +16,9 @@ import numpy as np
 
 from catalog import HERE
 from contrasts import (AnnualCurve, Units, hour, hour_side, realigned, same_place, same_winter, season, season_side)
-from screen import PositiveControl, Screen, SeasonInBackground
-from table import MEASURES, NUISANCE, Table
+from screen import PositiveControl, Screen, SeasonInBackground, call_meter_control
 import transplant
+from table import MEASURES, NUISANCE, Table
 
 BAR = 0.20
 EXTRA = ("brightness", "snr")
@@ -134,8 +134,12 @@ def confirm() -> None:
     for half in ("held_out", "second"):
         out[half] = study.contrasts(half)
         out[half]["positive_control"] = PositiveControl(study.table).report(half)
+        out[half]["positive_control_calm"] = PositiveControl(study.table, background="calm_quiet_begs").report(half)
+        out[half]["call_meter"] = call_meter_control(study.table, half)
         out[half]["rattle"] = PositiveControl(study.table, "rattle", None).report(half)
         out[half]["annual_curve"] = AnnualCurve(study.adults, study.units, MEASURES).score(half)
+    out["pooled"] = {"season": season(study.adults, "all", study.units).table(),
+                     "dawn": hour(study.adults, "all", study.units).table()}
     out["embeddings"] = SeasonInBackground(study.table).report()
     for key, block, pair in (("season_primary", "season", "season"), ("hour_secondary", "dawn", "hour")):
         measure, sign = lock[key], lock[key.split("_")[0] + "_sign"]

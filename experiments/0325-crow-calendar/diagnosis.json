@@ -1,0 +1,456 @@
+{
+  "background_firing": {
+    "corvid_below_0.05": {
+      "every_recording": {
+        "winter": {
+          "mean": 0.07171,
+          "ci95": [
+            0.04847,
+            0.09747
+          ],
+          "people": 374,
+          "recordings": 825
+        },
+        "pre_laying": {
+          "mean": 0.08904,
+          "ci95": [
+            0.06288,
+            0.1183
+          ],
+          "people": 340,
+          "recordings": 666
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.1562,
+          "ci95": [
+            0.122,
+            0.1923
+          ],
+          "people": 322,
+          "recordings": 666
+        },
+        "dependent_young": {
+          "mean": 0.244,
+          "ci95": [
+            0.2012,
+            0.2878
+          ],
+          "people": 343,
+          "recordings": 703
+        },
+        "autumn": {
+          "mean": 0.07727,
+          "ci95": [
+            0.05451,
+            0.1026
+          ],
+          "people": 371,
+          "recordings": 816
+        }
+      },
+      "crow_windows_did_not_fire": {
+        "winter": {
+          "mean": 0.07437,
+          "ci95": [
+            0.04804,
+            0.1038
+          ],
+          "people": 306,
+          "recordings": 634
+        },
+        "pre_laying": {
+          "mean": 0.0749,
+          "ci95": [
+            0.04752,
+            0.1065
+          ],
+          "people": 256,
+          "recordings": 473
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.1109,
+          "ci95": [
+            0.07189,
+            0.152
+          ],
+          "people": 219,
+          "recordings": 376
+        },
+        "dependent_young": {
+          "mean": 0.123,
+          "ci95": [
+            0.08387,
+            0.1643
+          ],
+          "people": 207,
+          "recordings": 366
+        },
+        "autumn": {
+          "mean": 0.05221,
+          "ci95": [
+            0.03075,
+            0.07665
+          ],
+          "people": 282,
+          "recordings": 580
+        }
+      }
+    },
+    "corvid_below_0.02": {
+      "every_recording": {
+        "winter": {
+          "mean": 0.0832,
+          "ci95": [
+            0.05795,
+            0.1107
+          ],
+          "people": 347,
+          "recordings": 754
+        },
+        "pre_laying": {
+          "mean": 0.08694,
+          "ci95": [
+            0.05886,
+            0.1161
+          ],
+          "people": 327,
+          "recordings": 631
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.1424,
+          "ci95": [
+            0.108,
+            0.1798
+          ],
+          "people": 301,
+          "recordings": 609
+        },
+        "dependent_young": {
+          "mean": 0.2148,
+          "ci95": [
+            0.1734,
+            0.2582
+          ],
+          "people": 322,
+          "recordings": 660
+        },
+        "autumn": {
+          "mean": 0.0874,
+          "ci95": [
+            0.06311,
+            0.1143
+          ],
+          "people": 361,
+          "recordings": 776
+        }
+      },
+      "crow_windows_did_not_fire": {
+        "winter": {
+          "mean": 0.08407,
+          "ci95": [
+            0.05491,
+            0.116
+          ],
+          "people": 285,
+          "recordings": 583
+        },
+        "pre_laying": {
+          "mean": 0.07059,
+          "ci95": [
+            0.04342,
+            0.1006
+          ],
+          "people": 248,
+          "recordings": 453
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.1215,
+          "ci95": [
+            0.07999,
+            0.1675
+          ],
+          "people": 203,
+          "recordings": 349
+        },
+        "dependent_young": {
+          "mean": 0.1074,
+          "ci95": [
+            0.06852,
+            0.1494
+          ],
+          "people": 196,
+          "recordings": 345
+        },
+        "autumn": {
+          "mean": 0.06003,
+          "ci95": [
+            0.03617,
+            0.08688
+          ],
+          "people": 275,
+          "recordings": 558
+        }
+      }
+    },
+    "corvid_below_0.01": {
+      "every_recording": {
+        "winter": {
+          "mean": 0.09081,
+          "ci95": [
+            0.06309,
+            0.121
+          ],
+          "people": 329,
+          "recordings": 700
+        },
+        "pre_laying": {
+          "mean": 0.092,
+          "ci95": [
+            0.06318,
+            0.1243
+          ],
+          "people": 314,
+          "recordings": 595
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.1557,
+          "ci95": [
+            0.1185,
+            0.1944
+          ],
+          "people": 287,
+          "recordings": 578
+        },
+        "dependent_young": {
+          "mean": 0.2015,
+          "ci95": [
+            0.1602,
+            0.2442
+          ],
+          "people": 302,
+          "recordings": 623
+        },
+        "autumn": {
+          "mean": 0.08497,
+          "ci95": [
+            0.05939,
+            0.113
+          ],
+          "people": 346,
+          "recordings": 723
+        }
+      },
+      "crow_windows_did_not_fire": {
+        "winter": {
+          "mean": 0.08536,
+          "ci95": [
+            0.05362,
+            0.1177
+          ],
+          "people": 269,
+          "recordings": 537
+        },
+        "pre_laying": {
+          "mean": 0.074,
+          "ci95": [
+            0.04596,
+            0.1061
+          ],
+          "people": 238,
+          "recordings": 429
+        },
+        "eggs_and_nestlings": {
+          "mean": 0.139,
+          "ci95": [
+            0.09448,
+            0.1886
+          ],
+          "people": 195,
+          "recordings": 337
+        },
+        "dependent_young": {
+          "mean": 0.1169,
+          "ci95": [
+            0.07455,
+            0.163
+          ],
+          "people": 186,
+          "recordings": 328
+        },
+        "autumn": {
+          "mean": 0.05802,
+          "ci95": [
+            0.03374,
+            0.08408
+          ],
+          "people": 266,
+          "recordings": 522
+        }
+      }
+    }
+  },
+  "call_meter": {
+    "marked_age": {
+      "duration": {
+        "adult": {
+          "mean": 7.691,
+          "ci95": [
+            7.608,
+            7.774
+          ],
+          "people": 155,
+          "recordings": 425
+        },
+        "young": {
+          "mean": 7.927,
+          "ci95": [
+            7.732,
+            8.108
+          ],
+          "people": 15,
+          "recordings": 22
+        },
+        "young_minus_adult_units": 0.4687
+      },
+      "pitch": {
+        "adult": {
+          "mean": 9.396,
+          "ci95": [
+            9.379,
+            9.413
+          ],
+          "people": 154,
+          "recordings": 417
+        },
+        "young": {
+          "mean": 9.152,
+          "ci95": [
+            8.97,
+            9.318
+          ],
+          "people": 15,
+          "recordings": 21
+        },
+        "young_minus_adult_units": -2.317
+      },
+      "harshness": {
+        "adult": {
+          "mean": 0.3322,
+          "ci95": [
+            0.313,
+            0.3529
+          ],
+          "people": 155,
+          "recordings": 425
+        },
+        "young": {
+          "mean": 0.3475,
+          "ci95": [
+            0.2861,
+            0.4071
+          ],
+          "people": 15,
+          "recordings": 22
+        },
+        "young_minus_adult_units": 0.1241
+      },
+      "spacing": {
+        "adult": {
+          "mean": -1.029,
+          "ci95": [
+            -1.089,
+            -0.9687
+          ],
+          "people": 116,
+          "recordings": 278
+        },
+        "young": {
+          "people": 4
+        }
+      },
+      "calls_per_bout": {
+        "adult": {
+          "mean": 1.849,
+          "ci95": [
+            1.725,
+            1.969
+          ],
+          "people": 122,
+          "recordings": 296
+        },
+        "young": {
+          "mean": 1.104,
+          "ci95": [
+            0.3044,
+            2.027
+          ],
+          "people": 7,
+          "recordings": 10
+        },
+        "young_minus_adult_units": -0.9172
+      }
+    },
+    "summer_minus_winter": {
+      "duration": {
+        "effect": 0.3933,
+        "ci95": [
+          0.1685,
+          0.6015
+        ],
+        "se": 0.1116,
+        "people": 91,
+        "days": 1079,
+        "p": 0.0005,
+        "p_holm": 0.002
+      },
+      "pitch": {
+        "effect": -0.3718,
+        "ci95": [
+          -0.6881,
+          -0.05717
+        ],
+        "se": 0.1592,
+        "people": 86,
+        "days": 1042,
+        "p": 0.0108,
+        "p_holm": 0.0216
+      },
+      "harshness": {
+        "effect": 0.4326,
+        "ci95": [
+          0.21,
+          0.6649
+        ],
+        "se": 0.118,
+        "people": 91,
+        "days": 1079,
+        "p": 0.0002,
+        "p_holm": 0.0009999
+      },
+      "spacing": {
+        "effect": 0.4705,
+        "ci95": [
+          0.1656,
+          0.7756
+        ],
+        "se": 0.1565,
+        "people": 51,
+        "days": 607,
+        "p": 0.0014,
+        "p_holm": 0.0042
+      },
+      "calls_per_bout": {
+        "effect": 0.01441,
+        "ci95": [
+          -0.3057,
+          0.3327
+        ],
+        "se": 0.1614,
+        "people": 54,
+        "days": 662,
+        "p": 0.9213,
+        "p_holm": 0.9213
+      }
+    }
+  }
+}

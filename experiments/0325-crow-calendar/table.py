@@ -119,6 +119,7 @@ class Table:
             begging, quiet = w["recording_begging"], w["quiet_begging"]
             out.append({**self._who(row), "begs": None if begging is None else float(begging >= self.cut),
                         "quiet_begs": None if quiet is None else float(quiet >= self.cut),
+                        "calm_quiet_begs": None if None in (quiet, begging) or begging >= self.cut else float(quiet >= self.cut),
                         "rattle": float((w["rattle"] > self.gate.rattle_like).any()),
                         "company": float(w["company"][heard].mean()) if heard.any() else np.nan,
                         "log_seconds": float(np.log2(min(row["duration"], 300)))})

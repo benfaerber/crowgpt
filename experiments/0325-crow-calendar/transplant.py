@@ -126,7 +126,7 @@ def _run(task: dict) -> dict | None:
     return MIXER.measure(task)
 
 
-def main(table: Table, label_for: dict, snr: dict, workers: int = 1) -> list[dict]:
+def main(table: Table, label_for: dict, snr: dict, workers: int = 3) -> list[dict]:
     """`snr[side]` holds the levels seen in real recordings of that side, resampled here."""
     target = OUT / "transplant.pkl"
     if target.exists():

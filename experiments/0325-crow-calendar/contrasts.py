@@ -79,7 +79,7 @@ class Contrast:
     def __init__(self, rows: list[dict], half: str, side, names: tuple[str, str], units: Units,
                  measures=MEASURES, nuisance=NUISANCE, season_terms: bool = False, keep=lambda r: True,
                  block=lambda r: r["who"]):
-        labelled = [{**r, "clock": side(r)} for r in rows if r["half"] == half and keep(r)]
+        labelled = [{**r, "clock": side(r)} for r in rows if half in (r["half"], "all") and keep(r)]
         labelled = [r for r in labelled if r["clock"] in names]
         days = by_day(labelled, tuple(dict.fromkeys((*measures, *nuisance))))
         self.days = capped(days, lambda d: d["clock"], DAYS_PER_SIDE)

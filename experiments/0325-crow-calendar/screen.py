@@ -9,8 +9,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 
 from almanac import STAGES
-from contrasts import season_side
-from table import by_day
+from contrasts import Contrast, Units, season_side
+from table import MEASURES, by_day
 from within import WithinPerson
 
 DRAWS = 5000
@@ -108,3 +108,19 @@ class SeasonInBackground:
         return {half: {name: self._score(key, half) for name, key in (("crow_windows", "crow_mean"),
                                                                      ("crow_free_windows", "quiet_mean"))}
                 for half in ("held_out", "second")}
+
+
+def call_meter_control(table, half: str) -> dict:
+    """The call meter with no learned score: birds marked young against adults, and summer against winter."""
+    rows = [r for r in table.adult(screened=False) if r["half"] == half]
+    units = Units(table.adult(True), MEASURES)
+    marked = {m: {age: person_mean([r for r in rows if r["age"] == age], m) for age in ("adult", "young")} for m in MEASURES}
+    for m, pair in marked.items():
+        if all("mean" in v for v in pair.values()):
+            pair["young_minus_adult_units"] = (pair["young"]["mean"] - pair["adult"]["mean"]) / units.scale[m]
+
+    def side(row):
+        return row["stage"] if row["stage"] in ("winter", "dependent_young") else None
+
+    return {"marked_age": marked,
+            "summer_minus_winter": Contrast(rows, half, side, ("winter", "dependent_young"), units).table()}

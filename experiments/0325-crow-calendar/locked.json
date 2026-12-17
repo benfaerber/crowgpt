@@ -1,0 +1,51 @@
+{
+  "season_primary": "duration",
+  "hour_secondary": "pitch",
+  "units": {
+    "duration": 0.5046,
+    "pitch": 0.1054,
+    "harshness": 0.1231,
+    "spacing": 0.3735,
+    "calls_per_bout": 0.8124,
+    "brightness": 0.1515,
+    "snr": 9.514,
+    "company": 0.3004,
+    "quiet_tonality": 0.1003,
+    "quiet_centroid": 0.436,
+    "log_seconds": 1.539
+  },
+  "annual_shape": {
+    "duration": [
+      -0.1092,
+      -0.01621,
+      -0.003427,
+      0.02188
+    ],
+    "pitch": [
+      0.04477,
+      -0.03722,
+      0.02516,
+      -0.03884
+    ],
+    "harshness": [
+      -0.194,
+      -0.03699,
+      -0.009532,
+      0.08928
+    ],
+    "spacing": [
+      -0.1782,
+      0.01239,
+      0.06553,
+      0.01342
+    ],
+    "calls_per_bout": [
+      -0.05847,
+      -0.02217,
+      0.05814,
+      -0.08626
+    ]
+  },
+  "season_sign": 1.0,
+  "hour_sign": 1.0
+}

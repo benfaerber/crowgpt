@@ -1,0 +1,1735 @@
+{
+  "counts": {
+    "development": {
+      "catalog": 6459,
+      "with_adult_calls": 3102,
+      "people": 922,
+      "calls": 35720,
+      "bouts": 3734,
+      "people_with_both_season": 116,
+      "people_with_both_dawn": 96,
+      "people_with_both_evening": 46
+    },
+    "held_out": {
+      "catalog": 5136,
+      "with_adult_calls": 2248,
+      "people": 848,
+      "calls": 24830,
+      "bouts": 2757,
+      "people_with_both_season": 106,
+      "people_with_both_dawn": 89,
+      "people_with_both_evening": 48
+    },
+    "second": {
+      "catalog": 8502,
+      "with_adult_calls": 2850,
+      "people": 1386,
+      "calls": 20783,
+      "bouts": 2044,
+      "people_with_both_season": 107,
+      "people_with_both_dawn": 53,
+      "people_with_both_evening": 79
+    }
+  },
+  "units": {
+    "duration": 0.5046,
+    "pitch": 0.1054,
+    "harshness": 0.1231,
+    "spacing": 0.3735,
+    "calls_per_bout": 0.8124,
+    "brightness": 0.1515,
+    "snr": 9.514,
+    "company": 0.3004,
+    "quiet_tonality": 0.1003,
+    "quiet_centroid": 0.436,
+    "log_seconds": 1.539
+  },
+  "screen": {
+    "cut": -2.003,
+    "all": {
+      "young": {
+        "mean": 0.8462,
+        "ci95": [
+          0.7628,
+          0.9167
+        ],
+        "people": 78,
+        "recordings": 124
+      },
+      "adult": {
+        "mean": 0.1568,
+        "ci95": [
+          0.1294,
+          0.1856
+        ],
+        "people": 523,
+        "recordings": 1533
+      },
+      "auc": 0.942
+    },
+    "macaulay": {
+      "young": {
+        "mean": 0.8421,
+        "ci95": [
+          0.7456,
+          0.9298
+        ],
+        "people": 57,
+        "recordings": 75
+      },
+      "adult": {
+        "mean": 0.171,
+        "ci95": [
+          0.1374,
+          0.2067
+        ],
+        "people": 342,
+        "recordings": 1134
+      },
+      "auc": 0.9153
+    },
+    "second": {
+      "young": {
+        "mean": 0.8571,
+        "ci95": [
+          0.7143,
+          1.0
+        ],
+        "people": 21,
+        "recordings": 49
+      },
+      "adult": {
+        "mean": 0.1301,
+        "ci95": [
+          0.08587,
+          0.178
+        ],
+        "people": 181,
+        "recordings": 399
+      },
+      "auc": 0.9817
+    },
+    "winter": {
+      "young": {
+        "people": 2
+      },
+      "adult": {
+        "mean": 0.08123,
+        "ci95": [
+          0.04919,
+          0.1172
+        ],
+        "people": 183,
+        "recordings": 399
+      }
+    },
+    "pre_laying": {
+      "young": {
+        "people": 3
+      },
+      "adult": {
+        "mean": 0.09418,
+        "ci95": [
+          0.05718,
+          0.136
+        ],
+        "people": 180,
+        "recordings": 352
+      }
+    },
+    "eggs_and_nestlings": {
+      "young": {
+        "mean": 0.8235,
+        "ci95": [
+          0.6471,
+          1.0
+        ],
+        "people": 17,
+        "recordings": 25
+      },
+      "adult": {
+        "mean": 0.2108,
+        "ci95": [
+          0.153,
+          0.2705
+        ],
+        "people": 160,
+        "recordings": 297
+      },
+      "auc": 0.9323
+    },
+    "dependent_young": {
+      "young": {
+        "mean": 0.9048,
+        "ci95": [
+          0.8254,
+          0.9683
+        ],
+        "people": 63,
+        "recordings": 88
+      },
+      "adult": {
+        "mean": 0.2602,
+        "ci95": [
+          0.1949,
+          0.3242
+        ],
+        "people": 145,
+        "recordings": 254
+      },
+      "auc": 0.9306
+    },
+    "autumn": {
+      "young": {
+        "people": 4
+      },
+      "adult": {
+        "mean": 0.1516,
+        "ci95": [
+          0.09743,
+          0.2118
+        ],
+        "people": 121,
+        "recordings": 231
+      }
+    }
+  },
+  "positive_control": {
+    "by_stage": {
+      "winter": {
+        "mean": 0.08336,
+        "ci95": [
+          0.06181,
+          0.1063
+        ],
+        "people": 462,
+        "recordings": 1391
+      },
+      "pre_laying": {
+        "mean": 0.07348,
+        "ci95": [
+          0.04944,
+          0.09955
+        ],
+        "people": 377,
+        "recordings": 784
+      },
+      "eggs_and_nestlings": {
+        "mean": 0.2038,
+        "ci95": [
+          0.1678,
+          0.2418
+        ],
+        "people": 355,
+        "recordings": 738
+      },
+      "dependent_young": {
+        "mean": 0.3204,
+        "ci95": [
+          0.2767,
+          0.3639
+        ],
+        "people": 383,
+        "recordings": 837
+      },
+      "autumn": {
+        "mean": 0.1321,
+        "ci95": [
+          0.1022,
+          0.1627
+        ],
+        "people": 393,
+        "recordings": 1048
+      }
+    },
+    "dependent_young_minus_winter": {
+      "effect": 0.2097,
+      "ci95": [
+        0.123,
+        0.3526
+      ],
+      "se": 0.06644,
+      "people": 123,
+      "days": 1898,
+      "p": 9.999e-05
+    },
+    "eggs_and_nestlings_minus_winter": {
+      "effect": 0.1393,
+      "ci95": [
+        0.08279,
+        0.2315
+      ],
+      "se": 0.03966,
+      "people": 115,
+      "days": 1801,
+      "p": 9.999e-05
+    },
+    "pre_laying_minus_winter": {
+      "effect": -0.002952,
+      "ci95": [
+        -0.03252,
+        0.02896
+      ],
+      "se": 0.01547,
+      "people": 143,
+      "days": 1828,
+      "p": 0.8436
+    },
+    "background_by_stage": {
+      "winter": {
+        "mean": 0.07682,
+        "ci95": [
+          0.04949,
+          0.1053
+        ],
+        "people": 297,
+        "recordings": 605
+      },
+      "pre_laying": {
+        "mean": 0.09509,
+        "ci95": [
+          0.06333,
+          0.1292
+        ],
+        "people": 264,
+        "recordings": 465
+      },
+      "eggs_and_nestlings": {
+        "mean": 0.1677,
+        "ci95": [
+          0.1263,
+          0.2145
+        ],
+        "people": 230,
+        "recordings": 420
+      },
+      "dependent_young": {
+        "mean": 0.2396,
+        "ci95": [
+          0.1913,
+          0.2889
+        ],
+        "people": 247,
+        "recordings": 441
+      },
+      "autumn": {
+        "mean": 0.07284,
+        "ci95": [
+          0.04729,
+          0.1011
+        ],
+        "people": 286,
+        "recordings": 576
+      }
+    },
+    "background_dependent_young_minus_winter": {
+      "effect": 0.1909,
+      "ci95": [
+        0.1141,
+        0.3119
+      ],
+      "se": 0.04976,
+      "people": 73,
+      "days": 993,
+      "p": 9.999e-05
+    },
+    "found": false
+  },
+  "development": {
+    "season": {
+      "duration": {
+        "effect": 0.1373,
+        "ci95": [
+          -0.03403,
+          0.3235
+        ],
+        "se": 0.09022,
+        "people": 116,
+        "days": 1183,
+        "p": 0.1135,
+        "p_holm": 0.454
+      },
+      "pitch": {
+        "effect": -0.01099,
+        "ci95": [
+          -0.2195,
+          0.1897
+        ],
+        "se": 0.1036,
+        "people": 114,
+        "days": 1135,
+        "p": 0.9065,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.151,
+        "ci95": [
+          0.00825,
+          0.2983
+        ],
+        "se": 0.07319,
+        "people": 116,
+        "days": 1183,
+        "p": 0.0348,
+        "p_holm": 0.174
+      },
+      "spacing": {
+        "effect": 0.005111,
+        "ci95": [
+          -0.2009,
+          0.2139
+        ],
+        "se": 0.1035,
+        "people": 71,
+        "days": 669,
+        "p": 0.9611,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": -0.01948,
+        "ci95": [
+          -0.2189,
+          0.1747
+        ],
+        "se": 0.09924,
+        "people": 79,
+        "days": 722,
+        "p": 0.8555,
+        "p_holm": 1.0
+      }
+    },
+    "season_unadjusted": {
+      "duration": {
+        "effect": 0.1184,
+        "ci95": [
+          -0.06232,
+          0.3024
+        ],
+        "se": 0.09217,
+        "people": 116,
+        "days": 1183,
+        "p": 0.1996,
+        "p_holm": 0.7983
+      },
+      "pitch": {
+        "effect": -0.01089,
+        "ci95": [
+          -0.2122,
+          0.185
+        ],
+        "se": 0.1022,
+        "people": 114,
+        "days": 1135,
+        "p": 0.9073,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.1448,
+        "ci95": [
+          0.002392,
+          0.2932
+        ],
+        "se": 0.07376,
+        "people": 116,
+        "days": 1183,
+        "p": 0.0419,
+        "p_holm": 0.2095
+      },
+      "spacing": {
+        "effect": -0.03469,
+        "ci95": [
+          -0.2498,
+          0.1828
+        ],
+        "se": 0.1085,
+        "people": 71,
+        "days": 669,
+        "p": 0.7664,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": 0.006286,
+        "ci95": [
+          -0.1934,
+          0.2073
+        ],
+        "se": 0.101,
+        "people": 79,
+        "days": 722,
+        "p": 0.9538,
+        "p_holm": 1.0
+      }
+    },
+    "season_no_begging_screen": {
+      "duration": {
+        "effect": 0.242,
+        "ci95": [
+          0.08215,
+          0.4054
+        ],
+        "se": 0.08184,
+        "people": 131,
+        "days": 1314,
+        "p": 0.0044,
+        "p_holm": 0.022
+      },
+      "pitch": {
+        "effect": -0.0954,
+        "ci95": [
+          -0.3212,
+          0.1031
+        ],
+        "se": 0.1078,
+        "people": 128,
+        "days": 1255,
+        "p": 0.3049,
+        "p_holm": 0.6965
+      },
+      "harshness": {
+        "effect": 0.1617,
+        "ci95": [
+          0.03354,
+          0.2903
+        ],
+        "se": 0.06537,
+        "people": 131,
+        "days": 1314,
+        "p": 0.017,
+        "p_holm": 0.06799
+      },
+      "spacing": {
+        "effect": 0.12,
+        "ci95": [
+          -0.08546,
+          0.3257
+        ],
+        "se": 0.1042,
+        "people": 82,
+        "days": 764,
+        "p": 0.2322,
+        "p_holm": 0.6965
+      },
+      "calls_per_bout": {
+        "effect": -0.09624,
+        "ci95": [
+          -0.275,
+          0.08717
+        ],
+        "se": 0.09163,
+        "people": 90,
+        "days": 825,
+        "p": 0.3389,
+        "p_holm": 0.6965
+      }
+    },
+    "season_one_crow": {
+      "duration": {
+        "effect": 0.07555,
+        "ci95": [
+          -0.1091,
+          0.2612
+        ],
+        "se": 0.0943,
+        "people": 102,
+        "days": 989,
+        "p": 0.4289,
+        "p_holm": 1.0
+      },
+      "pitch": {
+        "effect": -0.03386,
+        "ci95": [
+          -0.2574,
+          0.1951
+        ],
+        "se": 0.1171,
+        "people": 101,
+        "days": 950,
+        "p": 0.738,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.1265,
+        "ci95": [
+          -0.02263,
+          0.2846
+        ],
+        "se": 0.07779,
+        "people": 102,
+        "days": 989,
+        "p": 0.1089,
+        "p_holm": 0.5444
+      },
+      "spacing": {
+        "effect": -0.03627,
+        "ci95": [
+          -0.2432,
+          0.1652
+        ],
+        "se": 0.1039,
+        "people": 64,
+        "days": 575,
+        "p": 0.7644,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": -0.06847,
+        "ci95": [
+          -0.2758,
+          0.1291
+        ],
+        "se": 0.1035,
+        "people": 68,
+        "days": 608,
+        "p": 0.5474,
+        "p_holm": 1.0
+      }
+    },
+    "season_same_place": {
+      "duration": {
+        "effect": 0.1485,
+        "ci95": [
+          -0.06196,
+          0.3505
+        ],
+        "se": 0.1058,
+        "people": 91,
+        "days": 1183,
+        "p": 0.1381,
+        "p_holm": 0.5523
+      },
+      "pitch": {
+        "effect": -0.01164,
+        "ci95": [
+          -0.2591,
+          0.2341
+        ],
+        "se": 0.1251,
+        "people": 90,
+        "days": 1135,
+        "p": 0.9138,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.2282,
+        "ci95": [
+          0.06695,
+          0.386
+        ],
+        "se": 0.08048,
+        "people": 91,
+        "days": 1183,
+        "p": 0.0034,
+        "p_holm": 0.017
+      },
+      "spacing": {
+        "effect": 0.05247,
+        "ci95": [
+          -0.2087,
+          0.3065
+        ],
+        "se": 0.1337,
+        "people": 54,
+        "days": 669,
+        "p": 0.6926,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": -0.09788,
+        "ci95": [
+          -0.3474,
+          0.1473
+        ],
+        "se": 0.1257,
+        "people": 57,
+        "days": 722,
+        "p": 0.4572,
+        "p_holm": 1.0
+      }
+    },
+    "season_same_winter": {
+      "duration": {
+        "effect": 0.1575,
+        "ci95": [
+          -0.1021,
+          0.4181
+        ],
+        "se": 0.1337,
+        "people": 80,
+        "days": 1183,
+        "p": 0.1954,
+        "p_holm": 0.7815
+      },
+      "pitch": {
+        "effect": -0.04763,
+        "ci95": [
+          -0.3816,
+          0.2699
+        ],
+        "se": 0.1651,
+        "people": 79,
+        "days": 1135,
+        "p": 0.7508,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.2005,
+        "ci95": [
+          -0.02194,
+          0.4248
+        ],
+        "se": 0.1141,
+        "people": 80,
+        "days": 1183,
+        "p": 0.06419,
+        "p_holm": 0.321
+      },
+      "spacing": {
+        "effect": -0.1006,
+        "ci95": [
+          -0.4361,
+          0.2446
+        ],
+        "se": 0.1781,
+        "people": 41,
+        "days": 669,
+        "p": 0.546,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": 0.08592,
+        "ci95": [
+          -0.1935,
+          0.3823
+        ],
+        "se": 0.1492,
+        "people": 44,
+        "days": 722,
+        "p": 0.5897,
+        "p_holm": 1.0
+      }
+    },
+    "season_no_latitude_shift": {
+      "duration": {
+        "effect": 0.09821,
+        "ci95": [
+          -0.08875,
+          0.2904
+        ],
+        "se": 0.09687,
+        "people": 106,
+        "days": 1185,
+        "p": 0.2878,
+        "p_holm": 0.7859
+      },
+      "pitch": {
+        "effect": -0.2134,
+        "ci95": [
+          -0.4007,
+          -0.01851
+        ],
+        "se": 0.0979,
+        "people": 103,
+        "days": 1136,
+        "p": 0.028,
+        "p_holm": 0.112
+      },
+      "harshness": {
+        "effect": 0.216,
+        "ci95": [
+          0.06224,
+          0.3771
+        ],
+        "se": 0.08013,
+        "people": 106,
+        "days": 1185,
+        "p": 0.0032,
+        "p_holm": 0.016
+      },
+      "spacing": {
+        "effect": 0.121,
+        "ci95": [
+          -0.08177,
+          0.3225
+        ],
+        "se": 0.1047,
+        "people": 72,
+        "days": 661,
+        "p": 0.262,
+        "p_holm": 0.7859
+      },
+      "calls_per_bout": {
+        "effect": -0.01524,
+        "ci95": [
+          -0.2338,
+          0.2002
+        ],
+        "se": 0.1101,
+        "people": 79,
+        "days": 716,
+        "p": 0.8844,
+        "p_holm": 0.8844
+      }
+    },
+    "season_steeper_latitude_shift": {
+      "duration": {
+        "effect": 0.1871,
+        "ci95": [
+          0.03475,
+          0.3494
+        ],
+        "se": 0.08057,
+        "people": 127,
+        "days": 1184,
+        "p": 0.0246,
+        "p_holm": 0.09839
+      },
+      "pitch": {
+        "effect": 0.02603,
+        "ci95": [
+          -0.1592,
+          0.2008
+        ],
+        "se": 0.09301,
+        "people": 124,
+        "days": 1134,
+        "p": 0.7705,
+        "p_holm": 1.0
+      },
+      "harshness": {
+        "effect": 0.173,
+        "ci95": [
+          0.04261,
+          0.3052
+        ],
+        "se": 0.06745,
+        "people": 127,
+        "days": 1184,
+        "p": 0.0127,
+        "p_holm": 0.06349
+      },
+      "spacing": {
+        "effect": 0.06266,
+        "ci95": [
+          -0.1365,
+          0.2573
+        ],
+        "se": 0.1008,
+        "people": 80,
+        "days": 679,
+        "p": 0.5546,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": -0.06868,
+        "ci95": [
+          -0.2633,
+          0.1218
+        ],
+        "se": 0.09647,
+        "people": 89,
+        "days": 730,
+        "p": 0.4883,
+        "p_holm": 1.0
+      }
+    },
+    "season_recording_itself": {
+      "brightness": {
+        "effect": -0.01755,
+        "ci95": [
+          -0.1576,
+          0.1196
+        ],
+        "se": 0.07095,
+        "people": 116,
+        "days": 1183,
+        "p": 0.8023,
+        "p_holm": 1.0
+      },
+      "snr": {
+        "effect": 0.107,
+        "ci95": [
+          -0.0352,
+          0.2526
+        ],
+        "se": 0.07448,
+        "people": 116,
+        "days": 1183,
+        "p": 0.1518,
+        "p_holm": 0.9107
+      },
+      "company": {
+        "effect": -0.05225,
+        "ci95": [
+          -0.1939,
+          0.09106
+        ],
+        "se": 0.07282,
+        "people": 116,
+        "days": 1183,
+        "p": 0.5071,
+        "p_holm": 1.0
+      },
+      "log_seconds": {
+        "effect": 0.01775,
+        "ci95": [
+          -0.1115,
+          0.1453
+        ],
+        "se": 0.06502,
+        "people": 116,
+        "days": 1183,
+        "p": 0.7744,
+        "p_holm": 1.0
+      },
+      "quiet_tonality": {
+        "effect": 0.02065,
+        "ci95": [
+          -0.1566,
+          0.1822
+        ],
+        "se": 0.0853,
+        "people": 116,
+        "days": 1183,
+        "p": 0.7989,
+        "p_holm": 1.0
+      },
+      "quiet_centroid": {
+        "effect": 0.005751,
+        "ci95": [
+          -0.3309,
+          0.2461
+        ],
+        "se": 0.1489,
+        "people": 116,
+        "days": 1183,
+        "p": 0.9632,
+        "p_holm": 1.0
+      }
+    },
+    "dawn": {
+      "duration": {
+        "effect": -0.05892,
+        "ci95": [
+          -0.2297,
+          0.1194
+        ],
+        "se": 0.08984,
+        "people": 96,
+        "days": 1224,
+        "p": 0.5244,
+        "p_holm": 1.0
+      },
+      "pitch": {
+        "effect": 0.2591,
+        "ci95": [
+          0.07414,
+          0.4418
+        ],
+        "se": 0.09343,
+        "people": 91,
+        "days": 1180,
+        "p": 0.005899,
+        "p_holm": 0.0295
+      },
+      "harshness": {
+        "effect": -0.08672,
+        "ci95": [
+          -0.2528,
+          0.08299
+        ],
+        "se": 0.08589,
+        "people": 96,
+        "days": 1224,
+        "p": 0.3294,
+        "p_holm": 1.0
+      },
+      "spacing": {
+        "effect": -0.006126,
+        "ci95": [
+          -0.2846,
+          0.2903
+        ],
+        "se": 0.1476,
+        "people": 61,
+        "days": 690,
+        "p": 0.9645,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": 0.05869,
+        "ci95": [
+          -0.1738,
+          0.3
+        ],
+        "se": 0.1227,
+        "people": 64,
+        "days": 736,
+        "p": 0.6168,
+        "p_holm": 1.0
+      }
+    },
+    "dawn_unadjusted": {
+      "duration": {
+        "effect": -0.07864,
+        "ci95": [
+          -0.2702,
+          0.1302
+        ],
+        "se": 0.1038,
+        "people": 96,
+        "days": 1224,
+        "p": 0.4184,
+        "p_holm": 1.0
+      },
+      "pitch": {
+        "effect": 0.2184,
+        "ci95": [
+          0.03745,
+          0.4012
+        ],
+        "se": 0.09159,
+        "people": 91,
+        "days": 1180,
+        "p": 0.0181,
+        "p_holm": 0.09049
+      },
+      "harshness": {
+        "effect": -0.08111,
+        "ci95": [
+          -0.2501,
+          0.09023
+        ],
+        "se": 0.08799,
+        "people": 96,
+        "days": 1224,
+        "p": 0.3691,
+        "p_holm": 1.0
+      },
+      "spacing": {
+        "effect": -0.06174,
+        "ci95": [
+          -0.3361,
+          0.2399
+        ],
+        "se": 0.1461,
+        "people": 61,
+        "days": 690,
+        "p": 0.6583,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": 0.1211,
+        "ci95": [
+          -0.1124,
+          0.3657
+        ],
+        "se": 0.1226,
+        "people": 64,
+        "days": 736,
+        "p": 0.3078,
+        "p_holm": 1.0
+      }
+    },
+    "dawn_one_crow": {
+      "duration": {
+        "effect": -0.06777,
+        "ci95": [
+          -0.2774,
+          0.1423
+        ],
+        "se": 0.108,
+        "people": 83,
+        "days": 1023,
+        "p": 0.5448,
+        "p_holm": 1.0
+      },
+      "pitch": {
+        "effect": 0.2313,
+        "ci95": [
+          0.0208,
+          0.4467
+        ],
+        "se": 0.1083,
+        "people": 80,
+        "days": 984,
+        "p": 0.0229,
+        "p_holm": 0.1145
+      },
+      "harshness": {
+        "effect": -0.155,
+        "ci95": [
+          -0.3292,
+          0.01458
+        ],
+        "se": 0.08654,
+        "people": 83,
+        "days": 1023,
+        "p": 0.1079,
+        "p_holm": 0.3237
+      },
+      "spacing": {
+        "effect": 0.1067,
+        "ci95": [
+          -0.191,
+          0.4154
+        ],
+        "se": 0.1552,
+        "people": 53,
+        "days": 593,
+        "p": 0.5052,
+        "p_holm": 1.0
+      },
+      "calls_per_bout": {
+        "effect": 0.241,
+        "ci95": [
+          -0.01697,
+          0.4865
+        ],
+        "se": 0.1273,
+        "people": 55,
+        "days": 624,
+        "p": 0.05049,
+        "p_holm": 0.202
+      }
+    },
+    "dawn_recording_itself": {
+      "brightness": {
+        "effect": 0.06502,
+        "ci95": [
+          -0.08811,
+          0.2271
+        ],
+        "se": 0.08011,
+        "people": 96,
+        "days": 1224,
+        "p": 0.4014,
+        "p_holm": 1.0
+      },
+      "snr": {
+        "effect": 0.06282,
+        "ci95": [
+          -0.08972,
+          0.2127
+        ],
+        "se": 0.07784,
+        "people": 96,
+        "days": 1224,
+        "p": 0.4638,
+        "p_holm": 1.0
+      },
+      "company": {
+        "effect": -0.06362,
+        "ci95": [
+          -0.2691,
+          0.1372
+        ],
+        "se": 0.1019,
+        "people": 96,
+        "days": 1224,
+        "p": 0.4964,
+        "p_holm": 1.0
+      },
+      "log_seconds": {
+        "effect": -0.1467,
+        "ci95": [
+          -0.2913,
+          -0.006217
+        ],
+        "se": 0.07284,
+        "people": 96,
+        "days": 1224,
+        "p": 0.05599,
+        "p_holm": 0.336
+      },
+      "quiet_tonality": {
+        "effect": 0.08338,
+        "ci95": [
+          -0.08566,
+          0.2476
+        ],
+        "se": 0.08427,
+        "people": 96,
+        "days": 1224,
+        "p": 0.3373,
+        "p_holm": 1.0
+      },
+      "quiet_centroid": {
+        "effect": 0.04032,
+        "ci95": [
+          -0.1492,
+          0.2285
+        ],
+        "se": 0.09407,
+        "people": 96,
+        "days": 1224,
+        "p": 0.6537,
+        "p_holm": 1.0
+      }
+    },
+    "evening": {
+      "duration": {
+        "effect": -0.2552,
+        "ci95": [
+          -0.5321,
+          0.002998
+        ],
+        "se": 0.1377,
+        "people": 46,
+        "days": 850,
+        "p": 0.07109,
+        "p_holm": 0.3555
+      },
+      "pitch": {
+        "effect": 0.2941,
+        "ci95": [
+          -0.07276,
+          0.706
+        ],
+        "se": 0.1996,
+        "people": 45,
+        "days": 816,
+        "p": 0.07739,
+        "p_holm": 0.3555
+      },
+      "harshness": {
+        "effect": -0.1557,
+        "ci95": [
+          -0.3988,
+          0.09721
+        ],
+        "se": 0.1258,
+        "people": 46,
+        "days": 850,
+        "p": 0.2387,
+        "p_holm": 0.716
+      },
+      "spacing": {
+        "effect": -0.1646,
+        "ci95": [
+          -0.6639,
+          0.2961
+        ],
+        "se": 0.2465,
+        "people": 28,
+        "days": 473,
+        "p": 0.4608,
+        "p_holm": 0.716
+      },
+      "calls_per_bout": {
+        "effect": -0.1655,
+        "ci95": [
+          -0.4854,
+          0.1597
+        ],
+        "se": 0.164,
+        "people": 33,
+        "days": 516,
+        "p": 0.3265,
+        "p_holm": 0.716
+      }
+    }
+  },
+  "transplant": {
+    "season": {
+      "equal": {
+        "excerpts": 194,
+        "recovered": {
+          "winter": 0.84,
+          "breeding": 0.7333
+        },
+        "duration": {
+          "raw": {
+            "bias": -0.003256,
+            "ci95": [
+              -0.05509,
+              0.04858
+            ],
+            "n": 194
+          },
+          "adjusted": {
+            "bias": -0.000754,
+            "ci95": [
+              -0.0765,
+              0.07499
+            ],
+            "n": 194
+          }
+        },
+        "pitch": {
+          "raw": {
+            "bias": 0.03589,
+            "ci95": [
+              -0.03324,
+              0.105
+            ],
+            "n": 181
+          },
+          "adjusted": {
+            "bias": 0.01435,
+            "ci95": [
+              -0.05969,
+              0.08839
+            ],
+            "n": 181
+          }
+        },
+        "harshness": {
+          "raw": {
+            "bias": -0.07325,
+            "ci95": [
+              -0.14,
+              -0.006544
+            ],
+            "n": 194
+          },
+          "adjusted": {
+            "bias": -0.06543,
+            "ci95": [
+              -0.1334,
+              0.002496
+            ],
+            "n": 194
+          }
+        },
+        "spacing": {
+          "raw": {
+            "bias": -0.04436,
+            "ci95": [
+              -0.1299,
+              0.04119
+            ],
+            "n": 117
+          },
+          "adjusted": {
+            "bias": -0.01719,
+            "ci95": [
+              -0.1103,
+              0.07592
+            ],
+            "n": 117
+          }
+        },
+        "calls_per_bout": {
+          "raw": {
+            "bias": 0.009545,
+            "ci95": [
+              -0.03814,
+              0.05723
+            ],
+            "n": 118
+          },
+          "adjusted": {
+            "bias": 0.02074,
+            "ci95": [
+              -0.04115,
+              0.08262
+            ],
+            "n": 118
+          }
+        }
+      },
+      "observed": {
+        "excerpts": 195,
+        "recovered": {
+          "winter": 0.83,
+          "breeding": 0.7467
+        },
+        "duration": {
+          "raw": {
+            "bias": -0.02407,
+            "ci95": [
+              -0.07425,
+              0.02612
+            ],
+            "n": 195
+          },
+          "adjusted": {
+            "bias": -0.01662,
+            "ci95": [
+              -0.0888,
+              0.05555
+            ],
+            "n": 195
+          }
+        },
+        "pitch": {
+          "raw": {
+            "bias": 0.02667,
+            "ci95": [
+              -0.04099,
+              0.09434
+            ],
+            "n": 183
+          },
+          "adjusted": {
+            "bias": 0.00165,
+            "ci95": [
+              -0.07159,
+              0.07489
+            ],
+            "n": 183
+          }
+        },
+        "harshness": {
+          "raw": {
+            "bias": -0.09046,
+            "ci95": [
+              -0.1584,
+              -0.0225
+            ],
+            "n": 195
+          },
+          "adjusted": {
+            "bias": -0.08085,
+            "ci95": [
+              -0.1507,
+              -0.011
+            ],
+            "n": 195
+          }
+        },
+        "spacing": {
+          "raw": {
+            "bias": -0.01515,
+            "ci95": [
+              -0.03575,
+              0.005456
+            ],
+            "n": 116
+          },
+          "adjusted": {
+            "bias": 0.02453,
+            "ci95": [
+              -0.006471,
+              0.05553
+            ],
+            "n": 116
+          }
+        },
+        "calls_per_bout": {
+          "raw": {
+            "bias": -0.007602,
+            "ci95": [
+              -0.07665,
+              0.06144
+            ],
+            "n": 118
+          },
+          "adjusted": {
+            "bias": 0.002363,
+            "ci95": [
+              -0.07416,
+              0.07888
+            ],
+            "n": 118
+          }
+        }
+      }
+    },
+    "hour": {
+      "equal": {
+        "excerpts": 192,
+        "recovered": {
+          "day": 0.8067,
+          "dawn": 0.7433
+        },
+        "duration": {
+          "raw": {
+            "bias": -0.01091,
+            "ci95": [
+              -0.05793,
+              0.03611
+            ],
+            "n": 192
+          },
+          "adjusted": {
+            "bias": -0.01864,
+            "ci95": [
+              -0.07502,
+              0.03774
+            ],
+            "n": 192
+          }
+        },
+        "pitch": {
+          "raw": {
+            "bias": 0.02933,
+            "ci95": [
+              -0.03709,
+              0.09575
+            ],
+            "n": 182
+          },
+          "adjusted": {
+            "bias": 0.0184,
+            "ci95": [
+              -0.05162,
+              0.08841
+            ],
+            "n": 182
+          }
+        },
+        "harshness": {
+          "raw": {
+            "bias": -0.04873,
+            "ci95": [
+              -0.1039,
+              0.006426
+            ],
+            "n": 192
+          },
+          "adjusted": {
+            "bias": -0.02016,
+            "ci95": [
+              -0.07613,
+              0.03582
+            ],
+            "n": 192
+          }
+        },
+        "spacing": {
+          "raw": {
+            "bias": 0.01803,
+            "ci95": [
+              -0.05531,
+              0.09137
+            ],
+            "n": 110
+          },
+          "adjusted": {
+            "bias": -0.001468,
+            "ci95": [
+              -0.08841,
+              0.08547
+            ],
+            "n": 110
+          }
+        },
+        "calls_per_bout": {
+          "raw": {
+            "bias": 0.02662,
+            "ci95": [
+              -0.05934,
+              0.1126
+            ],
+            "n": 112
+          },
+          "adjusted": {
+            "bias": 0.06992,
+            "ci95": [
+              -0.01492,
+              0.1548
+            ],
+            "n": 112
+          }
+        }
+      },
+      "observed": {
+        "excerpts": 188,
+        "recovered": {
+          "day": 0.79,
+          "dawn": 0.7533
+        },
+        "duration": {
+          "raw": {
+            "bias": -0.01156,
+            "ci95": [
+              -0.05885,
+              0.03574
+            ],
+            "n": 188
+          },
+          "adjusted": {
+            "bias": -0.01172,
+            "ci95": [
+              -0.06932,
+              0.04589
+            ],
+            "n": 188
+          }
+        },
+        "pitch": {
+          "raw": {
+            "bias": 0.06202,
+            "ci95": [
+              -0.01886,
+              0.1429
+            ],
+            "n": 179
+          },
+          "adjusted": {
+            "bias": 0.04815,
+            "ci95": [
+              -0.03661,
+              0.1329
+            ],
+            "n": 179
+          }
+        },
+        "harshness": {
+          "raw": {
+            "bias": -0.07073,
+            "ci95": [
+              -0.1193,
+              -0.02213
+            ],
+            "n": 188
+          },
+          "adjusted": {
+            "bias": -0.02326,
+            "ci95": [
+              -0.07436,
+              0.02783
+            ],
+            "n": 188
+          }
+        },
+        "spacing": {
+          "raw": {
+            "bias": 0.01932,
+            "ci95": [
+              -0.05687,
+              0.09551
+            ],
+            "n": 110
+          },
+          "adjusted": {
+            "bias": 0.03421,
+            "ci95": [
+              -0.0553,
+              0.1237
+            ],
+            "n": 110
+          }
+        },
+        "calls_per_bout": {
+          "raw": {
+            "bias": 0.01893,
+            "ci95": [
+              -0.06897,
+              0.1068
+            ],
+            "n": 112
+          },
+          "adjusted": {
+            "bias": 0.05084,
+            "ci95": [
+              -0.03603,
+              0.1377
+            ],
+            "n": 112
+          }
+        }
+      }
+    }
+  },
+  "annual_curve": {
+    "duration": {
+      "height": 0.2358,
+      "highest_day": 209,
+      "lowest_day": 353
+    },
+    "pitch": {
+      "height": 0.1695,
+      "highest_day": 333,
+      "lowest_day": 79
+    },
+    "harshness": {
+      "height": 0.4957,
+      "highest_day": 218,
+      "lowest_day": 342
+    },
+    "spacing": {
+      "height": 0.3927,
+      "highest_day": 184,
+      "lowest_day": 315
+    },
+    "calls_per_bout": {
+      "height": 0.3005,
+      "highest_day": 160,
+      "lowest_day": 58
+    }
+  },
+  "rattle": {
+    "by_stage": {
+      "winter": {
+        "mean": 0.04657,
+        "ci95": [
+          0.02987,
+          0.06557
+        ],
+        "people": 473,
+        "recordings": 1421
+      },
+      "pre_laying": {
+        "mean": 0.1036,
+        "ci95": [
+          0.07637,
+          0.134
+        ],
+        "people": 394,
+        "recordings": 812
+      },
+      "eggs_and_nestlings": {
+        "mean": 0.06295,
+        "ci95": [
+          0.04134,
+          0.08679
+        ],
+        "people": 362,
+        "recordings": 759
+      },
+      "dependent_young": {
+        "mean": 0.02848,
+        "ci95": [
+          0.01426,
+          0.04471
+        ],
+        "people": 388,
+        "recordings": 850
+      },
+      "autumn": {
+        "mean": 0.0557,
+        "ci95": [
+          0.03491,
+          0.07837
+        ],
+        "people": 397,
+        "recordings": 1063
+      }
+    },
+    "dependent_young_minus_winter": {
+      "effect": -0.004042,
+      "ci95": [
+        -0.0222,
+        0.01588
+      ],
+      "se": 0.009247,
+      "people": 126,
+      "days": 1926,
+      "p": 0.6153
+    },
+    "eggs_and_nestlings_minus_winter": {
+      "effect": 0.02659,
+      "ci95": [
+        0.001517,
+        0.06783
+      ],
+      "se": 0.01713,
+      "people": 117,
+      "days": 1837,
+      "p": 0.0218
+    },
+    "pre_laying_minus_winter": {
+      "effect": 0.01833,
+      "ci95": [
+        -0.00241,
+        0.04523
+      ],
+      "se": 0.01211,
+      "people": 148,
+      "days": 1869,
+      "p": 0.1163
+    }
+  }
+}
