@@ -18,9 +18,10 @@ These recordings do not show that a crow changes its voice in flight.
 
 ## What was tested
 
-The written remarks were shuffled and read without audio, species field, tags
-or names, and each caller was marked flying, perched, both or unclear. Labels
-were committed before any audio was fetched. After a cap of 12 per person,
+The written remarks were shuffled and read without audio, tags or the
+recordist, though many remarks name the species themselves. Each caller was
+marked flying, perched, both or unclear. Labels were committed before any audio
+was fetched. After a cap of 12 per person,
 species and class, 388 recordings were eligible and 329 from 118 people gave a
 usable call: 193 flying, 136 perched. Training used 618 corpus recordings from
 280 other people. Their remarks were read the same way.
