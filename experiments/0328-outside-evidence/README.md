@@ -1,16 +1,26 @@
 # 0328 · When a known bird calls, does the sound of the call decide whether another bird answers?
 
-**Not in any way this test could find. Rooks do answer each other, fast, but
-the sound of the call did not tell which calls would be answered.** On 14 birds
+**No strong effect, and a moderate one could have been missed. Another rook
+often calls within half a second, and the sound of the call did not tell which
+calls were followed.** *(The [audit](AUDIT.md) changed this headline. It first
+read "Not in any way this test could find", without saying how much the test
+could miss.)* On 14 birds
 kept out of every choice, an answered call outscored an unanswered one by the
 same bird in the same recording 50.2% of the time (95% interval 44.7 to 54.5%,
 p = 0.46, 221 answers). Chance is 50%, and the bar was 56%. The second before
-the call, with no bird in it, scored 52.8%.
+the call, with no rook labelled in it, scored 52.8%.
 
-The answers themselves are clear. After a bird broke at least five quiet
+About four in ten of the "answers" are calls that equally long quiet would also
+bring. Allowing for that, the sound would have to pick out the real answers
+about 70% of the time for this test to find it four times in five.
+
+The quick calls by others are clear. After a bird broke at least five quiet
 seconds, another bird called within two seconds 21% of the time, against 7% in
 equally long quiet gaps. About six in seven of the extra answers come in the first half
-second, at seven times the usual rate.
+second, at seven times the usual rate. Four in ten of the calls within two
+seconds carry the label "several at once", which does not say who called. With
+named birds only, on both sides of the comparison, the excess is 7 points (3
+to 11) and not 15.
 
 These are captive rooks, close relatives of crows, not crows. What is new for
 this project is that a person watched the birds and wrote down who called.
@@ -18,7 +28,7 @@ this project is that a person watched the birds and wrote down who called.
 [Plan](PLAN.md), committed before any call was linked to what followed ·
 [Results](results.json) · [Rehearsal](rehearsal.json) · [Choice on
 development birds](chosen.json) · [Later looks](exploratory.json) · [Second
-routes](audit.json)
+routes](audit.json) · [Outside audit](AUDIT.md)
 
 ## What was compared
 
@@ -46,15 +56,18 @@ trained only on other birds.
 | Rule from colony A, scored on colony B | 51.5% | 44.1 to 59.6% | 0.36 | 98 |
 | Both halves, 21 birds with answers, each scored by the others | 52.8% | 47.9 to 56.2% | 0.05 | 350 |
 | Loudness alone | 51.0% | 43.4 to 57.0% | 0.35 | 221 |
-| **What was going on before the call, no sound** | **61.0%** | **52.3 to 67.7%** | **0.0005** | **221** |
+| **All the removed covariates: recent activity, the observer's notes, loudness, background level** | **61.0%** | **52.3 to 67.7%** | **0.0005** | **221** |
+| Recent activity only (audit) | 59.3% | 51.5 to 65.3% | 0.001 | 221 |
 
 All four parts of the bar failed. The row for both halves includes the
 development birds, whose 59.8% was the best of nine recipes and did not hold
 up.
 
-The last row was a planned comparison. It comes from how busy the aviary was:
-calls were answered more when other birds had called recently. That may be one
-bird prompting the next, or everyone reacting to the same thing.
+The row of covariates was a planned comparison. Recent activity alone gives most
+of it: calls were answered more when other birds had called recently. The
+observer's notes alone give 58.3%, and loudness and background alone 49.2%.
+Recent activity is not special to answers. The audit found that recent calling predicts a
+call after five seconds of *silence* about as well (58.9%, 56.0 to 62.2%).
 
 ## Could the test have seen an effect?
 
@@ -71,7 +84,11 @@ bird prompting the next, or everyone reacting to the same thing.
 | How often the full bar was met | 0.5% | 21% | 57% | 86% | 99% |
 
 The plan guessed that 57 to 58% would be found four times in five. That was too
-hopeful; it takes about 63%. A weak influence of sound remains possible.
+hopeful; it takes about 63%. This table lets sound drive every answer,
+including those expected by chance. When the audit let it drive only the
+answers beyond chance, a true 63% was found 37% of the time, 68% was found 66%
+and 72% was found 92%. An effect whose direction differs from bird to bird
+would nearly always be missed (a true 68% was found 7% of the time).
 
 ## The four questions from labels alone
 
@@ -88,7 +105,8 @@ Each bird counts once. The p values are corrected for asking four questions.
 disturbance (+15), and when answers by several birds at once are left out (+8,
 +3 to +13). Half of the answers within two seconds began within 0.28 s of the
 call's end and 0.66 s of its start. Calls that overlapped the first one were dropped, and there were
-only 29, so most answers were not simultaneous outbursts. A shared trigger
+only 29, so most answers were not simultaneous outbursts. (That count leaves
+out 79 outbursts labelled "several at once" from their start.) A shared trigger
 could still set off one bird after another.
 
 **S2.** The caller called again within five seconds 43% of the time after an
@@ -122,6 +140,12 @@ These were not planned and each needs its own test.
 - **Single properties.** None of 24 stood out after correcting for the number
   tried. The nearest was brightness, 55%, corrected p = 0.06.
 
+- **Quick answers only (audit).** Counting only answers within one second, the
+  held-out birds score 52.9% (46.8 to 57.3%, p = 0.12). All 21 birds score
+  55.9% (49.7 to 60.2%, p = 0.002), but that includes the birds the recipe was
+  chosen on, and it does not clearly beat the second before the call (52.9%).
+  Not settled.
+
 ## Limits
 
 - Two captive colonies of rooks. Nothing here was measured on a crow.
@@ -153,11 +177,14 @@ the main score with separate code, without removing loudness and activity:
 
 ## What changed
 
-Stop looking for an "answer me" sound in single isolated calls, at least one
-shared between birds. This agrees with the null results of
+Do not build on an "answer me" sound in single isolated calls. A strong one
+shared between birds is unlikely. A moderate one, or one personal to each bird,
+was not ruled out. *(The audit softened this from "Stop looking".)* This agrees
+with the null results of
 [0119](../0119-do-calls-predict-what-happens-next/README.md) and
 [0320](../0320-do-listeners-react/README.md), now with the caller known. Count
-a call by another bird within about half a second as a likely answer: that is
+a call by another bird within about half a second, not five, as a likely
+answer: that is
 where the extra calls are, and it gives future crow recordings a countable
 response. What had just been happening predicted answers where sound did not, so
 any later test of call meaning should have to beat recent activity first. The

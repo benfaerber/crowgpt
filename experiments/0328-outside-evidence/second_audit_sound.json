@@ -1,0 +1,34 @@
+{
+ "silences": {
+  "answered": {
+   "openings": 250,
+   "call_db": 26.249135730540676,
+   "before_db": 6.471169293085676,
+   "after_db": 32.79416796478759,
+   "before_over_12_db": 0.176,
+   "after_over_12_db": 0.968,
+   "after_within_6_db_of_call": 0.904
+  },
+  "nobody": {
+   "openings": 250,
+   "call_db": 27.947017922409195,
+   "before_db": 6.146381708717584,
+   "after_db": 7.507675997109395,
+   "before_over_12_db": 0.156,
+   "after_over_12_db": 0.216,
+   "after_within_6_db_of_call": 0.18
+  }
+ },
+ "change_of_bird": {
+  "answer_by_named_bird": {
+   "pairs": 114,
+   "median_change_db": 1.6741600551600833,
+   "loudest_microphone_changed": 0.14035087719298245
+  },
+  "same_bird_again": {
+   "pairs": 475,
+   "median_change_db": 0.6390005707429633,
+   "loudest_microphone_changed": 0.06315789473684211
+  }
+ }
+}

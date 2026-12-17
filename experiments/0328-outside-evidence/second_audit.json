@@ -1,0 +1,443 @@
+{
+ "replies": {
+  "any_other_bird": {
+   "points": 0.15148782118128715,
+   "interval": [
+    0.09055103345138228,
+    0.21247769914267653
+   ],
+   "p": 9.99950002499875e-05,
+   "birds": 22,
+   "edges": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+   ],
+   "after": [
+    0.13762057877813505,
+    0.03536977491961415,
+    0.03472668810289389,
+    0.030868167202572346
+   ],
+   "quiet": [
+    0.01959419636069418,
+    0.01693431765034359,
+    0.034231914031645716,
+    0.08186021223224675
+   ]
+  },
+  "named_both_sides": {
+   "points": 0.06749382157029998,
+   "interval": [
+    0.025798587097147593,
+    0.11084960996432772
+   ],
+   "p": 0.004249787510624469,
+   "birds": 22,
+   "edges": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+   ],
+   "after": [
+    0.07717041800643087,
+    0.021864951768488745,
+    0.02765273311897106,
+    0.027009646302250803
+   ],
+   "quiet": [
+    0.018260938964994127,
+    0.01595790239759482,
+    0.032225075513242954,
+    0.07854218150253571
+   ]
+  },
+  "share_of_answers_beyond_chance": {
+   "by_delay": [
+    0.86,
+    0.52,
+    0.01,
+    0.0
+   ],
+   "within_5_s": 0.5740364808453563
+  },
+  "onsets": {
+   "openings": 1667,
+   "median_length": 0.3249999999999318,
+   "chorus_openings": 79,
+   "overlapping_named": 24,
+   "onset_lag_edges": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.8,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ],
+   "second_onsets_per_second": [
+    0.0,
+    30.0,
+    290.0,
+    410.0,
+    610.0,
+    350.0,
+    245.0,
+    160.0,
+    116.0,
+    54.0,
+    33.0
+   ],
+   "onset_lag_median_after_short_calls": 0.4953285000001415,
+   "onset_lag_median_after_long_calls": 0.7032470000001467,
+   "gap_median_after_short_calls": 0.25259699999980967,
+   "gap_median_after_long_calls": 0.15332000000034895
+  }
+ },
+ "primary": {
+  "openings": 1638,
+  "answers": 379,
+  "with_rival": 350,
+  "as_planned": {
+   "score": 0.5015575177863238,
+   "events": 221,
+   "birds": 14,
+   "low": 0.4457724542642934,
+   "high": 0.5466663617131632,
+   "p": 0.45327336331834084,
+   "null_sd": 0.02260169645439181,
+   "control": 0.5277504305848008,
+   "margin_floor": -0.08633374816572871,
+   "passed": false
+  },
+  "without_the_biggest_bird": {
+   "score": 0.5047352192981933,
+   "events": 169,
+   "birds": 13,
+   "low": 0.42767992700142854,
+   "high": 0.5562164005096341,
+   "p": 0.3972055888223553,
+   "null_sd": 0.027122006058993856
+  },
+  "answers_within_0.5_s_held": {
+   "score": 0.521120628793838,
+   "events": 152,
+   "birds": 14,
+   "low": 0.4607281713739492,
+   "high": 0.5623063849022096,
+   "p": 0.20689655172413793,
+   "null_sd": 0.026819433572809886,
+   "control": 0.5247558466617258,
+   "margin_floor": -0.07328333592402511,
+   "passed": false
+  },
+  "answers_within_0.5_s_all_birds": {
+   "score": 0.5554089100242581,
+   "events": 208,
+   "birds": 21,
+   "low": 0.49362994956375544,
+   "high": 0.5896677387938367,
+   "p": 0.0069965017491254375,
+   "null_sd": 0.022735742137333703,
+   "control": 0.5246096830733429,
+   "margin_floor": -0.03487607721659566,
+   "passed": false
+  },
+  "answers_within_1.0_s_held": {
+   "score": 0.5294865334085121,
+   "events": 177,
+   "birds": 14,
+   "low": 0.46766375582170644,
+   "high": 0.5725627579969369,
+   "p": 0.11894052973513243,
+   "null_sd": 0.025487066434553007,
+   "control": 0.530613255268248,
+   "margin_floor": -0.06997379209114277,
+   "passed": false
+  },
+  "answers_within_1.0_s_all_birds": {
+   "score": 0.5594849816476942,
+   "events": 258,
+   "birds": 21,
+   "low": 0.49656210822498714,
+   "high": 0.601709348692724,
+   "p": 0.001999000499750125,
+   "null_sd": 0.020534991366412455,
+   "control": 0.5294306055682181,
+   "margin_floor": -0.04401413848376041,
+   "passed": false
+  },
+  "answers_within_2.0_s_held": {
+   "score": 0.5164641199451928,
+   "events": 202,
+   "birds": 14,
+   "low": 0.45892005412496417,
+   "high": 0.56367522086441,
+   "p": 0.24687656171914044,
+   "null_sd": 0.023751308767978666,
+   "control": 0.5226324398335896,
+   "margin_floor": -0.07166966790442973,
+   "passed": false
+  },
+  "answers_within_2.0_s_all_birds": {
+   "score": 0.5411224992714299,
+   "events": 311,
+   "birds": 21,
+   "low": 0.49169584937344146,
+   "high": 0.5750196645595593,
+   "p": 0.015992003998001,
+   "null_sd": 0.019242084883243075,
+   "control": 0.5348286109212668,
+   "margin_floor": -0.053027032405872476,
+   "passed": false
+  },
+  "placebo_answers_after_1_s_held": {
+   "score": 0.5563385579858022,
+   "events": 44,
+   "birds": 10,
+   "low": 0.4521974392945082,
+   "high": 0.6927421427763976,
+   "p": 0.1539230384807596,
+   "null_sd": 0.05405873838399219
+  }
+ },
+ "known_differences": {
+  "in_flight": {
+   "events": 12
+  },
+  "begging": {
+   "score": 0.61215030632761,
+   "events": 28,
+   "birds": 7,
+   "low": 0.4483377174166647,
+   "high": 0.7380179955703211,
+   "p": 0.03592814371257485,
+   "null_sd": 0.06686768836597694,
+   "control": 0.527288934639433,
+   "margin_floor": -0.18425134896218123,
+   "passed": false
+  },
+  "nest": {
+   "score": 0.4365131578947369,
+   "events": 152,
+   "birds": 8,
+   "low": 0.3741590214067278,
+   "high": 0.6904761904761905,
+   "p": 0.9341317365269461,
+   "null_sd": 0.040004032682617624,
+   "control": 0.5298480576441102,
+   "margin_floor": -0.1713362068965517,
+   "passed": false
+  },
+  "caller_calls_again": {
+   "score": 0.49056909196502585,
+   "events": 743,
+   "birds": 22,
+   "low": 0.4547817456559261,
+   "high": 0.5248011926250886,
+   "p": 0.7724550898203593,
+   "null_sd": 0.012807415041657486,
+   "control": 0.5203427121326445,
+   "margin_floor": -0.060247674983207745,
+   "passed": false
+  }
+ },
+ "busy": {
+  "all_covariates": {
+   "score": 0.6103848855866995,
+   "events": 221,
+   "birds": 14,
+   "low": 0.519873986410467,
+   "high": 0.6756012881101529,
+   "p": 0.000999000999000999,
+   "null_sd": 0.023229991935508315
+  },
+  "loudness_and_background": {
+   "score": 0.49217312533525925,
+   "events": 221,
+   "birds": 14,
+   "low": 0.4240126045247003,
+   "high": 0.5542190562785699,
+   "p": 0.6313686313686314,
+   "null_sd": 0.023494748865663596
+  },
+  "before_the_call_only": {
+   "score": 0.5928025783983901,
+   "events": 221,
+   "birds": 14,
+   "low": 0.5145662352685488,
+   "high": 0.6530512280849429,
+   "p": 0.000999000999000999,
+   "null_sd": 0.02227394781890007
+  },
+  "notes": {
+   "score": 0.5829558949318706,
+   "events": 221,
+   "birds": 14,
+   "low": 0.5369322041935223,
+   "high": 0.6348329035419535,
+   "p": 0.000999000999000999,
+   "null_sd": 0.01615751889912808
+  },
+  "others_last_minute_quick_0.5_s": {
+   "score": 0.6132789999567184,
+   "events": 208,
+   "birds": 21,
+   "low": 0.5566156513103652,
+   "high": 0.6572101298513878,
+   "p": 0.000999000999000999,
+   "null_sd": 0.022863700952936265
+  },
+  "others_last_minute_after_1_s": {
+   "score": 0.5630397194952846,
+   "events": 92,
+   "birds": 17,
+   "low": 0.48839587951742236,
+   "high": 0.6311779951890665,
+   "p": 0.04195804195804196,
+   "null_sd": 0.03650256132319862
+  },
+  "others_last_minute_all": {
+   "score": 0.5917753074986148,
+   "events": 350,
+   "birds": 21,
+   "low": 0.5449485273048512,
+   "high": 0.6309189092931784,
+   "p": 0.000999000999000999,
+   "null_sd": 0.01748003817548736
+  },
+  "others_last_minute_before_quiet_moments": {
+   "score": 0.5893114966479354,
+   "low": 0.5603347348981742,
+   "high": 0.622236669977829,
+   "events": 624,
+   "recordings": 47
+  }
+ },
+ "endings": {
+  "last_over_previous": 0.6810878904215801,
+  "earlier_steps": 0.5635328614905502,
+  "difference": 0.11755502893102995,
+  "interval": [
+   0.05012711030292946,
+   0.1812562427364453
+  ],
+  "birds": 17,
+  "sequences": 366
+ },
+ "other_recipes": {
+  "all_answers_by_day": [
+   18,
+   0.4512678446244307,
+   0.5444049001176803
+  ],
+  "all_answers": {
+   "shape 0.001": 0.5054555590058747,
+   "shape 0.01": 0.5210360829149385,
+   "shape 0.1": 0.5153166883225075,
+   "ear 0.001": 0.506244388243896,
+   "ear 0.01": 0.49177099706076466,
+   "ear 0.1": 0.4793610483017484,
+   "both 0.001": 0.4986865463209316,
+   "both 0.01": 0.5015575177863238,
+   "both 0.1": 0.5199607273058809
+  },
+  "within_1_s_by_day": [
+   16,
+   0.468702220460601,
+   0.5756884074407669
+  ],
+  "within_1_s": {
+   "shape 0.001": 0.5012568355202868,
+   "shape 0.01": 0.49871142018767567,
+   "shape 0.1": 0.49571446940526864,
+   "ear 0.001": 0.5345581898906017,
+   "ear 0.01": 0.5290681062295638,
+   "ear 0.1": 0.5263756906470142,
+   "both 0.001": 0.5315567886875824,
+   "both 0.01": 0.5294865334085121,
+   "both 0.1": 0.5101225256841889
+  }
+ },
+ "power": [
+  {
+   "strength": 0.45,
+   "only_answers_beyond_chance": false,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.603481351472954,
+   "true_score_of_driven_answers": 0.603481351472954,
+   "found_score": 0.5799126068164882,
+   "passed": 0.63,
+   "repeats": 100
+  },
+  {
+   "strength": 0.6,
+   "only_answers_beyond_chance": false,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.6278434713174945,
+   "true_score_of_driven_answers": 0.6278434713174945,
+   "found_score": 0.6088790453471931,
+   "passed": 0.83,
+   "repeats": 100
+  },
+  {
+   "strength": 0.6,
+   "only_answers_beyond_chance": true,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.5915945723021073,
+   "true_score_of_driven_answers": 0.6309841805080763,
+   "found_score": 0.5630361607906621,
+   "passed": 0.37,
+   "repeats": 100
+  },
+  {
+   "strength": 0.9,
+   "only_answers_beyond_chance": true,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.6210689821882426,
+   "true_score_of_driven_answers": 0.6788061077695352,
+   "found_score": 0.5901046430668572,
+   "passed": 0.66,
+   "repeats": 100
+  },
+  {
+   "strength": 1.2,
+   "only_answers_beyond_chance": true,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.6524052247425273,
+   "true_score_of_driven_answers": 0.7225571911091627,
+   "found_score": 0.6225743615974014,
+   "passed": 0.92,
+   "repeats": 100
+  },
+  {
+   "strength": 1.5,
+   "only_answers_beyond_chance": true,
+   "different_for_each_bird": false,
+   "true_score_all_answers": 0.6763325786130352,
+   "true_score_of_driven_answers": 0.757064905331277,
+   "found_score": 0.6432043826850966,
+   "passed": 0.94,
+   "repeats": 100
+  },
+  {
+   "strength": 0.9,
+   "only_answers_beyond_chance": false,
+   "different_for_each_bird": true,
+   "true_score_all_answers": 0.6817159821616292,
+   "true_score_of_driven_answers": 0.6817159821616292,
+   "found_score": 0.5017201213983026,
+   "passed": 0.07,
+   "repeats": 100
+  }
+ ]
+}
