@@ -1,0 +1,54 @@
+# Can crow sound tell that a raptor was around when nobody said so?
+
+Written 2026-12-16, before fetching the checklists. Only the 213 already
+cached by 0116 were opened, to learn the file format.
+
+Every Macaulay recording of an American Crow belongs to an eBird checklist:
+how many crows the observer counted and which other species they saw on the
+same outing. Earlier labels came from remarks about the sound itself, written
+by people who noticed something worth a remark. A checklist is filled in
+regardless, so its labels do not depend on how the crows sounded.
+
+13,311 recordings point to 11,398 checklists. 1,415 observers have at least
+two, 9,561 checklists between them, so one person's outings can be compared
+with each other.
+
+## Labels
+
+* **Crow count**: the number reported. "X" (present, not counted) is missing.
+* **Raptor**: any hawk, eagle, falcon, harrier, kite, osprey or owl reported
+  on the checklist. Vultures are not raptors here. Complete checklists only
+  (`allObsReported`), or an absence means nothing.
+* A raptor on the list may have been a mile away and an hour later. This
+  weakens the contrast and cannot create one. The **tight** subset is
+  checklists of 30 minutes or less covering 1 km or less.
+
+## Tests
+
+Observers are split in half by a hash of their id. The development half fits
+and chooses. The held-out half is scored once. The unit is the observer.
+
+1. **Positive control.** The 0109 crowd score, frozen, against the reported
+   crow count within observer. Pass: mean within-observer rank correlation
+   above 0 with a 95% interval that excludes 0. If this fails, the checklist
+   does not describe the recording well enough and test 2 is not read.
+2. **Primary.** A logistic model on crow-window embeddings, averaged per
+   recording and fitted on development observers, ranks raptor outings above
+   the same observer's other outings. Tight subset. Pass: held-out
+   within-observer AUC of 0.58 or more, interval above 0.5, and at least 0.03
+   above the same model fitted to crow-free background windows.
+3. **What carries it.** Repeat test 2 with crow count, outing length,
+   distance, number of species, month and hour removed. Species number matters
+   most: a longer list holds more raptors.
+
+Windows in which BirdNET hears any raptor at 0.1 or more are dropped, so the
+model cannot pass by hearing the hawk.
+
+## What the outcomes would mean
+
+* **Passes**: crows sound different when a raptor is near, measured without
+  anyone interpreting the sound. Next is which part of the call carries it.
+* **Control passes, primary fails**: with this many outings, a raptor on the
+  list leaves no usable trace in the recording. Report the smallest effect
+  the test could have seen.
+* **Control fails**: checklists are too loose to label recordings. Stop.
