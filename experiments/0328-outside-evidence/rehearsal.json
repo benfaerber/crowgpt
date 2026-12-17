@@ -1,0 +1,117 @@
+{
+ "callers": {
+  "Strasbourg": {
+   "call_shape": 0.5095222758512913,
+   "call_ear": 0.6904519544405102,
+   "before_shape": 0.08214831523947476,
+   "before_ear": 0.0920479170083221,
+   "birds": 12,
+   "calls": 1177
+  },
+  "Cambridge": {
+   "call_shape": 0.5059835582836986,
+   "call_ear": 0.7972323096934985,
+   "before_shape": 0.170316058979308,
+   "before_ear": 0.12432315262561429,
+   "birds": 7,
+   "calls": 423
+  }
+ },
+ "planted": [
+  {
+   "strength": 0.0,
+   "repeats": 200,
+   "true_score": 0.5,
+   "found_score": 0.49770279451929,
+   "passed": 0.005,
+   "parts": [
+    0.005,
+    0.035,
+    0.065,
+    0.045
+   ],
+   "passed_by_property": {
+    "log_length": 0.0,
+    "log_centroid": 0.0,
+    "harmonicity": 0.02,
+    "roughness": 0.0
+   }
+  },
+  {
+   "strength": 0.3,
+   "repeats": 200,
+   "true_score": 0.5687689002784334,
+   "found_score": 0.5431755022462162,
+   "passed": 0.205,
+   "parts": [
+    0.32,
+    0.48,
+    0.58,
+    0.335
+   ],
+   "passed_by_property": {
+    "log_length": 0.08,
+    "log_centroid": 0.24,
+    "harmonicity": 0.24,
+    "roughness": 0.26
+   }
+  },
+  {
+   "strength": 0.45,
+   "repeats": 200,
+   "true_score": 0.6022568231964632,
+   "found_score": 0.5750940110986287,
+   "passed": 0.565,
+   "parts": [
+    0.74,
+    0.825,
+    0.885,
+    0.65
+   ],
+   "passed_by_property": {
+    "log_length": 0.5,
+    "log_centroid": 0.64,
+    "harmonicity": 0.58,
+    "roughness": 0.54
+   }
+  },
+  {
+   "strength": 0.6,
+   "repeats": 200,
+   "true_score": 0.6307503667528184,
+   "found_score": 0.6079690876640126,
+   "passed": 0.855,
+   "parts": [
+    0.92,
+    0.94,
+    0.98,
+    0.875
+   ],
+   "passed_by_property": {
+    "log_length": 0.74,
+    "log_centroid": 0.9,
+    "harmonicity": 0.92,
+    "roughness": 0.86
+   }
+  },
+  {
+   "strength": 0.9,
+   "repeats": 200,
+   "true_score": 0.6813066099361387,
+   "found_score": 0.6593877008381345,
+   "passed": 0.985,
+   "parts": [
+    1.0,
+    1.0,
+    1.0,
+    0.985
+   ],
+   "passed_by_property": {
+    "log_length": 0.98,
+    "log_centroid": 0.98,
+    "harmonicity": 0.98,
+    "roughness": 1.0
+   }
+  }
+ ]
+}
