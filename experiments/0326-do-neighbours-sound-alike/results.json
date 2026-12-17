@@ -1,0 +1,1602 @@
+{
+  "half": "held-out",
+  "primary": {
+    "counts": {
+      "measured": 8823,
+      "in this half": 6186,
+      "copies under another name": 14,
+      "without copies": 6140,
+      "nodes": 3522
+    },
+    "calls": {
+      "anchors": 1166,
+      "blocks": 91,
+      "person_pairs": 2420,
+      "estimate": 0.0801,
+      "low": 0.0502,
+      "high": 0.1133,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0012,
+      "null_sd": 0.0121
+    },
+    "borrowed": {
+      "estimate": 0.0033,
+      "low": -0.0093,
+      "high": 0.0165,
+      "bootstrap_p": 0.6196
+    },
+    "calls_minus_borrowed": {
+      "estimate": 0.0769,
+      "low": 0.0434,
+      "high": 0.1113,
+      "bootstrap_p": 0.0002
+    },
+    "each_measure": {
+      "duration": {
+        "estimate": 0.1218,
+        "low": 0.0695,
+        "high": 0.1783,
+        "bootstrap_p": 0.0002
+      },
+      "peak_position": {
+        "estimate": 0.0191,
+        "low": -0.0315,
+        "high": 0.0737,
+        "bootstrap_p": 0.4624
+      },
+      "pitch": {
+        "estimate": 0.1022,
+        "low": 0.0407,
+        "high": 0.1682,
+        "bootstrap_p": 0.0008
+      },
+      "pitch_rise": {
+        "estimate": 0.027,
+        "low": -0.0393,
+        "high": 0.0959,
+        "bootstrap_p": 0.4144
+      },
+      "pitch_fall": {
+        "estimate": 0.0627,
+        "low": 0.0225,
+        "high": 0.1037,
+        "bootstrap_p": 0.0036
+      },
+      "harmonic_contrast": {
+        "estimate": 0.1892,
+        "low": 0.079,
+        "high": 0.3152,
+        "bootstrap_p": 0.0002
+      },
+      "onset_spacing": {
+        "estimate": 0.0389,
+        "low": -0.0094,
+        "high": 0.096,
+        "bootstrap_p": 0.1188
+      }
+    },
+    "each_measure_borrowed": {
+      "duration": {
+        "estimate": -0.0006,
+        "low": -0.0318,
+        "high": 0.0289,
+        "bootstrap_p": 0.9668
+      },
+      "peak_position": {
+        "estimate": 0.006,
+        "low": -0.0228,
+        "high": 0.0382,
+        "bootstrap_p": 0.688
+      },
+      "pitch": {
+        "estimate": 0.0088,
+        "low": -0.0246,
+        "high": 0.0445,
+        "bootstrap_p": 0.6148
+      },
+      "pitch_rise": {
+        "estimate": 0.0212,
+        "low": -0.0107,
+        "high": 0.0544,
+        "bootstrap_p": 0.1932
+      },
+      "pitch_fall": {
+        "estimate": -0.014,
+        "low": -0.046,
+        "high": 0.0139,
+        "bootstrap_p": 0.3204
+      },
+      "harmonic_contrast": {
+        "estimate": -0.0039,
+        "low": -0.0297,
+        "high": 0.0262,
+        "bootstrap_p": 0.7948
+      },
+      "onset_spacing": {
+        "estimate": 0.0054,
+        "low": -0.0204,
+        "high": 0.0303,
+        "bootstrap_p": 0.646
+      }
+    },
+    "conditions_left_in": {
+      "anchors": 1166,
+      "blocks": 91,
+      "person_pairs": 2420,
+      "estimate": 0.0864,
+      "low": 0.0558,
+      "high": 0.1188,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0011,
+      "null_sd": 0.0121
+    },
+    "archive_A": {
+      "anchors": 664,
+      "blocks": 80,
+      "person_pairs": 1053,
+      "estimate": 0.0952,
+      "low": 0.0584,
+      "high": 0.1358,
+      "bootstrap_p": 0.0004,
+      "shuffled_p": 0.0005,
+      "null_mean": 0.0006,
+      "null_sd": 0.0173
+    },
+    "archive_B": {
+      "anchors": 314,
+      "blocks": 46,
+      "person_pairs": 605,
+      "estimate": 0.0835,
+      "low": 0.031,
+      "high": 0.1456,
+      "bootstrap_p": 0.0016,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0034,
+      "null_sd": 0.0265
+    },
+    "archive_across": {
+      "anchors": 713,
+      "blocks": 63,
+      "person_pairs": 849,
+      "estimate": 0.0918,
+      "low": 0.0542,
+      "high": 0.1353,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0008,
+      "null_sd": 0.0176
+    },
+    "passes": {
+      "large_enough": true,
+      "beyond_borrowed": true,
+      "both_archives": true
+    }
+  },
+  "distances": {
+    "0-1": {
+      "anchors": 477,
+      "person_pairs": 445,
+      "estimate": 0.0849,
+      "low": 0.027,
+      "high": 0.1425,
+      "bootstrap_p": 0.0064,
+      "borrowed": {
+        "estimate": -0.0174,
+        "low": -0.0417,
+        "high": 0.0049,
+        "bootstrap_p": 0.12
+      }
+    },
+    "1-5": {
+      "anchors": 1089,
+      "person_pairs": 2073,
+      "estimate": 0.0675,
+      "low": 0.0398,
+      "high": 0.0979,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": 0.0057,
+        "low": -0.0077,
+        "high": 0.0194,
+        "bootstrap_p": 0.3928
+      }
+    },
+    "5-25": {
+      "anchors": 1819,
+      "person_pairs": 10141,
+      "estimate": 0.0644,
+      "low": 0.043,
+      "high": 0.0904,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": -0.0027,
+        "low": -0.0104,
+        "high": 0.0037,
+        "bootstrap_p": 0.4012
+      }
+    },
+    "25-200": {
+      "anchors": 2147,
+      "person_pairs": 39002,
+      "estimate": 0.0491,
+      "low": 0.0289,
+      "high": 0.0755,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": 0.0034,
+        "low": 0.0008,
+        "high": 0.0067,
+        "bootstrap_p": 0.01
+      }
+    },
+    "200-500": {
+      "anchors": 2157,
+      "person_pairs": 48756,
+      "estimate": 0.0368,
+      "low": 0.0231,
+      "high": 0.0529,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": 0.0009,
+        "low": -0.0023,
+        "high": 0.0037,
+        "bootstrap_p": 0.5688
+      }
+    },
+    "500-1000": {
+      "anchors": 2160,
+      "person_pairs": 57482,
+      "estimate": 0.0201,
+      "low": 0.0102,
+      "high": 0.0305,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": -0.001,
+        "low": -0.0025,
+        "high": 0.0006,
+        "bootstrap_p": 0.2104
+      }
+    },
+    "1000-2000": {
+      "anchors": 2162,
+      "person_pairs": 63097,
+      "estimate": 0.0104,
+      "low": 0.0025,
+      "high": 0.0193,
+      "bootstrap_p": 0.0084,
+      "borrowed": {
+        "estimate": -0.0013,
+        "low": -0.0032,
+        "high": 0.0007,
+        "bootstrap_p": 0.1784
+      }
+    },
+    "2000+": {
+      "anchors": 2162,
+      "person_pairs": 65710,
+      "estimate": -0.0194,
+      "low": -0.0259,
+      "high": -0.0123,
+      "bootstrap_p": 0.0002,
+      "borrowed": {
+        "estimate": 0.0006,
+        "low": -0.0013,
+        "high": 0.0023,
+        "bootstrap_p": 0.5052
+      }
+    }
+  },
+  "scales": {
+    "S1_neighbours_beyond_region": {
+      "anchors": 1061,
+      "blocks": 72,
+      "person_pairs": 2420,
+      "estimate": 0.0188,
+      "low": -0.0066,
+      "high": 0.047,
+      "bootstrap_p": 0.1612,
+      "shuffled_p": 0.07246,
+      "null_mean": -0.0015,
+      "null_sd": 0.0137
+    },
+    "S2_region_beyond_continent": {
+      "calls": {
+        "anchors": 2147,
+        "blocks": 44,
+        "person_pairs": 39002,
+        "estimate": 0.0583,
+        "low": 0.0356,
+        "high": 0.087,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.0031
+      },
+      "borrowed": {
+        "estimate": 0.004,
+        "low": 0.0013,
+        "high": 0.0076,
+        "bootstrap_p": 0.0036
+      },
+      "calls_minus_borrowed": {
+        "estimate": 0.0543,
+        "low": 0.0319,
+        "high": 0.082,
+        "bootstrap_p": 0.0002
+      },
+      "each_measure": {
+        "duration": {
+          "estimate": 0.0481,
+          "low": 0.0239,
+          "high": 0.0795,
+          "bootstrap_p": 0.0002
+        },
+        "peak_position": {
+          "estimate": 0.0156,
+          "low": -0.0007,
+          "high": 0.0342,
+          "bootstrap_p": 0.0616
+        },
+        "pitch": {
+          "estimate": 0.1144,
+          "low": 0.0722,
+          "high": 0.1603,
+          "bootstrap_p": 0.0002
+        },
+        "pitch_rise": {
+          "estimate": 0.0197,
+          "low": 0.0073,
+          "high": 0.0362,
+          "bootstrap_p": 0.0004
+        },
+        "pitch_fall": {
+          "estimate": 0.0283,
+          "low": 0.0082,
+          "high": 0.0487,
+          "bootstrap_p": 0.0048
+        },
+        "harmonic_contrast": {
+          "estimate": 0.1789,
+          "low": 0.0768,
+          "high": 0.3115,
+          "bootstrap_p": 0.0002
+        },
+        "onset_spacing": {
+          "estimate": 0.003,
+          "low": -0.0073,
+          "high": 0.0133,
+          "bootstrap_p": 0.5492
+        }
+      },
+      "each_measure_borrowed": {
+        "duration": {
+          "estimate": 0.0035,
+          "low": -0.0019,
+          "high": 0.0098,
+          "bootstrap_p": 0.1908
+        },
+        "peak_position": {
+          "estimate": 0.0004,
+          "low": -0.0072,
+          "high": 0.0094,
+          "bootstrap_p": 0.9428
+        },
+        "pitch": {
+          "estimate": 0.0089,
+          "low": 0.0018,
+          "high": 0.0179,
+          "bootstrap_p": 0.02
+        },
+        "pitch_rise": {
+          "estimate": 0.0009,
+          "low": -0.0047,
+          "high": 0.0076,
+          "bootstrap_p": 0.7788
+        },
+        "pitch_fall": {
+          "estimate": 0.0062,
+          "low": 0.0002,
+          "high": 0.0129,
+          "bootstrap_p": 0.0444
+        },
+        "harmonic_contrast": {
+          "estimate": 0.0104,
+          "low": 0.0042,
+          "high": 0.0183,
+          "bootstrap_p": 0.0008
+        },
+        "onset_spacing": {
+          "estimate": -0.0025,
+          "low": -0.0084,
+          "high": 0.0034,
+          "bootstrap_p": 0.402
+        }
+      }
+    },
+    "S2_checks": {
+      "archive_A": {
+        "anchors": 1384,
+        "blocks": 39,
+        "person_pairs": 22027,
+        "estimate": 0.066,
+        "low": 0.0418,
+        "high": 0.0965,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.0041
+      },
+      "archive_B": {
+        "anchors": 805,
+        "blocks": 31,
+        "person_pairs": 9497,
+        "estimate": 0.0477,
+        "low": 0.0209,
+        "high": 0.0832,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0007,
+        "null_sd": 0.0059
+      },
+      "archives_across": {
+        "anchors": 2085,
+        "blocks": 42,
+        "person_pairs": 28666,
+        "estimate": 0.0631,
+        "low": 0.0389,
+        "high": 0.096,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": -0.0,
+        "null_sd": 0.0037
+      },
+      "without_pacific_northwest": {
+        "anchors": 1932,
+        "blocks": 38,
+        "person_pairs": 34045,
+        "estimate": 0.0387,
+        "low": 0.0242,
+        "high": 0.0575,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0003,
+        "null_sd": 0.0031
+      },
+      "september_to_february": {
+        "anchors": 1161,
+        "blocks": 32,
+        "person_pairs": 17161,
+        "estimate": 0.0624,
+        "low": 0.0349,
+        "high": 0.0981,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.0041
+      },
+      "march_to_august": {
+        "anchors": 1365,
+        "blocks": 40,
+        "person_pairs": 20738,
+        "estimate": 0.0557,
+        "low": 0.0357,
+        "high": 0.0816,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0004,
+        "null_sd": 0.004
+      },
+      "west_of_102": {
+        "anchors": 660,
+        "blocks": 34,
+        "person_pairs": 10702,
+        "estimate": 0.0825,
+        "low": 0.0414,
+        "high": 0.1467,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0004,
+        "null_sd": 0.0065
+      },
+      "east_of_102": {
+        "anchors": 1546,
+        "blocks": 34,
+        "person_pairs": 28431,
+        "estimate": 0.0211,
+        "low": 0.0076,
+        "high": 0.0392,
+        "bootstrap_p": 0.002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.0033
+      },
+      "surely_american_crow": {
+        "anchors": 1736,
+        "blocks": 39,
+        "person_pairs": 28864,
+        "estimate": 0.0566,
+        "low": 0.0353,
+        "high": 0.0838,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.0035
+      },
+      "plain_calls_only": {
+        "anchors": 712,
+        "blocks": 33,
+        "person_pairs": 7156,
+        "estimate": 0.0712,
+        "low": 0.0434,
+        "high": 0.1067,
+        "bootstrap_p": 0.0002,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0004,
+        "null_sd": 0.0077
+      }
+    }
+  },
+  "robustness": {
+    "leaving_out_pairs_under_1_km": {
+      "anchors": 1089,
+      "blocks": 85,
+      "person_pairs": 2073,
+      "estimate": 0.0765,
+      "low": 0.0477,
+      "high": 0.109,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0011,
+      "null_sd": 0.013
+    },
+    "leaving_out_pacific_northwest": {
+      "anchors": 1020,
+      "blocks": 82,
+      "person_pairs": 2021,
+      "estimate": 0.0573,
+      "low": 0.0293,
+      "high": 0.088,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0009,
+      "null_sd": 0.0134
+    },
+    "at_least_three_calls": {
+      "anchors": 850,
+      "blocks": 78,
+      "person_pairs": 1498,
+      "estimate": 0.0917,
+      "low": 0.0482,
+      "high": 0.1373,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": -0.0008,
+      "null_sd": 0.0152
+    },
+    "same_person_same_place_other_days": {
+      "people": 344,
+      "estimate": 0.1088,
+      "low": 0.0762,
+      "high": 0.1402,
+      "bootstrap_p": 0.0002
+    }
+  },
+  "embeddings": {
+    "calls": {
+      "estimate": 0.1265,
+      "low": 0.0899,
+      "high": 0.173,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": 0.0003,
+      "null_sd": 0.0066
+    },
+    "gaps": {
+      "estimate": 0.0412,
+      "low": 0.0272,
+      "high": 0.0561,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": 0.0009,
+      "null_sd": 0.0066
+    },
+    "borrowed": {
+      "estimate": 0.0092,
+      "low": -0.0028,
+      "high": 0.021,
+      "bootstrap_p": 0.12,
+      "shuffled_p": 0.07496,
+      "null_mean": -0.0003,
+      "null_sd": 0.0064
+    },
+    "calls_without_conditions_and_gaps": {
+      "estimate": 0.1176,
+      "low": 0.0798,
+      "high": 0.1663,
+      "bootstrap_p": 0.0002,
+      "shuffled_p": 0.0005,
+      "null_mean": 0.0001,
+      "null_sd": 0.0067
+    },
+    "borrowed_without_conditions_and_gaps": {
+      "estimate": 0.0068,
+      "low": -0.0059,
+      "high": 0.0188,
+      "bootstrap_p": 0.2612,
+      "shuffled_p": 0.13943,
+      "null_mean": -0.0003,
+      "null_sd": 0.0065
+    },
+    "S3_calls_minus_gaps": {
+      "estimate": 0.0854,
+      "low": 0.0452,
+      "high": 0.1316,
+      "bootstrap_p": 0.0002
+    },
+    "calls_minus_borrowed": {
+      "estimate": 0.1174,
+      "low": 0.0756,
+      "high": 0.1688,
+      "bootstrap_p": 0.0002
+    },
+    "adjusted_calls_minus_borrowed": {
+      "estimate": 0.1108,
+      "low": 0.067,
+      "high": 0.1655,
+      "bootstrap_p": 0.0002
+    },
+    "by_scale": {
+      "neighbours_beyond_region": {
+        "calls": {
+          "anchors": 1061,
+          "blocks": 72,
+          "person_pairs": 2420,
+          "estimate": 0.0175,
+          "low": 0.0062,
+          "high": 0.0307,
+          "bootstrap_p": 0.0016,
+          "shuffled_p": 0.01,
+          "null_mean": -0.0,
+          "null_sd": 0.0073
+        },
+        "borrowed": {
+          "anchors": 1061,
+          "blocks": 72,
+          "person_pairs": 2420,
+          "estimate": 0.0131,
+          "low": 0.0011,
+          "high": 0.0268,
+          "bootstrap_p": 0.032,
+          "shuffled_p": 0.03898,
+          "null_mean": 0.0,
+          "null_sd": 0.0073
+        }
+      },
+      "pairs_1_to_5_km": {
+        "calls": {
+          "anchors": 1089,
+          "blocks": 85,
+          "person_pairs": 2073,
+          "estimate": 0.121,
+          "low": 0.0826,
+          "high": 0.174,
+          "bootstrap_p": 0.0002,
+          "shuffled_p": 0.0005,
+          "null_mean": 0.0002,
+          "null_sd": 0.0071
+        },
+        "borrowed": {
+          "anchors": 1089,
+          "blocks": 85,
+          "person_pairs": 2073,
+          "estimate": 0.006,
+          "low": -0.0076,
+          "high": 0.0189,
+          "bootstrap_p": 0.3724,
+          "shuffled_p": 0.1914,
+          "null_mean": 0.0002,
+          "null_sd": 0.0069
+        }
+      },
+      "region_beyond_continent": {
+        "calls": {
+          "anchors": 2147,
+          "blocks": 44,
+          "person_pairs": 39002,
+          "estimate": 0.087,
+          "low": 0.0524,
+          "high": 0.1346,
+          "bootstrap_p": 0.0002,
+          "shuffled_p": 0.0005,
+          "null_mean": 0.0001,
+          "null_sd": 0.0017
+        },
+        "borrowed": {
+          "anchors": 2147,
+          "blocks": 44,
+          "person_pairs": 39002,
+          "estimate": 0.0009,
+          "low": -0.0021,
+          "high": 0.0041,
+          "bootstrap_p": 0.5468,
+          "shuffled_p": 0.26537,
+          "null_mean": 0.0,
+          "null_sd": 0.0015
+        }
+      },
+      "0-1 km": {
+        "calls": {
+          "estimate": 0.1347,
+          "low": 0.086,
+          "high": 0.1905,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0117,
+          "low": -0.0139,
+          "high": 0.0376,
+          "bootstrap_p": 0.3548
+        }
+      },
+      "1-5 km": {
+        "calls": {
+          "estimate": 0.1117,
+          "low": 0.0757,
+          "high": 0.1614,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0034,
+          "low": -0.0089,
+          "high": 0.0155,
+          "bootstrap_p": 0.562
+        }
+      },
+      "5-25 km": {
+        "calls": {
+          "estimate": 0.0927,
+          "low": 0.0641,
+          "high": 0.1324,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0029,
+          "low": -0.003,
+          "high": 0.0084,
+          "bootstrap_p": 0.3292
+        }
+      },
+      "25-200 km": {
+        "calls": {
+          "estimate": 0.0745,
+          "low": 0.0426,
+          "high": 0.1194,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0004,
+          "low": -0.0024,
+          "high": 0.0033,
+          "bootstrap_p": 0.7928
+        }
+      },
+      "200-500 km": {
+        "calls": {
+          "estimate": 0.0529,
+          "low": 0.036,
+          "high": 0.0752,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.001,
+          "low": -0.0008,
+          "high": 0.0031,
+          "bootstrap_p": 0.2856
+        }
+      },
+      "500-1000 km": {
+        "calls": {
+          "estimate": 0.0333,
+          "low": 0.0232,
+          "high": 0.0463,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0002,
+          "low": -0.0014,
+          "high": 0.0018,
+          "bootstrap_p": 0.8072
+        }
+      },
+      "1000-2000 km": {
+        "calls": {
+          "estimate": 0.0213,
+          "low": 0.0118,
+          "high": 0.0328,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": -0.0,
+          "low": -0.0021,
+          "high": 0.0019,
+          "bootstrap_p": 0.93
+        }
+      },
+      "2000+ km": {
+        "calls": {
+          "estimate": -0.0267,
+          "low": -0.0315,
+          "high": -0.0217,
+          "bootstrap_p": 0.0002
+        },
+        "borrowed": {
+          "estimate": 0.0,
+          "low": -0.0015,
+          "high": 0.0015,
+          "bootstrap_p": 0.95
+        }
+      }
+    }
+  },
+  "pitch_map": {
+    "calls": {
+      "correlation": 0.2949,
+      "low": 0.2191,
+      "high": 0.3532,
+      "shuffled_p": 0.0005
+    },
+    "borrowed": {
+      "correlation": -0.0494,
+      "low": -0.0885,
+      "high": -0.0037,
+      "shuffled_p": null
+    }
+  },
+  "pitch_by_region": {
+    "California": {
+      "people": 227,
+      "hz": 606.4,
+      "semitones": 5.554,
+      "standard_error": 0.154,
+      "spread_between_people": 2.322
+    },
+    "Interior West": {
+      "people": 210,
+      "hz": 602.4,
+      "semitones": 5.439,
+      "standard_error": 0.165,
+      "spread_between_people": 2.395
+    },
+    "Midwest": {
+      "people": 187,
+      "hz": 656.5,
+      "semitones": 6.926,
+      "standard_error": 0.138,
+      "spread_between_people": 1.89
+    },
+    "Northeast": {
+      "people": 837,
+      "hz": 652.6,
+      "semitones": 6.823,
+      "standard_error": 0.068,
+      "spread_between_people": 1.981
+    },
+    "Pacific Northwest": {
+      "people": 265,
+      "hz": 661.4,
+      "semitones": 7.056,
+      "standard_error": 0.184,
+      "spread_between_people": 3.0
+    },
+    "South": {
+      "people": 582,
+      "hz": 653.8,
+      "semitones": 6.855,
+      "standard_error": 0.076,
+      "spread_between_people": 1.828
+    }
+  },
+  "drift": {
+    "crow": {
+      "alarm call": {
+        "share_of_variance": 0.1248,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": -0.412
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": -0.113
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.329
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.175
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.833
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.212
+          }
+        }
+      },
+      "begging": {
+        "share_of_variance": 0.1929,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.42
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.044
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.188
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.251
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 1.104
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.246
+          }
+        }
+      },
+      "rattle": {
+        "share_of_variance": 0.0411,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.143
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.225
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.109
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.003
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.383
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.276
+          }
+        }
+      },
+      "song": {
+        "share_of_variance": 0.0069,
+        "p": 0.0016,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.194
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.008
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.204
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.048
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.103
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.011
+          }
+        }
+      },
+      "flight call": {
+        "share_of_variance": 0.0307,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.19
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.376
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.037
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.023
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.347
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.102
+          }
+        }
+      }
+    },
+    "empty": {
+      "alarm call": {
+        "share_of_variance": 0.0092,
+        "p": 0.0024,
+        "people": 1482,
+        "regions": {
+          "California": {
+            "people": 146,
+            "shift_sd": -0.011
+          },
+          "Interior West": {
+            "people": 152,
+            "shift_sd": -0.256
+          },
+          "Midwest": {
+            "people": 131,
+            "shift_sd": 0.047
+          },
+          "Northeast": {
+            "people": 513,
+            "shift_sd": 0.069
+          },
+          "Pacific Northwest": {
+            "people": 165,
+            "shift_sd": -0.158
+          },
+          "South": {
+            "people": 375,
+            "shift_sd": 0.067
+          }
+        }
+      },
+      "begging": {
+        "share_of_variance": 0.0121,
+        "p": 0.0006,
+        "people": 1482,
+        "regions": {
+          "California": {
+            "people": 146,
+            "shift_sd": -0.023
+          },
+          "Interior West": {
+            "people": 152,
+            "shift_sd": -0.003
+          },
+          "Midwest": {
+            "people": 131,
+            "shift_sd": -0.063
+          },
+          "Northeast": {
+            "people": 513,
+            "shift_sd": -0.07
+          },
+          "Pacific Northwest": {
+            "people": 165,
+            "shift_sd": 0.345
+          },
+          "South": {
+            "people": 375,
+            "shift_sd": -0.023
+          }
+        }
+      },
+      "rattle": {
+        "share_of_variance": -0.0008,
+        "p": 0.57648,
+        "people": 1482,
+        "regions": {
+          "California": {
+            "people": 146,
+            "shift_sd": 0.147
+          },
+          "Interior West": {
+            "people": 152,
+            "shift_sd": 0.011
+          },
+          "Midwest": {
+            "people": 131,
+            "shift_sd": 0.003
+          },
+          "Northeast": {
+            "people": 513,
+            "shift_sd": -0.022
+          },
+          "Pacific Northwest": {
+            "people": 165,
+            "shift_sd": -0.005
+          },
+          "South": {
+            "people": 375,
+            "shift_sd": -0.03
+          }
+        }
+      },
+      "song": {
+        "share_of_variance": 0.0028,
+        "p": 0.10598,
+        "people": 1482,
+        "regions": {
+          "California": {
+            "people": 146,
+            "shift_sd": 0.212
+          },
+          "Interior West": {
+            "people": 152,
+            "shift_sd": 0.067
+          },
+          "Midwest": {
+            "people": 131,
+            "shift_sd": -0.047
+          },
+          "Northeast": {
+            "people": 513,
+            "shift_sd": -0.046
+          },
+          "Pacific Northwest": {
+            "people": 165,
+            "shift_sd": 0.011
+          },
+          "South": {
+            "people": 375,
+            "shift_sd": -0.035
+          }
+        }
+      },
+      "flight call": {
+        "share_of_variance": 0.0179,
+        "p": 0.0002,
+        "people": 1482,
+        "regions": {
+          "California": {
+            "people": 146,
+            "shift_sd": 0.221
+          },
+          "Interior West": {
+            "people": 152,
+            "shift_sd": 0.258
+          },
+          "Midwest": {
+            "people": 131,
+            "shift_sd": -0.062
+          },
+          "Northeast": {
+            "people": 513,
+            "shift_sd": 0.003
+          },
+          "Pacific Northwest": {
+            "people": 165,
+            "shift_sd": 0.039
+          },
+          "South": {
+            "people": 375,
+            "shift_sd": -0.19
+          }
+        }
+      }
+    },
+    "crow_beyond_empty": {
+      "alarm call": {
+        "share_of_variance": 0.1182,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": -0.418
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": -0.066
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.325
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.165
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.813
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.203
+          }
+        }
+      },
+      "begging": {
+        "share_of_variance": 0.1887,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.448
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.037
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.189
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.244
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 1.079
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.254
+          }
+        }
+      },
+      "rattle": {
+        "share_of_variance": 0.0427,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.118
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.221
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.12
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.009
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.404
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.279
+          }
+        }
+      },
+      "song": {
+        "share_of_variance": 0.0055,
+        "p": 0.004,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.158
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.001
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.2
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.041
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.109
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.014
+          }
+        }
+      },
+      "flight call": {
+        "share_of_variance": 0.0267,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.153
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.325
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.06
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.016
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.375
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.055
+          }
+        }
+      }
+    },
+    "crow_beyond_empty_and_measures": {
+      "alarm call": {
+        "share_of_variance": 0.1014,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": -0.389
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": -0.076
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.294
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.153
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.75
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.195
+          }
+        }
+      },
+      "begging": {
+        "share_of_variance": 0.158,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.401
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.035
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.136
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.242
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.991
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.216
+          }
+        }
+      },
+      "rattle": {
+        "share_of_variance": 0.0314,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.096
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.218
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.095
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.014
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.324
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.25
+          }
+        }
+      },
+      "song": {
+        "share_of_variance": 0.0052,
+        "p": 0.0058,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.161
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.029
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": -0.203
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": -0.039
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": 0.085
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": 0.012
+          }
+        }
+      },
+      "flight call": {
+        "share_of_variance": 0.0198,
+        "p": 0.0002,
+        "people": 2213,
+        "regions": {
+          "California": {
+            "people": 216,
+            "shift_sd": 0.174
+          },
+          "Interior West": {
+            "people": 205,
+            "shift_sd": 0.312
+          },
+          "Midwest": {
+            "people": 183,
+            "shift_sd": 0.039
+          },
+          "Northeast": {
+            "people": 801,
+            "shift_sd": 0.008
+          },
+          "Pacific Northwest": {
+            "people": 248,
+            "shift_sd": -0.268
+          },
+          "South": {
+            "people": 560,
+            "shift_sd": -0.086
+          }
+        }
+      }
+    },
+    "share_over_half": {
+      "alarm call": {
+        "California": 0.798,
+        "Interior West": 0.822,
+        "Midwest": 0.893,
+        "Northeast": 0.85,
+        "Pacific Northwest": 0.641,
+        "South": 0.916
+      },
+      "begging": {
+        "California": 0.07,
+        "Interior West": 0.044,
+        "Midwest": 0.004,
+        "Northeast": 0.016,
+        "Pacific Northwest": 0.205,
+        "South": 0.005
+      },
+      "rattle": {
+        "California": 0.004,
+        "Interior West": 0.007,
+        "Midwest": 0.002,
+        "Northeast": 0.006,
+        "Pacific Northwest": 0.008,
+        "South": 0.002
+      },
+      "song": {
+        "California": 0.019,
+        "Interior West": 0.021,
+        "Midwest": 0.004,
+        "Northeast": 0.018,
+        "Pacific Northwest": 0.037,
+        "South": 0.022
+      },
+      "flight call": {
+        "California": 0.019,
+        "Interior West": 0.03,
+        "Midwest": 0.012,
+        "Northeast": 0.009,
+        "Pacific Northwest": 0.005,
+        "South": 0.013
+      }
+    }
+  },
+  "planted_accent": {
+    "0.0": {
+      "mean_estimate": -0.001,
+      "sd": 0.0114,
+      "passes_first_condition": 0.0
+    },
+    "0.03": {
+      "mean_estimate": 0.0183,
+      "sd": 0.0122,
+      "passes_first_condition": 0.2
+    },
+    "0.05": {
+      "mean_estimate": 0.0339,
+      "sd": 0.0127,
+      "passes_first_condition": 0.59
+    },
+    "0.1": {
+      "mean_estimate": 0.0649,
+      "sd": 0.0128,
+      "passes_first_condition": 1.0
+    }
+  },
+  "holm": {
+    "S3": 0.001,
+    "S2": 0.002,
+    "S5": 0.002,
+    "S4": 0.002,
+    "S1": 0.07246
+  }
+}
