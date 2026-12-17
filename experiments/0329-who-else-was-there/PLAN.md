@@ -52,3 +52,12 @@ model cannot pass by hearing the hawk.
   list leaves no usable trace in the recording. Report the smallest effect
   the test could have seen.
 * **Control fails**: checklists are too loose to label recordings. Stop.
+
+## Added before any checklist was joined to a recording
+
+2026-12-16, while the checklists were still downloading:
+
+* Recordings longer than five minutes are scanned for their first five only.
+* Files under six seconds give no window and drop out.
+* Windows come from 0119's scanner unchanged, and 0119's own files are reused
+  for the recordings it already covered.
