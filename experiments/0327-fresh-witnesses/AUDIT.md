@@ -54,7 +54,7 @@ coefficients without loading the author's class, and scores pair by pair.
 |---|---|---|
 | Wrong labels | 85 remarks re-read blind, by another AI reader | 58 of 60 flying or perched labels agreed. The other two I called unclear. None was reversed. |
 | Same person in training and test | Names compared without initials | One person, one training recording. Without it: 0.722 |
-| Duplicate audio | Best match between single calls across the split | Highest cosine 0.990. The close matches join different species and places, so they are generic faint calls. |
+| Duplicate audio | Best match between single calls across the split | Highest cosine 0.990. The close matches I listed join different dates and often different species, so they look like generic faint calls. One pair shares species, day and country under two names, but the audio differs (0.878). Without it: 0.722 |
 | One person carries it | Leave out each person | 0.705 to 0.757 |
 | Any rule would score well | 200 rules trained on shuffled labels | mean 0.529, 95% within 0.412 to 0.648, none reached 0.722 |
 | Loudness | Pairs within 1, 2 and 3 dB | 0.715, 0.712, 0.702 |
@@ -66,7 +66,7 @@ coefficients without loading the author's class, and scores pair by pair.
 | Continent | Pairs from the same side of the Atlantic | 0.689 (0.560 to 0.831) |
 | Unusual sounds from perched birds | Only recordings tagged call or flight call | 0.735 (0.585 to 0.882) |
 | Ravens | Without Common Raven | 0.677 (0.530 to 0.832) |
-| Raw examples | 20 spectrograms, 10 per class | Every one shows crow or raven calls where the cutter marked them. One background piece lay in a fade, which led to point 2. |
+| Raw examples | 20 spectrograms, 10 per class | All 20 show plausible crow or raven calls where the cutter marked them. One raven (101590) is faint under insect noise, and one rook (609369) has a cut that looks like a knock. Spectrograms cannot show that the bird was flying. One background piece lay in a fade, which led to point 2. |
 
 The perched side is thin. Weighted as the score weights them, its 51 people
 count as about 26, and 12 raven recordists carry almost half of the total.
