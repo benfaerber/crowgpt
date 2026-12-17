@@ -52,7 +52,7 @@ use.
 ## Running it again
 
 `crowgpt/.venv/bin/python experiments/0330-crow-sound-map/run.py`, about a
-minute. It needs 0326's data folder and the outlines in
+minute. `chance.py` prints the table above. Both need 0326's data folder and the outlines in
 `data/research/map-outlines/`.
 
 ## What changed
