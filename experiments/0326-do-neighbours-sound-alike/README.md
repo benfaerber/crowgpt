@@ -1,22 +1,29 @@
 # 0326 · Do American Crows that live near each other sound alike?
 
-**Yes, a little, and the likeness belongs to the region more than to the
-neighbourhood.** Calls recorded by different people within 5 km of each other
-were more alike than calls recorded over 500 km apart. The difference was a
-correlation of **0.080** (95% interval 0.050 to 0.113, p = 0.0005, 1,166
-people in 91 map blocks). That passed the bar of 0.03 set in advance. The
-same measurement on strangers' calls mixed into the local background gave
-0.003, so microphones and surroundings do not explain it.
+**Not neighbours in particular: what differs is the West from the East.**
+Crows in California and the interior West call about 1.3 semitones lower than
+eastern crows. Two recordings from within 5 km were no more alike than two from
+25 to 200 km apart (difference 0.004, interval −0.020 to 0.030, both halves of
+the map together).
 
-Two things limit that answer. The development half showed nothing under 5 km
-(0.003, interval −0.037 to 0.046), which is further from the held-out result
-than chance usually allows. And pairs 25 to 200 km apart were nearly as alike
-as neighbours, so this is no evidence of a family or neighbourhood dialect.
+*The [audit](AUDIT.md) changed this headline. It used to read "Yes, a little".*
 
-What did appear in both halves and both archives is a **regional voice**.
-Crows in California and the interior West call lower than crows in the East:
-about 1.4 semitones in the held-out half (near 605 Hz against 653 Hz) and 0.7
-to 1.1 in development. The spacing between calls showed no region at all.
+The planned test did pass. In the held-out half, calls recorded by different
+people within 5 km were more alike than calls recorded over 500 km apart, by a
+correlation of **0.080** (95% interval 0.050 to 0.113, p = 0.0005, 1,166 people
+in 91 map blocks) against a bar of 0.03. Strangers' calls mixed into the same
+backgrounds gave 0.003, so microphones and surroundings do not explain it.
+
+Two things limit it. The development half showed nothing under 5 km (0.003,
+interval −0.037 to 0.046). Only 0.6% of random ways of cutting the map give
+halves that far apart, so 0.080 is probably too high. Both halves together give
+0.057 (0.032 to 0.083). And inside the East alone, with 1,108 people, the same
+test gives 0.023 with an interval that includes zero (−0.007 to 0.051).
+
+The **regional voice** appeared in both halves and both archives. The pitch gap
+was about 1.4 semitones in the held-out half (near 605 Hz against 653 Hz) and
+0.7 to 1.1 in development. A second way of reading pitch found it too. The
+spacing between calls showed no region at all.
 
 [Plan](PLAN.md) · [Choices locked before scoring](LOCK.md) ·
 [Results](results.json) · [Follow-ups](exploratory.json) · 2026-12-16
@@ -174,7 +181,8 @@ came after scoring and are exploratory.
 
 With `crowgpt/.venv`: `extract.py`, `measure.py`, `measure.py --embed`,
 `channel.py`, `run.py development`, `run.py held-out`, `explore.py`. Three
-processes, no GPU, about an hour and a half. It needs the embedding bank from
+processes, no GPU, about an hour and a half. The audit is `audit/primary.py`,
+`attacks.py`, `pitch.py`, `gap.py`, `copies.py` and `begging.py`. It needs the embedding bank from
 0229 and the archive names in this experiment's data folder.
 
 ## What changed
@@ -185,9 +193,10 @@ processes, no GPU, about an hour and a half. It needs the embedding bank from
   interior West. Spacing showed no regional likeness, so nothing here argues
   against reading the rhythm results in Utah. Whether the slowing within a run
   differs by region was not tested.
-- **There is no case for a neighbourhood or family-level model** from this
-  evidence, and little for a separate Utah call-type head. The interior West
-  sits close to average on alarm and begging (−0.11 and +0.04 held-out, −0.28
+- **There is no case for a neighbourhood or family-level model.** A local
+  accent worth 5% of the variation would have shown, and none did. There is
+  also little case for a separate Utah call-type head. The interior West sits
+  close to average on alarm and begging (−0.11 and +0.04 held-out, −0.28
   and +0.15 in development).
 - **Begging scores from the coastal Pacific Northwest should not be trusted**
   until someone listens to a sample.

@@ -1,0 +1,347 @@
+{
+ "as planned": {
+  "held-out": {
+   "people": 1173,
+   "pairs": 2428,
+   "estimate": 0.0806,
+   "low": 0.0502,
+   "high": 0.1154,
+   "sd_over_seeds": 0.0035
+  },
+  "development": {
+   "people": 414,
+   "pairs": 607,
+   "estimate": -0.0003,
+   "low": -0.0397,
+   "high": 0.0452,
+   "sd_over_seeds": 0.0049
+  },
+  "both": {
+   "people": 1658,
+   "pairs": 3243,
+   "estimate": 0.0572,
+   "low": 0.0321,
+   "high": 0.083,
+   "sd_over_seeds": 0.0034
+  }
+ },
+ "without harmonic contrast": {
+  "held-out": {
+   "people": 1173,
+   "pairs": 2428,
+   "estimate": 0.0617,
+   "low": 0.0328,
+   "high": 0.0948,
+   "sd_over_seeds": 0.0038
+  },
+  "development": {
+   "people": 414,
+   "pairs": 607,
+   "estimate": -0.0232,
+   "low": -0.0694,
+   "high": 0.0251,
+   "sd_over_seeds": 0.0043
+  },
+  "both": {
+   "people": 1658,
+   "pairs": 3243,
+   "estimate": 0.0386,
+   "low": 0.0141,
+   "high": 0.0632,
+   "sd_over_seeds": 0.0037
+  }
+ },
+ "region averages removed": {
+  "held-out": {
+   "people": 1173,
+   "pairs": 2428,
+   "estimate": 0.033,
+   "low": 0.0083,
+   "high": 0.061,
+   "sd_over_seeds": 0.0032
+  },
+  "development": {
+   "people": 414,
+   "pairs": 607,
+   "estimate": -0.0189,
+   "low": -0.0588,
+   "high": 0.0229,
+   "sd_over_seeds": 0.0045
+  },
+  "both": {
+   "people": 1658,
+   "pairs": 3243,
+   "estimate": 0.0198,
+   "low": -0.0004,
+   "high": 0.0407,
+   "sd_over_seeds": 0.0034
+  }
+ },
+ "no Pacific Northwest": {
+  "held-out": {
+   "people": 1027,
+   "pairs": 2030,
+   "estimate": 0.0613,
+   "low": 0.0333,
+   "high": 0.0929,
+   "sd_over_seeds": 0.0043
+  },
+  "development": {
+   "people": 408,
+   "pairs": 601,
+   "estimate": -0.0019,
+   "low": -0.0416,
+   "high": 0.0416,
+   "sd_over_seeds": 0.005
+  },
+  "both": {
+   "people": 1504,
+   "pairs": 2810,
+   "estimate": 0.0407,
+   "low": 0.0173,
+   "high": 0.0643,
+   "sd_over_seeds": 0.0036
+  }
+ },
+ "east only": {
+  "held-out": {
+   "people": 772,
+   "pairs": 1626,
+   "estimate": 0.0443,
+   "low": 0.0071,
+   "high": 0.0827,
+   "sd_over_seeds": 0.0055
+  },
+  "development": {
+   "people": 286,
+   "pairs": 379,
+   "estimate": -0.0128,
+   "low": -0.0677,
+   "high": 0.048,
+   "sd_over_seeds": 0.0062
+  },
+  "both": {
+   "people": 1108,
+   "pairs": 2127,
+   "estimate": 0.0231,
+   "low": -0.0066,
+   "high": 0.0514,
+   "sd_over_seeds": 0.0048
+  }
+ },
+ "California and interior": {
+  "held-out": {
+   "people": 268,
+   "pairs": 404,
+   "estimate": 0.0475,
+   "low": 0.0117,
+   "high": 0.0975,
+   "sd_over_seeds": 0.0045
+  },
+  "development": {
+   "people": 120,
+   "pairs": 221,
+   "estimate": 0.0008,
+   "low": -0.0514,
+   "high": 0.0548,
+   "sd_over_seeds": 0.007
+  },
+  "both": {
+   "people": 424,
+   "pairs": 683,
+   "estimate": 0.0396,
+   "low": 0.0135,
+   "high": 0.0728,
+   "sd_over_seeds": 0.0029
+  }
+ },
+ "under 5 km minus 25-200 km": {
+  "held-out": {
+   "people": 1072,
+   "pairs": 2324,
+   "estimate": 0.0161,
+   "low": -0.0136,
+   "high": 0.0483,
+   "sd_over_seeds": 0.0052
+  },
+  "development": {
+   "people": 311,
+   "pairs": 474,
+   "estimate": -0.0471,
+   "low": -0.1133,
+   "high": 0.008,
+   "sd_over_seeds": 0.007
+  },
+  "both": {
+   "people": 1523,
+   "pairs": 3095,
+   "estimate": 0.0044,
+   "low": -0.0204,
+   "high": 0.0296,
+   "sd_over_seeds": 0.0033
+  }
+ },
+ "under 5 km minus 25-200 km, 3% local accent planted": {
+  "held-out": {
+   "people": 1072,
+   "pairs": 2324,
+   "estimate": 0.036,
+   "low": 0.0067,
+   "high": 0.0682,
+   "sd_over_seeds": 0.005
+  },
+  "development": {
+   "people": 311,
+   "pairs": 474,
+   "estimate": -0.0236,
+   "low": -0.0889,
+   "high": 0.0303,
+   "sd_over_seeds": 0.0114
+  },
+  "both": {
+   "people": 1523,
+   "pairs": 3095,
+   "estimate": 0.0248,
+   "low": 0.0003,
+   "high": 0.0496,
+   "sd_over_seeds": 0.0033
+  }
+ },
+ "under 5 km minus 25-200 km, 5% local accent planted": {
+  "held-out": {
+   "people": 1072,
+   "pairs": 2324,
+   "estimate": 0.0493,
+   "low": 0.0201,
+   "high": 0.0814,
+   "sd_over_seeds": 0.0055
+  },
+  "development": {
+   "people": 311,
+   "pairs": 474,
+   "estimate": -0.0083,
+   "low": -0.0731,
+   "high": 0.0454,
+   "sd_over_seeds": 0.0136
+  },
+  "both": {
+   "people": 1523,
+   "pairs": 3095,
+   "estimate": 0.0385,
+   "low": 0.0141,
+   "high": 0.0632,
+   "sd_over_seeds": 0.0038
+  }
+ },
+ "pairs inside one archive": {
+  "held-out": {
+   "people": 970,
+   "pairs": 1656,
+   "estimate": 0.0885,
+   "low": 0.0556,
+   "high": 0.126,
+   "sd_over_seeds": 0.0038
+  },
+  "development": {
+   "people": 327,
+   "pairs": 381,
+   "estimate": 0.0158,
+   "low": -0.0425,
+   "high": 0.0896,
+   "sd_over_seeds": 0.0068
+  },
+  "both": {
+   "people": 1359,
+   "pairs": 2159,
+   "estimate": 0.0668,
+   "low": 0.0394,
+   "high": 0.0963,
+   "sd_over_seeds": 0.0036
+  }
+ },
+ "strict people": {
+  "held-out": {
+   "people": 1146,
+   "pairs": 2260,
+   "estimate": 0.0814,
+   "low": 0.0517,
+   "high": 0.1163,
+   "sd_over_seeds": 0.0038
+  },
+  "development": {
+   "people": 404,
+   "pairs": 585,
+   "estimate": 0.002,
+   "low": -0.04,
+   "high": 0.0523,
+   "sd_over_seeds": 0.0049
+  },
+  "both": {
+   "people": 1620,
+   "pairs": 3060,
+   "estimate": 0.0569,
+   "low": 0.0313,
+   "high": 0.0835,
+   "sd_over_seeds": 0.0022
+  }
+ },
+ "no other corvid detected": {
+  "held-out": {
+   "people": 1089,
+   "pairs": 2195,
+   "estimate": 0.084,
+   "low": 0.052,
+   "high": 0.12,
+   "sd_over_seeds": 0.0038
+  },
+  "development": {
+   "people": 380,
+   "pairs": 533,
+   "estimate": 0.0003,
+   "low": -0.0429,
+   "high": 0.047,
+   "sd_over_seeds": 0.0033
+  },
+  "both": {
+   "people": 1528,
+   "pairs": 2912,
+   "estimate": 0.062,
+   "low": 0.0363,
+   "high": 0.0896,
+   "sd_over_seeds": 0.0013
+  }
+ },
+ "no other corvid and call itself named crow": {
+  "held-out": {
+   "people": 863,
+   "pairs": 1400,
+   "estimate": 0.0771,
+   "low": 0.045,
+   "high": 0.1104,
+   "sd_over_seeds": 0.004
+  },
+  "development": {
+   "people": 313,
+   "pairs": 402,
+   "estimate": -0.0131,
+   "low": -0.063,
+   "high": 0.0375,
+   "sd_over_seeds": 0.0056
+  },
+  "both": {
+   "people": 1226,
+   "pairs": 1924,
+   "estimate": 0.0501,
+   "low": 0.0239,
+   "high": 0.0752,
+   "sd_over_seeds": 0.0037
+  }
+ },
+ "random map splits with a gap this large": {
+  "both": {
+   "splits": 11415,
+   "sd": 0.0284,
+   "share_at_least_0.077_either_way": 0.0055
+  }
+ }
+}
