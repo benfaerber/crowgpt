@@ -1,0 +1,79 @@
+{
+ "everyone": {
+  "value": 0.1148,
+  "low": -0.0304,
+  "high": 0.2529,
+  "p": 0.1143,
+  "people": 84
+ },
+ "three or more birds": {
+  "value": 0.1365,
+  "low": -0.0147,
+  "high": 0.2842,
+  "p": 0.0799,
+  "people": 41
+ },
+ "exactly two birds": {
+  "value": 0.0389,
+  "low": -0.1922,
+  "high": 0.2573,
+  "p": 0.7321,
+  "people": 58
+ },
+ "American Crow calls": {
+  "value": 0.1903,
+  "low": 0.0496,
+  "high": 0.3406,
+  "p": 0.0075,
+  "people": 48
+ },
+ "steadier camera": {
+  "value": 0.1094,
+  "low": -0.0813,
+  "high": 0.3008,
+  "p": 0.2627,
+  "people": 55
+ },
+ "surer calls": {
+  "value": 0.1168,
+  "low": -0.0547,
+  "high": 0.2795,
+  "p": 0.1851,
+  "people": 60
+ },
+ "half to second and a half": {
+  "value": 0.0727,
+  "low": -0.0806,
+  "high": 0.2308,
+  "p": 0.3699,
+  "people": 84
+ },
+ "all birds, against the same clip": {
+  "value": 0.1351,
+  "low": 0.0165,
+  "high": 0.2487,
+  "p": 0.0281,
+  "people": 39
+ },
+ "just before the sound": {
+  "birds_in_company": {
+   "value": 0.078,
+   "low": -0.0297,
+   "high": 0.183,
+   "p": 0.1535,
+   "people": 84
+  },
+  "lone_callers": {
+   "value": 0.1719,
+   "low": 0.0758,
+   "high": 0.2705,
+   "p": 0.0007,
+   "people": 116
+  }
+ },
+ "leaving one person out": {
+  "lowest": 0.092,
+  "highest": 0.139,
+  "people": 84
+ }
+}

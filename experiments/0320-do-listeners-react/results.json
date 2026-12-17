@@ -1,0 +1,299 @@
+{
+ "chosen": {
+  "window": "first",
+  "after": [
+   0.1,
+   0.9
+  ],
+  "sign": 1
+ },
+ "funnel": {
+  "call: background not held": 41,
+  "call: camera travelled": 73,
+  "call: kept": 394,
+  "call: no bird stays in frame": 72,
+  "call: not a crow alone": 101,
+  "call: repost": 19,
+  "quiet: background not held": 79,
+  "quiet: camera travelled": 171,
+  "quiet: kept": 1075,
+  "quiet: no bird stays in frame": 222
+ },
+ "held_out": {
+  "calls_with_company": 87,
+  "people": 51,
+  "listeners": {
+   "value": 0.0937,
+   "low": -0.0718,
+   "high": 0.2596,
+   "p": 0.2625,
+   "people": 51
+  },
+  "listeners_if_the_caller_moves_twice_as_much": {
+   "value": 0.0282,
+   "low": -0.1623,
+   "high": 0.2161,
+   "p": 0.7641,
+   "people": 51
+  },
+  "all_birds": {
+   "value": 0.1006,
+   "low": 0.0024,
+   "high": 0.1987,
+   "p": 0.0459,
+   "people": 51
+  },
+  "lone_caller": {
+   "value": 0.1125,
+   "low": 0.0234,
+   "high": 0.2042,
+   "p": 0.0131,
+   "people": 76
+  },
+  "caller_change_that_would_explain_it": 0.273,
+  "without_the_top_bird": {
+   "value": -0.1325,
+   "low": -0.2293,
+   "high": -0.0443,
+   "p": 0.0023,
+   "people": 51
+  },
+  "without_the_bottom_bird": {
+   "value": 0.3401,
+   "low": 0.2259,
+   "high": 0.4637,
+   "p": 0.0001,
+   "people": 51
+  },
+  "phantoms": {
+   "value": 0.0357,
+   "low": -0.0371,
+   "high": 0.1185,
+   "p": 0.3589,
+   "people": 48
+  },
+  "listeners_beyond_phantoms": {
+   "value": 0.1615,
+   "low": -0.0249,
+   "high": 0.3567,
+   "p": 0.0861,
+   "people": 48
+  }
+ },
+ "everyone": {
+  "calls_with_company": 155,
+  "people": 84,
+  "listeners": {
+   "value": 0.1148,
+   "low": -0.0304,
+   "high": 0.2529,
+   "p": 0.1143,
+   "people": 84
+  },
+  "listeners_if_the_caller_moves_twice_as_much": {
+   "value": 0.0216,
+   "low": -0.1509,
+   "high": 0.1848,
+   "p": 0.8029,
+   "people": 84
+  },
+  "all_birds": {
+   "value": 0.1289,
+   "low": 0.0461,
+   "high": 0.2129,
+   "p": 0.0023,
+   "people": 84
+  },
+  "lone_caller": {
+   "value": 0.1519,
+   "low": 0.0702,
+   "high": 0.2349,
+   "p": 0.0005,
+   "people": 116
+  },
+  "caller_change_that_would_explain_it": 0.339,
+  "without_the_top_bird": {
+   "value": -0.12,
+   "low": -0.2108,
+   "high": -0.0337,
+   "p": 0.0061,
+   "people": 84
+  },
+  "without_the_bottom_bird": {
+   "value": 0.3779,
+   "low": 0.2881,
+   "high": 0.4703,
+   "p": 0.0001,
+   "people": 84
+  },
+  "phantoms": {
+   "value": 0.0341,
+   "low": -0.0314,
+   "high": 0.1014,
+   "p": 0.3099,
+   "people": 80
+  },
+  "listeners_beyond_phantoms": {
+   "value": 0.1995,
+   "low": 0.0206,
+   "high": 0.3771,
+   "p": 0.0311,
+   "people": 80
+  }
+ },
+ "verdict": {
+  "word": "null",
+  "tests": {
+   "clear of zero in the chosen direction": false,
+   "at least a tenth": false,
+   "stands if the caller moves twice as much": true,
+   "stands beyond the phantoms": false,
+   "a lone caller is seen to move": true
+  },
+  "primary": {
+   "value": 0.0937,
+   "low": -0.0718,
+   "high": 0.2596,
+   "p": 0.2625,
+   "people": 51
+  }
+ },
+ "secondary": {
+  "alarm_like_minus_other": {
+   "difference": 0.0276,
+   "low": -0.153,
+   "high": 0.1961,
+   "p": 0.7389,
+   "people": [
+    30,
+    27
+   ]
+  },
+  "posture_call_minus_quiet": {
+   "difference": -0.0126,
+   "low": -0.0715,
+   "high": 0.0457,
+   "p": 0.6727,
+   "people": [
+    43,
+    53
+   ]
+  },
+  "loud_minus_faint": {
+   "difference": 0.1252,
+   "low": -0.0433,
+   "high": 0.3,
+   "p": 0.1379,
+   "people": [
+    27,
+    30
+   ]
+  }
+ },
+ "time_course": {
+  "starts_s": [
+   -1.9,
+   -1.7,
+   -1.5,
+   -1.3,
+   -1.1,
+   -0.9,
+   -0.7,
+   -0.5,
+   -0.3,
+   -0.1,
+   0.1,
+   0.3,
+   0.5,
+   0.7,
+   0.9,
+   1.1,
+   1.3,
+   1.5,
+   1.7,
+   1.9,
+   2.1,
+   2.3,
+   2.5,
+   2.7
+  ],
+  "birds in company": [
+   -0.063,
+   -0.08,
+   -0.059,
+   -0.013,
+   -0.043,
+   0.069,
+   0.043,
+   -0.016,
+   0.012,
+   0.178,
+   0.142,
+   0.033,
+   0.05,
+   0.122,
+   0.05,
+   0.099,
+   0.089,
+   -0.013,
+   -0.026,
+   -0.016,
+   -0.031,
+   0.022,
+   -0.02,
+   -0.001
+  ],
+  "phantoms beside them": [
+   -0.029,
+   0.035,
+   -0.036,
+   -0.028,
+   -0.034,
+   0.023,
+   0.053,
+   0.04,
+   0.058,
+   0.0,
+   0.056,
+   0.086,
+   0.04,
+   -0.003,
+   -0.053,
+   0.001,
+   0.007,
+   -0.023,
+   -0.053,
+   -0.044,
+   0.011,
+   0.082,
+   0.019,
+   0.0
+  ],
+  "lone callers": [
+   0.087,
+   0.002,
+   0.015,
+   0.047,
+   0.033,
+   -0.021,
+   0.011,
+   0.029,
+   0.173,
+   0.175,
+   0.115,
+   0.153,
+   0.169,
+   0.172,
+   0.119,
+   0.031,
+   0.074,
+   0.091,
+   0.055,
+   0.056,
+   0.089,
+   0.122,
+   0.142,
+   0.142
+  ]
+ }
+}
