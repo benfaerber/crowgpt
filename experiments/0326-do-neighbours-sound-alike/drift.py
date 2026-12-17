@@ -1,12 +1,15 @@
 """Do the shipped call-type scores move with the region a crow was recorded in?"""
 
 import pickle
+import sys
 from collections import defaultdict
 
 import joblib
 import numpy as np
 from catalogue import DATA, ROOT
 from extract import Detections
+
+sys.path.insert(0, str(ROOT / "pipelines" / "training"))
 
 BANK = DATA / "experiments" / "0229-archive-voices"
 HEAD = ROOT / "pipelines/training/models/american-crow/calltype_clf.joblib"
@@ -35,7 +38,7 @@ class HeadScores:
         self.detections = Detections()
         self.crow, self.empty = {}, {}
         wanted = set(ids)
-        for path in sorted(BANK.glob("*.pkl")):
+        for path in sorted(BANK.glob("?????-*.pkl")):
             for row in pickle.loads(path.read_bytes()):
                 if row["id"] in wanted:
                     self._score(row)

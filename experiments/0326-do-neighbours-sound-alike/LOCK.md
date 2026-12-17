@@ -37,3 +37,33 @@ were looked at. These changes buy more pairs:
   pitch track lay on the harmonics.
 - BirdNET's American Crow score on single cut-out calls: median 0.88. On cut
   pieces of the quiet gaps: 0.00.
+
+## After looking at development, before scoring the held-out half
+
+Development has 414 people with a near partner. Nothing was found under 5 km
+(Δ 0.003, interval −0.037 to 0.046). Likeness did fall smoothly with distance
+over hundreds of kilometres, and pitch and harmonic contrast carried it. The
+primary test and its bar stay exactly as planned. These choices are now fixed:
+
+- Ridge strength 300. At 30 the conditions model added noise to six of the
+  seven measures. Conditions explain 14% of harmonic contrast and 2% or less
+  of everything else.
+- The regional contrast **S2** (25–200 km minus over 1,000 km) gets the same
+  controls as the primary, because development suggests it will matter. It
+  counts as **holding** only if, on held-out data, its interval excludes zero
+  with Holm p < 0.05, it exceeds borrowed calls with the interval of the
+  difference above zero, and its estimate is above zero inside A, inside B and
+  across the two archives.
+- Intervals for any contrast wider than 25 km resample blocks of 6° by 7.5°,
+  since neighbouring small blocks are not independent at that scale.
+- **Frozen pitch map (S5, added to the Holm family).** The pitch of a
+  held-out person is predicted from where they stood, by averaging development
+  people's condition-free pitch with Gaussian weights of 300 km. The test is
+  the correlation between predicted and measured pitch over held-out people.
+  The control is the same map applied to held-out borrowed calls.
+- Regional variants reported without a test: without the Pacific Northwest,
+  September to February, March to August, west and east of 102° W, only
+  recordings whose single cut-out calls BirdNET scores as American Crow at 0.5
+  or more (against ravens and Fish Crows filed under the wrong name), and only
+  recordings whose detections are mostly typed as the plain "call" (against a
+  different mix of call types).

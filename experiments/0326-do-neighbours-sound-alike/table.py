@@ -1,6 +1,7 @@
 """One row per recording: who, where, when, conditions, and every view of its calls."""
 
 import hashlib
+import warnings
 from collections import defaultdict
 
 import numpy as np
@@ -11,11 +12,14 @@ from scipy.fft import irfft, rfft
 from sklearn.linear_model import Ridge
 from sklearn.model_selection import GroupKFold
 
+warnings.filterwarnings("ignore", "All-NaN slice|Mean of empty slice", RuntimeWarning)
+
 NEAR_KM = 5
 SAME_PLACE_KM = 2
 APART_DAYS = 2
 MAX_NODES = 6
 COPY = 0.9
+RIDGE = 300.0
 QUARTERS = {12: 0, 1: 0, 2: 0, 3: 1, 4: 1, 5: 1, 6: 2, 7: 2, 8: 2, 9: 3, 10: 3, 11: 3}
 
 
@@ -145,6 +149,10 @@ class Table:
             ]
         )
 
+    def crow_scores(self):
+        heard = stored(EMBEDDED)
+        return np.array([heard.get(r.id, {}).get("crow", np.nan) for r in self.rows])
+
     def vectors(self, key):
         heard, blank = stored(EMBEDDED), np.full(1024, np.nan)
         rows = [heard.get(r.id, {}).get(key) for r in self.rows]
@@ -160,7 +168,7 @@ class Table:
             out[mine] = np.clip((part - centre) / scale, -3, 3)
         return out
 
-    def without_conditions(self, values, extra=None, alpha=30.0):
+    def without_conditions(self, values, extra=None, alpha=RIDGE):
         """What other people's recordings cannot predict from conditions alone."""
         x = self.conditions if extra is None else np.hstack([self.conditions, extra])
         out = np.full(values.shape, np.nan)

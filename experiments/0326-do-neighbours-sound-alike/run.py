@@ -7,12 +7,14 @@ import numpy as np
 from calls import NAMES
 from catalogue import HERE, OUT, kilometres
 from drift import HeadScores, RegionTest, region
+from extract import Detections
 from similarity import BINS, Contrast, Judge
 from sklearn.decomposition import PCA
 from table import Nodes, Table
 
 NEAR, REGION, FAR, OCEAN = (0, 5), (25, 200), (500, 20000), (1000, 20000)
 TWINS = 3
+PITCH = NAMES.index("pitch")
 COMPONENTS = 20
 FEWEST_CALLS = 1
 ARCHIVE_PAIRS = {"A": [("A", "A")], "B": [("B", "B")], "across": [("A", "B")]}
@@ -37,9 +39,9 @@ class Whitener:
 
 
 class Study:
-    def __init__(self, half):
+    def __init__(self, half, fewest_calls=FEWEST_CALLS):
         self.half = half
-        self.table = Table(half, FEWEST_CALLS)
+        self.table = Table(half, fewest_calls)
         self.nodes = Nodes(self.table)
         self.raw = self.table.standardise(self.table.measures())
         self.clean = self.table.without_conditions(self.raw)
@@ -50,20 +52,13 @@ class Study:
         self.main = Contrast(self.nodes, NEAR, FAR)
         self.judge = Judge(self.main)
 
+    def judge_calls(self):
+        return self.judge.verdict(self.nodes.average(self.clean))
+
     def primary(self):
-        own = self.main.per_anchor(self.nodes.average(self.clean))
-        lent = np.mean([self.main.per_anchor(self.nodes.average(t)) for t in self.twins], 0)
         out = {
             "counts": self.table.counts | {"nodes": len(self.nodes)},
-            "calls": self.judge.verdict(self.nodes.average(self.clean)),
-            "borrowed": self.judge.interval(lent.mean(1)),
-            "calls_minus_borrowed": self.judge.interval((own - lent).mean(1)),
-            "each_measure": {
-                name: self.judge.interval(own[:, k]) for k, name in enumerate(NAMES)
-            },
-            "each_measure_borrowed": {
-                name: self.judge.interval(lent[:, k]) for k, name in enumerate(NAMES)
-            },
+            **self.against_borrowed(self.main),
             "conditions_left_in": self.judge.verdict(self.nodes.average(self.raw)),
         }
         for name, archives in ARCHIVE_PAIRS.items():
@@ -83,29 +78,140 @@ class Study:
             "both_archives": min(out[f"archive_{a}"]["estimate"] for a in "AB") > 0,
         }
 
+    def against_borrowed(self, contrast, wide=False):
+        """One contrast for the calls, for borrowed calls, and their difference."""
+        judge = Judge(contrast, wide)
+        own = contrast.per_anchor(self.nodes.average(self.clean))
+        lent = np.mean([contrast.per_anchor(self.nodes.average(t)) for t in self.twins], 0)
+        return {
+            "calls": judge.verdict(self.nodes.average(self.clean)),
+            "borrowed": judge.interval(lent.mean(1)),
+            "calls_minus_borrowed": judge.interval((own - lent).mean(1)),
+            "each_measure": {n: judge.interval(own[:, k]) for k, n in enumerate(NAMES)},
+            "each_measure_borrowed": {
+                n: judge.interval(lent[:, k]) for k, n in enumerate(NAMES)
+            },
+        }
+
     def distances(self):
         values = self.nodes.average(self.clean)
         out = {}
         for name, span in BINS.items():
             contrast = Contrast(self.nodes, span, FAR)
+            judge = Judge(contrast, wide=span[0] >= 25)
             per = contrast.per_anchor(values, side=1).mean(1)
+            lent = np.mean(
+                [contrast.per_anchor(self.nodes.average(t), side=1) for t in self.twins], 0
+            )
             out[name] = {
                 "anchors": len(per),
                 "person_pairs": contrast.person_pairs,
-                **Judge(contrast).interval(per),
+                **judge.interval(per),
+                "borrowed": judge.interval(lent.mean(1)),
             }
         return out
 
     def scales(self):
-        values = self.nodes.average(self.clean)
+        near = Contrast(self.nodes, NEAR, REGION)
         return {
-            "S1_neighbours_beyond_region": Judge(
-                Contrast(self.nodes, NEAR, REGION)
-            ).verdict(values),
-            "S2_region_beyond_continent": Judge(
-                Contrast(self.nodes, REGION, OCEAN)
-            ).verdict(values),
+            "S1_neighbours_beyond_region": Judge(near).verdict(self.nodes.average(self.clean)),
+            "S2_region_beyond_continent": self.against_borrowed(
+                Contrast(self.nodes, REGION, OCEAN), wide=True
+            ),
+            "S2_checks": self.region_checks(),
         }
+
+    def region_checks(self):
+        """The regional contrast again with one explanation removed at a time."""
+        values, n = self.nodes.average(self.clean), self.nodes
+        coast = (n.lng < -121) & (n.lat >= 42)
+        variants = {
+            "archive_A": {"archives": ARCHIVE_PAIRS["A"]},
+            "archive_B": {"archives": ARCHIVE_PAIRS["B"]},
+            "archives_across": {"archives": ARCHIVE_PAIRS["across"]},
+            "without_pacific_northwest": {"keep": ~coast},
+            "september_to_february": {"keep": np.isin(n.quarter, (0, 3))},
+            "march_to_august": {"keep": np.isin(n.quarter, (1, 2))},
+            "west_of_102": {"keep": n.lng < -102},
+            "east_of_102": {"keep": n.lng >= -102},
+            "surely_american_crow": {"keep": self._nodes_where(self.table.crow_scores() >= 0.5)},
+            "plain_calls_only": {"keep": self._nodes_where(self._plain())},
+        }
+        out = {}
+        for name, options in variants.items():
+            contrast = Contrast(n, REGION, OCEAN, **options)
+            if len(contrast.anchors) >= 20:
+                out[name] = Judge(contrast, wide=True).verdict(values)
+        return out
+
+    def _plain(self):
+        detections = Detections()
+        return np.array([detections.mostly_plain(r.id) for r in self.table.rows])
+
+    def _nodes_where(self, recordings):
+        return np.array([recordings[m].all() for m in self.nodes.members])
+
+    def pitch_map(self, development):
+        """Pitch predicted from development people's pitch around each place."""
+        out = {}
+        guide = development.nodes.average(development.clean)[:, PITCH]
+        guess = self._smooth(development.nodes, guide)
+        for name, values in {"calls": [self.clean], "borrowed": self.twins}.items():
+            found = [self._map_score(guess, self.nodes.average(v)[:, PITCH]) for v in values]
+            out[name] = {
+                "correlation": round(float(np.mean([f[0] for f in found])), 4),
+                "low": round(float(np.mean([f[1] for f in found])), 4),
+                "high": round(float(np.mean([f[2] for f in found])), 4),
+                "shuffled_p": found[0][3] if len(found) == 1 else None,
+            }
+        return out
+
+    def _smooth(self, source, values, width=300):
+        n = self.nodes
+        out = np.empty(len(n))
+        for i in range(len(n)):
+            away = kilometres(n.lat[i], n.lng[i], source.lat, source.lng)
+            w = np.exp(-0.5 * (away / width) ** 2) + 1e-12
+            out[i] = np.sum(w * values) / w.sum()
+        return out
+
+    def _map_score(self, guess, pitch, draws=2000):
+        people, code = np.unique(self.nodes.person, return_inverse=True)
+        size = np.bincount(code)
+        x, y = np.bincount(code, guess) / size, np.bincount(code, pitch) / size
+        block = np.array([Contrast._widen(b) for b in self.nodes.block])
+        _, cell = np.unique(block, return_inverse=True)
+        cell = cell[np.unique(code, return_index=True)[1]]
+        rng = np.random.default_rng(13)
+        real = np.corrcoef(x, y)[0, 1]
+        members = [np.flatnonzero(cell == c) for c in range(cell.max() + 1)]
+        boot = []
+        for _ in range(draws):
+            take = np.concatenate([members[c] for c in rng.integers(0, len(members), len(members))])
+            boot.append(np.corrcoef(x[take], y[take])[0, 1])
+        null = [np.corrcoef(x, rng.permutation(y))[0, 1] for _ in range(draws)]
+        low, high = np.percentile(boot, [2.5, 97.5])
+        return real, low, high, round(float((1 + np.sum(np.array(null) >= real)) / (1 + draws)), 5)
+
+    def pitch_by_region(self):
+        """Semitones against A440 after conditions are removed, by region."""
+        t, pitch = self.table, self.table.measures()[:, PITCH]
+        clean = t.without_conditions(pitch[:, None])[:, 0] + np.nanmean(pitch)
+        regions = np.array([region(a, b) for a, b in zip(t.lat, t.lng)])
+        out = {}
+        for name in np.unique(regions):
+            mine = (regions == name) & ~np.isnan(clean)
+            people = np.unique(t.person[mine])
+            means = np.array([clean[mine & (t.person == p)].mean() for p in people])
+            middle, error = means.mean(), means.std() / np.sqrt(len(means))
+            out[str(name)] = {
+                "people": len(people),
+                "hz": round(float(440 * 2 ** (middle / 12)), 1),
+                "semitones": round(float(middle), 3),
+                "standard_error": round(float(error), 3),
+                "spread_between_people": round(float(means.std()), 3),
+            }
+        return out
 
     def robustness(self):
         values = self.nodes.average(self.clean)
@@ -117,6 +223,7 @@ class Study:
             "leaving_out_pacific_northwest": Judge(
                 Contrast(self.nodes, NEAR, FAR, keep=~coast)
             ).verdict(values),
+            "at_least_three_calls": Study(self.half, 3).judge_calls(),
             "same_person_same_place_other_days": self.yardstick(),
         }
 
@@ -235,21 +342,24 @@ def holm(tests):
 
 def main(half):
     study = Study(half)
-    development = study.table if half == "development" else Table("development", FEWEST_CALLS)
+    development = study if half == "development" else Study("development")
     results = {"half": half, "primary": study.primary()}
     print(json.dumps(results["primary"], indent=1), flush=True)
     results["distances"] = study.distances()
     results["scales"] = study.scales()
     results["robustness"] = study.robustness()
-    results["embeddings"] = study.embeddings(development)
+    results["embeddings"] = study.embeddings(development.table)
+    results["pitch_map"] = study.pitch_map(development)
+    results["pitch_by_region"] = study.pitch_by_region()
     results["drift"] = study.drift()
     results["planted_accent"] = study.planted()
     strongest = min(v["p"] for v in results["drift"]["crow"].values())
     results["holm"] = holm(
         {
             "S1": results["scales"]["S1_neighbours_beyond_region"]["shuffled_p"],
-            "S2": results["scales"]["S2_region_beyond_continent"]["shuffled_p"],
+            "S2": results["scales"]["S2_region_beyond_continent"]["calls"]["shuffled_p"],
             "S3": results["embeddings"]["S3_calls_minus_gaps"]["bootstrap_p"],
+            "S5": results["pitch_map"]["calls"]["shuffled_p"],
             "S4": min(1.0, strongest * len(results["drift"]["crow"])),
         }
     )

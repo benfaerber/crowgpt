@@ -37,12 +37,16 @@ class Detections:
     def __init__(self):
         self.rows = defaultdict(list)
         db = sqlite3.connect(f"file:{DATA}/corvid.db?mode=ro", uri=True)
-        for rid, a, b, species, confidence in db.execute(
-            """select recording_id, start_seconds, end_seconds, d.species, confidence
+        self.types = defaultdict(Counter)
+        for rid, a, b, species, confidence, call_type in db.execute(
+            """select recording_id, start_seconds, end_seconds, d.species, confidence,
+               d.call_type
                from detections d join recordings r on r.id = d.recording_id
                where r.slug = 'american-crow'"""
         ):
             self.rows[rid].append((a, b, species, confidence))
+            if species == "American Crow" and confidence >= self.SURE:
+                self.types[rid][call_type] += 1
         db.close()
 
     def refusal(self, rid):
@@ -52,6 +56,10 @@ class Detections:
         if any(s == "Fish Crow" and c >= self.FISH_CROW for _, _, s, c in rows):
             return "Fish Crow present"
         return None
+
+    def mostly_plain(self, rid):
+        types = self.types[rid]
+        return types["call"] > 0.5 * sum(types.values())
 
     def spans(self, rid):
         rows = self.rows[rid]

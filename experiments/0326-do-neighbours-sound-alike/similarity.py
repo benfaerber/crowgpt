@@ -99,6 +99,12 @@ class Contrast:
         )
         home = {p: b for p, b in zip(n.person, n.block)}
         self.block = np.array([home[p] for p in self.anchors])
+        self.wide_block = np.array([self._widen(b) for b in self.block])
+
+    @staticmethod
+    def _widen(block, factor=3):
+        row, column = map(int, block.split(":"))
+        return f"{row // factor}:{column // factor}"
 
     def _stand_ins(self, a, b, far, eligible):
         n = self.nodes
@@ -136,10 +142,11 @@ class Judge:
     DRAWS = 5000
     SHUFFLES = 2000
 
-    def __init__(self, contrast, seed=1):
+    def __init__(self, contrast, wide=False, seed=1):
         self.contrast = contrast
         self.rng = np.random.default_rng(seed)
-        _, codes = np.unique(contrast.block, return_inverse=True)
+        blocks = contrast.wide_block if wide else contrast.block
+        _, codes = np.unique(blocks, return_inverse=True)
         self.codes, self.blocks = codes, codes.max() + 1 if len(codes) else 0
         draws = self.rng.integers(0, self.blocks, (self.DRAWS, self.blocks))
         self.times = np.stack([np.bincount(d, minlength=self.blocks) for d in draws])
