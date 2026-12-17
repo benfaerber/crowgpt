@@ -288,9 +288,16 @@ class Study:
         scores = HeadScores(ids)
         regions = np.array([region(a, b) for a, b in zip(t.lat, t.lng)])
         out = {}
-        for kind in ("crow", "empty"):
-            raw = scores.matrix(ids, kind)
-            clean = t.without_conditions(t.standardise(raw))
+        crow, empty = (t.standardise(scores.matrix(ids, k)) for k in ("crow", "empty"))
+        background = np.nan_to_num(empty)
+        sound = np.hstack([background, np.nan_to_num(self.raw)])
+        views = {
+            "crow": t.without_conditions(crow),
+            "empty": t.without_conditions(empty),
+            "crow_beyond_empty": t.without_conditions(crow, background),
+            "crow_beyond_empty_and_measures": t.without_conditions(crow, sound),
+        }
+        for kind, clean in views.items():
             out[kind] = {
                 name: RegionTest(clean[:, k], t.person, regions).result()
                 for k, name in enumerate(scores.classes)

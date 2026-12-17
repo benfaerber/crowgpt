@@ -67,3 +67,11 @@ primary test and its bar stay exactly as planned. These choices are now fixed:
   or more (against ravens and Fish Crows filed under the wrong name), and only
   recordings whose detections are mostly typed as the plain "call" (against a
   different mix of call types).
+- **S4** counts as holding only if the spread between regions on crow windows
+  survives Holm and is larger than the spread on windows without any bird
+  detection from the same files. Two more views are shown without a test: crow
+  scores with the empty-window scores removed, and with the seven measures
+  removed as well.
+- On 400 random excerpts, a filter tilting the spectrum by 6 dB per octave
+  either way moved a recording's pitch by 0.05 of a standard deviation or
+  less, and so did an echo 12 dB below the call (`channel.py`).

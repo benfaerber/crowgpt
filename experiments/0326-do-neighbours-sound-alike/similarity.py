@@ -4,6 +4,7 @@ from collections import defaultdict
 
 import numpy as np
 from catalogue import kilometres
+from scipy.sparse import csr_matrix
 
 BINS = {
     "0-1": (0, 1),
@@ -97,6 +98,8 @@ class Contrast:
         self.person_pairs = len(
             {tuple(sorted((p, o))) for p, others in tree.items() for o in others}
         )
+        share = self.weight * self.side / max(1, len(self.anchors))
+        self.matrix = csr_matrix((share, (self.left, self.right)), (len(n), len(n)))
         home = {p: b for p, b in zip(n.person, n.block)}
         self.block = np.array([home[p] for p in self.anchors])
         self.wide_block = np.array([self._widen(b) for b in self.block])
@@ -132,8 +135,7 @@ class Contrast:
 
     def fast_mean(self, values, order):
         z = values[order]
-        share = self.weight * self.side / len(self.anchors)
-        return float(np.einsum("i,ij,ij->", share, z[self.left], z[self.right])) / z.shape[1]
+        return float(np.sum(z * (self.matrix @ z))) / z.shape[1]
 
 
 class Judge:
