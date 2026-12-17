@@ -1,0 +1,519 @@
+{
+ "agreement": {
+  "strips": 180,
+  "first_verified": 69,
+  "both": 68,
+  "first_only": 1,
+  "second_only": 25,
+  "second_only_beside_a_raptor": 9,
+  "decoys_marked_by_second": 0,
+  "same_answer": 0.8555555555555555,
+  "kappa": 0.7133406835722161,
+  "times_within_0.45_s": 67,
+  "largest_time_gap_s": 1.6
+ },
+ "primary": {
+  "as the author scored it": {
+   "events": 67,
+   "people": 61,
+   "arrivals": -0.14195031701959582,
+   "quiet": -0.08600034023778247,
+   "difference": -0.055949976781813335,
+   "interval": [
+    -0.23333642007440536,
+    0.1316462665285197
+   ],
+   "p": 0.5056988602279544
+  },
+  "both readers accept": {
+   "events": 66,
+   "people": 60,
+   "arrivals": -0.13598282230325573,
+   "quiet": -0.08573579975768181,
+   "difference": -0.05024702254557393,
+   "interval": [
+    -0.23114964861701057,
+    0.1285331298844768
+   ],
+   "p": 0.5566886622675465
+  },
+  "both readers accept, times alike": {
+   "events": 65,
+   "people": 59,
+   "arrivals": -0.13193168369822617,
+   "quiet": -0.08885129619658004,
+   "difference": -0.04308038750164614,
+   "interval": [
+    -0.22751499060567346,
+    0.1411450669610894
+   ],
+   "p": 0.617876424715057
+  },
+  "both accept, no raptor being joined": {
+   "events": 65,
+   "people": 59,
+   "arrivals": -0.1361689718338194,
+   "quiet": -0.08364212699346305,
+   "difference": -0.05252684484035634,
+   "interval": [
+    -0.23361963936049743,
+    0.12893754399396426
+   ],
+   "p": 0.5428914217156569
+  },
+  "every arrival the second reader accepts": {
+   "events": 90,
+   "people": 76,
+   "arrivals": -0.12133092922322186,
+   "quiet": -0.08717643143307761,
+   "difference": -0.03415449779014428,
+   "interval": [
+    -0.1973823074475502,
+    0.13100161271062202
+   ],
+   "p": 0.6482703459308138
+  },
+  "those, no raptor being joined": {
+   "events": 80,
+   "people": 69,
+   "arrivals": -0.1276698915418797,
+   "quiet": -0.0872707637247593,
+   "difference": -0.04039912781712041,
+   "interval": [
+    -0.22020139135661035,
+    0.14481208714879795
+   ],
+   "p": 0.6126774645070986
+  },
+  "a missed repost left out": {
+   "events": 67,
+   "people": 61,
+   "arrivals": -0.14195031701959582,
+   "quiet": -0.08991329886385585,
+   "difference": -0.05203701815573997,
+   "interval": [
+    -0.22989447089893386,
+    0.13628963459998192
+   ],
+   "p": 0.5430913817236552
+  },
+  "quiet moments from clips with a candidate arrival": {
+   "events": 67,
+   "people": 61,
+   "arrivals": -0.14195031701959582,
+   "quiet": -0.16507467753168809,
+   "difference": 0.023124360512092237,
+   "interval": [
+    -0.1537733105107483,
+    0.2118242042272935
+   ],
+   "p": 0.792241551689662
+  },
+  "quiet moments from other clips": {
+   "events": 67,
+   "people": 61,
+   "arrivals": -0.14195031701959582,
+   "quiet": -0.06151272947150039,
+   "difference": -0.08043758754809543,
+   "interval": [
+    -0.25129696881798774,
+    0.10249120953337537
+   ],
+   "p": 0.34293141371725655
+  },
+  "six calls or more": {
+   "events": 38,
+   "people": 35,
+   "arrivals": -0.054550639099953564,
+   "quiet": -0.07769869750454923,
+   "difference": 0.02314805840459566,
+   "interval": [
+    -0.17206958471974954,
+    0.2128072001712141
+   ],
+   "p": 0.7968406318736253
+  }
+ },
+ "against_fake_arrivals": {
+  "fake_mean": -0.014747472066777416,
+  "fake_spread": 0.0878528069545176,
+  "p": 0.6406
+ },
+ "power": {
+  "nothing": {
+   "mean_difference": -0.010654079416128363,
+   "spread": 0.08620820953019731,
+   "p_below_0.05": 0.05,
+   "passes_bar": 0.04
+  },
+  "calls after cut to 75%": {
+   "mean_difference": -0.13192669458934259,
+   "spread": 0.09145045704035108,
+   "p_below_0.05": 0.35,
+   "passes_bar": 0.33
+  },
+  "calls after cut to 60%": {
+   "mean_difference": -0.2262459239764459,
+   "spread": 0.08221851555610117,
+   "p_below_0.05": 0.71,
+   "passes_bar": 0.6966666666666667
+  },
+  "calls after cut to 50%": {
+   "mean_difference": -0.3014468061743606,
+   "spread": 0.08441683629701974,
+   "p_below_0.05": 0.92,
+   "passes_bar": 0.9166666666666666
+  },
+  "calls after cut to 40%": {
+   "mean_difference": -0.3942194981426054,
+   "spread": 0.08367090202351808,
+   "p_below_0.05": 0.99,
+   "passes_bar": 0.9866666666666667
+  },
+  "calls after times 1.5, perfect counter": {
+   "mean_difference": 0.21031100370346525,
+   "spread": 0.07170931312587708,
+   "p_below_0.05": 0.7833333333333333,
+   "passes_bar": 0.7733333333333333
+  },
+  "calls after times 1.5, counter finding 72% of a mixture": {
+   "mean_difference": 0.09486931414483102,
+   "spread": 0.07289319603681595,
+   "p_below_0.05": 0.18666666666666668,
+   "passes_bar": 0.18333333333333332
+  },
+  "calls after times 2, perfect counter": {
+   "mean_difference": 0.3594478074328048,
+   "spread": 0.05734891602038785,
+   "p_below_0.05": 1.0,
+   "passes_bar": 1.0
+  },
+  "calls after times 2, counter finding 72% of a mixture": {
+   "mean_difference": 0.23331391824585054,
+   "spread": 0.06653697309684213,
+   "p_below_0.05": 0.9,
+   "passes_bar": 0.9
+  },
+  "calls after times 2.5, perfect counter": {
+   "mean_difference": 0.4558098505194122,
+   "spread": 0.05061957467698401,
+   "p_below_0.05": 1.0,
+   "passes_bar": 1.0
+  },
+  "calls after times 2.5, counter finding 72% of a mixture": {
+   "mean_difference": 0.33119166378668313,
+   "spread": 0.05808395287386131,
+   "p_below_0.05": 1.0,
+   "passes_bar": 1.0
+  },
+  "calls after times 3, perfect counter": {
+   "mean_difference": 0.5265730942207627,
+   "spread": 0.040470799395238365,
+   "p_below_0.05": 1.0,
+   "passes_bar": 1.0
+  },
+  "calls after times 3, counter finding 72% of a mixture": {
+   "mean_difference": 0.410418010200247,
+   "spread": 0.048814896742904186,
+   "p_below_0.05": 1.0,
+   "passes_bar": 1.0
+  }
+ },
+ "windows": {
+  "real moment, 3 s each side": {
+   "events": 53,
+   "people": 50,
+   "arrivals": -0.1872307692307692,
+   "quiet": -0.003516971916971919,
+   "difference": -0.1837137973137973,
+   "interval": [
+    -0.40424825924075924,
+    0.04074070623820625
+   ],
+   "p": 0.08018396320735853
+  },
+  "real moment, 5.5 s each side": {
+   "events": 62,
+   "people": 57,
+   "arrivals": -0.1392397076607603,
+   "quiet": -0.07706734974842355,
+   "difference": -0.06217235791233674,
+   "interval": [
+    -0.2495770020571481,
+    0.12518214946124562
+   ],
+   "p": 0.5048990201959608
+  },
+  "false moment 4.75 s early": {
+   "events": 47,
+   "people": 42,
+   "arrivals": -0.06881908163420768,
+   "quiet": -0.12132193038443037,
+   "difference": 0.0525028487502227,
+   "interval": [
+    -0.15305235260625227,
+    0.25745445385807786
+   ],
+   "p": 0.634873025394921
+  },
+  "false moment 4.75 s late": {
+   "events": 39,
+   "people": 35,
+   "arrivals": 0.03753349824778393,
+   "quiet": -0.0656777270348699,
+   "difference": 0.1032112252826538,
+   "interval": [
+    -0.13841230971409543,
+    0.3339295847010133
+   ],
+   "p": 0.3643271345730854
+  }
+ },
+ "counters": {
+  "as planned": {
+   "all": {
+    "events": 67,
+    "people": 61,
+    "arrivals": -0.14195031701959582,
+    "quiet": -0.08600034023778247,
+    "difference": -0.055949976781813335,
+    "interval": [
+     -0.23333642007440536,
+     0.1316462665285197
+    ],
+    "p": 0.5056988602279544
+   },
+   "no person heard": {
+    "events": 65,
+    "people": 59,
+    "arrivals": -0.15806162720105102,
+    "quiet": -0.061491657318456246,
+    "difference": -0.09656996988259478,
+    "interval": [
+     -0.2701421423404488,
+     0.07977493483494742
+    ],
+    "p": 0.251749650069986
+   },
+   "one_sided": 0.3880597014925373,
+   "level_db": {
+    "events": 41,
+    "people": 37,
+    "arrivals": -2.613716216216217,
+    "quiet": 0.6694628378378381,
+    "difference": -3.2831790540540546,
+    "interval": [
+     -6.084215878378379,
+     -0.898924493243244
+    ],
+    "p": 0.00639872025594881
+   }
+  },
+  "loose": {
+   "all": {
+    "events": 67,
+    "people": 61,
+    "arrivals": -0.14960754028305445,
+    "quiet": -0.0726272740495806,
+    "difference": -0.07698026623347384,
+    "interval": [
+     -0.23993033856662171,
+     0.09192746505166853
+    ],
+    "p": 0.31853629274145173
+   },
+   "no person heard": {
+    "events": 65,
+    "people": 59,
+    "arrivals": -0.16880327611185852,
+    "quiet": -0.05541433552270398,
+    "difference": -0.11338894058915457,
+    "interval": [
+     -0.2776420072200128,
+     0.04817890779372
+    ],
+    "p": 0.15376924615076984
+   },
+   "one_sided": 0.31343283582089554,
+   "level_db": {
+    "events": 46,
+    "people": 42,
+    "arrivals": -2.6408333333333336,
+    "quiet": -0.371625,
+    "difference": -2.2692083333333337,
+    "interval": [
+     -5.459704166666667,
+     0.8242480654761902
+    ],
+    "p": 0.06458708258348331
+   }
+  },
+  "none": {
+   "all": {
+    "events": 69,
+    "people": 63,
+    "arrivals": -0.04249259282423858,
+    "quiet": -0.038829253312555025,
+    "difference": -0.0036633395116835413,
+    "interval": [
+     -0.11974333483995407,
+     0.11844675795483428
+    ],
+    "p": 0.9474105178964207
+   },
+   "no person heard": {
+    "events": 66,
+    "people": 60,
+    "arrivals": -0.045557393405621455,
+    "quiet": -0.03501428748128875,
+    "difference": -0.010543105924332712,
+    "interval": [
+     -0.13076630268911033,
+     0.11252802198845187
+    ],
+    "p": 0.8588282343531294
+   },
+   "one_sided": 0.13043478260869565,
+   "level_db": {
+    "events": 60,
+    "people": 56,
+    "arrivals": -2.2715178571428574,
+    "quiet": -1.6939084821428574,
+    "difference": -0.5776093750000001,
+    "interval": [
+     -3.637123883928571,
+     2.518228738839285
+    ],
+    "p": 0.6968606278744252
+   }
+  }
+ },
+ "blind_count": {
+  "excerpts": 28,
+  "calls_by_eye": 336,
+  "as planned": {
+   "calls": 287,
+   "correlation": 0.7810807736520824,
+   "one_sided_but_not_by_eye": 3,
+   "one_sided": 10
+  },
+  "loose": {
+   "calls": 296,
+   "correlation": 0.7818841979857972,
+   "one_sided_but_not_by_eye": 3,
+   "one_sided": 10
+  },
+  "none": {
+   "calls": 358,
+   "correlation": 0.6155286101571202,
+   "one_sided_but_not_by_eye": 0,
+   "one_sided": 3
+  }
+ },
+ "level": {
+  "all": {
+   "events": 41,
+   "people": 37,
+   "arrivals": -2.613716216216217,
+   "quiet": 0.6694628378378381,
+   "difference": -3.2831790540540546,
+   "interval": [
+    -6.084215878378379,
+    -0.898924493243244
+   ],
+   "p": 0.00639872025594881
+  },
+  "both readers accept": {
+   "events": 40,
+   "people": 36,
+   "arrivals": -2.303125,
+   "quiet": 0.7350590277777781,
+   "difference": -3.038184027777778,
+   "interval": [
+    -5.948297482638891,
+    -0.6930430555555552
+   ],
+   "p": 0.012397520495900819
+  },
+  "same arrivals and quiet moments, other counters": {
+   "as planned": {
+    "events": 41,
+    "people": 37,
+    "arrivals": -2.613716216216217,
+    "quiet": 0.6694628378378381,
+    "difference": -3.2831790540540546,
+    "interval": [
+     -6.084215878378379,
+     -0.898924493243244
+    ],
+    "p": 0.00639872025594881,
+    "calls_per_arrival": 11.682926829268293
+   },
+   "loose": {
+    "events": 41,
+    "people": 37,
+    "arrivals": -2.4729729729729732,
+    "quiet": 0.4317331081081079,
+    "difference": -2.9047060810810814,
+    "interval": [
+     -5.85399847972973,
+     -0.4764549831081088
+    ],
+    "p": 0.022595480903819236,
+    "calls_per_arrival": 12.21951219512195
+   },
+   "none": {
+    "events": 41,
+    "people": 37,
+    "arrivals": -1.7422972972972974,
+    "quiet": 0.11124324324324324,
+    "difference": -1.8535405405405398,
+    "interval": [
+     -5.147331587837837,
+     0.9491319256756755
+    ],
+    "p": 0.15976804639072187,
+    "calls_per_arrival": 12.926829268292684
+   }
+  },
+  "against fake arrivals": {
+   "fake_mean": 0.12777931368243245,
+   "fake_spread": 1.272705800998623,
+   "p": 0.00805
+  }
+ },
+ "nearest_audio": [
+  {
+   "peak": 0.8834,
+   "kinds": [
+    "pretend",
+    "pretend"
+   ],
+   "one_person": false
+  },
+  {
+   "peak": 0.6541,
+   "kinds": [
+    "pretend",
+    "pretend"
+   ],
+   "one_person": false
+  },
+  {
+   "peak": 0.1856,
+   "kinds": [
+    "pretend",
+    "pretend"
+   ],
+   "one_person": false
+  },
+  {
+   "peak": 0.1661,
+   "kinds": [
+    "pretend",
+    "pretend"
+   ],
+   "one_person": false
+  }
+ ]
+}

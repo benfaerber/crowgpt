@@ -5,9 +5,13 @@ In 67 filmed arrivals from 61 people, a crow coming to rest beside another was
 followed by neither more nor less calling than matched moments when nobody
 arrived: a difference of -0.06 on a scale from -1 to +1 (95% interval -0.23 to
 +0.13, p = 0.49). The calls were about 3 dB quieter afterwards, but three
-people supply over half of that and it is absent inside the same clips, so it
-is a lead and not a finding. **The raptor question could not be tested:** of 58
+people supply over half of that, it is absent inside the same clips, and it
+shrinks to 0.6 dB (p = 0.70) when calls are counted without the species
+filter, so it is a weak lead and not a finding. **The raptor question could not be tested:** of 58
 raptor entries in the index, one was a raptor arriving, with no crow calls.
+
+*Changed by the audit (`AUDIT.md`): the first sentence and its numbers stand.
+The words on the species filter are new, and "a lead" became "a weak lead".*
 
 `PLAN.md` was committed before any strip was looked at, and the marks
 (`labels.json`) before any sound was measured at the marked times.
@@ -92,6 +96,12 @@ Level passes its planned correction. Follow-ups, **none of them planned**:
 | Second half of people | 20 | -1.4 dB | -3.3 to +0.4 |
 | Above that side's background | 37 | -3.4 dB | -6.1 to -0.9 |
 | Against quiet moments in the same clip | 13 | -0.1 dB | -2.9 to +2.8 |
+| Audit: species filter at 0.05, not 0.25 | 42 | -2.3 dB | -5.5 to +0.8 |
+| Audit: no species filter | 56 | -0.6 dB | -3.6 to +2.5 |
+
+The plan also promised the other three measures with loudness taken out. They
+were computed and left out of this page: width +3 ms (p = 0.67), pitch +31 Hz
+(p = 0.63), harmonic share -0.02 (p = 0.22).
 
 Crows calling more softly beside company would give this. So would the loudest
 bird, the one nearest the microphone, falling silent while farther ones carry
@@ -106,7 +116,11 @@ apart.
 - Arrivals are what somebody chose to film and post, often beside food.
 - Crow species were not checked, and several are mixed.
 - Nine seconds a side. A slower response would be missed.
-- One reader, who was also the analyst. The strips carried no sound and no hint
+- **The counter drops some plain calls.** It listens only in 3 s windows BirdNET
+  calls crow, and missed some clear calls outside them. The audit's recounts
+  with a looser filter and with none still show no change in calling.
+- One reader, who was also the analyst. The audit's second reader accepted 68
+  of the 69 arrivals, and the result held. The strips carried no sound and no hint
   of which were decoys.
 
 ## Departures from the plan
