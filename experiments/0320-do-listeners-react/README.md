@@ -1,11 +1,19 @@
 # 0320 · Do the other crows in view react when a crow calls?
 
-**No reaction found, and only a large one is ruled out.** After a crow broke at
-least three quiet seconds, the crows that had not called moved 10% more than
-usual over the next 0.8 s, with a 95% interval from 7% less to 30% more (51
-held-out people, 87 calls, p = .26). By the rule written beforehand that is a
-null. The same instrument did see callers move at their own calls: crows alone
-in view moved 12% more (p = .013), starting about 0.3 s before the sound.
+**No reaction was found, but this test could not have seen an ordinary one.**
+After a crow broke at least three quiet seconds, the crows that had not called
+moved 10% more than usual over the next 0.8 s, with a 95% interval from 7% less
+to 30% more (51 held-out people, 87 calls, p = .26). By the rule written
+beforehand that is a null. If every listener had turned its head once, the
+measure would have risen by about 8%, and the test would have noticed one time
+in seven. What it does rule out is most listeners shifting their whole body.
+
+*The [audit](AUDIT.md) reproduced the number and changed this headline.* It used
+to say the instrument was shown to work because crows alone in view moved 12%
+more at their own calls (p = .013). The background beside those crows moved
+about 8% more too, and on held-out people the crows did not move beyond it
+(+0.002, −0.115 to +0.119). Callers are only seen clearly with everyone
+together, within 0.3 s of the sound (+0.133, +0.029 to +0.239).
 
 The kind of call made no measurable difference, and birds did not stand taller
 after a call.
@@ -35,6 +43,9 @@ at their own calls. Log units below: +0.10 is 10.5% more movement.
 | **Listeners, caller's share removed (primary)** | **+0.094** | **−0.072 to +0.260** | **.26** | **51** |
 | All birds in view, caller included | +0.101 | +0.002 to +0.199 | .046 | 51 |
 | Lone crows at their own calls | +0.113 | +0.023 to +0.204 | .013 | 76 |
+| Background patches beside those lone crows (audit) | +0.078 | −0.000 to +0.158 | .05 | 63 |
+| Lone crows beyond those patches (audit) | +0.002 | −0.115 to +0.119 | .98 | 63 |
+| Listeners, the same test ending 0.4 s *before* the call (audit) | +0.171 | −0.014 to +0.360 | .07 | 51 |
 | Listeners, if callers in company move twice as much | +0.028 | −0.162 to +0.216 | .76 | 51 |
 | Background patches beside the birds | +0.036 | −0.037 to +0.119 | .36 | 48 |
 | Listeners beyond those patches | +0.162 | −0.025 to +0.357 | .09 | 48 |
@@ -74,7 +85,8 @@ time to answer. Sound and picture are lined up well enough to see that.
   of rehearsals where only the caller moved.
 - **Sensitivity.** Rehearsed on quiet moments, a 22% change was found 67–75% of
   the time. The real data were noisier than the rehearsal (standard error .085
-  against .067), so the true sensitivity is lower.
+  against .067), so the true sensitivity is lower. The audit puts it at 48–64%,
+  and shows that a 22% change is more than a head turn and back by every listener.
 - **Call times.** Real calls laid into other clips 15 dB or more above the
   background came back with a median error of 0 ms. An earlier call 10 dB
   fainter went unnoticed in 7–28% of those, so some "first" calls were not.
@@ -103,8 +115,12 @@ Exploratory, on all 84 people with the development half included.
 Every estimate is positive and two of the eight are clear of zero. The window
 was chosen on some of the same people and nothing here is corrected for the
 number of looks. The American Crow row also borrows its caller's share from lone
-crows of every species. A small reaction is possible. This is something to test
-on new footage, not a result.
+crows of every species. A small reaction is possible.
+
+The audit does not support carrying the American Crow row forward. Measured
+against American Crows' own quiet moments and lone callers it is +0.146 (−0.023
+to +0.316), and the same sum on a window that ends 0.4 s before the call gives
++0.237 (+0.043 to +0.428). Nobody can be answering a call that has not happened.
 
 ## Limits
 
@@ -113,8 +129,10 @@ on new footage, not a result.
   a listener might change first, was not measured.
 - The caller's share assumes crows move as much when calling in company as when
   alone in view. If they move more, the listeners' figure falls.
-- Some callers were off screen, which makes the subtraction too large and the
-  listeners' figure slightly low.
+- "Alone in view" means one bird was measured. Only 96 of those 239 calls had no
+  other box on screen, and 29 began with two or more counted birds (audit).
+- Some callers were off screen. If that happens more in company, the subtraction
+  is too large; if more when one bird is in view, it is too small.
 - Public footage, species read by a model, about a dozen corvid species pooled. The
   alarm-like label comes from an American Crow model with known weaknesses.
 
@@ -137,12 +155,13 @@ quiet, calls, twins, posture quiet, rehearse, motion call, posture call,
 ## What changed
 
 No model, threshold or shipped feature changed. The project still has no
-measured response from a receiver. A crow's first call after a silence does not
-stir its neighbours by a third or more in ordinary public footage, so counting
-movement around calls in more of the same footage is a poor way to look for
-one: with this much noise a 10% effect needs about 290 people, and the whole
+measured response from a receiver, and this is not evidence that there is none:
+a glance or a head turn would have been missed. Counting movement around calls
+in more of the same footage is a poor way to look for one: with this much noise a 10% effect needs about 290 people, and the whole
 corpus gave 84. Two things carry over. Any later test with an unknown caller
-must subtract a lone caller's share instead of following the second bird. And
-lone callers visibly move from about 0.3 s before their sound, at the right
-time, so the pipeline can be pointed at fixed-camera footage where the caller is
-known and heads are large enough to see which way they turn.
+must subtract a lone caller's share instead of following the second bird. And a
+movement test needs its background patches scored for the callers as well as the
+listeners, and a window before the call scored as a placebo. Lone callers do
+seem to move from about 0.3 s before their sound, so the pipeline can be pointed
+at fixed-camera footage where the caller is known and heads are large enough to
+see which way they turn, once it is shown there that a head turn registers.

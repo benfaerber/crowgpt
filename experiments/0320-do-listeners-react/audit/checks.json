@@ -1,0 +1,363 @@
+{
+ "held out: listeners": {
+  "value": 0.094,
+  "low": -0.075,
+  "high": 0.267,
+  "error": 0.086,
+  "p": 0.269,
+  "people": 51
+ },
+ "held out: all birds in company": {
+  "value": 0.101,
+  "low": 0.002,
+  "high": 0.203,
+  "error": 0.051,
+  "p": 0.046,
+  "people": 51
+ },
+ "held out: lone callers": {
+  "value": 0.113,
+  "low": 0.022,
+  "high": 0.205,
+  "error": 0.047,
+  "p": 0.015,
+  "people": 76
+ },
+ "held out: listeners beyond patches": {
+  "value": 0.161,
+  "low": -0.027,
+  "high": 0.353,
+  "error": 0.097,
+  "p": 0.097,
+  "people": 48
+ },
+ "everyone: listeners": {
+  "value": 0.115,
+  "low": -0.034,
+  "high": 0.256,
+  "error": 0.074,
+  "p": 0.118,
+  "people": 84
+ },
+ "everyone: all birds in company": {
+  "value": 0.129,
+  "low": 0.045,
+  "high": 0.211,
+  "error": 0.042,
+  "p": 0.002,
+  "people": 84
+ },
+ "everyone: lone callers": {
+  "value": 0.152,
+  "low": 0.072,
+  "high": 0.235,
+  "error": 0.042,
+  "p": 0.0,
+  "people": 116
+ },
+ "everyone: listeners beyond patches": {
+  "value": 0.199,
+  "low": 0.023,
+  "high": 0.377,
+  "error": 0.09,
+  "p": 0.028,
+  "people": 80
+ },
+ "held out, calls 15 dB or more above the quiet: listeners": {
+  "value": 0.102,
+  "low": -0.12,
+  "high": 0.321,
+  "error": 0.113,
+  "p": 0.373,
+  "people": 37
+ },
+ "lone calls": 239,
+ "lone calls that began with two or more counted birds": 29,
+ "lone calls with nothing else detected": 96,
+ "company calls": 155,
+ "company calls that lost a bird at the gates": 53,
+ "held out: listeners, caller from crows truly alone": {
+  "value": 0.069,
+  "low": -0.105,
+  "high": 0.249,
+  "error": 0.091,
+  "p": 0.444,
+  "people": 51
+ },
+ "held out: listeners, share by birds in view": {
+  "value": 0.088,
+  "low": -0.07,
+  "high": 0.253,
+  "error": 0.081,
+  "p": 0.272,
+  "people": 51
+ },
+ "everyone: listeners, caller from crows truly alone": {
+  "value": 0.123,
+  "low": -0.028,
+  "high": 0.272,
+  "error": 0.077,
+  "p": 0.113,
+  "people": 84
+ },
+ "everyone: listeners, share by birds in view": {
+  "value": 0.118,
+  "low": -0.018,
+  "high": 0.251,
+  "error": 0.069,
+  "p": 0.094,
+  "people": 84
+ },
+ "held out, lone: patches beside them": {
+  "value": 0.078,
+  "low": -0.0,
+  "high": 0.158,
+  "error": 0.04,
+  "p": 0.051,
+  "people": 63
+ },
+ "held out, lone: bird beyond its patch": {
+  "value": 0.002,
+  "low": -0.115,
+  "high": 0.119,
+  "error": 0.06,
+  "p": 0.98,
+  "people": 63
+ },
+ "held out, lone: bird, where a patch exists": {
+  "value": 0.079,
+  "low": -0.022,
+  "high": 0.181,
+  "error": 0.052,
+  "p": 0.13,
+  "people": 63
+ },
+ "held out, lone: bird, where no patch fits": {
+  "value": 0.205,
+  "low": 0.018,
+  "high": 0.402,
+  "error": 0.098,
+  "p": 0.033,
+  "people": 26
+ },
+ "held out, truly alone: patches beside them": {
+  "value": 0.051,
+  "low": -0.058,
+  "high": 0.148,
+  "error": 0.053,
+  "p": 0.337,
+  "people": 29
+ },
+ "held out, truly alone: bird beyond its patch": {
+  "value": 0.051,
+  "low": -0.091,
+  "high": 0.203,
+  "error": 0.075,
+  "p": 0.491,
+  "people": 29
+ },
+ "held out, truly alone: bird, where a patch exists": {
+  "value": 0.102,
+  "low": -0.035,
+  "high": 0.234,
+  "error": 0.068,
+  "p": 0.136,
+  "people": 29
+ },
+ "held out, truly alone: bird, where no patch fits": {
+  "value": 0.372,
+  "low": 0.09,
+  "high": 0.805,
+  "error": 0.184,
+  "p": 0.007,
+  "people": 8
+ },
+ "everyone, lone: patches beside them": {
+  "value": 0.092,
+  "low": 0.019,
+  "high": 0.167,
+  "error": 0.037,
+  "p": 0.014,
+  "people": 97
+ },
+ "everyone, lone: bird beyond its patch": {
+  "value": 0.04,
+  "low": -0.062,
+  "high": 0.143,
+  "error": 0.052,
+  "p": 0.453,
+  "people": 97
+ },
+ "everyone, lone: bird, where a patch exists": {
+  "value": 0.132,
+  "low": 0.038,
+  "high": 0.228,
+  "error": 0.049,
+  "p": 0.008,
+  "people": 97
+ },
+ "everyone, lone: bird, where no patch fits": {
+  "value": 0.217,
+  "low": 0.065,
+  "high": 0.371,
+  "error": 0.079,
+  "p": 0.006,
+  "people": 38
+ },
+ "everyone, truly alone: patches beside them": {
+  "value": 0.017,
+  "low": -0.082,
+  "high": 0.108,
+  "error": 0.049,
+  "p": 0.702,
+  "people": 46
+ },
+ "everyone, truly alone: bird beyond its patch": {
+  "value": 0.087,
+  "low": -0.045,
+  "high": 0.218,
+  "error": 0.068,
+  "p": 0.201,
+  "people": 46
+ },
+ "everyone, truly alone: bird, where a patch exists": {
+  "value": 0.104,
+  "low": -0.018,
+  "high": 0.224,
+  "error": 0.062,
+  "p": 0.098,
+  "people": 46
+ },
+ "everyone, truly alone: bird, where no patch fits": {
+  "value": 0.329,
+  "low": 0.071,
+  "high": 0.678,
+  "error": 0.155,
+  "p": 0.01,
+  "people": 10
+ },
+ "everyone, lone: bird beyond its patch, 0.3 s either side of the onset": {
+  "value": 0.133,
+  "low": 0.029,
+  "high": 0.239,
+  "error": 0.054,
+  "p": 0.013,
+  "people": 97
+ },
+ "held out, lone: the same": {
+  "value": 0.085,
+  "low": -0.029,
+  "high": 0.204,
+  "error": 0.06,
+  "p": 0.152,
+  "people": 63
+ },
+ "held out, -0.9 to -0.4 s, against -1.9 to -1.0: listeners": {
+  "value": 0.171,
+  "low": -0.014,
+  "high": 0.36,
+  "error": 0.095,
+  "p": 0.069,
+  "people": 51
+ },
+ "held out, -0.9 to -0.4 s, against -1.9 to -1.0: all birds": {
+  "value": 0.108,
+  "low": -0.003,
+  "high": 0.22,
+  "error": 0.057,
+  "p": 0.057,
+  "people": 51
+ },
+ "everyone, -0.9 to -0.4 s, against -1.9 to -1.0: listeners": {
+  "value": 0.126,
+  "low": -0.023,
+  "high": 0.277,
+  "error": 0.077,
+  "p": 0.096,
+  "people": 84
+ },
+ "held out, -1.1 to -0.3 s, against -1.9 to -1.2: listeners": {
+  "value": 0.152,
+  "low": -0.042,
+  "high": 0.341,
+  "error": 0.098,
+  "p": 0.113,
+  "people": 51
+ },
+ "held out, -1.1 to -0.3 s, against -1.9 to -1.2: all birds": {
+  "value": 0.104,
+  "low": -0.012,
+  "high": 0.218,
+  "error": 0.058,
+  "p": 0.078,
+  "people": 51
+ },
+ "everyone, -1.1 to -0.3 s, against -1.9 to -1.2: listeners": {
+  "value": 0.092,
+  "low": -0.068,
+  "high": 0.246,
+  "error": 0.08,
+  "p": 0.254,
+  "people": 84
+ },
+ "held out, -0.6 to -0.3 s, against -1.5 to -0.7: listeners": {
+  "value": 0.029,
+  "low": -0.145,
+  "high": 0.198,
+  "error": 0.087,
+  "p": 0.74,
+  "people": 51
+ },
+ "held out, -0.6 to -0.3 s, against -1.5 to -0.7: all birds": {
+  "value": 0.026,
+  "low": -0.074,
+  "high": 0.128,
+  "error": 0.052,
+  "p": 0.622,
+  "people": 51
+ },
+ "everyone, -0.6 to -0.3 s, against -1.5 to -0.7: listeners": {
+  "value": 0.027,
+  "low": -0.113,
+  "high": 0.169,
+  "error": 0.072,
+  "p": 0.699,
+  "people": 84
+ },
+ "as explored: every quiet moment, every lone caller": {
+  "value": 0.19,
+  "low": 0.041,
+  "high": 0.341,
+  "error": 0.076,
+  "p": 0.012,
+  "people": 48
+ },
+ "their own quiet moments and lone callers, after the call": {
+  "value": 0.146,
+  "low": -0.023,
+  "high": 0.316,
+  "error": 0.087,
+  "p": 0.093,
+  "people": 48
+ },
+ "their own quiet moments and lone callers, before the call": {
+  "value": 0.237,
+  "low": 0.043,
+  "high": 0.428,
+  "error": 0.098,
+  "p": 0.015,
+  "people": 48
+ },
+ "standard error": 0.086,
+ "smallest change found 80% of the time": "0.241 log = 27%",
+ "chance of finding 0.095 log": 0.2,
+ "chance of finding 0.2 log": 0.64,
+ "chance of finding 0.3 log": 0.94,
+ "false alarms": 0.067,
+ "0.2 log found": 0.483,
+ "spread of the estimate": 0.09,
+ "company, before the call against the same clip": "+0.016 (se 0.063, 39 people)",
+ "company, after the call against the same clip": "+0.184 (se 0.055, 39 people)",
+ "lone, before the call against the same clip": "+0.031 (se 0.070, 63 people)",
+ "lone, after the call against the same clip": "+0.147 (se 0.059, 63 people)"
+}
