@@ -1,0 +1,13 @@
+{
+ "what": "Sixty events with a call and two or more counted birds, one per person, drawn at random (seed 320) and looked at before the plan. 20 were drawn with frames after the call and their people were put in the development half. The other 35 that survived the corvid filter were drawn with frames before the call only.",
+ "first_pass_without_corvid_filter": {"events": 20, "eagles_only": 2, "two_or_more_corvids": 18},
+ "with_corvid_filter_before_frames_only": {
+  "events": 35,
+  "two_or_more_corvids_in_separate_boxes": 33,
+  "not": {"12": "one crow and a pigeon", "30": "one crow and a small cypress"},
+  "boxes_drawn": 91,
+  "boxes_without_a_corvid": {"3": 1, "12": 1, "18": 1, "25": 1, "28": 1, "30": 1}
+ },
+ "sound_check": {"calls_drawn": 20, "with_corvid_alone_at_least": 0.1, "clearly_a_corvid_call_at_the_marked_time": 20,
+  "with_an_earlier_fainter_call_inside_three_seconds": 1}
+}
