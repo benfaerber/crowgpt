@@ -1,0 +1,459 @@
+{
+ "sample": {
+  "recordings": 329,
+  "lost": {
+   "no call cut": 9,
+   "no crow": 50
+  },
+  "by_class": {
+   "F": 193,
+   "P": 136
+  }
+ },
+ "primary": {
+  "score": 0.722,
+  "interval": [
+   0.604,
+   0.846
+  ],
+  "people": [
+   70,
+   51
+  ],
+  "recordings": [
+   177,
+   128
+  ],
+  "p": 0.0005,
+  "null_mean": 0.513
+ },
+ "background": {
+  "recordings_with_background": 319,
+  "same_rule": {
+   "score": 0.569,
+   "interval": [
+    0.456,
+    0.693
+   ],
+   "call_score_on_same_recordings": 0.718,
+   "call_minus_background": 0.149,
+   "difference_interval": [
+    -0.013,
+    0.305
+   ]
+  },
+  "own_rule": {
+   "score": 0.645,
+   "interval": [
+    0.516,
+    0.774
+   ],
+   "call_score_on_same_recordings": 0.718,
+   "call_minus_background": 0.073,
+   "difference_interval": [
+    -0.06,
+    0.216
+   ]
+  }
+ },
+ "shorter_width": {
+  "score": 0.59,
+  "interval": [
+   0.443,
+   0.71
+  ],
+  "people": [
+   70,
+   51
+  ],
+  "recordings": [
+   177,
+   128
+  ],
+  "p": 0.0455,
+  "null_mean": 0.495,
+  "flying_median_ms": 59.9,
+  "perched_median_ms": 82.3
+ },
+ "shorter_onset_to_offset": {
+  "score": 0.615,
+  "interval": [
+   0.483,
+   0.728
+  ],
+  "people": [
+   70,
+   51
+  ],
+  "recordings": [
+   177,
+   128
+  ],
+  "p": 0.0215,
+  "null_mean": 0.504,
+  "flying_median_ms": 204.5,
+  "perched_median_ms": 266.9
+ },
+ "also": {
+  "no_level_matching": {
+   "score": 0.7,
+   "interval": [
+    0.592,
+    0.812
+   ],
+   "people": [
+    73,
+    52
+   ],
+   "recordings": [
+    188,
+    132
+   ],
+   "p": 0.0005,
+   "null_mean": 0.513
+  },
+  "level_alone_no_matching": {
+   "score": 0.597,
+   "interval": [
+    0.492,
+    0.695
+   ],
+   "people": [
+    73,
+    52
+   ],
+   "recordings": [
+    188,
+    132
+   ],
+   "p": 0.03,
+   "null_mean": 0.502
+  },
+  "never_fetched_before": {
+   "score": 0.652,
+   "interval": [
+    0.401,
+    1.0
+   ],
+   "people": [
+    17,
+    12
+   ],
+   "recordings": [
+    47,
+    37
+   ],
+   "p": 0.0815,
+   "null_mean": 0.496
+  },
+  "on_disk_before": {
+   "score": 0.749,
+   "interval": [
+    0.606,
+    0.891
+   ],
+   "people": [
+    57,
+    42
+   ],
+   "recordings": [
+    126,
+    86
+   ],
+   "p": 0.0005,
+   "null_mean": 0.506
+  },
+  "one_caller_named": {
+   "score": 0.752,
+   "interval": [
+    0.571,
+    0.907
+   ],
+   "people": [
+    19,
+    19
+   ],
+   "recordings": [
+    50,
+    50
+   ]
+  },
+  "species": {
+   "american-crow": null,
+   "australian-raven": null,
+   "cape-crow": null,
+   "carrion-crow": {
+    "score": 0.744,
+    "interval": [
+     0.443,
+     0.972
+    ],
+    "people": [
+     8,
+     11
+    ],
+    "recordings": [
+     15,
+     13
+    ]
+   },
+   "chihuahuan-raven": null,
+   "common-raven": {
+    "score": 0.769,
+    "interval": [
+     0.547,
+     0.946
+    ],
+    "people": [
+     41,
+     12
+    ],
+    "recordings": [
+     75,
+     33
+    ]
+   },
+   "eurasian-jackdaw": {
+    "score": 0.684,
+    "interval": [
+     0.392,
+     0.914
+    ],
+    "people": [
+     16,
+     11
+    ],
+    "recordings": [
+     32,
+     24
+    ]
+   },
+   "fish-crow": null,
+   "hooded-crow": {
+    "score": 0.517,
+    "interval": [
+     0.104,
+     0.87
+    ],
+    "people": [
+     5,
+     9
+    ],
+    "recordings": [
+     20,
+     28
+    ]
+   },
+   "house-crow": null,
+   "large-billed-crow": null,
+   "little-crow": null,
+   "little-raven": null,
+   "pied-crow": null,
+   "rook": {
+    "score": 0.625,
+    "interval": [
+     0.307,
+     0.933
+    ],
+    "people": [
+     10,
+     9
+    ],
+    "recordings": [
+     22,
+     19
+    ]
+   },
+   "slender-billed-crow": null,
+   "tamaulipas-crow": null,
+   "white-necked-raven": null
+  },
+  "within_person": {
+   "score": 0.759,
+   "interval": [
+    0.631,
+    1.0
+   ],
+   "people": [
+    8,
+    8
+   ],
+   "recordings": [
+    87,
+    75
+   ],
+   "p": 0.001,
+   "null_mean": 0.5
+  },
+  "without_largest": [
+   {
+    "score": 0.741,
+    "interval": [
+     0.607,
+     0.87
+    ],
+    "people": [
+     68,
+     50
+    ],
+    "recordings": [
+     143,
+     87
+    ]
+   },
+   {
+    "score": 0.736,
+    "interval": [
+     0.604,
+     0.863
+    ],
+    "people": [
+     69,
+     50
+    ],
+    "recordings": [
+     144,
+     112
+    ]
+   },
+   {
+    "score": 0.73,
+    "interval": [
+     0.6,
+     0.861
+    ],
+    "people": [
+     69,
+     50
+    ],
+    "recordings": [
+     164,
+     116
+    ]
+   }
+  ],
+  "representations": {
+   "prosody": {
+    "score": 0.671,
+    "interval": [
+     0.554,
+     0.785
+    ],
+    "people": [
+     70,
+     51
+    ],
+    "recordings": [
+     177,
+     128
+    ]
+   },
+   "measures": {
+    "score": 0.693,
+    "interval": [
+     0.564,
+     0.815
+    ],
+    "people": [
+     70,
+     51
+    ],
+    "recordings": [
+     177,
+     128
+    ]
+   },
+   "embedding": {
+    "score": 0.722,
+    "interval": [
+     0.604,
+     0.846
+    ],
+    "people": [
+     70,
+     51
+    ],
+    "recordings": [
+     177,
+     128
+    ]
+   },
+   "both": {
+    "score": 0.742,
+    "interval": [
+     0.637,
+     0.848
+    ],
+    "people": [
+     70,
+     51
+    ],
+    "recordings": [
+     177,
+     128
+    ]
+   }
+  }
+ },
+ "detector": {
+  "calls": 40,
+  "backgrounds": 40,
+  "pairs": 200,
+  "levels": [
+   {
+    "peak_above_floor_db": 0,
+    "found": 0.015,
+    "duration_error_ms": 10.0,
+    "width_error_ms": -169.7
+   },
+   {
+    "peak_above_floor_db": 3,
+    "found": 0.045,
+    "duration_error_ms": -29.9,
+    "width_error_ms": -89.8
+   },
+   {
+    "peak_above_floor_db": 6,
+    "found": 0.135,
+    "duration_error_ms": -9.9,
+    "width_error_ms": -74.9
+   },
+   {
+    "peak_above_floor_db": 9,
+    "found": 0.79,
+    "duration_error_ms": -10.0,
+    "width_error_ms": -15.0
+   },
+   {
+    "peak_above_floor_db": 12,
+    "found": 0.865,
+    "duration_error_ms": -10.0,
+    "width_error_ms": -10.0
+   },
+   {
+    "peak_above_floor_db": 15,
+    "found": 0.895,
+    "duration_error_ms": -10.0,
+    "width_error_ms": -5.0
+   },
+   {
+    "peak_above_floor_db": 18,
+    "found": 0.91,
+    "duration_error_ms": -9.9,
+    "width_error_ms": -5.0
+   },
+   {
+    "peak_above_floor_db": 21,
+    "found": 0.92,
+    "duration_error_ms": -9.9,
+    "width_error_ms": -5.0
+   },
+   {
+    "peak_above_floor_db": 24,
+    "found": 0.95,
+    "duration_error_ms": -0.1,
+    "width_error_ms": -5.0
+   }
+  ]
+ }
+}
