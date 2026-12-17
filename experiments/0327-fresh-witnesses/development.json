@@ -1,0 +1,325 @@
+{
+ "people_and_recordings_matched": [
+  135,
+  179,
+  235,
+  317
+ ],
+ "call": {
+  "chosen": {
+   "kind": "embedding",
+   "strength": 0.01,
+   "adjust": false,
+   "score": 0.7213
+  },
+  "all": [
+   {
+    "kind": "embedding",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.7213
+   },
+   {
+    "kind": "both",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.7207
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.7204
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.7198
+   },
+   {
+    "kind": "both",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.7177
+   },
+   {
+    "kind": "both",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.7166
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.7159
+   },
+   {
+    "kind": "both",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.7145
+   },
+   {
+    "kind": "measures",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.7061
+   },
+   {
+    "kind": "measures",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.7048
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.7013
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.6973
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.696
+   },
+   {
+    "kind": "both",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.6883
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.6877
+   },
+   {
+    "kind": "measures",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6877
+   },
+   {
+    "kind": "measures",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.6874
+   },
+   {
+    "kind": "both",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.6858
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6855
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.6773
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.667
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6663
+   },
+   {
+    "kind": "measures",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6662
+   },
+   {
+    "kind": "measures",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.6655
+   }
+  ]
+ },
+ "quiet": {
+  "chosen": {
+   "kind": "embedding",
+   "strength": 0.001,
+   "adjust": true,
+   "score": 0.663
+  },
+  "all": [
+   {
+    "kind": "embedding",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.663
+   },
+   {
+    "kind": "both",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.661
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6494
+   },
+   {
+    "kind": "both",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6483
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6405
+   },
+   {
+    "kind": "both",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6344
+   },
+   {
+    "kind": "both",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.6267
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.6213
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.6122
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6101
+   },
+   {
+    "kind": "measures",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.6096
+   },
+   {
+    "kind": "measures",
+    "strength": 0.001,
+    "adjust": false,
+    "score": 0.6094
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6064
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.001,
+    "adjust": true,
+    "score": 0.6043
+   },
+   {
+    "kind": "both",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.604
+   },
+   {
+    "kind": "measures",
+    "strength": 0.01,
+    "adjust": true,
+    "score": 0.6015
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.6003
+   },
+   {
+    "kind": "measures",
+    "strength": 0.01,
+    "adjust": false,
+    "score": 0.5916
+   },
+   {
+    "kind": "measures",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.5885
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.5878
+   },
+   {
+    "kind": "prosody",
+    "strength": 0.1,
+    "adjust": true,
+    "score": 0.5877
+   },
+   {
+    "kind": "both",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.5831
+   },
+   {
+    "kind": "embedding",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.5745
+   },
+   {
+    "kind": "measures",
+    "strength": 0.1,
+    "adjust": false,
+    "score": 0.565
+   }
+  ]
+ },
+ "corpus": {
+  "recordings": 618,
+  "lost": {
+   "no crow": 48,
+   "no call cut": 11,
+   "audio also in the fresh set": 0
+  }
+ },
+ "frozen_sha256": "0d57af4e097b7e7a6686661a592d4c89aad1e7c5abb7f33a33d55d86b94abf0f"
+}
