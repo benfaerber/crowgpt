@@ -167,10 +167,23 @@ class Followup:
             return part
 
         rule = R.Rule(settings.kind, settings.strength, settings.adjust)
-        rule.fit(swap(corpus, embed(corpus, (0,))[:, 0]))
+        narrow_corpus = swap(corpus, embed(corpus, (0,))[:, 0])
+        rule.fit(narrow_corpus)
+        setting = {"kind": settings.kind, "strength": settings.strength, "adjust": settings.adjust}
+        development = R.Development(narrow_corpus)
+        narrow = development.out_of_fold(**setting)
+        full = R.Development(corpus).out_of_fold(**setting)
+        gap = development.ranking.bootstrap([full, narrow])
         beds, y = embed(self.table, EXTRA_METRES), self.table.flying
         scores = np.array([rule.score(swap(self.table, beds[:, j])) for j in range(len(EXTRA_METRES))])
-        return scoring.Trial(self.table).report(scores[0]) | {
+        trial = scoring.Trial(self.table)
+        return trial.report(scores[0]) | {
+            "full_minus_narrow_sealed": trial.against(self.call, scores[0])["call_minus_background"],
+            "full_minus_narrow_sealed_interval":
+                trial.against(self.call, scores[0])["difference_interval"],
+            "corpus_folds_full_and_narrow": [round(development.ranking.score(s), 3)
+                                             for s in (full, narrow)],
+            "corpus_folds_difference_interval": scoring.interval(gap[:, 0] - gap[:, 1]),
             "gap_flying_minus_perched": round(float(scores[0][y == 1].mean() - scores[0][y == 0].mean()), 3),
             "shift_of_perched_calls": {str(m): round(float((scores[j] - scores[0])[y == 0].mean()), 3)
                                        for j, m in enumerate(EXTRA_METRES)}}

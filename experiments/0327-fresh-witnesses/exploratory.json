@@ -93,6 +93,19 @@
   ],
   "p": 0.0875,
   "null_mean": 0.512,
+  "full_minus_narrow_sealed": 0.136,
+  "full_minus_narrow_sealed_interval": [
+   0.063,
+   0.224
+  ],
+  "corpus_folds_full_and_narrow": [
+   0.721,
+   0.63
+  ],
+  "corpus_folds_difference_interval": [
+   0.026,
+   0.16
+  ],
   "gap_flying_minus_perched": 0.31,
   "shift_of_perched_calls": {
    "0": 0.0,
@@ -161,6 +174,10 @@
    ]
   }
  },
+ "duration_gap_ms": {
+  "width": -12.6,
+  "onset_to_offset": -37.5
+ },
  "measurements_corpus_then_sealed": {
   "caw_dur_s": [
    0.381,
@@ -222,9 +239,5 @@
    0.516,
    0.524
   ]
- },
- "duration_gap_ms": {
-  "width": -12.6,
-  "onset_to_offset": -37.5
  }
 }

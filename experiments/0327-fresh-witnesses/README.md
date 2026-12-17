@@ -1,6 +1,6 @@
 # 0327 · Can sound alone tell a flying caller from a perched one, on fresh recordings?
 
-**Partly, and probably by hearing distance.** A rule trained on the existing
+**Partly, and distance could explain much of it.** A rule trained on the existing
 corpus and frozen ranked a flying bird's recording above a perched bird's 72%
 of the time on recordings it had never met (95% interval 60 to 85%, p = 0.0005,
 70 people with flying birds and 51 with perched ones). That repeats the earlier
@@ -9,10 +9,10 @@ larger sealed set. It did not meet the full bar, which also asked the call to
 beat the background by a margin clear of zero. That margin was 15 points with
 an interval from -1 to 31.
 
-A later check, not planned, gives the likeliest reason for the score. Most of
-it comes from treble, which fades as a bird gets farther away. Using only 500
-to 2500 Hz, where distance matters little, the score fell to 0.59 (0.45 to
-0.73). These recordings do not show that a crow changes its voice in flight.
+A later check, not planned, points to a likely reason. Much of the score
+depends on treble, which fades as a bird gets farther away. Using only 500 to
+2500 Hz, where distance matters little, it fell by 14 points (6 to 22) to 0.59.
+These recordings do not show that a crow changes its voice in flight.
 
 [Plan](PLAN.md) · [Results](results.json) · [Exploratory results](exploratory.json) · [Rule selection](development.json) · [Detector check](detector.json)
 
@@ -91,11 +91,14 @@ None of this was in the plan.
 - **Distance can imitate most of the effect.** Taking away the treble that
   200 m of extra air would absorb moved perched calls 83% of the way to the
   flying average. 100 m moved them 41%.
-- **With the treble gone, little is left.** The rule retrained on 500 to
-  2500 Hz scored 0.586 (0.449 to 0.731, p = 0.09). Within that band 100 m moves
-  a perched call about 5% of the way. BirdNET was not built for such narrow
-  sound, and a real difference in treble would vanish too, so this weakens the
-  voice explanation without ruling it out.
+- **With the treble gone, the score drops on both sets.** The rule retrained
+  on 500 to 2500 Hz scored 0.586 on the sealed set (0.449 to 0.731, p = 0.09),
+  0.136 below the full rule (0.063 to 0.224). In corpus folds it went from 0.721
+  to 0.630, a drop of 0.026 to 0.160. Within that band 100 m moves a perched
+  call about 5% of the way. Something smaller may remain, since the corpus score
+  stays above chance. BirdNET was not built for such narrow sound, and a real
+  difference in treble would vanish too, so this weakens the voice explanation
+  without ruling it out.
 - In both the corpus and the sealed set flying calls had a lower spectral
   centre, less bandwidth and less flatness. All three fit a farther bird.
 
