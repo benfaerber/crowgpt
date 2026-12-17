@@ -1,0 +1,112 @@
+{
+ "control": {
+  "mean": 0.13563863252606181,
+  "low": 0.06395494244109759,
+  "high": 0.20724294944134547,
+  "observers": 200,
+  "passed": true
+ },
+ "tight": {
+  "train_outings": 313,
+  "test_outings": 247,
+  "calls": {
+   "mean": 0.5867279942279943,
+   "low": 0.4725378336940837,
+   "high": 0.6963789682539682,
+   "observers": 40,
+   "penalty": 0.03,
+   "development_auc": 0.5484056329207191
+  },
+  "background": {
+   "mean": 0.537311507936508,
+   "low": 0.4217715773809524,
+   "high": 0.6486649305555555,
+   "observers": 40,
+   "penalty": 0.03,
+   "development_auc": 0.4068403256226532
+  },
+  "circumstances": {
+   "mean": 0.6090647546897546,
+   "low": 0.490728354978355,
+   "high": 0.7194352904040404,
+   "observers": 40,
+   "penalty": 0.03,
+   "development_auc": 0.6398073735412098
+  },
+  "calls_without_circumstances": {
+   "mean": 0.5197041847041847,
+   "low": 0.4009529220779221,
+   "high": 0.6314685921717169,
+   "observers": 40,
+   "penalty": 0.03,
+   "development_auc": 0.5291991198456715
+  },
+  "background_without_circumstances": {
+   "mean": 0.5601145382395383,
+   "low": 0.43926490349927844,
+   "high": 0.6766524846681097,
+   "observers": 40,
+   "penalty": 0.003,
+   "development_auc": 0.4670049586428897
+  },
+  "calls_minus_background": {
+   "mean": 0.04941648629148628,
+   "low": -0.10532408910533908,
+   "high": 0.20906459686147177,
+   "observers": 40
+  },
+  "smallest_auc_seen_80_percent_of_the_time": 0.6617577941787157
+ },
+ "all_complete": {
+  "train_outings": 1660,
+  "test_outings": 1385,
+  "calls": {
+   "mean": 0.5268864038757238,
+   "low": 0.4733408829613856,
+   "high": 0.5812606676932945,
+   "observers": 197,
+   "penalty": 0.0003,
+   "development_auc": 0.5817670212927963
+  },
+  "background": {
+   "mean": 0.5321511624893039,
+   "low": 0.4771573650296482,
+   "high": 0.5844061220175419,
+   "observers": 197,
+   "penalty": 0.001,
+   "development_auc": 0.5642898197900651
+  },
+  "circumstances": {
+   "mean": 0.7478020816100778,
+   "low": 0.703333559474127,
+   "high": 0.7901261426278481,
+   "observers": 197,
+   "penalty": 0.03,
+   "development_auc": 0.7225583929002273
+  },
+  "calls_without_circumstances": {
+   "mean": 0.4987959972432937,
+   "low": 0.44693717260951116,
+   "high": 0.5525045867849094,
+   "observers": 197,
+   "penalty": 0.01,
+   "development_auc": 0.524941241791349
+  },
+  "background_without_circumstances": {
+   "mean": 0.5320073408429733,
+   "low": 0.47939417792787875,
+   "high": 0.5856009632167526,
+   "observers": 197,
+   "penalty": 0.001,
+   "development_auc": 0.48651879785122565
+  },
+  "calls_minus_background": {
+   "mean": -0.005264758613580081,
+   "low": -0.06965552799183451,
+   "high": 0.06237116633672979,
+   "observers": 197
+  },
+  "smallest_auc_seen_80_percent_of_the_time": 0.5774593478136305
+ },
+ "passed": false
+}

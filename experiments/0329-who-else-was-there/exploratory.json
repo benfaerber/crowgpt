@@ -1,0 +1,56 @@
+{
+ "labels": {
+  "tight": {
+   "outings": 969,
+   "with_raptor": 214,
+   "observers": 351,
+   "observers_with_both_kinds": 84
+  },
+  "complete": {
+   "outings": 3818,
+   "with_raptor": 1858,
+   "observers": 685,
+   "observers_with_both_kinds": 390
+  }
+ },
+ "count_tracking": {
+  "calls": {
+   "mean": 0.13052644097166594,
+   "low": 0.059095781632458516,
+   "high": 0.19976064989378994,
+   "observers": 200
+  },
+  "background": {
+   "mean": 0.10054089803665799,
+   "low": 0.02846899245458054,
+   "high": 0.17279210556920896,
+   "observers": 200
+  },
+  "difference": {
+   "mean": 0.029985542935007964,
+   "low": -0.06579326556314768,
+   "high": 0.11988718578155928,
+   "observers": 200
+  }
+ },
+ "ranking_by": {
+  "species": {
+   "mean": 0.7322510383669806,
+   "low": 0.685879705848337,
+   "high": 0.7772984339116622,
+   "observers": 197
+  },
+  "hours": {
+   "mean": 0.6840348953221028,
+   "low": 0.6383714414530954,
+   "high": 0.7294132720644976,
+   "observers": 197
+  },
+  "km": {
+   "mean": 0.6735351122238594,
+   "low": 0.6260946231285355,
+   "high": 0.7173800424712474,
+   "observers": 197
+  }
+ }
+}
