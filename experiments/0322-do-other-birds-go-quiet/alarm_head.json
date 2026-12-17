@@ -1,0 +1,62 @@
+{
+ "confused": {
+  "clean_caws": 1189,
+  "share": {}
+ },
+ "alarm-like": {
+  "segments": 1282,
+  "people": 436,
+  "alarm_like": 493,
+  "auc_one_crow": [
+   0.925,
+   0.9,
+   0.946
+  ],
+  "auc_one_crow_against_alert": [
+   0.907,
+   0.868,
+   0.936
+  ],
+  "other_labels": 789,
+  "other_labels_alert": 402,
+  "auc_all": [
+   0.911,
+   0.892,
+   0.93
+  ],
+  "auc_loudness_only_one_crow": [
+   0.398,
+   0.339,
+   0.46
+  ],
+  "cut": 0.021941239866258733,
+  "hit_rate_one_crow": 0.8072727272727273,
+  "false_rate_one_crow": 0.11509715994020926
+ },
+ "alarm call": {
+  "segments": 1282,
+  "people": 436,
+  "alarm_like": 895,
+  "auc_one_crow": [
+   0.975,
+   0.961,
+   0.985
+  ],
+  "auc_one_crow_against_alert": null,
+  "other_labels": 387,
+  "other_labels_alert": 0,
+  "auc_all": [
+   0.959,
+   0.94,
+   0.973
+  ],
+  "auc_loudness_only_one_crow": [
+   0.506,
+   0.436,
+   0.581
+  ],
+  "cut": 0.4659476368956124,
+  "hit_rate_one_crow": 0.9384116693679092,
+  "false_rate_one_crow": 0.0764525993883792
+ }
+}

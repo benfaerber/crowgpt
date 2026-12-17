@@ -136,3 +136,33 @@ fall after the bout is then not a response to the call. The crow was there
 before it called. Recordists choose moments when the crow is clear. Six
 seconds cannot show a slower response. BirdNET names songs better than the
 thin alarm notes small birds give at a predator.
+
+## Settled before any real bout was scored
+
+Added 2026-12-17, 01:10. No D has been computed for a real bout of either half.
+
+* **Measure: `notes`.** Emptying the songbird band after the gap gives
+  D = −0.93, three times its spread between people (0.30, 67 people). Crows
+  added where no bird could react leave +0.019 (−0.001 to +0.040, 147 mixtures,
+  48 people): the detector alone finds slightly more notes after a crow, not
+  fewer. `named` is the second reading (sensitivity 1.4, crow-added −0.014).
+  `busy` is discarded for good: with half the song removed it rises.
+* **Levels.** The first 320 mixtures used 10 dB below to 20 dB above the
+  songbirds. Real development bouts are 4 to 37 dB above them, median 21, and a
+  crow below the songs is not found at all. A second set of 480 at 5, 15, 25
+  and 35 dB replaced the first. Both sets choose `notes`.
+* **Windows.** The six windows measured around a moment do not sit on the scan's
+  grid, so they must also score below 0.1 for Corvus themselves.
+* **Confusable songbirds.** None of 1,189 clean caws set off any songbird name
+  often enough to be ignored, so no species is dropped.
+* **Alarm-like head.** AUC 0.93 (0.90 to 0.95) across unseen recordists in
+  one-crow segments, and 0.91 (0.87 to 0.94) against alert calls alone.
+  Question 2 can be asked.
+* **Question 2, "the same recordings' call-free moments do not show it".** Those
+  moments take the mean traits of their recording's bouts. The result does not
+  count if their interval also excludes zero with the same sign.
+* **False alarms.** With call-free moments in both roles p fell below 0.05 in
+  6.8% of 400 trials, a little more than it should.
+* **By eye.** 16 bouts and 16 call-free moments from different people were drawn.
+  All 16 bout edges sit on the caws. A faint earlier crow was missed in two. A
+  songbird is visible in 15 of the 16 call-free moments.
