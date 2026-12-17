@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 MEASURED = OUT / "measured"
 EXPECTED_EVENTS = 40
 NULL_BAND = 0.22
-MATCHES = 5
+MATCHES = 3
 DRAWS = 10_000
 
 
@@ -135,7 +135,7 @@ class Table:
 
 
 class MatchedTest:
-    """Raptor events against their five nearest placebo events, by person."""
+    """Raptor events against their nearest placebo events, by person."""
 
     def __init__(self, raptors: list[dict], placebos: list[dict], key: str, seed: int = 0):
         self.rng = np.random.default_rng(seed)

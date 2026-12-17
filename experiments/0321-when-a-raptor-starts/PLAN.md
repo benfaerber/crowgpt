@@ -149,3 +149,10 @@ around a real raptor onset has been seen.
   songbirds, with the newcomer's peaks 15 and 7.5 dB below, equal to, and
   7.5 dB above the caws' peaks. Development half chooses, the other half
   gives the artefact that is subtracted from the primary.
+* **Matches.** Three placebo events per raptor event, not five. Counting
+  candidates after 1,339 files gave 16 raptor and 78 placebo events, so five
+  would use nearly every placebo event and match badly.
+
+The counter was also checked against 64 recordings of Carrion Crows from 41
+people with hand-marked calls (check.py). The wide band finds 96% of marked
+calls at a pass score of 0.2 and 94% at 0.35.
