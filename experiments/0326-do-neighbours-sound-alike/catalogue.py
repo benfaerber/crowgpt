@@ -18,7 +18,8 @@ ROOT = HERE.parents[1]
 DATA = ROOT / "data"
 OUT = DATA / "experiments" / HERE.name
 
-ARCHIVES = {"macaulay": "A", "inaturalist": "B", "xeno_canto": "C"}
+SETTINGS = json.loads((OUT / "archives.json").read_text())
+ARCHIVES = SETTINGS["letters"]
 FORMATS = {"mpga": "mp3", "3gp": "m4a"}
 MAX_UNCERTAINTY_M = 2000
 SELF_SITE_KM = 0.2
@@ -82,7 +83,7 @@ def parse_day(text):
 class PreciseLocations:
     """What the second archive says about each observation's coordinates."""
 
-    def __init__(self, path=DATA / "cache" / "inaturalist" / "8021.jsonl"):
+    def __init__(self, path=DATA / SETTINGS["details"]):
         self.by_observation = {}
         for line in path.open():
             row = json.loads(line)
@@ -111,8 +112,8 @@ class Catalogue:
         query = """select id, source, source_ref, file_path, lat, lng, date, raw,
                    recordist, recordist_id from recordings
                    where slug = 'american-crow' and downloaded = 1
-                   and source in ('macaulay', 'inaturalist', 'xeno_canto') order by id"""
-        for row in db.execute(query):
+                   and source in (?, ?, ?) order by id"""
+        for row in db.execute(query, list(ARCHIVES)):
             item = self._parse(row, precise)
             if isinstance(item, str):
                 self.dropped[f"{ARCHIVES[row['source']]}: {item}"] += 1
@@ -121,17 +122,17 @@ class Catalogue:
         db.close()
 
     def _parse(self, row, precise):
-        raw = json.loads(row["raw"] or "{}")
+        raw, archive = json.loads(row["raw"] or "{}"), ARCHIVES[row["source"]]
         lat, lng = row["lat"], row["lng"]
         names, hour = [row["recordist"]], None
-        if row["source"] == "xeno_canto":
+        if archive == "C":
             lng = float(raw["lon"]) if raw.get("lon") else None
             hour = self._hour(raw.get("time"))
-        if row["source"] == "macaulay":
+        if archive == "A":
             hour = self._hour((raw.get("obsDt") or "")[11:16])
             if raw.get("obsTime") is None:
                 hour = None
-        if row["source"] == "inaturalist":
+        if archive == "B":
             detail = precise.get(row["source_ref"].split("/")[0])
             if detail is None:
                 return "no location detail"
@@ -155,7 +156,7 @@ class Catalogue:
         suffix = path.suffix.lstrip(".").lower()
         return Recording(
             id=row["id"],
-            archive=ARCHIVES[row["source"]],
+            archive=archive,
             path=str(path),
             format=FORMATS.get(suffix, suffix),
             lat=float(lat),

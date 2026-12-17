@@ -1,0 +1,670 @@
+{
+  "development": {
+    "one_place_removed": {
+      "lowest": [
+        "6:-12",
+        -0.013
+      ],
+      "highest": 0.0102
+    },
+    "inside_one_side": {
+      "east_of_102": {
+        "anchors": 289,
+        "blocks": 34,
+        "person_pairs": 372,
+        "estimate": -0.0159,
+        "low": -0.0676,
+        "high": 0.0487,
+        "bootstrap_p": 0.5736,
+        "shuffled_p": 0.71114,
+        "null_mean": -0.0005,
+        "null_sd": 0.0268
+      },
+      "west_without_pacific_northwest": {
+        "anchors": 117,
+        "blocks": 13,
+        "person_pairs": 212,
+        "estimate": 0.003,
+        "low": -0.0521,
+        "high": 0.0629,
+        "bootstrap_p": 0.8784,
+        "shuffled_p": 0.47326,
+        "null_mean": 0.0005,
+        "null_sd": 0.0408
+      }
+    },
+    "after_region_means": {
+      "near_minus_far": {
+        "anchors": 414,
+        "blocks": 47,
+        "person_pairs": 590,
+        "estimate": -0.0188,
+        "low": -0.0592,
+        "high": 0.0214,
+        "bootstrap_p": 0.3532,
+        "shuffled_p": 0.7966,
+        "null_mean": -0.0004,
+        "null_sd": 0.0215
+      },
+      "region_minus_continent": {
+        "anchors": 890,
+        "blocks": 33,
+        "person_pairs": 10533,
+        "estimate": 0.01,
+        "low": -0.0085,
+        "high": 0.0282,
+        "bootstrap_p": 0.304,
+        "shuffled_p": 0.05247,
+        "null_mean": 0.0001,
+        "null_sd": 0.0059
+      }
+    },
+    "west_against_east": {
+      "A": {
+        "duration": {
+          "west_minus_east": 0.064,
+          "low": -0.032,
+          "high": 0.152,
+          "in_sd_between_people": 0.124,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "peak_position": {
+          "west_minus_east": -0.011,
+          "low": -0.033,
+          "high": 0.012,
+          "in_sd_between_people": -0.09,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "pitch": {
+          "west_minus_east": -1.084,
+          "low": -1.473,
+          "high": -0.695,
+          "in_sd_between_people": -0.522,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "pitch_rise": {
+          "west_minus_east": 0.212,
+          "low": 0.024,
+          "high": 0.395,
+          "in_sd_between_people": 0.236,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "pitch_fall": {
+          "west_minus_east": 0.008,
+          "low": -0.188,
+          "high": 0.206,
+          "in_sd_between_people": 0.008,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "harmonic_contrast": {
+          "west_minus_east": -1.113,
+          "low": -1.552,
+          "high": -0.662,
+          "in_sd_between_people": -0.459,
+          "people": [
+            134,
+            455
+          ]
+        },
+        "onset_spacing": {
+          "west_minus_east": -0.013,
+          "low": -0.089,
+          "high": 0.061,
+          "in_sd_between_people": -0.034,
+          "people": [
+            123,
+            399
+          ]
+        }
+      },
+      "B": {
+        "duration": {
+          "west_minus_east": 0.151,
+          "low": 0.011,
+          "high": 0.301,
+          "in_sd_between_people": 0.259,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "peak_position": {
+          "west_minus_east": -0.01,
+          "low": -0.045,
+          "high": 0.026,
+          "in_sd_between_people": -0.071,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "pitch": {
+          "west_minus_east": -0.738,
+          "low": -1.236,
+          "high": -0.232,
+          "in_sd_between_people": -0.352,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "pitch_rise": {
+          "west_minus_east": 0.266,
+          "low": 0.022,
+          "high": 0.528,
+          "in_sd_between_people": 0.265,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "pitch_fall": {
+          "west_minus_east": 0.32,
+          "low": -0.007,
+          "high": 0.64,
+          "in_sd_between_people": 0.272,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "harmonic_contrast": {
+          "west_minus_east": -1.121,
+          "low": -1.694,
+          "high": -0.565,
+          "in_sd_between_people": -0.481,
+          "people": [
+            70,
+            248
+          ]
+        },
+        "onset_spacing": {
+          "west_minus_east": 0.055,
+          "low": -0.066,
+          "high": 0.173,
+          "in_sd_between_people": 0.127,
+          "people": [
+            59,
+            203
+          ]
+        }
+      }
+    },
+    "utah": {
+      "people": 2,
+      "recordings": 2,
+      "hz": 591.1,
+      "semitones": 5.11,
+      "standard_error": 0.79
+    },
+    "heads_by_season": {
+      "november_to_february": {
+        "California": {
+          "recordings": 52,
+          "people": 31,
+          "alarm call": 0.891,
+          "begging": 0.0,
+          "rattle": 0.0,
+          "song": 0.016,
+          "flight call": 0.032
+        },
+        "Interior West": {
+          "recordings": 49,
+          "people": 35,
+          "alarm call": 0.957,
+          "begging": 0.0,
+          "rattle": 0.014,
+          "song": 0.029,
+          "flight call": 0.014
+        },
+        "Midwest": {
+          "recordings": 122,
+          "people": 55,
+          "alarm call": 0.987,
+          "begging": 0.0,
+          "rattle": 0.0,
+          "song": 0.0,
+          "flight call": 0.028
+        },
+        "Northeast": {
+          "recordings": 211,
+          "people": 107,
+          "alarm call": 0.942,
+          "begging": 0.009,
+          "rattle": 0.0,
+          "song": 0.03,
+          "flight call": 0.009
+        },
+        "Pacific Northwest": {
+          "recordings": 7,
+          "people": 5,
+          "alarm call": 1.0,
+          "begging": 0.0,
+          "rattle": 0.0,
+          "song": 0.0,
+          "flight call": 0.0
+        },
+        "South": {
+          "recordings": 129,
+          "people": 73,
+          "alarm call": 0.91,
+          "begging": 0.041,
+          "rattle": 0.001,
+          "song": 0.014,
+          "flight call": 0.016
+        }
+      },
+      "other_months": {
+        "California": {
+          "recordings": 100,
+          "people": 62,
+          "alarm call": 0.814,
+          "begging": 0.11,
+          "rattle": 0.016,
+          "song": 0.03,
+          "flight call": 0.022
+        },
+        "Interior West": {
+          "recordings": 142,
+          "people": 90,
+          "alarm call": 0.877,
+          "begging": 0.058,
+          "rattle": 0.011,
+          "song": 0.022,
+          "flight call": 0.013
+        },
+        "Midwest": {
+          "recordings": 320,
+          "people": 161,
+          "alarm call": 0.958,
+          "begging": 0.039,
+          "rattle": 0.002,
+          "song": 0.014,
+          "flight call": 0.002
+        },
+        "Northeast": {
+          "recordings": 586,
+          "people": 253,
+          "alarm call": 0.948,
+          "begging": 0.017,
+          "rattle": 0.006,
+          "song": 0.024,
+          "flight call": 0.006
+        },
+        "Pacific Northwest": {
+          "recordings": 23,
+          "people": 18,
+          "alarm call": 0.722,
+          "begging": 0.222,
+          "rattle": 0.0,
+          "song": 0.019,
+          "flight call": 0.0
+        },
+        "South": {
+          "recordings": 215,
+          "people": 109,
+          "alarm call": 0.947,
+          "begging": 0.011,
+          "rattle": 0.001,
+          "song": 0.0,
+          "flight call": 0.002
+        }
+      }
+    }
+  },
+  "held-out": {
+    "one_place_removed": {
+      "lowest": [
+        "8:-17",
+        0.0723
+      ],
+      "highest": 0.0884
+    },
+    "inside_one_side": {
+      "east_of_102": {
+        "anchors": 770,
+        "blocks": 59,
+        "person_pairs": 1617,
+        "estimate": 0.0411,
+        "low": 0.0044,
+        "high": 0.0807,
+        "bootstrap_p": 0.0284,
+        "shuffled_p": 0.004,
+        "null_mean": -0.0013,
+        "null_sd": 0.0152
+      },
+      "west_without_pacific_northwest": {
+        "anchors": 264,
+        "blocks": 40,
+        "person_pairs": 404,
+        "estimate": 0.041,
+        "low": 0.0096,
+        "high": 0.0837,
+        "bootstrap_p": 0.0132,
+        "shuffled_p": 0.06097,
+        "null_mean": -0.0005,
+        "null_sd": 0.0274
+      },
+      "pacific_northwest": {
+        "anchors": 159,
+        "blocks": 32,
+        "person_pairs": 399,
+        "estimate": -0.0479,
+        "low": -0.1291,
+        "high": 0.0654,
+        "bootstrap_p": 0.3724,
+        "shuffled_p": 0.91804,
+        "null_mean": 0.0007,
+        "null_sd": 0.0349
+      }
+    },
+    "after_region_means": {
+      "near_minus_far": {
+        "anchors": 1166,
+        "blocks": 91,
+        "person_pairs": 2420,
+        "estimate": 0.0335,
+        "low": 0.0085,
+        "high": 0.0599,
+        "bootstrap_p": 0.008,
+        "shuffled_p": 0.0015,
+        "null_mean": -0.0014,
+        "null_sd": 0.0118
+      },
+      "region_minus_continent": {
+        "anchors": 2147,
+        "blocks": 44,
+        "person_pairs": 39002,
+        "estimate": 0.0142,
+        "low": 0.0064,
+        "high": 0.0222,
+        "bootstrap_p": 0.0012,
+        "shuffled_p": 0.0005,
+        "null_mean": 0.0002,
+        "null_sd": 0.003
+      }
+    },
+    "west_against_east": {
+      "A": {
+        "duration": {
+          "west_minus_east": 0.039,
+          "low": -0.024,
+          "high": 0.104,
+          "in_sd_between_people": 0.075,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "peak_position": {
+          "west_minus_east": -0.012,
+          "low": -0.026,
+          "high": 0.004,
+          "in_sd_between_people": -0.09,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "pitch": {
+          "west_minus_east": -1.36,
+          "low": -1.645,
+          "high": -1.071,
+          "in_sd_between_people": -0.637,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "pitch_rise": {
+          "west_minus_east": 0.226,
+          "low": 0.1,
+          "high": 0.344,
+          "in_sd_between_people": 0.24,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "pitch_fall": {
+          "west_minus_east": 0.042,
+          "low": -0.091,
+          "high": 0.178,
+          "in_sd_between_people": 0.04,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "harmonic_contrast": {
+          "west_minus_east": -1.135,
+          "low": -1.418,
+          "high": -0.835,
+          "in_sd_between_people": -0.473,
+          "people": [
+            300,
+            980
+          ]
+        },
+        "onset_spacing": {
+          "west_minus_east": 0.013,
+          "low": -0.038,
+          "high": 0.062,
+          "in_sd_between_people": 0.033,
+          "people": [
+            278,
+            876
+          ]
+        }
+      },
+      "B": {
+        "duration": {
+          "west_minus_east": 0.095,
+          "low": 0.003,
+          "high": 0.189,
+          "in_sd_between_people": 0.174,
+          "people": [
+            141,
+            633
+          ]
+        },
+        "peak_position": {
+          "west_minus_east": -0.011,
+          "low": -0.032,
+          "high": 0.01,
+          "in_sd_between_people": -0.079,
+          "people": [
+            141,
+            633
+          ]
+        },
+        "pitch": {
+          "west_minus_east": -1.369,
+          "low": -1.756,
+          "high": -0.957,
+          "in_sd_between_people": -0.681,
+          "people": [
+            141,
+            633
+          ]
+        },
+        "pitch_rise": {
+          "west_minus_east": 0.21,
+          "low": 0.045,
+          "high": 0.387,
+          "in_sd_between_people": 0.212,
+          "people": [
+            141,
+            632
+          ]
+        },
+        "pitch_fall": {
+          "west_minus_east": -0.014,
+          "low": -0.264,
+          "high": 0.211,
+          "in_sd_between_people": -0.012,
+          "people": [
+            141,
+            632
+          ]
+        },
+        "harmonic_contrast": {
+          "west_minus_east": -1.284,
+          "low": -1.601,
+          "high": -0.987,
+          "in_sd_between_people": -0.564,
+          "people": [
+            141,
+            633
+          ]
+        },
+        "onset_spacing": {
+          "west_minus_east": -0.029,
+          "low": -0.106,
+          "high": 0.047,
+          "in_sd_between_people": -0.07,
+          "people": [
+            121,
+            494
+          ]
+        }
+      }
+    },
+    "utah": {
+      "people": 20,
+      "recordings": 38,
+      "hz": 604.5,
+      "semitones": 5.5,
+      "standard_error": 0.35
+    },
+    "heads_by_season": {
+      "november_to_february": {
+        "California": {
+          "recordings": 138,
+          "people": 72,
+          "alarm call": 0.919,
+          "begging": 0.021,
+          "rattle": 0.014,
+          "song": 0.024,
+          "flight call": 0.017
+        },
+        "Interior West": {
+          "recordings": 95,
+          "people": 57,
+          "alarm call": 0.912,
+          "begging": 0.038,
+          "rattle": 0.018,
+          "song": 0.056,
+          "flight call": 0.053
+        },
+        "Midwest": {
+          "recordings": 141,
+          "people": 65,
+          "alarm call": 0.992,
+          "begging": 0.005,
+          "rattle": 0.004,
+          "song": 0.0,
+          "flight call": 0.015
+        },
+        "Northeast": {
+          "recordings": 592,
+          "people": 275,
+          "alarm call": 0.953,
+          "begging": 0.007,
+          "rattle": 0.0,
+          "song": 0.023,
+          "flight call": 0.008
+        },
+        "Pacific Northwest": {
+          "recordings": 123,
+          "people": 64,
+          "alarm call": 0.771,
+          "begging": 0.132,
+          "rattle": 0.013,
+          "song": 0.065,
+          "flight call": 0.003
+        },
+        "South": {
+          "recordings": 638,
+          "people": 262,
+          "alarm call": 0.963,
+          "begging": 0.008,
+          "rattle": 0.004,
+          "song": 0.032,
+          "flight call": 0.007
+        }
+      },
+      "other_months": {
+        "California": {
+          "recordings": 341,
+          "people": 170,
+          "alarm call": 0.864,
+          "begging": 0.111,
+          "rattle": 0.006,
+          "song": 0.015,
+          "flight call": 0.019
+        },
+        "Interior West": {
+          "recordings": 290,
+          "people": 166,
+          "alarm call": 0.897,
+          "begging": 0.048,
+          "rattle": 0.009,
+          "song": 0.027,
+          "flight call": 0.043
+        },
+        "Midwest": {
+          "recordings": 334,
+          "people": 146,
+          "alarm call": 0.939,
+          "begging": 0.007,
+          "rattle": 0.0,
+          "song": 0.008,
+          "flight call": 0.004
+        },
+        "Northeast": {
+          "recordings": 1374,
+          "people": 643,
+          "alarm call": 0.944,
+          "begging": 0.024,
+          "rattle": 0.01,
+          "song": 0.019,
+          "flight call": 0.008
+        },
+        "Pacific Northwest": {
+          "recordings": 431,
+          "people": 213,
+          "alarm call": 0.703,
+          "begging": 0.273,
+          "rattle": 0.01,
+          "song": 0.032,
+          "flight call": 0.002
+        },
+        "South": {
+          "recordings": 1147,
+          "people": 394,
+          "alarm call": 0.94,
+          "begging": 0.01,
+          "rattle": 0.003,
+          "song": 0.028,
+          "flight call": 0.0
+        }
+      }
+    }
+  }
+}
