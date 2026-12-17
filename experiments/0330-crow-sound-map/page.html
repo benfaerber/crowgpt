@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How crows sound across North America</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --soft: #666666;
+  --hair: #e7e7e7; --line: #c2c2c2; --water: #eef1f4; --land: #ffffff; --border: #9a9a9a;
+  --low: #1757ac; --middle: #e9e9e9; --high: #c9302f; --accent: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --soft: #9c9c9c;
+    --hair: #303030; --line: #474747; --water: #0b0b0b; --land: #191919; --border: #757575;
+    --low: #519ced; --middle: #383838; --high: #f0706f; --accent: #338ced;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1320px; margin: 0 auto; padding: 24px 20px 48px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 4px; font-weight: 650; }
+h2 { font-size: 17px; margin: 0 0 4px; font-weight: 650; }
+h3 { font-size: 13px; margin: 16px 0 6px; font-weight: 600; }
+p { margin: 0; }
+.soft { color: var(--soft); }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 12px; }
+button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, .hex:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+.card { background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; padding: 16px; }
+.map { padding: 0; overflow: hidden; }
+.map header { padding: 14px 16px 10px; min-height: 92px; }
+svg { display: block; width: 100%; height: auto; background: var(--water); }
+.land { fill: var(--land); } .lakes { fill: var(--water); stroke: var(--border); stroke-width: 3; }
+.borders { fill: none; stroke: var(--border); stroke-width: 4; pointer-events: none; stroke-linejoin: round; }
+.hex { cursor: pointer; }
+.hex:hover, .hex.chosen { stroke: var(--ink); stroke-width: 13; }
+.hex.sparse { fill: transparent; stroke: var(--line); stroke-width: 5; cursor: default; }
+.legend { display: grid; grid-template-columns: auto 180px auto; gap: 4px 10px; align-items: center; padding: 10px 16px 14px; font-size: 13px; justify-content: start; }
+.ramp { height: 10px; border-radius: 5px; background: linear-gradient(in oklab to right, var(--low), var(--middle), var(--high)); }
+.ticks { grid-column: 2; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; margin: 0 -18px; }
+.big { font-size: 30px; font-weight: 650; line-height: 1.15; margin-top: 8px; }
+.clips { display: grid; gap: 6px; }
+.clip { display: flex; align-items: center; gap: 10px; text-align: left; width: 100%; }
+.clip .key { width: 14px; flex: none; }
+.clip .about { display: flex; justify-content: space-between; flex: 1; gap: 8px; font-size: 13px; }
+.playing { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.tour { margin-top: 16px; }
+.tour .row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.tour .stop { text-align: left; padding: 12px; display: block; }
+.tour .stop b { display: block; font-size: 20px; font-weight: 650; }
+.tour .stop span { display: block; font-size: 13px; }
+.top { display: flex; justify-content: space-between; gap: 12px; align-items: start; flex-wrap: wrap; }
+.notes { margin-top: 16px; display: grid; gap: 8px; }
+.notes ul { margin: 0; padding-left: 18px; }
+details { margin-top: 16px; } summary { cursor: pointer; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 10px; }
+th, td { text-align: right; padding: 4px 10px; border-bottom: 1px solid var(--hair); font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child { text-align: left; } th { font-weight: 600; }
+#tip { position: fixed; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 14px rgba(0,0,0,.14); display: none; max-width: 240px; z-index: 5; }
+#tip b { display: block; font-size: 15px; }
+@media (max-width: 900px) { .columns { grid-template-columns: 1fr; } .tour .row { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<main>
+  <h1>How crows sound across North America</h1>
+  <p class="soft" id="lede"></p>
+  <div class="bar" id="measures" role="group" aria-label="What to show"></div>
+  <div class="columns">
+    <section class="card map">
+      <header><h2 id="finding"></h2><p class="soft" id="explain"></p></header>
+      <svg id="map" role="group" aria-label="Map of American Crow calls"></svg>
+      <div class="legend"><span id="low"></span><div class="ramp"></div><span id="high"></span><div class="ticks soft" id="ticks"></div></div>
+    </section>
+    <aside class="card" id="panel" aria-live="polite"></aside>
+  </div>
+  <section class="card tour">
+    <div class="top"><div><h2>Hear it from west to east</h2><p class="soft">One call close to each region's average. Press a region again for another example.</p></div><button id="tour">Play all six</button></div>
+    <div class="row" id="stops"></div>
+  </section>
+  <section class="card notes">
+    <h2>Reading this map</h2>
+    <ul>
+      <li>Crows in one place differ from each other far more than the West differs from the East. Region explains under a tenth of the variation in pitch.</li>
+      <li>Only the gap between West and East has been tested. Other patches, such as south Florida or eastern Canada, are there to look at, not findings.</li>
+      <li>We don't know why the West is lower. Subspecies, learning, or what the birds were doing could each explain it.</li>
+      <li>Coastal Washington and British Columbia include birds that used to be counted as their own species, the Northwestern Crow.</li>
+      <li>Places with few people are pulled toward the overall average, so a pale hexagon can mean "ordinary" or "not enough recordings". The people count tells you which.</li>
+      <li>Season, time of day, file type and background noise were adjusted for. Each person counts once per hexagon.</li>
+    </ul>
+  </section>
+  <details class="card"><summary>All places as a table</summary><table id="table"></table></details>
+</main>
+<div id="tip"></div>
+<script>
+const DATA = /*DATA*/null;
+const FULL = 0.6;
+const MEASURES = {
+  pitch: { tab: "Pitch", low: "Lower", high: "Higher", show: v => `${Math.round(v)} Hz`,
+    finding: "Western crows call lower than eastern ones",
+    explain: "California and the interior West sit about 1.3 semitones below the East. The Pacific Northwest coast is the exception. Two archives and a second way of measuring pitch agree." },
+  harmonic_contrast: { tab: "Raspiness", low: "Raspier", high: "Clearer", show: v => `${v.toFixed(1)} dB`,
+    finding: "Calls are raspiest along the Pacific Northwest coast",
+    explain: "This is how far the call's clear tones stand above the noise between them. Faint recordings can also sound raspy, and the correction for that isn't perfect." },
+  duration: { tab: "Length", low: "Shorter", high: "Longer", show: v => `${Math.round(v)} ms`,
+    finding: "Length shows only a weak pattern",
+    explain: "It appeared in one half of the data and not the other, so don't read much into it." },
+  onset_spacing: { tab: "Time between calls", low: "Faster", high: "Slower", show: v => `${(v / 1000).toFixed(2)} s`,
+    finding: "Crows repeat calls at about the same pace everywhere",
+    explain: "The planned test found no regional pattern. Single places differ slightly more than chance would give, but not enough to read anything into." },
+};
+const $ = id => document.getElementById(id);
+const make = (tag, attrs = {}, ...kids) => {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === "onclick" ? node.addEventListener("click", v) : node.setAttribute(k, v);
+  node.append(...kids);
+  return node;
+};
+const svg = (tag, attrs) => {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+  return node;
+};
+const people = n => `${n.toLocaleString()} ${n === 1 ? "person" : "people"}`;
+
+class Player {
+  constructor() { this.sound = new Audio(); this.button = null; this.turn = 0; }
+  play(clip, button) {
+    this.stop();
+    const turn = ++this.turn;
+    this.button = button;
+    button.classList.add("playing");
+    this.sound.src = `data:audio/mpeg;base64,${clip.audio}`;
+    return new Promise(done => {
+      const finish = () => { if (turn === this.turn) this.mark(); done(turn === this.turn); };
+      this.sound.onended = finish;
+      this.sound.onerror = finish;
+      this.sound.play().catch(finish);
+      this.cancel = () => done(false);
+    });
+  }
+  mark() { this.button?.classList.remove("playing"); this.button = null; }
+  stop() { this.sound.pause(); this.cancel?.(); this.mark(); }
+}
+
+class Tour {
+  constructor(player) {
+    this.player = player;
+    this.next = DATA.regions.map(() => 0);
+    $("tour").addEventListener("click", () => this.all());
+  }
+  draw(key) {
+    const measure = MEASURES[key];
+    $("stops").replaceChildren(...DATA.regions.map((r, i) => {
+      const seen = r.values[key];
+      return make("button", { class: "stop", onclick: e => this.one(i, e.currentTarget) },
+        make("span", {}, r.name), make("b", {}, measure.show(seen.value)),
+        make("span", { class: "soft" }, people(seen.people)));
+    }));
+  }
+  one(i, button) {
+    const clips = DATA.regions[i].typical;
+    return this.player.play(clips[this.next[i]++ % clips.length], button);
+  }
+  async all() {
+    for (const [i, button] of [...$("stops").children].entries()) {
+      if (!(await this.one(i, button))) return;
+      await new Promise(r => setTimeout(r, 350));
+    }
+  }
+}
+
+class CrowMap {
+  constructor() {
+    this.key = "pitch";
+    this.player = new Player();
+    this.tour = new Tour(this.player);
+    $("lede").textContent = `${DATA.recordings.toLocaleString()} American Crow recordings by ${people(DATA.people)}. Click a hexagon to hear its crows.`;
+    $("measures").append(...Object.entries(MEASURES).map(([key, m]) =>
+      make("button", { "data-key": key, onclick: () => this.show(key) }, m.tab)));
+    this.draw();
+    const utah = DATA.hexagons.filter(h => h.values.pitch && h.name.startsWith("Utah")).sort((a, b) => b.people - a.people)[0];
+    this.chosen = utah ?? DATA.hexagons.find(h => h.values.pitch);
+    this.show("pitch");
+  }
+  draw() {
+    const [left, top, right, bottom] = DATA.box;
+    const map = $("map");
+    map.setAttribute("viewBox", `${left} ${top} ${right - left} ${bottom - top}`);
+    map.append(svg("path", { d: DATA.neighbours + DATA.land, class: "land", "fill-rule": "evenodd" }));
+    map.append(svg("path", { d: DATA.lakes, class: "lakes" }));
+    const size = DATA.size - 5;
+    for (const h of DATA.hexagons) {
+      const enough = Boolean(h.values.pitch);
+      const r = enough ? size : size * 0.3;
+      const points = [...Array(6)].map((_, i) => {
+        const a = Math.PI / 180 * (60 * i - 90);
+        return `${(h.x + r * Math.cos(a)).toFixed(0)},${(h.y + r * Math.sin(a)).toFixed(0)}`;
+      }).join(" ");
+      h.node = svg("polygon", { points, class: enough ? "hex" : "hex sparse" });
+      if (enough) {
+        h.node.setAttribute("tabindex", "0");
+        h.node.setAttribute("role", "button");
+        h.node.addEventListener("click", () => this.choose(h, true));
+        h.node.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.choose(h, true); }
+        });
+      }
+      h.node.addEventListener("pointermove", e => this.tip(h, e.clientX, e.clientY));
+      h.node.addEventListener("pointerleave", () => $("tip").style.display = "none");
+      map.append(h.node);
+    }
+    map.append(svg("path", { d: DATA.neighbours + DATA.land, class: "borders" }));
+  }
+  shade(h) {
+    const seen = h.values[this.key];
+    if (!seen) return "var(--middle)";
+    const part = Math.min(1, Math.abs(seen.shade) / FULL) * 100;
+    return `color-mix(in oklab, var(--${seen.shade < 0 ? "low" : "high"}) ${part.toFixed(0)}%, var(--middle))`;
+  }
+  show(key) {
+    this.key = key;
+    const m = MEASURES[key];
+    for (const b of $("measures").children) b.setAttribute("aria-pressed", b.dataset.key === key);
+    $("finding").textContent = m.finding;
+    $("explain").textContent = m.explain;
+    $("low").textContent = m.low;
+    $("high").textContent = m.high;
+    $("ticks").replaceChildren(...DATA.scale[key].map(v => make("span", {}, m.show(v))));
+    for (const h of DATA.hexagons) if (h.values.pitch) {
+      h.node.style.fill = this.shade(h);
+      const seen = h.values[key];
+      h.node.setAttribute("aria-label", `${h.name}, ${seen ? m.show(seen.value) : "not enough calls"}, ${people(h.people)}`);
+    }
+    this.tour.draw(key);
+    this.table();
+    this.choose(this.chosen, false);
+  }
+  choose(h, play) {
+    this.chosen?.node.classList.remove("chosen");
+    this.chosen = h;
+    h.node.classList.add("chosen");
+    const m = MEASURES[this.key], seen = h.values[this.key], panel = $("panel");
+    const parts = [make("h2", {}, h.name), make("p", { class: "soft" }, `${h.recordings.toLocaleString()} recordings by ${people(h.people)}`)];
+    if (seen) parts.push(
+      make("div", { class: "big" }, m.show(seen.value)),
+      make("p", { class: "soft" }, `${m.tab}. Likely between ${m.show(seen.low)} and ${m.show(seen.high)}; the average place is ${m.show(DATA.scale[this.key][1])}.`));
+    const rows = clips => make("div", { class: "clips" }, ...clips.map(c => this.clip(c)));
+    if (h.typical.length) parts.push(make("h3", {}, "Close to this place's average"), rows(h.typical));
+    if (h.random.length) parts.push(make("h3", {}, "Picked at random"), rows(h.random));
+    if (!h.typical.length && !h.random.length) parts.push(make("p", { class: "soft" }, "No clip here is clear enough to play."));
+    panel.replaceChildren(...parts);
+    if (play) panel.querySelector(".clip")?.click();
+  }
+  clip(c) {
+    const about = make("span", { class: "about" }, make("span", {}, c.when), make("span", { class: "soft" }, c.number ?? ""));
+    return make("button", { class: "clip", onclick: e => this.player.play(c, e.currentTarget) }, make("span", { class: "key", "aria-hidden": "true" }, "▶"), about);
+  }
+  tip(h, x, y) {
+    const seen = h.values[this.key], m = MEASURES[this.key], tip = $("tip");
+    tip.replaceChildren(
+      make("b", {}, seen ? m.show(seen.value) : "Too few people"),
+      make("span", {}, `${h.name}, ${people(h.people)}`));
+    tip.style.display = "block";
+    tip.style.left = `${Math.min(x + 14, innerWidth - tip.offsetWidth - 8)}px`;
+    tip.style.top = `${Math.min(y + 14, innerHeight - tip.offsetHeight - 8)}px`;
+  }
+  table() {
+    const keys = Object.keys(MEASURES);
+    const head = make("tr", {}, ...["Place", "People", ...keys.map(k => MEASURES[k].tab)].map(t => make("th", {}, t)));
+    const rows = DATA.hexagons.filter(h => h.values.pitch).sort((a, b) => a.name.localeCompare(b.name) || b.people - a.people)
+      .map(h => make("tr", {}, ...[h.name, h.people, ...keys.map(k => h.values[k] ? MEASURES[k].show(h.values[k].value) : "–")].map(t => make("td", {}, String(t)))));
+    $("table").replaceChildren(head, ...rows);
+  }
+}
+window.crowMap = new CrowMap();
+</script>
+</body>
+</html>
