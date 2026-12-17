@@ -1,6 +1,6 @@
 # 0324 · Does the same crow call differently when its company changes?
 
-**This table cannot tell us.** Seven captive crows were recorded before and
+**This table cannot tell us.** Six captive crows were usably recorded before and
 after a change of company, in four regroupings across three cages. Their calls
 per sequence shifted by 5.7% on average beyond the cages that stayed the same.
 The unchanged cages shifted by 10.3% among themselves over the same weeks
