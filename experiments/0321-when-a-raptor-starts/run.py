@@ -58,13 +58,17 @@ class Measurer:
     @classmethod
     def all(cls, kind: str):
         events = [e for e in json.loads((OUT / "candidates.json").read_text()) if e["kind"] == kind]
-        run, results = Run(f"0321 measure {kind}", ["events"]), []
-        with run.stage("events") as stage, ProcessPoolExecutor(WORKERS, initializer=cls.start) as pool:
-            for done, future in enumerate(as_completed([pool.submit(cls.one, e) for e in events]), 1):
-                results.append(future.result())
-                stage.update(done, len(events))
         MEASURED.mkdir(exist_ok=True)
-        (MEASURED / f"{kind}.json").write_text(json.dumps(sorted(results, key=lambda r: r["id"])))
+        path, same = MEASURED / f"{kind}.json", lambda e: (e["id"], e["onset"], e["side"], e["species"])
+        before = {same(r): r for r in json.loads(path.read_text())} if path.exists() else {}
+        results = [before[same(e)] for e in events if same(e) in before]
+        todo = [e for e in events if same(e) not in before]
+        run = Run(f"0321 measure {kind}", ["events"])
+        with run.stage("events") as stage, ProcessPoolExecutor(WORKERS, initializer=cls.start) as pool:
+            for done, future in enumerate(as_completed([pool.submit(cls.one, e) for e in todo]), 1):
+                results.append(future.result())
+                stage.update(done, len(todo))
+        path.write_text(json.dumps(sorted(results, key=lambda r: r["id"])))
         print(kind, len(results))
 
 
