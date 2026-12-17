@@ -6,13 +6,26 @@ season than in the same person's winter recordings (95% interval −0.04 to 0.32
 p = 0.11, 106 people). The bar was 0.20 with an interval clear of zero. No
 measure changed reliably at dawn.
 
-**One lead is left, and it is small.** Calls leaned longer when breeding in all
-three groups of people, and in the second archive the difference was clear by
-itself (+0.27, p = 0.006). If real, it is about 14 ms on a 190 ms caw.
+The test was also too small to say "no". It would have found a true change of
+0.25 units (about 18 ms on a 190 ms caw) four times in five, and smaller ones
+less often.
+
+**One lead is left, and it is about winter, not breeding.** Calls were shorter in
+winter than in the breeding season (0.18 units, or 13 ms; 0.08 to 0.29, 301
+people, each counted once). They were shorter than autumn calls by about as much
+(0.16), and breeding and autumn calls did not differ (−0.02, −0.14 to 0.10).
+This was looked at after the results were known, and autumn may hold young birds
+that the begging score missed.
+
+*[An audit](AUDIT.md) changed this headline.* The main number reproduced. The
+first version called the lead "longer when breeding" and said it appeared in
+three groups of people. Autumn calls are just as long, and about 100 people in
+the second archive are also in the Macaulay set under another name. Where the
+text below disagrees with the audit, go by the audit.
 
 2026-12-16 · CPU · [Plan](PLAN.md) · [Amendment](AMENDMENT.md) ·
 [Results](results.json) · [Why the control failed](diagnosis.json) ·
-[Follow-up](followup.json)
+[Follow-up](followup.json) · [Audit](AUDIT.md)
 
 ## The season test
 
@@ -137,6 +150,7 @@ in both seasons carry the season test.
 
 In the representation BirdNET environment: `catalog.py`, `windows.py`,
 `measure.py`, `run.py develop`, `diagnose.py`, `run.py confirm`, `followup.py`.
+For the audit: `audit_audio.py`, then `audit.py`.
 
 ## What changed
 
@@ -144,6 +158,8 @@ Do not give the model a date on the strength of this: no seasonal change in how
 adults call was established. Do balance date in any embedding test, because the
 background alone gives the season away. Treat the begging score as partly a
 summer score, and always report it on crow-free audio beside its crow windows.
-"Caws are longer before laying than in winter" is worth one clean test on birds
-recorded by a fixed microphone through both seasons, or on about 170 or more new
-people. That is what it takes to see 0.20 units four times in five.
+"Caws are shorter in winter than in the rest of the year" is worth one clean test
+on birds recorded by a fixed microphone all year, with autumn included, or on
+about 170 or more new people. That is what it takes to reach p < 0.05 for 0.20
+units four times in five. Match people across archives by their recordings, not
+by name: the two sets used here overlap.

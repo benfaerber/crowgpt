@@ -1,0 +1,781 @@
+{
+  "unit_log2": 0.5046,
+  "recordings": 8200,
+  "calls": 81333,
+  "primary": {
+    "development": {
+      "effect": 0.1373,
+      "ci95": [
+        -0.02901,
+        0.3175
+      ],
+      "se": 0.08924,
+      "p": 0.1114,
+      "people": 116,
+      "days": 1183
+    },
+    "held_out": {
+      "effect": 0.1438,
+      "ci95": [
+        -0.03287,
+        0.3211
+      ],
+      "se": 0.09003,
+      "p": 0.1034,
+      "people": 106,
+      "days": 1085
+    },
+    "second_as_published": {
+      "effect": 0.2689,
+      "ci95": [
+        0.09787,
+        0.4494
+      ],
+      "se": 0.09038,
+      "p": 0.006399,
+      "people": 107,
+      "days": 1426
+    },
+    "second_new_people": {
+      "effect": 0.3292,
+      "ci95": [
+        0.1154,
+        0.5424
+      ],
+      "se": 0.1092,
+      "p": 0.004599,
+      "people": 79,
+      "days": 1221
+    },
+    "held_out_and_second_as_published": {
+      "effect": 0.2043,
+      "ci95": [
+        0.07761,
+        0.3339
+      ],
+      "se": 0.06452,
+      "p": 0.0024,
+      "people": 213,
+      "days": 2511
+    },
+    "held_out_and_second_people_once": {
+      "effect": 0.2182,
+      "ci95": [
+        0.08464,
+        0.3568
+      ],
+      "se": 0.06934,
+      "p": 0.0005999,
+      "people": 185,
+      "days": 2306
+    },
+    "all_people_once": {
+      "effect": 0.1841,
+      "ci95": [
+        0.07731,
+        0.2921
+      ],
+      "se": 0.05525,
+      "p": 0.0007998,
+      "people": 301,
+      "days": 3489
+    }
+  },
+  "same_people": {
+    "recordings_posted_twice": 277,
+    "people_in_both": 102,
+    "also_in": {
+      "development": 40,
+      "held_out": 62
+    },
+    "informative_second_archive_people": 107,
+    "of_them_in_both": 28
+  },
+  "is_it_breeding": {
+    "breeding_minus_winter": {
+      "held_out": {
+        "effect": 0.1438,
+        "ci95": [
+          -0.03287,
+          0.3211
+        ],
+        "se": 0.09003,
+        "p": 0.1034,
+        "people": 106,
+        "days": 1085
+      },
+      "second_new_people": {
+        "effect": 0.3292,
+        "ci95": [
+          0.1154,
+          0.5424
+        ],
+        "se": 0.1092,
+        "p": 0.004599,
+        "people": 79,
+        "days": 1221
+      },
+      "all_people_once": {
+        "effect": 0.1841,
+        "ci95": [
+          0.07731,
+          0.2921
+        ],
+        "se": 0.05525,
+        "p": 0.0007998,
+        "people": 301,
+        "days": 3489
+      }
+    },
+    "autumn_minus_winter": {
+      "held_out": {
+        "effect": 0.07569,
+        "ci95": [
+          -0.1354,
+          0.2783
+        ],
+        "se": 0.1051,
+        "p": 0.4537,
+        "people": 86,
+        "days": 966
+      },
+      "second_new_people": {
+        "effect": 0.2141,
+        "ci95": [
+          -0.1036,
+          0.5394
+        ],
+        "se": 0.1621,
+        "p": 0.1278,
+        "people": 58,
+        "days": 924
+      },
+      "all_people_once": {
+        "effect": 0.1605,
+        "ci95": [
+          0.03238,
+          0.2956
+        ],
+        "se": 0.06749,
+        "p": 0.0132,
+        "people": 235,
+        "days": 2914
+      }
+    },
+    "summer_screened_minus_winter": {
+      "held_out": {
+        "effect": 0.04002,
+        "ci95": [
+          -0.1939,
+          0.3052
+        ],
+        "se": 0.1271,
+        "p": 0.7415,
+        "people": 76,
+        "days": 867
+      },
+      "second_new_people": {
+        "effect": 0.2337,
+        "ci95": [
+          -0.04741,
+          0.5164
+        ],
+        "se": 0.1446,
+        "p": 0.1082,
+        "people": 61,
+        "days": 868
+      },
+      "all_people_once": {
+        "effect": 0.1947,
+        "ci95": [
+          0.04875,
+          0.3468
+        ],
+        "se": 0.07501,
+        "p": 0.0106,
+        "people": 208,
+        "days": 2613
+      }
+    },
+    "breeding_minus_autumn": {
+      "held_out": {
+        "effect": -0.03326,
+        "ci95": [
+          -0.2345,
+          0.1806
+        ],
+        "se": 0.1046,
+        "p": 0.7752,
+        "people": 88,
+        "days": 967
+      },
+      "second_new_people": {
+        "effect": 0.1546,
+        "ci95": [
+          -0.1417,
+          0.4414
+        ],
+        "se": 0.1511,
+        "p": 0.2713,
+        "people": 68,
+        "days": 1091
+      },
+      "all_people_once": {
+        "effect": -0.01467,
+        "ci95": [
+          -0.1375,
+          0.1018
+        ],
+        "se": 0.06189,
+        "p": 0.8288,
+        "people": 245,
+        "days": 3135
+      }
+    },
+    "pre_laying_minus_autumn": {
+      "held_out": {
+        "effect": -0.05745,
+        "ci95": [
+          -0.2805,
+          0.1776
+        ],
+        "se": 0.1174,
+        "p": 0.6831,
+        "people": 67,
+        "days": 786
+      },
+      "second_new_people": {
+        "effect": 0.1028,
+        "ci95": [
+          -0.2611,
+          0.4252
+        ],
+        "se": 0.1785,
+        "p": 0.5203,
+        "people": 47,
+        "days": 808
+      },
+      "all_people_once": {
+        "effect": -0.04077,
+        "ci95": [
+          -0.189,
+          0.1033
+        ],
+        "se": 0.07474,
+        "p": 0.5953,
+        "people": 190,
+        "days": 2464
+      }
+    },
+    "late_minus_early_winter": {
+      "held_out": {
+        "effect": 0.193,
+        "ci95": [
+          -0.01087,
+          0.4102
+        ],
+        "se": 0.1072,
+        "p": 0.117,
+        "people": 56,
+        "days": 581
+      },
+      "second_new_people": {
+        "effect": -0.3285,
+        "ci95": [
+          -0.6657,
+          -0.01348
+        ],
+        "se": 0.1674,
+        "p": 0.0208,
+        "people": 47,
+        "days": 557
+      },
+      "all_people_once": {
+        "effect": 0.03269,
+        "ci95": [
+          -0.1069,
+          0.1742
+        ],
+        "se": 0.07271,
+        "p": 0.6505,
+        "people": 155,
+        "days": 1743
+      }
+    },
+    "late_minus_early_breeding": {
+      "held_out": {
+        "effect": -0.05213,
+        "ci95": [
+          -0.321,
+          0.2667
+        ],
+        "se": 0.147,
+        "p": 0.7181,
+        "people": 55,
+        "days": 575
+      },
+      "second_new_people": {
+        "effect": 0.05171,
+        "ci95": [
+          -0.2391,
+          0.3744
+        ],
+        "se": 0.154,
+        "p": 0.7389,
+        "people": 43,
+        "days": 721
+      },
+      "all_people_once": {
+        "effect": 0.0341,
+        "ci95": [
+          -0.1345,
+          0.2065
+        ],
+        "se": 0.08739,
+        "p": 0.6939,
+        "people": 158,
+        "days": 1949
+      }
+    }
+  },
+  "placebos": {
+    "odd_or_even_day": {
+      "held_out": {
+        "effect": 0.1161,
+        "ci95": [
+          -0.01388,
+          0.2433
+        ],
+        "se": 0.0664,
+        "p": 0.06999,
+        "people": 227,
+        "days": 1789
+      },
+      "second_new_people": {
+        "effect": -0.1479,
+        "ci95": [
+          -0.2963,
+          -0.00478
+        ],
+        "se": 0.07384,
+        "p": 0.05539,
+        "people": 187,
+        "days": 2012
+      },
+      "all_people_once": {
+        "effect": 0.03022,
+        "ci95": [
+          -0.04448,
+          0.1041
+        ],
+        "se": 0.03747,
+        "p": 0.4101,
+        "people": 637,
+        "days": 5762
+      }
+    },
+    "odd_or_even_month": {
+      "held_out": {
+        "effect": 0.0006025,
+        "ci95": [
+          -0.1402,
+          0.1355
+        ],
+        "se": 0.0705,
+        "p": 0.9936,
+        "people": 199,
+        "days": 1787
+      },
+      "second_new_people": {
+        "effect": -0.01578,
+        "ci95": [
+          -0.1666,
+          0.1251
+        ],
+        "se": 0.07396,
+        "p": 0.8344,
+        "people": 182,
+        "days": 2016
+      },
+      "all_people_once": {
+        "effect": 0.006379,
+        "ci95": [
+          -0.0709,
+          0.08729
+        ],
+        "se": 0.04019,
+        "p": 0.8618,
+        "people": 593,
+        "days": 5747
+      }
+    },
+    "odd_or_even_winter": {
+      "held_out": {
+        "effect": 0.1447,
+        "ci95": [
+          -0.1833,
+          0.4242
+        ],
+        "se": 0.1534,
+        "p": 0.2236,
+        "people": 56,
+        "days": 581
+      },
+      "second_new_people": {
+        "effect": 0.06561,
+        "ci95": [
+          -0.2169,
+          0.3426
+        ],
+        "se": 0.1463,
+        "p": 0.6845,
+        "people": 32,
+        "days": 559
+      },
+      "all_people_once": {
+        "effect": 0.1176,
+        "ci95": [
+          -0.03972,
+          0.2756
+        ],
+        "se": 0.0807,
+        "p": 0.1118,
+        "people": 150,
+        "days": 1748
+      }
+    }
+  },
+  "robustness": {
+    "second_same_person_same_file_format": {
+      "effect": 0.2703,
+      "ci95": [
+        0.0755,
+        0.4694
+      ],
+      "se": 0.1001,
+      "p": 0.009598,
+      "people": 106,
+      "days": 1445
+    },
+    "held_out": {
+      "effective_people": 68.42,
+      "leaving_any_one_person_out": [
+        0.1225,
+        0.1845
+      ]
+    },
+    "second_new_people": {
+      "effective_people": 50.41,
+      "leaving_any_one_person_out": [
+        0.2929,
+        0.3629
+      ]
+    }
+  },
+  "pitch_at_dawn": {
+    "development": {
+      "effect": 0.2591,
+      "ci95": [
+        0.06869,
+        0.4399
+      ],
+      "se": 0.09504,
+      "p": 0.004599,
+      "people": 91,
+      "days": 1180
+    },
+    "held_out": {
+      "effect": -0.01985,
+      "ci95": [
+        -0.2569,
+        0.2238
+      ],
+      "se": 0.1199,
+      "p": 0.832,
+      "people": 88,
+      "days": 1106
+    },
+    "second_as_published": {
+      "effect": 0.1144,
+      "ci95": [
+        -0.1571,
+        0.3724
+      ],
+      "se": 0.1329,
+      "p": 0.4645,
+      "people": 49,
+      "days": 1271
+    }
+  },
+  "power": {
+    "se": 0.09003,
+    "smallest_effect_80pct": {
+      "units": 0.2521,
+      "ms_on_190": 17.51
+    },
+    "smallest_effect_80pct_to_pass_bar": {
+      "units": 0.2756,
+      "ms_on_190": 19.23
+    },
+    "injected": {
+      "0": {
+        "mean_estimate": -0.00685,
+        "p_below_05": 0.02,
+        "passes_planned_rule": 0.0
+      },
+      "0.137": {
+        "mean_estimate": 0.1302,
+        "p_below_05": 0.29,
+        "passes_planned_rule": 0.22
+      },
+      "0.2": {
+        "mean_estimate": 0.1932,
+        "p_below_05": 0.58,
+        "passes_planned_rule": 0.435
+      },
+      "0.25": {
+        "mean_estimate": 0.2432,
+        "p_below_05": 0.79,
+        "passes_planned_rule": 0.685
+      },
+      "0.3": {
+        "mean_estimate": 0.2932,
+        "p_below_05": 0.935,
+        "passes_planned_rule": 0.875
+      }
+    }
+  },
+  "sound": {
+    "same_file_correlation": {
+      "pairs": 40,
+      "median": 0.9985,
+      "above_0.8": 39,
+      "mismatched_pairs_median": 0.2775,
+      "mismatched_above_0.8": 0
+    },
+    "stretch_7pct": {
+      "recordings": 140,
+      "true_log2": 0.09761,
+      "median": 0.08814,
+      "mean": 0.08458,
+      "se": 0.01004
+    },
+    "noise_up_6_db": {
+      "recordings": 108,
+      "mean_units": 0.1877,
+      "se_units": 0.05635
+    },
+    "season_by_width": {
+      "width_at_6_db": {
+        "held_out": {
+          "effect": 0.3148,
+          "ci95": [
+            0.102,
+            0.5291
+          ],
+          "se": 0.1072,
+          "p": 0.007199,
+          "people": 76,
+          "days": 395
+        },
+        "second_new_people": {
+          "effect": 0.3125,
+          "ci95": [
+            0.05114,
+            0.6109
+          ],
+          "se": 0.1443,
+          "p": 0.04619,
+          "people": 42,
+          "days": 227
+        },
+        "all_people_once": {
+          "effect": 0.1941,
+          "ci95": [
+            0.07149,
+            0.3273
+          ],
+          "se": 0.06579,
+          "p": 0.005399,
+          "people": 203,
+          "days": 1074
+        }
+      },
+      "width_at_15_db": {
+        "held_out": {
+          "effect": 0.4083,
+          "ci95": [
+            -0.009133,
+            0.8257
+          ],
+          "se": 0.2115,
+          "p": 0.1502,
+          "people": 76,
+          "days": 395
+        },
+        "second_new_people": {
+          "effect": 0.484,
+          "ci95": [
+            -0.5799,
+            1.489
+          ],
+          "se": 0.5219,
+          "p": 0.3599,
+          "people": 42,
+          "days": 227
+        },
+        "all_people_once": {
+          "effect": 0.2568,
+          "ci95": [
+            -0.05223,
+            0.5744
+          ],
+          "se": 0.1597,
+          "p": 0.1538,
+          "people": 203,
+          "days": 1074
+        }
+      },
+      "dying_away_10_to_20_db": {
+        "held_out": {
+          "effect": 0.5327,
+          "ci95": [
+            -0.005337,
+            1.044
+          ],
+          "se": 0.2694,
+          "p": 0.03819,
+          "people": 68,
+          "days": 344
+        },
+        "second_new_people": {
+          "effect": 0.002497,
+          "ci95": [
+            -0.9318,
+            1.002
+          ],
+          "se": 0.4877,
+          "p": 0.9944,
+          "people": 35,
+          "days": 187
+        },
+        "all_people_once": {
+          "effect": 0.2724,
+          "ci95": [
+            -0.05752,
+            0.599
+          ],
+          "se": 0.1649,
+          "p": 0.09378,
+          "people": 176,
+          "days": 946
+        }
+      },
+      "rise_20_to_10_db": {
+        "held_out": {
+          "effect": 0.5375,
+          "ci95": [
+            -0.1192,
+            1.149
+          ],
+          "se": 0.3223,
+          "p": 0.1488,
+          "people": 75,
+          "days": 391
+        },
+        "second_new_people": {
+          "effect": -0.7585,
+          "ci95": [
+            -1.952,
+            0.2069
+          ],
+          "se": 0.5518,
+          "p": 0.2138,
+          "people": 41,
+          "days": 225
+        },
+        "all_people_once": {
+          "effect": 0.0675,
+          "ci95": [
+            -0.3498,
+            0.5044
+          ],
+          "se": 0.2187,
+          "p": 0.7772,
+          "people": 201,
+          "days": 1065
+        }
+      },
+      "duration_same_recordings": {
+        "held_out": {
+          "effect": 0.2483,
+          "ci95": [
+            0.06406,
+            0.4307
+          ],
+          "se": 0.09252,
+          "p": 0.02,
+          "people": 76,
+          "days": 395
+        },
+        "second_new_people": {
+          "effect": 0.4746,
+          "ci95": [
+            0.2211,
+            0.7258
+          ],
+          "se": 0.129,
+          "p": 0.0014,
+          "people": 42,
+          "days": 227
+        },
+        "all_people_once": {
+          "effect": 0.1824,
+          "ci95": [
+            0.06332,
+            0.307
+          ],
+          "se": 0.06242,
+          "p": 0.005999,
+          "people": 203,
+          "days": 1074
+        }
+      },
+      "duration_adjusted_for_dying_away": {
+        "held_out": {
+          "effect": 0.2752,
+          "ci95": [
+            0.09271,
+            0.4842
+          ],
+          "se": 0.1004,
+          "p": 0.02,
+          "people": 68,
+          "days": 344
+        },
+        "second_new_people": {
+          "effect": 0.4966,
+          "ci95": [
+            0.232,
+            0.7871
+          ],
+          "se": 0.1394,
+          "p": 0.0018,
+          "people": 35,
+          "days": 187
+        },
+        "all_people_once": {
+          "effect": 0.2165,
+          "ci95": [
+            0.08712,
+            0.3525
+          ],
+          "se": 0.06829,
+          "p": 0.0024,
+          "people": 176,
+          "days": 946
+        }
+      }
+    }
+  }
+}
