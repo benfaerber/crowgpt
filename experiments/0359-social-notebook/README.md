@@ -43,8 +43,11 @@ observations and model predictions separate.
   [0357](../0357-audio-confidence/README.md) find changes from
   continuous sound. [0362](../0362-mixture-listener/README.md)
   identifies marked overlaps.
-- [0358](../0358-unheard-dates/PLAN.md) supplies the additional
-  dates panel once its scores are present.
+- [0358](../0358-unheard-dates/README.md) supplies the additional
+  dates panel and the audit of 90 flags without a reference answer.
+  The top quarter of marked pairs had both names right on 16/16,
+  from 11 pairs on six dates. [0398](../0398-new-combinations/)
+  checks which of these pairs had appeared together before.
 
 ## Reproduce and check
 

@@ -23,6 +23,13 @@ async function exercise(page) {
   await page.screenshot({path:path.join(dir,"desktop.png"),fullPage:true});
   const dates=await id("omit").locator("option").evaluateAll(t=>t.map(o=>o.value));
   assert.equal(dates.length,29);
+  const report=await id("tests").textContent();
+  assert.match(report,/166 of 291 flagged/);
+  if (report.includes("Additional dates")) {
+    assert.match(report,/90 of the 136 flags involved unreviewed time/);
+    assert.match(report,/41 of 62 marked overlaps/);
+    if (report.includes("top quarter")) assert.match(report,/16 of 16 overlaps across 6 dates/);
+  }
   assert.equal(await id("birds").locator("button").count(),22);
   assert.deepEqual(await id("birds").locator(".miss").evaluateAll(e=>e.map(a=>a.parentElement.innerText.slice(1).trim())),
     ["Feisty","Merlin","Leo"]);

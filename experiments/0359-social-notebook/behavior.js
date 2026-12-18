@@ -263,9 +263,18 @@
     section.append(create("div","eyebrow",fresh?"Additional dates":"Development recordings"),
       create("h3",null,(fresh?results.hours.toFixed(2):"23.25")+" hours · "+(fresh?10:18)+" dates"),
       create("p",null,fresh?"The listener had never heard these dates. The birds were familiar and their written labels had been studied.":"Each date was held out for prediction. These recordings also informed later choices about the method."),
-      metric(v.accepted?pct(v.precision):'—',v.accepted?fmt(v.both_right)+" of "+fmt(v.accepted)+" flagged changes had both names right.":"No changes were flagged."),
+      metric(v.accepted?pct(v.precision):'—',v.accepted?fmt(v.both_right)+" of "+fmt(v.accepted)+" flagged changes matched both names in the reference.":"No changes were flagged."),
       metric(pct(v.recall),fmt(v.both_right)+" of "+fmt(v.ref)+" known changes were recovered with both names right."),
       metric(pct(p.exact/p.total),p.exact+" of "+p.total+" marked overlaps had both names right after training on mixed calls. Solo training got "+p.control+"."));
+    const unknown=Object.entries(v.off_target_types).filter(([kind])=>kind.includes("unreviewed"))
+      .reduce((n,[kind,count])=>n+count,0);
+    if (unknown) {
+      section.append(create("p",null,fmt(unknown)+" of the "+fmt(v.accepted)+" flags involved unreviewed time. The model’s true accuracy there is unknown. Among the remaining "+fmt(v.accepted-unknown)+", "+fmt(v.both_right)+" matched both names."));
+    }
+    if (fresh && results.quarter) {
+      const q=results.quarter;
+      section.append(create("p",null,"The top quarter by confidence got both names in "+q.right+" of "+q.count+" overlaps across "+q.days+" dates. Just "+q.pairs+" different pairs contributed. The date-weighted gain over solo training on all clips missed the planned target."));
+    }
     $("tests").append(section);
   }
   for (const [title,url] of data.credits) {

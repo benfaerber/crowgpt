@@ -155,6 +155,15 @@ def pipeline():
             "marked": mixed_counts(fresh["overlap"]),
             "hours": fresh["seconds"] / 3600,
         }
+        audit = held.with_name("audit.json")
+        if audit.exists():
+            per_colony = json.loads(audit.read_text())["quarter"].values()
+            state["fresh"]["quarter"] = {
+                "right": sum(v["paired_hits"][1] for v in per_colony),
+                "count": sum(v["selected"] for v in per_colony),
+                "days": sum(v["dates"] for v in per_colony),
+                "pairs": sum(v["pairs"] for v in per_colony),
+            }
     return state
 
 
