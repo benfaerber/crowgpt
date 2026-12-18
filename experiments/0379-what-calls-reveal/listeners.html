@@ -1,0 +1,91 @@
+<section class="chapter" id="directions">
+    <div class="section-title"><div><span class="eyebrow">04 &nbsp; Let either side answer</span><h2>One listener or two?</h2></div></div>
+    <p class="explain">Give each side its own test. A direction counts only if the extra replies hold up across the recording. Both sides passed in 39 of 40 live sessions. In 45 passive playbacks, the recorded side never passed. In five playbacks the live bird fell short too.</p>
+    <div class="explorer">
+      <div class="roster">
+        <div id="dr-matrix" role="group" aria-label="Session counts. Select a study condition."></div>
+        <p class="small">Select a row. The last two used a model that could respond to the bird. Timing can identify a responsive machine as a second listener.</p>
+      </div>
+      <div class="ranking">
+        <label>Recording<select id="dr-pick"></select></label>
+        <div aria-live="polite">
+          <h3 id="dr-result"></h3>
+          <div id="dr-setting" class="small"></div>
+          <table id="dr-values"><thead><tr><th>Direction</th><th>To A</th><th>To B</th></tr></thead><tbody></tbody></table>
+          <p id="dr-real"></p>
+        </div>
+      </div>
+    </div>
+    <details><summary>Why can a listener fall short?</summary>
+      <p>Require 25 matched starts across at least eight five-minute blocks. Drop each block in turn, retaining the original comparison times. Use the variation to estimate a lower limit for replies above baseline. That limit has to exceed zero. Nearby blocks may still be correlated.</p>
+      <p>This follow-up rule was specified after seeing whole-session averages. The median natural replay spanned 26.7 hours. Only 171 of 368 hour-long windows had 25 eligible starts in both directions. In these windows the baseline rule picked the right direction 85.7% of the time, simple counts 91.9%, weighting recordings equally. Just 12.7% of all hourly windows identified the listener alone with the stricter test.</p>
+    </details>
+  </section>
+
+  <section class="chapter" id="listeners">
+    <div class="section-title"><div><span class="eyebrow">05 &nbsp; From 26 earlier conversations to 45 playbacks</span><h2>Can we recognize the listener?</h2></div></div>
+    <p class="explain">Some birds tend to answer sooner than others. We kept a record of reply times for each of 21 birds, then used those records to rank the candidates for a later playback. The true listener usually beat most of the field. Only nine times did it come first.</p>
+    <div class="buttons" id="id-rule" role="group" aria-label="Which timing to compare">
+      <button>Listener’s replies</button><button>Opposite direction</button>
+    </div>
+    <div class="audio-panel">
+      <div>
+        <div class="total"><span class="number" id="id-success"></span><span>of other candidates beaten<br>by the true listener</span></div>
+        <p class="small" id="id-detail"></p>
+        <div id="id-board" role="group" aria-label="Select a playback. Each number is the true listener’s rank out of 21."></div>
+        <p class="small">Each number is a rank out of 21. Select a recording. A rank of 1 puts the correct bird first. Each of the 15 listeners gets the same weight in the percentage above.</p>
+      </div>
+      <div class="ranking">
+        <div class="eyebrow" id="id-trial"></div>
+        <h3 id="id-winner" aria-live="polite"></h3>
+        <p class="small" id="id-explain"></p>
+        <label>Compare earlier timing from<select id="id-reference"></select></label>
+        <svg class="note-trace" id="id-shape" role="img" aria-label="Distribution of reply delays in the test session and the selected earlier reference"></svg>
+        <div class="legend small"><span><i></i>Later playback</span><span><i class="fn-dash"></i>Earlier live</span></div>
+        <p class="small" id="id-count"></p>
+      </div>
+    </div>
+    <details><summary>How to read a reply profile</summary>
+      <p>After two seconds without a call starting, take the first reply from the other side if it falls 100–800 ms later. Count those delays in 50 ms bins, smooth with adjacent bins and normalize to a distribution. Smaller distances between the square roots of two distributions rank higher.</p>
+      <p>The opposite direction uses the earlier partner’s replies to that bird, then the recording’s apparent replies to that listener. This checks whether any shared rhythm does as well. Reassigning the names of the 15 test birds together across all their sessions gave an upper-tail fraction of .00072 for the main rule. There were many related analyses. The records cannot tell us whether the birds recognize this pattern.</p>
+    </details>
+  </section>
+
+  <section class="chapter" id="same-call">
+    <div class="section-title">
+      <div><span class="eyebrow">06 &nbsp; The same opening, two answers</span><h2>Whose reply came first?</h2></div>
+      <label>Listener comparison<select id="aa-trial"></select></label>
+    </div>
+    <p class="explain">One bird heard a caller live. A different bird later heard that opening on a recording. Given both names, can their old timing profiles tell us which bird gave which answer? Compare whole sessions, then try one opening.</p>
+    <div class="buttons" id="aa-set" role="group" aria-label="Compare replies between settings">
+      <button>Live and playback</button><button>Two playbacks</button>
+    </div>
+    <div id="aa-summary"></div>
+    <div class="audio-panel">
+      <div>
+        <div class="clock-control">
+          <label for="aa-position">Shared opening <output id="aa-index" for="aa-position"></output></label>
+          <div class="buttons"><button id="aa-back" aria-label="Previous shared opening">Previous</button><button id="aa-next" aria-label="Next shared opening">Next</button></div>
+        </div>
+        <input type="range" id="aa-position" min="1" value="1" step="1">
+        <div id="aa-key" class="legend small"></div>
+        <svg class="note-trace" id="aa-distributions" role="img" aria-label="Earlier reply profiles and the two delays from the selected opening"></svg>
+        <p class="small">The lines show how often each bird replied at each delay in the older live recordings. The two markers give the delays on this opening. A tie earns half a point. These two listeners each answered the same opening in different sessions.</p>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow" id="aa-names"></div>
+        <h3 id="aa-outcome"></h3>
+        <p id="aa-assignment"></p>
+        <table id="aa-score"><thead><tr><th>Earlier profile</th><th id="aa-x"></th><th id="aa-y"></th></tr></thead><tbody></tbody></table>
+        <p class="small" id="aa-why"></p>
+        <h4 id="aa-tally"></h4>
+        <p class="small" id="aa-pair"></p>
+      </div>
+    </div>
+    <details><summary>Why 13 perfect choices don’t mean perfect recognition</summary>
+      <p>Only two candidate names are available in each comparison. The full profile uses the answers of each bird to the shared sequence, even when the other bird didn’t answer that same opening. Keeping only jointly answered openings gives 12 of 13 correct. Both profile tests were exploratory.</p>
+      <p>For one opening, give every bin half an extra count before smoothing. Multiply each bird’s probability of its assigned delay and choose the more likely assignment. We compared 807 openings across seven original sessions and 14 birds. Counting every opening equally gives 57.9%. Giving each listener comparison equal weight gives 60.0%.</p>
+      <p>We reassigned profiles among birds heard only live, among those heard only on replay and among those in both roles. Of 518,400 assignments, 8,158 scored at least as well on one opening at a time, and 196 matched the full-profile result. These checks keep repeated birds together. They rely on interchangeable labels within each role.</p>
+      <p>Two replays of the same sound provide a stricter comparison because both birds hear a recording. There are just two such pairs. On average their one-opening accuracy was 44.8%. Conditions, automatic detections and the original partner’s influence can still matter.</p>
+    </details>
+  </section>

@@ -77,3 +77,29 @@ def test_finch_session_keys():
         )
         == 13
     )
+
+
+def test_all_directions_and_identities():
+    q = f.listener_notes.tables()
+    assert len(q["old"]) == 21 and len(q["queries"]) == 45
+    assert len({r["bird"] for r in q["queries"]}) == 15
+    assert [sum(r["ranks"][i] == 1 for r in q["queries"]) for i in [0, 1]] == [9, 0]
+    assert len([r for group in q["directions"].values() for r in group]) == 118
+    natural = q["directions"]["yoked"]
+    assert len(natural) == 15 and sum(r["sides"][r["role"]][3] > 0 for r in natural) == 13
+    assert all(r["sides"][1 - r["role"]][3] < 0 for r in natural)
+
+
+def test_two_replies_and_ties():
+    q = f.listener_notes.tables()["paired"]
+    comparisons = q["live"]
+    assert len({bird for t in comparisons for bird in t["birds"]}) == 14
+    assert sum(t["correct"] for t in comparisons) == 414
+    assert sum(t["ties"] for t in comparisons) == 107
+    assert sum(len(t["delays"]) for t in comparisons) == 807
+    assert len(q["both_playbacks"]) == 2
+    assert sum(len(t["delays"]) for t in q["both_playbacks"]) == 153
+    for kind in q.values():
+        for t in kind:
+            assert all(len(x) == 14 and sum(x) >= len(t["delays"]) for x in t["all"])
+            assert all(100000 <= v <= 800000 for x in t["delays"] for v in x)

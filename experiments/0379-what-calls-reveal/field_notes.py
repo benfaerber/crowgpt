@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 import encounters
 import finch_notes
 import jays
+import listener_notes
 import mammals
 import numpy as np
 import replies
@@ -129,8 +130,10 @@ def surround(base, extra):
     nav = (HERE / "chapters.html").read_text()
     assert nav.count("<!-- rooks -->") == 1
     nav = nav.replace("<!-- rooks -->", body)
-    assert nav.count("<!-- finches -->") == 1
-    nav = nav.replace("<!-- finches -->", (HERE / "finches.html").read_text())
+    for part in ("finches", "listeners"):
+        marker = f"<!-- {part} -->"
+        assert nav.count(marker) == 1
+        nav = nav.replace(marker, (HERE / f"{part}.html").read_text())
     return (
         head
         + logo
@@ -143,7 +146,7 @@ def surround(base, extra):
         + "\n"
         + (HERE / "whales.js").read_text()
         + "\n"
-        + (HERE / "finches.js").read_text()
+        + "\n".join((HERE / f"{name}.js").read_text() for name in ("finches", "note_tools", "listeners"))
         + "\n</script>\n</body>\n</html>\n"
     )
 
@@ -170,6 +173,7 @@ def page():
         "elephants": mammals.lengths(),
         "whales": whales.tables(),
         "finches": finch_notes.tables(),
+        "listeners": listener_notes.tables(),
         "credits": credits,
     }
     return surround(assemble(graph), extra)

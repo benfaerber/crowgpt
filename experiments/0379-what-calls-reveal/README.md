@@ -8,7 +8,7 @@ two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Five results worth testing again
+## Six results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -44,6 +44,15 @@ links in the local copy are optional. Use headphones indoors.
    directions in the original live session and on playback.
    Repeated birds and shared recordings limit the comparison.
 
+6. **Which bird answered?** The true listener ranked first among
+   21 birds in only 9 of 45 playbacks. It beat 70.6% of the other
+   candidates, weighting each listener equally. In a separate
+   two-choice task using the same recorded openings, whole
+   profiles assigned both names correctly in 13 of 13 comparisons.
+   [Compare just one opening](../../data/experiments/0379-what-calls-reveal/index.html#same-call)
+   to see the mistakes. With two passive playbacks the evidence
+   is much weaker.
+
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
 finding here identifies a translated utterance, a causal effect of a
@@ -65,6 +74,8 @@ specific call or a classifier ready to run on an unfamiliar crow.
 | Can a single listener explain shared timing? | [Live and recorded](../0396-live-and-replayed/), [direction](../0397-which-side-listens/), [independent count](../0400-which-way/), [original calls](../0401-replay-clocks/) | Known sides and automatic detection are prerequisites |
 | Can a second bird predict an answer? | [Same sound](../0402-same-call/), [ordering](../0403-which-call-draws-a-reply/), [pairing](../0404-match-the-answer/), [clocks](../0405-when-the-answer-starts/) | Modest advantages, sensitive to comparison windows |
 | Does a second call change the effect? | [Shared schedules](../0406-shared-schedules/), [random](../0407-the-second-call/), [natural](../0408-pairs-on-replay/), [relative timing](../0409-moving-the-answer/) | Later replies merit testing, total effect inconclusive |
+| Can both sides adjust? | [Long recordings](../0410-time-to-evidence/), [body sensors](../0411-on-the-bird/), [flocks](../0412-in-a-flock/), [other birds](../0413-first-in-the-flock/), [recent history](../0414-already-calling/) | A responsive model can also pass, and the rule missed many short windows |
+| Can we name a listener? | [Rank 21](../0415-which-bird-is-listening/), [controls](../0416-listener-controls/), [one opening](../0417-one-call-two-answers/), [shared timing](../0418-shared-grid/), [sound vs silence](../0419-which-start-followed-sound/) | Only two comparisons between playback listeners on the same natural sequence |
 | Do other clocks work better? | [Jackdaw departures](../0376-five-minutes-to-flight/README.md) | The audio trend did little at matched times |
 
 ## Reproduce
@@ -90,7 +101,7 @@ chapter links, audio playback, measurements, filtering, percentages
 and eleven screen widths. It checks all 465 swaps, including nine
 from the additional day, and the two sonification speeds. It tests
 all 75 finch decisions, both directions, replay links, window
-changes, source comparisons and the possible-echo control. The build
+changes, source comparisons and the possible-echo control. It also\nrechecks 118 whole-session decisions, both sets of 45 ranks and\n960 shared openings. The anonymous bird numbers refer to the same\n21 candidates throughout the finch chapter. The build
 reconstructs the finch histograms using aggregate bin counts and
 weighted comparison times. It checks the jay predictions, magpie
 trials and elephant measurements against their source tables. It

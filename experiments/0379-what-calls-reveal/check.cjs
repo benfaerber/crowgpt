@@ -66,6 +66,69 @@ async function exercise(page) {
   await id("fn-presets").locator("button").first().click();
   assert.equal(await id("fn-found").textContent(),"15 / 15");
   await id("fn-session").selectOption("0");
+  const diagnostic=await page.evaluate(()=>{
+    const q=id=>document.getElementById(id);
+    const verify=(x,msg)=>{ if (!x) throw Error(msg); };
+    const choose=(box,i)=>{
+      box.selectedIndex=i;box.dispatchEvent(new Event("change"));
+    };
+    let sessions=0,rankings=0;
+    for(const row of q("dr-matrix").querySelectorAll("button")){
+      row.click();
+      const phases=[0,0,0];
+      for (let i=0;i<q("dr-pick").length;i++){
+        choose(q("dr-pick"),i);
+        const pass=q("dr-values").tBodies[0].lastElementChild.textContent.split("Yes").length-1;
+        phases[2-pass]++;sessions++;
+      }
+      const counts=[...row.children].slice(1).map(v=>+v.textContent);
+      verify(counts.every((n,i)=>n===phases[i]),"Disagreement about direction count");
+    }
+    q("dr-matrix").querySelectorAll("button")[1].click();
+    choose(q("dr-pick"),2);
+    verify(q("dr-result").textContent==="Neither side passed","Lost inconclusive replay");
+    for(const [k,rule] of [...q("id-rule").children].entries()){
+      rule.click();
+      verify(q("id-success").textContent===["70.6%","51.0%"][k],"Wrong rule");
+      for (const b of q("id-board").querySelectorAll("button")){
+        b.click();rankings++;
+        verify(q("id-winner").textContent==="Rank "+b.textContent+" of 21","Wrong profile");
+        verify(q("id-reference").length===21,"Missing enrolled bird");
+        choose(q("id-reference"),20);
+        verify(q("id-shape").querySelectorAll("polyline").length===2,"Missing profile line");
+      }
+    }
+    q("id-rule").firstElementChild.click();
+    q("id-board").querySelector("button").click();
+    const all=[];
+    for(const set of q("aa-set").children){
+      set.click();
+      const decisions=[0,0,0];
+      const summary=[...q("aa-summary").querySelectorAll(".number")].map(t=>t.textContent);
+      for(let j=0;j<q("aa-trial").length;j++){
+        choose(q("aa-trial"),j);
+        const slider=q("aa-position");
+        for(let k=1;k<=+slider.max;k++){
+          slider.value=k;slider.dispatchEvent(new Event("input"));
+          const a=["Correct match","Tied","Swapped names"].indexOf(q("aa-outcome").textContent);
+          verify(a>=0 && q("aa-index").textContent.startsWith(k+" / "),"Incomplete decision");
+          decisions[a]++;
+        }
+        verify(q("aa-next").disabled,"Moved past last opening");
+        q("aa-back").click();
+        verify(+slider.value===slider.max-1,"Back failed");
+      }
+      all.push({summary,decisions});
+    }
+    q("aa-set").firstElementChild.click();
+    verify(q("aa-back").disabled,"Before first opening");
+    return {sessions,rankings,all};
+  });
+  assert.equal(diagnostic.sessions,118);
+  assert.equal(diagnostic.rankings,90);
+  assert.deepEqual(diagnostic.all[0],{summary:["13 / 13","12 / 13","60.0%"],decisions:[414,107,286]});
+  assert.equal(diagnostic.all[1].summary[2],"44.8%");
+  assert.equal(diagnostic.all[1].decisions.reduce((a,b)=>a+b),153);
   await show("whales");
   assert.equal(await id("wv-case").locator("option").count(),465);
   const wv = await page.evaluate(()=>{
@@ -198,7 +261,7 @@ async function exercise(page) {
       if (s==="finches"){
         await id("fn-bins").evaluate(t=>t.parentElement.open=true);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"Bin table overflow at "+width);
-        assert(await page.evaluate(()=>["fn-chart","fn-sources"].every(id=>{
+        assert(await page.evaluate(()=>["fn-chart","fn-sources","aa-distributions","id-shape"].every(id=>{
           const plot=document.getElementById(id),b=plot.getBoundingClientRect();
           return [...plot.querySelectorAll("text")].every(t=>{
             const x=t.getBoundingClientRect();

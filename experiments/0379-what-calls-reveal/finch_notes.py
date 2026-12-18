@@ -88,7 +88,8 @@ def tables():
     files = audit.sd.files()
     rows = []
     keys = main["main"]["groups"]["yoked"]["ids"]
-    speakers = sorted({design[k][1][0] for k in keys})
+    speakers = sorted({person for _, birds in design.values() for person in birds})
+    assert len(speakers) == 21
     for i, k in enumerate(keys):
         raw = main["sessions"][str(k)]
         with np.load(files[k], allow_pickle=False) as f:
