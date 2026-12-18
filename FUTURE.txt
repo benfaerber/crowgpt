@@ -10,6 +10,40 @@ few days, this one is everything after. An item graduates from here to there
 when it has a shape and a reason to happen now.
 
 
+[ ] The accent page is built and not deployed; three questions the map left
+    open (Yucatan Jay, 2026-12-17)
+
+    0326 and 0331: western American Crows call about 1.3 semitones lower than
+    eastern ones (607 Hz against 654 Hz), and the gap is there again in
+    Xeno-canto recordists no earlier analysis had used (1.7, 0.9 to 2.5; only
+    12 western people). 0331 let the calls draw the groups. Only West and East
+    held, and a map with no borders predicted left-out places better than any
+    set of groups, so the change is gradual. `promo/accents.html` presents it
+    (commit 58119ba1, `make -C promo accents` rebuilds its data). Publishing it
+    with `make -C promo deploy` is Ben's call.
+
+    Open, cheapest first:
+
+      - The planned cut drew a patch around New York, Pennsylvania and the
+        Carolinas (about 672 Hz, shorter calls) that moved when people were
+        redrawn. Fish Crows live there and are easy to file as American Crows.
+        Run the species classifier over that patch's recordings before reading
+        anything into it.
+      - The Pacific Northwest coast separates third: pitch like the East,
+        weaker harmonics, longer calls, and recordists disagreeing more than
+        anywhere else. It adds nothing to prediction as a group. It needs a
+        test of its own, planned first: coast against interior West on those
+        measures, scored on recordings 0331 never saw. The old Northwestern
+        Crow range is the boundary to test against.
+      - Learned or inherited cannot be answered from archives. Birds of known
+        origin recorded after moving could (releases, banded dispersers).
+        Not ours to do soon.
+
+    Consequence for our own work: anything that reads meaning from pitch
+    compares western birds with western birds. A pitch rule tuned on the
+    eastern-heavy corpus will hear the Salt Lake City family as low.
+
+
 [ ] The archive has little left to say about what calls do to others; the next
     test needs our own recordings (Yucatan Jay, 2026-12-17)
 
