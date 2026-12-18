@@ -41,3 +41,17 @@ def test_date_flip_map_and_control():
     np.testing.assert_array_equal(other[:, 15:], y[:, 15:])
     assert np.isnan(y[:, :15]).all()
     assert np.isfinite(m.on_residual(t, folds, x[0], x[0, :, :2])[15:]).all()
+
+
+def test_shared_signs_refit_nuisance_equivalently():
+    import compare_rules as c
+
+    x, _ = example()
+    days = np.arange(21) % 7
+    parts = [m.w.Fold((2, 3), 1, 0, np.arange(15), np.arange(15, 21))]
+    mat = c.subtract_cues(x[0], x[1, :, :3], parts, (days, 7))
+    s = np.random.default_rng(87).choice([-1, 1], (15, 7))
+    z = s[:, days]
+    y = c.subtract_cues(x[0] * z[:, :, None], x[1, :, :3] * z[:, :, None], parts)
+    direct = 0.5 + 0.5 * m.w.sign((s @ mat.T) * z)
+    np.testing.assert_array_equal(direct[:, 15:], y[:, 15:])
