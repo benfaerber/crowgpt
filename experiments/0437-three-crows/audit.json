@@ -1,0 +1,481 @@
+{
+ "common": [
+  {
+   "flock": "A",
+   "month": "JULY",
+   "away": 1,
+   "counts": [
+    1,
+    337,
+    47
+   ],
+   "increase": 336,
+   "drop": 290
+  },
+  {
+   "flock": "A",
+   "month": "JULY",
+   "away": 3,
+   "counts": [
+    31,
+    2,
+    2
+   ],
+   "increase": -29,
+   "drop": 0
+  },
+  {
+   "flock": "A",
+   "month": "NOVEMBER",
+   "away": 1,
+   "counts": [
+    3,
+    49,
+    2
+   ],
+   "increase": 46,
+   "drop": 47
+  },
+  {
+   "flock": "A",
+   "month": "JANUARY",
+   "away": 1,
+   "counts": [
+    4,
+    106,
+    1
+   ],
+   "increase": 102,
+   "drop": 105
+  },
+  {
+   "flock": "A",
+   "month": "JANUARY",
+   "away": 3,
+   "counts": [
+    0,
+    0,
+    0
+   ],
+   "increase": 0,
+   "drop": 0
+  },
+  {
+   "flock": "B",
+   "month": "JULY",
+   "away": 1,
+   "counts": [
+    0,
+    2,
+    0
+   ],
+   "increase": 2,
+   "drop": 2
+  },
+  {
+   "flock": "B",
+   "month": "JULY",
+   "away": 3,
+   "counts": [
+    0,
+    0,
+    5
+   ],
+   "increase": 0,
+   "drop": -5
+  },
+  {
+   "flock": "B",
+   "month": "NOVEMBER",
+   "away": 1,
+   "counts": [
+    2,
+    95,
+    10
+   ],
+   "increase": 93,
+   "drop": 85
+  },
+  {
+   "flock": "B",
+   "month": "NOVEMBER",
+   "away": 3,
+   "counts": [
+    5,
+    2,
+    0
+   ],
+   "increase": -3,
+   "drop": 2
+  },
+  {
+   "flock": "B",
+   "month": "JANUARY",
+   "away": 1,
+   "counts": [
+    17,
+    30,
+    1
+   ],
+   "increase": 13,
+   "drop": 29
+  },
+  {
+   "flock": "B",
+   "month": "JANUARY",
+   "away": 3,
+   "counts": [
+    30,
+    28,
+    36
+   ],
+   "increase": -2,
+   "drop": -8
+  }
+ ],
+ "single_session": {
+  "top": {
+   "n": 6,
+   "up": 6,
+   "flat": 0,
+   "down": 0,
+   "peak": 6
+  },
+  "third": {
+   "n": 5,
+   "up": 0,
+   "flat": 2,
+   "down": 3,
+   "peak": 0
+  },
+  "right": 11
+ },
+ "subsets": {
+  "2": {
+   "top": {
+    "n": 6,
+    "up": 6,
+    "flat": 0,
+    "down": 0,
+    "peak": 6
+   },
+   "third": {
+    "n": 5,
+    "up": 3,
+    "flat": 2,
+    "down": 0,
+    "peak": 2
+   },
+   "right": 8,
+   "paired_differences": [
+    336,
+    98,
+    2,
+    89,
+    5
+   ]
+  },
+  "4": {
+   "top": {
+    "n": 6,
+    "up": 3,
+    "flat": 2,
+    "down": 1,
+    "peak": 2
+   },
+   "third": {
+    "n": 5,
+    "up": 1,
+    "flat": 3,
+    "down": 1,
+    "peak": 1
+   },
+   "right": 7,
+   "paired_differences": [
+    -2,
+    3,
+    0,
+    5,
+    0
+   ]
+  },
+  "5": {
+   "top": {
+    "n": 6,
+    "up": 3,
+    "flat": 3,
+    "down": 0,
+    "peak": 2
+   },
+   "third": {
+    "n": 5,
+    "up": 0,
+    "flat": 3,
+    "down": 2,
+    "peak": 0
+   },
+   "right": 8,
+   "paired_differences": [
+    31,
+    1,
+    0,
+    2,
+    10
+   ]
+  },
+  "24": {
+   "top": {
+    "n": 6,
+    "up": 6,
+    "flat": 0,
+    "down": 0,
+    "peak": 6
+   },
+   "third": {
+    "n": 5,
+    "up": 2,
+    "flat": 2,
+    "down": 1,
+    "peak": 1
+   },
+   "right": 9,
+   "paired_differences": [
+    334,
+    101,
+    2,
+    94,
+    5
+   ]
+  },
+  "25": {
+   "top": {
+    "n": 6,
+    "up": 6,
+    "flat": 0,
+    "down": 0,
+    "peak": 6
+   },
+   "third": {
+    "n": 5,
+    "up": 1,
+    "flat": 2,
+    "down": 2,
+    "peak": 1
+   },
+   "right": 10,
+   "paired_differences": [
+    367,
+    99,
+    2,
+    91,
+    15
+   ]
+  },
+  "45": {
+   "top": {
+    "n": 6,
+    "up": 3,
+    "flat": 2,
+    "down": 1,
+    "peak": 2
+   },
+   "third": {
+    "n": 5,
+    "up": 0,
+    "flat": 2,
+    "down": 3,
+    "peak": 0
+   },
+   "right": 8,
+   "paired_differences": [
+    29,
+    4,
+    0,
+    7,
+    10
+   ]
+  },
+  "245": {
+   "top": {
+    "n": 6,
+    "up": 6,
+    "flat": 0,
+    "down": 0,
+    "peak": 6
+   },
+   "third": {
+    "n": 5,
+    "up": 0,
+    "flat": 2,
+    "down": 3,
+    "peak": 0
+   },
+   "right": 11,
+   "paired_differences": [
+    365,
+    102,
+    2,
+    96,
+    15
+   ]
+  }
+ },
+ "counting_all_four": {
+  "top": {
+   "n": 6,
+   "up": 6,
+   "flat": 0,
+   "down": 0,
+   "peak": 6
+  },
+  "third": {
+   "n": 5,
+   "up": 2,
+   "flat": 0,
+   "down": 3,
+   "peak": 2
+  },
+  "right": 9
+ },
+ "all_four_paired": [
+  354,
+  140,
+  5,
+  46,
+  16
+ ],
+ "all_four": [
+  {
+   "flock": "A",
+   "month": "JULY",
+   "away": 1,
+   "counts": [
+    2,
+    337,
+    47
+   ],
+   "increase": 335,
+   "drop": 290
+  },
+  {
+   "flock": "A",
+   "month": "JULY",
+   "away": 3,
+   "counts": [
+    40,
+    21,
+    4
+   ],
+   "increase": -19,
+   "drop": 17
+  },
+  {
+   "flock": "A",
+   "month": "NOVEMBER",
+   "away": 1,
+   "counts": [
+    25,
+    121,
+    36
+   ],
+   "increase": 96,
+   "drop": 85
+  },
+  {
+   "flock": "A",
+   "month": "JANUARY",
+   "away": 1,
+   "counts": [
+    13,
+    135,
+    24
+   ],
+   "increase": 122,
+   "drop": 111
+  },
+  {
+   "flock": "A",
+   "month": "JANUARY",
+   "away": 3,
+   "counts": [
+    30,
+    12,
+    16
+   ],
+   "increase": -18,
+   "drop": -4
+  },
+  {
+   "flock": "B",
+   "month": "JULY",
+   "away": 1,
+   "counts": [
+    0,
+    7,
+    0
+   ],
+   "increase": 7,
+   "drop": 7
+  },
+  {
+   "flock": "B",
+   "month": "JULY",
+   "away": 3,
+   "counts": [
+    11,
+    13,
+    5
+   ],
+   "increase": 2,
+   "drop": 8
+  },
+  {
+   "flock": "B",
+   "month": "NOVEMBER",
+   "away": 1,
+   "counts": [
+    16,
+    98,
+    11
+   ],
+   "increase": 82,
+   "drop": 87
+  },
+  {
+   "flock": "B",
+   "month": "NOVEMBER",
+   "away": 3,
+   "counts": [
+    5,
+    41,
+    0
+   ],
+   "increase": 36,
+   "drop": 41
+  },
+  {
+   "flock": "B",
+   "month": "JANUARY",
+   "away": 1,
+   "counts": [
+    17,
+    31,
+    1
+   ],
+   "increase": 14,
+   "drop": 30
+  },
+  {
+   "flock": "B",
+   "month": "JANUARY",
+   "away": 3,
+   "counts": [
+    30,
+    28,
+    36
+   ],
+   "increase": -2,
+   "drop": -8
+  }
+ ]
+}
