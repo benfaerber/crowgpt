@@ -1,0 +1,733 @@
+{
+  "coverage": {
+    "comparison": {
+      "all": 37,
+      "any": 14,
+      "clear": 12
+    },
+    "ground": {
+      "all": 51,
+      "any": 28,
+      "clear": 28
+    },
+    "hawk": {
+      "all": 43,
+      "any": 19,
+      "clear": 18
+    }
+  },
+  "hawk_vs_comparison": {
+    "contrasts": 267,
+    "wins": 92,
+    "ties": 100,
+    "trials": 80,
+    "cells": {
+      "2021": {
+        "flock": {
+          "first": 9,
+          "second": 7,
+          "contrasts": 63,
+          "mean": 0.6190476190476191
+        },
+        "pair(s)": {
+          "first": 6,
+          "second": 5,
+          "contrasts": 30,
+          "mean": 0.48333333333333334
+        },
+        "single": {
+          "first": 5,
+          "second": 2,
+          "contrasts": 10,
+          "mean": 0.5
+        }
+      },
+      "2022": {
+        "family(ies)": {
+          "first": 9,
+          "second": 8,
+          "contrasts": 72,
+          "mean": 0.5694444444444444
+        },
+        "flock": {
+          "first": 2,
+          "second": 2,
+          "contrasts": 4,
+          "mean": 0.5
+        },
+        "pair(s)": {
+          "first": 4,
+          "second": 4,
+          "contrasts": 16,
+          "mean": 0.59375
+        },
+        "single": {
+          "first": 8,
+          "second": 9,
+          "contrasts": 72,
+          "mean": 0.4305555555555556
+        }
+      }
+    },
+    "years": {
+      "2021": 0.5341269841269841,
+      "2022": 0.5234375
+    },
+    "score": 0.528782242063492,
+    "valid": 20000,
+    "ci": [
+      0.3784698374542124,
+      0.6688921206108702
+    ],
+    "all_cells": 12954,
+    "full_ci": [
+      0.38703642326038157,
+      0.663056729150479
+    ],
+    "p": 0.33105,
+    "holm": 0.33105,
+    "pass": false
+  },
+  "length": {
+    "contrasts": 95,
+    "wins": 75,
+    "ties": 0,
+    "trials": 46,
+    "cells": {
+      "2021": {
+        "flock": {
+          "first": 7,
+          "second": 3,
+          "contrasts": 21,
+          "mean": 0.5714285714285714
+        },
+        "pair(s)": {
+          "first": 5,
+          "second": 3,
+          "contrasts": 15,
+          "mean": 0.8
+        }
+      },
+      "2022": {
+        "family(ies)": {
+          "first": 7,
+          "second": 5,
+          "contrasts": 35,
+          "mean": 0.8571428571428571
+        },
+        "flock": {
+          "first": 1,
+          "second": 2,
+          "contrasts": 2,
+          "mean": 1.0
+        },
+        "pair(s)": {
+          "first": 6,
+          "second": 3,
+          "contrasts": 18,
+          "mean": 1.0
+        },
+        "single": {
+          "first": 2,
+          "second": 2,
+          "contrasts": 4,
+          "mean": 0.25
+        }
+      }
+    },
+    "years": {
+      "2021": 0.6857142857142857,
+      "2022": 0.7767857142857143
+    },
+    "score": 0.73125,
+    "valid": 19836,
+    "ci": [
+      0.546412037037037,
+      0.9444444444444444
+    ],
+    "all_cells": 5444,
+    "full_ci": [
+      0.5809747023809524,
+      0.875
+    ],
+    "p": 0.0141,
+    "holm": 0.0282,
+    "pass": true
+  },
+  "duration_gain": {
+    "difference": 0.024900793650793673,
+    "valid": 19836,
+    "ci": [
+      -0.1782407407407407,
+      0.30952932098765445
+    ],
+    "all_cells": 5444,
+    "full_ci": [
+      -0.1322916666666667,
+      0.19043545574795578
+    ]
+  },
+  "checks": {
+    "exclude_ground_pigeon": {
+      "contrasts": 218,
+      "wins": 75,
+      "ties": 74,
+      "trials": 68,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 9,
+            "second": 4,
+            "contrasts": 36,
+            "mean": 0.6388888888888888
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 0.3055555555555556
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 9,
+            "second": 8,
+            "contrasts": 72,
+            "mean": 0.5694444444444444
+          },
+          "flock": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 0.5
+          },
+          "pair(s)": {
+            "first": 4,
+            "second": 4,
+            "contrasts": 16,
+            "mean": 0.59375
+          },
+          "single": {
+            "first": 8,
+            "second": 9,
+            "contrasts": 72,
+            "mean": 0.4305555555555556
+          }
+        }
+      },
+      "years": {
+        "2021": 0.4722222222222222,
+        "2022": 0.5234375
+      },
+      "score": 0.4978298611111111
+    },
+    "elevated_first_year": {
+      "contrasts": 54,
+      "wins": 19,
+      "ties": 19,
+      "trials": 22,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 9,
+            "second": 4,
+            "contrasts": 36,
+            "mean": 0.6388888888888888
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 0.3055555555555556
+          }
+        }
+      },
+      "years": {
+        "2021": 0.4722222222222222
+      },
+      "score": 0.4722222222222222
+    },
+    "ground_vs_comparison": {
+      "contrasts": 318,
+      "wins": 149,
+      "ties": 103,
+      "trials": 88,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 14,
+            "second": 7,
+            "contrasts": 98,
+            "mean": 0.6173469387755102
+          },
+          "pair(s)": {
+            "first": 10,
+            "second": 5,
+            "contrasts": 50,
+            "mean": 0.57
+          },
+          "single": {
+            "first": 4,
+            "second": 2,
+            "contrasts": 8,
+            "mean": 0.5
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 8,
+            "second": 8,
+            "contrasts": 64,
+            "mean": 0.8046875
+          },
+          "flock": {
+            "first": 1,
+            "second": 2,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 4,
+            "contrasts": 24,
+            "mean": 0.9166666666666666
+          },
+          "single": {
+            "first": 8,
+            "second": 9,
+            "contrasts": 72,
+            "mean": 0.4444444444444444
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5624489795918367,
+        "2022": 0.7914496527777777
+      },
+      "score": 0.6769493161848072
+    },
+    "family_ground": {
+      "contrasts": 138,
+      "wins": 92,
+      "ties": 20,
+      "trials": 41,
+      "cells": {
+        "2021": {
+          "pair(s)": {
+            "first": 10,
+            "second": 5,
+            "contrasts": 50,
+            "mean": 0.57
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 8,
+            "second": 8,
+            "contrasts": 64,
+            "mean": 0.8046875
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 4,
+            "contrasts": 24,
+            "mean": 0.9166666666666666
+          }
+        }
+      },
+      "years": {
+        "2021": 0.57,
+        "2022": 0.8606770833333333
+      },
+      "score": 0.7153385416666667
+    },
+    "family_hawk": {
+      "contrasts": 118,
+      "wins": 51,
+      "ties": 28,
+      "trials": 36,
+      "cells": {
+        "2021": {
+          "pair(s)": {
+            "first": 6,
+            "second": 5,
+            "contrasts": 30,
+            "mean": 0.48333333333333334
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 9,
+            "second": 8,
+            "contrasts": 72,
+            "mean": 0.5694444444444444
+          },
+          "pair(s)": {
+            "first": 4,
+            "second": 4,
+            "contrasts": 16,
+            "mean": 0.59375
+          }
+        }
+      },
+      "years": {
+        "2021": 0.48333333333333334,
+        "2022": 0.5815972222222222
+      },
+      "score": 0.5324652777777777
+    },
+    "ground_vs_hawk": {
+      "contrasts": 368,
+      "wins": 163,
+      "ties": 114,
+      "trials": 94,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 14,
+            "second": 9,
+            "contrasts": 126,
+            "mean": 0.4801587301587302
+          },
+          "pair(s)": {
+            "first": 10,
+            "second": 6,
+            "contrasts": 60,
+            "mean": 0.5916666666666667
+          },
+          "single": {
+            "first": 4,
+            "second": 5,
+            "contrasts": 20,
+            "mean": 0.5
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 8,
+            "second": 9,
+            "contrasts": 72,
+            "mean": 0.7777777777777778
+          },
+          "flock": {
+            "first": 1,
+            "second": 2,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 4,
+            "contrasts": 24,
+            "mean": 0.9166666666666666
+          },
+          "single": {
+            "first": 8,
+            "second": 8,
+            "contrasts": 64,
+            "mean": 0.53125
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5239417989417989,
+        "2022": 0.806423611111111
+      },
+      "score": 0.6651827050264549
+    },
+    "count_when_clear": {
+      "contrasts": 95,
+      "wins": 64,
+      "ties": 0,
+      "trials": 46,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 7,
+            "second": 3,
+            "contrasts": 21,
+            "mean": 0.14285714285714285
+          },
+          "pair(s)": {
+            "first": 5,
+            "second": 3,
+            "contrasts": 15,
+            "mean": 0.8666666666666667
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 7,
+            "second": 5,
+            "contrasts": 35,
+            "mean": 0.7428571428571429
+          },
+          "flock": {
+            "first": 1,
+            "second": 2,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 0.8888888888888888
+          },
+          "single": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 1.0
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5047619047619047,
+        "2022": 0.9079365079365079
+      },
+      "score": 0.7063492063492063
+    },
+    "two_clear": {
+      "contrasts": 65,
+      "wins": 52,
+      "ties": 0,
+      "trials": 36,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 3,
+            "second": 3,
+            "contrasts": 9,
+            "mean": 0.5555555555555556
+          },
+          "pair(s)": {
+            "first": 5,
+            "second": 2,
+            "contrasts": 10,
+            "mean": 0.7
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 6,
+            "second": 5,
+            "contrasts": 30,
+            "mean": 0.9
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 2,
+            "contrasts": 12,
+            "mean": 1.0
+          },
+          "single": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 0.25
+          }
+        }
+      },
+      "years": {
+        "2021": 0.6277777777777778,
+        "2022": 0.7166666666666667
+      },
+      "score": 0.6722222222222223
+    },
+    "similar_count": {
+      "contrasts": 20,
+      "wins": 13,
+      "ties": 0,
+      "trials": 23,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 0.5
+          },
+          "pair(s)": {
+            "first": 3,
+            "second": 1,
+            "contrasts": 3,
+            "mean": 0.6666666666666666
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 4,
+            "second": 4,
+            "contrasts": 7,
+            "mean": 0.8571428571428571
+          },
+          "pair(s)": {
+            "first": 2,
+            "second": 1,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "single": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 0.25
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5833333333333333,
+        "2022": 0.7023809523809524
+      },
+      "score": 0.6428571428571428
+    },
+    "no_more": {
+      "contrasts": 31,
+      "wins": 20,
+      "ties": 0,
+      "trials": 23,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 0.6111111111111112
+          },
+          "pair(s)": {
+            "first": 2,
+            "second": 1,
+            "contrasts": 2,
+            "mean": 0.5
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 3,
+            "second": 5,
+            "contrasts": 9,
+            "mean": 0.6666666666666666
+          },
+          "pair(s)": {
+            "first": 2,
+            "second": 1,
+            "contrasts": 2,
+            "mean": 1.0
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5555555555555556,
+        "2022": 0.8333333333333333
+      },
+      "score": 0.6944444444444444
+    },
+    "transfer_count": {
+      "contrasts": 95,
+      "wins": 64,
+      "ties": 0,
+      "trials": 46,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 7,
+            "second": 3,
+            "contrasts": 21,
+            "mean": 0.14285714285714285
+          },
+          "pair(s)": {
+            "first": 5,
+            "second": 3,
+            "contrasts": 15,
+            "mean": 0.8666666666666667
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 7,
+            "second": 5,
+            "contrasts": 35,
+            "mean": 0.7428571428571429
+          },
+          "flock": {
+            "first": 1,
+            "second": 2,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 0.8888888888888888
+          },
+          "single": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 1.0
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5047619047619047,
+        "2022": 0.9079365079365079
+      },
+      "score": 0.7063492063492063
+    },
+    "transfer_both": {
+      "contrasts": 95,
+      "wins": 69,
+      "ties": 0,
+      "trials": 46,
+      "cells": {
+        "2021": {
+          "flock": {
+            "first": 7,
+            "second": 3,
+            "contrasts": 21,
+            "mean": 0.3333333333333333
+          },
+          "pair(s)": {
+            "first": 5,
+            "second": 3,
+            "contrasts": 15,
+            "mean": 0.8
+          }
+        },
+        "2022": {
+          "family(ies)": {
+            "first": 7,
+            "second": 5,
+            "contrasts": 35,
+            "mean": 0.8285714285714286
+          },
+          "flock": {
+            "first": 1,
+            "second": 2,
+            "contrasts": 2,
+            "mean": 1.0
+          },
+          "pair(s)": {
+            "first": 6,
+            "second": 3,
+            "contrasts": 18,
+            "mean": 1.0
+          },
+          "single": {
+            "first": 2,
+            "second": 2,
+            "contrasts": 4,
+            "mean": 0.25
+          }
+        }
+      },
+      "years": {
+        "2021": 0.5666666666666667,
+        "2022": 0.7696428571428572
+      },
+      "score": 0.6681547619047619
+    }
+  }
+}
