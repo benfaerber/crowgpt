@@ -327,6 +327,108 @@
       "text": "0.56",
       "about": "Song, same pipeline on the archives' free-text tags",
       "source": "pipelines/ingest/evaluate.py (archive multi-label set: 0.557)"
+    },
+    "accent.gap": {
+      "value": 1.3,
+      "text": "1.3",
+      "about": "How many semitones lower western crows call than eastern ones: California and the interior West against the Midwest, South and Northeast, over each recordist's average",
+      "source": "experiments/0326-do-neighbours-sound-alike/audit/gap.json (−1.28 semitones, 95% interval −1.64 to −0.94), checked by tools/build_accents.py"
+    },
+    "accent.gap.low": {
+      "value": 0.9,
+      "text": "0.9",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0326-do-neighbours-sound-alike/audit/gap.json (−1.28 semitones, 95% interval −1.64 to −0.94), checked by tools/build_accents.py"
+    },
+    "accent.gap.high": {
+      "value": 1.6,
+      "text": "1.6",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0326-do-neighbours-sound-alike/audit/gap.json (−1.28 semitones, 95% interval −1.64 to −0.94), checked by tools/build_accents.py"
+    },
+    "accent.west.people": {
+      "value": 654,
+      "text": "654",
+      "about": "Recordists behind the western average",
+      "source": "experiments/0326-do-neighbours-sound-alike/audit/gap.json (−1.28 semitones, 95% interval −1.64 to −0.94), checked by tools/build_accents.py"
+    },
+    "accent.east.people": {
+      "value": 2266,
+      "text": "2,266",
+      "about": "Recordists behind the eastern average",
+      "source": "experiments/0326-do-neighbours-sound-alike/audit/gap.json (−1.28 semitones, 95% interval −1.64 to −0.94), checked by tools/build_accents.py"
+    },
+    "accent.west.hz": {
+      "value": 607,
+      "text": "607",
+      "about": "Average pitch of western recordists' calls, in hertz",
+      "source": "the same file's region table, averaged over California and the interior West by people"
+    },
+    "accent.east.hz": {
+      "value": 654,
+      "text": "654",
+      "about": "Average pitch of eastern recordists' calls, in hertz",
+      "source": "the same file's region table, averaged over the Midwest, South and Northeast by people"
+    },
+    "accent.recordings": {
+      "value": 8759,
+      "text": "8,759",
+      "about": "Archive recordings with a clean, isolated call behind the map",
+      "source": "experiments/0331-regional-voices/results.json · counts"
+    },
+    "accent.people": {
+      "value": 3061,
+      "text": "3,061",
+      "about": "Recordists behind the map",
+      "source": "experiments/0331-regional-voices/results.json · counts"
+    },
+    "accent.outside.gap": {
+      "value": 1.7,
+      "text": "1.7",
+      "about": "The same gap among Xeno-canto recordists found in no other archive, which no earlier analysis had used",
+      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+    },
+    "accent.outside.low": {
+      "value": 0.9,
+      "text": "0.9",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+    },
+    "accent.outside.high": {
+      "value": 2.5,
+      "text": "2.5",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+    },
+    "accent.outside.west": {
+      "value": 12,
+      "text": "12",
+      "about": "Western recordists in the Xeno-canto check",
+      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+    },
+    "accent.outside.east": {
+      "value": 34,
+      "text": "34",
+      "about": "Eastern recordists in the Xeno-canto check",
+      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+    },
+    "accent.pitch.share": {
+      "value": 7,
+      "text": "7%",
+      "about": "Share of the pitch differences between recordists that the place of recording accounts for, on places left out of the fitting",
+      "source": "experiments/0331-regional-voices/results.json · skill of the borderless map for pitch (0.071, 0.043 to 0.101)"
+    },
+    "accent.lower.share": {
+      "value": 69,
+      "text": "69%",
+      "about": "How often a western recordist picked at random calls lower than an eastern one picked at random, over every West-East pair of recordists",
+      "source": "tools/build_accents.py (Overlap.west_lower), from experiment 0331's cached measurements; 652 western and 2,262 eastern recordists"
+    },
+    "accent.within": {
+      "value": 1.7,
+      "text": "1.7",
+      "about": "Median difference in pitch, in semitones, between two recordists on the same side of the continent",
+      "source": "tools/build_accents.py (Overlap.typical_difference), from experiment 0331's cached measurements"
     }
   }
 }

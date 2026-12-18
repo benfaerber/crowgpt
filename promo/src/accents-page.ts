@@ -1,0 +1,21 @@
+/**
+ * The Accents page's own script. The map's hexagons and coastlines are bundled
+ * data, so they load here and not in main.ts, which every page shares.
+ */
+
+import { AccentMap } from "./accent-map";
+import { RegionRanges } from "./accent-ranges";
+
+new AccentMap({
+  map: document.querySelector("#accent-map"),
+  scale: document.querySelector("#accent-scale"),
+  table: document.querySelector("#accent-map-table"),
+  toggle: document.querySelector("#accent-map-toggle"),
+}).render();
+
+new RegionRanges({
+  chart: document.querySelector("#accent-ranges"),
+  legend: document.querySelector("#accent-ranges-legend"),
+  table: document.querySelector("#accent-ranges-table"),
+  toggle: document.querySelector("#accent-ranges-toggle"),
+}).render();

@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("the front page leads to each long read, and each page has its section", async ({ page }) => {
   await page.goto("/");
-  for (const [href, id] of [["./crows.html", "poe"], ["./app.html", "app"], ["./cawscout.html", "cawscout"], ["./cawdex.html", "cawdex"]]) {
+  for (const [href, id] of [["./crows.html", "poe"], ["./app.html", "app"], ["./cawscout.html", "cawscout"], ["./cawdex.html", "cawdex"], ["./accents.html", "accents"]]) {
     await expect(page.locator(`main a[href="${href}"]`).first()).toBeVisible();
     await page.goto(href.replace("./", "/"));
     await expect(page.locator(`#${id} h1`)).toBeVisible();
@@ -19,4 +19,14 @@ test("an old link to a moved section follows it to its new page", async ({ page 
 test("an anchor still on the front page stays there", async ({ page }) => {
   await page.goto("/#cawscout");
   await expect(page).toHaveURL(/\/#cawscout$/);
+});
+
+test("the accents page draws its map and says what a hexagon holds", async ({ page }) => {
+  await page.goto("/accents.html");
+  await expect(page.locator(".accent-hex").first()).toBeVisible();
+  await page.locator(".accent-hex").first().hover();
+  await expect(page.locator(".accent-tip")).toContainText("Hz");
+  await expect(page.locator(".range-row[data-voice]")).toHaveCount(6);
+  await page.locator("#accent-ranges-toggle").click();
+  await expect(page.locator("#accent-ranges-table tbody tr")).toHaveCount(6);
 });

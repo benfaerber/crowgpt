@@ -171,6 +171,34 @@ is a tool people come back to or reference material nobody reads in order
 (credits, the scanner, the chat; the app's install steps and the full results table are
 the likely next two). The story stays on one page.
 
+## Accents
+
+`accents.html` is the first page about the crows instead of the models: western
+American Crows call about 1.3 semitones lower than eastern ones. The
+measurements are experiments 0326 (the gap, audited) and 0331 (how many regional
+voices the calls support, and the check against an archive held out of both).
+
+`make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
+(coastlines, one row per 105 km hexagon, the six regions' pitch ranges) from
+0331's cached measurements, and remakes the one clip the page made itself: the
+hero caw raised by the size of the gap, so a visitor can hear how small it is.
+The page's own figures are hand-typed `accent.*` entries in `stats.json`, and the
+exporter exits 1 if any of them no longer matches the experiments' result files.
+
+Three things the page is careful about, which an edit should keep:
+
+- It says **accent**, and says why not dialect: nothing here shows the crows
+  learn it.
+- It names two voices, West and East. 0331 tested finer groups and none held, and
+  a map with no borders predicted better than any set of them, so the page says
+  the change is gradual. The Pacific Northwest coast is drawn and described but
+  not named as a third voice.
+- The second player is the first one pitch-shifted, and the page says so. It is
+  not an eastern crow.
+
+The map and its data load from `src/accents-page.ts`, a script only this page
+includes, so the other pages do not carry the coastlines.
+
 ## Scan
 
 `scan.html` takes a visitor's photo, recording or video and shows what the

@@ -107,6 +107,9 @@ export default defineConfig({
         app: resolve(__dirname, "app.html"),
         cawscout: resolve(__dirname, "cawscout.html"),
         cawdex: resolve(__dirname, "cawdex.html"),
+        // The first finding about crows rather than about the models: a
+        // regional accent, with its map.
+        accents: resolve(__dirname, "accents.html"),
       },
     },
   },

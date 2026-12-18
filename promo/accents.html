@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crow accents: western crows call lower</title>
+    <meta
+      name="description"
+      content="Crows in California and the interior West caw about 1.3 semitones lower than crows in the East. The map, the evidence from three archives, and what it does not show."
+    />
+    <link rel="canonical" href="https://crowgpt.org/accents" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CrowGPT" />
+    <meta property="og:url" content="https://crowgpt.org/accents" />
+    <meta property="og:title" content="Crow accents: western crows call lower" />
+    <meta property="og:description" content="Crows in California and the interior West caw about 1.3 semitones lower than crows in the East. The map, the evidence from three archives, and what it does not show." />
+    <meta property="og:image" content="https://crowgpt.org/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An American crow standing on grass" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./src/assets/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./src/assets/icon-16.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./src/assets/icon-512.png" />
+    <link rel="apple-touch-icon" href="./src/assets/apple-touch-icon.png" />
+    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/accents-page.ts"></script>
+  </head>
+  <body>
+    <main class="credits-page subpage">
+      <nav class="nav">
+        <a class="wordmark" href="./">
+          <img
+            class="wordmark-icon"
+            src="./src/assets/icon-180.png"
+            alt=""
+            width="180"
+            height="180"
+          /><span><span class="caw">Crow</span>GPT</span>
+        </a>
+        <div class="nav-links">
+          <a href="./crows.html">The murder</a>
+          <a href="./app.html">The app</a>
+          <a href="./cawscout.html">CawScout</a>
+          <a href="./cawdex.html">CawDex</a>
+          <a href="./accents.html" aria-current="page">Accents</a>
+          <a href="./crowgpt.html">Talk to it</a>
+          <a href="./scan.html">Scan a crow</a>
+          <a href="./">← Back to the project</a>
+        </div>
+      </nav>
+
+      <section class="section subpage-lead" id="accents">
+        <h1 class="credits-title">Western crows call lower</h1>
+        <p class="section-lede">
+          Crows in California and the interior West caw about
+          <strong>{{accent.gap}} semitones lower</strong> than crows east of the Great
+          Plains: around {{accent.west.hz}} Hz against {{accent.east.hz}} Hz. It is a
+          small difference, and it has now turned up in three separate archives of
+          recordings.
+        </p>
+        <p class="section-lede">
+          I am calling it an accent. A dialect would mean the crows learn it from each
+          other, and nothing here can show that yet.
+        </p>
+
+        <figure class="figure" id="accent-map-figure">
+          <figcaption class="figure-head">
+            <span class="figure-title">How high crows caw, place by place</span>
+            <span class="figure-sub"
+              >American Crow · {{accent.recordings}} archive recordings by
+              {{accent.people}} people · each hexagon is about 180 km across and shows
+              the average pitch around it, fading out over roughly 300 km</span
+            >
+          </figcaption>
+          <div class="accent-scale" id="accent-scale"></div>
+          <div class="accent-map" id="accent-map"></div>
+          <div class="figure-foot">
+            <p class="figure-note">
+              Only West against East has been tested. The lower patches in New
+              England, eastern Canada and Florida have not. Land left blank has fewer
+              than three recordists. Point at a hexagon, or tab to the map and use the
+              arrow keys, for its figures.
+            </p>
+            <button class="table-toggle" type="button" aria-expanded="false" id="accent-map-toggle">
+              Show as table
+            </button>
+          </div>
+          <div class="table-wrap accent-table" id="accent-map-table" hidden></div>
+        </figure>
+      </section>
+
+      <section class="section" id="two-voices">
+        <h2>Two voices, and a coast that fits neither</h2>
+        <p class="section-lede">
+          I did not want to draw the borders myself, so I let the calls cut the map.
+          The cut I planned in advance failed: it drew a patch around New York and
+          Pennsylvania that moved whenever I redrew the recordists at random.
+        </p>
+        <p class="section-lede">
+          A second cut, tried only after seeing that, averaged each place with its
+          neighbours first. In two pieces it split West from East along the Great
+          Plains, and 99% of the map stayed on the same side under redrawing. In
+          three, the Pacific Northwest coast came away from the rest of the West.
+          Nothing finer held up.
+        </p>
+        <dl class="split">
+          <div class="split-item accent-voice" data-voice="west">
+            <dt>
+              <span class="split-status">Around {{accent.west.hz}} Hz</span>
+              The western voice
+            </dt>
+            <dd>
+              California and the interior West, from the Rockies to the coast south of
+              Oregon. My own crows in Salt Lake City are in it. Averaged over
+              {{accent.west.people}} recordists.
+            </dd>
+          </div>
+          <div class="split-item accent-voice" data-voice="east">
+            <dt>
+              <span class="split-status">Around {{accent.east.hz}} Hz</span>
+              The eastern voice
+            </dt>
+            <dd>
+              Everything east of the Plains, from Texas to Ontario to Florida. Averaged
+              over {{accent.east.people}} recordists.
+            </dd>
+          </div>
+        </dl>
+        <p class="section-lede section-lede-after">
+          Oregon, Washington, British Columbia and Alaska fit neither. Pitch there is
+          like the East's, and recordings disagree with each other more than anywhere
+          else. Crows on that coast were counted as a separate species, the
+          Northwestern Crow, until 2020. I am not naming it a third voice until it has
+          had a test of its own.
+        </p>
+
+        <h3 class="subhead">A slope, not a patchwork</h3>
+        <p class="section-lede">
+          No set of borders described the map as well as no borders at all. Guessing
+          how a place sounds from the places within about 300 km of it did better than
+          the regions I drew by hand, and better than the ones the calls drew. So
+          these are the two ends of a gradual change, not dialect areas with edges.
+        </p>
+      </section>
+
+      <section class="section" id="overlap">
+        <h2>The two voices overlap more than they differ</h2>
+        <p class="section-lede">
+          Two recordists on the same side of the continent typically differ by
+          {{accent.within}} semitones, which is more than the gap between the sides.
+          Pick one western and one eastern recordist at random, and the western one
+          is the lower of the two {{accent.lower.share}} of the time. Where a recording
+          was made accounts for about {{accent.pitch.share}} of the pitch differences
+          between recordists, so pitch is a poor guide to where a single crow lives.
+        </p>
+
+        <figure class="figure" id="accent-ranges-figure">
+          <figcaption class="figure-head">
+            <span class="figure-title">Pitch of recordists' calls, by region</span>
+            <span class="figure-sub"
+              >Each dot is a region's average. The thick band holds the middle half of
+              its recordists and the thin line the middle four fifths.</span
+            >
+          </figcaption>
+          <div class="legend" id="accent-ranges-legend"></div>
+          <div class="accent-ranges" id="accent-ranges"></div>
+          <div class="figure-foot">
+            <p class="figure-note">
+              Six regions drawn by hand along lines of latitude and longitude. Hertz,
+              on one scale for every row.
+            </p>
+            <button class="table-toggle" type="button" aria-expanded="false" id="accent-ranges-toggle">
+              Show as table
+            </button>
+          </div>
+          <div class="table-wrap" id="accent-ranges-table" hidden></div>
+        </figure>
+
+        <div class="callout" id="accent-hear">
+          <h3>Hear how big {{accent.gap}} semitones is</h3>
+          <p>
+            A few seconds of crows recorded with the app in Salt Lake City, then the
+            same recording raised by the size of the gap. The second is not an eastern
+            crow. It is there to show how small the difference is.
+          </p>
+          <div class="caw-compare">
+            <figure class="caw-player">
+              <figcaption>As recorded, in the West</figcaption>
+              <audio controls preload="metadata" src="./src/assets/calls/call.mp3"></audio>
+            </figure>
+            <figure class="caw-player">
+              <figcaption>The same recording, raised {{accent.gap}} semitones</figcaption>
+              <audio controls preload="metadata" src="./src/assets/accents/caw-raised.mp3"></audio>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="checked">
+        <h2>Checked three ways</h2>
+        <ol class="steps">
+          <li>
+            <h3>A second analysis</h3>
+            <p>
+              A separate pass with its own code, told to break the result, got the
+              same gap: {{accent.gap}} semitones, somewhere between
+              {{accent.gap.low}} and {{accent.gap.high}}. The gap was wider where the
+              calls were cleaner, which is what a real difference does and a measuring
+              error does not.
+            </p>
+          </li>
+          <li>
+            <h3>Not the microphones</h3>
+            <p>
+              Strangers' calls were mixed into each recording's own background and
+              measured the same way. Those showed no such gap, so recorders and
+              surroundings do not explain it.
+            </p>
+          </li>
+          <li>
+            <h3>A third archive</h3>
+            <p>
+              <a href="https://xeno-canto.org/">Xeno-canto</a> had been left out of
+              everything above. Among its recordists who appear in neither other
+              archive, {{accent.outside.west}} western and {{accent.outside.east}}
+              eastern, the gap was {{accent.outside.gap}} semitones, somewhere
+              between {{accent.outside.low}} and {{accent.outside.high}}.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="not-shown">
+        <h2>What this does not show</h2>
+        <ul class="honest-list">
+          <li>
+            <strong>That crows learn it.</strong> Body size and ancestry change across
+            the same distances, and recordings cannot tell those from learning. Western
+            crows are described as smaller, and smaller birds usually call higher, so
+            size alone would point the other way.
+          </li>
+          <li>
+            <strong>Neighbourhood accents.</strong> Recordings made within 5 km of
+            each other were no more alike than recordings 25 to 200 km apart.
+          </li>
+          <li>
+            <strong>A difference in rhythm.</strong> The time between caws showed no
+            pattern by place.
+          </li>
+          <li>
+            <strong>Much from the third archive alone.</strong> Twelve western
+            recordists is a small check, and it agrees.
+          </li>
+          <li>
+            <strong>Individual crows.</strong> Every average here is over recordists,
+            and one person may have recorded several birds.
+          </li>
+        </ul>
+
+        <h3 class="subhead">Why it matters here</h3>
+        <p class="section-lede">
+          Anything that reads meaning from how high a crow calls has to compare western
+          birds with western birds. The family I record is in the lower-voiced West,
+          and a rule tuned on eastern recordings would hear every one of them as low.
+        </p>
+      </section>
+      <section class="section section-cta subpage-next">
+        <h2>Where next</h2>
+        <div class="subpage-links">
+          <a class="button" href="./crows.html">The murder</a>
+          <a class="button" href="./app.html">The app</a>
+          <a class="button" href="./cawscout.html">CawScout</a>
+          <a class="button" href="./cawdex.html">CawDex</a>
+          <a class="button" href="./crowgpt.html">Talk to it</a>
+          <a class="button" href="./scan.html">Scan a crow</a>
+        </div>
+        <p class="section-lede section-lede-after">
+          Have corvids nearby? <a href="./#request">Ask for the field app</a>, or read
+          <a href="./#collab">how to collaborate</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark">
+            <img
+              class="wordmark-icon"
+              src="./src/assets/icon-180.png"
+              alt=""
+              width="180"
+              height="180"
+            /><span><span class="caw">Crow</span>GPT</span>
+          </p>
+          <p class="footer-note">
+            One person, a murder of backyard crows, and a translator under construction.
+          </p>
+          <p class="footer-note">
+            Built by Ben Faerber.
+          </p>
+          <p class="footer-note footer-links">
+            <a class="icon-link" href="https://github.com/benfaerber/crowgpt"
+               title="Source on GitHub" aria-label="Source on GitHub"><svg class="icon-github" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <a class="icon-link" href="https://huggingface.co/faerber/crowgpt"
+               title="Weights on Hugging Face" aria-label="Weights on Hugging Face"><img class="icon-hf" src="./src/assets/hf-logo.svg" alt="" width="95" height="88" /></a>
+            <span>·</span>
+            <a href="https://github.com/benfaerber">Ben on GitHub</a>
+            <span>·</span>
+            <a href="https://benfaerber.github.io">What the Functor?</a>
+          </p>
+        </div>
+        <div>
+          <h3>Owed</h3>
+          <p class="footer-note">
+            The single biggest result here is not ours. It came from
+            <a href="https://github.com/CrowCall/crow-tools">crow-tools</a> (MIT, ©
+            OpenShot Studios / owlmaddie) and the several thousand seconds of crow
+            somebody hand-reviewed, one second at a time.
+          </p>
+        </div>
+        <div>
+          <h3>Audio</h3>
+          <p class="footer-note">
+            Recordings from <a href="https://xeno-canto.org/">Xeno-canto</a>, shared by
+            its recordists under Creative Commons licences.
+            <a href="./credits.html">All {{credits.recordings}} of them are credited by name and ID</a>, and
+            CrowGPT learned from every one.
+          </p>
+        </div>
+      </div>
+      <p class="footer-legal">Photographs of the Poe family, Salt Lake City.</p>
+    </footer>
+  </body>
+</html>

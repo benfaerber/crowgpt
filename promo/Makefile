@@ -1,4 +1,4 @@
-.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
+.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits accents traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
 
 # node/npm are nvm lazy-load *zsh functions*, so they don't exist in make's
 # /bin/sh. Resolve nvm's default version and put it first on PATH, the same way
@@ -23,6 +23,7 @@ help:
 	@echo "  make stats        Refresh stats.json from the field server and corpus"
 	@echo "  make stats-check  Report stale figures without writing (exit 1 if any)"
 	@echo "  make credits      Rebuild public/credits.json from the corpus"
+	@echo "  make accents      Rebuild the Accents page's map from experiments 0326 and 0331, and check its figures"
 	@echo "  make traffic      Last week of crowgpt.org traffic from Cloudflare, humans split from bots"
 	@echo "  make video        Render the 3D film as a 540p draft into data/video (needs Blender 4.5 LTS)"
 	@echo "  make video-final  The same film at 1080p"
@@ -76,6 +77,21 @@ stats-check:
 
 credits:
 	python3 tools/build_credits.py
+
+# The Accents page's map and its one made clip. The exporter reads experiment
+# 0331's cached measurements and exits 1 if an accent.* figure in stats.json no
+# longer matches the experiments' result files. The clip is the hero caw raised
+# by the size of the gap, so the two players differ in nothing else.
+CROWGPT_PYTHON = ../crowgpt/.venv/bin/python
+ACCENT_CLIP = src/assets/accents/caw-raised.mp3
+ACCENT_RATIO = 1.078
+
+accents:
+	$(CROWGPT_PYTHON) tools/build_accents.py
+	mkdir -p $(dir $(ACCENT_CLIP))
+	ffmpeg -loglevel error -y -i src/assets/calls/call.mp3 \
+		-af "asetrate=44100*$(ACCENT_RATIO),aresample=44100,atempo=1/$(ACCENT_RATIO)" \
+		-ac 1 -b:a 96k $(ACCENT_CLIP)
 
 # Who visited. Needs CLOUDFLARE_API_TOKEN in fieldserver/instance/secrets.env;
 # eight days of retention on the free plan, so pull within a week of a push.
