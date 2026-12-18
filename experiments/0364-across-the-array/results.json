@@ -1,0 +1,1455 @@
+{
+  "2020": {
+    "calls": 5468,
+    "stable": {
+      "repeat": {
+        "possible": 1628,
+        "usable": 1181,
+        "big": 4,
+        "very_big": 2,
+        "files": 13
+      },
+      "change": {
+        "possible": 516,
+        "usable": 434,
+        "big": 134,
+        "very_big": 83,
+        "files": 11
+      },
+      "pass": true
+    },
+    "strong": {
+      "repeat": {
+        "possible": 1628,
+        "usable": 1018,
+        "big": 1,
+        "very_big": 0,
+        "files": 13
+      },
+      "change": {
+        "possible": 516,
+        "usable": 391,
+        "big": 123,
+        "very_big": 74,
+        "files": 11
+      },
+      "pass": true
+    },
+    "peak": {
+      "repeat": {
+        "possible": 1628,
+        "usable": 1540,
+        "big": 93,
+        "very_big": 67,
+        "files": 13
+      },
+      "change": {
+        "possible": 516,
+        "usable": 504,
+        "big": 163,
+        "very_big": 101,
+        "files": 11
+      },
+      "pass": false
+    },
+    "primary": {
+      "rank": 0.755952380952381,
+      "p": 0.00716,
+      "interval": [
+        0.5119047619047619,
+        0.8125
+      ],
+      "leave_one_out": [
+        0.755952380952381,
+        0.7886904761904763,
+        0.7420634920634921,
+        0.751984126984127,
+        0.7827380952380953,
+        0.6607142857142857,
+        0.7698412698412699,
+        0.6914682539682538,
+        0.6736111111111112,
+        0.7470238095238096
+      ],
+      "days": 10,
+      "days_with_mates": 9,
+      "observed_mate_links": 9,
+      "counts": {
+        "mate": {
+          "opportunities": 255,
+          "observed": 112,
+          "expected": 99.98865169804131
+        },
+        "other": {
+          "opportunities": 904,
+          "observed": 282,
+          "expected": 294.0113483019587
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 152,
+            "observed": 67,
+            "expected": 61.743006081865374
+          },
+          "other": {
+            "opportunities": 124,
+            "observed": 40,
+            "expected": 45.256993918134604
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 64,
+            "observed": 27,
+            "expected": 22.57788868723533
+          },
+          "other": {
+            "opportunities": 161,
+            "observed": 52,
+            "expected": 56.42211131276467
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 28,
+            "observed": 15,
+            "expected": 12.021994217076184
+          },
+          "other": {
+            "opportunities": 206,
+            "observed": 71,
+            "expected": 73.9780057829238
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.6666666666666665
+          },
+          "other": {
+            "opportunities": 164,
+            "observed": 43,
+            "expected": 42.33333333333333
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 6,
+            "observed": 2,
+            "expected": 1.9790960451977397
+          },
+          "other": {
+            "opportunities": 249,
+            "observed": 76,
+            "expected": 76.02090395480224
+          }
+        }
+      ]
+    },
+    "large": {
+      "rank": 0.5267857142857143,
+      "p": 0.40871,
+      "interval": [
+        0.4057539682539682,
+        0.5992063492063493
+      ],
+      "leave_one_out": [
+        0.5267857142857143,
+        0.537202380952381,
+        0.49553571428571436,
+        0.5014880952380952,
+        0.5233134920634921,
+        0.45436507936507947,
+        0.5565476190476192,
+        0.5128968253968255,
+        0.49206349206349204,
+        0.5406746031746033
+      ],
+      "days": 10,
+      "days_with_mates": 4,
+      "observed_mate_links": 5,
+      "counts": {
+        "mate": {
+          "opportunities": 11,
+          "observed": 3,
+          "expected": 3.6457627118644065
+        },
+        "other": {
+          "opportunities": 413,
+          "observed": 119,
+          "expected": 118.35423728813558
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.6666666666666665
+          },
+          "other": {
+            "opportunities": 164,
+            "observed": 43,
+            "expected": 42.33333333333333
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 6,
+            "observed": 2,
+            "expected": 1.9790960451977397
+          },
+          "other": {
+            "opportunities": 249,
+            "observed": 76,
+            "expected": 76.02090395480224
+          }
+        }
+      ]
+    },
+    "very_large": {
+      "rank": 0.45386904761904767,
+      "p": 0.69494,
+      "interval": [
+        0.3630828373015873,
+        0.5530753968253969
+      ],
+      "leave_one_out": [
+        0.45386904761904767,
+        0.46428571428571425,
+        0.45634920634920645,
+        0.3993055555555556,
+        0.47867063492063494,
+        0.4141865079365079,
+        0.4598214285714286,
+        0.45386904761904767,
+        0.4975198412698412,
+        0.45386904761904767
+      ],
+      "days": 10,
+      "days_with_mates": 3,
+      "observed_mate_links": 4,
+      "counts": {
+        "mate": {
+          "opportunities": 6,
+          "observed": 2,
+          "expected": 1.9790960451977397
+        },
+        "other": {
+          "opportunities": 249,
+          "observed": 76,
+          "expected": 76.02090395480224
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 6,
+            "observed": 2,
+            "expected": 1.9790960451977397
+          },
+          "other": {
+            "opportunities": 249,
+            "observed": 76,
+            "expected": 76.02090395480224
+          }
+        }
+      ]
+    },
+    "unadjusted": {
+      "rank": 0.8561507936507936,
+      "p": 9e-05,
+      "interval": [
+        0.6235119047619048,
+        0.8769841269841269
+      ],
+      "leave_one_out": [
+        0.8561507936507936,
+        0.8492063492063492,
+        0.8492063492063492,
+        0.8422619047619048,
+        0.7648809523809522,
+        0.8214285714285713,
+        0.8819444444444443,
+        0.8422619047619047,
+        0.8561507936507936,
+        0.7658730158730158
+      ],
+      "days": 10,
+      "days_with_mates": 9,
+      "observed_mate_links": 9,
+      "counts": {
+        "mate": {
+          "opportunities": 255,
+          "observed": 112,
+          "expected": 89.40189788035399
+        },
+        "other": {
+          "opportunities": 904,
+          "observed": 282,
+          "expected": 304.598102119646
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 152,
+            "observed": 67,
+            "expected": 54.00241110018557
+          },
+          "other": {
+            "opportunities": 124,
+            "observed": 40,
+            "expected": 41.04604170964847
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 64,
+            "observed": 27,
+            "expected": 21.736804477978474
+          },
+          "other": {
+            "opportunities": 161,
+            "observed": 52,
+            "expected": 53.37047146676235
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 28,
+            "observed": 15,
+            "expected": 9.916669477839367
+          },
+          "other": {
+            "opportunities": 206,
+            "observed": 71,
+            "expected": 69.0975488168156
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.7131954920578578
+          },
+          "other": {
+            "opportunities": 164,
+            "observed": 43,
+            "expected": 56.47741411532074
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 6,
+            "observed": 2,
+            "expected": 2.0328173322927054
+          },
+          "other": {
+            "opportunities": 249,
+            "observed": 76,
+            "expected": 84.60662601109888
+          }
+        }
+      ]
+    },
+    "all": {
+      "rank": 0.8769841269841271,
+      "p": 6e-05,
+      "interval": [
+        0.6289682539682541,
+        0.9201388888888888
+      ],
+      "leave_one_out": [
+        0.8769841269841271,
+        0.876984126984127,
+        0.8700396825396824,
+        0.8630952380952381,
+        0.8844246031746029,
+        0.8075396825396827,
+        0.8958333333333334,
+        0.8700396825396827,
+        0.8769841269841271,
+        0.8630952380952381
+      ],
+      "days": 10,
+      "days_with_mates": 9,
+      "observed_mate_links": 9,
+      "counts": {
+        "mate": {
+          "opportunities": 320,
+          "observed": 139,
+          "expected": 109.7683773411791
+        },
+        "other": {
+          "opportunities": 1085,
+          "observed": 324,
+          "expected": 353.23162265882087
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 320,
+            "observed": 139,
+            "expected": 109.7683773411791
+          },
+          "other": {
+            "opportunities": 1085,
+            "observed": 324,
+            "expected": 353.23162265882087
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        }
+      ]
+    },
+    "higher": {
+      "rank": 0.6726190476190476,
+      "p": 0.05895,
+      "interval": [
+        0.4900793650793651,
+        0.7450396825396824
+      ],
+      "leave_one_out": [
+        0.6726190476190476,
+        0.6676587301587301,
+        0.6726190476190478,
+        0.6617063492063492,
+        0.6458333333333333,
+        0.6795634920634921,
+        0.6845238095238096,
+        0.6845238095238094,
+        0.6746031746031745,
+        0.6865079365079364
+      ],
+      "days": 10,
+      "days_with_mates": 9,
+      "observed_mate_links": 9,
+      "counts": {
+        "mate": {
+          "opportunities": 231,
+          "observed": 99,
+          "expected": 89.48835698999673
+        },
+        "other": {
+          "opportunities": 813,
+          "observed": 257,
+          "expected": 266.51164301000324
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 139,
+            "observed": 59,
+            "expected": 55.065129337710516
+          },
+          "other": {
+            "opportunities": 99,
+            "observed": 30,
+            "expected": 33.93487066228946
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 57,
+            "observed": 24,
+            "expected": 20.136070365128926
+          },
+          "other": {
+            "opportunities": 150,
+            "observed": 48,
+            "expected": 51.86392963487107
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 27,
+            "observed": 15,
+            "expected": 11.49033189033189
+          },
+          "other": {
+            "opportunities": 189,
+            "observed": 68,
+            "expected": 71.50966810966808
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 3,
+            "observed": 0,
+            "expected": 1.1111111111111112
+          },
+          "other": {
+            "opportunities": 160,
+            "observed": 42,
+            "expected": 40.888888888888886
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.6857142857142855
+          },
+          "other": {
+            "opportunities": 215,
+            "observed": 69,
+            "expected": 68.31428571428572
+          }
+        }
+      ]
+    },
+    "no_halves": {
+      "rank": 0.7440476190476191,
+      "p": 0.00917,
+      "interval": [
+        0.4444444444444445,
+        0.8576512896825395
+      ],
+      "leave_one_out": [
+        0.7440476190476191,
+        0.7926587301587302,
+        0.6746031746031745,
+        0.7628968253968252,
+        0.6463293650793651,
+        0.6468253968253969,
+        0.8144841269841271,
+        0.7628968253968255,
+        0.626984126984127,
+        0.7301587301587302
+      ],
+      "days": 10,
+      "days_with_mates": 9,
+      "observed_mate_links": 9,
+      "counts": {
+        "mate": {
+          "opportunities": 312,
+          "observed": 135,
+          "expected": 118.04363551880121
+        },
+        "other": {
+          "opportunities": 1066,
+          "observed": 318,
+          "expected": 334.9563644811988
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 177,
+            "observed": 79,
+            "expected": 72.89506651055459
+          },
+          "other": {
+            "opportunities": 150,
+            "observed": 45,
+            "expected": 51.10493348944543
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 72,
+            "observed": 29,
+            "expected": 23.941224425095392
+          },
+          "other": {
+            "opportunities": 192,
+            "observed": 57,
+            "expected": 62.05877557490461
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 29,
+            "observed": 15,
+            "expected": 11.548257615466628
+          },
+          "other": {
+            "opportunities": 245,
+            "observed": 80,
+            "expected": 83.45174238453339
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 11,
+            "observed": 4,
+            "expected": 3.249689440993789
+          },
+          "other": {
+            "opportunities": 190,
+            "observed": 51,
+            "expected": 51.7503105590062
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 23,
+            "observed": 8,
+            "expected": 6.4093975266908165
+          },
+          "other": {
+            "opportunities": 289,
+            "observed": 85,
+            "expected": 86.59060247330918
+          }
+        }
+      ]
+    },
+    "lead": true
+  },
+  "2022": {
+    "calls": 1348,
+    "stable": {
+      "repeat": {
+        "possible": 336,
+        "usable": 108,
+        "big": 1,
+        "very_big": 1,
+        "files": 10
+      },
+      "change": {
+        "possible": 69,
+        "usable": 27,
+        "big": 8,
+        "very_big": 6,
+        "files": 5
+      },
+      "pass": true
+    },
+    "strong": {
+      "repeat": {
+        "possible": 336,
+        "usable": 86,
+        "big": 0,
+        "very_big": 0,
+        "files": 10
+      },
+      "change": {
+        "possible": 69,
+        "usable": 22,
+        "big": 4,
+        "very_big": 3,
+        "files": 4
+      },
+      "pass": true
+    },
+    "peak": {
+      "repeat": {
+        "possible": 336,
+        "usable": 189,
+        "big": 25,
+        "very_big": 23,
+        "files": 11
+      },
+      "change": {
+        "possible": 69,
+        "usable": 49,
+        "big": 20,
+        "very_big": 12,
+        "files": 10
+      },
+      "pass": false
+    },
+    "primary": {
+      "rank": 0.4583333333333333,
+      "p": 0.66442,
+      "interval": [
+        0.4583333333333333,
+        0.5
+      ],
+      "leave_one_out": [
+        0.4583333333333333,
+        0.4583333333333333,
+        0.4583333333333333,
+        0.4583333333333333,
+        0.5,
+        0.4583333333333333,
+        0.4583333333333333,
+        0.4583333333333333
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 1,
+      "counts": {
+        "mate": {
+          "opportunities": 30,
+          "observed": 12,
+          "expected": 12.000000000000002
+        },
+        "other": {
+          "opportunities": 48,
+          "observed": 11,
+          "expected": 11.0
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 26,
+            "observed": 11,
+            "expected": 11.0
+          },
+          "other": {
+            "opportunities": 7,
+            "observed": 2,
+            "expected": 1.9999999999999998
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 7,
+            "observed": 1,
+            "expected": 1.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 3,
+            "observed": 1,
+            "expected": 1.0
+          },
+          "other": {
+            "opportunities": 3,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 10,
+            "observed": 2,
+            "expected": 2.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 1,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 21,
+            "observed": 6,
+            "expected": 5.999999999999998
+          }
+        }
+      ]
+    },
+    "large": {
+      "rank": 0.5208333333333334,
+      "p": 0.58125,
+      "interval": [
+        0.5,
+        0.5208333333333334
+      ],
+      "leave_one_out": [
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 1,
+      "counts": {
+        "mate": {
+          "opportunities": 1,
+          "observed": 0,
+          "expected": 0.0
+        },
+        "other": {
+          "opportunities": 31,
+          "observed": 8,
+          "expected": 8.0
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 10,
+            "observed": 2,
+            "expected": 2.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 1,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 21,
+            "observed": 6,
+            "expected": 5.999999999999998
+          }
+        }
+      ]
+    },
+    "very_large": {
+      "rank": 0.5208333333333334,
+      "p": 0.66492,
+      "interval": [
+        0.5,
+        0.5208333333333334
+      ],
+      "leave_one_out": [
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 1,
+      "counts": {
+        "mate": {
+          "opportunities": 1,
+          "observed": 0,
+          "expected": 0.0
+        },
+        "other": {
+          "opportunities": 21,
+          "observed": 6,
+          "expected": 5.999999999999998
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 1,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 21,
+            "observed": 6,
+            "expected": 5.999999999999998
+          }
+        }
+      ]
+    },
+    "unadjusted": {
+      "rank": 0.7708333333333334,
+      "p": 0.13934,
+      "interval": [
+        0.4583333333333333,
+        0.7708333333333334
+      ],
+      "leave_one_out": [
+        0.7708333333333334,
+        0.7708333333333334,
+        0.7708333333333334,
+        0.7708333333333334,
+        0.75,
+        0.7708333333333334,
+        0.7708333333333334,
+        0.4583333333333333
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 1,
+      "counts": {
+        "mate": {
+          "opportunities": 30,
+          "observed": 12,
+          "expected": 11.25
+        },
+        "other": {
+          "opportunities": 48,
+          "observed": 11,
+          "expected": 11.75
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 26,
+            "observed": 11,
+            "expected": 9.75
+          },
+          "other": {
+            "opportunities": 7,
+            "observed": 2,
+            "expected": 1.4848484848484846
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 7,
+            "observed": 1,
+            "expected": 1.2537878787878787
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 3,
+            "observed": 1,
+            "expected": 1.125
+          },
+          "other": {
+            "opportunities": 3,
+            "observed": 0,
+            "expected": 0.2727272727272727
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 10,
+            "observed": 2,
+            "expected": 2.7922077922077917
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 1,
+            "observed": 0,
+            "expected": 0.375
+          },
+          "other": {
+            "opportunities": 21,
+            "observed": 6,
+            "expected": 5.946428571428571
+          }
+        }
+      ]
+    },
+    "all": {
+      "rank": 0.625,
+      "p": 0.33381,
+      "interval": [
+        0.2916666666666667,
+        0.625
+      ],
+      "leave_one_out": [
+        0.625,
+        0.625,
+        0.625,
+        0.625,
+        0.625,
+        0.625,
+        0.625,
+        0.2916666666666667
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 2,
+      "counts": {
+        "mate": {
+          "opportunities": 38,
+          "observed": 13,
+          "expected": 9.5
+        },
+        "other": {
+          "opportunities": 193,
+          "observed": 47,
+          "expected": 50.49999999999999
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 38,
+            "observed": 13,
+            "expected": 9.5
+          },
+          "other": {
+            "opportunities": 193,
+            "observed": 47,
+            "expected": 50.49999999999999
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          }
+        }
+      ]
+    },
+    "higher": {
+      "rank": 0.5208333333333334,
+      "p": 0.58354,
+      "interval": [
+        0.5,
+        0.5208333333333334
+      ],
+      "leave_one_out": [
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5,
+        0.5208333333333334,
+        0.5208333333333334,
+        0.5208333333333334
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 1,
+      "counts": {
+        "mate": {
+          "opportunities": 28,
+          "observed": 12,
+          "expected": 12.0
+        },
+        "other": {
+          "opportunities": 30,
+          "observed": 6,
+          "expected": 6.0
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 26,
+            "observed": 11,
+            "expected": 11.0
+          },
+          "other": {
+            "opportunities": 4,
+            "observed": 1,
+            "expected": 1.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 2,
+            "observed": 1,
+            "expected": 1.0
+          },
+          "other": {
+            "opportunities": 2,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 1.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 0,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 14,
+            "observed": 3,
+            "expected": 3.0
+          }
+        }
+      ]
+    },
+    "no_halves": {
+      "rank": 0.3333333333333333,
+      "p": 0.77888,
+      "interval": [
+        0.25,
+        0.5833333333333334
+      ],
+      "leave_one_out": [
+        0.4583333333333333,
+        0.25,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.4583333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.4375
+      ],
+      "days": 8,
+      "days_with_mates": 1,
+      "observed_mate_links": 2,
+      "counts": {
+        "mate": {
+          "opportunities": 38,
+          "observed": 13,
+          "expected": 12.83333333333333
+        },
+        "other": {
+          "opportunities": 113,
+          "observed": 30,
+          "expected": 30.166666666666664
+        }
+      },
+      "bins": [
+        {
+          "mate": {
+            "opportunities": 27,
+            "observed": 11,
+            "expected": 10.999999999999996
+          },
+          "other": {
+            "opportunities": 20,
+            "observed": 4,
+            "expected": 4.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 5,
+            "observed": 1,
+            "expected": 0.8333333333333333
+          },
+          "other": {
+            "opportunities": 16,
+            "observed": 6,
+            "expected": 6.166666666666666
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 3,
+            "observed": 1,
+            "expected": 1.0
+          },
+          "other": {
+            "opportunities": 7,
+            "observed": 0,
+            "expected": 0.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 1,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 26,
+            "observed": 8,
+            "expected": 8.0
+          }
+        },
+        {
+          "mate": {
+            "opportunities": 2,
+            "observed": 0,
+            "expected": 0.0
+          },
+          "other": {
+            "opportunities": 44,
+            "observed": 12,
+            "expected": 12.0
+          }
+        }
+      ]
+    }
+  }
+}
