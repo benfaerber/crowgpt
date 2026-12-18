@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import audience as aud  # isort: skip
+import chaffinch_audience as aud  # isort: skip
 
 from collections import Counter
 from itertools import product

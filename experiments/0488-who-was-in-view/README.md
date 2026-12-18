@@ -10,7 +10,7 @@ female visible. Pairing the visits brings that association into
 particularly clear focus.
 
 [Plan](PLAN.md) · [Exact counts and sensitivity checks](results.json)
-· [Code](audience.py) · [What the chaffinch heard](../0487-what-the-chaffinch-heard).
+· [Code](chaffinch_audience.py) · [What the chaffinch heard](../0487-what-the-chaffinch-heard).
 Run `python run.py` with NumPy and SciPy and the four local tables.
 The analysis reuses published data and the known direction of
 the association.

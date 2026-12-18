@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import flags as fl  # isort: skip
+import overlap_flags as fl  # isort: skip
 
 import numpy as np
 

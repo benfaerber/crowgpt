@@ -1,7 +1,7 @@
-import audience
+import chaffinch_audience
 
 if __name__ == "__main__":
-    r = audience.main()
+    r = chaffinch_audience.main()
     for tag, a in [
         ("playback", r["playback"]["all"]),
         ("observation", r["observation"]["all"]),

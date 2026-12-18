@@ -4,7 +4,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "0488-who-was-in-view"))
-import audience as au  # isort: skip
+import chaffinch_audience as au  # isort: skip
 
 import csv
 from collections import Counter, defaultdict

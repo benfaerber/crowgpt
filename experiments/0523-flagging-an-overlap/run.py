@@ -1,7 +1,7 @@
-import flags
+import overlap_flags
 
 if __name__ == "__main__":
-    v = flags.main()
+    v = overlap_flags.main()
     for k, x in v.items():
         if isinstance(x, dict):
             r = x["all"]
