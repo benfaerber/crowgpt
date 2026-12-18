@@ -1,0 +1,77 @@
+{
+  "2020": {
+    "close": 1315,
+    "later": 12637,
+    "mate_close": 398,
+    "mate_later": 1460,
+    "calls": 8261,
+    "files": 22,
+    "exact_graphs": 2116800,
+    "n_paired": 12,
+    "first_mate": 10,
+    "n_mutual": 4,
+    "true_mutual": 4,
+    "directed_correct": 10,
+    "total": 15,
+    "first_second": {
+      "score": 0.9652777777777778,
+      "at_least": 2
+    },
+    "seconds_2_to_12": {
+      "score": 0.7748015873015873,
+      "at_least": 10486
+    },
+    "first_relative_to_later": {
+      "score": 0.9880952380952381,
+      "at_least": 1
+    }
+  },
+  "2022": {
+    "close": 259,
+    "later": 2541,
+    "mate_close": 49,
+    "mate_later": 332,
+    "calls": 2360,
+    "files": 16,
+    "exact_graphs": 36,
+    "n_paired": 4,
+    "first_mate": 3,
+    "n_mutual": 2,
+    "true_mutual": 1,
+    "directed_correct": 3,
+    "total": 7,
+    "first_second": {
+      "score": 1.0,
+      "at_least": 2
+    },
+    "seconds_2_to_12": {
+      "score": 0.7083333333333334,
+      "at_least": 9
+    },
+    "first_relative_to_later": {
+      "score": 0.625,
+      "at_least": 11
+    }
+  },
+  "pooled": {
+    "exact_graphs": 76204800,
+    "first_second": {
+      "score": 0.9739583333333334,
+      "at_least": 4,
+      "p": 5.2490131855211223e-08,
+      "holm": 1.5747039556563367e-07
+    },
+    "seconds_2_to_12": {
+      "score": 0.7581845238095238,
+      "at_least": 385829,
+      "p": 0.005063053770891073,
+      "holm": 0.005063053770891073
+    },
+    "first_relative_to_later": {
+      "score": 0.8973214285714286,
+      "at_least": 1640,
+      "p": 2.15209540606366e-05,
+      "holm": 4.30419081212732e-05
+    }
+  }
+}
