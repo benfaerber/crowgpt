@@ -1,0 +1,682 @@
+{
+  "coverage": [
+    {
+      "keys": [
+        2001,
+        2002
+      ],
+      "matched": 43054,
+      "both_quiet": 22168,
+      "agree": 22168,
+      "joint_sound": 36,
+      "joint_silent": 13
+    },
+    {
+      "keys": [
+        2001,
+        2004
+      ],
+      "matched": 43086,
+      "both_quiet": 21934,
+      "agree": 21934,
+      "joint_sound": 16,
+      "joint_silent": 21
+    },
+    {
+      "keys": [
+        2001,
+        2005
+      ],
+      "matched": 43094,
+      "both_quiet": 24457,
+      "agree": 24457,
+      "joint_sound": 43,
+      "joint_silent": 12
+    },
+    {
+      "keys": [
+        2002,
+        2004
+      ],
+      "matched": 50235,
+      "both_quiet": 23117,
+      "agree": 23117,
+      "joint_sound": 71,
+      "joint_silent": 27
+    },
+    {
+      "keys": [
+        2002,
+        2005
+      ],
+      "matched": 50248,
+      "both_quiet": 25785,
+      "agree": 25785,
+      "joint_sound": 184,
+      "joint_silent": 36
+    },
+    {
+      "keys": [
+        2004,
+        2005
+      ],
+      "matched": 50323,
+      "both_quiet": 25263,
+      "agree": 25263,
+      "joint_sound": 121,
+      "joint_silent": 37
+    },
+    {
+      "keys": [
+        2007,
+        2008
+      ],
+      "matched": 100727,
+      "both_quiet": 21481,
+      "agree": 21481,
+      "joint_sound": 55,
+      "joint_silent": 21
+    },
+    {
+      "keys": [
+        2007,
+        2009
+      ],
+      "matched": 100726,
+      "both_quiet": 22254,
+      "agree": 22254,
+      "joint_sound": 1,
+      "joint_silent": 7
+    },
+    {
+      "keys": [
+        2007,
+        2011
+      ],
+      "matched": 86715,
+      "both_quiet": 13055,
+      "agree": 12994,
+      "joint_sound": 6,
+      "joint_silent": 48
+    },
+    {
+      "keys": [
+        2007,
+        2012
+      ],
+      "matched": 91074,
+      "both_quiet": 14691,
+      "agree": 14663,
+      "joint_sound": 14,
+      "joint_silent": 37
+    },
+    {
+      "keys": [
+        2008,
+        2009
+      ],
+      "matched": 100733,
+      "both_quiet": 45815,
+      "agree": 45813,
+      "joint_sound": 2,
+      "joint_silent": 1
+    },
+    {
+      "keys": [
+        2008,
+        2011
+      ],
+      "matched": 86235,
+      "both_quiet": 28680,
+      "agree": 28575,
+      "joint_sound": 29,
+      "joint_silent": 9
+    },
+    {
+      "keys": [
+        2008,
+        2012
+      ],
+      "matched": 85432,
+      "both_quiet": 27109,
+      "agree": 27038,
+      "joint_sound": 33,
+      "joint_silent": 10
+    },
+    {
+      "keys": [
+        2009,
+        2011
+      ],
+      "matched": 64734,
+      "both_quiet": 24685,
+      "agree": 24684,
+      "joint_sound": 2,
+      "joint_silent": 6
+    },
+    {
+      "keys": [
+        2009,
+        2012
+      ],
+      "matched": 73692,
+      "both_quiet": 24021,
+      "agree": 23949,
+      "joint_sound": 1,
+      "joint_silent": 2
+    },
+    {
+      "keys": [
+        2011,
+        2012
+      ],
+      "matched": 50127,
+      "both_quiet": 13703,
+      "agree": 13639,
+      "joint_sound": 2,
+      "joint_silent": 1
+    },
+    {
+      "keys": [
+        2013,
+        2014
+      ],
+      "matched": 100553,
+      "both_quiet": 53039,
+      "agree": 52995,
+      "joint_sound": 13,
+      "joint_silent": 9
+    },
+    {
+      "keys": [
+        2013,
+        2015
+      ],
+      "matched": 100539,
+      "both_quiet": 47844,
+      "agree": 47806,
+      "joint_sound": 94,
+      "joint_silent": 17
+    },
+    {
+      "keys": [
+        2014,
+        2015
+      ],
+      "matched": 100686,
+      "both_quiet": 53567,
+      "agree": 53523,
+      "joint_sound": 7,
+      "joint_silent": 8
+    }
+  ],
+  "main": {
+    "comparisons": 10,
+    "birds": 7,
+    "difference": 0.17120291014243957,
+    "higher": 9,
+    "silence": {
+      "n": 231,
+      "mean": 0.458722727252139,
+      "weighted": 0.48268398268398266,
+      "one": 0.48146741602623955,
+      "profile": 4.0
+    },
+    "sound": {
+      "n": 667,
+      "mean": 0.6299256373945786,
+      "weighted": 0.6476761619190404,
+      "one": 0.6027242838005551,
+      "profile": 8.0
+    },
+    "strata": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "tests": {
+      "difference": {
+        "all": {
+          "n": 99999,
+          "value": 0.17120291014243957,
+          "mean": 1.8920660620289987e-05,
+          "high": 335,
+          "p": 0.00336
+        },
+        "conditional": {
+          "n": 4,
+          "value": 0.17120291014243957,
+          "mean": 0.08913618678854598,
+          "high": 1,
+          "p": 0.25
+        }
+      },
+      "sound": {
+        "all": {
+          "n": 99999,
+          "value": 0.6299256373945786,
+          "mean": 0.5000138210935927,
+          "high": 966,
+          "p": 0.00967
+        },
+        "conditional": {
+          "n": 4,
+          "value": 0.6299256373945786,
+          "mean": 0.564868946050717,
+          "high": 1,
+          "p": 0.25
+        }
+      },
+      "silence": {
+        "all": {
+          "n": 99999,
+          "value": 0.458722727252139,
+          "mean": 0.4999949004329725,
+          "high": 91195,
+          "p": 0.91196
+        },
+        "conditional": {
+          "n": 4,
+          "value": 0.458722727252139,
+          "mean": 0.47573275926217107,
+          "high": 4,
+          "p": 1.0
+        }
+      }
+    },
+    "omit_bird": [
+      0.16276056904993635,
+      0.17031140648581827,
+      0.26388581175846854,
+      0.1392576388224151,
+      0.14679584547025726,
+      0.13165340046946813,
+      0.2106127766654129
+    ],
+    "trials": [
+      {
+        "recordings": [
+          2001,
+          2002
+        ],
+        "listeners": [
+          6,
+          11
+        ],
+        "silence": {
+          "n": 13,
+          "correct": 3,
+          "ties": 3,
+          "mean": 0.34615384615384615,
+          "one": 0.46153846153846156,
+          "profile": 1.0
+        },
+        "sound": {
+          "n": 36,
+          "correct": 25,
+          "ties": 5,
+          "mean": 0.7638888888888888,
+          "one": 0.7083333333333334,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2001,
+          2004
+        ],
+        "listeners": [
+          6,
+          5
+        ],
+        "silence": {
+          "n": 21,
+          "correct": 8,
+          "ties": 2,
+          "mean": 0.42857142857142855,
+          "one": 0.42857142857142855,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 16,
+          "correct": 9,
+          "ties": 2,
+          "mean": 0.625,
+          "one": 0.625,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2001,
+          2005
+        ],
+        "listeners": [
+          6,
+          15
+        ],
+        "silence": {
+          "n": 12,
+          "correct": 5,
+          "ties": 1,
+          "mean": 0.4583333333333333,
+          "one": 0.4166666666666667,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 43,
+          "correct": 22,
+          "ties": 6,
+          "mean": 0.5813953488372093,
+          "one": 0.5348837209302325,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2002,
+          2004
+        ],
+        "listeners": [
+          11,
+          5
+        ],
+        "silence": {
+          "n": 27,
+          "correct": 16,
+          "ties": 0,
+          "mean": 0.5925925925925926,
+          "one": 0.46296296296296297,
+          "profile": 1.0
+        },
+        "sound": {
+          "n": 71,
+          "correct": 43,
+          "ties": 5,
+          "mean": 0.6408450704225352,
+          "one": 0.6338028169014085,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2002,
+          2005
+        ],
+        "listeners": [
+          11,
+          15
+        ],
+        "silence": {
+          "n": 36,
+          "correct": 18,
+          "ties": 1,
+          "mean": 0.5138888888888888,
+          "one": 0.4861111111111111,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 184,
+          "correct": 127,
+          "ties": 12,
+          "mean": 0.7228260869565217,
+          "one": 0.6684782608695652,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2004,
+          2005
+        ],
+        "listeners": [
+          5,
+          15
+        ],
+        "silence": {
+          "n": 37,
+          "correct": 19,
+          "ties": 2,
+          "mean": 0.5405405405405406,
+          "one": 0.5540540540540541,
+          "profile": 1.0
+        },
+        "sound": {
+          "n": 121,
+          "correct": 49,
+          "ties": 10,
+          "mean": 0.4462809917355372,
+          "one": 0.4628099173553719,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2007,
+          2008
+        ],
+        "listeners": [
+          3,
+          10
+        ],
+        "silence": {
+          "n": 21,
+          "correct": 8,
+          "ties": 1,
+          "mean": 0.40476190476190477,
+          "one": 0.5,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 55,
+          "correct": 38,
+          "ties": 4,
+          "mean": 0.7272727272727273,
+          "one": 0.6454545454545455,
+          "profile": 1.0
+        }
+      },
+      {
+        "recordings": [
+          2007,
+          2012
+        ],
+        "listeners": [
+          3,
+          5
+        ],
+        "silence": {
+          "n": 37,
+          "correct": 17,
+          "ties": 1,
+          "mean": 0.47297297297297297,
+          "one": 0.44594594594594594,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 14,
+          "correct": 7,
+          "ties": 0,
+          "mean": 0.5,
+          "one": 0.5357142857142857,
+          "profile": 0.0
+        }
+      },
+      {
+        "recordings": [
+          2008,
+          2012
+        ],
+        "listeners": [
+          10,
+          5
+        ],
+        "silence": {
+          "n": 10,
+          "correct": 3,
+          "ties": 0,
+          "mean": 0.3,
+          "one": 0.5,
+          "profile": 0.0
+        },
+        "sound": {
+          "n": 33,
+          "correct": 16,
+          "ties": 2,
+          "mean": 0.5151515151515151,
+          "one": 0.5,
+          "profile": 0.0
+        }
+      },
+      {
+        "recordings": [
+          2013,
+          2015
+        ],
+        "listeners": [
+          11,
+          0
+        ],
+        "silence": {
+          "n": 17,
+          "correct": 6,
+          "ties": 6,
+          "mean": 0.5294117647058824,
+          "one": 0.5588235294117647,
+          "profile": 1.0
+        },
+        "sound": {
+          "n": 94,
+          "correct": 71,
+          "ties": 4,
+          "mean": 0.776595744680851,
+          "one": 0.7127659574468085,
+          "profile": 1.0
+        }
+      }
+    ]
+  },
+  "one": {
+    "comparisons": 19,
+    "birds": 9,
+    "difference": 0.16352157069936296,
+    "higher": 15,
+    "silence": {
+      "n": 322,
+      "mean": 0.49994387482777575,
+      "weighted": 0.5,
+      "one": 0.5307378630714544,
+      "profile": 10.0
+    },
+    "sound": {
+      "n": 730,
+      "mean": 0.6634654455271388,
+      "weighted": 0.6493150684931507,
+      "one": 0.6019171373293309,
+      "profile": 15.0
+    }
+  },
+  "confirmed": {
+    "comparisons": 10,
+    "birds": 7,
+    "difference": 0.17632722824186883,
+    "higher": 9,
+    "silence": {
+      "n": 225,
+      "mean": 0.4528053603053602,
+      "weighted": 0.4777777777777778,
+      "one": 0.4797517297517298,
+      "profile": 3.0
+    },
+    "sound": {
+      "n": 655,
+      "mean": 0.6291325885472292,
+      "weighted": 0.6450381679389313,
+      "one": 0.6012107002698969,
+      "profile": 8.0
+    }
+  },
+  "fine": {
+    "comparisons": 10,
+    "birds": 7,
+    "difference": 0.11846252277440003,
+    "higher": 8,
+    "silence": {
+      "n": 231,
+      "mean": 0.4726895447483683,
+      "weighted": 0.4805194805194805,
+      "one": 0.4699646770235006,
+      "profile": 4.0
+    },
+    "sound": {
+      "n": 667,
+      "mean": 0.5911520675227683,
+      "weighted": 0.6281859070464768,
+      "one": 0.583568412867809,
+      "profile": 8.0
+    }
+  },
+  "coarse": {
+    "comparisons": 10,
+    "birds": 7,
+    "difference": 0.12731028061005426,
+    "higher": 8,
+    "silence": {
+      "n": 231,
+      "mean": 0.4857695009165598,
+      "weighted": 0.5043290043290043,
+      "one": 0.4642512988101223,
+      "profile": 4.0
+    },
+    "sound": {
+      "n": 667,
+      "mean": 0.6130797815266139,
+      "weighted": 0.6259370314842578,
+      "one": 0.5924785646664312,
+      "profile": 8.0
+    }
+  },
+  "fast": {
+    "comparisons": 4,
+    "birds": 5,
+    "difference": 0.20296833616608334,
+    "higher": 4,
+    "silence": {
+      "n": 85,
+      "mean": 0.42678666061019,
+      "weighted": 0.4470588235294118,
+      "one": 0.5011923688394277,
+      "profile": 1.0
+    },
+    "sound": {
+      "n": 196,
+      "mean": 0.6297549967762733,
+      "weighted": 0.6989795918367347,
+      "one": 0.5984836971539099,
+      "profile": 2.0
+    }
+  },
+  "slow": {
+    "comparisons": 6,
+    "birds": 4,
+    "difference": 0.1500259594600104,
+    "higher": 5,
+    "silence": {
+      "n": 146,
+      "mean": 0.4800134383467716,
+      "weighted": 0.5034246575342466,
+      "one": 0.46831744748411414,
+      "profile": 3.0
+    },
+    "sound": {
+      "n": 471,
+      "mean": 0.6300393978067821,
+      "weighted": 0.6263269639065817,
+      "one": 0.6055513415649854,
+      "profile": 6.0
+    }
+  },
+  "passes": true
+}
