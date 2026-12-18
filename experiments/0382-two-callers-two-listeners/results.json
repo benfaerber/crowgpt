@@ -1,0 +1,350 @@
+{
+  "sample": {
+    "calls": 437,
+    "callers": 99,
+    "recipients": 115,
+    "dates": 151,
+    "links": 207
+  },
+  "design": {
+    "complete": {
+      "quartets": 13,
+      "disjoint_animals": 7,
+      "animals": 34,
+      "sets": 48,
+      "calls": 74,
+      "links": 48,
+      "dates": 45,
+      "contexts": 2,
+      "file_labels": 57
+    },
+    "disjoint_days": {
+      "quartets": 12,
+      "disjoint_animals": 6,
+      "animals": 30,
+      "sets": 40,
+      "calls": 67,
+      "links": 44,
+      "dates": 42,
+      "contexts": 2,
+      "file_labels": 54
+    },
+    "primary": {
+      "quartets": 5,
+      "disjoint_animals": 4,
+      "animals": 18,
+      "sets": 6,
+      "calls": 21,
+      "links": 19,
+      "dates": 19,
+      "contexts": 2,
+      "file_labels": 21
+    },
+    "one_context": {
+      "quartets": 2,
+      "disjoint_animals": 2,
+      "animals": 8,
+      "sets": 2,
+      "calls": 8,
+      "links": 8,
+      "dates": 8,
+      "contexts": 1,
+      "file_labels": 8
+    },
+    "certain_context": {
+      "quartets": 5,
+      "disjoint_animals": 4,
+      "animals": 18,
+      "sets": 6,
+      "calls": 21,
+      "links": 19,
+      "dates": 19,
+      "contexts": 2,
+      "file_labels": 21
+    },
+    "all_callers": {
+      "quartets": 6,
+      "disjoint_animals": 4,
+      "animals": 20,
+      "sets": 30,
+      "calls": 36,
+      "links": 23,
+      "dates": 23,
+      "contexts": 2,
+      "file_labels": 30
+    },
+    "paired_days": {
+      "quartets": 0,
+      "disjoint_animals": 0,
+      "animals": 0,
+      "sets": 0,
+      "calls": 0,
+      "links": 0,
+      "dates": 0,
+      "contexts": 0,
+      "file_labels": 0
+    }
+  },
+  "comparison": [
+    "fraction_above_zero_with_half_for_ties",
+    "mean_cosine"
+  ],
+  "primary": {
+    "cepstral": [
+      0.4,
+      -0.16303945487728683
+    ],
+    "spectral": [
+      0.3,
+      -0.011216873241933118
+    ],
+    "duration": [
+      1.0,
+      1.0
+    ]
+  },
+  "details": [
+    {
+      "roles": [
+        "E3",
+        "E4",
+        "E1",
+        "E2"
+      ],
+      "sets": 1,
+      "contexts": [
+        [
+          "greeting",
+          "contact"
+        ]
+      ],
+      "values": {
+        "cepstral": [
+          1.0,
+          0.11060396716631667
+        ],
+        "spectral": [
+          0.0,
+          -0.004188327538591085
+        ],
+        "duration": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "roles": [
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "sets": 1,
+      "contexts": [
+        [
+          "greeting",
+          "greeting"
+        ]
+      ],
+      "values": {
+        "cepstral": [
+          0.0,
+          -0.4426998758329588
+        ],
+        "spectral": [
+          0.0,
+          -0.14114949667399085
+        ],
+        "duration": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "roles": [
+        "E9",
+        "E14",
+        "E11",
+        "E13"
+      ],
+      "sets": 1,
+      "contexts": [
+        [
+          "greeting",
+          "greeting"
+        ]
+      ],
+      "values": {
+        "cepstral": [
+          0.0,
+          -0.19507433396639745
+        ],
+        "spectral": [
+          0.0,
+          -0.02912659215490178
+        ],
+        "duration": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "roles": [
+        "E12",
+        "E14",
+        "E10",
+        "E11"
+      ],
+      "sets": 1,
+      "contexts": [
+        [
+          "greeting",
+          "contact"
+        ]
+      ],
+      "values": {
+        "cepstral": [
+          0.0,
+          -0.3574791230681039
+        ],
+        "spectral": [
+          1.0,
+          0.1604287400653143
+        ],
+        "duration": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "roles": [
+        "E16",
+        "E18",
+        "E15",
+        "E17"
+      ],
+      "sets": 2,
+      "contexts": [
+        [
+          "greeting",
+          "contact"
+        ],
+        [
+          "greeting",
+          "contact"
+        ]
+      ],
+      "values": {
+        "cepstral": [
+          1.0,
+          0.0694520913147093
+        ],
+        "spectral": [
+          0.5,
+          -0.04204868990749616
+        ],
+        "duration": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "within": {
+    "without_context": 11,
+    "with_context": 4,
+    "callers": 3,
+    "mean": {
+      "cepstral": [
+        0.7500000000000001,
+        0.24173664791236632
+      ],
+      "spectral": [
+        0.75,
+        0.09128812462579232
+      ],
+      "duration": [
+        0.7083333333333333,
+        0.4166666666666667
+      ]
+    },
+    "details": [
+      {
+        "context": "greeting",
+        "sets": 2,
+        "values": {
+          "cepstral": [
+            0.5,
+            0.25806844232234216
+          ],
+          "spectral": [
+            0.5,
+            0.010200167137432128
+          ],
+          "duration": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "context": "greeting",
+        "sets": 12,
+        "values": {
+          "cepstral": [
+            0.8333333333333334,
+            0.15265754754797542
+          ],
+          "spectral": [
+            0.8333333333333334,
+            0.0767046078180078
+          ],
+          "duration": [
+            0.5,
+            0.0
+          ]
+        }
+      },
+      {
+        "context": "greeting",
+        "sets": 6,
+        "values": {
+          "cepstral": [
+            0.8333333333333334,
+            0.33854050509617456
+          ],
+          "spectral": [
+            1.0,
+            0.2169261709128135
+          ],
+          "duration": [
+            0.3333333333333333,
+            -0.3333333333333333
+          ]
+        }
+      },
+      {
+        "context": "greeting",
+        "sets": 6,
+        "values": {
+          "cepstral": [
+            0.8333333333333334,
+            0.21768009668297306
+          ],
+          "spectral": [
+            0.6666666666666666,
+            0.061321552634915844
+          ],
+          "duration": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    ]
+  }
+}
