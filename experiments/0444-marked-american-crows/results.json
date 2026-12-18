@@ -1,0 +1,1230 @@
+{
+ "juvenile": {
+  "primary": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 26,
+   "tied_first_all": 26.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.35300925925925924,
+   "first": 0.33217592592592593,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5277777777777778,
+    0.4166666666666667,
+    0.46759259259259256,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.05555555555555555,
+    0.0,
+    0.8333333333333334,
+    0.7777777777777778,
+    0.0,
+    0.0,
+    0.625
+   ]
+  },
+  "sex": {
+   "birds": 13,
+   "groups": 6,
+   "cases": 29,
+   "tested_files": 81,
+   "appearances": 110,
+   "top_all": 52,
+   "tied_first_all": 52.0,
+   "expected_all": 24.297619047619055,
+   "rank": 0.6084729570840682,
+   "first": 0.3838183421516755,
+   "baseline": 0.3013117283950617,
+   "territory_rank": [
+    0.619753086419753,
+    0.5829365079365079,
+    0.6564814814814816,
+    0.625,
+    0.5,
+    0.6666666666666666
+   ],
+   "bird_rank": [
+    0.9518518518518518,
+    0.7825396825396825,
+    0.40740740740740744,
+    0.3833333333333333,
+    0.7777777777777778,
+    0.4,
+    0.5,
+    0.25,
+    1.0,
+    0.0,
+    0.7916666666666666,
+    1.0,
+    0.6666666666666666
+   ]
+  },
+  "territory": {
+   "birds": 11,
+   "groups": 5,
+   "cases": 25,
+   "tested_files": 79,
+   "appearances": 92,
+   "top_all": 38,
+   "tied_first_all": 38.0,
+   "expected_all": 18.19047619047619,
+   "rank": 0.45138888888888895,
+   "first": 0.4333333333333333,
+   "baseline": 0.44259259259259265,
+   "territory_rank": [
+    0.6851851851851851,
+    0.3888888888888889,
+    0.4328703703703704,
+    0.75,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.05555555555555555,
+    1.0,
+    0.0,
+    0.7777777777777778,
+    0.7777777777777778,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.5208333333333334
+   ]
+  },
+  "all": {
+   "birds": 13,
+   "groups": 6,
+   "cases": 34,
+   "tested_files": 91,
+   "appearances": 122,
+   "top_all": 61,
+   "tied_first_all": 61.0,
+   "expected_all": 26.869047619047628,
+   "rank": 0.620895796590241,
+   "first": 0.38073192239858905,
+   "baseline": 0.2114473104056437,
+   "territory_rank": [
+    0.695679012345679,
+    0.5482142857142858,
+    0.6273148148148149,
+    0.6666666666666666,
+    0.5208333333333334,
+    0.6666666666666666
+   ],
+   "bird_rank": [
+    0.9722222222222223,
+    0.7214285714285715,
+    0.31851851851851853,
+    0.7962962962962963,
+    0.375,
+    0.7777777777777778,
+    0.3333333333333333,
+    1.0,
+    0.3333333333333333,
+    1.0,
+    0.041666666666666664,
+    0.7708333333333334,
+    0.6666666666666666
+   ]
+  },
+  "same_site": {
+   "birds": 6,
+   "groups": 4,
+   "cases": 15,
+   "tested_files": 52,
+   "appearances": 61,
+   "top_all": 22,
+   "tied_first_all": 22.0,
+   "expected_all": 12.690476190476186,
+   "rank": 0.3923611111111111,
+   "first": 0.3715277777777778,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5277777777777778,
+    0.4166666666666667,
+    0.0,
+    0.625
+   ],
+   "bird_rank": [
+    1.0,
+    0.05555555555555555,
+    0.0,
+    0.8333333333333334,
+    0.0,
+    0.625
+   ]
+  },
+  "mutual": {
+   "birds": 4,
+   "groups": 2,
+   "cases": 8,
+   "tested_files": 22,
+   "appearances": 27,
+   "top_all": 14,
+   "tied_first_all": 14.0,
+   "expected_all": 4.738095238095238,
+   "rank": 0.5,
+   "first": 0.5,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5,
+    0.5
+   ],
+   "bird_rank": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ]
+  },
+  "count": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 12,
+   "tied_first_all": 12.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.3611111111111111,
+   "first": 0.3611111111111111,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5,
+    0.5,
+    0.4444444444444444,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333
+   ]
+  },
+  "reference": {
+   "rank": 0.35300925925925924,
+   "assignments": 3072,
+   "at_least": 2656,
+   "p": 0.8645833333333334,
+   "signs": 16,
+   "sign_at_least": 15,
+   "sign_p": 0.9375
+  },
+  "reference_one": {
+   "rank": 0.6788194444444444,
+   "assignments": 3072,
+   "at_least": 384,
+   "p": 0.125,
+   "signs": 16,
+   "sign_at_least": 3,
+   "sign_p": 0.1875
+  },
+  "passes": false,
+  "ear": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 27,
+   "tied_first_all": 27.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.4809027777777778,
+   "first": 0.4548611111111111,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5,
+    0.4375,
+    0.4861111111111111,
+    0.5
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.375,
+    0.5,
+    1.0,
+    0.0,
+    0.5,
+    0.4583333333333333
+   ]
+  },
+  "spectrum": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 25,
+   "tied_first_all": 25.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.3877314814814815,
+   "first": 0.36689814814814814,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.6388888888888888,
+    0.4166666666666667,
+    0.4953703703703704,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.2777777777777778,
+    0.0,
+    0.8333333333333334,
+    0.7777777777777778,
+    0.0,
+    0.0,
+    0.7083333333333334
+   ]
+  },
+  "first": {
+   "birds": 7,
+   "groups": 3,
+   "cases": 16,
+   "tested_files": 58,
+   "appearances": 65,
+   "top_all": 26,
+   "tied_first_all": 26.0,
+   "expected_all": 13.999999999999996,
+   "rank": 0.5185185185185185,
+   "first": 0.4907407407407407,
+   "baseline": 0.48148148148148145,
+   "territory_rank": [
+    0.5277777777777778,
+    0.5833333333333334,
+    0.4444444444444444
+   ],
+   "bird_rank": [
+    1.0,
+    0.05555555555555555,
+    0.3333333333333333,
+    0.8333333333333334,
+    1.0,
+    0.0,
+    0.3333333333333333
+   ]
+  },
+  "quiet": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 10,
+   "tied_first_all": 10.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.3501157407407407,
+   "first": 0.3344907407407407,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.25,
+    0.5625,
+    0.5879629629629629,
+    0.0
+   ],
+   "bird_rank": [
+    0.5,
+    0.0,
+    0.125,
+    1.0,
+    0.8888888888888888,
+    0.25,
+    0.0,
+    0.625
+   ]
+  },
+  "level": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 12,
+   "tied_first_all": 12.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.32638888888888884,
+   "first": 0.3159722222222222,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.4722222222222222,
+    0.375,
+    0.45833333333333326,
+    0.0
+   ],
+   "bird_rank": [
+    0.6666666666666666,
+    0.2777777777777778,
+    0.08333333333333333,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.5,
+    0.0,
+    0.20833333333333334
+   ]
+  },
+  "duration": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 20,
+   "tied_first_all": 20.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.3158143939393939,
+   "first": 0.3106060606060606,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5,
+    0.30492424242424243,
+    0.4583333333333333,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.125,
+    0.48484848484848486,
+    1.0,
+    0.0,
+    0.0,
+    0.375
+   ]
+  },
+  "timing": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 19,
+   "tied_first_all": 19.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.3732638888888889,
+   "first": 0.3576388888888889,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.4861111111111111,
+    0.5625,
+    0.4444444444444444,
+    0.0
+   ],
+   "bird_rank": [
+    0.9166666666666666,
+    0.05555555555555555,
+    0.125,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333333333333
+   ]
+  },
+  "one": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 65,
+   "appearances": 74,
+   "top_all": 8,
+   "tied_first_all": 8.0,
+   "expected_all": 14.547619047619044,
+   "rank": 0.6788194444444444,
+   "first": 0.6527777777777777,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.7638888888888888,
+    0.4375,
+    0.5138888888888888,
+    1.0
+   ],
+   "bird_rank": [
+    0.75,
+    0.7777777777777778,
+    0.7083333333333334,
+    0.16666666666666666,
+    0.0,
+    1.0,
+    1.0,
+    0.5416666666666666
+   ]
+  },
+  "first_file": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 14,
+   "appearances": 17,
+   "top_all": 5,
+   "tied_first_all": 5.0,
+   "expected_all": 3.5357142857142847,
+   "rank": 0.2847222222222222,
+   "first": 0.26388888888888884,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5,
+    0.4166666666666667,
+    0.2222222222222222,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.0,
+    0.8333333333333334,
+    0.0,
+    0.0,
+    0.0,
+    0.6666666666666666
+   ]
+  },
+  "three": {
+   "birds": 2,
+   "groups": 2,
+   "cases": 4,
+   "tested_files": 13,
+   "appearances": 17,
+   "top_all": 4,
+   "tied_first_all": 4.0,
+   "expected_all": 3.9333333333333336,
+   "rank": 0.3125,
+   "first": 0.3125,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.0,
+    0.625
+   ],
+   "bird_rank": [
+    0.0,
+    0.625
+   ]
+  },
+  "reverse": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 18,
+   "tested_files": 80,
+   "appearances": 110,
+   "top_all": 31,
+   "tied_first_all": 31.0,
+   "expected_all": 25.357142857142858,
+   "rank": 0.6555735930735931,
+   "first": 0.6283820346320346,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.663961038961039,
+    0.4444444444444444,
+    1.0,
+    0.5138888888888888
+   ],
+   "bird_rank": [
+    0.4945887445887445,
+    0.8333333333333334,
+    0.3333333333333333,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.5277777777777778
+   ]
+  },
+  "matched": {
+   "birds": 3,
+   "groups": 2,
+   "cases": 9,
+   "tested_files": 28,
+   "appearances": 35,
+   "top_all": 13,
+   "tied_first_all": 13.0,
+   "expected_all": 6.7666666666666675,
+   "rank": 0.39583333333333337,
+   "first": 0.35416666666666663,
+   "baseline": 0.4722222222222222,
+   "territory_rank": [
+    0.4166666666666667,
+    0.375
+   ],
+   "bird_rank": [
+    0.0,
+    0.8333333333333334,
+    0.375
+   ]
+  },
+  "separate": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 35,
+   "appearances": 41,
+   "top_all": 14,
+   "tied_first_all": 14.0,
+   "expected_all": 8.785714285714286,
+   "rank": 0.6074074074074074,
+   "first": 0.5865740740740741,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.55,
+    0.4166666666666667,
+    0.46296296296296297,
+    1.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.1,
+    0.0,
+    0.8333333333333334,
+    0.75,
+    0.0,
+    1.0,
+    0.6388888888888888
+   ]
+  },
+  "separate_quiet": {
+   "birds": 8,
+   "groups": 4,
+   "cases": 17,
+   "tested_files": 35,
+   "appearances": 41,
+   "top_all": 6,
+   "tied_first_all": 6.0,
+   "expected_all": 8.785714285714286,
+   "rank": 0.44907407407407407,
+   "first": 0.4282407407407407,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.41666666666666663,
+    0.5833333333333334,
+    0.7962962962962963,
+    0.0
+   ],
+   "bird_rank": [
+    0.3333333333333333,
+    0.5,
+    0.16666666666666666,
+    1.0,
+    0.75,
+    1.0,
+    0.0,
+    0.6388888888888888
+   ]
+  },
+  "different_index": {
+   "birds": 6,
+   "groups": 4,
+   "cases": 15,
+   "tested_files": 52,
+   "appearances": 61,
+   "top_all": 23,
+   "tied_first_all": 23.0,
+   "expected_all": 13.980952380952377,
+   "rank": 0.3611111111111111,
+   "first": 0.3402777777777778,
+   "baseline": 0.4861111111111111,
+   "territory_rank": [
+    0.5277777777777778,
+    0.4166666666666667,
+    0.0,
+    0.5
+   ],
+   "bird_rank": [
+    1.0,
+    0.05555555555555555,
+    0.0,
+    0.8333333333333334,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "adult": {
+  "primary": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 16,
+   "tied_first_all": 16.0,
+   "expected_all": 8.8,
+   "rank": 0.48214285714285715,
+   "first": 0.48214285714285715,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.4642857142857143,
+    0.5
+   ],
+   "bird_rank": [
+    0.8571428571428571,
+    0.0,
+    0.0,
+    1.0,
+    0.5,
+    0.5
+   ]
+  },
+  "sex": {
+   "birds": 11,
+   "groups": 5,
+   "cases": 25,
+   "tested_files": 66,
+   "appearances": 78,
+   "top_all": 25,
+   "tied_first_all": 25.0,
+   "expected_all": 20.633333333333333,
+   "rank": 0.5216239316239315,
+   "first": 0.4588461538461539,
+   "baseline": 0.3993055555555555,
+   "territory_rank": [
+    0.75,
+    0.547008547008547,
+    0.5611111111111111,
+    0.5,
+    0.25
+   ],
+   "bird_rank": [
+    1.0,
+    0.7051282051282051,
+    0.7777777777777778,
+    0.0,
+    0.5,
+    0.7166666666666667,
+    0.3888888888888889,
+    0.0,
+    1.0,
+    0.75,
+    0.25
+   ]
+  },
+  "territory": {
+   "birds": 10,
+   "groups": 4,
+   "cases": 37,
+   "tested_files": 77,
+   "appearances": 115,
+   "top_all": 49,
+   "tied_first_all": 49.0,
+   "expected_all": 40.50000000000001,
+   "rank": 0.506476076007326,
+   "first": 0.49047046703296704,
+   "baseline": 0.48377403846153844,
+   "territory_rank": [
+    0.4,
+    0.6025641025641026,
+    0.5233402014652014,
+    0.5
+   ],
+   "bird_rank": [
+    0.0,
+    0.8,
+    0.3717948717948718,
+    0.8333333333333334,
+    0.9375,
+    0.4725274725274725,
+    0.0,
+    0.6833333333333332,
+    0.0,
+    1.0
+   ]
+  },
+  "all": {
+   "birds": 12,
+   "groups": 6,
+   "cases": 46,
+   "tested_files": 82,
+   "appearances": 155,
+   "top_all": 53,
+   "tied_first_all": 53.0,
+   "expected_all": 54.800000000000004,
+   "rank": 0.4472848621286121,
+   "first": 0.3249096967846968,
+   "baseline": 0.38149140211640215,
+   "territory_rank": [
+    0.4583333333333333,
+    0.5426129426129427,
+    0.6827628968253968,
+    0.0,
+    0.5,
+    0.5
+   ],
+   "bird_rank": [
+    0.16666666666666666,
+    0.75,
+    0.3296703296703297,
+    0.7555555555555555,
+    0.96875,
+    0.4906349206349206,
+    0.0,
+    0.5,
+    0.7716666666666666,
+    0.0,
+    1.0,
+    0.5
+   ]
+  },
+  "same_site": {
+   "birds": 3,
+   "groups": 2,
+   "cases": 7,
+   "tested_files": 14,
+   "appearances": 16,
+   "top_all": 9,
+   "tied_first_all": 9.0,
+   "expected_all": 5.5,
+   "rank": 0.25,
+   "first": 0.25,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5,
+    0.0
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mutual": {
+   "birds": 2,
+   "groups": 1,
+   "cases": 2,
+   "tested_files": 9,
+   "appearances": 9,
+   "top_all": 7,
+   "tied_first_all": 7.0,
+   "expected_all": 3.0,
+   "rank": 0.5,
+   "first": 0.5,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5
+   ],
+   "bird_rank": [
+    1.0,
+    0.0
+   ]
+  },
+  "count": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 4,
+   "tied_first_all": 4.0,
+   "expected_all": 8.8,
+   "rank": 0.5535714285714286,
+   "first": 0.5535714285714286,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.6071428571428572,
+    0.5
+   ],
+   "bird_rank": [
+    0.42857142857142855,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ]
+  },
+  "reference": {
+   "rank": 0.48214285714285715,
+   "assignments": 32,
+   "at_least": 24,
+   "p": 0.75,
+   "signs": 4,
+   "sign_at_least": 4,
+   "sign_p": 1.0
+  },
+  "reference_one": {
+   "rank": 0.5637755102040816,
+   "assignments": 32,
+   "at_least": 16,
+   "p": 0.5,
+   "signs": 4,
+   "sign_at_least": 2,
+   "sign_p": 0.5
+  },
+  "passes": false,
+  "ear": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 17,
+   "tied_first_all": 17.0,
+   "expected_all": 8.8,
+   "rank": 0.6160714285714286,
+   "first": 0.6160714285714286,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5654761904761905,
+    0.6666666666666666
+   ],
+   "bird_rank": [
+    0.7619047619047619,
+    0.0,
+    0.3333333333333333,
+    1.0,
+    1.0,
+    0.5
+   ]
+  },
+  "spectrum": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 15,
+   "tied_first_all": 15.0,
+   "expected_all": 8.8,
+   "rank": 0.48214285714285715,
+   "first": 0.48214285714285715,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.4642857142857143,
+    0.5
+   ],
+   "bird_rank": [
+    0.8571428571428571,
+    0.0,
+    0.0,
+    1.0,
+    0.5,
+    0.5
+   ]
+  },
+  "first": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 22,
+   "appearances": 27,
+   "top_all": 16,
+   "tied_first_all": 16.0,
+   "expected_all": 8.466666666666667,
+   "rank": 0.38095238095238093,
+   "first": 0.38095238095238093,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.4285714285714286,
+    0.3333333333333333
+   ],
+   "bird_rank": [
+    0.7142857142857143,
+    0.0,
+    0.6666666666666666,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "quiet": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 12,
+   "tied_first_all": 12.0,
+   "expected_all": 8.8,
+   "rank": 0.6471088435374149,
+   "first": 0.6471088435374149,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.6275510204081632,
+    0.6666666666666666
+   ],
+   "bird_rank": [
+    0.5102040816326531,
+    0.5,
+    0.3333333333333333,
+    1.0,
+    1.0,
+    0.5
+   ]
+  },
+  "level": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 7,
+   "tied_first_all": 7.0,
+   "expected_all": 8.8,
+   "rank": 0.3762755102040816,
+   "first": 0.3762755102040816,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5025510204081632,
+    0.25
+   ],
+   "bird_rank": [
+    0.5102040816326531,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "duration": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 4,
+   "tied_first_all": 4.0,
+   "expected_all": 8.8,
+   "rank": 0.3537414965986394,
+   "first": 0.3537414965986394,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.37414965986394555,
+    0.3333333333333333
+   ],
+   "bird_rank": [
+    0.4965986394557823,
+    0.0,
+    0.6666666666666666,
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "timing": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 11,
+   "tied_first_all": 11.0,
+   "expected_all": 8.8,
+   "rank": 0.5909863945578231,
+   "first": 0.5909863945578231,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.6819727891156463,
+    0.5
+   ],
+   "bird_rank": [
+    0.7278911564625851,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "one": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 23,
+   "appearances": 28,
+   "top_all": 9,
+   "tied_first_all": 9.0,
+   "expected_all": 8.8,
+   "rank": 0.5637755102040816,
+   "first": 0.5637755102040816,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.6275510204081632,
+    0.5
+   ],
+   "bird_rank": [
+    0.5102040816326531,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  "first_file": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 9,
+   "appearances": 12,
+   "top_all": 7,
+   "tied_first_all": 7.0,
+   "expected_all": 3.566666666666667,
+   "rank": 0.6071428571428572,
+   "first": 0.6071428571428572,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.7142857142857143,
+    0.5
+   ],
+   "bird_rank": [
+    0.8571428571428571,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "three": {
+   "birds": 4,
+   "groups": 1,
+   "cases": 7,
+   "tested_files": 18,
+   "appearances": 18,
+   "top_all": 14,
+   "tied_first_all": 14.0,
+   "expected_all": 8.0,
+   "rank": 0.5,
+   "first": 0.5,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5
+   ],
+   "bird_rank": [
+    1.0,
+    0.0,
+    0.5,
+    0.5
+   ]
+  },
+  "reverse": {
+   "birds": 5,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 49,
+   "appearances": 71,
+   "top_all": 30,
+   "tied_first_all": 30.0,
+   "expected_all": 16.033333333333335,
+   "rank": 0.47470238095238093,
+   "first": 0.47470238095238093,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.4494047619047619,
+    0.5
+   ],
+   "bird_rank": [
+    0.7142857142857144,
+    0.3333333333333333,
+    0.5,
+    0.75,
+    0.0
+   ]
+  },
+  "matched": {
+   "birds": 6,
+   "groups": 2,
+   "cases": 12,
+   "tested_files": 21,
+   "appearances": 26,
+   "top_all": 15,
+   "tied_first_all": 15.0,
+   "expected_all": 10.6,
+   "rank": 0.41964285714285715,
+   "first": 0.41964285714285715,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.3392857142857143,
+    0.5
+   ],
+   "bird_rank": [
+    0.8571428571428571,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.5
+   ]
+  },
+  "separate": {
+   "birds": 5,
+   "groups": 2,
+   "cases": 8,
+   "tested_files": 20,
+   "appearances": 20,
+   "top_all": 12,
+   "tied_first_all": 12.0,
+   "expected_all": 7.166666666666667,
+   "rank": 0.5297619047619048,
+   "first": 0.5297619047619048,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.5595238095238095,
+    0.5
+   ],
+   "bird_rank": [
+    0.6785714285714286,
+    0.0,
+    1.0,
+    0.5,
+    0.5
+   ]
+  },
+  "separate_quiet": {
+   "birds": 5,
+   "groups": 2,
+   "cases": 8,
+   "tested_files": 20,
+   "appearances": 20,
+   "top_all": 10,
+   "tied_first_all": 10.0,
+   "expected_all": 7.166666666666667,
+   "rank": 0.5357142857142857,
+   "first": 0.5357142857142857,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.4047619047619047,
+    0.6666666666666666
+   ],
+   "bird_rank": [
+    0.21428571428571427,
+    0.3333333333333333,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  "different_index": {
+   "birds": 3,
+   "groups": 2,
+   "cases": 7,
+   "tested_files": 14,
+   "appearances": 16,
+   "top_all": 4,
+   "tied_first_all": 4.0,
+   "expected_all": 7.0,
+   "rank": 0.45,
+   "first": 0.45,
+   "baseline": 0.5,
+   "territory_rank": [
+    0.9,
+    0.0
+   ],
+   "bird_rank": [
+    0.8,
+    1.0,
+    0.0
+   ]
+  }
+ }
+}

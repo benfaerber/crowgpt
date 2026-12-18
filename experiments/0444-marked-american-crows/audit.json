@@ -1,0 +1,59 @@
+{
+ "juvenile": {
+  "files": 225,
+  "bird_dates": 48,
+  "independent_quiet": 146,
+  "matched": 182,
+  "duration_range": [
+   0.648,
+   72.972
+  ],
+  "index_repeats_across_days": 43,
+  "distinct": {
+   "name": 24,
+   "territory": 10,
+   "date": 16,
+   "site": 11,
+   "sha": 225,
+   "low_sha": 225,
+   "start_sha": 225,
+   "master": 141
+  },
+  "quality": {
+   "poor to fair": 69,
+   "fair": 99,
+   "good": 14,
+   "fair to good": 38,
+   "poor": 5
+  }
+ },
+ "adult": {
+  "files": 175,
+  "bird_dates": 45,
+  "independent_quiet": 135,
+  "matched": 156,
+  "duration_range": [
+   0.828,
+   12.528
+  ],
+  "index_repeats_across_days": 30,
+  "distinct": {
+   "name": 16,
+   "territory": 7,
+   "date": 20,
+   "site": 14,
+   "sha": 175,
+   "low_sha": 175,
+   "start_sha": 175,
+   "master": 120
+  },
+  "quality": {
+   "fair": 23,
+   "good": 77,
+   "poor to fair": 7,
+   "fair to good": 38,
+   "good to very good": 28,
+   "very good": 2
+  }
+ }
+}
