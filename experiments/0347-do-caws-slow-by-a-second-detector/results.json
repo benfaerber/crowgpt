@@ -1,0 +1,86 @@
+{
+  "recordings": 8759,
+  "calls_found": 99407,
+  "last_against_previous": {
+    "runs": 8987,
+    "recordists": 2231,
+    "share_last_longer": 0.6432,
+    "low": 0.6272,
+    "high": 0.6587,
+    "mean_ms_longer": 24.7
+  },
+  "first_five_intervals": {
+    "runs": 4239,
+    "recordists": 1465,
+    "first_five_intervals_ms": [
+      491.0,
+      496.0,
+      502.0,
+      512.0,
+      526.0
+    ],
+    "ms_added_per_step": 8.8,
+    "low": 6.3,
+    "high": 11.3
+  },
+  "last_call_at_least_as_loud": {
+    "runs": 3919,
+    "recordists": 1476,
+    "share_last_longer": 0.6399,
+    "low": 0.6189,
+    "high": 0.6608,
+    "mean_ms_longer": 20.9
+  },
+  "five_or_more_calls": {
+    "runs": 6050,
+    "recordists": 1792,
+    "share_last_longer": 0.6291,
+    "low": 0.6108,
+    "high": 0.6474,
+    "mean_ms_longer": 28.2
+  },
+  "by_archive": {
+    "A": {
+      "runs": 7199,
+      "recordists": 1573,
+      "share_last_longer": 0.6462,
+      "low": 0.6281,
+      "high": 0.6637,
+      "mean_ms_longer": 26.5
+    },
+    "B": {
+      "runs": 1788,
+      "recordists": 728,
+      "share_last_longer": 0.6369,
+      "low": 0.6073,
+      "high": 0.6661,
+      "mean_ms_longer": 20.5
+    }
+  },
+  "by_gap_rule": {
+    "0.6": {
+      "runs": 9022,
+      "recordists": 2178,
+      "share_last_longer": 0.6505,
+      "low": 0.6349,
+      "high": 0.6655,
+      "mean_ms_longer": 22.0
+    },
+    "0.85": {
+      "runs": 8987,
+      "recordists": 2231,
+      "share_last_longer": 0.6432,
+      "low": 0.6278,
+      "high": 0.6589,
+      "mean_ms_longer": 24.7
+    },
+    "1.1": {
+      "runs": 8782,
+      "recordists": 2235,
+      "share_last_longer": 0.6438,
+      "low": 0.6278,
+      "high": 0.6591,
+      "mean_ms_longer": 27.0
+    }
+  }
+}
