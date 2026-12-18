@@ -1,0 +1,704 @@
+{
+ "as_published": {
+  "files_measured": 159,
+  "people_before_copies": 52,
+  "people_before_copies_west": 12,
+  "people_before_copies_east": 36,
+  "files_after_the_experiments_five": 154,
+  "people": 50,
+  "people_west": 12,
+  "people_east": 34,
+  "west_hz": 593.8,
+  "east_hz": 654.5,
+  "gap_semitones": -1.68,
+  "percentile_interval": [
+   -2.45,
+   -0.91
+  ],
+  "studentised_interval": [
+   -2.5,
+   -0.83
+  ],
+  "welch": {
+   "interval": [
+    -2.53,
+    -0.84
+   ],
+   "standard_error": 0.41,
+   "p_two_sided": 0.00038
+  },
+  "dealt": {
+   "one_sided": 0.00032,
+   "two_sided": 0.00062,
+   "deals": 2000000
+  },
+  "rank_test_p": 0.0014,
+  "person_spread_semitones": {
+   "west": 1.13,
+   "east": 1.42
+  },
+  "leaving_out_one_western_person": [
+   -1.53,
+   -1.88
+  ],
+  "leaving_out_one_eastern_person": [
+   -1.61,
+   -1.76
+  ]
+ },
+ "main_archives_same_code": {
+  "people_west": 654,
+  "people_east": 2266,
+  "west_hz": 607.5,
+  "east_hz": 654.3,
+  "gap_semitones": -1.28,
+  "percentile_interval": [
+   -1.48,
+   -1.1
+  ],
+  "person_spread_semitones": {
+   "west": 2.24,
+   "east": 1.99
+  },
+  "standard_error_expected_for_12_and_34": 0.73,
+  "by_the_audits_waveform_reading": {
+   "people_west": 650,
+   "people_east": 2251,
+   "west_hz": 624.7,
+   "east_hz": 663.0,
+   "gap_semitones": -1.03,
+   "percentile_interval": [
+    -1.25,
+    -0.82
+   ]
+  },
+  "waveform_reading_within_1.5_semitones_of_the_experiments": 0.75
+ },
+ "identity": {
+  "people_with_a_lookalike": 10,
+  "western_people_with_a_lookalike": 0,
+  "eastern_people_with_a_lookalike": 10,
+  "western_people_with_company_within_5km_2_days": 0,
+  "eastern_people_with_company_within_5km_2_days": 3,
+  "western_people_with_company_within_1km_same_day": 0,
+  "eastern_people_with_company_within_1km_same_day": 2,
+  "people_with_a_lookalike_detail": [
+   {
+    "side": "East",
+    "files": 1,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 3,
+      "nearest_km": 1871
+     },
+     {
+      "crow_files_in_main_archives": 0,
+      "nearest_km": null
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East",
+    "files": 2,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 0,
+      "nearest_km": null
+     },
+     {
+      "crow_files_in_main_archives": 1,
+      "nearest_km": 0
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East",
+    "files": 1,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 0,
+      "nearest_km": null
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East",
+    "files": 1,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 22,
+      "nearest_km": 32
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East",
+    "files": 2,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 1,
+      "nearest_km": 0
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East+Pacific Northwest",
+    "files": 2,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 2,
+      "nearest_km": 0
+     }
+    ],
+    "main_accounts_within_1km_same_day": 1,
+    "main_accounts_within_5km_and_2_days": 1
+   },
+   {
+    "side": "East",
+    "files": 1,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 1,
+      "nearest_km": 0
+     }
+    ],
+    "main_accounts_within_1km_same_day": 1,
+    "main_accounts_within_5km_and_2_days": 1
+   },
+   {
+    "side": "East",
+    "files": 2,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 8,
+      "nearest_km": 1
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 1
+   },
+   {
+    "side": "East",
+    "files": 1,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 2,
+      "nearest_km": 0
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   },
+   {
+    "side": "East",
+    "files": 2,
+    "lookalike_names_in_main_archives": [
+     {
+      "crow_files_in_main_archives": 13,
+      "nearest_km": 13
+     }
+    ],
+    "main_accounts_within_1km_same_day": 0,
+    "main_accounts_within_5km_and_2_days": 0
+   }
+  ]
+ },
+ "western_people": [
+  {
+   "regions": [
+    "California"
+   ],
+   "places": [
+    "37.3N 122.1W"
+   ],
+   "files": 1,
+   "calls": 1,
+   "pitch_hz": 536.9,
+   "own_eastern_files_hz": 651.7
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "51.3N 117.0W"
+   ],
+   "files": 1,
+   "calls": 5,
+   "pitch_hz": 543.3,
+   "own_eastern_files_hz": 645.6
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "47.6N 120.7W"
+   ],
+   "files": 3,
+   "calls": 18,
+   "pitch_hz": 569.2,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "51.7N 103.2W",
+    "51.8N 103.4W"
+   ],
+   "files": 2,
+   "calls": 14,
+   "pitch_hz": 573.2,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "48.6N 112.3W"
+   ],
+   "files": 1,
+   "calls": 9,
+   "pitch_hz": 576.6,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "39.2N 114.4W",
+    "39.4N 117.1W",
+    "39.5N 117.6W",
+    "41.6N 118.7W"
+   ],
+   "files": 4,
+   "calls": 78,
+   "pitch_hz": 580.9,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "California",
+    "Interior West"
+   ],
+   "places": [
+    "33.8N 106.9W",
+    "34.5N 119.7W",
+    "35.3N 120.6W",
+    "35.3N 120.7W",
+    "35.3N 120.9W",
+    "35.4N 120.9W",
+    "35.6N 121.1W",
+    "35.7N 121.3W"
+   ],
+   "files": 16,
+   "calls": 150,
+   "pitch_hz": 593.3,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "51.0N 118.2W"
+   ],
+   "files": 1,
+   "calls": 5,
+   "pitch_hz": 619.2,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "California",
+    "Interior West"
+   ],
+   "places": [
+    "36.3N 121.8W",
+    "38.5N 106.0W"
+   ],
+   "files": 2,
+   "calls": 7,
+   "pitch_hz": 622.0,
+   "own_eastern_files_hz": 689.2
+  },
+  {
+   "regions": [
+    "California"
+   ],
+   "places": [
+    "32.9N 117.2W"
+   ],
+   "files": 1,
+   "calls": 8,
+   "pitch_hz": 622.9,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "33.9N 109.5W"
+   ],
+   "files": 1,
+   "calls": 1,
+   "pitch_hz": 626.6,
+   "own_eastern_files_hz": null
+  },
+  {
+   "regions": [
+    "Interior West"
+   ],
+   "places": [
+    "39.8N 105.2W"
+   ],
+   "files": 1,
+   "calls": 16,
+   "pitch_hz": 673.0,
+   "own_eastern_files_hz": null
+  }
+ ],
+ "attacks": {
+  "copies found by the audit dropped instead (five files, one of them missed by the experiment)": {
+   "people_west": 12,
+   "people_east": 33,
+   "west_hz": 593.6,
+   "east_hz": 657.2,
+   "gap_semitones": -1.76,
+   "percentile_interval": [
+    -2.53,
+    -0.99
+   ],
+   "welch": {
+    "interval": [
+     -2.6,
+     -0.92
+    ],
+    "standard_error": 0.41,
+    "p_two_sided": 0.00023
+   },
+   "dealt": {
+    "one_sided": 0.00013,
+    "two_sided": 0.00028,
+    "deals": 2000000
+   },
+   "studentised_interval": [
+    -2.58,
+    -0.9
+   ]
+  },
+  "also without the ten people who look like someone in the main archives": {
+   "people_west": 12,
+   "people_east": 26,
+   "west_hz": 593.6,
+   "east_hz": 647.4,
+   "gap_semitones": -1.5,
+   "percentile_interval": [
+    -2.28,
+    -0.7
+   ],
+   "welch_interval": [
+    -2.37,
+    -0.63
+   ]
+  },
+  "also without anyone with a main-archive account within 5 km and 2 days": {
+   "people_west": 12,
+   "people_east": 32,
+   "west_hz": 593.6,
+   "east_hz": 654.8,
+   "gap_semitones": -1.7,
+   "percentile_interval": [
+    -2.46,
+    -0.93
+   ],
+   "welch_interval": [
+    -2.53,
+    -0.86
+   ]
+  },
+  "without both of those": {
+   "people_west": 12,
+   "people_east": 26,
+   "west_hz": 593.6,
+   "east_hz": 647.4,
+   "gap_semitones": -1.5,
+   "percentile_interval": [
+    -2.28,
+    -0.7
+   ],
+   "welch_interval": [
+    -2.37,
+    -0.63
+   ]
+  },
+  "people who recorded on both sides left out": {
+   "people_west": 9,
+   "people_east": 30,
+   "west_hz": 603.1,
+   "east_hz": 656.7,
+   "gap_semitones": -1.48,
+   "percentile_interval": [
+    -2.23,
+    -0.66
+   ],
+   "welch_interval": [
+    -2.34,
+    -0.61
+   ]
+  },
+  "medians of each person's files": {
+   "people_west": 12,
+   "people_east": 33,
+   "west_hz": 591.0,
+   "east_hz": 657.1,
+   "gap_semitones": -1.84,
+   "percentile_interval": [
+    -2.61,
+    -1.04
+   ],
+   "welch_interval": [
+    -2.69,
+    -0.98
+   ]
+  },
+  "files, not people (no interval: files of one person are not independent)": {
+   "files_west": 34,
+   "files_east": 89,
+   "gap_semitones": -1.35,
+   "largest_share_of_western_files_from_one_person": 0.47
+  },
+  "people with five or more calls measured": {
+   "people_west": 10,
+   "people_east": 28,
+   "west_hz": 596.4,
+   "east_hz": 654.4,
+   "gap_semitones": -1.61,
+   "percentile_interval": [
+    -2.39,
+    -0.81
+   ],
+   "welch_interval": [
+    -2.49,
+    -0.73
+   ]
+  },
+  "West as California only": {
+   "people_west": 4,
+   "people_east": 33,
+   "west_hz": 578.5,
+   "east_hz": 657.2,
+   "gap_semitones": -2.21,
+   "percentile_interval": [
+    -3.22,
+    -1.19
+   ],
+   "welch_interval": [
+    -3.8,
+    -0.62
+   ]
+  },
+  "West as interior West only": {
+   "people_west": 10,
+   "people_east": 33,
+   "west_hz": 610.7,
+   "east_hz": 657.2,
+   "gap_semitones": -1.27,
+   "percentile_interval": [
+    -2.21,
+    -0.3
+   ],
+   "welch_interval": [
+    -2.38,
+    -0.16
+   ]
+  },
+  "without the two edge places (Saskatchewan at 103W, east slope of the Cascades at 120.7W)": {
+   "people_west": 10,
+   "people_east": 33,
+   "west_hz": 598.2,
+   "east_hz": 657.2,
+   "gap_semitones": -1.63,
+   "percentile_interval": [
+    -2.48,
+    -0.8
+   ],
+   "welch_interval": [
+    -2.58,
+    -0.68
+   ]
+  },
+  "Pacific Northwest counted as West": {
+   "people_west": 23,
+   "people_east": 33,
+   "west_hz": 607.1,
+   "east_hz": 657.2,
+   "gap_semitones": -1.37,
+   "percentile_interval": [
+    -2.75,
+    -0.12
+   ],
+   "welch_interval": [
+    -2.78,
+    0.04
+   ]
+  },
+  "April to August only": {
+   "people_west": 8,
+   "people_east": 23,
+   "west_hz": 594.7,
+   "east_hz": 648.8,
+   "gap_semitones": -1.51,
+   "percentile_interval": [
+    -2.4,
+    -0.57
+   ],
+   "welch_interval": [
+    -2.56,
+    -0.45
+   ]
+  },
+  "September to March only": {
+   "people_west": 5,
+   "people_east": 18,
+   "west_hz": 590.2,
+   "east_hz": 666.9,
+   "gap_semitones": -2.11,
+   "percentile_interval": [
+    -3.26,
+    -1.05
+   ],
+   "welch_interval": [
+    -3.53,
+    -0.7
+   ]
+  },
+  "files graded A only": {
+   "people_west": 4,
+   "people_east": 22,
+   "west_hz": 611.1,
+   "east_hz": 652.9,
+   "gap_semitones": -1.15,
+   "percentile_interval": [
+    -1.77,
+    -0.53
+   ],
+   "welch_interval": [
+    -1.85,
+    -0.44
+   ]
+  },
+  "files graded B or lower": {
+   "people_west": 10,
+   "people_east": 18,
+   "west_hz": 583.9,
+   "east_hz": 664.3,
+   "gap_semitones": -2.23,
+   "percentile_interval": [
+    -3.19,
+    -1.23
+   ],
+   "welch_interval": [
+    -3.32,
+    -1.15
+   ]
+  },
+  "no file in which BirdNET also named a raven or a Fish Crow": {
+   "people_west": 8,
+   "people_east": 26,
+   "west_hz": 603.8,
+   "east_hz": 667.8,
+   "gap_semitones": -1.74,
+   "percentile_interval": [
+    -2.57,
+    -0.87
+   ],
+   "welch_interval": [
+    -2.71,
+    -0.78
+   ]
+  },
+  "pitch read another way: lowest partial (0326's audit)": {
+   "people_west": 12,
+   "people_east": 33,
+   "west_hz": 645.7,
+   "east_hz": 693.5,
+   "gap_semitones": -1.24,
+   "percentile_interval": [
+    -2.26,
+    -0.02
+   ],
+   "welch_interval": [
+    -2.49,
+    0.02
+   ]
+  },
+  "pitch read another way: waveform period (this audit)": {
+   "people_west": 12,
+   "people_east": 33,
+   "west_hz": 636.1,
+   "east_hz": 688.5,
+   "gap_semitones": -1.37,
+   "percentile_interval": [
+    -2.06,
+    -0.62
+   ],
+   "welch_interval": [
+    -2.18,
+    -0.56
+   ]
+  },
+  "conditions removed with a model fitted on the main archives only": {
+   "people_west": 12,
+   "people_east": 33,
+   "west_hz": 600.8,
+   "east_hz": 658.6,
+   "gap_semitones": -1.59,
+   "percentile_interval": [
+    -2.35,
+    -0.82
+   ],
+   "welch_interval": [
+    -2.43,
+    -0.75
+   ]
+  },
+  "leaving out one western state or province at a time": {
+   "Arizona": -1.85,
+   "British Columbia": -1.68,
+   "California": -1.27,
+   "Colorado": -2.1,
+   "Montana": -1.72,
+   "Nevada": -1.73,
+   "New Mexico": -1.78,
+   "Saskatchewan": -1.71,
+   "Washington": -1.7
+  },
+  "the three people with files on both sides, west minus their own east (semitones)": [
+   -1.78,
+   -3.35,
+   -2.98
+  ]
+ },
+ "interval_coverage_at_12_and_34": {
+  "percentile": 0.931,
+  "welch": 0.961,
+  "studentised": 0.942,
+  "trials": 4000
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "no geography": {
+  "maps": 100,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.0,
+  "planned_cut_accepts_two_or_more_with_five_deals": 0.0,
+  "planned_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "smoothed_cut_accepts_two_or_more_with_two_deals": 0.0,
+  "smoothed_cut_accepts_two_or_more_with_five_deals": 0.0,
+  "smoothed_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "borderless_beats_the_two_data_drawn_groups": 0.95,
+  "borderless_beats_six_regions": 0.88,
+  "six_regions_beat_borderless": 0.0,
+  "two_data_drawn_groups_worse_than_six_regions": 0.37,
+  "median_skill_of_the_borderless_map": -0.0004,
+  "median_skill_of_six_regions": -0.002,
+  "median_lead_of_borderless_over_six_regions": 0.0017
+ },
+ "sharp west": {
+  "maps": 100,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.07,
+  "planned_cut_accepts_two_or_more_with_five_deals": 0.07,
+  "planned_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "smoothed_cut_accepts_two_or_more_with_two_deals": 0.42,
+  "smoothed_cut_accepts_two_or_more_with_five_deals": 0.33,
+  "smoothed_cut_accepts_three_or_more_with_five_deals": 0.01,
+  "borderless_beats_the_two_data_drawn_groups": 0.85,
+  "borderless_beats_six_regions": 0.0,
+  "six_regions_beat_borderless": 0.54,
+  "two_data_drawn_groups_worse_than_six_regions": 0.94,
+  "median_skill_of_the_borderless_map": 0.0049,
+  "median_skill_of_six_regions": 0.007,
+  "median_lead_of_borderless_over_six_regions": -0.0019
+ },
+ "ramp with no border": {
+  "maps": 100,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.9,
+  "planned_cut_accepts_two_or_more_with_five_deals": 0.92,
+  "planned_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "smoothed_cut_accepts_two_or_more_with_two_deals": 1.0,
+  "smoothed_cut_accepts_two_or_more_with_five_deals": 1.0,
+  "smoothed_cut_accepts_three_or_more_with_five_deals": 0.01,
+  "borderless_beats_the_two_data_drawn_groups": 0.5,
+  "borderless_beats_six_regions": 0.54,
+  "six_regions_beat_borderless": 0.0,
+  "two_data_drawn_groups_worse_than_six_regions": 0.17,
+  "median_skill_of_the_borderless_map": 0.0093,
+  "median_skill_of_six_regions": 0.0078,
+  "median_lead_of_borderless_over_six_regions": 0.0013
+ },
+ "sharp west, and the South raised by 0.2": {
+  "maps": 50,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.28,
+  "planned_cut_accepts_three_or_more_with_two_deals": 0.0
+ },
+ "sharp west, and the South raised by 0.5": {
+  "maps": 50,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.62,
+  "planned_cut_accepts_three_or_more_with_two_deals": 0.12
+ },
+ "sharp line at 102 degrees west": {
+  "maps": 100,
+  "planned_cut_accepts_two_or_more_with_two_deals": 0.96,
+  "planned_cut_accepts_two_or_more_with_five_deals": 1.0,
+  "planned_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "smoothed_cut_accepts_two_or_more_with_two_deals": 1.0,
+  "smoothed_cut_accepts_two_or_more_with_five_deals": 1.0,
+  "smoothed_cut_accepts_three_or_more_with_five_deals": 0.0,
+  "borderless_beats_the_two_data_drawn_groups": 0.09,
+  "borderless_beats_six_regions": 0.05,
+  "six_regions_beat_borderless": 0.0,
+  "two_data_drawn_groups_worse_than_six_regions": 0.03,
+  "median_skill_of_the_borderless_map": 0.01,
+  "median_skill_of_six_regions": 0.0095,
+  "median_lead_of_borderless_over_six_regions": 0.0003
+ }
+}

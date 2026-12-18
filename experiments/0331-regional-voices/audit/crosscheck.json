@@ -1,0 +1,80 @@
+{
+ "planted_western_group": {
+  "western group alone": {
+   "maps": 50,
+   "two_or_more_groups_accepted": 0.12
+  },
+  "with the South raised by 0.2": {
+   "maps": 50,
+   "two_or_more_groups_accepted": 0.44
+  },
+  "with the South raised by 0.5": {
+   "maps": 50,
+   "two_or_more_groups_accepted": 0.54
+  }
+ },
+ "borderless_lead": {
+  "as published": {
+   "no_borders": [
+    0.0381,
+    0.0238,
+    0.0572
+   ],
+   "six_regions": [
+    0.0297,
+    0.014,
+    0.0513
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0084,
+    0.0031,
+    0.014
+   ],
+   "reach_chosen_km": {
+    "300": 50
+   }
+  },
+  "no fitting voice within 100 km of a held-out one": {
+   "no_borders": [
+    0.0296,
+    0.0189,
+    0.0418
+   ],
+   "six_regions": [
+    0.0278,
+    0.013,
+    0.0474
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0018,
+    -0.0078,
+    0.0087
+   ],
+   "reach_chosen_km": {
+    "300": 34,
+    "600": 16
+   }
+  },
+  "hexagons bordering a held-out tile left out": {
+   "no_borders": [
+    0.0232,
+    0.0118,
+    0.035
+   ],
+   "six_regions": [
+    0.0267,
+    0.0099,
+    0.0502
+   ],
+   "no_borders_beyond_six_regions": [
+    -0.0036,
+    -0.0182,
+    0.0069
+   ],
+   "reach_chosen_km": {
+    "600": 37,
+    "1200": 13
+   }
+  }
+ }
+}

@@ -1,0 +1,1317 @@
+{
+ "rebuilt": {
+  "voices_scored": 3431,
+  "voices_fitted_on_average": 3391,
+  "skill": {
+   "no borders": [
+    0.0371,
+    0.022,
+    0.0553
+   ],
+   "six hand-drawn regions": [
+    0.0294,
+    0.013,
+    0.0506
+   ],
+   "hand-drawn West, East and Pacific Northwest": [
+    0.0277,
+    0.0124,
+    0.0479
+   ],
+   "2 groups": [
+    0.0129,
+    0.0039,
+    0.0233
+   ],
+   "3 groups": [
+    0.0171,
+    0.0059,
+    0.0297
+   ],
+   "6 groups": [
+    0.0265,
+    0.0112,
+    0.0459
+   ],
+   "10 groups": [
+    0.0251,
+    0.0087,
+    0.0458
+   ],
+   "2 smoothed groups": [
+    0.0172,
+    0.0074,
+    0.0278
+   ],
+   "3 smoothed groups": [
+    0.0169,
+    0.0062,
+    0.0281
+   ],
+   "6 smoothed groups": [
+    0.0294,
+    0.0151,
+    0.048
+   ]
+  },
+  "steps": {
+   "2 beyond 1": [
+    0.0129,
+    0.0039,
+    0.0233
+   ],
+   "3 beyond 2": [
+    0.0041,
+    -0.0002,
+    0.0096
+   ],
+   "4 beyond 3": [
+    0.0035,
+    -0.0002,
+    0.0073
+   ],
+   "5 beyond 4": [
+    0.0018,
+    -0.0011,
+    0.0063
+   ],
+   "6 beyond 5": [
+    0.004,
+    0.0003,
+    0.0094
+   ]
+  },
+  "groups_accepted": 2,
+  "smoothed_steps": {
+   "2 beyond 1": [
+    0.0172,
+    0.0074,
+    0.0278
+   ],
+   "3 beyond 2": [
+    -0.0003,
+    -0.0047,
+    0.0042
+   ],
+   "4 beyond 3": [
+    0.0022,
+    -0.001,
+    0.0061
+   ],
+   "5 beyond 4": [
+    0.0045,
+    0.0013,
+    0.0084
+   ],
+   "6 beyond 5": [
+    0.0058,
+    0.0019,
+    0.0106
+   ]
+  },
+  "smoothed_groups_accepted": 2,
+  "two_groups_beyond_six_regions": [
+   -0.0165,
+   -0.0303,
+   -0.0065
+  ],
+  "six_groups_beyond_six_regions": [
+   -0.0029,
+   -0.0089,
+   0.0031
+  ],
+  "three_groups_beyond_sides": [
+   -0.0106,
+   -0.0197,
+   -0.0039
+  ],
+  "two_smoothed_beyond_six_regions": [
+   -0.0122,
+   -0.0262,
+   -0.0013
+  ],
+  "six_smoothed_beyond_six_regions": [
+   -0.0,
+   -0.0064,
+   0.0065
+  ],
+  "no_borders_beyond_six_regions": [
+   0.0077,
+   0.0019,
+   0.0133
+  ],
+  "no_borders_beyond_sides": [
+   0.0094,
+   0.0028,
+   0.0154
+  ],
+  "no_borders_beyond_two_groups": [
+   0.0241,
+   0.0144,
+   0.0365
+  ],
+  "six_regions_beyond_sides": [
+   0.0017,
+   -0.0022,
+   0.0056
+  ],
+  "reach_chosen_km": {
+   "300": 50
+  },
+  "counts": {
+   "recordings": 8775,
+   "people": 3067,
+   "voices": 3834,
+   "hexagons": 330,
+   "tiles": 127
+  },
+  "each_fixed_reach": {
+   "no borders, reach 150 km": {
+    "skill": [
+     0.0297,
+     0.011,
+     0.0509
+    ],
+    "beyond_six_regions": [
+     0.0003,
+     -0.0098,
+     0.0092
+    ]
+   },
+   "no borders, reach 300 km": {
+    "skill": [
+     0.0371,
+     0.022,
+     0.0553
+    ],
+    "beyond_six_regions": [
+     0.0077,
+     0.0019,
+     0.0133
+    ]
+   },
+   "no borders, reach 600 km": {
+    "skill": [
+     0.0312,
+     0.0186,
+     0.0456
+    ],
+    "beyond_six_regions": [
+     0.0018,
+     -0.0066,
+     0.0086
+    ]
+   },
+   "no borders, reach 1200 km": {
+    "skill": [
+     0.0224,
+     0.0123,
+     0.033
+    ],
+    "beyond_six_regions": [
+     -0.007,
+     -0.0199,
+     0.0027
+    ]
+   }
+  },
+  "no_borders_beyond_six_regions_by_measure": {
+   "duration": [
+    0.0148,
+    -0.002,
+    0.0354
+   ],
+   "peak_position": [
+    0.0028,
+    -0.0038,
+    0.0093
+   ],
+   "pitch": [
+    0.029,
+    0.0102,
+    0.0496
+   ],
+   "pitch_rise": [
+    -0.0016,
+    -0.0078,
+    0.005
+   ],
+   "pitch_fall": [
+    0.0033,
+    -0.0017,
+    0.0083
+   ],
+   "harmonic_contrast": [
+    0.0025,
+    -0.0091,
+    0.0137
+   ],
+   "onset_spacing": [
+    -0.0003,
+    -0.0082,
+    0.007
+   ]
+  },
+  "no_borders_beyond_six_regions_without_each_measure": {
+   "duration": [
+    0.0064,
+    0.0017,
+    0.0106
+   ],
+   "peak_position": [
+    0.0085,
+    0.0021,
+    0.0149
+   ],
+   "pitch": [
+    0.0037,
+    -0.0014,
+    0.0089
+   ],
+   "pitch_rise": [
+    0.0092,
+    0.0026,
+    0.0155
+   ],
+   "pitch_fall": [
+    0.0083,
+    0.0018,
+    0.0149
+   ],
+   "harmonic_contrast": [
+    0.0086,
+    0.0025,
+    0.0155
+   ],
+   "onset_spacing": [
+    0.0088,
+    0.0027,
+    0.0148
+   ]
+  },
+  "no_borders_skill_by_measure": {
+   "duration": [
+    0.0259,
+    0.0081,
+    0.0454
+   ],
+   "peak_position": [
+    0.0049,
+    -0.0041,
+    0.0143
+   ],
+   "pitch": [
+    0.067,
+    0.038,
+    0.0975
+   ],
+   "pitch_rise": [
+    0.0123,
+    0.0002,
+    0.0251
+   ],
+   "pitch_fall": [
+    0.0168,
+    0.0054,
+    0.0299
+   ],
+   "harmonic_contrast": [
+    0.1115,
+    0.044,
+    0.1942
+   ],
+   "onset_spacing": [
+    0.0037,
+    -0.0048,
+    0.0116
+   ]
+  },
+  "two_groups_skill_by_measure": {
+   "duration": [
+    0.0014,
+    -0.01,
+    0.0135
+   ],
+   "peak_position": [
+    0.0016,
+    -0.0023,
+    0.0057
+   ],
+   "pitch": [
+    0.0098,
+    -0.0201,
+    0.039
+   ],
+   "pitch_rise": [
+    0.0074,
+    -0.0001,
+    0.015
+   ],
+   "pitch_fall": [
+    0.0032,
+    -0.0021,
+    0.009
+   ],
+   "harmonic_contrast": [
+    0.0606,
+    0.0143,
+    0.1103
+   ],
+   "onset_spacing": [
+    -0.0009,
+    -0.0034,
+    0.0014
+   ]
+  },
+  "no_borders_beyond_six_regions_without_each_tile": [
+   0.0059,
+   0.0087
+  ],
+  "borders_kept_and_smoothed_inside": {
+   "smooth inside hand-drawn sides": {
+    "skill": [
+     0.0383,
+     0.0219,
+     0.0586
+    ],
+    "beyond_six_regions": [
+     0.0089,
+     0.0041,
+     0.0143
+    ],
+    "no_borders_beyond_it": [
+     -0.0013,
+     -0.0041,
+     0.0015
+    ]
+   },
+   "smooth inside hand-drawn regions": {
+    "skill": [
+     0.0369,
+     0.0203,
+     0.0569
+    ],
+    "beyond_six_regions": [
+     0.0074,
+     0.0016,
+     0.0133
+    ],
+    "no_borders_beyond_it": [
+     0.0002,
+     -0.0033,
+     0.0041
+    ]
+   }
+  },
+  "near_the_west_east_line": {
+   "within 300 km of the line": {
+    "voices": 92,
+    "skill_no_borders": 0.0306,
+    "skill_six_regions": 0.0352,
+    "share_of_the_whole_lead": -0.01
+   },
+   "farther away": {
+    "voices": 3339,
+    "skill_no_borders": 0.0372,
+    "skill_six_regions": 0.0293,
+    "share_of_the_whole_lead": 1.01
+   }
+  },
+  "by_distance_to_the_nearest_voice_in_another_tile": {
+   "0 to 50 km": {
+    "voices": 1029,
+    "skill_no_borders": 0.0401,
+    "skill_six_regions": 0.0308,
+    "share_of_the_whole_lead": 0.37
+   },
+   "50 to 100 km": {
+    "voices": 1205,
+    "skill_no_borders": 0.0489,
+    "skill_six_regions": 0.0381,
+    "share_of_the_whole_lead": 0.5
+   },
+   "100 to 200 km": {
+    "voices": 1129,
+    "skill_no_borders": 0.0227,
+    "skill_six_regions": 0.0186,
+    "share_of_the_whole_lead": 0.17
+   },
+   "over 200 km": {
+    "voices": 68,
+    "skill_no_borders": 0.0155,
+    "skill_six_regions": 0.031,
+    "share_of_the_whole_lead": -0.04
+   }
+  },
+  "no_borders_beyond_each_count_of_groups": {
+   "2 groups": [
+    0.0241,
+    0.0144,
+    0.0365
+   ],
+   "3 groups": [
+    0.02,
+    0.0128,
+    0.028
+   ],
+   "4 groups": [
+    0.0165,
+    0.0089,
+    0.0248
+   ],
+   "5 groups": [
+    0.0146,
+    0.0085,
+    0.0211
+   ],
+   "6 groups": [
+    0.0106,
+    0.0058,
+    0.0157
+   ],
+   "7 groups": [
+    0.0106,
+    0.0056,
+    0.016
+   ],
+   "8 groups": [
+    0.0103,
+    0.0051,
+    0.0156
+   ],
+   "9 groups": [
+    0.0114,
+    0.0055,
+    0.0173
+   ],
+   "10 groups": [
+    0.012,
+    0.0059,
+    0.0181
+   ],
+   "2 smoothed groups": [
+    0.0199,
+    0.0099,
+    0.0325
+   ],
+   "3 smoothed groups": [
+    0.0202,
+    0.0116,
+    0.0304
+   ],
+   "4 smoothed groups": [
+    0.018,
+    0.0105,
+    0.0259
+   ],
+   "5 smoothed groups": [
+    0.0135,
+    0.0079,
+    0.0193
+   ],
+   "6 smoothed groups": [
+    0.0077,
+    0.0029,
+    0.0128
+   ],
+   "7 smoothed groups": [
+    0.0063,
+    0.0019,
+    0.011
+   ],
+   "8 smoothed groups": [
+    0.0061,
+    0.0017,
+    0.0108
+   ],
+   "9 smoothed groups": [
+    0.0065,
+    0.0023,
+    0.0111
+   ],
+   "10 smoothed groups": [
+    0.0054,
+    0.001,
+    0.0102
+   ]
+  },
+  "intervals_from_drawing_blocks_of_four_tiles": {
+   "no_borders_beyond_six_regions": [
+    0.0077,
+    0.0015,
+    0.0133
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0165,
+    -0.0342,
+    -0.0048
+   ],
+   "two_groups_beyond_one": [
+    0.0129,
+    0.0022,
+    0.0246
+   ],
+   "three_groups_beyond_two": [
+    0.0041,
+    -0.0004,
+    0.0104
+   ]
+  }
+ },
+ "attacks": {
+  "twenty other deals of the tiles": {
+   "voices_scored": 3726,
+   "voices_fitted_on_average": 3391,
+   "no_borders": [
+    0.0376,
+    0.0228,
+    0.0554
+   ],
+   "six_regions": [
+    0.0293,
+    0.0131,
+    0.0502
+   ],
+   "two_groups": [
+    0.0112,
+    0.0032,
+    0.0198
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0082,
+    0.0024,
+    0.014
+   ],
+   "no_borders_beyond_sides": [
+    0.0099,
+    0.0033,
+    0.0159
+   ],
+   "reach_chosen_km": {
+    "300": 198,
+    "600": 2
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0084,
+    0.0026,
+    0.0143
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0181,
+    -0.0329,
+    -0.007
+   ],
+   "two_groups_beyond_one": [
+    0.0112,
+    0.0032,
+    0.0198
+   ],
+   "three_groups_beyond_two": [
+    0.0057,
+    0.0021,
+    0.0101
+   ],
+   "groups_accepted": 4,
+   "smoothed_groups_accepted": 2
+  },
+  "hexagons bordering a held-out tile left out of the fitting": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 2708,
+   "no_borders": [
+    0.0225,
+    0.0105,
+    0.0346
+   ],
+   "six_regions": [
+    0.0264,
+    0.0092,
+    0.0492
+   ],
+   "two_groups": [
+    0.0064,
+    -0.0017,
+    0.0148
+   ],
+   "no_borders_beyond_six_regions": [
+    -0.0039,
+    -0.0185,
+    0.0069
+   ],
+   "no_borders_beyond_sides": [
+    -0.0047,
+    -0.0191,
+    0.0063
+   ],
+   "reach_chosen_km": {
+    "600": 34,
+    "1200": 16
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    -0.0016,
+    -0.0111,
+    0.0057
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.02,
+    -0.0381,
+    -0.0075
+   ],
+   "two_groups_beyond_one": [
+    0.0064,
+    -0.0017,
+    0.0148
+   ],
+   "three_groups_beyond_two": [
+    0.0053,
+    0.0028,
+    0.008
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 2
+  },
+  "two rings of hexagons left out": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 1925,
+   "no_borders": [
+    0.0177,
+    0.007,
+    0.0277
+   ],
+   "six_regions": [
+    0.0187,
+    0.0021,
+    0.0389
+   ],
+   "two_groups": [
+    0.0042,
+    -0.0017,
+    0.01
+   ],
+   "no_borders_beyond_six_regions": [
+    -0.0011,
+    -0.0183,
+    0.0113
+   ],
+   "no_borders_beyond_sides": [
+    -0.0092,
+    -0.0251,
+    0.0018
+   ],
+   "reach_chosen_km": {
+    "600": 2,
+    "1200": 48
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    -0.0148,
+    -0.0374,
+    0.0026
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0145,
+    -0.0322,
+    -0.0012
+   ],
+   "two_groups_beyond_one": [
+    0.0042,
+    -0.0017,
+    0.01
+   ],
+   "three_groups_beyond_two": [
+    0.0028,
+    -0.0011,
+    0.0066
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 2
+  },
+  "no fitting voice within 25 km of a held-out one": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 3358,
+   "no_borders": [
+    0.0366,
+    0.0218,
+    0.0548
+   ],
+   "six_regions": [
+    0.0292,
+    0.013,
+    0.0503
+   ],
+   "two_groups": [
+    0.0121,
+    0.0043,
+    0.0208
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0074,
+    0.0016,
+    0.0131
+   ],
+   "no_borders_beyond_sides": [
+    0.009,
+    0.0024,
+    0.0149
+   ],
+   "reach_chosen_km": {
+    "300": 50
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0074,
+    0.0016,
+    0.0131
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.017,
+    -0.0324,
+    -0.0057
+   ],
+   "two_groups_beyond_one": [
+    0.0121,
+    0.0043,
+    0.0208
+   ],
+   "three_groups_beyond_two": [
+    0.0056,
+    -0.0007,
+    0.0137
+   ],
+   "groups_accepted": 2,
+   "smoothed_groups_accepted": 2
+  },
+  "no fitting voice within 50 km of a held-out one": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 3294,
+   "no_borders": [
+    0.0347,
+    0.0205,
+    0.0516
+   ],
+   "six_regions": [
+    0.0286,
+    0.0126,
+    0.0493
+   ],
+   "two_groups": [
+    0.0125,
+    0.0036,
+    0.0227
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0061,
+    0.0001,
+    0.0117
+   ],
+   "no_borders_beyond_sides": [
+    0.0074,
+    0.0008,
+    0.0132
+   ],
+   "reach_chosen_km": {
+    "300": 47,
+    "600": 3
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0069,
+    0.0007,
+    0.0129
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0161,
+    -0.0294,
+    -0.0063
+   ],
+   "two_groups_beyond_one": [
+    0.0125,
+    0.0036,
+    0.0227
+   ],
+   "three_groups_beyond_two": [
+    0.0016,
+    -0.0013,
+    0.0051
+   ],
+   "groups_accepted": 2,
+   "smoothed_groups_accepted": 2
+  },
+  "no fitting voice within 100 km of a held-out one": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 3144,
+   "no_borders": [
+    0.0277,
+    0.0167,
+    0.0393
+   ],
+   "six_regions": [
+    0.0274,
+    0.0122,
+    0.0464
+   ],
+   "two_groups": [
+    0.0102,
+    0.0032,
+    0.0177
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0003,
+    -0.0102,
+    0.0078
+   ],
+   "no_borders_beyond_sides": [
+    0.0014,
+    -0.0091,
+    0.0098
+   ],
+   "reach_chosen_km": {
+    "300": 21,
+    "600": 29
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0038,
+    -0.0056,
+    0.0113
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0172,
+    -0.0299,
+    -0.0071
+   ],
+   "two_groups_beyond_one": [
+    0.0102,
+    0.0032,
+    0.0177
+   ],
+   "three_groups_beyond_two": [
+    0.0025,
+    -0.0004,
+    0.0058
+   ],
+   "groups_accepted": 2,
+   "smoothed_groups_accepted": 2
+  },
+  "no fitting voice within 150 km of a held-out one": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 2946,
+   "no_borders": [
+    0.0254,
+    0.014,
+    0.0374
+   ],
+   "six_regions": [
+    0.0268,
+    0.0111,
+    0.0465
+   ],
+   "two_groups": [
+    0.0064,
+    -0.0011,
+    0.0149
+   ],
+   "no_borders_beyond_six_regions": [
+    -0.0014,
+    -0.0142,
+    0.0077
+   ],
+   "no_borders_beyond_sides": [
+    -0.0007,
+    -0.0137,
+    0.0097
+   ],
+   "reach_chosen_km": {
+    "600": 48,
+    "1200": 2
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    -0.0002,
+    -0.0122,
+    0.0082
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0204,
+    -0.0335,
+    -0.0101
+   ],
+   "two_groups_beyond_one": [
+    0.0064,
+    -0.0011,
+    0.0149
+   ],
+   "three_groups_beyond_two": [
+    0.0032,
+    -0.0001,
+    0.0064
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 2
+  },
+  "no fitting voice within 250 km of a held-out one": {
+   "voices_scored": 3431,
+   "voices_fitted_on_average": 2464,
+   "no_borders": [
+    0.0201,
+    0.0081,
+    0.0316
+   ],
+   "six_regions": [
+    0.0228,
+    0.0067,
+    0.0422
+   ],
+   "two_groups": [
+    0.0051,
+    -0.0038,
+    0.0139
+   ],
+   "no_borders_beyond_six_regions": [
+    -0.0027,
+    -0.0159,
+    0.0074
+   ],
+   "no_borders_beyond_sides": [
+    -0.005,
+    -0.0178,
+    0.0053
+   ],
+   "reach_chosen_km": {
+    "300": 1,
+    "600": 35,
+    "1200": 14
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    -0.0054,
+    -0.0164,
+    0.0036
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0177,
+    -0.0306,
+    -0.007
+   ],
+   "two_groups_beyond_one": [
+    0.0051,
+    -0.0038,
+    0.0139
+   ],
+   "three_groups_beyond_two": [
+    0.0021,
+    -0.0029,
+    0.0064
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 2
+  },
+  "tiles four times the size": {
+   "voices_scored": 3553,
+   "voices_fitted_on_average": 3393,
+   "no_borders": [
+    0.0272,
+    0.0129,
+    0.0423
+   ],
+   "six_regions": [
+    0.0252,
+    0.0076,
+    0.0486
+   ],
+   "two_groups": [
+    0.0067,
+    -0.002,
+    0.0165
+   ],
+   "no_borders_beyond_six_regions": [
+    0.002,
+    -0.0087,
+    0.0097
+   ],
+   "no_borders_beyond_sides": [
+    0.0016,
+    -0.0092,
+    0.0094
+   ],
+   "reach_chosen_km": {
+    "300": 44,
+    "600": 5
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0039,
+    -0.0054,
+    0.0108
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0185,
+    -0.0343,
+    -0.0058
+   ],
+   "two_groups_beyond_one": [
+    0.0067,
+    -0.002,
+    0.0165
+   ],
+   "three_groups_beyond_two": [
+    0.0022,
+    -0.0029,
+    0.0077
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 2
+  },
+  "tiles four times the size and bordering hexagons left out": {
+   "voices_scored": 3553,
+   "voices_fitted_on_average": 3086,
+   "no_borders": [
+    0.0232,
+    0.0098,
+    0.0374
+   ],
+   "six_regions": [
+    0.0226,
+    0.0035,
+    0.0502
+   ],
+   "two_groups": [
+    0.0041,
+    -0.0047,
+    0.0131
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0006,
+    -0.0171,
+    0.0139
+   ],
+   "no_borders_beyond_sides": [
+    -0.004,
+    -0.0211,
+    0.008
+   ],
+   "reach_chosen_km": {
+    "600": 43,
+    "1200": 6
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    -0.0144,
+    -0.0415,
+    0.0042
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0184,
+    -0.0384,
+    -0.0042
+   ],
+   "two_groups_beyond_one": [
+    0.0041,
+    -0.0047,
+    0.0131
+   ],
+   "three_groups_beyond_two": [
+    0.0042,
+    -0.0008,
+    0.0102
+   ],
+   "groups_accepted": 1,
+   "smoothed_groups_accepted": 1
+  },
+  "people merged on one shared day or a look-alike name nearby": {
+   "people": 3014,
+   "voices_scored": 3383,
+   "voices_fitted_on_average": 3350,
+   "no_borders": [
+    0.0378,
+    0.0227,
+    0.056
+   ],
+   "six_regions": [
+    0.0299,
+    0.0137,
+    0.0511
+   ],
+   "two_groups": [
+    0.014,
+    0.0051,
+    0.0241
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0079,
+    0.002,
+    0.0137
+   ],
+   "no_borders_beyond_sides": [
+    0.0097,
+    0.0031,
+    0.0158
+   ],
+   "reach_chosen_km": {
+    "300": 50
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0079,
+    0.002,
+    0.0137
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.016,
+    -0.0304,
+    -0.0056
+   ],
+   "two_groups_beyond_one": [
+    0.014,
+    0.0051,
+    0.0241
+   ],
+   "three_groups_beyond_two": [
+    0.0063,
+    0.0002,
+    0.0142
+   ],
+   "groups_accepted": 3,
+   "smoothed_groups_accepted": 2
+  },
+  "people merged on one shared day within 5 km, or a look-alike name": {
+   "people": 2993,
+   "voices_scored": 3364,
+   "voices_fitted_on_average": 3332,
+   "no_borders": [
+    0.0381,
+    0.023,
+    0.0562
+   ],
+   "six_regions": [
+    0.0302,
+    0.0141,
+    0.0512
+   ],
+   "two_groups": [
+    0.0142,
+    0.0057,
+    0.0241
+   ],
+   "no_borders_beyond_six_regions": [
+    0.0079,
+    0.0019,
+    0.0137
+   ],
+   "no_borders_beyond_sides": [
+    0.01,
+    0.0033,
+    0.0162
+   ],
+   "reach_chosen_km": {
+    "300": 50
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.0079,
+    0.0019,
+    0.0137
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.016,
+    -0.0287,
+    -0.0062
+   ],
+   "two_groups_beyond_one": [
+    0.0142,
+    0.0057,
+    0.0241
+   ],
+   "three_groups_beyond_two": [
+    0.0063,
+    0.0012,
+    0.0123
+   ],
+   "groups_accepted": 4,
+   "smoothed_groups_accepted": 2
+  },
+  "files dropped at a likeness of 0.7, and the experiment's twenty": {
+   "voices_scored": 3335,
+   "voices_fitted_on_average": 3295,
+   "no_borders": [
+    0.0369,
+    0.0215,
+    0.0553
+   ],
+   "six_regions": [
+    0.0299,
+    0.0134,
+    0.0513
+   ],
+   "two_groups": [
+    0.0143,
+    0.0047,
+    0.0253
+   ],
+   "no_borders_beyond_six_regions": [
+    0.007,
+    0.0015,
+    0.0123
+   ],
+   "no_borders_beyond_sides": [
+    0.0086,
+    0.0024,
+    0.0144
+   ],
+   "reach_chosen_km": {
+    "300": 50
+   },
+   "reach_fixed_at_300_km_beyond_six_regions": [
+    0.007,
+    0.0015,
+    0.0123
+   ],
+   "two_groups_beyond_six_regions": [
+    -0.0156,
+    -0.0285,
+    -0.0057
+   ],
+   "two_groups_beyond_one": [
+    0.0143,
+    0.0047,
+    0.0253
+   ],
+   "three_groups_beyond_two": [
+    0.0044,
+    0.0002,
+    0.0093
+   ],
+   "groups_accepted": 3,
+   "smoothed_groups_accepted": 2
+  }
+ },
+ "groups_accepted_across_deals": {
+  "sets_of_five_deals": 20,
+  "planned_cut_groups_accepted": {
+   "1": 1,
+   "2": 6,
+   "3": 1,
+   "4": 11,
+   "6": 1
+  },
+  "smoothed_cut_groups_accepted": {
+   "2": 18,
+   "3": 2
+  }
+ },
+ "borrowed_calls": [
+  {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    -0.0057,
+    -0.0081,
+    -0.0033
+   ]
+  },
+  {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    -0.0038,
+    -0.0068,
+    -0.0012
+   ]
+  },
+  {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    -0.0033,
+    -0.0048,
+    -0.0017
+   ]
+  }
+ ]
+}
