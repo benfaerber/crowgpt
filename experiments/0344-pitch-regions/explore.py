@@ -1,10 +1,9 @@
 """Not in the plan, run after the planned result: what the deeper cuts separate, and how they compare with no borders."""
 
 import json
-from collections import Counter
 
 import numpy as np
-from pitchmap import HERE, PitchRecordings, SmoothCut, SmoothDrawn, hertz  # isort: skip
+from pitchmap import HERE, PitchRecordings, SmoothCut, SmoothDrawn, hertz, states_by_people  # isort: skip
 
 from hexvoices import HexGrid
 from rivals import SIDES, Borderless, HandDrawn
@@ -43,11 +42,7 @@ class DeeperCuts:
                     "people": len(np.unique(r.all.person[mine == g])),
                     "hexagons": int((labels == g).sum()),
                     "pitch_hz": round(hertz(r.level + float(self.voices.values[voice == g].mean()))),
-                    "states_by_people": dict(
-                        Counter(
-                            s for s, _ in {(s, p) for s, p in zip(r.all.state[mine == g], r.all.person[mine == g]) if s}
-                        ).most_common(6)
-                    ),
+                    "states_by_people": states_by_people(r.all.state[mine == g], r.all.person[mine == g], 6),
                 }
                 for g in range(k)
             ]

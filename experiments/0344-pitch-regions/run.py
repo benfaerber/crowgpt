@@ -2,10 +2,9 @@
 
 import json
 import sys
-from collections import Counter
 
 import numpy as np
-from pitchmap import HERE, ROOT, PitchRecordings, SmoothCut, SmoothDrawn, hertz  # isort: skip
+from pitchmap import HERE, ROOT, PitchRecordings, SmoothCut, SmoothDrawn, hertz, states_by_people  # isort: skip
 
 from borders import Borders
 from contrasts import AcrossArchives, Neighbours, PickedByEye
@@ -116,7 +115,6 @@ class Study:
         out = []
         for g in range(int(labels.max()) + 1):
             here, full = mine == g, labels == g
-            states = Counter(s for s, _ in {(s, p) for s, p in zip(r.all.state[here], r.all.person[here]) if s})
             out.append(
                 {
                     "group": g,
@@ -124,7 +122,7 @@ class Study:
                     "hexagons": int(full.sum()),
                     "settled_hexagons": int((settled[full] >= SETTLED).sum()),
                     "pitch_hz": round(hertz(r.level + float(self.voices.values[voice_group == g].mean()))),
-                    "states_by_people": dict(states.most_common(8)),
+                    "states_by_people": states_by_people(r.all.state[here], r.all.person[here]),
                 }
             )
         return out

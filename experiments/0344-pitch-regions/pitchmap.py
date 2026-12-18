@@ -2,6 +2,7 @@
 
 import pickle
 import sys
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -20,6 +21,12 @@ REACH_KM = SmoothCut.REACH
 
 def hertz(semitones):
     return float(440 * 2 ** (semitones / 12))
+
+
+def states_by_people(state, person, most=8):
+    """How many people recorded in each state, most first, ties by name."""
+    tally = Counter(s for s, _ in {(s, p) for s, p in zip(state, person) if s})
+    return dict(sorted(tally.items(), key=lambda item: (-item[1], item[0]))[:most])
 
 
 class PitchRecordings:
