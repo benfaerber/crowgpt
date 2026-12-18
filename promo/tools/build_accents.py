@@ -230,6 +230,8 @@ class Checked:
     def __init__(self, hexagons, regions, places):
         gap = regions.found["comb tracker, semitones"]
         outside = json.loads((VOICES / "outside.json").read_text())["west_minus_east"]
+        checked = json.loads((VOICES / "audit" / "outside-audit.json").read_text())
+        low, high = checked["as_published"]["welch"]["interval"]
         results = json.loads((VOICES / "results.json").read_text())
         overlap = Overlap(hexagons.recordings)
         pitch = json.loads((PLACES / "results.json").read_text())
@@ -253,8 +255,8 @@ class Checked:
             "accent.recordings": results["counts"]["recordings"],
             "accent.people": results["counts"]["people"],
             "accent.outside.gap": round(-outside["gap_semitones"], 1),
-            "accent.outside.low": round(-outside["high"], 1),
-            "accent.outside.high": round(-outside["low"], 1),
+            "accent.outside.low": round(-high, 1),
+            "accent.outside.high": round(-low, 1),
             "accent.outside.west": outside["people_west"],
             "accent.outside.east": outside["people_east"],
             "accent.pitch.share": round(100 * pitch["left_out_places"]["skill"]["no borders"][0]),

@@ -389,16 +389,16 @@
       "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
     },
     "accent.outside.low": {
-      "value": 0.9,
-      "text": "0.9",
+      "value": 0.8,
+      "text": "0.8",
       "about": "Lower end of that gap's 95% interval",
-      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+      "source": "experiments/0331-regional-voices/audit/outside-audit.json · as_published.welch.interval (−2.53 to −0.84), a t interval allowing unequal spread; the audit found the experiment's own interval (−2.50 to −0.89) a little narrow with 12 western people; checked by tools/build_accents.py"
     },
     "accent.outside.high": {
       "value": 2.5,
       "text": "2.5",
       "about": "Upper end of that gap's 95% interval",
-      "source": "experiments/0331-regional-voices/outside.json (−1.68 semitones, 95% interval −2.50 to −0.89), checked by tools/build_accents.py"
+      "source": "experiments/0331-regional-voices/audit/outside-audit.json · as_published.welch.interval (−2.53 to −0.84), a t interval allowing unequal spread; the audit found the experiment's own interval (−2.50 to −0.89) a little narrow with 12 western people; checked by tools/build_accents.py"
     },
     "accent.outside.west": {
       "value": 12,

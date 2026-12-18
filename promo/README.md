@@ -176,9 +176,10 @@ the likely next two). The story stays on one page.
 `accents.html` is the first page about the crows instead of the models: western
 American Crows call about 1.3 semitones lower than eastern ones, and four more
 places sound lower or higher than what surrounds them. The measurements are
-experiments 0326 (the West–East gap, audited), 0331 (seven measures at once, and
-the check against an archive held out of both) and 0344 (pitch alone, each place
-tested in the two archives separately).
+experiments 0326 (the West–East gap), 0331 (seven measures at once, and the
+check against an archive held out of both) and 0344 (pitch alone, each place
+tested in the two archives separately). All three were audited by a separate
+agent, and the page's figures follow the audits where they differ.
 
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
 (coastlines, one row per 105 km hexagon with the place it belongs to, each
@@ -195,15 +196,19 @@ wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
 phone width, where the names stack under the map, and does not move at all
 under reduced motion).
 
-Five things the page is careful about, which an edit should keep:
+Six things the page is careful about, which an edit should keep:
 
 - It says **accent**, and says why not dialect: nothing here shows the crows
   learn it.
 - It names **places, not groups, and draws no borders**. 0344 found that five
   places differ from their neighbours in both archives and that none has an
   outline that stays put when the recordists are redrawn; a map with no borders
-  predicts a new place better than any set of them. A name on the map is a part
-  of a slope, and the rest of the East is the level the others differ from.
+  predicts a new place at least as well as any set of plain groups. The rest of
+  the East is the level the others differ from.
+- It does **not say the change is gradual, or that there are only two
+  voices**. 0331's audit found that neither follows: too few recordists live
+  near the West–East line to tell a sharp edge from a slope, and the test that
+  counted two groups could not have seen a third.
 - Each place's figure is measured on **the recordists its label lights up**.
   The audit of 0344 caught the coast quoting a slightly different set (1.19
   where the lit regions give 1.35), which is why `handdrawn.json` exists.
