@@ -1,0 +1,120 @@
+{
+  "records": 335,
+  "primary": {
+    "callers": 24,
+    "groups": 9,
+    "pairs": 49,
+    "strata": 28,
+    "mean": 0.6388888888888888,
+    "log_ratio": 0.03574759579385863,
+    "above": 15,
+    "ties": 1
+  },
+  "tests": {
+    "caller": {
+      "score": [
+        0.46875,
+        0.8020833333333334
+      ],
+      "log_ratio": [
+        -0.20974458744036506,
+        0.2914219333133503
+      ]
+    },
+    "group": {
+      "score": [
+        0.4583333333333333,
+        0.8796296296296295
+      ],
+      "log_ratio": [
+        -0.2305283354282835,
+        0.4026297067913007
+      ]
+    },
+    "p": 0.06415,
+    "null_mean": 0.5000553847136802
+  },
+  "checks": {
+    "care": {
+      "callers": 1,
+      "groups": 1,
+      "pairs": 1,
+      "strata": 1,
+      "mean": 1.0,
+      "log_ratio": 0.07522342211759409,
+      "above": 1,
+      "ties": 0
+    },
+    "contact": {
+      "callers": 8,
+      "groups": 6,
+      "pairs": 16,
+      "strata": 8,
+      "mean": 0.6875,
+      "log_ratio": -0.03588453320009159,
+      "above": 5,
+      "ties": 1
+    },
+    "greeting": {
+      "callers": 19,
+      "groups": 8,
+      "pairs": 32,
+      "strata": 19,
+      "mean": 0.5964912280701755,
+      "log_ratio": 0.036618113413965814,
+      "above": 10,
+      "ties": 1
+    },
+    "same_sex": {
+      "callers": 18,
+      "groups": 8,
+      "pairs": 27,
+      "strata": 19,
+      "mean": 0.4398148148148148,
+      "log_ratio": -0.21105150677717438,
+      "above": 8,
+      "ties": 0
+    },
+    "same_day": {
+      "callers": 9,
+      "groups": 6,
+      "pairs": 9,
+      "strata": 9,
+      "mean": 0.6666666666666666,
+      "log_ratio": 0.09980485595215288,
+      "above": 6,
+      "ties": 0
+    },
+    "adult": {
+      "callers": 13,
+      "groups": 7,
+      "pairs": 18,
+      "strata": 14,
+      "mean": 0.6282051282051283,
+      "log_ratio": 0.10015813928779788,
+      "above": 8,
+      "ties": 0
+    },
+    "no_shared_dates_or_recipients": {
+      "callers": 15,
+      "groups": 8,
+      "pairs": 30,
+      "strata": 18,
+      "mean": 0.5166666666666667,
+      "log_ratio": -0.2613716127019548,
+      "above": 7,
+      "ties": 2
+    },
+    "any_age_gap": {
+      "callers": 28,
+      "groups": 9,
+      "pairs": 65,
+      "strata": 35,
+      "mean": 0.6914682539682538,
+      "log_ratio": 0.08675508097092931,
+      "above": 19,
+      "ties": 1
+    }
+  },
+  "passes": false
+}
