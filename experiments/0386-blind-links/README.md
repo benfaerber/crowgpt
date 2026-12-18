@@ -44,6 +44,19 @@ onset right. Two of the exact matches are short group marks and six
 are true partner pairs. Average precision rises slightly from
 .147/.173 to .154/.174. Neither planned criterion passes.
 
+## Additional recordings
+
+On [ten more dates](additional.json) the primary augmentation got
+23/88 exact timed pairs compared with 21/88 at baseline (change
++2.3 points, paired date interval −7.2 to +8.0). Adding the
+natural-context tracks as well got 28/88. The primary relationship
+graph put a mate first for **four of 16** birds, versus five with
+0374 and nine with marked participants. Error-only and confirmed
+contributions each gave six, with the original full denominators.
+Unconfirmed contributions include [unreviewed time](../0358-unheard-dates/).
+The primary graph scored 81.2% against same-sex rivals but did not
+pass the first-choice test (p = .137).
+
 ## Reproduction
 
 After 0374 and 0385 run `support.py`, then `run.py`, using the 0374

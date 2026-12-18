@@ -8,7 +8,7 @@ sounds. Nothing here requires all three to be vocal at the same instant.
 
 [Plan](PLAN.md) · [Results](results.json) · [Two-bird model](../0362-mixture-listener/README.md)
 
-## What changed
+## Recovering three names
 
 0369 often found two valid names in larger groups. We kept the 0362
 classifiers frozen, passed them each whole mark and took their three
@@ -67,8 +67,31 @@ then files per common pair, then common pairs.
 
 The observer could also have missed a quiet participant. Shared birds,
 recording conditions and the observer limit generalization. Both
-primary comparisons cleared their development criteria. The additional
-calendar in 0358 is reserved for a separate check.
+primary comparisons cleared their development criteria. The 0358 calendar
+provides a separate check.
+
+## Additional recordings
+
+On [the separate dates](additional.json), **24 of 50** triples
+were exactly identified and 48 had at least two names right.
+Single-call training got 15 exact. With seven dates weighted
+equally, exact recovery was 50.2% (38.4–61.8%) against 14.7%
+for within-date shuffling, adjusted p = .0001. Mixed training
+recovered all three names in 13/27 in A and 11/23 in B.
+
+Given the shared pair, picking the triple over the double had
+40 wins in 50 contrasts across nine common pairs. The weighted
+score was 80.3% (74.7–100%, adjusted p = .0304) versus 63.2%
+for duration. Only five contrasts came from A. The planned
+directions repeated in both colonies, with the pooled intervals
+above their references. This small sample does not settle the
+comparison to duration. With two candidate outsiders supplied,
+the assignments were right in 68/72 comparisons. There were
+only 42 distinct marks behind those comparisons.
+
+Among other group sizes the model got all names on 63/97
+doubles, 8/21 quadruples, 3/7 groups of five and 0/2 groups of
+six. The doubles here use a less restrictive span rule than 0358.
 
 ## Reproduce
 
@@ -80,3 +103,7 @@ to score the separate dates.
 crowgpt/.venv/bin/python experiments/0373-third-voice/chorus_predict.py
 pipelines/representation/.venv-birdnet/bin/python experiments/0373-third-voice/run.py
 ```
+
+**What changed.** Use the mixed network as a baseline for identifying
+a third participant when the group is marked. The ability to name
+three birds does not establish a way of counting them from sound.

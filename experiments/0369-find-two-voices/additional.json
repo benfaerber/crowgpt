@@ -1,0 +1,1255 @@
+{
+  "hours": 17.22199579833333,
+  "2020": {
+    "hours": 10.4080423725,
+    "mixed": {
+      "all": {
+        "reference": 57,
+        "n": 828,
+        "time_match": 39,
+        "both_right": 22,
+        "one_right_only": 17,
+        "precision": 0.026570048309178744,
+        "recall": 0.38596491228070173,
+        "average_precision": 0.029679270716556443,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 74,
+        "mate_both": 7,
+        "protected_ref": 48,
+        "protected_time": 33,
+        "protected_both": 19,
+        "unmatched": {
+          "unreviewed": 432,
+          "chorus": 60,
+          "overlap_or_duplicate": 132,
+          "song": 163,
+          "no_overlap_with_annotation": 1,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 57,
+        "n": 42,
+        "time_match": 4,
+        "both_right": 3,
+        "one_right_only": 1,
+        "precision": 0.07142857142857142,
+        "recall": 0.05263157894736842,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 4,
+        "mate_both": 0,
+        "protected_ref": 48,
+        "protected_time": 4,
+        "protected_both": 3,
+        "unmatched": {
+          "unreviewed": 32,
+          "chorus": 4,
+          "overlap_or_duplicate": 1,
+          "song": 1
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          24,
+          35,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.0,
+          0.21052631578947367
+        ],
+        "nonempty": 19996
+      },
+      "recall_interval": {
+        "bounds": [
+          0.0,
+          0.07547169811320754
+        ],
+        "nonempty": 20000
+      }
+    },
+    "detection_only": {
+      "all": {
+        "reference": 57,
+        "n": 828,
+        "time_match": 39,
+        "both_right": 22,
+        "one_right_only": 17,
+        "precision": 0.026570048309178744,
+        "recall": 0.38596491228070173,
+        "average_precision": 0.03641927339258926,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 74,
+        "mate_both": 7,
+        "protected_ref": 48,
+        "protected_time": 33,
+        "protected_both": 19,
+        "unmatched": {
+          "unreviewed": 432,
+          "song": 163,
+          "chorus": 60,
+          "overlap_or_duplicate": 132,
+          "no_overlap_with_annotation": 1,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 57,
+        "n": 42,
+        "time_match": 4,
+        "both_right": 3,
+        "one_right_only": 1,
+        "precision": 0.07142857142857142,
+        "recall": 0.05263157894736842,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 5,
+        "mate_both": 1,
+        "protected_ref": 48,
+        "protected_time": 4,
+        "protected_both": 3,
+        "unmatched": {
+          "unreviewed": 30,
+          "song": 5,
+          "chorus": 2,
+          "overlap_or_duplicate": 1
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          34,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.0,
+          0.4
+        ],
+        "nonempty": 19997
+      },
+      "recall_interval": {
+        "bounds": [
+          0.0,
+          0.15384615384615385
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone": {
+      "all": {
+        "reference": 57,
+        "n": 828,
+        "time_match": 39,
+        "both_right": 13,
+        "one_right_only": 23,
+        "precision": 0.01570048309178744,
+        "recall": 0.22807017543859648,
+        "average_precision": 0.013173897655482767,
+        "matched_no_name": 3,
+        "mate_ref": 17,
+        "mate_nominated": 72,
+        "mate_both": 3,
+        "protected_ref": 48,
+        "protected_time": 33,
+        "protected_both": 12,
+        "unmatched": {
+          "unreviewed": 432,
+          "chorus": 60,
+          "song": 163,
+          "overlap_or_duplicate": 132,
+          "no_overlap_with_annotation": 1,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 57,
+        "n": 42,
+        "time_match": 4,
+        "both_right": 3,
+        "one_right_only": 1,
+        "precision": 0.07142857142857142,
+        "recall": 0.05263157894736842,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 6,
+        "mate_both": 0,
+        "protected_ref": 48,
+        "protected_time": 4,
+        "protected_both": 3,
+        "unmatched": {
+          "unreviewed": 30,
+          "chorus": 6,
+          "song": 2
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          0,
+          0
+        ],
+        [
+          24,
+          34,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.0,
+          0.08653846153846154
+        ],
+        "nonempty": 19949
+      },
+      "recall_interval": {
+        "bounds": [
+          0.0,
+          0.11320754716981132
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone_same_times": {
+      "all": {
+        "reference": 57,
+        "n": 828,
+        "time_match": 39,
+        "both_right": 13,
+        "one_right_only": 23,
+        "precision": 0.01570048309178744,
+        "recall": 0.22807017543859648,
+        "average_precision": 0.010133843323525672,
+        "matched_no_name": 3,
+        "mate_ref": 17,
+        "mate_nominated": 72,
+        "mate_both": 3,
+        "protected_ref": 48,
+        "protected_time": 33,
+        "protected_both": 12,
+        "unmatched": {
+          "unreviewed": 432,
+          "chorus": 60,
+          "overlap_or_duplicate": 132,
+          "song": 163,
+          "no_overlap_with_annotation": 1,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 57,
+        "n": 42,
+        "time_match": 4,
+        "both_right": 1,
+        "one_right_only": 3,
+        "precision": 0.023809523809523808,
+        "recall": 0.017543859649122806,
+        "matched_no_name": 0,
+        "mate_ref": 17,
+        "mate_nominated": 7,
+        "mate_both": 0,
+        "protected_ref": 48,
+        "protected_time": 4,
+        "protected_both": 1,
+        "unmatched": {
+          "unreviewed": 32,
+          "chorus": 4,
+          "overlap_or_duplicate": 1,
+          "song": 1
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          0,
+          1
+        ],
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          24,
+          35,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.0,
+          0.028037383177570093
+        ],
+        "nonempty": 19996
+      },
+      "recall_interval": {
+        "bounds": [
+          0.0,
+          0.03773584905660377
+        ],
+        "nonempty": 20000
+      }
+    }
+  },
+  "2022": {
+    "hours": 6.813953425833334,
+    "mixed": {
+      "all": {
+        "reference": 38,
+        "n": 285,
+        "time_match": 33,
+        "both_right": 25,
+        "one_right_only": 8,
+        "precision": 0.08771929824561403,
+        "recall": 0.6578947368421053,
+        "average_precision": 0.23181696920376407,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 28,
+        "mate_both": 2,
+        "protected_ref": 14,
+        "protected_time": 13,
+        "protected_both": 12,
+        "unmatched": {
+          "overlap_or_duplicate": 135,
+          "chorus": 61,
+          "song": 55,
+          "no_overlap_with_annotation": 1
+        }
+      },
+      "retained": {
+        "reference": 38,
+        "n": 28,
+        "time_match": 11,
+        "both_right": 10,
+        "one_right_only": 1,
+        "precision": 0.35714285714285715,
+        "recall": 0.2631578947368421,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 2,
+        "mate_both": 1,
+        "protected_ref": 14,
+        "protected_time": 7,
+        "protected_both": 7,
+        "unmatched": {
+          "overlap_or_duplicate": 8,
+          "chorus": 9
+        }
+      },
+      "date_rows": [
+        [
+          8,
+          7,
+          2,
+          2
+        ],
+        [
+          19,
+          12,
+          3,
+          4
+        ],
+        [
+          11,
+          9,
+          5,
+          5
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.25,
+          0.5555555555555556
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.15789473684210525,
+          0.45454545454545453
+        ],
+        "nonempty": 20000
+      }
+    },
+    "detection_only": {
+      "all": {
+        "reference": 38,
+        "n": 285,
+        "time_match": 33,
+        "both_right": 25,
+        "one_right_only": 8,
+        "precision": 0.08771929824561403,
+        "recall": 0.6578947368421053,
+        "average_precision": 0.16767655871374526,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 28,
+        "mate_both": 2,
+        "protected_ref": 14,
+        "protected_time": 13,
+        "protected_both": 12,
+        "unmatched": {
+          "overlap_or_duplicate": 135,
+          "chorus": 61,
+          "song": 55,
+          "no_overlap_with_annotation": 1
+        }
+      },
+      "retained": {
+        "reference": 38,
+        "n": 28,
+        "time_match": 8,
+        "both_right": 6,
+        "one_right_only": 2,
+        "precision": 0.21428571428571427,
+        "recall": 0.15789473684210525,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 2,
+        "mate_both": 0,
+        "protected_ref": 14,
+        "protected_time": 5,
+        "protected_both": 4,
+        "unmatched": {
+          "overlap_or_duplicate": 13,
+          "chorus": 7
+        }
+      },
+      "date_rows": [
+        [
+          8,
+          10,
+          1,
+          2
+        ],
+        [
+          19,
+          6,
+          1,
+          2
+        ],
+        [
+          11,
+          12,
+          4,
+          4
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.1,
+          0.3333333333333333
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.05263157894736842,
+          0.36363636363636365
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone": {
+      "all": {
+        "reference": 38,
+        "n": 285,
+        "time_match": 33,
+        "both_right": 21,
+        "one_right_only": 12,
+        "precision": 0.07368421052631578,
+        "recall": 0.5526315789473685,
+        "average_precision": 0.1375836340099747,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 20,
+        "mate_both": 1,
+        "protected_ref": 14,
+        "protected_time": 13,
+        "protected_both": 12,
+        "unmatched": {
+          "overlap_or_duplicate": 135,
+          "chorus": 61,
+          "song": 55,
+          "no_overlap_with_annotation": 1
+        }
+      },
+      "retained": {
+        "reference": 38,
+        "n": 28,
+        "time_match": 8,
+        "both_right": 7,
+        "one_right_only": 1,
+        "precision": 0.25,
+        "recall": 0.18421052631578946,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 2,
+        "mate_both": 1,
+        "protected_ref": 14,
+        "protected_time": 5,
+        "protected_both": 5,
+        "unmatched": {
+          "overlap_or_duplicate": 5,
+          "chorus": 15
+        }
+      },
+      "date_rows": [
+        [
+          8,
+          4,
+          1,
+          1
+        ],
+        [
+          19,
+          18,
+          4,
+          5
+        ],
+        [
+          11,
+          6,
+          2,
+          2
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.2222222222222222,
+          0.3333333333333333
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.125,
+          0.21052631578947367
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone_same_times": {
+      "all": {
+        "reference": 38,
+        "n": 285,
+        "time_match": 33,
+        "both_right": 21,
+        "one_right_only": 12,
+        "precision": 0.07368421052631578,
+        "recall": 0.5526315789473685,
+        "average_precision": 0.19753046367191415,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 20,
+        "mate_both": 1,
+        "protected_ref": 14,
+        "protected_time": 13,
+        "protected_both": 12,
+        "unmatched": {
+          "overlap_or_duplicate": 135,
+          "chorus": 61,
+          "song": 55,
+          "no_overlap_with_annotation": 1
+        }
+      },
+      "retained": {
+        "reference": 38,
+        "n": 28,
+        "time_match": 11,
+        "both_right": 9,
+        "one_right_only": 2,
+        "precision": 0.32142857142857145,
+        "recall": 0.23684210526315788,
+        "matched_no_name": 0,
+        "mate_ref": 5,
+        "mate_nominated": 3,
+        "mate_both": 1,
+        "protected_ref": 14,
+        "protected_time": 7,
+        "protected_both": 7,
+        "unmatched": {
+          "overlap_or_duplicate": 8,
+          "chorus": 9
+        }
+      },
+      "date_rows": [
+        [
+          8,
+          7,
+          2,
+          2
+        ],
+        [
+          19,
+          12,
+          3,
+          4
+        ],
+        [
+          11,
+          9,
+          4,
+          5
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.25,
+          0.4444444444444444
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.15789473684210525,
+          0.36363636363636365
+        ],
+        "nonempty": 20000
+      }
+    }
+  },
+  "pooled": {
+    "mixed": {
+      "all": {
+        "reference": 95,
+        "n": 1113,
+        "time_match": 72,
+        "both_right": 47,
+        "one_right_only": 25,
+        "precision": 0.042228212039532795,
+        "recall": 0.49473684210526314,
+        "average_precision": 0.1055694540896109,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 102,
+        "mate_both": 9,
+        "protected_ref": 62,
+        "protected_time": 46,
+        "protected_both": 31,
+        "unmatched": {
+          "overlap_or_duplicate": 267,
+          "chorus": 121,
+          "unreviewed": 432,
+          "song": 218,
+          "no_overlap_with_annotation": 2,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 95,
+        "n": 70,
+        "time_match": 15,
+        "both_right": 13,
+        "one_right_only": 2,
+        "precision": 0.18571428571428572,
+        "recall": 0.1368421052631579,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 6,
+        "mate_both": 1,
+        "protected_ref": 62,
+        "protected_time": 11,
+        "protected_both": 10,
+        "unmatched": {
+          "overlap_or_duplicate": 9,
+          "chorus": 13,
+          "unreviewed": 32,
+          "song": 1
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          24,
+          35,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          7,
+          2,
+          2
+        ],
+        [
+          19,
+          12,
+          3,
+          4
+        ],
+        [
+          11,
+          9,
+          5,
+          5
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.10883984028393966,
+          0.40625
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.09411764705882353,
+          0.23728813559322035
+        ],
+        "nonempty": 20000
+      }
+    },
+    "detection_only": {
+      "all": {
+        "reference": 95,
+        "n": 1113,
+        "time_match": 72,
+        "both_right": 47,
+        "one_right_only": 25,
+        "precision": 0.042228212039532795,
+        "recall": 0.49473684210526314,
+        "average_precision": 0.06316242576429082,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 102,
+        "mate_both": 9,
+        "protected_ref": 62,
+        "protected_time": 46,
+        "protected_both": 31,
+        "unmatched": {
+          "unreviewed": 432,
+          "song": 218,
+          "overlap_or_duplicate": 267,
+          "chorus": 121,
+          "no_overlap_with_annotation": 2,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 95,
+        "n": 70,
+        "time_match": 12,
+        "both_right": 9,
+        "one_right_only": 3,
+        "precision": 0.12857142857142856,
+        "recall": 0.09473684210526316,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 7,
+        "mate_both": 1,
+        "protected_ref": 62,
+        "protected_time": 9,
+        "protected_both": 7,
+        "unmatched": {
+          "unreviewed": 30,
+          "song": 5,
+          "overlap_or_duplicate": 14,
+          "chorus": 9
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          34,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          8,
+          10,
+          1,
+          2
+        ],
+        [
+          19,
+          6,
+          1,
+          2
+        ],
+        [
+          11,
+          12,
+          4,
+          4
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.07,
+          0.28205128205128205
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.0379746835443038,
+          0.20408163265306123
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone": {
+      "all": {
+        "reference": 95,
+        "n": 1113,
+        "time_match": 72,
+        "both_right": 34,
+        "one_right_only": 35,
+        "precision": 0.030548068283917342,
+        "recall": 0.35789473684210527,
+        "average_precision": 0.058283153218045364,
+        "matched_no_name": 3,
+        "mate_ref": 22,
+        "mate_nominated": 92,
+        "mate_both": 4,
+        "protected_ref": 62,
+        "protected_time": 46,
+        "protected_both": 24,
+        "unmatched": {
+          "overlap_or_duplicate": 267,
+          "chorus": 121,
+          "unreviewed": 432,
+          "song": 218,
+          "no_overlap_with_annotation": 2,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 95,
+        "n": 70,
+        "time_match": 12,
+        "both_right": 10,
+        "one_right_only": 2,
+        "precision": 0.14285714285714285,
+        "recall": 0.10526315789473684,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 8,
+        "mate_both": 1,
+        "protected_ref": 62,
+        "protected_time": 9,
+        "protected_both": 8,
+        "unmatched": {
+          "overlap_or_duplicate": 5,
+          "chorus": 21,
+          "unreviewed": 30,
+          "song": 2
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          0,
+          0
+        ],
+        [
+          24,
+          34,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          8,
+          4,
+          1,
+          1
+        ],
+        [
+          19,
+          18,
+          4,
+          5
+        ],
+        [
+          11,
+          6,
+          2,
+          2
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.10795176024955437,
+          0.22727272727272727
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.05194805194805195,
+          0.15625
+        ],
+        "nonempty": 20000
+      }
+    },
+    "alone_same_times": {
+      "all": {
+        "reference": 95,
+        "n": 1113,
+        "time_match": 72,
+        "both_right": 34,
+        "one_right_only": 35,
+        "precision": 0.030548068283917342,
+        "recall": 0.35789473684210527,
+        "average_precision": 0.07728742726895649,
+        "matched_no_name": 3,
+        "mate_ref": 22,
+        "mate_nominated": 92,
+        "mate_both": 4,
+        "protected_ref": 62,
+        "protected_time": 46,
+        "protected_both": 24,
+        "unmatched": {
+          "overlap_or_duplicate": 267,
+          "chorus": 121,
+          "unreviewed": 432,
+          "song": 218,
+          "no_overlap_with_annotation": 2,
+          "unknown": 1
+        }
+      },
+      "retained": {
+        "reference": 95,
+        "n": 70,
+        "time_match": 15,
+        "both_right": 10,
+        "one_right_only": 5,
+        "precision": 0.14285714285714285,
+        "recall": 0.10526315789473684,
+        "matched_no_name": 0,
+        "mate_ref": 22,
+        "mate_nominated": 10,
+        "mate_both": 1,
+        "protected_ref": 62,
+        "protected_time": 11,
+        "protected_both": 8,
+        "unmatched": {
+          "overlap_or_duplicate": 9,
+          "chorus": 13,
+          "unreviewed": 32,
+          "song": 1
+        }
+      },
+      "date_rows": [
+        [
+          22,
+          4,
+          0,
+          1
+        ],
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          24,
+          35,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          7,
+          2,
+          2
+        ],
+        [
+          19,
+          12,
+          3,
+          4
+        ],
+        [
+          11,
+          9,
+          4,
+          5
+        ]
+      ],
+      "precision_interval": {
+        "bounds": [
+          0.08045977011494253,
+          0.3235294117647059
+        ],
+        "nonempty": 20000
+      },
+      "recall_interval": {
+        "bounds": [
+          0.06666666666666667,
+          0.19642857142857142
+        ],
+        "nonempty": 20000
+      }
+    }
+  },
+  "meets_numbers": false
+}

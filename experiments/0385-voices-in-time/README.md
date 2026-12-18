@@ -38,6 +38,16 @@ proposals per hour the independent listener finds 163 correct versus
 204 for 0374. Named single-start AP also drops from .458/.515 to
 .399/.425. The independent model misses the improvement criterion.
 
+## Additional recordings
+
+On [the extra dates](additional.json), 0374 got 21/88, independent
+tracks 19/88 and natural context 20/88. The independent result,
+−2.3 percentage points relative to 0374, had a paired date interval
+of −31.6 to +6.2. Two of 12 partner guesses were confirmed.
+Development's apparent gain did not repeat. Keep the full-stream
+denominator, including the [unreviewed time](../0358-unheard-dates/)
+where the reference cannot establish success or failure.
+
 ## Reproduction
 
 After 0374, run `voice_tracks.py` with CPU PyTorch, then `run.py`

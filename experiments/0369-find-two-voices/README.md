@@ -45,7 +45,7 @@ hit by **all** target events, including those never detected.
 Resampling dates 20,000 times within colony with selections fixed
 gives 17.1–33.8% precision and 2.3–7.2% recall for the first
 shortlist. Twelve of 18 dates had a hit. Development falls short of
-both targets. The additional dates are the planned evaluation.
+both targets. The separate evaluation follows below.
 
 ## What were the other 71?
 
@@ -89,6 +89,22 @@ the peak smoothed detection score by the two largest voice
 probabilities. No partner list or expected pairing enters it.
 A model can learn the observer's ability to separate birds and
 recognize a group as easily as it can learn the acoustic event.
+
+## Additional recordings
+
+On [17.22 hours from the other ten dates](additional.json), 72
+of 95 marked groups were located among 1,113 proposals. Both names
+were right in 47 of those. Every matched group had at least one
+correct name. With the original limit, 13 of 70 proposals had both
+names right, 18.6% confirmed and 13.7% recall. Single-voice training
+got 10 of 70. The primary criteria failed.
+
+Of the 70, **32** hit intervals marked `Ignore`. The confirmed
+fraction among the other 38 was 34.2%. The subset with reviewed
+labels cannot settle performance on the missing time. The
+[neighbouring marks check](nearby_additional.json) supported both
+names for 28 of 70 in the broader sense, including 10 larger groups.
+See [0358](../0358-unheard-dates/README.md) for coverage.
 
 ## Reproduce
 

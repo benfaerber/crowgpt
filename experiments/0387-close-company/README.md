@@ -48,6 +48,18 @@ possible explanation. Results include the alternate strongest-name
 rule and clock concordance among all birds regardless of partner
 status.
 
+## Additional recordings
+
+On [the extra dates](additional.json) the short clock scored 83.0%
+for marked onsets, 76.2% for 0374 and 79.3% for 0385. The respective
+2–12 s scores were 67.0%, 63.4% and 73.1%. The main 0374 gain was
++12.8 points over the better control, with a date interval of
+−3.7 to +21.9. The secondary difference for 0385 was +6.3
+(+2.6 to +20.3). In B the 0385 short and 2–12 s clocks tied.
+Marked onsets in B gave the same 54.2% rank at every scale.
+The complete stream includes [unreviewed
+time](../0358-unheard-dates/README.md).
+
 Run `run.py` in the 0374 environment after 0385. Pass
 `--additional` for the other dates after both inputs are ready.
 

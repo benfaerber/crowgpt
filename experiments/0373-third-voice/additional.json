@@ -1,0 +1,598 @@
+{
+  "pooled": {
+    "sizes": {
+      "2": {
+        "events": 97,
+        "mixed": {
+          "all_correct": 63,
+          "mean_recall": 0.8195876288659794
+        },
+        "alone": {
+          "all_correct": 48,
+          "mean_recall": 0.7319587628865979
+        }
+      },
+      "3": {
+        "events": 50,
+        "mixed": {
+          "all_correct": 24,
+          "mean_recall": 0.8133333333333334
+        },
+        "alone": {
+          "all_correct": 15,
+          "mean_recall": 0.7133333333333334
+        }
+      },
+      "4": {
+        "events": 21,
+        "mixed": {
+          "all_correct": 8,
+          "mean_recall": 0.7976190476190477
+        },
+        "alone": {
+          "all_correct": 6,
+          "mean_recall": 0.7023809523809523
+        }
+      },
+      "5": {
+        "events": 7,
+        "mixed": {
+          "all_correct": 3,
+          "mean_recall": 0.8857142857142858
+        },
+        "alone": {
+          "all_correct": 2,
+          "mean_recall": 0.8
+        }
+      },
+      "6": {
+        "events": 2,
+        "mixed": {
+          "all_correct": 0,
+          "mean_recall": 0.6666666666666666
+        },
+        "alone": {
+          "all_correct": 0,
+          "mean_recall": 0.5833333333333334
+        }
+      }
+    },
+    "identify": {
+      "events": 50,
+      "dates": 7,
+      "exact": 0.5022366522366523,
+      "shuffle": 0.14689615104426484,
+      "excess": 0.3553405011923874,
+      "solo": 0.33533292104720674,
+      "at_least_two": 0.9711399711399711,
+      "exact_count": 24,
+      "solo_count": 15,
+      "two_count": 48,
+      "informative_dates": 7,
+      "p": 5e-05,
+      "ci": [
+        0.383982683982684,
+        0.6179653679653679
+      ],
+      "excess_ci": [
+        0.2735487632457329,
+        0.4115143357181081
+      ],
+      "holm_p": 0.0001
+    },
+    "guard": {
+      "events": 25,
+      "dates": 7,
+      "exact": 0.5059523809523809,
+      "shuffle": 0.23883928571428573,
+      "excess": 0.26711309523809523,
+      "solo": 0.3333333333333333,
+      "at_least_two": 0.9464285714285714,
+      "exact_count": 13,
+      "solo_count": 8,
+      "two_count": 23,
+      "informative_dates": 5
+    },
+    "qualified": {
+      "events": 24,
+      "dates": 6,
+      "exact": 0.5902777777777778,
+      "shuffle": 0.2786458333333333,
+      "excess": 0.3116319444444445,
+      "solo": 0.38888888888888884,
+      "at_least_two": 0.9375,
+      "exact_count": 13,
+      "solo_count": 8,
+      "two_count": 22,
+      "informative_dates": 5
+    },
+    "extra": {
+      "contrasts": 50,
+      "dates": 6,
+      "pairs": 9,
+      "files": 6,
+      "distinct_events": 45,
+      "wins": 40,
+      "ties": 0,
+      "above_half": 8,
+      "rate": 0.8033950617283951,
+      "duration": 0.6320987654320986,
+      "unconditional": 0.7472222222222222,
+      "visitor": 0.6830246913580247,
+      "p": 0.0304,
+      "ci": [
+        0.7465277777777778,
+        1.0
+      ],
+      "holm_p": 0.0304
+    },
+    "shorter_triple_post_hoc": {
+      "contrasts": 18,
+      "dates": 4,
+      "pairs": 6,
+      "files": 4,
+      "distinct_events": 24,
+      "wins": 14,
+      "ties": 0,
+      "above_half": 4,
+      "rate": 0.7083333333333334,
+      "duration": 0.0,
+      "unconditional": 0.5416666666666666,
+      "visitor": 0.7777777777777777
+    },
+    "longer_triple_post_hoc": {
+      "contrasts": 32,
+      "dates": 5,
+      "pairs": 8,
+      "files": 5,
+      "distinct_events": 37,
+      "wins": 26,
+      "ties": 0,
+      "above_half": 8,
+      "rate": 0.9015624999999999,
+      "duration": 1.0,
+      "unconditional": 0.8479166666666665,
+      "visitor": 0.5578125
+    },
+    "swap": {
+      "contrasts": 72,
+      "dates": 7,
+      "pairs": 19,
+      "files": 7,
+      "distinct_events": 42,
+      "wins": 68,
+      "ties": 0,
+      "above_half": 19,
+      "rate": 0.986111111111111
+    },
+    "swap_guard": {
+      "contrasts": 15,
+      "dates": 3,
+      "pairs": 8,
+      "files": 3,
+      "distinct_events": 13,
+      "wins": 15,
+      "ties": 0,
+      "above_half": 8,
+      "rate": 1.0
+    },
+    "swap_apart": {
+      "contrasts": 71,
+      "dates": 7,
+      "pairs": 19,
+      "files": 7,
+      "distinct_events": 42,
+      "wins": 67,
+      "ties": 0,
+      "above_half": 19,
+      "rate": 0.9860251117991056
+    },
+    "swap_guard_apart": {
+      "contrasts": 15,
+      "dates": 3,
+      "pairs": 8,
+      "files": 3,
+      "distinct_events": 13,
+      "wins": 15,
+      "ties": 0,
+      "above_half": 8,
+      "rate": 1.0
+    }
+  },
+  "A": {
+    "sizes": {
+      "2": {
+        "events": 57,
+        "mixed": {
+          "all_correct": 33,
+          "mean_recall": 0.7807017543859649
+        },
+        "alone": {
+          "all_correct": 21,
+          "mean_recall": 0.6578947368421053
+        }
+      },
+      "3": {
+        "events": 27,
+        "mixed": {
+          "all_correct": 13,
+          "mean_recall": 0.8024691358024691
+        },
+        "alone": {
+          "all_correct": 8,
+          "mean_recall": 0.7160493827160495
+        }
+      },
+      "4": {
+        "events": 9,
+        "mixed": {
+          "all_correct": 2,
+          "mean_recall": 0.75
+        },
+        "alone": {
+          "all_correct": 0,
+          "mean_recall": 0.5277777777777778
+        }
+      },
+      "5": {
+        "events": 1,
+        "mixed": {
+          "all_correct": 0,
+          "mean_recall": 0.8
+        },
+        "alone": {
+          "all_correct": 0,
+          "mean_recall": 0.6
+        }
+      },
+      "6": {
+        "events": 1,
+        "mixed": {
+          "all_correct": 0,
+          "mean_recall": 0.5
+        },
+        "alone": {
+          "all_correct": 0,
+          "mean_recall": 0.3333333333333333
+        }
+      }
+    },
+    "identify": {
+      "events": 27,
+      "dates": 4,
+      "exact": 0.5164141414141414,
+      "shuffle": 0.1372595908580757,
+      "excess": 0.37915455055606573,
+      "solo": 0.3529040404040404,
+      "at_least_two": 0.9494949494949495,
+      "exact_count": 13,
+      "solo_count": 8,
+      "two_count": 25,
+      "informative_dates": 4,
+      "p": 5e-05,
+      "ci": [
+        0.4494949494949495,
+        0.6136363636363636
+      ],
+      "excess_ci": [
+        0.3487654320987654,
+        0.4041424344454647
+      ]
+    },
+    "guard": {
+      "events": 16,
+      "dates": 4,
+      "exact": 0.5520833333333333,
+      "shuffle": 0.3207465277777778,
+      "excess": 0.23133680555555547,
+      "solo": 0.4583333333333333,
+      "at_least_two": 0.90625,
+      "exact_count": 7,
+      "solo_count": 5,
+      "two_count": 14,
+      "informative_dates": 3
+    },
+    "qualified": {
+      "events": 16,
+      "dates": 4,
+      "exact": 0.5520833333333333,
+      "shuffle": 0.3207465277777778,
+      "excess": 0.23133680555555547,
+      "solo": 0.4583333333333333,
+      "at_least_two": 0.90625,
+      "exact_count": 7,
+      "solo_count": 5,
+      "two_count": 14,
+      "informative_dates": 3
+    },
+    "extra": {
+      "contrasts": 5,
+      "dates": 3,
+      "pairs": 3,
+      "files": 3,
+      "distinct_events": 9,
+      "wins": 4,
+      "ties": 0,
+      "above_half": 2,
+      "rate": 0.6666666666666666,
+      "duration": 0.4166666666666667,
+      "unconditional": 0.6666666666666666,
+      "visitor": 0.6666666666666666,
+      "p": 0.252,
+      "ci": [
+        0.5,
+        1.0
+      ]
+    },
+    "shorter_triple_post_hoc": {
+      "contrasts": 3,
+      "dates": 3,
+      "pairs": 2,
+      "files": 3,
+      "distinct_events": 6,
+      "wins": 2,
+      "ties": 0,
+      "above_half": 1,
+      "rate": 0.5,
+      "duration": 0.0,
+      "unconditional": 0.5,
+      "visitor": 1.0
+    },
+    "longer_triple_post_hoc": {
+      "contrasts": 2,
+      "dates": 2,
+      "pairs": 2,
+      "files": 2,
+      "distinct_events": 4,
+      "wins": 2,
+      "ties": 0,
+      "above_half": 2,
+      "rate": 1.0,
+      "duration": 1.0,
+      "unconditional": 1.0,
+      "visitor": 0.5
+    },
+    "swap": {
+      "contrasts": 11,
+      "dates": 4,
+      "pairs": 9,
+      "files": 4,
+      "distinct_events": 20,
+      "wins": 11,
+      "ties": 0,
+      "above_half": 9,
+      "rate": 1.0
+    },
+    "swap_guard": {
+      "contrasts": 4,
+      "dates": 2,
+      "pairs": 4,
+      "files": 2,
+      "distinct_events": 7,
+      "wins": 4,
+      "ties": 0,
+      "above_half": 4,
+      "rate": 1.0
+    },
+    "swap_apart": {
+      "contrasts": 11,
+      "dates": 4,
+      "pairs": 9,
+      "files": 4,
+      "distinct_events": 20,
+      "wins": 11,
+      "ties": 0,
+      "above_half": 9,
+      "rate": 1.0
+    },
+    "swap_guard_apart": {
+      "contrasts": 4,
+      "dates": 2,
+      "pairs": 4,
+      "files": 2,
+      "distinct_events": 7,
+      "wins": 4,
+      "ties": 0,
+      "above_half": 4,
+      "rate": 1.0
+    }
+  },
+  "B": {
+    "sizes": {
+      "2": {
+        "events": 40,
+        "mixed": {
+          "all_correct": 30,
+          "mean_recall": 0.875
+        },
+        "alone": {
+          "all_correct": 27,
+          "mean_recall": 0.8375
+        }
+      },
+      "3": {
+        "events": 23,
+        "mixed": {
+          "all_correct": 11,
+          "mean_recall": 0.8260869565217391
+        },
+        "alone": {
+          "all_correct": 7,
+          "mean_recall": 0.7101449275362319
+        }
+      },
+      "4": {
+        "events": 12,
+        "mixed": {
+          "all_correct": 6,
+          "mean_recall": 0.8333333333333334
+        },
+        "alone": {
+          "all_correct": 6,
+          "mean_recall": 0.8333333333333334
+        }
+      },
+      "5": {
+        "events": 6,
+        "mixed": {
+          "all_correct": 3,
+          "mean_recall": 0.9
+        },
+        "alone": {
+          "all_correct": 2,
+          "mean_recall": 0.8333333333333334
+        }
+      },
+      "6": {
+        "events": 1,
+        "mixed": {
+          "all_correct": 0,
+          "mean_recall": 0.8333333333333334
+        },
+        "alone": {
+          "all_correct": 0,
+          "mean_recall": 0.8333333333333334
+        }
+      }
+    },
+    "identify": {
+      "events": 23,
+      "dates": 3,
+      "exact": 0.48333333333333334,
+      "shuffle": 0.15974489795918367,
+      "excess": 0.32358843537414966,
+      "solo": 0.3119047619047619,
+      "at_least_two": 1.0,
+      "exact_count": 11,
+      "solo_count": 7,
+      "two_count": 23,
+      "informative_dates": 3,
+      "p": 5e-05,
+      "ci": [
+        0.2,
+        0.75
+      ],
+      "excess_ci": [
+        0.12000000000000001,
+        0.4375
+      ]
+    },
+    "guard": {
+      "events": 9,
+      "dates": 3,
+      "exact": 0.4444444444444445,
+      "shuffle": 0.12962962962962962,
+      "excess": 0.3148148148148149,
+      "solo": 0.16666666666666666,
+      "at_least_two": 1.0,
+      "exact_count": 6,
+      "solo_count": 3,
+      "two_count": 9,
+      "informative_dates": 2
+    },
+    "qualified": {
+      "events": 8,
+      "dates": 2,
+      "exact": 0.6666666666666667,
+      "shuffle": 0.19444444444444445,
+      "excess": 0.4722222222222223,
+      "solo": 0.25,
+      "at_least_two": 1.0,
+      "exact_count": 6,
+      "solo_count": 3,
+      "two_count": 8,
+      "informative_dates": 2
+    },
+    "extra": {
+      "contrasts": 45,
+      "dates": 3,
+      "pairs": 6,
+      "files": 3,
+      "distinct_events": 36,
+      "wins": 36,
+      "ties": 0,
+      "above_half": 6,
+      "rate": 0.8717592592592593,
+      "duration": 0.7398148148148147,
+      "unconditional": 0.7875,
+      "visitor": 0.6912037037037037,
+      "p": 0.12635,
+      "ci": [
+        0.7944444444444445,
+        1.0
+      ]
+    },
+    "shorter_triple_post_hoc": {
+      "contrasts": 15,
+      "dates": 1,
+      "pairs": 4,
+      "files": 1,
+      "distinct_events": 18,
+      "wins": 12,
+      "ties": 0,
+      "above_half": 3,
+      "rate": 0.8125,
+      "duration": 0.0,
+      "unconditional": 0.5625,
+      "visitor": 0.6666666666666666
+    },
+    "longer_triple_post_hoc": {
+      "contrasts": 30,
+      "dates": 3,
+      "pairs": 6,
+      "files": 3,
+      "distinct_events": 33,
+      "wins": 24,
+      "ties": 0,
+      "above_half": 6,
+      "rate": 0.86875,
+      "duration": 1.0,
+      "unconditional": 0.7972222222222222,
+      "visitor": 0.5770833333333333
+    },
+    "swap": {
+      "contrasts": 61,
+      "dates": 3,
+      "pairs": 10,
+      "files": 3,
+      "distinct_events": 22,
+      "wins": 57,
+      "ties": 0,
+      "above_half": 10,
+      "rate": 0.9736111111111111
+    },
+    "swap_guard": {
+      "contrasts": 11,
+      "dates": 1,
+      "pairs": 4,
+      "files": 1,
+      "distinct_events": 6,
+      "wins": 11,
+      "ties": 0,
+      "above_half": 4,
+      "rate": 1.0
+    },
+    "swap_apart": {
+      "contrasts": 60,
+      "dates": 3,
+      "pairs": 10,
+      "files": 3,
+      "distinct_events": 22,
+      "wins": 56,
+      "ties": 0,
+      "above_half": 10,
+      "rate": 0.9734477124183007
+    },
+    "swap_guard_apart": {
+      "contrasts": 11,
+      "dates": 1,
+      "pairs": 4,
+      "files": 1,
+      "distinct_events": 6,
+      "wins": 11,
+      "ties": 0,
+      "above_half": 4,
+      "rate": 1.0
+    }
+  }
+}

@@ -10,7 +10,7 @@ ordering of the human annotations, even for nonpartners.
 [Base detector](../0356-continuous-rooks/README.md) ·
 [Pair detector](../0369-find-two-voices/README.md)
 
-## What changed
+## Combining detections
 
 We combined two ways of finding a link. For two separate detections
 beginning within a second, consider the three strongest names on each
@@ -70,6 +70,18 @@ duration than 0369. Some apparent errors include legitimate names
 from larger groups, as in 0369. These scores have too many false
 positives to treat the weights as a census.
 
+## Additional recordings
+
+On [the separate dates](additional.json), combined links
+put a mate first for **five of 16** birds. The base approach
+got six, with a date interval for the difference of −4 to +3
+birds. The written records on those dates alone gave nine.
+Rank against a candidate of the mate's sex was 79.6% versus
+71.6% at baseline. Links recorded as mistakes on their own
+got five firsts and 72.5%. They include time without an answer
+key in [0358](../0358-unheard-dates/README.md). Better pairwise
+ordering did not reliably increase the number of first choices.
+
 ## Reproduce
 
 Use the saved detections of 0356 and 0369, with the 0362 weights.
@@ -84,3 +96,8 @@ py=pipelines/representation/.venv-birdnet/bin/python
 "$py" "$d/predict.py"
 "$py" "$d/run.py"
 ```
+
+**What changed.** The weights help order relationships on some
+recordings. Keep first choice and exact event recovery separate.
+The added recordings do not support using the inferred graph as a
+substitute for individual identification.
