@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data:; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The same call, two histories · CrowGPT</title>
+<style><!-- css --></style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M2 10v4m5-7v10m5-14v18m5-16v14m5-10v6m5-8v10m5-6v2m5-3v4"/></svg>CrowGPT</div>
+  <div class="eyebrow issue">Field notes &nbsp; / &nbsp; 0506</div>
+  <nav aria-label="Notebook"><a href="#pairs">Pairs</a><a href="#overnight">Overnight</a><a href="#method">Method</a></nav>
+</header>
+<div class="intro">
+  <div>
+    <div class="eyebrow">Zebra finches &nbsp; / &nbsp; Listening and memory</div>
+    <h1>The same call, two histories</h1>
+    <p>Two birds heard the same files and faced the same choice. Their mistakes often gave away which call had earned each bird food the day before.</p>
+  </div>
+  <div class="sample"><span class="eyebrow">Previous rules</span><b>14 / 15</b><span>comparisons assigned correctly across 12 birds</span></div>
+</div>
+<noscript>Enable JavaScript to explore the calls and choices.</noscript>
+<section class="chapter" id="pairs">
+  <div class="section-title">
+    <div><div class="eyebrow">01 &nbsp; Two listeners</div><h2>Which bird learned which rule?</h2></div>
+  </div>
+  <p class="explain">A finch could wait for food or interrupt a recording. In each comparison, neither of the two call types below could pay either bird that day. The birds had different histories.</p>
+  <div class="buttons" id="modes" role="group" aria-label="Which histories to compare">
+    <button type="button" data-mode="main">Yesterday</button>
+    <button type="button" data-mode="voice">Other voices</button>
+    <button type="button" data-mode="older">Two older rules</button>
+  </div>
+  <div class="story">
+    <p id="summary" aria-live="polite"></p>
+    <label>Listener pair and current target<select id="pair"></select></label>
+  </div>
+  <div id="current"></div>
+  <div id="shared" class="pools"></div>
+  <p class="key small" id="key"></p>
+  <div class="evidence">
+    <b id="decision"></b>
+    <span id="why"></span>
+    <button type="button" class="text-action" id="mistake">See the wrong prediction</button>
+  </div>
+  <article id="same-file" class="inspect" aria-label="Selected paired file"></article>
+  <details>
+    <summary>How the assignment works</summary>
+    <p>For each bird find how often it waited on its own more recent category minus how often it waited on the other one. Average the two differences. A positive number means that the more recent rule can be assigned to the right listener. General differences in how much a bird waits and in how attractive a sound is to both birds cancel in this contrast.</p>
+    <p id="math"></p>
+    <p>These are repeated comparisons. The first tab uses 488 matches on 466 distinct filenames. It keeps each bird’s first logged encounter with that name only if the trial passed the timing checks. The same opening recording can occur under several names. Under older rules, several contrasts use the same pair of birds. Counts in this view describe the contrasts, with the pair-weighted estimates in the reports.</p>
+  </details>
+</section>
+<section class="chapter" id="overnight">
+  <div class="section-title"><div><div class="eyebrow">02 &nbsp; A separate group of listeners</div><h2>When the old rule came back</h2></div></div>
+  <p class="explain">One finch learned that distance calls could earn food. On reversal day, four new voices were exceptions. The next morning, waiting could earn food again for all eight voices. On the first return of each file, the bird interrupted 38 of 40 former exceptions but only 1 of 40 stable examples.</p>
+  <div class="buttons" role="group" id="stages" aria-label="Which presentation to show">
+    <button type="button">Reversal · first</button>
+    <button type="button">Reversal · last</button>
+    <button type="button">Return · first</button>
+    <button type="button">Return · last</button>
+  </div>
+  <p class="small" id="phase" aria-live="polite"></p>
+  <div id="pools" class="pools"></div>
+  <p class="key small">Each row is one voice label. × means interrupted. W means waited. Select any file to follow it through both days. The fourth exception has an unknown identity.</p>
+  <article id="one-file" class="inspect" aria-label="Selected distance call"></article>
+  <p class="explain">This listener was selected for the unusually large difference. Four of five listeners with matching material made more errors on former exceptions. The planned five-of-five test failed. A peck during feeder access can clear the reward flag. The log cannot establish how much a bird ate.</p>
+</section>
+<section class="chapter" id="method">
+  <div class="section-title"><div><span class="eyebrow">03 &nbsp; Reading the records</span><h2>What can we hear?</h2></div></div>
+  <div class="cautions">
+    <div><h4>An opening excerpt</h4><p>The player uses the first 650 ms or less of a source recording. Longer sequences, cut points, spacing and playback level in the apparatus remain uncertain. The display shows this excerpt’s spectrum.</p></div>
+    <div><h4>Two levels of evidence</h4><p>For 40 files here, a reference spectrum confirmed the best match among that voice’s examples. Other matches rely on the first two digits of the recording list. If the lookup fails, that file stays silent.</p></div>
+    <div><h4>A decision about food</h4><p>Each mark records a choice in a learned task. Waiting can reflect hesitation or inaction. This evidence speaks to how an animal’s experience affects its responses to sounds. It cannot tell us exactly what another bird meant.</p></div>
+  </div>
+  <p class="explain">Audio is averaged across available channels at 44.1 kHz. Each clip has its own peak level and brief fades. Slower playback lowers pitch. The time of an interruption refers to the full trial and can extend beyond the excerpt.</p>
+</section>
+<footer>
+  <h4>Further reading</h4>
+  <p><a href="../0485-finch-calendar/index.html">The calendar in their mistakes</a> &nbsp;·&nbsp; Reconstruct the same 12 listeners’ training schedules from error rates.</p>
+  <p>Local analyses 0497–0503. All computations here are retrospective. No live connection or microphone is used.</p>
+  <div id="credits"></div>
+</footer>
+</main>
+<template id="detail">
+  <div class="clip">
+    <div class="spec">
+      <img alt="">
+      <div class="freq" aria-hidden="true"><span>10 kHz</span><span>5</span><span>0</span></div>
+      <div class="cursor"></div>
+    </div>
+    <div class="transport">
+      <button class="listen" type="button">Play opening</button>
+      <span class="clock"></span>
+      <label>Speed<select aria-label="Playback speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></label>
+    </div>
+    <p class="source small"></p>
+  </div>
+  <div class="contents">
+    <div class="eyebrow entry"></div>
+    <h3 class="kind" aria-live="polite"></h3>
+    <div class="choices"></div>
+    <div class="file small"></div>
+    <div class="navfile"><button class="prev text-action" type="button">← Previous</button><button type="button" class="next text-action">Next file →</button></div>
+  </div>
+</template>
+<audio id="player" preload="none"></audio>
+<script type="application/json" id="dataset"><!-- data --></script>
+<script><!-- js --></script>
+</body>
+</html>
