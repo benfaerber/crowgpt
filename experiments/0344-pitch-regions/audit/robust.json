@@ -1,0 +1,583 @@
+{
+ "archive_levels": {
+  "hexagons_with_three_people_in_each": 117,
+  "b_minus_a_semitones": 0.201,
+  "interval_over_hexagons": [
+   0.015,
+   0.377
+  ],
+  "recordings_all_places": {
+   "A": 6.558,
+   "B": 6.8
+  },
+  "conditions_removed_recordings_all_places": {
+   "A": -0.009,
+   "B": -0.036
+  },
+  "file_formats": {
+   "A": {
+    "mp3": 6442
+   },
+   "B": {
+    "m4a": 1336,
+    "wav": 667,
+    "mp3": 314
+   }
+  },
+  "calls_measured_per_recording_median": {
+   "A": 6.0,
+   "B": 4.0
+  }
+ },
+ "two_archive_people": {
+  "people_in_both_archives": 96,
+  "their_recordings": {
+   "A": 476,
+   "B": 356
+  },
+  "recordings_with_a_same_day_same_spot_partner_in_the_other_archive": {
+   "A": 180,
+   "B": 176
+  },
+  "people_with_such_a_pair": 73,
+  "pairs": 188,
+  "pairs_within_a_quarter_semitone_as_measured": 108,
+  "paired_recordings_by_state": {
+   "Vermont": 44,
+   "South Carolina": 38,
+   "Ontario": 27,
+   "California": 26,
+   "Maryland": 18,
+   "Massachusetts": 16,
+   "Illinois": 15,
+   "Washington": 14
+  }
+ },
+ "places": {
+  "Florida": {
+   "shape": {
+    "A": {
+     "mean": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.692,
+      "low": -0.956,
+      "high": -0.423
+     },
+     "median": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.777,
+      "low": -1.193,
+      "high": -0.471
+     },
+     "trimmed mean": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.828,
+      "low": -1.121,
+      "high": -0.526
+     }
+    },
+    "B": {
+     "mean": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.622,
+      "low": -1.057,
+      "high": -0.182
+     },
+     "median": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.681,
+      "low": -1.38,
+      "high": -0.104
+     },
+     "trimmed mean": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.735,
+      "low": -1.218,
+      "high": -0.267
+     }
+    },
+    "both": {
+     "mean": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.648,
+      "low": -0.877,
+      "high": -0.421
+     },
+     "median": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.723,
+      "low": -1.138,
+      "high": -0.482
+     },
+     "trimmed mean": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.791,
+      "low": -1.045,
+      "high": -0.542
+     }
+    }
+   },
+   "shores": {
+    "recordings_in_no_state_in_the_east": 334,
+    "of_them_inside_the_place's_box": 16,
+    "people_behind_those": 13,
+    "no-state recordings left out": {
+     "A": {
+      "people": [
+       161,
+       1263
+      ],
+      "on_both_sides": 30,
+      "gap": -0.708,
+      "low": -0.964,
+      "high": -0.438
+     },
+     "B": {
+      "people": [
+       75,
+       802
+      ],
+      "on_both_sides": 11,
+      "gap": -0.646,
+      "low": -1.096,
+      "high": -0.213
+     },
+     "both": {
+      "people": [
+       229,
+       2001
+      ],
+      "on_both_sides": 41,
+      "gap": -0.667,
+      "low": -0.889,
+      "high": -0.44
+     }
+    },
+    "boxed ones counted as the place": {
+     "A": {
+      "people": [
+       165,
+       1315
+      ],
+      "on_both_sides": 31,
+      "gap": -0.708,
+      "low": -0.972,
+      "high": -0.443
+     },
+     "B": {
+      "people": [
+       79,
+       820
+      ],
+      "on_both_sides": 12,
+      "gap": -0.9,
+      "low": -1.439,
+      "high": -0.389
+     },
+     "both": {
+      "people": [
+       237,
+       2068
+      ],
+      "on_both_sides": 43,
+      "gap": -0.753,
+      "low": -1.006,
+      "high": -0.508
+     }
+    }
+   },
+   "archive_mix": {
+    "share_of_people_in_b": [
+     0.318,
+     0.384
+    ]
+   }
+  },
+  "New England, the Maritimes and Quebec": {
+   "shape": {
+    "A": {
+     "mean": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.658,
+      "low": -0.954,
+      "high": -0.379
+     },
+     "median": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.685,
+      "low": -0.988,
+      "high": -0.305
+     },
+     "trimmed mean": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.586,
+      "low": -0.824,
+      "high": -0.33
+     }
+    },
+    "B": {
+     "mean": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.549,
+      "low": -0.855,
+      "high": -0.256
+     },
+     "median": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.548,
+      "low": -0.9,
+      "high": -0.163
+     },
+     "trimmed mean": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.556,
+      "low": -0.878,
+      "high": -0.226
+     }
+    },
+    "both": {
+     "mean": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.635,
+      "low": -0.852,
+      "high": -0.42
+     },
+     "median": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.642,
+      "low": -0.905,
+      "high": -0.35
+     },
+     "trimmed mean": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.59,
+      "low": -0.789,
+      "high": -0.395
+     }
+    }
+   },
+   "shores": {
+    "recordings_in_no_state_in_the_east": 334,
+    "of_them_inside_the_place's_box": 267,
+    "people_behind_those": 92,
+    "no-state recordings left out": {
+     "A": {
+      "people": [
+       263,
+       1163
+      ],
+      "on_both_sides": 32,
+      "gap": -0.689,
+      "low": -0.994,
+      "high": -0.401
+     },
+     "B": {
+      "people": [
+       187,
+       694
+      ],
+      "on_both_sides": 15,
+      "gap": -0.584,
+      "low": -0.886,
+      "high": -0.295
+     },
+     "both": {
+      "people": [
+       435,
+       1798
+      ],
+      "on_both_sides": 44,
+      "gap": -0.667,
+      "low": -0.883,
+      "high": -0.451
+     }
+    },
+    "boxed ones counted as the place": {
+     "A": {
+      "people": [
+       307,
+       1184
+      ],
+      "on_both_sides": 42,
+      "gap": -0.703,
+      "low": -0.971,
+      "high": -0.44
+     },
+     "B": {
+      "people": [
+       204,
+       701
+      ],
+      "on_both_sides": 18,
+      "gap": -0.569,
+      "low": -0.862,
+      "high": -0.282
+     },
+     "both": {
+      "people": [
+       492,
+       1826
+      ],
+      "on_both_sides": 56,
+      "gap": -0.674,
+      "low": -0.881,
+      "high": -0.475
+     }
+    }
+   },
+   "archive_mix": {
+    "share_of_people_in_b": [
+     0.416,
+     0.368
+    ]
+   }
+  },
+  "Georgia, the Carolinas, Alabama and Tennessee": {
+   "shape": {
+    "A": {
+     "mean": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.817,
+      "low": 0.526,
+      "high": 1.106
+     },
+     "median": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.991,
+      "low": 0.573,
+      "high": 1.183
+     },
+     "trimmed mean": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.867,
+      "low": 0.58,
+      "high": 1.144
+     }
+    },
+    "B": {
+     "mean": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.613,
+      "low": 0.277,
+      "high": 0.946
+     },
+     "median": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.521,
+      "low": -0.027,
+      "high": 1.095
+     },
+     "trimmed mean": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.624,
+      "low": 0.225,
+      "high": 1.043
+     }
+    },
+    "both": {
+     "mean": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": 0.721,
+      "low": 0.486,
+      "high": 0.948
+     },
+     "median": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": 0.77,
+      "low": 0.473,
+      "high": 1.086
+     },
+     "trimmed mean": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": 0.747,
+      "low": 0.518,
+      "high": 0.974
+     }
+    }
+   },
+   "shores": {
+    "recordings_in_no_state_in_the_east": 334,
+    "of_them_inside_the_place's_box": 9,
+    "people_behind_those": 7,
+    "no-state recordings left out": {
+     "A": {
+      "people": [
+       159,
+       1264
+      ],
+      "on_both_sides": 29,
+      "gap": 0.811,
+      "low": 0.52,
+      "high": 1.098
+     },
+     "B": {
+      "people": [
+       108,
+       767
+      ],
+      "on_both_sides": 9,
+      "gap": 0.592,
+      "low": 0.24,
+      "high": 0.921
+     },
+     "both": {
+      "people": [
+       262,
+       1965
+      ],
+      "on_both_sides": 38,
+      "gap": 0.709,
+      "low": 0.484,
+      "high": 0.942
+     }
+    },
+    "boxed ones counted as the place": {
+     "A": {
+      "people": [
+       162,
+       1317
+      ],
+      "on_both_sides": 30,
+      "gap": 0.808,
+      "low": 0.523,
+      "high": 1.094
+     },
+     "B": {
+      "people": [
+       110,
+       786
+      ],
+      "on_both_sides": 9,
+      "gap": 0.61,
+      "low": 0.277,
+      "high": 0.945
+     },
+     "both": {
+      "people": [
+       267,
+       2034
+      ],
+      "on_both_sides": 39,
+      "gap": 0.715,
+      "low": 0.482,
+      "high": 0.941
+     }
+    }
+   },
+   "archive_mix": {
+    "share_of_people_in_b": [
+     0.404,
+     0.373
+    ]
+   }
+  }
+ }
+}

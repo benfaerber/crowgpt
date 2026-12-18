@@ -1,0 +1,234 @@
+{
+ "Pacific Northwest coast": {
+  "touches": [
+   1
+  ],
+  "hexagons": 23,
+  "settled_share": 0.522,
+  "hexagons_settled_between_0.75_and_0.85": 0,
+  "A": {
+   "people": [
+    243,
+    457
+   ],
+   "on_both_sides": 39,
+   "gap": 1.246,
+   "low": 0.798,
+   "high": 1.689
+  },
+  "B": {
+   "people": [
+    85,
+    205
+   ],
+   "on_both_sides": 2,
+   "gap": 1.106,
+   "low": 0.363,
+   "high": 1.821
+  },
+  "both": {
+   "people": [
+    317,
+    646
+   ],
+   "on_both_sides": 40,
+   "gap": 1.191,
+   "low": 0.804,
+   "high": 1.572
+  }
+ },
+ "The West": {
+  "touches": [
+   0
+  ],
+  "hexagons": 54,
+  "settled_share": 0.63,
+  "hexagons_settled_between_0.75_and_0.85": 22,
+  "A": {
+   "people": [
+    457,
+    243
+   ],
+   "on_both_sides": 39,
+   "gap": -1.246,
+   "low": -1.689,
+   "high": -0.798
+  },
+  "B": {
+   "people": [
+    205,
+    85
+   ],
+   "on_both_sides": 2,
+   "gap": -1.106,
+   "low": -1.821,
+   "high": -0.363
+  },
+  "both": {
+   "people": [
+    646,
+    317
+   ],
+   "on_both_sides": 40,
+   "gap": -1.191,
+   "low": -1.572,
+   "high": -0.804
+  }
+ },
+ "The broad East": {
+  "touches": [
+   3,
+   4,
+   5
+  ],
+  "hexagons": 83,
+  "settled_share": 0.349,
+  "hexagons_settled_between_0.75_and_0.85": 16,
+  "A": {
+   "people": [
+    790,
+    732
+   ],
+   "on_both_sides": 77,
+   "gap": 0.03,
+   "low": -0.162,
+   "high": 0.227
+  },
+  "B": {
+   "people": [
+    454,
+    463
+   ],
+   "on_both_sides": 31,
+   "gap": 0.062,
+   "low": -0.184,
+   "high": 0.312
+  },
+  "both": {
+   "people": [
+    1203,
+    1160
+   ],
+   "on_both_sides": 106,
+   "gap": 0.063,
+   "low": -0.097,
+   "high": 0.221
+  }
+ },
+ "Appalachia and the mid-Atlantic": {
+  "touches": [
+   2,
+   5
+  ],
+  "hexagons": 43,
+  "settled_share": 0.814,
+  "hexagons_settled_between_0.75_and_0.85": 11,
+  "A": {
+   "people": [
+    389,
+    933
+   ],
+   "on_both_sides": 48,
+   "gap": 0.729,
+   "low": 0.513,
+   "high": 0.943
+  },
+  "B": {
+   "people": [
+    255,
+    522
+   ],
+   "on_both_sides": 18,
+   "gap": 0.65,
+   "low": 0.368,
+   "high": 0.925
+  },
+  "both": {
+   "people": [
+    627,
+    1407
+   ],
+   "on_both_sides": 64,
+   "gap": 0.674,
+   "low": 0.504,
+   "high": 0.84
+  }
+ },
+ "Quebec to Nova Scotia": {
+  "touches": [
+   2
+  ],
+  "hexagons": 22,
+  "settled_share": 0.0,
+  "hexagons_settled_between_0.75_and_0.85": 4,
+  "A": {
+   "people": [
+    207,
+    790
+   ],
+   "on_both_sides": 26,
+   "gap": -0.734,
+   "low": -1.086,
+   "high": -0.418
+  },
+  "B": {
+   "people": [
+    142,
+    454
+   ],
+   "on_both_sides": 12,
+   "gap": -0.713,
+   "low": -1.09,
+   "high": -0.359
+  },
+  "both": {
+   "people": [
+    336,
+    1203
+   ],
+   "on_both_sides": 37,
+   "gap": -0.769,
+   "low": -1.032,
+   "high": -0.538
+  }
+ },
+ "Florida": {
+  "touches": [
+   2,
+   3
+  ],
+  "hexagons": 8,
+  "settled_share": 0.5,
+  "hexagons_settled_between_0.75_and_0.85": 6,
+  "A": {
+   "people": [
+    165,
+    1138
+   ],
+   "on_both_sides": 29,
+   "gap": -0.863,
+   "low": -1.115,
+   "high": -0.599
+  },
+  "B": {
+   "people": [
+    75,
+    694
+   ],
+   "on_both_sides": 10,
+   "gap": -1.046,
+   "low": -1.634,
+   "high": -0.531
+  },
+  "both": {
+   "people": [
+    233,
+    1776
+   ],
+   "on_both_sides": 39,
+   "gap": -0.905,
+   "low": -1.158,
+   "high": -0.662
+  }
+ }
+}

@@ -1,0 +1,913 @@
+{
+ "pieces_touching_only_through_an_added_edge": [
+  "The West / The broad East"
+ ],
+ "pieces drawn from one archive": {
+  "drawn from A, tested on B": {
+   "Pacific Northwest coast": {
+    "touches": [
+     "The West"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      279,
+      422
+     ],
+     "gap_semitones": 1.19,
+     "low": 0.77,
+     "high": 1.58
+    },
+    "in the other archive": {
+     "people": [
+      81,
+      181
+     ],
+     "gap_semitones": 0.98,
+     "low": 0.23,
+     "high": 1.68
+    },
+    "states_by_people": {
+     "Washington": 89,
+     "British Columbia": 76,
+     "Oregon": 63,
+     "Alaska": 16,
+     "Alberta": 6
+    }
+   },
+   "The West": {
+    "touches": [
+     "Pacific Northwest coast",
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      422,
+      1114
+     ],
+     "gap_semitones": -1.24,
+     "low": -1.5,
+     "high": -1.0
+    },
+    "in the other archive": {
+     "people": [
+      181,
+      538
+     ],
+     "gap_semitones": -1.14,
+     "low": -1.52,
+     "high": -0.76
+    },
+    "states_by_people": {
+     "California": 197,
+     "Colorado": 79,
+     "New Mexico": 29,
+     "Arizona": 25,
+     "Alberta": 22
+    }
+   },
+   "The broad East": {
+    "touches": [
+     "The West",
+     "Appalachia and the mid-Atlantic",
+     "Quebec to Nova Scotia",
+     "Florida"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      870,
+      1042
+     ],
+     "gap_semitones": 0.56,
+     "low": 0.38,
+     "high": 0.75
+    },
+    "in the other archive": {
+     "people": [
+      459,
+      558
+     ],
+     "gap_semitones": 0.58,
+     "low": 0.32,
+     "high": 0.82
+    },
+    "states_by_people": {
+     "New York": 108,
+     "Ontario": 100,
+     "Florida": 99,
+     "Texas": 96,
+     "Pennsylvania": 75
+    }
+   },
+   "Appalachia and the mid-Atlantic": {
+    "touches": [
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      319,
+      870
+     ],
+     "gap_semitones": 0.66,
+     "low": 0.42,
+     "high": 0.89
+    },
+    "in the other archive": {
+     "people": [
+      178,
+      459
+     ],
+     "gap_semitones": 0.33,
+     "low": 0.03,
+     "high": 0.63
+    },
+    "states_by_people": {
+     "Ohio": 54,
+     "North Carolina": 52,
+     "Tennessee": 39,
+     "Virginia": 37,
+     "Georgia": 26
+    }
+   },
+   "Quebec to Nova Scotia": {
+    "touches": [
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      283,
+      870
+     ],
+     "gap_semitones": -0.63,
+     "low": -0.91,
+     "high": -0.35
+    },
+    "in the other archive": {
+     "people": [
+      183,
+      459
+     ],
+     "gap_semitones": -0.72,
+     "low": -1.04,
+     "high": -0.39
+    },
+    "states_by_people": {
+     "Qu\u00e9bec": 63,
+     "Massachusetts": 58,
+     "Maine": 43,
+     "Vermont": 27,
+     "Nova Scotia": 18
+    }
+   },
+   "Florida": {
+    "touches": [
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      81,
+      870
+     ],
+     "gap_semitones": -1.24,
+     "low": -1.58,
+     "high": -0.89
+    },
+    "in the other archive": {
+     "people": [
+      23,
+      459
+     ],
+     "gap_semitones": -1.72,
+     "low": -3.13,
+     "high": -0.45
+    },
+    "states_by_people": {
+     "Florida": 76
+    }
+   }
+  },
+  "drawn from B, tested on A": {
+   "Pacific Northwest coast": {
+    "touches": [
+     "The West"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      108,
+      182
+     ],
+     "gap_semitones": 1.48,
+     "low": 0.9,
+     "high": 2.07
+    },
+    "in the other archive": {
+     "people": [
+      216,
+      444
+     ],
+     "gap_semitones": 1.22,
+     "low": 0.75,
+     "high": 1.67
+    },
+    "states_by_people": {
+     "British Columbia": 35,
+     "Alberta": 31,
+     "Washington": 25,
+     "Saskatchewan": 6,
+     "Alaska": 2
+    }
+   },
+   "The West": {
+    "touches": [
+     "Pacific Northwest coast",
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      182,
+      606
+     ],
+     "gap_semitones": -1.24,
+     "low": -1.62,
+     "high": -0.87
+    },
+    "in the other archive": {
+     "people": [
+      444,
+      990
+     ],
+     "gap_semitones": -1.03,
+     "low": -1.29,
+     "high": -0.77
+    },
+    "states_by_people": {
+     "California": 113,
+     "Oregon": 17,
+     "New Mexico": 16,
+     "Colorado": 11,
+     "Idaho": 6
+    }
+   },
+   "The broad East": {
+    "touches": [
+     "The West",
+     "Appalachia and the mid-Atlantic",
+     "Quebec to Nova Scotia"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      503,
+      512
+     ],
+     "gap_semitones": 0.12,
+     "low": -0.12,
+     "high": 0.37
+    },
+    "in the other archive": {
+     "people": [
+      806,
+      906
+     ],
+     "gap_semitones": 0.18,
+     "low": -0.02,
+     "high": 0.39
+    },
+    "states_by_people": {
+     "Ontario": 93,
+     "Texas": 75,
+     "Massachusetts": 46,
+     "Qu\u00e9bec": 46,
+     "Vermont": 43
+    }
+   },
+   "Appalachia and the mid-Atlantic": {
+    "touches": [
+     "The broad East",
+     "Florida"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      300,
+      577
+     ],
+     "gap_semitones": 0.74,
+     "low": 0.5,
+     "high": 0.97
+    },
+    "in the other archive": {
+     "people": [
+      446,
+      942
+     ],
+     "gap_semitones": 0.74,
+     "low": 0.53,
+     "high": 0.95
+    },
+    "states_by_people": {
+     "Virginia": 61,
+     "North Carolina": 44,
+     "Pennsylvania": 39,
+     "Maryland": 31,
+     "Georgia": 23
+    }
+   },
+   "Quebec to Nova Scotia": {
+    "touches": [
+     "The broad East"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      39,
+      503
+     ],
+     "gap_semitones": -1.14,
+     "low": -1.95,
+     "high": -0.47
+    },
+    "in the other archive": {
+     "people": [
+      50,
+      806
+     ],
+     "gap_semitones": -0.44,
+     "low": -0.96,
+     "high": 0.05
+    },
+    "states_by_people": {
+     "Nova Scotia": 22,
+     "New Brunswick": 5,
+     "Prince Edward Island": 3,
+     "Newfoundland and Labrador": 1
+    }
+   },
+   "Florida": {
+    "touches": [
+     "Appalachia and the mid-Atlantic"
+    ],
+    "in the archive that drew it": {
+     "people": [
+      78,
+      300
+     ],
+     "gap_semitones": -1.26,
+     "low": -1.83,
+     "high": -0.73
+    },
+    "in the other archive": {
+     "people": [
+      159,
+      446
+     ],
+     "gap_semitones": -1.14,
+     "low": -1.43,
+     "high": -0.85
+    },
+    "states_by_people": {
+     "Florida": 71,
+     "Georgia": 3
+    }
+   }
+  }
+ },
+ "pieces drawn without the people tested": {
+  "Pacific Northwest coast": {
+   "touches": [
+    "The West"
+   ],
+   "A": {
+    "people": [
+     270,
+     431
+    ],
+    "gap_semitones": 1.18,
+    "low": 0.75,
+    "high": 1.58
+   },
+   "B": {
+    "people": [
+     93,
+     198
+    ],
+    "gap_semitones": 1.04,
+    "low": 0.37,
+    "high": 1.7
+   },
+   "both": {
+    "people": [
+     348,
+     617
+    ],
+    "gap_semitones": 1.15,
+    "low": 0.77,
+    "high": 1.51
+   },
+   "same_sign_in_both_archives": true
+  },
+  "The West": {
+   "touches": [
+    "Pacific Northwest coast",
+    "The broad East"
+   ],
+   "A": {
+    "people": [
+     431,
+     821
+    ],
+    "gap_semitones": -1.12,
+    "low": -1.38,
+    "high": -0.85
+   },
+   "B": {
+    "people": [
+     198,
+     426
+    ],
+    "gap_semitones": -0.96,
+    "low": -1.32,
+    "high": -0.6
+   },
+   "both": {
+    "people": [
+     617,
+     1201
+    ],
+    "gap_semitones": -1.05,
+    "low": -1.28,
+    "high": -0.84
+   },
+   "same_sign_in_both_archives": true
+  },
+  "The broad East": {
+   "touches": [
+    "The West",
+    "Appalachia and the mid-Atlantic",
+    "Quebec to Nova Scotia",
+    "Florida"
+   ],
+   "A": {
+    "people": [
+     579,
+     1327
+    ],
+    "gap_semitones": 0.22,
+    "low": 0.02,
+    "high": 0.41
+   },
+   "B": {
+    "people": [
+     337,
+     767
+    ],
+    "gap_semitones": 0.04,
+    "low": -0.2,
+    "high": 0.29
+   },
+   "both": {
+    "people": [
+     884,
+     2038
+    ],
+    "gap_semitones": 0.15,
+    "low": -0.02,
+    "high": 0.31
+   },
+   "same_sign_in_both_archives": false
+  },
+  "Appalachia and the mid-Atlantic": {
+   "touches": [
+    "The broad East",
+    "Florida"
+   ],
+   "A": {
+    "people": [
+     602,
+     714
+    ],
+    "gap_semitones": 0.72,
+    "low": 0.52,
+    "high": 0.91
+   },
+   "B": {
+    "people": [
+     368,
+     411
+    ],
+    "gap_semitones": 0.78,
+    "low": 0.54,
+    "high": 1.04
+   },
+   "both": {
+    "people": [
+     941,
+     1085
+    ],
+    "gap_semitones": 0.75,
+    "low": 0.58,
+    "high": 0.91
+   },
+   "same_sign_in_both_archives": true
+  },
+  "Quebec to Nova Scotia": {
+   "touches": [
+    "The broad East"
+   ],
+   "A": {
+    "people": [
+     221,
+     579
+    ],
+    "gap_semitones": -0.5,
+    "low": -0.83,
+    "high": -0.17
+   },
+   "B": {
+    "people": [
+     146,
+     337
+    ],
+    "gap_semitones": -0.45,
+    "low": -0.83,
+    "high": -0.09
+   },
+   "both": {
+    "people": [
+     357,
+     884
+    ],
+    "gap_semitones": -0.49,
+    "low": -0.74,
+    "high": -0.24
+   },
+   "same_sign_in_both_archives": true
+  },
+  "Florida": {
+   "touches": [
+    "The broad East",
+    "Appalachia and the mid-Atlantic"
+   ],
+   "A": {
+    "people": [
+     153,
+     1134
+    ],
+    "gap_semitones": -0.84,
+    "low": -1.1,
+    "high": -0.57
+   },
+   "B": {
+    "people": [
+     78,
+     684
+    ],
+    "gap_semitones": -0.82,
+    "low": -1.36,
+    "high": -0.32
+   },
+   "both": {
+    "people": [
+     223,
+     1761
+    ],
+    "gap_semitones": -0.83,
+    "low": -1.08,
+    "high": -0.58
+   },
+   "same_sign_in_both_archives": true
+  }
+ },
+ "share of each pooled piece kept, fold by fold": {
+  "Pacific Northwest coast": [
+   1.0,
+   0.97,
+   0.99,
+   0.77,
+   1.0,
+   1.0,
+   1.0,
+   0.99,
+   0.96,
+   0.97
+  ],
+  "The West": [
+   0.92,
+   0.92,
+   0.92,
+   0.99,
+   0.92,
+   0.91,
+   0.92,
+   0.92,
+   0.93,
+   0.94
+  ],
+  "The broad East": [
+   0.57,
+   0.66,
+   0.55,
+   0.85,
+   0.71,
+   0.58,
+   0.75,
+   0.57,
+   0.36,
+   0.74
+  ],
+  "Appalachia and the mid-Atlantic": [
+   1.0,
+   0.99,
+   0.99,
+   0.88,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   0.99,
+   1.0
+  ],
+  "Quebec to Nova Scotia": [
+   0.31,
+   0.97,
+   1.0,
+   0.98,
+   0.38,
+   1.0,
+   0.34,
+   0.98,
+   1.0,
+   0.79
+  ],
+  "Florida": [
+   0.97,
+   0.78,
+   0.78,
+   0.78,
+   1.0,
+   0.78,
+   0.42,
+   0.78,
+   1.0,
+   1.0
+  ]
+ },
+ "the same, neighbours within two hexagons only": {
+  "Pacific Northwest coast": {
+   "touches": [
+    "The West"
+   ],
+   "A": {
+    "people": [
+     270,
+     431
+    ],
+    "gap_semitones": 1.18,
+    "low": 0.75,
+    "high": 1.58
+   },
+   "B": {
+    "people": [
+     93,
+     198
+    ],
+    "gap_semitones": 1.04,
+    "low": 0.37,
+    "high": 1.7
+   },
+   "both": {
+    "people": [
+     348,
+     617
+    ],
+    "gap_semitones": 1.15,
+    "low": 0.77,
+    "high": 1.51
+   },
+   "same_sign_in_both_archives": true
+  },
+  "The West": {
+   "touches": [
+    "Pacific Northwest coast"
+   ],
+   "A": {
+    "people": [
+     431,
+     270
+    ],
+    "gap_semitones": -1.18,
+    "low": -1.58,
+    "high": -0.75
+   },
+   "B": {
+    "people": [
+     198,
+     93
+    ],
+    "gap_semitones": -1.04,
+    "low": -1.7,
+    "high": -0.37
+   },
+   "both": {
+    "people": [
+     617,
+     348
+    ],
+    "gap_semitones": -1.15,
+    "low": -1.51,
+    "high": -0.77
+   },
+   "same_sign_in_both_archives": true
+  },
+  "The broad East": {
+   "touches": [
+    "Appalachia and the mid-Atlantic",
+    "Quebec to Nova Scotia",
+    "Florida"
+   ],
+   "A": {
+    "people": [
+     579,
+     947
+    ],
+    "gap_semitones": -0.18,
+    "low": -0.38,
+    "high": 0.01
+   },
+   "B": {
+    "people": [
+     337,
+     579
+    ],
+    "gap_semitones": -0.27,
+    "low": -0.53,
+    "high": -0.01
+   },
+   "both": {
+    "people": [
+     884,
+     1479
+    ],
+    "gap_semitones": -0.22,
+    "low": -0.38,
+    "high": -0.05
+   },
+   "same_sign_in_both_archives": false
+  },
+  "Appalachia and the mid-Atlantic": {
+   "touches": [
+    "The broad East",
+    "Florida"
+   ],
+   "A": {
+    "people": [
+     602,
+     714
+    ],
+    "gap_semitones": 0.72,
+    "low": 0.52,
+    "high": 0.91
+   },
+   "B": {
+    "people": [
+     368,
+     411
+    ],
+    "gap_semitones": 0.78,
+    "low": 0.54,
+    "high": 1.04
+   },
+   "both": {
+    "people": [
+     941,
+     1085
+    ],
+    "gap_semitones": 0.75,
+    "low": 0.58,
+    "high": 0.91
+   },
+   "same_sign_in_both_archives": true
+  },
+  "Quebec to Nova Scotia": {
+   "touches": [
+    "The broad East"
+   ],
+   "A": {
+    "people": [
+     221,
+     579
+    ],
+    "gap_semitones": -0.5,
+    "low": -0.83,
+    "high": -0.17
+   },
+   "B": {
+    "people": [
+     146,
+     337
+    ],
+    "gap_semitones": -0.45,
+    "low": -0.83,
+    "high": -0.09
+   },
+   "both": {
+    "people": [
+     357,
+     884
+    ],
+    "gap_semitones": -0.49,
+    "low": -0.74,
+    "high": -0.24
+   },
+   "same_sign_in_both_archives": true
+  },
+  "Florida": {
+   "touches": [
+    "The broad East",
+    "Appalachia and the mid-Atlantic"
+   ],
+   "A": {
+    "people": [
+     153,
+     1134
+    ],
+    "gap_semitones": -0.84,
+    "low": -1.1,
+    "high": -0.57
+   },
+   "B": {
+    "people": [
+     78,
+     684
+    ],
+    "gap_semitones": -0.82,
+    "low": -1.36,
+    "high": -0.32
+   },
+   "both": {
+    "people": [
+     223,
+     1761
+    ],
+    "gap_semitones": -0.83,
+    "low": -1.08,
+    "high": -0.58
+   },
+   "same_sign_in_both_archives": true
+  }
+ },
+ "the real pieces, by the experiment's test": {
+  "Pacific Northwest coast": {
+   "passes": true,
+   "clear_by": 1.563,
+   "gap": 1.19,
+   "people": 317
+  },
+  "The West": {
+   "passes": true,
+   "clear_by": 3.324,
+   "gap": -1.16,
+   "people": 646
+  },
+  "The broad East": {
+   "passes": true,
+   "clear_by": 1.66,
+   "gap": 0.46,
+   "people": 1203
+  },
+  "Appalachia and the mid-Atlantic": {
+   "passes": true,
+   "clear_by": 2.549,
+   "gap": 0.67,
+   "people": 627
+  },
+  "Quebec to Nova Scotia": {
+   "passes": true,
+   "clear_by": 2.0,
+   "gap": -0.77,
+   "people": 336
+  },
+  "Florida": {
+   "passes": true,
+   "clear_by": 2.0,
+   "gap": -0.91,
+   "people": 233
+  }
+ },
+ "no geography": {
+  "maps": 200,
+  "pieces_passing_per_map": {
+   "0": 137,
+   "1": 40,
+   "2": 15,
+   "3": 5,
+   "4": 3
+  },
+  "pieces": 1200,
+  "pieces_passing": 97,
+  "passing_pieces_people_median": 552.0,
+  "passing_pieces_gap_median": 0.45,
+  "passing_pieces_gap_largest": 0.86,
+  "weakest_real_piece_clear_by": 1.563,
+  "pieces_clear_by_as_much_as_the_weakest_real_piece": 8,
+  "maps_with_such_a_piece": 6,
+  "maps_with_a_piece_clear_by_2": 1,
+  "largest_clear_by": 2.15
+ }
+}

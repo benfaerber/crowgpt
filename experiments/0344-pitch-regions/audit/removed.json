@@ -1,0 +1,1398 @@
+{
+ "removal_rebuilt_matches_cache": true,
+ "largest_difference_from_cache": 0.0,
+ "places": {
+  "Florida": {
+   "as measured": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "on_both_sides": 33,
+     "gap": -0.742,
+     "low": -1.017,
+     "high": -0.462
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "on_both_sides": 12,
+     "gap": -0.586,
+     "low": -1.022,
+     "high": -0.141
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "on_both_sides": 45,
+     "gap": -0.684,
+     "low": -0.921,
+     "high": -0.447
+    }
+   },
+   "conditions removed, cached": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "on_both_sides": 33,
+     "gap": -0.692,
+     "low": -0.956,
+     "high": -0.423
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "on_both_sides": 12,
+     "gap": -0.622,
+     "low": -1.057,
+     "high": -0.182
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "on_both_sides": 45,
+     "gap": -0.648,
+     "low": -0.877,
+     "high": -0.421
+    }
+   },
+   "conditions removed, fitted without the place": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "on_both_sides": 33,
+     "gap": -0.723,
+     "low": -0.989,
+     "high": -0.452
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "on_both_sides": 12,
+     "gap": -0.602,
+     "low": -1.044,
+     "high": -0.161
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "on_both_sides": 45,
+     "gap": -0.671,
+     "low": -0.903,
+     "high": -0.441
+    }
+   },
+   "place and conditions in one model": {
+    "A": {
+     "gap": -0.742,
+     "low": -1.049,
+     "high": -0.483
+    },
+    "B": {
+     "gap": -0.739,
+     "low": -1.175,
+     "high": -0.248
+    }
+   },
+   "what the model predicts, by block": {
+    "background spectrum": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.063,
+      "low": -0.111,
+      "high": -0.014
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.007,
+      "low": -0.074,
+      "high": 0.064
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.045,
+      "low": -0.086,
+      "high": -0.004
+     }
+    },
+    "noise floor and loudness": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.098,
+      "low": -0.128,
+      "high": -0.067
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.045,
+      "low": -0.082,
+      "high": -0.01
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.079,
+      "low": -0.103,
+      "high": -0.055
+     }
+    },
+    "season": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": 0.115,
+      "low": 0.081,
+      "high": 0.149
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": 0.089,
+      "low": 0.046,
+      "high": 0.129
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": 0.108,
+      "low": 0.08,
+      "high": 0.135
+     }
+    },
+    "hour": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": -0.007,
+      "low": -0.018,
+      "high": 0.005
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": -0.0,
+      "low": -0.033,
+      "high": 0.034
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": -0.005,
+      "low": -0.018,
+      "high": 0.009
+     }
+    },
+    "file format": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "on_both_sides": 33,
+      "gap": 0.0,
+      "low": 0.0,
+      "high": 0.0
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "on_both_sides": 12,
+      "gap": 0.002,
+      "low": -0.007,
+      "high": 0.01
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "on_both_sides": 45,
+      "gap": 0.001,
+      "low": -0.002,
+      "high": 0.003
+     }
+    }
+   },
+   "borrowed call in this background minus in its own, set 1": {
+    "A": {
+     "people": [
+      161,
+      1320
+     ],
+     "on_both_sides": 33,
+     "gap": 0.055,
+     "low": -0.103,
+     "high": 0.228
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "on_both_sides": 12,
+     "gap": -0.17,
+     "low": -0.562,
+     "high": 0.207
+    },
+    "both": {
+     "people": [
+      229,
+      2077
+     ],
+     "on_both_sides": 45,
+     "gap": -0.018,
+     "low": -0.186,
+     "high": 0.155
+    }
+   },
+   "borrowed call in its own recording, set 1": {
+    "A": {
+     "people": [
+      161,
+      1320
+     ],
+     "on_both_sides": 33,
+     "gap": 0.116,
+     "low": -0.306,
+     "high": 0.507
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "on_both_sides": 12,
+     "gap": 0.306,
+     "low": -0.244,
+     "high": 0.837
+    },
+    "both": {
+     "people": [
+      229,
+      2077
+     ],
+     "on_both_sides": 45,
+     "gap": 0.147,
+     "low": -0.192,
+     "high": 0.473
+    }
+   },
+   "borrowed call in this background minus in its own, set 2": {
+    "A": {
+     "people": [
+      161,
+      1317
+     ],
+     "on_both_sides": 33,
+     "gap": -0.004,
+     "low": -0.134,
+     "high": 0.121
+    },
+    "B": {
+     "people": [
+      75,
+      817
+     ],
+     "on_both_sides": 12,
+     "gap": 0.08,
+     "low": -0.293,
+     "high": 0.509
+    },
+    "both": {
+     "people": [
+      229,
+      2067
+     ],
+     "on_both_sides": 45,
+     "gap": 0.029,
+     "low": -0.128,
+     "high": 0.197
+    }
+   },
+   "borrowed call in its own recording, set 2": {
+    "A": {
+     "people": [
+      161,
+      1317
+     ],
+     "on_both_sides": 33,
+     "gap": 0.203,
+     "low": -0.11,
+     "high": 0.518
+    },
+    "B": {
+     "people": [
+      75,
+      817
+     ],
+     "on_both_sides": 12,
+     "gap": 0.085,
+     "low": -0.407,
+     "high": 0.586
+    },
+    "both": {
+     "people": [
+      229,
+      2067
+     ],
+     "on_both_sides": 45,
+     "gap": 0.153,
+     "low": -0.133,
+     "high": 0.424
+    }
+   },
+   "borrowed call in this background minus in its own, set 3": {
+    "A": {
+     "people": [
+      158,
+      1288
+     ],
+     "on_both_sides": 31,
+     "gap": -0.091,
+     "low": -0.176,
+     "high": -0.003
+    },
+    "B": {
+     "people": [
+      73,
+      793
+     ],
+     "on_both_sides": 12,
+     "gap": -0.178,
+     "low": -0.424,
+     "high": 0.036
+    },
+    "both": {
+     "people": [
+      224,
+      2015
+     ],
+     "on_both_sides": 43,
+     "gap": -0.127,
+     "low": -0.226,
+     "high": -0.04
+    }
+   },
+   "borrowed call in its own recording, set 3": {
+    "A": {
+     "people": [
+      158,
+      1288
+     ],
+     "on_both_sides": 31,
+     "gap": 0.087,
+     "low": -0.3,
+     "high": 0.445
+    },
+    "B": {
+     "people": [
+      73,
+      793
+     ],
+     "on_both_sides": 12,
+     "gap": 0.391,
+     "low": -0.033,
+     "high": 0.817
+    },
+    "both": {
+     "people": [
+      224,
+      2015
+     ],
+     "on_both_sides": 43,
+     "gap": 0.152,
+     "low": -0.151,
+     "high": 0.438
+    }
+   }
+  },
+  "New England, the Maritimes and Quebec": {
+   "as measured": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "on_both_sides": 53,
+     "gap": -0.717,
+     "low": -1.028,
+     "high": -0.429
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "on_both_sides": 20,
+     "gap": -0.56,
+     "low": -0.876,
+     "high": -0.251
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "on_both_sides": 71,
+     "gap": -0.665,
+     "low": -0.89,
+     "high": -0.446
+    }
+   },
+   "conditions removed, cached": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "on_both_sides": 53,
+     "gap": -0.658,
+     "low": -0.954,
+     "high": -0.379
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "on_both_sides": 20,
+     "gap": -0.549,
+     "low": -0.855,
+     "high": -0.256
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "on_both_sides": 71,
+     "gap": -0.635,
+     "low": -0.852,
+     "high": -0.42
+    }
+   },
+   "conditions removed, fitted without the place": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "on_both_sides": 53,
+     "gap": -0.677,
+     "low": -0.978,
+     "high": -0.396
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "on_both_sides": 20,
+     "gap": -0.55,
+     "low": -0.859,
+     "high": -0.256
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "on_both_sides": 71,
+     "gap": -0.646,
+     "low": -0.866,
+     "high": -0.432
+    }
+   },
+   "place and conditions in one model": {
+    "A": {
+     "gap": -0.712,
+     "low": -1.036,
+     "high": -0.433
+    },
+    "B": {
+     "gap": -0.553,
+     "low": -0.861,
+     "high": -0.248
+    }
+   },
+   "what the model predicts, by block": {
+    "background spectrum": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.024,
+      "low": -0.061,
+      "high": 0.014
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.035,
+      "low": -0.079,
+      "high": 0.009
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.03,
+      "low": -0.059,
+      "high": -0.001
+     }
+    },
+    "noise floor and loudness": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": 0.016,
+      "low": -0.008,
+      "high": 0.038
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.002,
+      "low": -0.022,
+      "high": 0.018
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": 0.008,
+      "low": -0.01,
+      "high": 0.024
+     }
+    },
+    "season": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.048,
+      "low": -0.083,
+      "high": -0.014
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.007,
+      "low": -0.038,
+      "high": 0.024
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.032,
+      "low": -0.057,
+      "high": -0.007
+     }
+    },
+    "hour": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": -0.001,
+      "low": -0.013,
+      "high": 0.011
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": 0.032,
+      "low": 0.007,
+      "high": 0.056
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": 0.013,
+      "low": 0.001,
+      "high": 0.026
+     }
+    },
+    "file format": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "on_both_sides": 53,
+      "gap": 0.0,
+      "low": 0.0,
+      "high": 0.0
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "on_both_sides": 20,
+      "gap": -0.0,
+      "low": -0.006,
+      "high": 0.006
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "on_both_sides": 71,
+      "gap": -0.0,
+      "low": -0.002,
+      "high": 0.002
+     }
+    }
+   },
+   "borrowed call in this background minus in its own, set 1": {
+    "A": {
+     "people": [
+      263,
+      1238
+     ],
+     "on_both_sides": 53,
+     "gap": -0.101,
+     "low": -0.244,
+     "high": 0.033
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "on_both_sides": 20,
+     "gap": 0.087,
+     "low": -0.106,
+     "high": 0.285
+    },
+    "both": {
+     "people": [
+      435,
+      1897
+     ],
+     "on_both_sides": 71,
+     "gap": -0.03,
+     "low": -0.151,
+     "high": 0.083
+    }
+   },
+   "borrowed call in its own recording, set 1": {
+    "A": {
+     "people": [
+      263,
+      1238
+     ],
+     "on_both_sides": 53,
+     "gap": 0.206,
+     "low": -0.081,
+     "high": 0.485
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "on_both_sides": 20,
+     "gap": -0.074,
+     "low": -0.397,
+     "high": 0.282
+    },
+    "both": {
+     "people": [
+      435,
+      1897
+     ],
+     "on_both_sides": 71,
+     "gap": 0.112,
+     "low": -0.113,
+     "high": 0.34
+    }
+   },
+   "borrowed call in this background minus in its own, set 2": {
+    "A": {
+     "people": [
+      262,
+      1236
+     ],
+     "on_both_sides": 53,
+     "gap": -0.013,
+     "low": -0.128,
+     "high": 0.111
+    },
+    "B": {
+     "people": [
+      185,
+      715
+     ],
+     "on_both_sides": 20,
+     "gap": 0.056,
+     "low": -0.113,
+     "high": 0.228
+    },
+    "both": {
+     "people": [
+      432,
+      1890
+     ],
+     "on_both_sides": 71,
+     "gap": 0.007,
+     "low": -0.093,
+     "high": 0.104
+    }
+   },
+   "borrowed call in its own recording, set 2": {
+    "A": {
+     "people": [
+      262,
+      1236
+     ],
+     "on_both_sides": 53,
+     "gap": 0.123,
+     "low": -0.172,
+     "high": 0.398
+    },
+    "B": {
+     "people": [
+      185,
+      715
+     ],
+     "on_both_sides": 20,
+     "gap": 0.031,
+     "low": -0.311,
+     "high": 0.355
+    },
+    "both": {
+     "people": [
+      432,
+      1890
+     ],
+     "on_both_sides": 71,
+     "gap": 0.091,
+     "low": -0.136,
+     "high": 0.304
+    }
+   },
+   "borrowed call in this background minus in its own, set 3": {
+    "A": {
+     "people": [
+      254,
+      1212
+     ],
+     "on_both_sides": 51,
+     "gap": 0.073,
+     "low": -0.062,
+     "high": 0.228
+    },
+    "B": {
+     "people": [
+      181,
+      693
+     ],
+     "on_both_sides": 20,
+     "gap": 0.117,
+     "low": -0.1,
+     "high": 0.337
+    },
+    "both": {
+     "people": [
+      420,
+      1845
+     ],
+     "on_both_sides": 69,
+     "gap": 0.103,
+     "low": -0.02,
+     "high": 0.234
+    }
+   },
+   "borrowed call in its own recording, set 3": {
+    "A": {
+     "people": [
+      254,
+      1212
+     ],
+     "on_both_sides": 51,
+     "gap": 0.233,
+     "low": -0.041,
+     "high": 0.505
+    },
+    "B": {
+     "people": [
+      181,
+      693
+     ],
+     "on_both_sides": 20,
+     "gap": 0.022,
+     "low": -0.302,
+     "high": 0.347
+    },
+    "both": {
+     "people": [
+      420,
+      1845
+     ],
+     "on_both_sides": 69,
+     "gap": 0.169,
+     "low": -0.048,
+     "high": 0.378
+    }
+   }
+  },
+  "Georgia, the Carolinas, Alabama and Tennessee": {
+   "as measured": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "on_both_sides": 32,
+     "gap": 0.881,
+     "low": 0.577,
+     "high": 1.177
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "on_both_sides": 9,
+     "gap": 0.648,
+     "low": 0.3,
+     "high": 0.997
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "on_both_sides": 41,
+     "gap": 0.778,
+     "low": 0.536,
+     "high": 1.012
+    }
+   },
+   "conditions removed, cached": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "on_both_sides": 32,
+     "gap": 0.817,
+     "low": 0.526,
+     "high": 1.106
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "on_both_sides": 9,
+     "gap": 0.613,
+     "low": 0.277,
+     "high": 0.946
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "on_both_sides": 41,
+     "gap": 0.721,
+     "low": 0.486,
+     "high": 0.948
+    }
+   },
+   "conditions removed, fitted without the place": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "on_both_sides": 32,
+     "gap": 0.834,
+     "low": 0.544,
+     "high": 1.123
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "on_both_sides": 9,
+     "gap": 0.602,
+     "low": 0.266,
+     "high": 0.94
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "on_both_sides": 41,
+     "gap": 0.727,
+     "low": 0.494,
+     "high": 0.956
+    }
+   },
+   "place and conditions in one model": {
+    "A": {
+     "gap": 0.809,
+     "low": 0.49,
+     "high": 1.138
+    },
+    "B": {
+     "gap": 0.648,
+     "low": 0.301,
+     "high": 0.993
+    }
+   },
+   "what the model predicts, by block": {
+    "background spectrum": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.082,
+      "low": 0.039,
+      "high": 0.125
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.017,
+      "low": -0.026,
+      "high": 0.061
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": 0.053,
+      "low": 0.023,
+      "high": 0.084
+     }
+    },
+    "noise floor and loudness": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": -0.01,
+      "low": -0.036,
+      "high": 0.015
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.019,
+      "low": -0.008,
+      "high": 0.045
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": -0.002,
+      "low": -0.021,
+      "high": 0.016
+     }
+    },
+    "season": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": -0.007,
+      "low": -0.051,
+      "high": 0.034
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": -0.002,
+      "low": -0.044,
+      "high": 0.037
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": -0.005,
+      "low": -0.036,
+      "high": 0.026
+     }
+    },
+    "hour": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.0,
+      "low": -0.014,
+      "high": 0.016
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": 0.003,
+      "low": -0.022,
+      "high": 0.029
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": 0.002,
+      "low": -0.011,
+      "high": 0.016
+     }
+    },
+    "file format": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "on_both_sides": 32,
+      "gap": 0.0,
+      "low": 0.0,
+      "high": 0.0
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "on_both_sides": 9,
+      "gap": -0.003,
+      "low": -0.011,
+      "high": 0.005
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "on_both_sides": 41,
+      "gap": -0.001,
+      "low": -0.004,
+      "high": 0.003
+     }
+    }
+   },
+   "borrowed call in this background minus in its own, set 1": {
+    "A": {
+     "people": [
+      159,
+      1321
+     ],
+     "on_both_sides": 32,
+     "gap": 0.149,
+     "low": 0.008,
+     "high": 0.306
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "on_both_sides": 9,
+     "gap": 0.132,
+     "low": -0.053,
+     "high": 0.362
+    },
+    "both": {
+     "people": [
+      262,
+      2040
+     ],
+     "on_both_sides": 41,
+     "gap": 0.139,
+     "low": 0.023,
+     "high": 0.27
+    }
+   },
+   "borrowed call in its own recording, set 1": {
+    "A": {
+     "people": [
+      159,
+      1321
+     ],
+     "on_both_sides": 32,
+     "gap": -0.263,
+     "low": -0.673,
+     "high": 0.138
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "on_both_sides": 9,
+     "gap": -0.031,
+     "low": -0.472,
+     "high": 0.381
+    },
+    "both": {
+     "people": [
+      262,
+      2040
+     ],
+     "on_both_sides": 41,
+     "gap": -0.161,
+     "low": -0.465,
+     "high": 0.137
+    }
+   },
+   "borrowed call in this background minus in its own, set 2": {
+    "A": {
+     "people": [
+      159,
+      1318
+     ],
+     "on_both_sides": 32,
+     "gap": 0.003,
+     "low": -0.141,
+     "high": 0.167
+    },
+    "B": {
+     "people": [
+      106,
+      783
+     ],
+     "on_both_sides": 9,
+     "gap": -0.062,
+     "low": -0.257,
+     "high": 0.144
+    },
+    "both": {
+     "people": [
+      260,
+      2032
+     ],
+     "on_both_sides": 41,
+     "gap": -0.025,
+     "low": -0.141,
+     "high": 0.106
+    }
+   },
+   "borrowed call in its own recording, set 2": {
+    "A": {
+     "people": [
+      159,
+      1318
+     ],
+     "on_both_sides": 32,
+     "gap": -0.156,
+     "low": -0.544,
+     "high": 0.21
+    },
+    "B": {
+     "people": [
+      106,
+      783
+     ],
+     "on_both_sides": 9,
+     "gap": -0.004,
+     "low": -0.503,
+     "high": 0.464
+    },
+    "both": {
+     "people": [
+      260,
+      2032
+     ],
+     "on_both_sides": 41,
+     "gap": -0.088,
+     "low": -0.388,
+     "high": 0.203
+    }
+   },
+   "borrowed call in this background minus in its own, set 3": {
+    "A": {
+     "people": [
+      156,
+      1290
+     ],
+     "on_both_sides": 31,
+     "gap": -0.006,
+     "low": -0.159,
+     "high": 0.178
+    },
+    "B": {
+     "people": [
+      102,
+      761
+     ],
+     "on_both_sides": 9,
+     "gap": -0.123,
+     "low": -0.564,
+     "high": 0.232
+    },
+    "both": {
+     "people": [
+      253,
+      1983
+     ],
+     "on_both_sides": 40,
+     "gap": -0.056,
+     "low": -0.25,
+     "high": 0.123
+    }
+   },
+   "borrowed call in its own recording, set 3": {
+    "A": {
+     "people": [
+      156,
+      1290
+     ],
+     "on_both_sides": 31,
+     "gap": -0.032,
+     "low": -0.42,
+     "high": 0.334
+    },
+    "B": {
+     "people": [
+      102,
+      761
+     ],
+     "on_both_sides": 9,
+     "gap": -0.033,
+     "low": -0.423,
+     "high": 0.346
+    },
+    "both": {
+     "people": [
+      253,
+      1983
+     ],
+     "on_both_sides": 40,
+     "gap": -0.019,
+     "low": -0.315,
+     "high": 0.259
+    }
+   }
+  }
+ }
+}
