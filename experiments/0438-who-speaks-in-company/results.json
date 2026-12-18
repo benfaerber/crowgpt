@@ -1,0 +1,1147 @@
+{
+ "robustness": {
+  "matched": [
+   {
+    "group": "A",
+    "sex": "f",
+    "comparisons": [
+     {
+      "n": 4,
+      "win": 1.0,
+      "difference": 0.609325,
+      "by_date": 1.0
+     },
+     {
+      "n": 2,
+      "win": 1.0,
+      "difference": 0.5570999999999999,
+      "by_date": 1.0
+     },
+     {
+      "n": 5,
+      "win": 1.0,
+      "difference": 0.55974,
+      "by_date": 1.0
+     },
+     {
+      "n": 0
+     }
+    ],
+    "n": 3,
+    "wins": 3.0,
+    "losses": 0,
+    "ties": 0
+   },
+   {
+    "group": "A",
+    "sex": "m",
+    "comparisons": [
+     {
+      "n": 2,
+      "win": 1.0,
+      "difference": 0.1786,
+      "by_date": 0.75
+     },
+     {
+      "n": 4,
+      "win": 1.0,
+      "difference": 0.4592,
+      "by_date": 0.875
+     }
+    ],
+    "n": 2,
+    "wins": 2.0,
+    "losses": 0,
+    "ties": 0
+   },
+   {
+    "group": "B",
+    "sex": "f",
+    "comparisons": [
+     {
+      "n": 4,
+      "win": 1.0,
+      "difference": 0.109225,
+      "by_date": 0.75
+     },
+     {
+      "n": 6,
+      "win": 1.0,
+      "difference": 0.10941666666666666,
+      "by_date": 0.5833333333333334
+     }
+    ],
+    "n": 2,
+    "wins": 2.0,
+    "losses": 0,
+    "ties": 0
+   },
+   {
+    "group": "B",
+    "sex": "m",
+    "comparisons": [
+     {
+      "n": 3,
+      "win": 1.0,
+      "difference": 0.12990000000000002,
+      "by_date": 0.8333333333333334
+     },
+     {
+      "n": 6,
+      "win": 1.0,
+      "difference": 0.3574166666666667,
+      "by_date": 0.9166666666666666
+     },
+     {
+      "n": 4,
+      "win": 1.0,
+      "difference": 0.161375,
+      "by_date": 0.875
+     }
+    ],
+    "n": 3,
+    "wins": 3.0,
+    "losses": 0,
+    "ties": 0
+   }
+  ],
+  "omit_date_first": [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0
+  ]
+ },
+ "profiles": [
+  {
+   "group": "A",
+   "sex": "m",
+   "top": true,
+   "prior": 3,
+   "zero": 1,
+   "first_two": 0.6409,
+   "last_two": 0.1786,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.957718120805369,
+   "group_mean": 0.5417833333333334,
+   "delta": 0.4159347874720356,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": -0.36923333333333325
+  },
+  {
+   "group": "B",
+   "sex": "f",
+   "top": true,
+   "prior": 3,
+   "zero": 2,
+   "first_two": 0.0,
+   "last_two": 0.31484999999999996,
+   "rank": 0.16666666666666666,
+   "prior_rank": 0.3333333333333333,
+   "later_rank": 0.0,
+   "fraction": 0.0,
+   "group_mean": 0.17776666666666666,
+   "delta": -0.17776666666666666,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": 0.2958
+  },
+  {
+   "group": "A",
+   "sex": "f",
+   "top": false,
+   "prior": 3,
+   "zero": 2,
+   "first_two": 0.058300000000000005,
+   "last_two": 0.00825,
+   "rank": 0.16666666666666666,
+   "prior_rank": 0.16666666666666666,
+   "later_rank": 0.16666666666666666,
+   "fraction": 0.0,
+   "group_mean": 0.043616666666666665,
+   "delta": -0.043616666666666665,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": -0.07623333333333333
+  },
+  {
+   "group": "A",
+   "sex": "f",
+   "top": true,
+   "prior": 2,
+   "zero": 0,
+   "first_two": 0.5161,
+   "last_two": 0.5570999999999999,
+   "rank": 0.16666666666666666,
+   "prior_rank": 0.5,
+   "later_rank": 0.0,
+   "fraction": 0.5484745762711865,
+   "group_mean": 0.6191166666666668,
+   "delta": -0.0706420903954803,
+   "above_prior": true,
+   "above_all": false,
+   "ordinary_change": 0.15452500000000002
+  },
+  {
+   "group": "A",
+   "sex": "m",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.18015873015873016,
+   "group_mean": 0.0,
+   "delta": 0.18015873015873016,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "A",
+   "sex": "m",
+   "top": false,
+   "prior": 3,
+   "zero": 5,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 0.4166666666666667,
+   "prior_rank": 0.3333333333333333,
+   "later_rank": 0.5,
+   "fraction": 0.0,
+   "group_mean": 0.02201666666666667,
+   "delta": -0.02201666666666667,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": -0.04403333333333334
+  },
+  {
+   "group": "A",
+   "sex": "f",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 0.5,
+   "prior_rank": 0.5,
+   "later_rank": 0.5,
+   "fraction": 0.0,
+   "group_mean": 0.0,
+   "delta": 0.0,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "B",
+   "sex": "f",
+   "top": false,
+   "prior": 3,
+   "zero": 5,
+   "first_two": 0.07264999999999999,
+   "last_two": 0.0,
+   "rank": 0.8333333333333334,
+   "prior_rank": 0.6666666666666666,
+   "later_rank": 1.0,
+   "fraction": 0.036476256022023396,
+   "group_mean": 0.024216666666666664,
+   "delta": 0.012259589355356731,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": -0.04843333333333333
+  },
+  {
+   "group": "A",
+   "sex": "f",
+   "top": false,
+   "prior": 3,
+   "zero": 4,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.9354838709677419,
+   "group_mean": 0.05936666666666667,
+   "delta": 0.8761172043010752,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": 0.1158
+  },
+  {
+   "group": "B",
+   "sex": "m",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.4262548262548263,
+   "group_mean": 0.0,
+   "delta": 0.4262548262548263,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "B",
+   "sex": "m",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.3779264214046823,
+   "group_mean": 0.0,
+   "delta": 0.3779264214046823,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "B",
+   "sex": "m",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.07661612130885874,
+   "group_mean": 0.0,
+   "delta": 0.07661612130885874,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "B",
+   "sex": "f",
+   "top": false,
+   "prior": 4,
+   "zero": 4,
+   "first_two": 0.08715,
+   "last_two": 0.0,
+   "rank": 1.0,
+   "prior_rank": 1.0,
+   "later_rank": 1.0,
+   "fraction": 0.32227829848594086,
+   "group_mean": 0.06835000000000001,
+   "delta": 0.25392829848594084,
+   "above_prior": true,
+   "above_all": true,
+   "ordinary_change": -0.102525
+  },
+  {
+   "group": "A",
+   "sex": "f",
+   "top": false,
+   "prior": 3,
+   "zero": 6,
+   "first_two": 0.0,
+   "last_two": 0.0,
+   "rank": 0.5,
+   "prior_rank": 0.5,
+   "later_rank": 0.5,
+   "fraction": 0.0,
+   "group_mean": 0.0,
+   "delta": 0.0,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": 0.0
+  },
+  {
+   "group": "B",
+   "sex": "m",
+   "top": true,
+   "prior": 3,
+   "zero": 1,
+   "first_two": 0.7495,
+   "last_two": 0.19485000000000002,
+   "rank": 0.6666666666666666,
+   "prior_rank": 0.3333333333333333,
+   "later_rank": 1.0,
+   "fraction": 0.2988235294117647,
+   "group_mean": 0.3574166666666667,
+   "delta": -0.058593137254902006,
+   "above_prior": false,
+   "above_all": false,
+   "ordinary_change": -0.4550333333333334
+  }
+ ],
+ "scores": {
+  "rank": {
+   "score": 0.78125,
+   "first": 2.5,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 0.875,
+     "first": 0.5,
+     "top_minus_peers": -0.375
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 0.25,
+     "first": 0.0,
+     "top_minus_peers": 0.29166666666666663
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.7500000000000001
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.33333333333333337
+    }
+   ],
+   "orders": 180,
+   "at_least": 16,
+   "p": 0.08888888888888889
+  },
+  "prior_rank": {
+   "score": 0.6875,
+   "first": 2.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 0.5,
+     "first": 0.0,
+     "top_minus_peers": -0.04166666666666663
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 0.25,
+     "first": 0.0,
+     "top_minus_peers": 0.33333333333333337
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.49999999999999994
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.6666666666666667
+    }
+   ],
+   "orders": 180,
+   "at_least": 35,
+   "p": 0.19444444444444445
+  },
+  "later_rank": {
+   "score": 0.6875,
+   "first": 2.25,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.5416666666666666
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 0.25,
+     "first": 0.0,
+     "top_minus_peers": 0.25
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -1.0
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 0.5,
+     "first": 0.25,
+     "top_minus_peers": 0.0
+    }
+   ],
+   "orders": 180,
+   "at_least": 32,
+   "p": 0.17777777777777778
+  },
+  "delta": {
+   "score": 0.75,
+   "first": 3.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.27876722480408245
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 0.0,
+     "first": 0.0,
+     "top_minus_peers": 0.33686375572600386
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.3108606105873154
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.3521922602443578
+    }
+   ],
+   "orders": 180,
+   "at_least": 21,
+   "p": 0.11666666666666667
+  },
+  "group_mean": {
+   "score": 1.0,
+   "first": 4.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.5933708333333334
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.5307750000000001
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.1314833333333333
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.3574166666666667
+    }
+   ],
+   "orders": 180,
+   "at_least": 1,
+   "p": 0.005555555555555556
+  },
+  "fraction": {
+   "score": 0.5208333333333334,
+   "first": 1.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 0.75,
+     "first": 0.0,
+     "top_minus_peers": 0.31460360852925096
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.8676387557260039
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 0.0,
+     "first": 0.0,
+     "top_minus_peers": -0.17937727725398211
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 0.3333333333333333,
+     "first": 0.0,
+     "top_minus_peers": 0.005224406422308925
+    }
+   ],
+   "orders": 180,
+   "at_least": 87,
+   "p": 0.48333333333333334
+  },
+  "ordinary_change": {
+   "score": 0.5,
+   "first": 2.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 0.0,
+     "first": 0.0,
+     "top_minus_peers": 0.14463333333333336
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.34721666666666656
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 0.0,
+     "first": 0.0,
+     "top_minus_peers": 0.37127916666666666
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": -0.4550333333333334
+    }
+   ],
+   "orders": 180,
+   "at_least": 85,
+   "p": 0.4722222222222222
+  },
+  "first_two": {
+   "score": 0.75,
+   "first": 3.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.501525
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.6409
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 0.0,
+     "first": 0.0,
+     "top_minus_peers": -0.0799
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.7495
+    }
+   ],
+   "orders": 180,
+   "at_least": 18,
+   "p": 0.1
+  },
+  "last_two": {
+   "score": 1.0,
+   "first": 4.0,
+   "strata": [
+    {
+     "group": "A",
+     "sex": "f",
+     "n": 5,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.5550375
+    },
+    {
+     "group": "A",
+     "sex": "m",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.1786
+    },
+    {
+     "group": "B",
+     "sex": "f",
+     "n": 3,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.31484999999999996
+    },
+    {
+     "group": "B",
+     "sex": "m",
+     "n": 4,
+     "wins": 1.0,
+     "first": 1.0,
+     "top_minus_peers": 0.19485000000000002
+    }
+   ],
+   "orders": 180,
+   "at_least": 1,
+   "p": 0.005555555555555556
+  }
+ },
+ "tally": {
+  "top": {
+   "n": 4,
+   "above_prior": 2,
+   "above_all": 1,
+   "group_silent": 0,
+   "silent_but_calls": 0,
+   "mean_rank": 0.5
+  },
+  "others": {
+   "n": 11,
+   "above_prior": 6,
+   "above_all": 6,
+   "group_silent": 6,
+   "silent_but_calls": 4,
+   "mean_rank": 0.7651515151515152
+  }
+ },
+ "latency": {
+  "trials": 31,
+  "dates": 17,
+  "top_first": 27.833333333333332,
+  "ties": 4,
+  "mixed": 24,
+  "top_before_other": 0.8489583333333334,
+  "first_by_order": 27.5,
+  "rank_by_order": 0.8506944444444443,
+  "cohorts": {
+   "Group A": [
+    14,
+    14.0
+   ],
+   "Group B": [
+    14,
+    11.5
+   ],
+   "Group merged": [
+    3,
+    2.333333333333333
+   ]
+  },
+  "by_date": [
+   [
+    "Group A",
+    "2011-11-13",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2011-12-05",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-01-02",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-01-16",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-02-06",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-02-27",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-03-15",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-04-04",
+    1.0,
+    1.0
+   ],
+   [
+    "Group A",
+    "2012-04-24",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-05-16",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-06-29",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-07-27",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-08-24",
+    1.0,
+    null
+   ],
+   [
+    "Group A",
+    "2012-10-18",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2011-11-13",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2011-12-05",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-01-02",
+    0.0,
+    0.0
+   ],
+   [
+    "Group B",
+    "2012-01-16",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-02-06",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-02-27",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-03-15",
+    0.0,
+    0.0
+   ],
+   [
+    "Group B",
+    "2012-04-04",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-04-24",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-05-16",
+    1.0,
+    null
+   ],
+   [
+    "Group B",
+    "2012-06-29",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-07-27",
+    1.0,
+    1.0
+   ],
+   [
+    "Group B",
+    "2012-08-24",
+    1.0,
+    0.5
+   ],
+   [
+    "Group B",
+    "2012-10-18",
+    0.5,
+    0.75
+   ],
+   [
+    "Group merged",
+    "2012-12-17",
+    0.3333333333333333,
+    0.5
+   ],
+   [
+    "Group merged",
+    "2013-01-23",
+    1.0,
+    1.0
+   ],
+   [
+    "Group merged",
+    "2013-02-23",
+    1.0,
+    0.625
+   ]
+  ],
+  "birds": [
+   [
+    10,
+    4.0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    17,
+    11.0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    0.3333333333333333
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    15,
+    2.8333333333333335
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    16,
+    12.833333333333334
+   ]
+  ]
+ },
+ "omit_bird": [
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8697916666666666
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8352272727272727
+  ],
+  [
+   29,
+   22.833333333333332,
+   0.8531746031746033
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   28.0,
+   0.8489583333333334
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8385416666666666
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.842391304347826
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8489583333333334
+  ],
+  [
+   31,
+   30.5,
+   0.9479166666666666
+  ],
+  [
+   31,
+   27.833333333333332,
+   0.8385416666666666
+  ],
+  [
+   30,
+   15.0,
+   0.7986111111111112
+  ]
+ ],
+ "common_rows": 71,
+ "mismatch": 1,
+ "passes": false
+}
