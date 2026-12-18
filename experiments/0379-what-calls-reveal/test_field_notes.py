@@ -1,0 +1,37 @@
+import json
+
+import field_notes as f
+import pytest
+
+
+def test_sources_are_opt_in_and_script_safe():
+    f.verify_links({})
+    f.verify_links({"test": [["A", "https://example.org/"]]})
+    for pair in [
+        ("", "https://example.org"),
+        ("Example", "javascript:alert()"),
+        ("Example", "http://example.org"),
+    ]:
+        with pytest.raises(ValueError):
+            f.verify_links({"test": [list(pair)]})
+    raw = {"sample": "</script>1 & 2 < 3"}
+    assert "<" not in f.values(raw)
+    assert json.loads(f.values(raw)) == raw
+
+
+def test_jay_contrasts():
+    table = f.jay_series()
+    s = table["modes"][0]
+    hits = [v for block in s["outcomes"] for v in block]
+    assert (hits.count(1), hits.count(0.5), hits.count(0)) == (23, 1, 3)
+    assert len(set(table["sites"])) == 8
+    assert s["mean"] == pytest.approx(85 / 96)
+
+
+def test_magpie_denominators():
+    rows = f.chattering()
+    assert sum(row["denominator"] - len(row["times"]) for row in rows) == 19
+    data = f.presentations()
+    assert [v["n"] for v in data] == [80, 88, 46, 46]
+    assert data[2]["comparisons"] == 95
+    assert [v["score"] for v in data] == pytest.approx([0.52878, 0.67695, 0.73125, 0.70635], abs=1e-5)

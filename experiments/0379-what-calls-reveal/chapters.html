@@ -1,0 +1,200 @@
+<div class="eyebrow issue">Field notes &nbsp; / &nbsp; 0379</div>
+  <nav id="volumes" aria-label="Studies">
+    <a href="#rooks" aria-current="page">Rooks</a>
+    <a href="#jays">Jays</a>
+    <a href="#magpies">Magpies</a>
+    <a href="#bats">Bats</a>
+    <a href="#elephants">Elephants</a>
+  </nav>
+</header>
+<div id="rooks" class="volume">
+  <nav class="jump small" aria-label="Rooks"><a href="#rank">Compare pairs</a><a href="#listen">Listen to calls</a><a href="#limits">Test the model</a></nav>
+  <!-- rooks -->
+</div>
+<div id="jays" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Wild Steller’s jays &nbsp; / &nbsp; 21 sites</div>
+      <h1>Alarm across the senses</h1>
+      <p>Do jays call similarly when they hear a predator and when they see one? A rule trained on responses to sounds at 13 sites picked out the visible raptor in most comparisons at eight other sites.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Test sample</span><b>36</b><span>Visible presentations in nine matched sets</span></div>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; The test at new sites</span><h2>Can one call type do the job?</h2></div></div>
+    <div id="jay-modes" class="buttons" role="group" aria-label="Choose jay measurements"></div>
+    <p class="explain" id="jay-rule"></p>
+    <div class="explorer">
+      <div class="roster">
+        <div class="total" aria-live="polite"><span class="number" id="jay-score"></span><span>with each site<br>weighted equally</span></div>
+        <p class="small" id="jay-counts"></p>
+        <div id="jay-grid" role="group" aria-label="Select a test comparison"></div>
+        <p class="small">Choose a cell to inspect both presentations. The two sets at Site 1 each have half the weight of a set elsewhere.</p>
+      </div>
+      <div class="ranking" id="jay-focus" aria-live="polite">
+        <div class="eyebrow" id="jay-place"></div>
+        <h3 id="jay-bird"></h3>
+        <p id="jay-verdict"></p>
+        <table id="jay-table">
+          <thead><tr><th>Reported total</th><th>Raptor</th><th>Control</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="small">The control bird was a Townsend’s solitaire. Some totals are fractional. These are the study’s measurements for a flock.</p>
+        <div id="jay-contribution"></div>
+      </div>
+    </div>
+    <details><summary>How the comparisons work</summary>
+      <p>Each set includes three raptors and one control bird. Compare each raptor to the control from that same set, count ties as half and average the results within each site. There are only nine control presentations behind the 27 comparisons.</p>
+      <p>The trained score adds four terms. For each term multiply log(1 + total) by the weight learned from sound presentations. The intercept cancels. The weights for wah and wek during the presentation are +0.17785 and −0.01852. After the presentation they are +0.03656 and −0.03086.</p>
+      <p>We refit the rule and retested it on 20,000 resamples of training and test sites. The middle 95% ranged from 67.7% to 97.9%. Simple rules using one call total were follow-up checks.</p>
+    </details>
+    <h3 class="rule-title">What do the calls tell us?</h3>
+    <div class="cautions">
+      <div><h4>Broad threat</h4><p>Wah calls during the encounter nearly matched the four measurements together. That is a practical lead for a new observer to test.</p></div>
+      <div><h4>Which raptor?</h4><p>When a second model tried to name one of three visible raptors, it was right in just 6 of 27 trials. It had learned from sounds at the other sites.</p></div>
+      <div><h4>What to do next?</h4><p>Comparing encounters with the same species at the same site, more wah calls did little to predict a longer wait before feeding resumed.</p></div>
+    </div>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0371 and 0372</span></div>
+    <p>Study summaries only. We cannot identify an individual speaker or infer what another jay understood.</p><div class="sources" id="sources-jays"></div></footer>
+</div>
+<div id="magpies" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Wild Eurasian magpies &nbsp; / &nbsp; Two experiments</div>
+      <h1>A head start that fades</h1>
+      <p>Long chatter drew more early replies than shorter chatter in a territorial playback study. At the end of the minute, the difference was small. Keep all 19 silent trials in the comparison and move the clock.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Playback</span><b>77</b><span>Trials followed for three minutes each</span></div>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; Listening to chatter</span><h2>When did a magpie answer?</h2></div></div>
+    <div class="clock-control">
+      <label for="deadline">Time since playback began <output id="seconds" for="deadline"></output></label>
+      <div class="buttons" id="seconds-preset" role="group" aria-label="Time window presets">
+        <button value="8">8 s</button><button value="60">1 min</button><button value="180">3 min</button>
+      </div>
+    </div>
+    <input id="deadline" type="range" min="1" max="180" step="1" value="8">
+    <div class="audio-panel replies">
+      <div>
+        <div class="small">Trials with a first chatter by this time</div>
+        <svg id="steps" role="img" aria-label="Cumulative reply rates during and after playback"></svg>
+        <div class="legend"><span><i></i>Long</span><span><i class="short"></i>Both short treatments</span></div>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow" id="reply-label"></div><h3 id="reply-gap"></h3>
+        <table id="reply-counts"><thead><tr><th>Playback</th><th>Replies</th><th>Rate</th></tr></thead><tbody></tbody></table>
+        <p class="small">B and C were two different short treatments. The data key leaves the playback rates ambiguous.</p>
+      </div>
+    </div>
+    <details open><summary>Why eight seconds needs another test</summary>
+      <p>Eight seconds was the biggest gap on a scan of the first minute. The planned test across the whole minute was inconclusive. Allowing for the scan and the first test gave an adjusted p of .059. Repeated dates and source recordings make the uncertainty substantial.</p>
+      <p>The researchers reported faster replies to long calls among responders. We used every trial, even if no bird called back. A reply here means the first recorded chatter, whoever called or prompted it.</p>
+    </details>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; A separate study of visible threats</span><h2>Which visitor drew the chatter?</h2></div></div>
+    <p class="explain">A model of a sparrowhawk, a ground predator (fox or polecat), or a pigeon was put on view. Pick a comparison to see how often a larger measurement favored the first visitor.</p>
+    <div id="mount-modes" class="buttons" role="group" aria-label="Compare visible visitors"></div>
+    <div class="explorer mounts">
+      <div class="roster">
+        <div class="total"><span id="mount-score" class="number"></span><span id="mount-summary"></span></div>
+        <p class="small" id="mount-note"></p>
+        <div id="strata" role="group" aria-label="Inspect a season and social group"></div>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow" id="stratum"></div>
+        <h3 id="mount-title"></h3>
+        <p id="mount-wins"></p>
+        <div id="mount-measures"></div>
+        <p class="small">These are the individual trial measurements used in the comparisons for this group. Ties count half.</p>
+      </div>
+    </div>
+    <details open><summary>Can duration tell us more than count?</summary>
+      <p>Only 46 of 94 predator trials had a measurable clear chatter. On that subset the duration score exceeded count by 2.5 percentage points. Across date resamples, the difference ranged from −17.8 to +31.0 points. Requiring similar counts left only 20 comparisons and a duration score of 64.3%.</p>
+      <p>Every group with both treatments counts equally in its season. Each season gets half the weight. Some cells have a single trial on one side. The territorial playbacks were a separate experiment. We cannot say whether a listener could identify the threat from duration.</p>
+    </details>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0377 and 0378</span></div>
+    <p>All calculations start from observer records. No audio is played to animals here.</p><div class="sources" id="sources-magpies"></div></footer>
+</div>
+
+<div id="bats" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Captive Egyptian fruit bats &nbsp; / &nbsp; Directed calls</div>
+      <h1>Who was it for?</h1>
+      <p>One bat addressed two others in separate encounters. Can we match each call to the right listener? In one group the timing of sound and silence helped. Some comparisons rest on just a few calls.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Audio sample</span><b>960</b><span>Recordings from a group of five bats</span></div>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; Ten possible listener pairs</span><h2>Does the answer depend on who calls?</h2></div></div>
+    <p class="explain">Training used other callers on other dates. Listen to a correct assignment and a mistake. Both bats stayed after each encounter. The same microphone may pick up other sounds.</p>
+    <div id="bat-samples" class="buttons" role="group" aria-label="Choose a matched example"></div>
+    <div id="bat-clips"></div>
+    <p id="bat-verdict" aria-live="polite"></p>
+    <p class="small">A strip marks detected sound in the original 250 milliseconds. Hear it eight times slower with headphones. Volume is matched within the pair. The two examples come from the middle of the distribution of time gaps for each outcome.</p>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; Counting the evidence</span><h2>One vote per pair or per encounter?</h2></div>
+      <label>Minimum comparisons per pair<select id="bat-filter"><option value="1">All pairs</option><option value="3">3 or more</option><option value="5">5 or more</option><option value="10">10 or more</option></select></label>
+    </div>
+    <div id="bat-rules" class="buttons" role="group" aria-label="Choose a recipient rule"></div>
+    <p id="bat-description" class="explain"></p>
+    <div id="bat-head" aria-live="polite"></div>
+    <p class="small" id="bat-foot"></p>
+    <table id="bat-scores">
+      <thead><tr><th>Listener pair</th><th>Wins</th><th>Trials</th><th>Score</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <details open><summary>Why the timing result is tentative</summary>
+      <p>The planned sound spectrum model reached 53.7%, short of its target. The stronger timing model used how long and how often the microphone picked up voice and how it was spread over ten short intervals. It was the best of eleven rules tested on the same comparisons.</p>
+      <p>When we shuffled by date or within caller and day and retrained all eleven rules, about 2% of runs had a best rule as good as this. Resampling whole weeks and retraining gave 47.3–67.5%, which includes chance. Repeated animals, movement and microphone position could matter. This test cannot establish use of names.</p>
+    </details>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">03 &nbsp; A separate behavior test</span><h2>Would the other bat leave?</h2></div></div>
+    <p class="explain">Compare encounters involving the same two animals on the same day. The first quarter-second gave little evidence about whether the addressed bat would stay, crawl away or fly. Training excluded both bats and the entire date block.</p>
+    <div class="cautions">
+      <div><h4>52.0% · Early sound</h4><p>The first 250 ms ranked a departure above a stay about half the time across 267 groups. The interval when retraining was 44.2–58.1%.</p></div>
+      <div><h4>56.6% · Before the mark</h4><p>On the 250 groups with background sound available, that sound did a little better than the main measurement, which scored 50.9% there.</p></div>
+      <div><h4>48.0% · Earlier training</h4><p>Using only earlier training dates left 178 groups. Even the onset of movement is unknown, so the recording may already contain the outcome.</p></div>
+    </div>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0375, 0380, 0381 and 0384</span></div>
+    <p>Listener numbers come from the study. All audio is local. The examples have fixed labels and are for listening indoors.</p><div class="sources" id="sources-bats"></div></footer>
+</div>
+<div id="elephants" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Wild African elephants &nbsp; / &nbsp; 99 callers</div>
+      <h1>Two voices, two listeners</h1>
+      <p>Both speakers gave their longer rumble to the same listener in each of five matched sets. Only four sets could be formed without reusing an elephant. The main acoustic comparison matched just two sets.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Study sample</span><b>437</b><span>Rumbles with high confidence in both identities</span></div>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; The four-animal comparison</span><h2>Which listener got the longer rumble?</h2></div></div>
+    <div class="buttons" id="quartets" role="group" aria-label="Select a set of four elephants"></div>
+    <p class="explain">Every caller addressed both listeners in the same broad context. The two callers were recorded on separate dates. Bar lengths show the actual duration of each rumble.</p>
+    <div id="four-way" class="ranking" aria-live="polite"></div>
+    <p class="small" id="elephant-comments"></p>
+    <details open><summary>Where did the other calls go?</summary>
+      <p>There were 13 sets in which two callers both addressed the same two listeners. Requiring no shared dates between the callers left 12. Keeping the context the same for the two calls by each speaker left five. Only 21 distinct rumbles contribute to these results.</p>
+      <p>The main test compared twelve measurements of sound quality. For each caller we took the difference between their calls to the two listeners and asked whether the two callers’ differences pointed in the same direction. This was true for two of the five sets. Length was a secondary check.</p>
+    </details>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; Other callers</span><h2>Could age explain the pattern?</h2></div></div>
+    <p class="explain">In four of the five sets, it was the younger animal that got the longer rumble. We checked that clue on other callers, comparing recipients born at least six years apart.</p>
+    <div class="cautions">
+      <div><h4>63.9% · Matched contexts</h4><p>Across 24 callers the younger listener tended to get a longer rumble. The interval resampling social groups was 45.8–88.0%.</p></div>
+      <div><h4>44.0% · Same sex</h4><p>Keeping listeners of the same sex left 18 callers. Many of the male recipients in these data were young.</p></div>
+      <div><h4>51.7% · Tighter separation</h4><p>Removing all dates and recipients used in the initial comparisons left 15 callers and a result close to half.</p></div>
+    </div>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0382 and 0383</span></div>
+    <p>These anonymous labels are specific to this notebook. The analysis concerns observational data. It does not test the separate playback study or establish how listeners understand calls.</p><div class="sources" id="sources-elephants"></div></footer>
+</div>

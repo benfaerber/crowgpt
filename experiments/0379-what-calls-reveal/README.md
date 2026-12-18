@@ -1,0 +1,77 @@
+# 0379 · What calls reveal
+
+[Open the local interactive notebook](../../data/experiments/0379-what-calls-reveal/index.html)
+in a browser. It works offline. The file contains all data needed to
+operate the controls, five rook excerpts and four slowed bat excerpts.
+It needs no account, collects no scores and sends nothing. The source
+links in the local copy are optional. Use headphones indoors.
+
+## Three results worth testing again
+
+1. **Who calls with whom?** The closest timing match for 13 of 16
+   partnered rooks was a documented mate. This uses known identities.
+   Adding overlaps with two named birds gave 14. Try removing the
+   last date of the smaller colony. Then listen to a single bird
+   whose calls looked like a reply in the audio model.
+2. **Can a rule carry from hearing to seeing?** At eight new sites
+   a rule trained on 13 other sites ranked the jay response to a
+   visible raptor above the response to a control bird in 88.5% of
+   matched comparisons. Select wah during the encounter to see how
+   much a single measurement accounts for. It reached 85.4%.
+   The task of distinguishing raptor species went poorly.
+3. **Can you hear both voices?** Training a network with simulated
+   overlaps raised exact recognition on real marked two-bird clips
+   from 113 to 165 of 383. In the recording with the false exchange,
+   one identity error creates a spurious social link. The marked
+   clips and the continuous-audio tests answer different questions.
+
+These are reanalyses of published recordings and observations.
+The authors of the original studies collected the evidence. No
+finding here identifies a translated utterance, a causal effect of a
+specific call or a classifier ready to run on an unfamiliar crow.
+
+## Where the rest went
+
+| Question | Analysis | Main limit |
+|---|---|---|
+| Is the partner link robust? | [Timing](../0340-social-timing/README.md), [five-second control](../0341-within-five-seconds/README.md), [spatial check](../0364-across-the-array/README.md) | Two captive colonies, shared locations and observer recognition |
+| Can a model identify the callers? | [Continuous](../0356-continuous-rooks/README.md), [screened calls](../0357-audio-confidence/README.md), [learned weights](../0374-hearing-partners/README.md) | Even incorrect links can rank mates highly |
+| Do mixtures help? | [Two voices](../0362-mixture-listener/README.md), [three voices](../0373-third-voice/README.md), [unmarked groups](../0369-find-two-voices/README.md) | Exact counts and boundaries make identification easier |
+| How specific is a warning? | [Jays](../0371-seen-or-heard/README.md), [feeding](../0372-wait-to-feed/README.md), [magpie threats](../0378-which-threat/README.md) | Flock-level measurements and very few controls |
+| Does a reply arrive early? | [Magpie playback](../0377-magpie-response/README.md) | Eight seconds was selected after looking. Move the time slider |
+| Who was a call for? | [Bat timing](../0380-which-listener/README.md), [waveforms](../0381-who-hears-it/README.md), [frequencies](../0384-often-addressed/README.md) | Uncertain source and unequal sampling of listener pairs |
+| Will a bat leave? | [Matched encounters](../0375-before-a-bat-leaves/README.md) | Early sound was weak and the start of movement was unknown |
+| Do two callers share a label? | [Elephant quartets](../0382-two-callers-two-listeners/README.md), [age check](../0383-rumbles-and-age/README.md) | Only five balanced sets of four animals, some shared |
+| Do other clocks work better? | [Jackdaw departures](../0376-five-minutes-to-flight/README.md) | The audio trend did little at matched times |
+
+## Reproduce
+
+Run after the studies above, using the local caches. The linked
+[rook-only notebook](../0359-social-notebook/README.md) explains the
+voice examples and checks. The bat examples are chosen by the
+middle time gap within correct and incorrect timing decisions. For
+each match remove DC, use one common gain, fade two milliseconds at
+each end and play back the 250 kHz samples at 31.25 kHz.
+
+```sh
+d=experiments/0379-what-calls-reveal
+py=pipelines/representation/.venv-birdnet/bin/python
+"$py" "$d/run.py"
+"$py" -m pytest -q "$d"
+node "$d/check.cjs"
+```
+
+The last command uses the existing browser test package and its
+Firefox installation. With networking disabled it exercises the
+chapter links, audio playback, measurements, filtering, percentages
+and six screen widths. The build checks the jay predictions, magpie
+trials and elephant measurements against their source tables. It
+recomputes bat timing decisions before choosing the examples. The
+output and screenshots stay in the ignored experiment directory.
+
+## What changed
+
+The reader can now remove a date, inspect an individual comparison,
+compare scoring rules and see where an apparent result changes
+with the denominator. Use the full planned test in each linked
+report before treating a selected view as evidence.
