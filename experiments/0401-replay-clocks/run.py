@@ -1,6 +1,6 @@
 """All candidates enter before the documented pairing is revealed."""
 
-import clocks as b  # isort: skip
+import replay_clocks as b  # isort: skip
 import json
 
 import numpy as np

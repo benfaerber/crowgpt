@@ -5,7 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent / "0401-replay-clocks")]
-import clocks as b  # isort: skip
+import replay_clocks as b  # isort: skip
 
 import json
 
