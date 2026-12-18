@@ -1,0 +1,93 @@
+{
+  "skip_files": [
+    {
+      "seconds": 9806.306333333334,
+      "skipped_seconds": 7993.785318,
+      "pieces": 12
+    }
+  ],
+  "scope": {
+    "all": {
+      "n": 136,
+      "matches": 31,
+      "unreviewed": 90,
+      "mate_guesses": 24,
+      "mates_right": 6,
+      "range": [
+        0.22794117647058823,
+        0.8897058823529411
+      ]
+    },
+    "without_unknown": {
+      "n": 46,
+      "matches": 31,
+      "unreviewed": 0,
+      "mate_guesses": 7,
+      "mates_right": 6,
+      "range": [
+        0.6739130434782609,
+        0.6739130434782609
+      ]
+    },
+    "other_files": {
+      "n": 28,
+      "matches": 17,
+      "unreviewed": 0,
+      "mate_guesses": 4,
+      "mates_right": 4,
+      "range": [
+        0.6071428571428571,
+        0.6071428571428571
+      ]
+    }
+  },
+  "quarter": {
+    "2020": {
+      "selected": 12,
+      "dates": 3,
+      "per_date": [
+        1,
+        4,
+        7
+      ],
+      "pairs": 8,
+      "per_pair": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "distinct_birds": 9,
+      "paired_hits": [
+        6,
+        12
+      ],
+      "remaining": 16
+    },
+    "2022": {
+      "selected": 4,
+      "dates": 3,
+      "per_date": [
+        1,
+        1,
+        2
+      ],
+      "pairs": 3,
+      "per_pair": [
+        1,
+        1,
+        2
+      ],
+      "distinct_birds": 5,
+      "paired_hits": [
+        4,
+        4
+      ],
+      "remaining": 9
+    }
+  }
+}

@@ -57,3 +57,21 @@ def test_plain_archives_only(tmp_path):
         with pytest.raises(ValueError):
             save(path, {"bad": data})
     assert "bad" not in archive(path)
+
+
+def test_review_gaps_are_not_assigned_names():
+    from scope_audit import coverage, interval_count
+
+    assert interval_count([(8, 16), (3, 10), (4, 5), (24, 29)]) == 18
+    z = {
+        "quality": np.array([0.51, 0.8, 0.8, 0.4]),
+        "stem": np.array(["x", "y", "x", "y"]),
+        "issue": np.array(["unreviewed / unreviewed", "song", "", ""]),
+        "right": np.array([False, False, True, True]),
+        "called_mate": np.array([True, False, True, True]),
+    }
+    out = coverage(z, {"x": {}})
+    assert out["all"]["range"] == [1 / 3, 2 / 3]
+    assert out["without_unknown"]["range"] == [0.5, 0.5]
+    assert out["other_files"]["range"] == [0, 0]
+    assert out["all"]["mate_guesses"] == 2

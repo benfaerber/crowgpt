@@ -1,0 +1,2387 @@
+{
+  "files": 11,
+  "dates": 10,
+  "seconds": 61999.184875,
+  "channels": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4
+  ],
+  "exchanges": {
+    "2020": {
+      "all": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 1130,
+        "genuine": 94,
+        "same_bird": 63,
+        "off_target": 973,
+        "off_target_types": {
+          "chorus / chorus": 16,
+          "song / song": 211,
+          "overlap_or_duplicate": 19,
+          "no_overlap_with_annotation": 3,
+          "chorus": 38,
+          "outside_window": 4,
+          "chorus / overlap_or_duplicate": 2,
+          "song": 12,
+          "overlap_or_duplicate / overlap_or_duplicate": 4,
+          "unreviewed / unreviewed": 630,
+          "no_overlap_with_annotation / no_overlap_with_annotation": 22,
+          "unknown / unknown": 3,
+          "no_overlap_with_annotation / song": 5,
+          "unknown": 2,
+          "chorus / unknown": 2
+        },
+        "both_right": 73,
+        "precision": 0.06460176991150443,
+        "recall": 0.35784313725490197,
+        "nominated_mates": 113,
+        "both_right_mate": 14,
+        "precision_mate": 0.12389380530973451,
+        "recall_mate": 0.2641509433962264,
+        "dates_with_output": 7,
+        "dates_with_a_hit": 6,
+        "files_with_a_hit": 6
+      },
+      "switch": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 343,
+        "genuine": 48,
+        "same_bird": 5,
+        "off_target": 290,
+        "off_target_types": {
+          "chorus / chorus": 9,
+          "overlap_or_duplicate": 6,
+          "chorus": 18,
+          "song": 10,
+          "unreviewed / unreviewed": 217,
+          "outside_window": 1,
+          "no_overlap_with_annotation": 1,
+          "chorus / overlap_or_duplicate": 1,
+          "song / song": 23,
+          "chorus / unknown": 2,
+          "no_overlap_with_annotation / song": 2
+        },
+        "both_right": 42,
+        "precision": 0.12244897959183673,
+        "recall": 0.20588235294117646,
+        "nominated_mates": 57,
+        "both_right_mate": 7,
+        "precision_mate": 0.12280701754385964,
+        "recall_mate": 0.1320754716981132,
+        "dates_with_output": 7,
+        "dates_with_a_hit": 6,
+        "files_with_a_hit": 6
+      },
+      "primary": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 122,
+        "genuine": 26,
+        "same_bird": 0,
+        "off_target": 96,
+        "off_target_types": {
+          "chorus": 4,
+          "unreviewed / unreviewed": 90,
+          "song / song": 1,
+          "song": 1
+        },
+        "both_right": 24,
+        "precision": 0.19672131147540983,
+        "recall": 0.11764705882352941,
+        "nominated_mates": 22,
+        "both_right_mate": 4,
+        "precision_mate": 0.18181818181818182,
+        "recall_mate": 0.07547169811320754,
+        "dates_with_output": 6,
+        "dates_with_a_hit": 6,
+        "files_with_a_hit": 6
+      },
+      "strict": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 6,
+        "genuine": 2,
+        "same_bird": 0,
+        "off_target": 4,
+        "off_target_types": {
+          "unreviewed / unreviewed": 3,
+          "chorus": 1
+        },
+        "both_right": 2,
+        "precision": 0.3333333333333333,
+        "recall": 0.00980392156862745,
+        "nominated_mates": 0,
+        "both_right_mate": 0,
+        "precision_mate": null,
+        "recall_mate": 0.0,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 2,
+        "files_with_a_hit": 2
+      },
+      "decile": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 117,
+        "genuine": 31,
+        "same_bird": 0,
+        "off_target": 86,
+        "off_target_types": {
+          "chorus": 5,
+          "chorus / chorus": 1,
+          "unreviewed / unreviewed": 65,
+          "song / song": 12,
+          "outside_window": 1,
+          "song": 1,
+          "chorus / unknown": 1
+        },
+        "both_right": 29,
+        "precision": 0.24786324786324787,
+        "recall": 0.14215686274509803,
+        "nominated_mates": 22,
+        "both_right_mate": 6,
+        "precision_mate": 0.2727272727272727,
+        "recall_mate": 0.11320754716981132,
+        "dates_with_output": 7,
+        "dates_with_a_hit": 6,
+        "files_with_a_hit": 6
+      },
+      "simple_threshold": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 49,
+        "genuine": 8,
+        "same_bird": 0,
+        "off_target": 41,
+        "off_target_types": {
+          "chorus": 1,
+          "unreviewed / unreviewed": 38,
+          "song / song": 2
+        },
+        "both_right": 8,
+        "precision": 0.16326530612244897,
+        "recall": 0.0392156862745098,
+        "nominated_mates": 9,
+        "both_right_mate": 0,
+        "precision_mate": 0.0,
+        "recall_mate": 0.0,
+        "dates_with_output": 5,
+        "dates_with_a_hit": 4,
+        "files_with_a_hit": 4
+      },
+      "simple_decile": {
+        "ref": 204,
+        "ref_mate": 53,
+        "detected": 98,
+        "detected_mate": 27,
+        "accepted": 117,
+        "genuine": 27,
+        "same_bird": 0,
+        "off_target": 90,
+        "off_target_types": {
+          "chorus / chorus": 4,
+          "chorus": 6,
+          "song": 3,
+          "overlap_or_duplicate": 1,
+          "unreviewed / unreviewed": 60,
+          "song / song": 14,
+          "chorus / unknown": 1,
+          "no_overlap_with_annotation / song": 1
+        },
+        "both_right": 26,
+        "precision": 0.2222222222222222,
+        "recall": 0.12745098039215685,
+        "nominated_mates": 19,
+        "both_right_mate": 4,
+        "precision_mate": 0.21052631578947367,
+        "recall_mate": 0.07547169811320754,
+        "dates_with_output": 7,
+        "dates_with_a_hit": 6,
+        "files_with_a_hit": 6
+      },
+      "dates": 7,
+      "ap": 0.19743361592906494,
+      "simple_ap": 0.173431793178894,
+      "daily": [
+        {
+          "ref": 54,
+          "ref_mate": 14,
+          "detected": 13,
+          "detected_mate": 4,
+          "accepted": 5,
+          "genuine": 3,
+          "same_bird": 0,
+          "off_target": 2,
+          "off_target_types": {
+            "chorus": 2
+          },
+          "both_right": 3,
+          "precision": 0.6,
+          "recall": 0.05555555555555555,
+          "nominated_mates": 1,
+          "both_right_mate": 1,
+          "precision_mate": 1.0,
+          "recall_mate": 0.07142857142857142,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 41,
+          "ref_mate": 10,
+          "detected": 13,
+          "detected_mate": 3,
+          "accepted": 2,
+          "genuine": 2,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 2,
+          "precision": 1.0,
+          "recall": 0.04878048780487805,
+          "nominated_mates": 1,
+          "both_right_mate": 1,
+          "precision_mate": 1.0,
+          "recall_mate": 0.1,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 62,
+          "ref_mate": 9,
+          "detected": 40,
+          "detected_mate": 7,
+          "accepted": 108,
+          "genuine": 15,
+          "same_bird": 0,
+          "off_target": 93,
+          "off_target_types": {
+            "unreviewed / unreviewed": 90,
+            "chorus": 1,
+            "song / song": 1,
+            "song": 1
+          },
+          "both_right": 14,
+          "precision": 0.12962962962962962,
+          "recall": 0.22580645161290322,
+          "nominated_mates": 20,
+          "both_right_mate": 2,
+          "precision_mate": 0.1,
+          "recall_mate": 0.2222222222222222,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 10,
+          "ref_mate": 5,
+          "detected": 9,
+          "detected_mate": 4,
+          "accepted": 1,
+          "genuine": 1,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 1,
+          "precision": 1.0,
+          "recall": 0.1,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 14,
+          "ref_mate": 5,
+          "detected": 11,
+          "detected_mate": 3,
+          "accepted": 2,
+          "genuine": 2,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 2,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 9,
+          "ref_mate": 7,
+          "detected": 6,
+          "detected_mate": 6,
+          "accepted": 0,
+          "genuine": 0,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 0,
+          "precision": null,
+          "recall": 0.0,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 0,
+          "dates_with_a_hit": 0,
+          "files_with_a_hit": 0
+        },
+        {
+          "ref": 14,
+          "ref_mate": 3,
+          "detected": 6,
+          "detected_mate": 0,
+          "accepted": 4,
+          "genuine": 3,
+          "same_bird": 0,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 2,
+          "precision": 0.5,
+          "recall": 0.14285714285714285,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        }
+      ],
+      "interval": {
+        "precision": {
+          "valid": 20000,
+          "ci": [
+            0.14285714285714285,
+            0.8666666666666667
+          ]
+        },
+        "recall": {
+          "valid": 20000,
+          "ci": [
+            0.0547945205479452,
+            0.19047619047619047
+          ]
+        },
+        "precision_mate": {
+          "valid": 19611,
+          "ci": [
+            0.1,
+            1.0
+          ]
+        },
+        "recall_mate": {
+          "valid": 20000,
+          "ci": [
+            0.020833333333333332,
+            0.1346153846153846
+          ]
+        }
+      },
+      "lead": false
+    },
+    "2022": {
+      "all": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 131,
+        "genuine": 13,
+        "same_bird": 13,
+        "off_target": 105,
+        "off_target_types": {
+          "no_overlap_with_annotation / no_overlap_with_annotation": 71,
+          "song / song": 17,
+          "unknown": 1,
+          "chorus": 3,
+          "chorus / chorus": 2,
+          "overlap_or_duplicate": 6,
+          "no_overlap_with_annotation": 4,
+          "chorus / unknown": 1
+        },
+        "both_right": 12,
+        "precision": 0.0916030534351145,
+        "recall": 0.23529411764705882,
+        "nominated_mates": 6,
+        "both_right_mate": 3,
+        "precision_mate": 0.5,
+        "recall_mate": 0.42857142857142855,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 3,
+        "files_with_a_hit": 4
+      },
+      "switch": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 40,
+        "genuine": 10,
+        "same_bird": 4,
+        "off_target": 26,
+        "off_target_types": {
+          "song / song": 10,
+          "unknown": 1,
+          "chorus": 3,
+          "chorus / chorus": 2,
+          "overlap_or_duplicate": 5,
+          "no_overlap_with_annotation": 2,
+          "no_overlap_with_annotation / no_overlap_with_annotation": 2,
+          "chorus / unknown": 1
+        },
+        "both_right": 9,
+        "precision": 0.225,
+        "recall": 0.17647058823529413,
+        "nominated_mates": 4,
+        "both_right_mate": 3,
+        "precision_mate": 0.75,
+        "recall_mate": 0.42857142857142855,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 3,
+        "files_with_a_hit": 4
+      },
+      "primary": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 14,
+        "genuine": 8,
+        "same_bird": 3,
+        "off_target": 3,
+        "off_target_types": {
+          "chorus": 2,
+          "song / song": 1
+        },
+        "both_right": 7,
+        "precision": 0.5,
+        "recall": 0.13725490196078433,
+        "nominated_mates": 2,
+        "both_right_mate": 2,
+        "precision_mate": 1.0,
+        "recall_mate": 0.2857142857142857,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 2,
+        "files_with_a_hit": 3
+      },
+      "strict": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 1,
+        "genuine": 0,
+        "same_bird": 1,
+        "off_target": 0,
+        "off_target_types": {},
+        "both_right": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "nominated_mates": 0,
+        "both_right_mate": 0,
+        "precision_mate": null,
+        "recall_mate": 0.0,
+        "dates_with_output": 1,
+        "dates_with_a_hit": 0,
+        "files_with_a_hit": 0
+      },
+      "decile": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 14,
+        "genuine": 8,
+        "same_bird": 3,
+        "off_target": 3,
+        "off_target_types": {
+          "song / song": 3
+        },
+        "both_right": 7,
+        "precision": 0.5,
+        "recall": 0.13725490196078433,
+        "nominated_mates": 2,
+        "both_right_mate": 2,
+        "precision_mate": 1.0,
+        "recall_mate": 0.2857142857142857,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 3,
+        "files_with_a_hit": 4
+      },
+      "simple_threshold": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 3,
+        "genuine": 2,
+        "same_bird": 1,
+        "off_target": 0,
+        "off_target_types": {},
+        "both_right": 1,
+        "precision": 0.3333333333333333,
+        "recall": 0.0196078431372549,
+        "nominated_mates": 0,
+        "both_right_mate": 0,
+        "precision_mate": null,
+        "recall_mate": 0.0,
+        "dates_with_output": 2,
+        "dates_with_a_hit": 1,
+        "files_with_a_hit": 1
+      },
+      "simple_decile": {
+        "ref": 51,
+        "ref_mate": 7,
+        "detected": 13,
+        "detected_mate": 3,
+        "accepted": 14,
+        "genuine": 5,
+        "same_bird": 2,
+        "off_target": 7,
+        "off_target_types": {
+          "chorus": 3,
+          "song / song": 1,
+          "overlap_or_duplicate": 3
+        },
+        "both_right": 4,
+        "precision": 0.2857142857142857,
+        "recall": 0.0784313725490196,
+        "nominated_mates": 1,
+        "both_right_mate": 1,
+        "precision_mate": 1.0,
+        "recall_mate": 0.14285714285714285,
+        "dates_with_output": 3,
+        "dates_with_a_hit": 3,
+        "files_with_a_hit": 4
+      },
+      "dates": 3,
+      "ap": 0.564378424928297,
+      "simple_ap": 0.481431479704506,
+      "daily": [
+        {
+          "ref": 11,
+          "ref_mate": 2,
+          "detected": 7,
+          "detected_mate": 2,
+          "accepted": 7,
+          "genuine": 5,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 4,
+          "precision": 0.5714285714285714,
+          "recall": 0.36363636363636365,
+          "nominated_mates": 2,
+          "both_right_mate": 2,
+          "precision_mate": 1.0,
+          "recall_mate": 1.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 2
+        },
+        {
+          "ref": 18,
+          "ref_mate": 1,
+          "detected": 4,
+          "detected_mate": 0,
+          "accepted": 5,
+          "genuine": 3,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 3,
+          "precision": 0.6,
+          "recall": 0.16666666666666666,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 22,
+          "ref_mate": 4,
+          "detected": 2,
+          "detected_mate": 1,
+          "accepted": 2,
+          "genuine": 0,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "song / song": 1
+          },
+          "both_right": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 0,
+          "files_with_a_hit": 0
+        }
+      ],
+      "interval": {
+        "precision": {
+          "valid": 20000,
+          "ci": [
+            0.0,
+            0.6
+          ]
+        },
+        "recall": {
+          "valid": 20000,
+          "ci": [
+            0.0,
+            0.36363636363636365
+          ]
+        },
+        "precision_mate": {
+          "valid": 14123,
+          "ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall_mate": {
+          "valid": 20000,
+          "ci": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "lead": false
+    },
+    "pooled": {
+      "all": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 1261,
+        "genuine": 107,
+        "same_bird": 76,
+        "off_target": 1078,
+        "off_target_types": {
+          "chorus / chorus": 18,
+          "song / song": 228,
+          "overlap_or_duplicate": 25,
+          "no_overlap_with_annotation": 7,
+          "chorus": 41,
+          "outside_window": 4,
+          "chorus / overlap_or_duplicate": 2,
+          "song": 12,
+          "overlap_or_duplicate / overlap_or_duplicate": 4,
+          "unreviewed / unreviewed": 630,
+          "no_overlap_with_annotation / no_overlap_with_annotation": 93,
+          "unknown / unknown": 3,
+          "no_overlap_with_annotation / song": 5,
+          "unknown": 3,
+          "chorus / unknown": 3
+        },
+        "both_right": 85,
+        "precision": 0.06740681998413957,
+        "recall": 0.3333333333333333,
+        "nominated_mates": 119,
+        "both_right_mate": 17,
+        "precision_mate": 0.14285714285714285,
+        "recall_mate": 0.2833333333333333,
+        "dates_with_output": 10,
+        "dates_with_a_hit": 9,
+        "files_with_a_hit": 10
+      },
+      "switch": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 383,
+        "genuine": 58,
+        "same_bird": 9,
+        "off_target": 316,
+        "off_target_types": {
+          "chorus / chorus": 11,
+          "overlap_or_duplicate": 11,
+          "chorus": 21,
+          "song": 10,
+          "unreviewed / unreviewed": 217,
+          "outside_window": 1,
+          "no_overlap_with_annotation": 3,
+          "chorus / overlap_or_duplicate": 1,
+          "song / song": 33,
+          "chorus / unknown": 3,
+          "no_overlap_with_annotation / song": 2,
+          "unknown": 1,
+          "no_overlap_with_annotation / no_overlap_with_annotation": 2
+        },
+        "both_right": 51,
+        "precision": 0.13315926892950392,
+        "recall": 0.2,
+        "nominated_mates": 61,
+        "both_right_mate": 10,
+        "precision_mate": 0.16393442622950818,
+        "recall_mate": 0.16666666666666666,
+        "dates_with_output": 10,
+        "dates_with_a_hit": 9,
+        "files_with_a_hit": 10
+      },
+      "primary": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 136,
+        "genuine": 34,
+        "same_bird": 3,
+        "off_target": 99,
+        "off_target_types": {
+          "chorus": 6,
+          "unreviewed / unreviewed": 90,
+          "song / song": 2,
+          "song": 1
+        },
+        "both_right": 31,
+        "precision": 0.22794117647058823,
+        "recall": 0.12156862745098039,
+        "nominated_mates": 24,
+        "both_right_mate": 6,
+        "precision_mate": 0.25,
+        "recall_mate": 0.1,
+        "dates_with_output": 9,
+        "dates_with_a_hit": 8,
+        "files_with_a_hit": 9
+      },
+      "strict": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 7,
+        "genuine": 2,
+        "same_bird": 1,
+        "off_target": 4,
+        "off_target_types": {
+          "unreviewed / unreviewed": 3,
+          "chorus": 1
+        },
+        "both_right": 2,
+        "precision": 0.2857142857142857,
+        "recall": 0.00784313725490196,
+        "nominated_mates": 0,
+        "both_right_mate": 0,
+        "precision_mate": null,
+        "recall_mate": 0.0,
+        "dates_with_output": 4,
+        "dates_with_a_hit": 2,
+        "files_with_a_hit": 2
+      },
+      "decile": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 131,
+        "genuine": 39,
+        "same_bird": 3,
+        "off_target": 89,
+        "off_target_types": {
+          "chorus": 5,
+          "chorus / chorus": 1,
+          "unreviewed / unreviewed": 65,
+          "song / song": 15,
+          "outside_window": 1,
+          "song": 1,
+          "chorus / unknown": 1
+        },
+        "both_right": 36,
+        "precision": 0.2748091603053435,
+        "recall": 0.1411764705882353,
+        "nominated_mates": 24,
+        "both_right_mate": 8,
+        "precision_mate": 0.3333333333333333,
+        "recall_mate": 0.13333333333333333,
+        "dates_with_output": 10,
+        "dates_with_a_hit": 9,
+        "files_with_a_hit": 10
+      },
+      "simple_threshold": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 52,
+        "genuine": 10,
+        "same_bird": 1,
+        "off_target": 41,
+        "off_target_types": {
+          "chorus": 1,
+          "unreviewed / unreviewed": 38,
+          "song / song": 2
+        },
+        "both_right": 9,
+        "precision": 0.17307692307692307,
+        "recall": 0.03529411764705882,
+        "nominated_mates": 9,
+        "both_right_mate": 0,
+        "precision_mate": 0.0,
+        "recall_mate": 0.0,
+        "dates_with_output": 7,
+        "dates_with_a_hit": 5,
+        "files_with_a_hit": 5
+      },
+      "simple_decile": {
+        "ref": 255,
+        "ref_mate": 60,
+        "detected": 111,
+        "detected_mate": 30,
+        "accepted": 131,
+        "genuine": 32,
+        "same_bird": 2,
+        "off_target": 97,
+        "off_target_types": {
+          "chorus / chorus": 4,
+          "chorus": 9,
+          "song": 3,
+          "overlap_or_duplicate": 4,
+          "unreviewed / unreviewed": 60,
+          "song / song": 15,
+          "chorus / unknown": 1,
+          "no_overlap_with_annotation / song": 1
+        },
+        "both_right": 30,
+        "precision": 0.22900763358778625,
+        "recall": 0.11764705882352941,
+        "nominated_mates": 20,
+        "both_right_mate": 5,
+        "precision_mate": 0.25,
+        "recall_mate": 0.08333333333333333,
+        "dates_with_output": 10,
+        "dates_with_a_hit": 9,
+        "files_with_a_hit": 10
+      },
+      "dates": 10,
+      "ap": 0.21928266834630594,
+      "simple_ap": 0.1977559379007082,
+      "daily": [
+        {
+          "ref": 54,
+          "ref_mate": 14,
+          "detected": 13,
+          "detected_mate": 4,
+          "accepted": 5,
+          "genuine": 3,
+          "same_bird": 0,
+          "off_target": 2,
+          "off_target_types": {
+            "chorus": 2
+          },
+          "both_right": 3,
+          "precision": 0.6,
+          "recall": 0.05555555555555555,
+          "nominated_mates": 1,
+          "both_right_mate": 1,
+          "precision_mate": 1.0,
+          "recall_mate": 0.07142857142857142,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 41,
+          "ref_mate": 10,
+          "detected": 13,
+          "detected_mate": 3,
+          "accepted": 2,
+          "genuine": 2,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 2,
+          "precision": 1.0,
+          "recall": 0.04878048780487805,
+          "nominated_mates": 1,
+          "both_right_mate": 1,
+          "precision_mate": 1.0,
+          "recall_mate": 0.1,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 62,
+          "ref_mate": 9,
+          "detected": 40,
+          "detected_mate": 7,
+          "accepted": 108,
+          "genuine": 15,
+          "same_bird": 0,
+          "off_target": 93,
+          "off_target_types": {
+            "unreviewed / unreviewed": 90,
+            "chorus": 1,
+            "song / song": 1,
+            "song": 1
+          },
+          "both_right": 14,
+          "precision": 0.12962962962962962,
+          "recall": 0.22580645161290322,
+          "nominated_mates": 20,
+          "both_right_mate": 2,
+          "precision_mate": 0.1,
+          "recall_mate": 0.2222222222222222,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 10,
+          "ref_mate": 5,
+          "detected": 9,
+          "detected_mate": 4,
+          "accepted": 1,
+          "genuine": 1,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 1,
+          "precision": 1.0,
+          "recall": 0.1,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 14,
+          "ref_mate": 5,
+          "detected": 11,
+          "detected_mate": 3,
+          "accepted": 2,
+          "genuine": 2,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 2,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 9,
+          "ref_mate": 7,
+          "detected": 6,
+          "detected_mate": 6,
+          "accepted": 0,
+          "genuine": 0,
+          "same_bird": 0,
+          "off_target": 0,
+          "off_target_types": {},
+          "both_right": 0,
+          "precision": null,
+          "recall": 0.0,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 0,
+          "dates_with_a_hit": 0,
+          "files_with_a_hit": 0
+        },
+        {
+          "ref": 14,
+          "ref_mate": 3,
+          "detected": 6,
+          "detected_mate": 0,
+          "accepted": 4,
+          "genuine": 3,
+          "same_bird": 0,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 2,
+          "precision": 0.5,
+          "recall": 0.14285714285714285,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 11,
+          "ref_mate": 2,
+          "detected": 7,
+          "detected_mate": 2,
+          "accepted": 7,
+          "genuine": 5,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 4,
+          "precision": 0.5714285714285714,
+          "recall": 0.36363636363636365,
+          "nominated_mates": 2,
+          "both_right_mate": 2,
+          "precision_mate": 1.0,
+          "recall_mate": 1.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 2
+        },
+        {
+          "ref": 18,
+          "ref_mate": 1,
+          "detected": 4,
+          "detected_mate": 0,
+          "accepted": 5,
+          "genuine": 3,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "chorus": 1
+          },
+          "both_right": 3,
+          "precision": 0.6,
+          "recall": 0.16666666666666666,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 1,
+          "files_with_a_hit": 1
+        },
+        {
+          "ref": 22,
+          "ref_mate": 4,
+          "detected": 2,
+          "detected_mate": 1,
+          "accepted": 2,
+          "genuine": 0,
+          "same_bird": 1,
+          "off_target": 1,
+          "off_target_types": {
+            "song / song": 1
+          },
+          "both_right": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "nominated_mates": 0,
+          "both_right_mate": 0,
+          "precision_mate": null,
+          "recall_mate": 0.0,
+          "dates_with_output": 1,
+          "dates_with_a_hit": 0,
+          "files_with_a_hit": 0
+        }
+      ],
+      "interval": {
+        "precision": {
+          "valid": 20000,
+          "ci": [
+            0.15406976744186046,
+            0.6896551724137931
+          ]
+        },
+        "recall": {
+          "valid": 20000,
+          "ci": [
+            0.06077283523519388,
+            0.18910472972972953
+          ]
+        },
+        "precision_mate": {
+          "valid": 19875,
+          "ci": [
+            0.11475409836065574,
+            1.0
+          ]
+        },
+        "recall_mate": {
+          "valid": 20000,
+          "ci": [
+            0.022714646464646476,
+            0.17777777777777778
+          ]
+        }
+      },
+      "lead": false
+    }
+  },
+  "group_errors": {
+    "primary": {
+      "2020": {
+        "errors": 4,
+        "eligible": 2,
+        "solo_group": 2,
+        "solo_group_both": 2,
+        "distinct_groups": 2,
+        "both": 2,
+        "shuffle": 0.447972398619931,
+        "p": 0.02985,
+        "lead": false
+      },
+      "2022": {
+        "errors": 2,
+        "eligible": 1,
+        "solo_group": 1,
+        "solo_group_both": 1,
+        "distinct_groups": 1,
+        "both": 1,
+        "shuffle": 0.4306215310765538,
+        "p": 0.43065,
+        "lead": false
+      },
+      "pooled": {
+        "errors": 6,
+        "eligible": 3,
+        "solo_group": 3,
+        "solo_group_both": 3,
+        "distinct_groups": 3,
+        "both": 3,
+        "shuffle": 0.8785939296964849,
+        "p": 0.0119,
+        "lead": false
+      }
+    },
+    "extended": {
+      "2020": {
+        "errors": 4,
+        "eligible": 2,
+        "solo_group": 2,
+        "solo_group_both": 2,
+        "distinct_groups": 2,
+        "both": 2,
+        "shuffle": 0.44352217610880545,
+        "p": 0.02765,
+        "lead": false
+      },
+      "2022": {
+        "errors": 2,
+        "eligible": 1,
+        "solo_group": 1,
+        "solo_group_both": 1,
+        "distinct_groups": 1,
+        "both": 1,
+        "shuffle": 0.42917145857292865,
+        "p": 0.4292,
+        "lead": false
+      },
+      "pooled": {
+        "errors": 6,
+        "eligible": 3,
+        "solo_group": 3,
+        "solo_group_both": 3,
+        "distinct_groups": 3,
+        "both": 3,
+        "shuffle": 0.8726936346817341,
+        "p": 0.012,
+        "lead": false
+      }
+    }
+  },
+  "overlap": {
+    "2020": {
+      "dates": 6,
+      "means": {
+        "mixed": 0.432449494949495,
+        "alone": 0.35984848484848486,
+        "voice": 0.2231691919191919,
+        "blend": 0.3993055555555555
+      },
+      "intervals": {
+        "mixed": [
+          0.1597222222222222,
+          0.7102272727272728
+        ],
+        "alone": [
+          0.10984848484848486,
+          0.6515151515151515
+        ],
+        "voice": [
+          0.08428030303030302,
+          0.36205808080808083
+        ],
+        "blend": [
+          0.13888888888888887,
+          0.6770833333333334
+        ]
+      },
+      "mixed_gain": {
+        "mixed": [
+          0.0,
+          0.0
+        ],
+        "alone": [
+          -0.05555555555555558,
+          0.22537878787878782
+        ],
+        "voice": [
+          0.05303030303030301,
+          0.3778409090909091
+        ],
+        "blend": [
+          0.0,
+          0.07859848484848486
+        ]
+      },
+      "shuffle_mixed": 0.20692502428151707,
+      "shuffle_p": 5e-05,
+      "daily": [
+        [
+          0.625,
+          0.25,
+          0.1875,
+          0.5625
+        ],
+        [
+          0.3333333333333333,
+          0.5,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.6363636363636364,
+          0.4090909090909091,
+          0.3181818181818182,
+          0.5
+        ],
+        [
+          1.0,
+          1.0,
+          0.5,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "subsets": {
+        "all": {
+          "mixed": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              1,
+              19,
+              28
+            ],
+            "exact": 0.5833333333333334,
+            "at_least_one": 0.9791666666666666,
+            "by_day": 0.432449494949495
+          },
+          "alone": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              2,
+              28,
+              18
+            ],
+            "exact": 0.375,
+            "at_least_one": 0.9583333333333334,
+            "by_day": 0.35984848484848486
+          },
+          "voice": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              4,
+              31,
+              13
+            ],
+            "exact": 0.2708333333333333,
+            "at_least_one": 0.9166666666666666,
+            "by_day": 0.2231691919191919
+          },
+          "blend": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              2,
+              22,
+              24
+            ],
+            "exact": 0.5,
+            "at_least_one": 0.9583333333333334,
+            "by_day": 0.3993055555555555
+          }
+        },
+        "both_trained": {
+          "mixed": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              1,
+              19,
+              28
+            ],
+            "exact": 0.5833333333333334,
+            "at_least_one": 0.9791666666666666,
+            "by_day": 0.432449494949495
+          },
+          "alone": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              2,
+              28,
+              18
+            ],
+            "exact": 0.375,
+            "at_least_one": 0.9583333333333334,
+            "by_day": 0.35984848484848486
+          },
+          "voice": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              4,
+              31,
+              13
+            ],
+            "exact": 0.2708333333333333,
+            "at_least_one": 0.9166666666666666,
+            "by_day": 0.2231691919191919
+          },
+          "blend": {
+            "n": 48,
+            "days": 6,
+            "hits": [
+              2,
+              22,
+              24
+            ],
+            "exact": 0.5,
+            "at_least_one": 0.9583333333333334,
+            "by_day": 0.3993055555555555
+          }
+        },
+        "mate": {
+          "mixed": {
+            "n": 13,
+            "days": 5,
+            "hits": [
+              0,
+              6,
+              7
+            ],
+            "exact": 0.5384615384615384,
+            "at_least_one": 1.0,
+            "by_day": 0.4166666666666667
+          },
+          "alone": {
+            "n": 13,
+            "days": 5,
+            "hits": [
+              0,
+              10,
+              3
+            ],
+            "exact": 0.23076923076923078,
+            "at_least_one": 1.0,
+            "by_day": 0.2833333333333333
+          },
+          "voice": {
+            "n": 13,
+            "days": 5,
+            "hits": [
+              2,
+              7,
+              4
+            ],
+            "exact": 0.3076923076923077,
+            "at_least_one": 0.8461538461538461,
+            "by_day": 0.33333333333333337
+          },
+          "blend": {
+            "n": 13,
+            "days": 5,
+            "hits": [
+              1,
+              6,
+              6
+            ],
+            "exact": 0.46153846153846156,
+            "at_least_one": 0.9230769230769231,
+            "by_day": 0.4
+          }
+        },
+        "other": {
+          "mixed": {
+            "n": 35,
+            "days": 4,
+            "hits": [
+              1,
+              13,
+              21
+            ],
+            "exact": 0.6,
+            "at_least_one": 0.9714285714285714,
+            "by_day": 0.628125
+          },
+          "alone": {
+            "n": 35,
+            "days": 4,
+            "hits": [
+              2,
+              18,
+              15
+            ],
+            "exact": 0.42857142857142855,
+            "at_least_one": 0.9428571428571428,
+            "by_day": 0.5375
+          },
+          "voice": {
+            "n": 35,
+            "days": 4,
+            "hits": [
+              2,
+              24,
+              9
+            ],
+            "exact": 0.2571428571428571,
+            "at_least_one": 0.9428571428571428,
+            "by_day": 0.2895833333333333
+          },
+          "blend": {
+            "n": 35,
+            "days": 4,
+            "hits": [
+              1,
+              16,
+              18
+            ],
+            "exact": 0.5142857142857142,
+            "at_least_one": 0.9714285714285714,
+            "by_day": 0.5708333333333333
+          }
+        },
+        "same_sex": {
+          "mixed": {
+            "n": 26,
+            "days": 4,
+            "hits": [
+              0,
+              6,
+              20
+            ],
+            "exact": 0.7692307692307693,
+            "at_least_one": 1.0,
+            "by_day": 0.7986111111111112
+          },
+          "alone": {
+            "n": 26,
+            "days": 4,
+            "hits": [
+              1,
+              9,
+              16
+            ],
+            "exact": 0.6153846153846154,
+            "at_least_one": 0.9615384615384616,
+            "by_day": 0.75
+          },
+          "voice": {
+            "n": 26,
+            "days": 4,
+            "hits": [
+              1,
+              14,
+              11
+            ],
+            "exact": 0.4230769230769231,
+            "at_least_one": 0.9615384615384616,
+            "by_day": 0.4722222222222222
+          },
+          "blend": {
+            "n": 26,
+            "days": 4,
+            "hits": [
+              1,
+              7,
+              18
+            ],
+            "exact": 0.6923076923076923,
+            "at_least_one": 0.9615384615384616,
+            "by_day": 0.75
+          }
+        },
+        "opposite_sex": {
+          "mixed": {
+            "n": 22,
+            "days": 5,
+            "hits": [
+              1,
+              13,
+              8
+            ],
+            "exact": 0.36363636363636365,
+            "at_least_one": 0.9545454545454546,
+            "by_day": 0.18571428571428572
+          },
+          "alone": {
+            "n": 22,
+            "days": 5,
+            "hits": [
+              1,
+              19,
+              2
+            ],
+            "exact": 0.09090909090909091,
+            "at_least_one": 0.9545454545454546,
+            "by_day": 0.04857142857142857
+          },
+          "voice": {
+            "n": 22,
+            "days": 5,
+            "hits": [
+              3,
+              17,
+              2
+            ],
+            "exact": 0.09090909090909091,
+            "at_least_one": 0.8636363636363636,
+            "by_day": 0.04857142857142857
+          },
+          "blend": {
+            "n": 22,
+            "days": 5,
+            "hits": [
+              1,
+              15,
+              6
+            ],
+            "exact": 0.2727272727272727,
+            "at_least_one": 0.9545454545454546,
+            "by_day": 0.1457142857142857
+          }
+        },
+        "isolated": {
+          "mixed": {
+            "n": 18,
+            "days": 4,
+            "hits": [
+              0,
+              6,
+              12
+            ],
+            "exact": 0.6666666666666666,
+            "at_least_one": 1.0,
+            "by_day": 0.5069444444444444
+          },
+          "alone": {
+            "n": 18,
+            "days": 4,
+            "hits": [
+              1,
+              11,
+              6
+            ],
+            "exact": 0.3333333333333333,
+            "at_least_one": 0.9444444444444444,
+            "by_day": 0.2708333333333333
+          },
+          "voice": {
+            "n": 18,
+            "days": 4,
+            "hits": [
+              1,
+              11,
+              6
+            ],
+            "exact": 0.3333333333333333,
+            "at_least_one": 0.9444444444444444,
+            "by_day": 0.2708333333333333
+          },
+          "blend": {
+            "n": 18,
+            "days": 4,
+            "hits": [
+              0,
+              7,
+              11
+            ],
+            "exact": 0.6111111111111112,
+            "at_least_one": 1.0,
+            "by_day": 0.4444444444444444
+          }
+        },
+        "untrained": {
+          "mixed": {
+            "n": 0
+          },
+          "alone": {
+            "n": 0
+          },
+          "voice": {
+            "n": 0
+          },
+          "blend": {
+            "n": 0
+          }
+        },
+        "top_quarter_mixed": {
+          "mixed": {
+            "n": 12,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              12
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "alone": {
+            "n": 12,
+            "days": 3,
+            "hits": [
+              0,
+              6,
+              6
+            ],
+            "exact": 0.5,
+            "at_least_one": 1.0,
+            "by_day": 0.6428571428571429
+          },
+          "voice": {
+            "n": 12,
+            "days": 3,
+            "hits": [
+              0,
+              8,
+              4
+            ],
+            "exact": 0.3333333333333333,
+            "at_least_one": 1.0,
+            "by_day": 0.5119047619047619
+          },
+          "blend": {
+            "n": 12,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              12
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          }
+        }
+      },
+      "shared": {
+        "all": {
+          "comparisons": 123,
+          "focals": 10,
+          "strata": 17,
+          "dates": 3,
+          "clips": 41,
+          "mixed": 0.966666666666667,
+          "alone": 0.9381609195402302,
+          "voice": 0.9116091954022991,
+          "above_half": 10,
+          "by_bird": [
+            0.9333333333333333,
+            1.0000000000000029,
+            0.9333333333333332,
+            0.6000000000000001,
+            0.8160919540229886,
+            1.0,
+            0.8333333333333335,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "blend": 0.9049425287356325
+        },
+        "same_sex": {
+          "comparisons": 56,
+          "focals": 9,
+          "strata": 15,
+          "dates": 3,
+          "clips": 38,
+          "mixed": 0.9444444444444444,
+          "alone": 0.9320987654320988,
+          "voice": 0.898148148148148,
+          "above_half": 8,
+          "by_bird": [
+            0.9444444444444445,
+            0.9999999999999999,
+            0.8888888888888885,
+            0.75,
+            0.4999999999999998,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "blend": 0.9166666666666666
+        },
+        "same_mic": {
+          "comparisons": 118,
+          "focals": 9,
+          "strata": 15,
+          "dates": 3,
+          "clips": 39,
+          "mixed": 0.9629629629629632,
+          "alone": 0.9312899106002557,
+          "voice": 0.9017879948914435,
+          "above_half": 9,
+          "by_bird": [
+            0.9333333333333333,
+            1.0000000000000029,
+            0.9333333333333332,
+            0.6000000000000001,
+            0.8160919540229886,
+            1.0,
+            0.8333333333333335,
+            1.0,
+            1.0
+          ],
+          "blend": 0.894380587484036
+        }
+      },
+      "right_only_mixed": {
+        "alone": 13,
+        "voice": 18,
+        "blend": 6
+      },
+      "missed_only_mixed": {
+        "alone": 3,
+        "voice": 3,
+        "blend": 2
+      },
+      "days_without_clips": 1
+    },
+    "2022": {
+      "dates": 3,
+      "means": {
+        "mixed": 0.9333333333333332,
+        "alone": 0.9333333333333332,
+        "voice": 0.6333333333333334,
+        "blend": 0.7833333333333333
+      },
+      "intervals": {
+        "mixed": [
+          0.8000000000000002,
+          1.0
+        ],
+        "alone": [
+          0.8000000000000002,
+          1.0
+        ],
+        "voice": [
+          0.5,
+          0.8000000000000002
+        ],
+        "blend": [
+          0.75,
+          0.8000000000000002
+        ]
+      },
+      "mixed_gain": {
+        "mixed": [
+          0.0,
+          0.0
+        ],
+        "alone": [
+          0.0,
+          0.0
+        ],
+        "voice": [
+          0.19999999999999984,
+          0.5
+        ],
+        "blend": [
+          0.0,
+          0.25
+        ]
+      },
+      "shuffle_mixed": 0.3254387719385969,
+      "shuffle_p": 0.00015,
+      "daily": [
+        [
+          1.0,
+          1.0,
+          0.5,
+          0.75
+        ],
+        [
+          0.8,
+          0.8,
+          0.6,
+          0.8
+        ],
+        [
+          1.0,
+          1.0,
+          0.8,
+          0.8
+        ]
+      ],
+      "subsets": {
+        "all": {
+          "mixed": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "alone": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "voice": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              1,
+              4,
+              9
+            ],
+            "exact": 0.6428571428571429,
+            "at_least_one": 0.9285714285714286,
+            "by_day": 0.6333333333333334
+          },
+          "blend": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              3,
+              11
+            ],
+            "exact": 0.7857142857142857,
+            "at_least_one": 1.0,
+            "by_day": 0.7833333333333333
+          }
+        },
+        "both_trained": {
+          "mixed": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "alone": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "voice": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              1,
+              4,
+              9
+            ],
+            "exact": 0.6428571428571429,
+            "at_least_one": 0.9285714285714286,
+            "by_day": 0.6333333333333334
+          },
+          "blend": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              3,
+              11
+            ],
+            "exact": 0.7857142857142857,
+            "at_least_one": 1.0,
+            "by_day": 0.7833333333333333
+          }
+        },
+        "mate": {
+          "mixed": {
+            "n": 0
+          },
+          "alone": {
+            "n": 0
+          },
+          "voice": {
+            "n": 0
+          },
+          "blend": {
+            "n": 0
+          }
+        },
+        "other": {
+          "mixed": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "alone": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              13
+            ],
+            "exact": 0.9285714285714286,
+            "at_least_one": 1.0,
+            "by_day": 0.9333333333333332
+          },
+          "voice": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              1,
+              4,
+              9
+            ],
+            "exact": 0.6428571428571429,
+            "at_least_one": 0.9285714285714286,
+            "by_day": 0.6333333333333334
+          },
+          "blend": {
+            "n": 14,
+            "days": 3,
+            "hits": [
+              0,
+              3,
+              11
+            ],
+            "exact": 0.7857142857142857,
+            "at_least_one": 1.0,
+            "by_day": 0.7833333333333333
+          }
+        },
+        "same_sex": {
+          "mixed": {
+            "n": 4,
+            "days": 2,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "alone": {
+            "n": 4,
+            "days": 2,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "voice": {
+            "n": 4,
+            "days": 2,
+            "hits": [
+              1,
+              2,
+              1
+            ],
+            "exact": 0.25,
+            "at_least_one": 0.75,
+            "by_day": 0.25
+          },
+          "blend": {
+            "n": 4,
+            "days": 2,
+            "hits": [
+              0,
+              1,
+              3
+            ],
+            "exact": 0.75,
+            "at_least_one": 1.0,
+            "by_day": 0.75
+          }
+        },
+        "opposite_sex": {
+          "mixed": {
+            "n": 10,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              9
+            ],
+            "exact": 0.9,
+            "at_least_one": 1.0,
+            "by_day": 0.8888888888888888
+          },
+          "alone": {
+            "n": 10,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              9
+            ],
+            "exact": 0.9,
+            "at_least_one": 1.0,
+            "by_day": 0.8888888888888888
+          },
+          "voice": {
+            "n": 10,
+            "days": 3,
+            "hits": [
+              0,
+              2,
+              8
+            ],
+            "exact": 0.8,
+            "at_least_one": 1.0,
+            "by_day": 0.8222222222222223
+          },
+          "blend": {
+            "n": 10,
+            "days": 3,
+            "hits": [
+              0,
+              2,
+              8
+            ],
+            "exact": 0.8,
+            "at_least_one": 1.0,
+            "by_day": 0.8222222222222223
+          }
+        },
+        "isolated": {
+          "mixed": {
+            "n": 7,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              7
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "alone": {
+            "n": 7,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              7
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "voice": {
+            "n": 7,
+            "days": 3,
+            "hits": [
+              0,
+              1,
+              6
+            ],
+            "exact": 0.8571428571428571,
+            "at_least_one": 1.0,
+            "by_day": 0.6666666666666666
+          },
+          "blend": {
+            "n": 7,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              7
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          }
+        },
+        "untrained": {
+          "mixed": {
+            "n": 0
+          },
+          "alone": {
+            "n": 0
+          },
+          "voice": {
+            "n": 0
+          },
+          "blend": {
+            "n": 0
+          }
+        },
+        "top_quarter_mixed": {
+          "mixed": {
+            "n": 4,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "alone": {
+            "n": 4,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "voice": {
+            "n": 4,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          },
+          "blend": {
+            "n": 4,
+            "days": 3,
+            "hits": [
+              0,
+              0,
+              4
+            ],
+            "exact": 1.0,
+            "at_least_one": 1.0,
+            "by_day": 1.0
+          }
+        }
+      },
+      "shared": {
+        "all": {
+          "comparisons": 8,
+          "focals": 4,
+          "strata": 5,
+          "dates": 3,
+          "clips": 12,
+          "mixed": 1.0,
+          "alone": 1.0,
+          "voice": 0.875,
+          "above_half": 3,
+          "by_bird": [
+            1.0,
+            1.0,
+            0.5,
+            1.0
+          ],
+          "blend": 1.0
+        },
+        "same_sex": {
+          "comparisons": 4,
+          "focals": 3,
+          "strata": 3,
+          "dates": 2,
+          "clips": 7,
+          "mixed": 1.0,
+          "alone": 1.0,
+          "voice": 0.6666666666666666,
+          "above_half": 2,
+          "by_bird": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "blend": 1.0
+        },
+        "same_mic": {
+          "comparisons": 8,
+          "focals": 4,
+          "strata": 5,
+          "dates": 3,
+          "clips": 12,
+          "mixed": 1.0,
+          "alone": 1.0,
+          "voice": 0.875,
+          "above_half": 3,
+          "by_bird": [
+            1.0,
+            1.0,
+            0.5,
+            1.0
+          ],
+          "blend": 1.0
+        }
+      },
+      "right_only_mixed": {
+        "alone": 0,
+        "voice": 4,
+        "blend": 2
+      },
+      "missed_only_mixed": {
+        "alone": 0,
+        "voice": 0,
+        "blend": 0
+      },
+      "days_without_clips": 0
+    },
+    "pooled": {
+      "dates": 9,
+      "means": {
+        "mixed": 0.5994107744107744,
+        "alone": 0.551010101010101,
+        "voice": 0.3598905723905724,
+        "blend": 0.5273148148148148
+      },
+      "intervals": {
+        "mixed": [
+          0.4074074074074074,
+          0.7914141414141415
+        ],
+        "alone": [
+          0.3843434343434343,
+          0.7454545454545455
+        ],
+        "voice": [
+          0.25553661616161616,
+          0.46700336700336703
+        ],
+        "blend": [
+          0.3550925925925925,
+          0.7124999999999999
+        ]
+      },
+      "mixed_gain": {
+        "mixed": [
+          0.0,
+          0.0
+        ],
+        "alone": [
+          -0.03703703703703709,
+          0.1502525252525252
+        ],
+        "voice": [
+          0.11527777777777781,
+          0.3657859848484847
+        ],
+        "blend": [
+          0.022222222222222143,
+          0.11767676767676771
+        ]
+      },
+      "shuffle_mixed": 0.24642960683387705,
+      "shuffle_p": 5e-05,
+      "lead": false
+    }
+  }
+}
