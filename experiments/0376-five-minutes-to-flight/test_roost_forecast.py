@@ -4,8 +4,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import numpy as np
-from forecast import alarms, comparison, performance, sign_test, threshold
 from roost import Session, Tick, ticks
+from roost_forecast import alarms, comparison, performance, sign_test, threshold
 
 
 def test_power_windows_stop_at_tick():
