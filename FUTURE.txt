@@ -10,60 +10,115 @@ few days, this one is everything after. An item graduates from here to there
 when it has a shape and a reason to happen now.
 
 
-[ ] Five questions the accent map left open; the page itself is live
-    (Yucatan Jay, 2026-12-17)
+[ ] The pitch meter misreads low and rough voices; fix it before using it on
+    anything but ordinary American Crow caws (Yucatan Jay, 2026-12-18)
 
-    0326 and 0331: western American Crows call about 1.3 semitones lower than
-    eastern ones (607 Hz against 654 Hz), and the gap is there again in
-    Xeno-canto recordists no earlier analysis had used (1.7, 0.8 to 2.5; only
-    12 western people; audited, and still 1.5 to 1.8 with a missed copy and
-    ten look-alike names removed). 0331 let seven measures draw the groups.
-    Its audit: the count of groups depends on how the tiles are dealt, the cut
-    misses a planted western voice nine times in ten, and only 92 of about
-    3,400 voices are within 300 km of the West-East line, so sharp against
-    gradual cannot be told. The page says neither "gradual" nor "only two".
-    0344 asked the same of pitch alone: no bordered grouping is accepted and
-    the borderless map predicts best, but five places differ from their
-    surroundings with the same sign in both archives (audited). Florida is
-    0.65 semitones below the rest of the East, the far Northeast 0.64 below,
-    Appalachia and the mid-Atlantic 0.67 above its neighbours, the Pacific
-    Northwest coast 1.35 above the West. `promo/accents.html` presents them as
-    named places on a map with no borders (commits 82b4d3f0 and after; `make
-    -C promo accents` rebuilds its data). Deployed to crowgpt.org on 2026-12-17
-    at Ben's word.
+    0326's comb (`PitchTracker` in experiments/0326-do-neighbours-sound-alike/
+    calls.py) scores teeth against the valleys halfway between them. A comb at
+    three times the true spacing has every tooth on a harmonic and every
+    valley in a real valley, so harmonics under about 300 Hz apart are read at
+    three times their spacing. Its range says 260 Hz; its working floor is
+    about 300. Found by 0346's audit on Fish Crow calls (a third of those
+    recordings read 3 semitones high, two thirds 11 low) and confirmed on
+    made-up calls (0346 afteraudit.json).
 
-    Open, cheapest first:
+    0345's coasthumps.py then read all 8,759 recordings again call by call
+    against a second estimate, the ripple of each call's spectrum. The two
+    agree on 81% of calls in the East, 73% in the West and 52% on the Pacific
+    Northwest coast. Every pitch result holds on all five estimates except
+    the coast's.
 
-      - Fish Crows. The Appalachian and mid-Atlantic piece (about 679 Hz; its
-        core holds when recordists are redrawn, its outline does not) is where
-        Fish Crows live and are easy to file as American Crows. Run the
-        species classifier over that piece's recordings before reading
-        anything into it. It would not explain Florida, which has Fish Crows
-        and is lower.
-      - A prediction made before looking. Every place on the page was seen in
-        the data and then found again in each archive. The stronger test is
-        to write the six gaps down now and score them on recordings that do
-        not exist yet: next year's uploads, or a third archive larger than
-        the 46 Xeno-canto people.
-      - The Pacific Northwest coast: pitch like the East, weaker harmonics,
-        longer calls, and recordists disagreeing more than anywhere else. Its
-        pitch gap from the West holds in both archives (0344); the other
-        measures need a test of their own, planned first. The old Northwestern
-        Crow range is the boundary to test against.
+    What it blocks: any pitch comparison for Fish Crows, ravens (low voices,
+    4,836 located Common Raven recordings waiting) and the Northwest coast.
+    What a fix needs: a second witness to the spacing inside the tracker (the
+    spectrum's ripple, or a penalty on combs whose in-between positions also
+    hold peaks), then the made-up calls at 200 to 330 Hz as its test, then
+    0326's measures rebuilt. The reader in 0346's audit folder
+    (audit_fishpitch.py, `SpacingBySpectrumPeriod`) is a working start.
+
+    Until then: harmonic contrast is safe to compare (0345 showed the coast's
+    roughness on every estimate), pitch is safe for the West, Florida, the
+    far Northeast, Appalachia and the inland Southeast, and nothing else.
+
+
+[ ] Questions the accent work left open; the page is live, and a corrected
+    version is built and waiting for Ben's word to deploy
+    (Yucatan Jay, 2026-12-17, rewritten 2026-12-18)
+
+    Where it stands. 0326 and 0331: western American Crows call about 1.3
+    semitones lower than eastern ones, there again in Xeno-canto recordists no
+    earlier analysis had used. 0344: no bordered grouping is accepted, but
+    places differ from their surroundings with the same sign in both archives:
+    Florida 0.65 semitones below the rest of the East, the far Northeast 0.64
+    below, Appalachia and the mid-Atlantic 0.67 above its neighbours. 0345:
+    roughness (harmonic contrast) is regional in both archives as three
+    regions, with the Pacific Northwest coast 2.6 dB rougher than the East
+    and the West 1.1. 0346: the Appalachian piece is not Fish Crows. All
+    audited.
+
+    Taken back on 2026-12-18: 0344's "Pacific Northwest coast 1.35 semitones
+    above the West". It is what the pitch meter reads and a second estimate
+    gives −0.3 to +0.2 (entry above). The page deployed on 2026-12-17 still
+    says it. `promo/accents.html` at commit 94118fff takes it back and adds
+    the roughness layer; it is not deployed. Ask Ben.
+
+    Closed:
+
+      - Fish Crows in the Appalachian piece. No: about half a semitone higher
+        where no checklist names one, and calls with a Fish Crow's close
+        harmonics are 0.8% of its recordings against 1.0% around it (0346).
+      - The coast's other measures. Roughest place found, caws 17% longer,
+        in both archives; a step near the Columbia River and not a slope
+        north; fades east of the Cascades (0345 and its audit).
+
+    Open, most worth doing first:
+
+      - Listen. Nobody has heard any of this. Two sittings through the pool
+        system would settle more than another analysis: (a) Northwest coast
+        against eastern caws, is the coast audibly rougher, and is it a
+        rougher voice or a rough call type used more; (b) the coast's calls
+        the meter reads at 740 Hz or over, are they high or low to the ear.
+        (b) is the only thing that can say which pitch estimate is right.
+      - The call-type head probably hears the coast's rough, long caw as
+        begging: it scores a quarter of Pacific Northwest recordings that
+        way, 16% of typed detections against the East's 1%, in winter too.
+        Sitting (a) can carry this: play its "begging" calls from November to
+        February. Until then do not report a begging rate from that coast.
+      - Subspecies. The coast fits the old Northwestern Crow (merged 2020,
+        blending across western Washington and British Columbia), and the
+        West's lower voice fits what is written of hesperis. Test against
+        published range maps drawn before looking, the way 0346 tested Fish
+        Crows: does the rough voice follow the Northwestern range and not
+        latitude or habitat. Archive B alone does not show the Columbia step,
+        so it needs the pooled sample or more recordists in Oregon.
+      - Why Appalachia is higher. Not Fish Crows; nothing else tried.
+      - A prediction made before looking. Every place was seen in the data
+        and then found again in each archive. Write the gaps down now and
+        score them on next year's uploads, or a third archive larger than
+        the 50 Xeno-canto people.
+      - The other five of 0326's seven measures have not had 0345's test.
+        Length is the one with a lead (the coast).
+      - Ravens, the same map. Blocked on the meter (entry above).
       - Sharp edge or slope between West and East. It needs recordings from
         the Great Plains, roughly 98W to 106W, which the archives barely
-        have. More recordists there are the only thing that would settle it;
-        worth asking for by name if the page ever gets readers.
-      - Learned or inherited cannot be answered from archives. Birds of known
-        origin recorded after moving could (releases, banded dispersers).
-        Not ours to do soon.
+        have.
+      - Learned or inherited cannot be answered from archives.
 
     Decided not to: count regional groups with a stop-at-first-failure rule.
     0344 planted a West-sized difference and the rule missed it on 32 of 50
-    maps (39 of 50 at the plan's five deals). Test named places across
-    archives instead, and draw the pieces from one archive when testing on
-    the other: pieces chosen by a pooled cut pass a per-archive test 8% of
-    the time on maps with no geography.
+    maps. Test named places across archives instead, and draw the pieces from
+    one archive when testing on the other.
+
+    Decided not to: read the roughness map hexagon by hexagon. 0345's audit
+    scored it inside the East alone and got 0.017 and −0.002. It is three
+    averages.
+
+    Two habits this cost to learn. An experiment folder's module names must
+    be unique across every older experiment on its import path, or an older
+    module of the same name runs in its place (0345's first control stage).
+    And an audit is not optional for anything going on the page: these two
+    found a figure inflated by Florida, an argument that pointed the wrong
+    way, and, between them, the coast's pitch.
 
     Consequence for our own work: anything that reads meaning from pitch
     compares western birds with western birds. A pitch rule tuned on the
