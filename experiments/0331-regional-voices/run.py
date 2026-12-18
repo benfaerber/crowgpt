@@ -2,21 +2,18 @@
 
 import json
 import sys
-from collections import Counter
-
 import numpy as np
 from borders import Borders
 from controls import Controls
 from cuts import DataDrawn
-from hexvoices import HERE, NAMES, PITCH, ROOT, TWINS, HexGrid, Recordings
-from rivals import FOLDS, Borderless, HandDrawn
+from describe import Description
+from hexvoices import HERE, NAMES, ROOT, TWINS, Recordings
+from rivals import FOLDS, SIDES, SIX, Borderless, HandDrawn
 from scoring import DEALS, Skill, Trial
 
 sys.path.insert(0, str(ROOT / "crowgpt" / "src"))
 from crowgpt.progress import Run  # noqa: E402
 
-SIX = "six hand-drawn regions"
-SIDES = "hand-drawn West, East and Pacific Northwest"
 STAGES = ["voices", "left-out places", "borders", "borrowed calls", "dealt and planted maps"]
 
 
@@ -77,68 +74,9 @@ class Study:
     def the_map(self):
         with self.run.stage("borders") as stage:
             borders = Borders(self.voices, self.groups, tick=Counted(stage, Borders.DRAWS))
-        cut = borders.cut
-        label = self._west_to_east(cut, borders.labels)
-        mine = label[cut.home]
-        place = label[cut.nearest(self._centres(self.recordings.cell))]
-        middle = np.nanmean(self.recordings.raw[:, PITCH])
-        groups = []
-        for g in range(self.groups):
-            average = np.nanmean(self.voices.values[mine == g], 0)
-            states = Counter(s for s in self.recordings.state[place == g] if s)
-            everywhere = Counter(s for s in self.recordings.state if s)
-            groups.append(
-                {
-                    "group": g,
-                    "people": len(np.unique(self.voices.person[mine == g])),
-                    "voices": int((mine == g).sum()),
-                    "hexagons": int((label == g).sum()),
-                    "settled_hexagons": int(((label == g) & (borders.settled >= 0.8)).sum()),
-                    "pitch_hz": round(
-                        float(440 * 2 ** ((middle + self.voices.spread[PITCH] * average[PITCH]) / 12)), 1
-                    ),
-                    "average_in_spreads": {m: round(float(v), 3) for m, v in zip(NAMES, average)},
-                    "states": {
-                        s: [n, round(n / everywhere[s], 2)] for s, n in states.most_common(14)
-                    },
-                }
-            )
-        chart = {
-            "groups": self.groups,
-            "pitch_spread_semitones": round(float(self.voices.spread[PITCH]), 3),
-            "hexagons": [
-                {
-                    "q": int(c[0]),
-                    "r": int(c[1]),
-                    "x": round(float(x)),
-                    "y": round(float(-y)),
-                    "people": int(n),
-                    "group": int(g),
-                    "settled": round(float(s), 3),
-                }
-                for c, (x, y), n, g, s in zip(cut.cells, cut.centres, cut.people, label, borders.settled)
-            ],
-        }
-        (HERE / "map.json").write_text(json.dumps(chart, indent=1) + "\n")
-        return {
-            "groups": groups,
-            "same_group_when_people_are_drawn_again": round(float(np.mean(borders.alike)), 3),
-            "settled_hexagons": int((borders.settled >= 0.8).sum()),
-            "hexagons": len(label),
-        }
-
-    @staticmethod
-    def _centres(cells):
-        grid = HexGrid()
-        return np.array([grid.centre(tuple(c)) for c in cells])
-
-    @staticmethod
-    def _west_to_east(cut, label):
-        x = [
-            np.average(cut.centres[label == g, 0], weights=cut.people[label == g])
-            for g in range(label.max() + 1)
-        ]
-        return np.argsort(np.argsort(x))[label]
+        described = Description(self.recordings, self.voices, borders)
+        (HERE / "map.json").write_text(json.dumps(described.chart(), indent=1) + "\n")
+        return described.summary()
 
     def borrowed_calls(self):
         out = []

@@ -1,0 +1,902 @@
+{
+ "skill": {
+  "2 smoothed groups": [
+   0.0168,
+   0.0074,
+   0.0272
+  ],
+  "3 smoothed groups": [
+   0.017,
+   0.0069,
+   0.0287
+  ],
+  "4 smoothed groups": [
+   0.0198,
+   0.0087,
+   0.0334
+  ],
+  "5 smoothed groups": [
+   0.0237,
+   0.0112,
+   0.0395
+  ],
+  "6 smoothed groups": [
+   0.0298,
+   0.0156,
+   0.0492
+  ],
+  "7 smoothed groups": [
+   0.0307,
+   0.0162,
+   0.0501
+  ],
+  "8 smoothed groups": [
+   0.0308,
+   0.0164,
+   0.0503
+  ],
+  "9 smoothed groups": [
+   0.031,
+   0.0165,
+   0.051
+  ],
+  "10 smoothed groups": [
+   0.032,
+   0.0172,
+   0.0531
+  ]
+ },
+ "steps": {
+  "2 beyond 1": [
+   0.0168,
+   0.0074,
+   0.0272
+  ],
+  "3 beyond 2": [
+   0.0002,
+   -0.0041,
+   0.0048
+  ],
+  "4 beyond 3": [
+   0.0028,
+   -0.0002,
+   0.0068
+  ],
+  "5 beyond 4": [
+   0.0038,
+   0.0006,
+   0.0078
+  ],
+  "6 beyond 5": [
+   0.0061,
+   0.0022,
+   0.0109
+  ],
+  "7 beyond 6": [
+   0.0009,
+   -0.0003,
+   0.0024
+  ],
+  "8 beyond 7": [
+   0.0001,
+   -0.0015,
+   0.0013
+  ],
+  "9 beyond 8": [
+   0.0002,
+   -0.0022,
+   0.0023
+  ],
+  "10 beyond 9": [
+   0.0011,
+   0.0001,
+   0.0024
+  ]
+ },
+ "groups_accepted": 2,
+ "accepted_beyond_planned_cut": [
+  0.0036,
+  -0.0002,
+  0.0072
+ ],
+ "accepted_beyond_six_regions": [
+  -0.0129,
+  -0.0276,
+  -0.0022
+ ],
+ "accepted_beyond_sides": [
+  -0.0111,
+  -0.0251,
+  -0.0008
+ ],
+ "no_borders_beyond_accepted": [
+  0.0213,
+  0.0115,
+  0.0342
+ ],
+ "each_count_against_rivals": {
+  "2 smoothed groups": {
+   "beyond_six_regions": [
+    -0.0129,
+    -0.0276,
+    -0.0022
+   ],
+   "no_borders_beyond_it": [
+    0.0213,
+    0.0115,
+    0.0342
+   ]
+  },
+  "3 smoothed groups": {
+   "beyond_six_regions": [
+    -0.0127,
+    -0.0243,
+    -0.0043
+   ],
+   "no_borders_beyond_it": [
+    0.0212,
+    0.013,
+    0.0314
+   ]
+  },
+  "4 smoothed groups": {
+   "beyond_six_regions": [
+    -0.0099,
+    -0.0194,
+    -0.0027
+   ],
+   "no_borders_beyond_it": [
+    0.0183,
+    0.0112,
+    0.0268
+   ]
+  },
+  "5 smoothed groups": {
+   "beyond_six_regions": [
+    -0.0061,
+    -0.0133,
+    0.0002
+   ],
+   "no_borders_beyond_it": [
+    0.0145,
+    0.0093,
+    0.0203
+   ]
+  },
+  "6 smoothed groups": {
+   "beyond_six_regions": [
+    0.0001,
+    -0.0062,
+    0.0063
+   ],
+   "no_borders_beyond_it": [
+    0.0084,
+    0.0037,
+    0.0133
+   ]
+  },
+  "7 smoothed groups": {
+   "beyond_six_regions": [
+    0.001,
+    -0.0054,
+    0.007
+   ],
+   "no_borders_beyond_it": [
+    0.0074,
+    0.0031,
+    0.0121
+   ]
+  },
+  "8 smoothed groups": {
+   "beyond_six_regions": [
+    0.001,
+    -0.0054,
+    0.0072
+   ],
+   "no_borders_beyond_it": [
+    0.0074,
+    0.0032,
+    0.012
+   ]
+  },
+  "9 smoothed groups": {
+   "beyond_six_regions": [
+    0.0012,
+    -0.0045,
+    0.007
+   ],
+   "no_borders_beyond_it": [
+    0.0072,
+    0.003,
+    0.0118
+   ]
+  },
+  "10 smoothed groups": {
+   "beyond_six_regions": [
+    0.0023,
+    -0.0034,
+    0.0078
+   ],
+   "no_borders_beyond_it": [
+    0.0061,
+    0.0016,
+    0.0109
+   ]
+  }
+ },
+ "skill_by_measure": {
+  "duration": [
+   0.0098,
+   0.0002,
+   0.0206
+  ],
+  "peak_position": [
+   0.0006,
+   -0.0039,
+   0.0044
+  ],
+  "pitch": [
+   0.0105,
+   -0.025,
+   0.0428
+  ],
+  "pitch_rise": [
+   0.0086,
+   -0.0007,
+   0.0172
+  ],
+  "pitch_fall": [
+   0.0009,
+   -0.007,
+   0.0085
+  ],
+  "harmonic_contrast": [
+   0.0778,
+   0.0231,
+   0.1379
+  ],
+  "onset_spacing": [
+   -0.0,
+   -0.0022,
+   0.0024
+  ]
+ },
+ "maps": {
+  "2": {
+   "groups": [
+    {
+     "group": 0,
+     "people": 923,
+     "voices": 1106,
+     "hexagons": 77,
+     "settled_hexagons": 77,
+     "pitch_hz": 626.0,
+     "average_in_spreads": {
+      "duration": 0.133,
+      "peak_position": -0.037,
+      "pitch": -0.25,
+      "pitch_rise": 0.212,
+      "pitch_fall": 0.1,
+      "harmonic_contrast": -0.497,
+      "onset_spacing": 0.072
+     },
+     "states": {
+      "California": [
+       688,
+       1.0
+      ],
+      "British Columbia": [
+       235,
+       1.0
+      ],
+      "Washington": [
+       228,
+       1.0
+      ],
+      "Colorado": [
+       208,
+       1.0
+      ],
+      "Oregon": [
+       139,
+       1.0
+      ],
+      "Alberta": [
+       114,
+       1.0
+      ],
+      "New Mexico": [
+       69,
+       1.0
+      ],
+      "Utah": [
+       45,
+       1.0
+      ],
+      "Idaho": [
+       42,
+       1.0
+      ],
+      "Arizona": [
+       39,
+       1.0
+      ],
+      "Alaska": [
+       29,
+       1.0
+      ],
+      "Saskatchewan": [
+       27,
+       1.0
+      ],
+      "Wyoming": [
+       19,
+       1.0
+      ],
+      "Montana": [
+       12,
+       1.0
+      ]
+     }
+    },
+    {
+     "group": 1,
+     "people": 2257,
+     "voices": 2723,
+     "hexagons": 156,
+     "settled_hexagons": 156,
+     "pitch_hz": 652.7,
+     "average_in_spreads": {
+      "duration": -0.061,
+      "peak_position": 0.049,
+      "pitch": 0.099,
+      "pitch_rise": -0.049,
+      "pitch_fall": -0.03,
+      "harmonic_contrast": 0.199,
+      "onset_spacing": 0.005
+     },
+     "states": {
+      "Texas": [
+       857,
+       1.0
+      ],
+      "Ontario": [
+       636,
+       1.0
+      ],
+      "Florida": [
+       529,
+       1.0
+      ],
+      "New York": [
+       437,
+       1.0
+      ],
+      "Pennsylvania": [
+       332,
+       1.0
+      ],
+      "Tennessee": [
+       247,
+       1.0
+      ],
+      "Massachusetts": [
+       245,
+       1.0
+      ],
+      "Virginia": [
+       233,
+       1.0
+      ],
+      "Qu\u00e9bec": [
+       217,
+       1.0
+      ],
+      "Maryland": [
+       191,
+       1.0
+      ],
+      "North Carolina": [
+       183,
+       1.0
+      ],
+      "Vermont": [
+       166,
+       1.0
+      ],
+      "Minnesota": [
+       163,
+       1.0
+      ],
+      "Maine": [
+       147,
+       1.0
+      ]
+     }
+    }
+   ],
+   "same_group_when_people_are_drawn_again": 0.994,
+   "settled_hexagons": 233,
+   "hexagons": 233
+  },
+  "3": {
+   "groups": [
+    {
+     "group": 0,
+     "people": 373,
+     "voices": 432,
+     "hexagons": 33,
+     "settled_hexagons": 27,
+     "pitch_hz": 649.6,
+     "average_in_spreads": {
+      "duration": 0.31,
+      "peak_position": -0.153,
+      "pitch": 0.06,
+      "pitch_rise": 0.214,
+      "pitch_fall": 0.285,
+      "harmonic_contrast": -0.846,
+      "onset_spacing": 0.128
+     },
+     "states": {
+      "British Columbia": [
+       235,
+       1.0
+      ],
+      "Washington": [
+       228,
+       1.0
+      ],
+      "Oregon": [
+       139,
+       1.0
+      ],
+      "Alaska": [
+       29,
+       1.0
+      ],
+      "California": [
+       16,
+       0.02
+      ],
+      "Idaho": [
+       10,
+       0.24
+      ],
+      "Alberta": [
+       6,
+       0.05
+      ],
+      "Yukon": [
+       4,
+       1.0
+      ]
+     }
+    },
+    {
+     "group": 1,
+     "people": 597,
+     "voices": 674,
+     "hexagons": 44,
+     "settled_hexagons": 35,
+     "pitch_hz": 611.3,
+     "average_in_spreads": {
+      "duration": 0.02,
+      "peak_position": 0.038,
+      "pitch": -0.448,
+      "pitch_rise": 0.211,
+      "pitch_fall": -0.018,
+      "harmonic_contrast": -0.273,
+      "onset_spacing": 0.036
+     },
+     "states": {
+      "California": [
+       672,
+       0.98
+      ],
+      "Colorado": [
+       208,
+       1.0
+      ],
+      "Alberta": [
+       108,
+       0.95
+      ],
+      "New Mexico": [
+       69,
+       1.0
+      ],
+      "Utah": [
+       45,
+       1.0
+      ],
+      "Arizona": [
+       39,
+       1.0
+      ],
+      "Idaho": [
+       32,
+       0.76
+      ],
+      "Saskatchewan": [
+       27,
+       1.0
+      ],
+      "Wyoming": [
+       19,
+       1.0
+      ],
+      "Montana": [
+       12,
+       1.0
+      ],
+      "Nevada": [
+       8,
+       1.0
+      ],
+      "Nebraska": [
+       6,
+       0.35
+      ],
+      "South Dakota": [
+       5,
+       0.83
+      ],
+      "Manitoba": [
+       3,
+       0.05
+      ]
+     }
+    },
+    {
+     "group": 2,
+     "people": 2257,
+     "voices": 2723,
+     "hexagons": 156,
+     "settled_hexagons": 156,
+     "pitch_hz": 652.7,
+     "average_in_spreads": {
+      "duration": -0.061,
+      "peak_position": 0.049,
+      "pitch": 0.099,
+      "pitch_rise": -0.049,
+      "pitch_fall": -0.03,
+      "harmonic_contrast": 0.199,
+      "onset_spacing": 0.005
+     },
+     "states": {
+      "Texas": [
+       857,
+       1.0
+      ],
+      "Ontario": [
+       636,
+       1.0
+      ],
+      "Florida": [
+       529,
+       1.0
+      ],
+      "New York": [
+       437,
+       1.0
+      ],
+      "Pennsylvania": [
+       332,
+       1.0
+      ],
+      "Tennessee": [
+       247,
+       1.0
+      ],
+      "Massachusetts": [
+       245,
+       1.0
+      ],
+      "Virginia": [
+       233,
+       1.0
+      ],
+      "Qu\u00e9bec": [
+       217,
+       1.0
+      ],
+      "Maryland": [
+       191,
+       1.0
+      ],
+      "North Carolina": [
+       183,
+       1.0
+      ],
+      "Vermont": [
+       166,
+       1.0
+      ],
+      "Minnesota": [
+       163,
+       1.0
+      ],
+      "Maine": [
+       147,
+       1.0
+      ]
+     }
+    }
+   ],
+   "same_group_when_people_are_drawn_again": 0.98,
+   "settled_hexagons": 218,
+   "hexagons": 233
+  },
+  "4": {
+   "groups": [
+    {
+     "group": 0,
+     "people": 373,
+     "voices": 432,
+     "hexagons": 33,
+     "settled_hexagons": 27,
+     "pitch_hz": 649.6,
+     "average_in_spreads": {
+      "duration": 0.31,
+      "peak_position": -0.153,
+      "pitch": 0.06,
+      "pitch_rise": 0.214,
+      "pitch_fall": 0.285,
+      "harmonic_contrast": -0.846,
+      "onset_spacing": 0.128
+     },
+     "states": {
+      "British Columbia": [
+       235,
+       1.0
+      ],
+      "Washington": [
+       228,
+       1.0
+      ],
+      "Oregon": [
+       139,
+       1.0
+      ],
+      "Alaska": [
+       29,
+       1.0
+      ],
+      "California": [
+       16,
+       0.02
+      ],
+      "Idaho": [
+       10,
+       0.24
+      ],
+      "Alberta": [
+       6,
+       0.05
+      ],
+      "Yukon": [
+       4,
+       1.0
+      ]
+     }
+    },
+    {
+     "group": 1,
+     "people": 597,
+     "voices": 674,
+     "hexagons": 44,
+     "settled_hexagons": 32,
+     "pitch_hz": 611.3,
+     "average_in_spreads": {
+      "duration": 0.02,
+      "peak_position": 0.038,
+      "pitch": -0.448,
+      "pitch_rise": 0.211,
+      "pitch_fall": -0.018,
+      "harmonic_contrast": -0.273,
+      "onset_spacing": 0.036
+     },
+     "states": {
+      "California": [
+       672,
+       0.98
+      ],
+      "Colorado": [
+       208,
+       1.0
+      ],
+      "Alberta": [
+       108,
+       0.95
+      ],
+      "New Mexico": [
+       69,
+       1.0
+      ],
+      "Utah": [
+       45,
+       1.0
+      ],
+      "Arizona": [
+       39,
+       1.0
+      ],
+      "Idaho": [
+       32,
+       0.76
+      ],
+      "Saskatchewan": [
+       27,
+       1.0
+      ],
+      "Wyoming": [
+       19,
+       1.0
+      ],
+      "Montana": [
+       12,
+       1.0
+      ],
+      "Nevada": [
+       8,
+       1.0
+      ],
+      "Nebraska": [
+       6,
+       0.35
+      ],
+      "South Dakota": [
+       5,
+       0.83
+      ],
+      "Manitoba": [
+       3,
+       0.05
+      ]
+     }
+    },
+    {
+     "group": 2,
+     "people": 1839,
+     "voices": 2188,
+     "hexagons": 131,
+     "settled_hexagons": 119,
+     "pitch_hz": 658.4,
+     "average_in_spreads": {
+      "duration": -0.101,
+      "peak_position": 0.081,
+      "pitch": 0.172,
+      "pitch_rise": -0.072,
+      "pitch_fall": -0.068,
+      "harmonic_contrast": 0.253,
+      "onset_spacing": -0.021
+     },
+     "states": {
+      "Texas": [
+       857,
+       1.0
+      ],
+      "Ontario": [
+       537,
+       0.84
+      ],
+      "Florida": [
+       529,
+       1.0
+      ],
+      "New York": [
+       428,
+       0.98
+      ],
+      "Pennsylvania": [
+       332,
+       1.0
+      ],
+      "Tennessee": [
+       247,
+       1.0
+      ],
+      "Virginia": [
+       233,
+       1.0
+      ],
+      "Maryland": [
+       191,
+       1.0
+      ],
+      "North Carolina": [
+       183,
+       1.0
+      ],
+      "Minnesota": [
+       163,
+       1.0
+      ],
+      "South Carolina": [
+       143,
+       1.0
+      ],
+      "Indiana": [
+       129,
+       1.0
+      ],
+      "Ohio": [
+       128,
+       1.0
+      ],
+      "Wisconsin": [
+       115,
+       1.0
+      ]
+     }
+    },
+    {
+     "group": 3,
+     "people": 473,
+     "voices": 535,
+     "hexagons": 25,
+     "settled_hexagons": 0,
+     "pitch_hz": 630.0,
+     "average_in_spreads": {
+      "duration": 0.105,
+      "peak_position": -0.082,
+      "pitch": -0.196,
+      "pitch_rise": 0.045,
+      "pitch_fall": 0.122,
+      "harmonic_contrast": -0.023,
+      "onset_spacing": 0.112
+     },
+     "states": {
+      "Qu\u00e9bec": [
+       214,
+       0.99
+      ],
+      "Massachusetts": [
+       203,
+       0.83
+      ],
+      "Vermont": [
+       163,
+       0.98
+      ],
+      "Maine": [
+       147,
+       1.0
+      ],
+      "Ontario": [
+       99,
+       0.16
+      ],
+      "Nova Scotia": [
+       61,
+       1.0
+      ],
+      "New Hampshire": [
+       39,
+       1.0
+      ],
+      "New Brunswick": [
+       15,
+       1.0
+      ],
+      "Newfoundland and Labrador": [
+       12,
+       1.0
+      ],
+      "New York": [
+       9,
+       0.02
+      ],
+      "Prince Edward Island": [
+       7,
+       1.0
+      ]
+     }
+    }
+   ],
+   "same_group_when_people_are_drawn_again": 0.859,
+   "settled_hexagons": 178,
+   "hexagons": 233
+  }
+ }
+}

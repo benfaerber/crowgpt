@@ -6,6 +6,8 @@ from collections import Counter
 import numpy as np
 
 FOLDS = 10
+SIX = "six hand-drawn regions"
+SIDES = "hand-drawn West, East and Pacific Northwest"
 
 
 class Folds:
