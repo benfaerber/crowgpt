@@ -34,7 +34,8 @@ with known dates, or assume individual clips are independent.
   amplitude, 15 supplied acoustic parameters and a low band
   alone. No silent stretches outside the call are supplied.
 * Ask a harder question. Use **only harmonic T6/T7** references
-  for the eight birds with those calls. Seven also have T5\n  harmonic test calls. At T5, compare identity
+  for the eight birds with those calls. Seven also have T5
+  harmonic test calls. At T5, compare identity
   on noisy vs harmonic test calls from the same birds with both
   labels there. Report all cases, including one bird with only
   one noisy example. Check the smaller forced choice among just
