@@ -37,3 +37,12 @@ of other types of calls and cannot reveal what a real bird did.
   also reflect background diversity or microphone location.
   Pitch, timbre and call variety could explain a result
   without identifying individuals or counting them.
+
+In the rooks some days have a morning and an afternoon
+recording. Repeat nesting the sets within a single recording.
+For another check, withhold every call with an annotation in
+the interval 175 to 100 ms before onset and compare the call
+and the unmarked audio on the exact same 15 draws. Use both
+channels of each stereo recording separately as a check on the
+louder-channel selection.
+

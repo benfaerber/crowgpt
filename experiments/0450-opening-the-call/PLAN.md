@@ -46,3 +46,33 @@ collections have been scored for this test.
   model may also exploit onset marking conventions, location,
   selection or residual background sound. Results do not
   establish what the birds hear or use.
+
+## Additional checks fixed before scoring excerpts
+
+Checking label coverage showed 15 named calls with another
+annotation in the pre-onset interval at A and three at B.
+Use only the remaining calls in all three positions of the
+triple for the comparison to background. Compare the two
+scores on the very same support. Hold fixed microphone zero
+as a control and provide microphone one as a check. Repeat
+forcing both references into the same recording, and then
+also within one minute. These restrictions can be sparse.
+
+Use the version assigning missing rivals half credit for a
+reference distribution. Permute whole bird identities on each
+date independently among all nests on the date. Keep each
+assignment throughout that date's comparisons, including when
+it serves as enrollment for a later date. This keeps recurrence
+patterns and which dates are used fixed. Compare to 19,999
+such assignments in each colony. Repeat within tree when
+supported, keeping assignments inside each tree.
+
+For marked crows use the 15 ms frame offset from 0444 and
+the length of the first detected interval on its 10 ms grid.
+Require one 75 ms excerpt without crossing the boundary for
+all start, middle, end and whole-interval comparisons. For a
+control use the same pre-onset interval where possible, and
+the middle 75 ms of the low-energy patch in 0444 where it
+does not intersect a detected interval. Also report averages
+giving each territory equal weight.
+
