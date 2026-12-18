@@ -102,9 +102,6 @@ class Contrast:
     """One vote per focal bird, averaged across its days with both delays."""
 
     def __init__(self, g, records, dates, mode="main", neighbors=None):
-        self.mates = mate_matrix(g)
-        self.partnered = self.mates.sum(1) > 0
-        self.groups = np.array([[i in parts for i in range(g.size)] for parts in g.units])
         # Day, conditioning bird, speed (quick first), other bird
         if mode == "files":
             dates = sorted({m.file for m in records})
@@ -114,6 +111,21 @@ class Contrast:
                 t = dates.index(m.file if mode == "files" else m.day)
                 i, j = (m.b, m.a) if mode == "reverse" else (m.a, m.b)
                 n[t, i, int(m.gap > HALF), j] += 1
+        self._populate(g, n)
+
+    @classmethod
+    def from_counts(cls, g, n):
+        """Two event classes matched on day and focal bird."""
+        if n.ndim != 4 or n.shape[1:] != (g.size, 2, g.size) or np.any(n < 0):
+            raise ValueError("Require nonnegative counts by day, focal, class and other bird")
+        instance = cls.__new__(cls)
+        instance._populate(g, n)
+        return instance
+
+    def _populate(self, g, n):
+        self.mates = mate_matrix(g)
+        self.partnered = self.mates.sum(1) > 0
+        self.groups = np.array([[i in parts for i in range(g.size)] for parts in g.units])
         self.counts = n
         sums = n.sum(axis=-1)
         self.pairable = (sums > 0).all(2)
