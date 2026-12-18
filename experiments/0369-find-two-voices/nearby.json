@@ -1,0 +1,288 @@
+{
+  "2020": {
+    "all": {
+      "total": 47,
+      "kinds": {
+        "group_two": 10,
+        "separate_singles": 4,
+        "neither": 12,
+        "only_one": 7,
+        "group_larger": 13,
+        "several_marks": 1
+      },
+      "supported": 28,
+      "same_group": 23,
+      "within_file_expected": 12.58695652173913,
+      "rows_alone_in_file": 3
+    },
+    "no_time_match": {
+      "total": 33,
+      "kinds": {
+        "separate_singles": 4,
+        "neither": 12,
+        "group_two": 1,
+        "only_one": 3,
+        "group_larger": 13
+      },
+      "supported": 18,
+      "same_group": 14,
+      "within_file_expected": 9.65294117647059,
+      "rows_alone_in_file": 3
+    },
+    "chorus_error": {
+      "total": 17,
+      "kinds": {
+        "group_two": 1,
+        "group_larger": 13,
+        "neither": 3
+      },
+      "supported": 14,
+      "same_group": 14,
+      "within_file_expected": 6.800000000000001,
+      "rows_alone_in_file": 3
+    },
+    "wrong_names": {
+      "total": 5,
+      "kinds": {
+        "only_one": 4,
+        "several_marks": 1
+      },
+      "supported": 1,
+      "same_group": 0,
+      "within_file_expected": 1.1666666666666665,
+      "rows_alone_in_file": 0
+    },
+    "by_error": {
+      "chorus": {
+        "total": 17,
+        "kinds": {
+          "group_two": 1,
+          "group_larger": 13,
+          "neither": 3
+        },
+        "supported": 14,
+        "same_group": 14,
+        "within_file_expected": 6.800000000000001,
+        "rows_alone_in_file": 3
+      },
+      "overlap_or_duplicate": {
+        "total": 7,
+        "kinds": {
+          "separate_singles": 4,
+          "only_one": 3
+        },
+        "supported": 4,
+        "same_group": 0,
+        "within_file_expected": 3.5,
+        "rows_alone_in_file": 3
+      },
+      "song": {
+        "total": 1,
+        "kinds": {
+          "neither": 1
+        },
+        "supported": 0,
+        "same_group": 0,
+        "within_file_expected": 0.0,
+        "rows_alone_in_file": 1
+      },
+      "unreviewed": {
+        "total": 8,
+        "kinds": {
+          "neither": 8
+        },
+        "supported": 0,
+        "same_group": 0,
+        "within_file_expected": 0.0,
+        "rows_alone_in_file": 0
+      }
+    }
+  },
+  "2022": {
+    "all": {
+      "total": 47,
+      "kinds": {
+        "group_two": 14,
+        "group_larger": 16,
+        "only_one": 6,
+        "neither": 8,
+        "separate_singles": 3
+      },
+      "supported": 33,
+      "same_group": 30,
+      "within_file_expected": 15.313492063492063,
+      "rows_alone_in_file": 3
+    },
+    "no_time_match": {
+      "total": 30,
+      "kinds": {
+        "group_larger": 16,
+        "neither": 8,
+        "separate_singles": 3,
+        "only_one": 3
+      },
+      "supported": 19,
+      "same_group": 16,
+      "within_file_expected": 10.738095238095237,
+      "rows_alone_in_file": 4
+    },
+    "chorus_error": {
+      "total": 19,
+      "kinds": {
+        "group_larger": 14,
+        "neither": 5
+      },
+      "supported": 14,
+      "same_group": 14,
+      "within_file_expected": 8.666666666666668,
+      "rows_alone_in_file": 3
+    },
+    "wrong_names": {
+      "total": 3,
+      "kinds": {
+        "only_one": 3
+      },
+      "supported": 0,
+      "same_group": 0,
+      "within_file_expected": 0.0,
+      "rows_alone_in_file": 3
+    },
+    "by_error": {
+      "chorus": {
+        "total": 19,
+        "kinds": {
+          "group_larger": 14,
+          "neither": 5
+        },
+        "supported": 14,
+        "same_group": 14,
+        "within_file_expected": 8.666666666666668,
+        "rows_alone_in_file": 3
+      },
+      "overlap_or_duplicate": {
+        "total": 10,
+        "kinds": {
+          "neither": 2,
+          "separate_singles": 3,
+          "only_one": 3,
+          "group_larger": 2
+        },
+        "supported": 5,
+        "same_group": 2,
+        "within_file_expected": 4.25,
+        "rows_alone_in_file": 4
+      },
+      "song": {
+        "total": 1,
+        "kinds": {
+          "neither": 1
+        },
+        "supported": 0,
+        "same_group": 0,
+        "within_file_expected": 0.0,
+        "rows_alone_in_file": 1
+      }
+    }
+  },
+  "pooled": {
+    "all": {
+      "total": 94,
+      "kinds": {
+        "group_two": 24,
+        "separate_singles": 7,
+        "neither": 20,
+        "only_one": 13,
+        "group_larger": 29,
+        "several_marks": 1
+      },
+      "supported": 61,
+      "same_group": 53,
+      "within_file_expected": 27.900448585231178,
+      "rows_alone_in_file": 6
+    },
+    "no_time_match": {
+      "total": 63,
+      "kinds": {
+        "separate_singles": 7,
+        "neither": 20,
+        "group_two": 1,
+        "only_one": 6,
+        "group_larger": 29
+      },
+      "supported": 37,
+      "same_group": 30,
+      "within_file_expected": 20.39103641456583,
+      "rows_alone_in_file": 7
+    },
+    "chorus_error": {
+      "total": 36,
+      "kinds": {
+        "group_two": 1,
+        "group_larger": 27,
+        "neither": 8
+      },
+      "supported": 28,
+      "same_group": 28,
+      "within_file_expected": 15.466666666666665,
+      "rows_alone_in_file": 6
+    },
+    "wrong_names": {
+      "total": 8,
+      "kinds": {
+        "only_one": 7,
+        "several_marks": 1
+      },
+      "supported": 1,
+      "same_group": 0,
+      "within_file_expected": 1.1666666666666665,
+      "rows_alone_in_file": 3
+    },
+    "by_error": {
+      "chorus": {
+        "total": 36,
+        "kinds": {
+          "group_two": 1,
+          "group_larger": 27,
+          "neither": 8
+        },
+        "supported": 28,
+        "same_group": 28,
+        "within_file_expected": 15.466666666666665,
+        "rows_alone_in_file": 6
+      },
+      "overlap_or_duplicate": {
+        "total": 17,
+        "kinds": {
+          "separate_singles": 7,
+          "only_one": 6,
+          "neither": 2,
+          "group_larger": 2
+        },
+        "supported": 9,
+        "same_group": 2,
+        "within_file_expected": 7.75,
+        "rows_alone_in_file": 7
+      },
+      "song": {
+        "total": 2,
+        "kinds": {
+          "neither": 2
+        },
+        "supported": 0,
+        "same_group": 0,
+        "within_file_expected": 0.0,
+        "rows_alone_in_file": 2
+      },
+      "unreviewed": {
+        "total": 8,
+        "kinds": {
+          "neither": 8
+        },
+        "supported": 0,
+        "same_group": 0,
+        "within_file_expected": 0.0,
+        "rows_alone_in_file": 0
+      }
+    }
+  }
+}
