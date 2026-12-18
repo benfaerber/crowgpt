@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data:; img-src data:">
+<title>Who calls with whom? · CrowGPT</title>
+<style>/* sheet */</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true">
+    <path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M2 10v4m5-7v10m5-14v18m5-16v14m5-10v6m5-8v10m5-6v2m5-3v4"/>
+  </svg>CrowGPT</div>
+  <div class="eyebrow issue">Research note 0359</div>
+  <nav aria-label="Notebook"><a href="#rank">Pairs</a><a href="#listen">Listen</a><a href="#limits">Evidence</a></nav>
+</header>
+<section class="intro">
+  <div>
+    <div class="eyebrow">Captive rooks &nbsp; / &nbsp; Two colonies &nbsp; / &nbsp; 28 dates</div>
+    <h1>Who calls with whom?</h1>
+    <p>A documented mate was the closest timing match for 13 of 16 partnered rooks. We counted calls that began within a second of each other and adjusted for how often each bird called.</p>
+  </div>
+  <div class="sample">
+    <span class="eyebrow">Observer records</span>
+    <b>10,621</b>
+    <span>Individually timed calls from 22 birds</span>
+  </div>
+</section>
+<section id="rank" class="chapter">
+  <div class="section-title"><div><span class="eyebrow">01 &nbsp; The timing test</span><h2>Find a bird’s closest match</h2></div>
+  <label>Omit one date<select id="omit"><option value="">Use every date</option></select></label></div>
+  <div class="buttons" id="methods" role="group" aria-label="Timing measurement">
+    <button data-rule="individual" aria-pressed="true">Within 1 second</button>
+    <button data-rule="groups" aria-pressed="false">Overlap notes</button>
+    <button data-rule="combined" aria-pressed="false">Both sources</button>
+    <button data-rule="later" aria-pressed="false">2–12 seconds</button>
+  </div>
+  <p id="meaning" class="explain"></p>
+  <div class="explorer">
+    <div class="roster">
+      <div class="total" aria-live="polite"><span id="wins" class="number"></span><span>partnered birds had<br>a mate in first place</span></div>
+      <div id="interval" class="small"></div>
+      <div class="legend small"><span class="hit">✓ Mate first</span><span class="miss">× Miss</span><span>– Unpaired</span></div>
+      <div id="birds" role="group" aria-label="Choose a focal bird"></div>
+    </div>
+    <div class="ranking">
+      <div aria-live="polite"><div class="eyebrow" id="colony"></div><h3 id="focal"></h3><p id="verdict"></p></div>
+      <div id="columns" class="chart-line small"><span>Candidate</span><span>Timing score</span><span>Links</span></div>
+      <div id="chart" role="list" aria-label="Candidates from highest to lowest score"></div>
+      <button class="text-action" id="rest" aria-expanded="false" aria-controls="chart"></button>
+      <p class="small" id="formula"></p>
+      <p id="reverse"></p>
+    </div>
+  </div>
+  <details><summary>How to read the scores</summary>
+    <p>The rule compares each bird to every other bird in its colony. It never sees the mate list or the birds’ sex. It counts two calls if they occur in the same recording and fit the selected timing window, even if another call comes between them. A call can count toward several links.</p>
+    <p>Divide each count by the geometric mean of the two individual totals. Use this score to compare timing rates. It can exceed one. Bar lengths are relative to the best candidate for the selected bird. Equal first scores count as misses. An unpaired bird can have a strong match and is left out of the 16.</p>
+    <p>The recorded mates include two three-bird groups. Either listed partner counts as a hit. One bird changed partners in 2021, so this notebook uses 2020 for colony A and 2022 for B. Try Leo with and without the final date in B. Some matches depend on very few encounters.</p>
+  </details>
+</section>
+<section id="listen" class="chapter">
+  <div class="section-title"><div><span class="eyebrow">02 &nbsp; Five labeled recordings</span><h2>Hear the evidence</h2></div></div>
+  <div class="buttons" id="examples" role="group" aria-label="Choose a sound example"></div>
+  <div class="audio-panel">
+    <div class="tape">
+      <div class="spec" id="spec">
+        <img id="plot" alt="">
+        <div class="freq"><span>8 kHz</span><span>4</span><span>0</span></div>
+        <div id="bands" aria-hidden="true"></div>
+        <div id="line"></div>
+        <input type="range" min="0" max="1000" step="1" value="0" id="seek" aria-label="Seek within example">
+      </div>
+      <audio id="player" preload="auto"></audio>
+      <div class="transport">
+        <button type="button" id="play">▶ Play</button>
+        <output id="clock"></output>
+        <label>Speed <select id="speed"><option value="1">1×</option><option value="0.5">½×</option></select></label>
+      </div>
+      <p class="small">Brighter means more energy at that frequency. The brackets follow the observer’s marks. Drag or use arrow keys to seek. Listen indoors with headphones.</p>
+    </div>
+    <div class="caption" aria-live="polite">
+      <div class="eyebrow" id="clip-type"></div>
+      <h3 id="clip-name"></h3>
+      <div class="comparison">
+        <div class="eyebrow">Observer</div><div id="truth"></div>
+        <div class="eyebrow">Listener</div><div id="guess"></div>
+      </div>
+      <p id="clip-note"></p>
+      <button type="button" id="visit" class="text-action"></button>
+    </div>
+  </div>
+  <details><summary>How the examples were chosen</summary>
+    <p>These are deliberately chosen illustrations of useful and misleading predictions. Each excerpt comes from one microphone with the original timing, a high-pass filter, short fades and a single gain adjustment. Volume is not comparable across excerpts. The first three show every observer label in the interval. The last two show whole overlap marks, with no order inferred.</p>
+    <p>Every prediction comes from models trained on different dates. The continuous system found its own time boundaries. The overlap model received the observer’s interval and the number of birds. Both used recordings of the same birds on other dates to learn their voices.</p>
+  </details>
+</section>
+<section id="limits" class="chapter">
+  <div class="section-title"><div><span class="eyebrow">03 &nbsp; What carries over</span><h2>How much can audio recover?</h2></div></div>
+  <p class="explain">The relationship result above starts from known callers. Recovering those names from sound introduces two different kinds of error.</p>
+  <div id="tests"></div>
+  <h3 class="rule-title">Why a close call can be misleading</h3>
+  <div class="cautions">
+    <div><h4>Most links were between other birds</h4><p>Just 447 of 1,574 one-second combinations involved mates. Only five of the eleven documented links appeared as mutual first choices. The rule always looks for a match, even for unpaired birds.</p></div>
+    <div><h4>Nearby birds may call together</h4><p>In a subset of colony A, mates had 112 close starts within five-second blocks. The expected count rose from 89 to 100 after matching on microphone delays. Shared perches and common triggers remain plausible.</p></div>
+    <div><h4>There are only two colonies</h4><p>In A, precise timing survived a test that held five seconds of local activity fixed. In B, it did not. The observer knew the birds and sometimes used sound to recognize them. We cannot say what they were calling about.</p></div>
+  </div>
+</section>
+<footer>
+  <div class="brand">CrowGPT <span class="small">Local research notebook</span></div>
+  <p>Calculated from the timing, overlap and voice experiments in this checkout. All names are the study’s identifiers for individual birds. No recordings or selections leave this page.</p>
+  <div id="credits"></div>
+</footer>
+</main>
+<script id="study" type="application/json">__STUDY__</script>
+<script>/* behavior */</script>
+</body>
+</html>
