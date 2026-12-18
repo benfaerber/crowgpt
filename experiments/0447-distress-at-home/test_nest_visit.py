@@ -31,3 +31,17 @@ def test_cannot_use_held_pair_for_learning_direction():
     x = np.array([[1.0], [1.0], [-10.0]])
     assert nv.refit(x)["score"] == 0
     assert nv.held(x, x)["score"] == 1 / 3
+
+
+def test_visit_chronology_is_independently_checked():
+    import pytest
+
+    w = {"M_IN": "4"}
+    a = {"TREATMENT": "A", "MALE_VISIT_N": "1", "TOGETHER_LATENCY_POST_PLAYBACK": "10"}
+    b = {"TREATMENT": "B", "MALE_VISIT_N": "4", "TOGETHER_LATENCY_POST_PLAYBACK": "0"}
+    assert nv.visit_code(a, w) == "after"
+    assert nv.visit_code(b, w) == "before"
+    with pytest.raises(AssertionError):
+        nv.visit_code(a | {"TREATMENT": "B"}, w)
+    with pytest.raises(AssertionError):
+        nv.visit_code(b | {"MALE_VISIT_N": "1"}, w)

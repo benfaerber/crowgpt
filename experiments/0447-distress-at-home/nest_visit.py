@@ -34,6 +34,17 @@ def table(name):
     return result
 
 
+def visit_code(r, whole):
+    """A is after, B before, in the two non-control tables."""
+    visit = int(r["MALE_VISIT_N"])
+    latency = float(r["TOGETHER_LATENCY_POST_PLAYBACK"])
+    if r["TREATMENT"] == "A":
+        assert visit == 1 and latency > 0
+        return "after"
+    assert r["TREATMENT"] == "B" and visit == int(whole["M_IN"]) and latency == 0
+    return "before"
+
+
 def read():
     c, v, w = [table(n) for n in CHECK]
     assert len(c) == 60 and len(v) == 66 and set(v) == set(w)
@@ -43,6 +54,8 @@ def read():
     rows = {}
     for k, y in v.items():
         z = w[k]
+        period = visit_code(y, z)
+        change[period] += 1
         assert (
             y["PAIR"] == z["PAIR_ID"] and y["MALE_RETURN_FIRST_POST_PLAYBACK"] == z["MALE_RETURN_FIRST"]
         )
@@ -74,13 +87,13 @@ def read():
         key = y["PAIR"]
         attr = (y["CODE_ID"], y["BOX_YEAR"], y["DATA_TYPE"], z["MALE_RETURN_FIRST"])
         assert ids.setdefault(key, attr) == attr
-        assert r["TREATMENT"] not in rows.setdefault(key, {})
-        rows[key][r["TREATMENT"]] = r
+        assert period not in rows.setdefault(key, {})
+        rows[key][period] = r
     n = {"train": [], "natural": [], "first": []}
     for key, block in rows.items():
         _, _, kind, arrival = ids[key]
         name = "first" if arrival == "Y" else ("train" if kind == "EXPERIMENT" else "natural")
-        n[name].append((block["A"], block["B"]))
+        n[name].append((block["before"], block["after"]))
     assert [len(g) for g in n.values()] == [16, 6, 8]
     assert len({row["PAIR"] for row in v.values()}) == 33
     return n, dict(change)
@@ -213,8 +226,8 @@ def main(rows):
     x = delta(train[~ix])
     out["omit"] = {"train": refit(x), "natural": held(x, delta(mats["natural"]["primary"]))}
     out["duration_anomaly"] = {
-        "duration": float(vectors(rows["train"], DURATION)[ix][0, 0, 0]),
-        "together": float(vectors(rows["train"], ["TIME_TOG"])[ix][0, 0, 0]),
+        "duration": float(vectors(rows["train"], DURATION)[ix][0, 1, 0]),
+        "together": float(vectors(rows["train"], ["TIME_TOG"])[ix][0, 1, 0]),
     }
     out["fixed"] = {k: summarize(v) for k, v in rows.items()}
     out["fixed"]["common"] = summarize(rows["train"] + rows["natural"])

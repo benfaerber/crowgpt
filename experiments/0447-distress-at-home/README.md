@@ -49,6 +49,16 @@ was fixed by the study.
 
 ## Checks on the records
 
+A correction to the initial analysis matters here. The local
+catalog had the A and B treatment codes backwards. The authors'
+analysis code specifies **B before, A after**. All 33 A rows
+are visit 1 with a positive latency after the disturbance.
+All 33 B rows are the final visit of the corresponding pre-period
+with zero post-event latency. The script checks both. Reversing
+every change in both training and test leaves the learned
+accuracy unchanged. The direction of the fitted weights and the
+fixed-direction checks have been corrected.
+
 The first and last visits cover 33 pairs. The 30 pairs with
 audio also have codes for male chatter in the whole-observation
 table. Pair labels, condition, return group, recording code and
@@ -70,14 +80,15 @@ handled.
 ## A different label on the same observations
 
 In 22 primary pairs, predicting *less* begging per second after
-a disturbance gave 11 wins and two ties. Among the nine pairs
-with food sharing unchanged, that predicted correctly three
+a disturbance gave 9 wins and two ties. Among the nine pairs
+with food sharing unchanged, that predicted correctly five
 times with one tie. Among the 13 that changed, the visit with
 food sharing had a higher ratio in nine experimental and all
 three natural cases, with one experimental tie. The eight
 male-first pairs included five changes, all in the same
 direction as the food association. Male arrival order and
-food sharing are entangled in that subset.
+food sharing are entangled in that subset. All five of these
+pairs shared food only on the earlier visit.
 
 Run `python run.py` with the local tables in the
 representation environment.
