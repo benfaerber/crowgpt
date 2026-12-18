@@ -1,0 +1,115 @@
+{
+  "at_eight": {
+    "A": {
+      "replies": 10,
+      "trials": 25
+    },
+    "B": {
+      "replies": 3,
+      "trials": 26
+    },
+    "C": {
+      "replies": 3,
+      "trials": 26
+    }
+  },
+  "date": {
+    "time": 8.0,
+    "maximum": 0.33098251404263307,
+    "at_eight": 0.330982514042633,
+    "p": 0.02955
+  },
+  "holm_two": {
+    "integer": 0.0591,
+    "minute": 0.12695
+  },
+  "exact_times": {
+    "time": 7.946434,
+    "maximum": 0.33098251404263307,
+    "at_eight": 0.330982514042633,
+    "p": 0.0336
+  },
+  "date_origin": {
+    "time": 8.0,
+    "maximum": 0.3012394043145268,
+    "at_eight": 0.3012394043145268,
+    "p": 0.09455
+  },
+  "origin": {
+    "time": 8.0,
+    "maximum": 0.3013648263295356,
+    "at_eight": 0.3013648263295356,
+    "p": 0.05505
+  },
+  "distance_only": {
+    "time": 8.0,
+    "maximum": 0.32189229961488885,
+    "at_eight": 0.32189229961488897,
+    "p": 0.01925
+  },
+  "omit_date": {
+    "lowest": 0.302275107058407,
+    "highest": 0.37781323432531944,
+    "count": 17
+  },
+  "omit_origin": {
+    "lowest": 0.2322938344454788,
+    "highest": 0.46682032324482853,
+    "count": 13
+  },
+  "transfer": {
+    "training_rows": [
+      56,
+      74
+    ],
+    "choices": {
+      "7": 2,
+      "8": 75
+    },
+    "adjusted": 0.33098251404263307,
+    "counts": {
+      "A": {
+        "replies": 10,
+        "trials": 25
+      },
+      "B": {
+        "replies": 3,
+        "trials": 26
+      },
+      "C": {
+        "replies": 3,
+        "trials": 26
+      }
+    },
+    "p": 0.0084
+  },
+  "median_m": 19.0,
+  "below": {
+    "A": {
+      "replies": 5,
+      "trials": 9
+    },
+    "B": {
+      "replies": 2,
+      "trials": 14
+    },
+    "C": {
+      "replies": 2,
+      "trials": 13
+    }
+  },
+  "at_or_above": {
+    "A": {
+      "replies": 5,
+      "trials": 16
+    },
+    "B": {
+      "replies": 1,
+      "trials": 12
+    },
+    "C": {
+      "replies": 1,
+      "trials": 13
+    }
+  }
+}
