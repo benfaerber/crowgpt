@@ -1,0 +1,273 @@
+{
+  "verified": 144,
+  "replies": 101538,
+  "side": {
+    "Left": {
+      "birds": 11,
+      "queries": 28,
+      "candidates": 15,
+      "wins": 0.7101731601731601,
+      "rank": 5.057575757575758,
+      "top1": 0.16818181818181818,
+      "top3": 0.26212121212121214,
+      "median_rank": 5.0,
+      "top1_trials": 6.0,
+      "top3_trials": 9.0,
+      "restricted": 0.7075757575757575,
+      "ahead": 9,
+      "p": 0.00315,
+      "null_mean": 0.5254624163715073
+    },
+    "Right": {
+      "birds": 13,
+      "queries": 37,
+      "candidates": 17,
+      "wins": 0.6663461538461538,
+      "rank": 6.338461538461539,
+      "top1": 0.18846153846153843,
+      "top3": 0.4166666666666667,
+      "median_rank": 5.5,
+      "top1_trials": 8.0,
+      "top3_trials": 16.0,
+      "restricted": 0.67008547008547,
+      "ahead": 9,
+      "p": 0.00453,
+      "null_mean": 0.4923076923076922
+    }
+  },
+  "new_pairs": {
+    "birds": 15,
+    "queries": 28,
+    "candidates": 21,
+    "wins": 0.781111111111111,
+    "rank": 5.377777777777778,
+    "top1": 0.2833333333333333,
+    "top3": 0.5833333333333334,
+    "median_rank": 3.0,
+    "top1_trials": 6.0,
+    "top3_trials": 11.0,
+    "restricted": 0.8035714285714285,
+    "ahead": 14,
+    "p": 1e-05,
+    "null_mean": 0.4683518518518519
+  },
+  "later": {
+    "birds": 15,
+    "queries": 28,
+    "candidates": 21,
+    "wins": 0.781111111111111,
+    "rank": 5.377777777777778,
+    "top1": 0.2833333333333333,
+    "top3": 0.5833333333333334,
+    "median_rank": 3.0,
+    "top1_trials": 6.0,
+    "top3_trials": 11.0,
+    "restricted": 0.8035714285714285,
+    "ahead": 14,
+    "p": 1e-05,
+    "null_mean": 0.4683518518518519
+  },
+  "mismatch": {
+    "birds": 15,
+    "queries": 28,
+    "candidates": 21,
+    "wins": 0.5402777777777779,
+    "rank": 10.194444444444446,
+    "top1": 0.08888888888888888,
+    "top3": 0.21666666666666667,
+    "median_rank": 9.0,
+    "top1_trials": 2.0,
+    "top3_trials": 6.0,
+    "restricted": 0.5230158730158732,
+    "ahead": 8,
+    "p": 0.10109,
+    "null_mean": 0.5191481481481481,
+    "by_bird": [
+      0.85,
+      0.775,
+      0.30000000000000004,
+      1.0,
+      0.6000000000000001,
+      0.9,
+      0.35,
+      0.375,
+      0.9666666666666667,
+      0.6125,
+      0.050000000000000044,
+      0.275,
+      0.15000000000000002,
+      0.15000000000000002,
+      0.75
+    ],
+    "ranks": [
+      {
+        "session": 91912729,
+        "listener": 1,
+        "rank": 5.0,
+        "replies": 79
+      },
+      {
+        "session": 91912729,
+        "listener": 9,
+        "rank": 2.0,
+        "replies": 84
+      },
+      {
+        "session": 91912830,
+        "listener": 0,
+        "rank": 4.0,
+        "replies": 55
+      },
+      {
+        "session": 91912830,
+        "listener": 13,
+        "rank": 18.0,
+        "replies": 51
+      },
+      {
+        "session": 91912931,
+        "listener": 0,
+        "rank": 2.0,
+        "replies": 114
+      },
+      {
+        "session": 91912931,
+        "listener": 1,
+        "rank": 6.0,
+        "replies": 100
+      },
+      {
+        "session": 91913032,
+        "listener": 10,
+        "rank": 9.0,
+        "replies": 47
+      },
+      {
+        "session": 91913032,
+        "listener": 13,
+        "rank": 18.0,
+        "replies": 52
+      },
+      {
+        "session": 91913133,
+        "listener": 9,
+        "rank": 1.0,
+        "replies": 126
+      },
+      {
+        "session": 91913133,
+        "listener": 10,
+        "rank": 8.0,
+        "replies": 139
+      },
+      {
+        "session": 91913234,
+        "listener": 8,
+        "rank": 14.0,
+        "replies": 14
+      },
+      {
+        "session": 91913234,
+        "listener": 12,
+        "rank": 16.0,
+        "replies": 16
+      },
+      {
+        "session": 91913335,
+        "listener": 0,
+        "rank": 4.0,
+        "replies": 311
+      },
+      {
+        "session": 91913335,
+        "listener": 3,
+        "rank": 1.0,
+        "replies": 253
+      },
+      {
+        "session": 91913436,
+        "listener": 5,
+        "rank": 10.0,
+        "replies": 159
+      },
+      {
+        "session": 91913436,
+        "listener": 7,
+        "rank": 14.0,
+        "replies": 164
+      },
+      {
+        "session": 91913537,
+        "listener": 8,
+        "rank": 13.0,
+        "replies": 40
+      },
+      {
+        "session": 91913537,
+        "listener": 10,
+        "rank": 9.0,
+        "replies": 44
+      },
+      {
+        "session": 91913638,
+        "listener": 2,
+        "rank": 15.0,
+        "replies": 195
+      },
+      {
+        "session": 91913638,
+        "listener": 11,
+        "rank": 20.0,
+        "replies": 199
+      },
+      {
+        "session": 91913739,
+        "listener": 0,
+        "rank": 6.0,
+        "replies": 31
+      },
+      {
+        "session": 91913739,
+        "listener": 15,
+        "rank": 18.0,
+        "replies": 23
+      },
+      {
+        "session": 91913840,
+        "listener": 9,
+        "rank": 2.0,
+        "replies": 51
+      },
+      {
+        "session": 91913840,
+        "listener": 17,
+        "rank": 6.0,
+        "replies": 78
+      },
+      {
+        "session": 91913927,
+        "listener": 5,
+        "rank": 8.0,
+        "replies": 43
+      },
+      {
+        "session": 91913927,
+        "listener": 12,
+        "rank": 15.0,
+        "replies": 44
+      },
+      {
+        "session": 91914028,
+        "listener": 6,
+        "rank": 3.0,
+        "replies": 57
+      },
+      {
+        "session": 91914028,
+        "listener": 10,
+        "rank": 9.0,
+        "replies": 69
+      }
+    ]
+  }
+}

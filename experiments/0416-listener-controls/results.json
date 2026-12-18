@@ -1,0 +1,877 @@
+{
+  "rivals": {
+    "calls": {
+      "wins": 0.7533333333333334,
+      "birds": 15,
+      "max_rivals": 5,
+      "values": [
+        0.9,
+        1.0,
+        0.30000000000000004,
+        0.9199999999999999,
+        1.0,
+        0.96,
+        0.9199999999999999,
+        0.65,
+        0.6,
+        0.45,
+        0.7333333333333334,
+        0.8,
+        0.6,
+        0.8666666666666667,
+        0.6
+      ]
+    },
+    "fraction": {
+      "wins": 0.672,
+      "birds": 15,
+      "max_rivals": 5,
+      "values": [
+        0.7,
+        0.6,
+        0.6,
+        0.9199999999999999,
+        0.8,
+        1.0,
+        0.76,
+        0.45,
+        0.46666666666666673,
+        0.25,
+        0.7999999999999999,
+        0.8,
+        0.8,
+        0.7333333333333334,
+        0.4
+      ]
+    },
+    "number": {
+      "wins": 0.7011111111111111,
+      "birds": 15,
+      "max_rivals": 5,
+      "values": [
+        0.8,
+        0.6,
+        0.30000000000000004,
+        0.9199999999999999,
+        1.0,
+        0.8800000000000001,
+        0.8,
+        0.45,
+        0.9333333333333332,
+        0.3,
+        0.7999999999999999,
+        0.8,
+        0.6,
+        0.7333333333333334,
+        0.6
+      ]
+    }
+  },
+  "size": {
+    "25": {
+      "cap": 25,
+      "draws": 300,
+      "min": 19,
+      "at_cap": 44,
+      "wins": 0.579686111111111,
+      "draw_quantiles": [
+        0.49093749999999997,
+        0.6695874999999999
+      ],
+      "by_bird": [
+        0.6269166666666667,
+        0.6503333333333333,
+        0.398,
+        0.7149,
+        0.593,
+        0.6326,
+        0.6501,
+        0.46287500000000004,
+        0.5786666666666666,
+        0.43600000000000005,
+        0.5647777777777777,
+        0.6637333333333334,
+        0.5448333333333333,
+        0.6145555555555556,
+        0.564
+      ]
+    },
+    "100": {
+      "cap": 100,
+      "draws": 300,
+      "min": 19,
+      "at_cap": 41,
+      "wins": 0.6515722222222222,
+      "draw_quantiles": [
+        0.5820597222222224,
+        0.7191736111111111
+      ],
+      "by_bird": [
+        0.7559166666666667,
+        0.7503333333333334,
+        0.36525,
+        0.8857666666666667,
+        0.7106666666666667,
+        0.7571666666666667,
+        0.7631999999999999,
+        0.4151666666666667,
+        0.6484444444444445,
+        0.36141666666666666,
+        0.6147777777777778,
+        0.7673666666666666,
+        0.5868333333333333,
+        0.7642777777777777,
+        0.627
+      ]
+    }
+  },
+  "same": {
+    "live": {
+      "pairs": 13,
+      "by_rule": {
+        "full": {
+          "scored": 13,
+          "credit": 13.0,
+          "replies": [
+            5882,
+            2488
+          ],
+          "available": 19540
+        },
+        "both": {
+          "scored": 13,
+          "credit": 12.0,
+          "replies": [
+            807,
+            807
+          ],
+          "available": 807
+        },
+        "precise": {
+          "scored": 13,
+          "credit": 13.0,
+          "replies": [
+            5361,
+            2211
+          ],
+          "available": 17468
+        },
+        "remove": {
+          "scored": 13,
+          "credit": 13.0,
+          "replies": [
+            5503,
+            2108
+          ],
+          "available": 19160
+        }
+      },
+      "records": [
+        {
+          "source": 31,
+          "sessions": [
+            31,
+            3012
+          ],
+          "same": 2002,
+          "full": {
+            "available": 2002,
+            "replies": [
+              339,
+              206
+            ],
+            "credit": 1.0,
+            "margin": 0.056021723430578096
+          },
+          "both": {
+            "available": 74,
+            "replies": [
+              74,
+              74
+            ],
+            "credit": 0.0,
+            "margin": -0.007733043931159589
+          },
+          "precise": {
+            "available": 1689,
+            "replies": [
+              286,
+              180
+            ],
+            "credit": 1.0,
+            "margin": 0.06844204251502573
+          },
+          "remove": {
+            "available": 1973,
+            "replies": [
+              310,
+              177
+            ],
+            "credit": 1.0,
+            "margin": 0.07914894143772017
+          }
+        },
+        {
+          "source": 27,
+          "sessions": [
+            27,
+            3014
+          ],
+          "same": 2166,
+          "full": {
+            "available": 2166,
+            "replies": [
+              413,
+              258
+            ],
+            "credit": 1.0,
+            "margin": 0.5547183371812887
+          },
+          "both": {
+            "available": 45,
+            "replies": [
+              45,
+              45
+            ],
+            "credit": 1.0,
+            "margin": 0.5245493111462578
+          },
+          "precise": {
+            "available": 1729,
+            "replies": [
+              352,
+              204
+            ],
+            "credit": 1.0,
+            "margin": 0.5326327346310008
+          },
+          "remove": {
+            "available": 2154,
+            "replies": [
+              401,
+              246
+            ],
+            "credit": 1.0,
+            "margin": 0.5634879352321538
+          }
+        },
+        {
+          "source": 28,
+          "sessions": [
+            28,
+            3015
+          ],
+          "same": 474,
+          "full": {
+            "available": 474,
+            "replies": [
+              297,
+              63
+            ],
+            "credit": 1.0,
+            "margin": 0.16071008068094522
+          },
+          "both": {
+            "available": 38,
+            "replies": [
+              38,
+              38
+            ],
+            "credit": 1.0,
+            "margin": 0.11286125738258468
+          },
+          "precise": {
+            "available": 433,
+            "replies": [
+              274,
+              60
+            ],
+            "credit": 1.0,
+            "margin": 0.16298993969843678
+          },
+          "remove": {
+            "available": 455,
+            "replies": [
+              278,
+              44
+            ],
+            "credit": 1.0,
+            "margin": 0.15695669289202596
+          }
+        },
+        {
+          "source": 34,
+          "sessions": [
+            34,
+            3016
+          ],
+          "same": 2212,
+          "full": {
+            "available": 2212,
+            "replies": [
+              860,
+              251
+            ],
+            "credit": 1.0,
+            "margin": 0.013289504290964649
+          },
+          "both": {
+            "available": 134,
+            "replies": [
+              134,
+              134
+            ],
+            "credit": 1.0,
+            "margin": 0.005412366429841997
+          },
+          "precise": {
+            "available": 2005,
+            "replies": [
+              782,
+              242
+            ],
+            "credit": 1.0,
+            "margin": 0.017680986952840816
+          },
+          "remove": {
+            "available": 2142,
+            "replies": [
+              791,
+              181
+            ],
+            "credit": 1.0,
+            "margin": 0.0007309086019844924
+          }
+        },
+        {
+          "source": 34,
+          "sessions": [
+            34,
+            3017
+          ],
+          "same": 835,
+          "full": {
+            "available": 835,
+            "replies": [
+              273,
+              183
+            ],
+            "credit": 1.0,
+            "margin": 0.41613311497402805
+          },
+          "both": {
+            "available": 76,
+            "replies": [
+              76,
+              76
+            ],
+            "credit": 1.0,
+            "margin": 0.14427027290027067
+          },
+          "precise": {
+            "available": 676,
+            "replies": [
+              222,
+              159
+            ],
+            "credit": 1.0,
+            "margin": 0.42834477161765794
+          },
+          "remove": {
+            "available": 806,
+            "replies": [
+              244,
+              154
+            ],
+            "credit": 1.0,
+            "margin": 0.43830040985475716
+          }
+        },
+        {
+          "source": 30,
+          "sessions": [
+            30,
+            3018
+          ],
+          "same": 3053,
+          "full": {
+            "available": 3053,
+            "replies": [
+              1254,
+              42
+            ],
+            "credit": 1.0,
+            "margin": 0.11029978389599426
+          },
+          "both": {
+            "available": 13,
+            "replies": [
+              13,
+              13
+            ],
+            "credit": 1.0,
+            "margin": 0.07838111534902137
+          },
+          "precise": {
+            "available": 3052,
+            "replies": [
+              1254,
+              42
+            ],
+            "credit": 1.0,
+            "margin": 0.11029978389599426
+          },
+          "remove": {
+            "available": 3047,
+            "replies": [
+              1248,
+              36
+            ],
+            "credit": 1.0,
+            "margin": 0.12106264303377245
+          }
+        },
+        {
+          "source": 28,
+          "sessions": [
+            28,
+            3020
+          ],
+          "same": 958,
+          "full": {
+            "available": 958,
+            "replies": [
+              375,
+              70
+            ],
+            "credit": 1.0,
+            "margin": 0.2955855444369389
+          },
+          "both": {
+            "available": 38,
+            "replies": [
+              38,
+              38
+            ],
+            "credit": 1.0,
+            "margin": 0.30507927290012204
+          },
+          "precise": {
+            "available": 709,
+            "replies": [
+              286,
+              44
+            ],
+            "credit": 1.0,
+            "margin": 0.2825894046350038
+          },
+          "remove": {
+            "available": 947,
+            "replies": [
+              364,
+              59
+            ],
+            "credit": 1.0,
+            "margin": 0.30267101263747986
+          }
+        },
+        {
+          "source": 32,
+          "sessions": [
+            32,
+            3021
+          ],
+          "same": 403,
+          "full": {
+            "available": 403,
+            "replies": [
+              137,
+              190
+            ],
+            "credit": 1.0,
+            "margin": 0.009254786057243947
+          },
+          "both": {
+            "available": 88,
+            "replies": [
+              88,
+              88
+            ],
+            "credit": 1.0,
+            "margin": 0.0036781314004694643
+          },
+          "precise": {
+            "available": 401,
+            "replies": [
+              137,
+              190
+            ],
+            "credit": 1.0,
+            "margin": 0.009254786057243947
+          },
+          "remove": {
+            "available": 341,
+            "replies": [
+              75,
+              128
+            ],
+            "credit": 1.0,
+            "margin": 0.022791969496081088
+          }
+        },
+        {
+          "source": 32,
+          "sessions": [
+            32,
+            3022
+          ],
+          "same": 537,
+          "full": {
+            "available": 537,
+            "replies": [
+              35,
+              274
+            ],
+            "credit": 1.0,
+            "margin": 0.09373889840008076
+          },
+          "both": {
+            "available": 18,
+            "replies": [
+              18,
+              18
+            ],
+            "credit": 1.0,
+            "margin": 8.971715474803688e-05
+          },
+          "precise": {
+            "available": 389,
+            "replies": [
+              21,
+              203
+            ],
+            "credit": 1.0,
+            "margin": 0.06982579937584033
+          },
+          "remove": {
+            "available": 531,
+            "replies": [
+              29,
+              268
+            ],
+            "credit": 1.0,
+            "margin": 0.07625914782162746
+          }
+        },
+        {
+          "source": 31,
+          "sessions": [
+            31,
+            3023
+          ],
+          "same": 1155,
+          "full": {
+            "available": 1155,
+            "replies": [
+              357,
+              93
+            ],
+            "credit": 1.0,
+            "margin": 0.026739186887856314
+          },
+          "both": {
+            "available": 20,
+            "replies": [
+              20,
+              20
+            ],
+            "credit": 1.0,
+            "margin": 0.07864508193004216
+          },
+          "precise": {
+            "available": 1144,
+            "replies": [
+              353,
+              93
+            ],
+            "credit": 1.0,
+            "margin": 0.027738171095816777
+          },
+          "remove": {
+            "available": 1149,
+            "replies": [
+              351,
+              87
+            ],
+            "credit": 1.0,
+            "margin": 0.024965304409972577
+          }
+        },
+        {
+          "source": 33,
+          "sessions": [
+            33,
+            3024
+          ],
+          "same": 1048,
+          "full": {
+            "available": 1048,
+            "replies": [
+              201,
+              182
+            ],
+            "credit": 1.0,
+            "margin": 0.135310188686161
+          },
+          "both": {
+            "available": 44,
+            "replies": [
+              44,
+              44
+            ],
+            "credit": 1.0,
+            "margin": 0.115645258951379
+          },
+          "precise": {
+            "available": 855,
+            "replies": [
+              170,
+              156
+            ],
+            "credit": 1.0,
+            "margin": 0.12083872675644206
+          },
+          "remove": {
+            "available": 1037,
+            "replies": [
+              190,
+              171
+            ],
+            "credit": 1.0,
+            "margin": 0.13136438041546655
+          }
+        },
+        {
+          "source": 28,
+          "sessions": [
+            28,
+            3025
+          ],
+          "same": 718,
+          "full": {
+            "available": 718,
+            "replies": [
+              413,
+              94
+            ],
+            "credit": 1.0,
+            "margin": 0.06854266123223407
+          },
+          "both": {
+            "available": 57,
+            "replies": [
+              57,
+              57
+            ],
+            "credit": 1.0,
+            "margin": 0.030843674934000753
+          },
+          "precise": {
+            "available": 618,
+            "replies": [
+              358,
+              84
+            ],
+            "credit": 1.0,
+            "margin": 0.07063699882567093
+          },
+          "remove": {
+            "available": 694,
+            "replies": [
+              389,
+              70
+            ],
+            "credit": 1.0,
+            "margin": 0.08185282002091754
+          }
+        },
+        {
+          "source": 33,
+          "sessions": [
+            33,
+            3026
+          ],
+          "same": 3979,
+          "full": {
+            "available": 3979,
+            "replies": [
+              928,
+              582
+            ],
+            "credit": 1.0,
+            "margin": 0.06697567364996249
+          },
+          "both": {
+            "available": 162,
+            "replies": [
+              162,
+              162
+            ],
+            "credit": 1.0,
+            "margin": 0.045418897387006496
+          },
+          "precise": {
+            "available": 3768,
+            "replies": [
+              866,
+              554
+            ],
+            "credit": 1.0,
+            "margin": 0.06441590473947045
+          },
+          "remove": {
+            "available": 3884,
+            "replies": [
+              833,
+              487
+            ],
+            "credit": 1.0,
+            "margin": 0.08695909225653375
+          }
+        }
+      ]
+    },
+    "replay": {
+      "pairs": 2,
+      "by_rule": {
+        "full": {
+          "scored": 2,
+          "credit": 2.0,
+          "replies": [
+            1125,
+            589
+          ],
+          "available": 4031
+        },
+        "both": {
+          "scored": 2,
+          "credit": 2.0,
+          "replies": [
+            153,
+            153
+          ],
+          "available": 153
+        },
+        "precise": {
+          "scored": 2,
+          "credit": 2.0,
+          "replies": [
+            729,
+            420
+          ],
+          "available": 2772
+        },
+        "remove": {
+          "scored": 2,
+          "credit": 2.0,
+          "replies": [
+            919,
+            479
+          ],
+          "available": 3754
+        }
+      },
+      "records": [
+        {
+          "source": 33,
+          "sessions": [
+            3013,
+            3026
+          ],
+          "same": 3674,
+          "full": {
+            "available": 3674,
+            "replies": [
+              1083,
+              541
+            ],
+            "credit": 1.0,
+            "margin": 0.052636024083504485
+          },
+          "both": {
+            "available": 148,
+            "replies": [
+              148,
+              148
+            ],
+            "credit": 1.0,
+            "margin": 0.031324374850904335
+          },
+          "precise": {
+            "available": 2496,
+            "replies": [
+              692,
+              383
+            ],
+            "credit": 1.0,
+            "margin": 0.05401608657633683
+          },
+          "remove": {
+            "available": 3426,
+            "replies": [
+              892,
+              447
+            ],
+            "credit": 1.0,
+            "margin": 0.06819418973343933
+          }
+        },
+        {
+          "source": 28,
+          "sessions": [
+            3015,
+            3025
+          ],
+          "same": 357,
+          "full": {
+            "available": 357,
+            "replies": [
+              42,
+              48
+            ],
+            "credit": 1.0,
+            "margin": 0.11131177137545151
+          },
+          "both": {
+            "available": 5,
+            "replies": [
+              5,
+              5
+            ],
+            "credit": 1.0,
+            "margin": 0.03369922463298258
+          },
+          "precise": {
+            "available": 276,
+            "replies": [
+              37,
+              37
+            ],
+            "credit": 1.0,
+            "margin": 0.1048730724769037
+          },
+          "remove": {
+            "available": 328,
+            "replies": [
+              27,
+              32
+            ],
+            "credit": 1.0,
+            "margin": 0.09735005804938313
+          }
+        }
+      ]
+    }
+  },
+  "passes": true
+}
