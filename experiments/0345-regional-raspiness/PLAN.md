@@ -105,3 +105,18 @@ second layer on the map and the places that hold. If it is regional but not
 separate from pitch, one sentence. If it fails the borrowed-calls or
 close-recordings bar, nothing on the page, and 0330's raspiness layer gets a
 warning.
+
+## Added before the first run on harmonics
+
+The code reproduced 0344's pitch scores across archives (0.0712 and 0.0322).
+That showed something about the bar that the plan had not taken in: pitch
+itself clears test 1 only one way. Drawn from A and scored on B its interval
+is above zero. Drawn from the smaller archive B and scored on A it is −0.03
+to 0.08. So "above zero in both directions" is stricter than anything the
+page's pitch claims passed.
+
+The bar stays as written. If harmonics pass from A to B only, the result is
+reported as *regional as far as the larger archive can show*, the verdict
+"regional" is not given, and the places of test 2, which need no map drawn
+from the small archive, carry the answer archive by archive. Pitch's own
+scores are printed beside every harmonic one.
