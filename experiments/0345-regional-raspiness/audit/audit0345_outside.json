@@ -1,0 +1,43 @@
+{
+ "xeno_canto": {
+  "recordings": 154,
+  "people": 50,
+  "people_west_east_coast": [
+   12,
+   34,
+   13
+  ],
+  "correlation_with_the_map": [
+   0.573,
+   0.36,
+   0.735
+  ],
+  "rank_correlation_with_the_map": 0.548,
+  "correlation_inside_one_side": {
+   "east": 0.362,
+   "west": 0.16
+  },
+  "west_minus_east_db": [
+   -3.304,
+   -4.559,
+   -1.917
+  ],
+  "average_db": {
+   "west": 10.57,
+   "east": 13.88,
+   "coast": 9.69
+  },
+  "spread_of_what_the_map_expects_db": 1.05,
+  "spread_of_the_people_db": 2.58
+ },
+ "map_layers": {
+  "hexagons": 233,
+  "whole_and_close": 0.989,
+  "whole_and_without_pitch": 0.987,
+  "spread_db": {
+   "harmonic_db": 0.88,
+   "close_db": 1.11,
+   "without_pitch_db": 0.69
+  }
+ }
+}

@@ -1,0 +1,2439 @@
+{
+ "same_calls_as_stored": {
+  "recordings_read": 8759,
+  "recordings_stored": 8759,
+  "largest_difference_db": 0.0
+ },
+ "calls": {
+  "Pacific Northwest coast, A": {
+   "calls": 4991,
+   "meter_at_740_hz_or_over": 0.359,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.526,
+   "meter_reads_three_times_the_spectrum": 0.074,
+   "meter_reads_twice_the_spectrum": 0.03,
+   "spectrum_spacing_under_300_hz": 0.094,
+   "spectrum_spacing_hz_quartiles": [
+    539,
+    644,
+    836
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.443,
+    "meter_reads_three_times": 0.128,
+    "meter_reads_twice": 0.033,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     279,
+     361,
+     523
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.572,
+    "meter_reads_three_times": 0.044,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     299,
+     395,
+     562
+    ]
+   }
+  },
+  "Pacific Northwest coast, B": {
+   "calls": 592,
+   "meter_at_740_hz_or_over": 0.412,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.49,
+   "meter_reads_three_times_the_spectrum": 0.083,
+   "meter_reads_twice_the_spectrum": 0.035,
+   "spectrum_spacing_under_300_hz": 0.1,
+   "spectrum_spacing_hz_quartiles": [
+    482,
+    630,
+    824
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.385,
+    "meter_reads_three_times": 0.127,
+    "meter_reads_twice": 0.061,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     285,
+     340,
+     486
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.563,
+    "meter_reads_three_times": 0.052,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     264,
+     333,
+     467
+    ]
+   }
+  },
+  "Pacific Northwest coast, both": {
+   "calls": 5583,
+   "meter_at_740_hz_or_over": 0.365,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.522,
+   "meter_reads_three_times_the_spectrum": 0.075,
+   "meter_reads_twice_the_spectrum": 0.031,
+   "spectrum_spacing_under_300_hz": 0.095,
+   "spectrum_spacing_hz_quartiles": [
+    534,
+    644,
+    836
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.436,
+    "meter_reads_three_times": 0.128,
+    "meter_reads_twice": 0.036,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     279,
+     359,
+     520
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.571,
+    "meter_reads_three_times": 0.045,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     293,
+     385,
+     555
+    ]
+   }
+  },
+  "West, A": {
+   "calls": 9147,
+   "meter_at_740_hz_or_over": 0.102,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.736,
+   "meter_reads_three_times_the_spectrum": 0.026,
+   "meter_reads_twice_the_spectrum": 0.015,
+   "spectrum_spacing_under_300_hz": 0.04,
+   "spectrum_spacing_hz_quartiles": [
+    578,
+    616,
+    652
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.401,
+    "meter_reads_three_times": 0.141,
+    "meter_reads_twice": 0.026,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     290,
+     383,
+     540
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.774,
+    "meter_reads_three_times": 0.013,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     303,
+     396,
+     551
+    ]
+   }
+  },
+  "West, B": {
+   "calls": 2032,
+   "meter_at_740_hz_or_over": 0.131,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.684,
+   "meter_reads_three_times_the_spectrum": 0.023,
+   "meter_reads_twice_the_spectrum": 0.014,
+   "spectrum_spacing_under_300_hz": 0.043,
+   "spectrum_spacing_hz_quartiles": [
+    584,
+    623,
+    667
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.38,
+    "meter_reads_three_times": 0.071,
+    "meter_reads_twice": 0.026,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     276,
+     375,
+     514
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.73,
+    "meter_reads_three_times": 0.016,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     277,
+     362,
+     496
+    ]
+   }
+  },
+  "West, both": {
+   "calls": 11179,
+   "meter_at_740_hz_or_over": 0.107,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.727,
+   "meter_reads_three_times_the_spectrum": 0.025,
+   "meter_reads_twice_the_spectrum": 0.015,
+   "spectrum_spacing_under_300_hz": 0.041,
+   "spectrum_spacing_hz_quartiles": [
+    578,
+    616,
+    652
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.396,
+    "meter_reads_three_times": 0.125,
+    "meter_reads_twice": 0.026,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     288,
+     381,
+     537
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.766,
+    "meter_reads_three_times": 0.014,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     297,
+     390,
+     541
+    ]
+   }
+  },
+  "East, A": {
+   "calls": 36830,
+   "meter_at_740_hz_or_over": 0.153,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.813,
+   "meter_reads_three_times_the_spectrum": 0.004,
+   "meter_reads_twice_the_spectrum": 0.014,
+   "spectrum_spacing_under_300_hz": 0.008,
+   "spectrum_spacing_hz_quartiles": [
+    596,
+    675,
+    768
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.804,
+    "meter_reads_three_times": 0.017,
+    "meter_reads_twice": 0.021,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     336,
+     430,
+     604
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.814,
+    "meter_reads_three_times": 0.002,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     344,
+     455,
+     617
+    ]
+   }
+  },
+  "East, B": {
+   "calls": 9328,
+   "meter_at_740_hz_or_over": 0.197,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.797,
+   "meter_reads_three_times_the_spectrum": 0.005,
+   "meter_reads_twice_the_spectrum": 0.017,
+   "spectrum_spacing_under_300_hz": 0.008,
+   "spectrum_spacing_hz_quartiles": [
+    602,
+    700,
+    778
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.806,
+    "meter_reads_three_times": 0.012,
+    "meter_reads_twice": 0.028,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     324,
+     412,
+     568
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.795,
+    "meter_reads_three_times": 0.004,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     323,
+     415,
+     564
+    ]
+   }
+  },
+  "East, both": {
+   "calls": 46158,
+   "meter_at_740_hz_or_over": 0.162,
+   "spectrum_shows_no_spacing": 0.0,
+   "meter_agrees_with_the_spectrum": 0.81,
+   "meter_reads_three_times_the_spectrum": 0.005,
+   "meter_reads_twice_the_spectrum": 0.014,
+   "spectrum_spacing_under_300_hz": 0.008,
+   "spectrum_spacing_hz_quartiles": [
+    596,
+    683,
+    768
+   ],
+   "of_the_calls_at_740_or_over": {
+    "meter_agrees": 0.805,
+    "meter_reads_three_times": 0.016,
+    "meter_reads_twice": 0.023,
+    "no_spacing_shown": 0.0,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     332,
+     426,
+     596
+    ]
+   },
+   "of_the_calls_under_740": {
+    "meter_agrees": 0.81,
+    "meter_reads_three_times": 0.003,
+    "gap_between_neighbouring_peaks_hz_quartiles": [
+     339,
+     445,
+     607
+    ]
+   }
+  }
+ },
+ "recording_spacing_hz_quartiles": {
+  "meter": {
+   "Pacific Northwest coast": [
+    575,
+    671,
+    758
+   ],
+   "West": [
+    558,
+    601,
+    657
+   ],
+   "East": [
+    598,
+    659,
+    714
+   ]
+  },
+  "mended": {
+   "Pacific Northwest coast": [
+    543,
+    627,
+    740
+   ],
+   "West": [
+    550,
+    598,
+    649
+   ],
+   "East": [
+    594,
+    657,
+    712
+   ]
+  },
+  "spectrum": {
+   "Pacific Northwest coast": [
+    560,
+    648,
+    815
+   ],
+   "West": [
+    587,
+    616,
+    652
+   ],
+   "East": [
+    609,
+    692,
+    768
+   ]
+  },
+  "comb near the spectrum": {
+   "Pacific Northwest coast": [
+    568,
+    671,
+    786
+   ],
+   "West": [
+    577,
+    612,
+    665
+   ],
+   "East": [
+    619,
+    685,
+    740
+   ]
+  }
+ },
+ "pitch_semitones": {
+  "meter, as it reads": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1449
+     ],
+     "gap": -1.349,
+     "low": -1.588,
+     "high": -1.128
+    },
+    "B": {
+     "people": [
+      216,
+      887
+     ],
+     "gap": -1.242,
+     "low": -1.56,
+     "high": -0.932
+    },
+    "both": {
+     "people": [
+      652,
+      2262
+     ],
+     "gap": -1.304,
+     "low": -1.496,
+     "high": -1.11
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      249,
+      453
+     ],
+     "gap": 1.348,
+     "low": 0.909,
+     "high": 1.789
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": 1.347,
+     "low": 0.526,
+     "high": 2.072
+    },
+    "both": {
+     "people": [
+      315,
+      652
+     ],
+     "gap": 1.302,
+     "low": 0.915,
+     "high": 1.681
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      249,
+      1449
+     ],
+     "gap": -0.001,
+     "low": -0.422,
+     "high": 0.391
+    },
+    "B": {
+     "people": [
+      76,
+      887
+     ],
+     "gap": 0.105,
+     "low": -0.676,
+     "high": 0.805
+    },
+    "both": {
+     "people": [
+      315,
+      2262
+     ],
+     "gap": -0.002,
+     "low": -0.371,
+     "high": 0.351
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "gap": -0.73,
+     "low": -1.005,
+     "high": -0.456
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "gap": -0.602,
+     "low": -1.048,
+     "high": -0.181
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "gap": -0.681,
+     "low": -0.929,
+     "high": -0.433
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "gap": -0.717,
+     "low": -1.024,
+     "high": -0.425
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "gap": -0.552,
+     "low": -0.865,
+     "high": -0.241
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "gap": -0.662,
+     "low": -0.876,
+     "high": -0.445
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "gap": 0.89,
+     "low": 0.579,
+     "high": 1.188
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "gap": 0.649,
+     "low": 0.298,
+     "high": 1.0
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "gap": 0.785,
+     "low": 0.546,
+     "high": 1.01
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.777,
+     "low": 0.553,
+     "high": 0.99
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.725,
+     "low": 0.442,
+     "high": 0.992
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.739,
+     "low": 0.569,
+     "high": 0.912
+    }
+   }
+  },
+  "meter, with doubled and tripled calls put at the spectrum's spacing": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1449
+     ],
+     "gap": -1.655,
+     "low": -1.971,
+     "high": -1.361
+    },
+    "B": {
+     "people": [
+      216,
+      887
+     ],
+     "gap": -1.29,
+     "low": -1.657,
+     "high": -0.936
+    },
+    "both": {
+     "people": [
+      652,
+      2262
+     ],
+     "gap": -1.529,
+     "low": -1.779,
+     "high": -1.284
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      249,
+      453
+     ],
+     "gap": 0.009,
+     "low": -0.695,
+     "high": 0.671
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": 0.148,
+     "low": -0.926,
+     "high": 1.14
+    },
+    "both": {
+     "people": [
+      315,
+      652
+     ],
+     "gap": -0.056,
+     "low": -0.653,
+     "high": 0.489
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      249,
+      1449
+     ],
+     "gap": -1.647,
+     "low": -2.273,
+     "high": -1.052
+    },
+    "B": {
+     "people": [
+      76,
+      887
+     ],
+     "gap": -1.142,
+     "low": -2.185,
+     "high": -0.175
+    },
+    "both": {
+     "people": [
+      315,
+      2262
+     ],
+     "gap": -1.586,
+     "low": -2.146,
+     "high": -1.06
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "gap": -0.672,
+     "low": -1.039,
+     "high": -0.337
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "gap": -0.431,
+     "low": -0.887,
+     "high": -0.007
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "gap": -0.59,
+     "low": -0.89,
+     "high": -0.308
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "gap": -0.889,
+     "low": -1.291,
+     "high": -0.527
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "gap": -0.487,
+     "low": -0.84,
+     "high": -0.151
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "gap": -0.732,
+     "low": -1.007,
+     "high": -0.468
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "gap": 1.064,
+     "low": 0.739,
+     "high": 1.385
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "gap": 0.649,
+     "low": 0.233,
+     "high": 1.037
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "gap": 0.896,
+     "low": 0.635,
+     "high": 1.148
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.784,
+     "low": 0.495,
+     "high": 1.057
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.749,
+     "low": 0.379,
+     "high": 1.082
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.755,
+     "low": 0.53,
+     "high": 0.964
+    }
+   }
+  },
+  "meter, only calls where it agrees with the spectrum": {
+   "West against East": {
+    "A": {
+     "people": [
+      432,
+      1398
+     ],
+     "gap": -1.489,
+     "low": -1.744,
+     "high": -1.248
+    },
+    "B": {
+     "people": [
+      205,
+      837
+     ],
+     "gap": -1.46,
+     "low": -1.794,
+     "high": -1.141
+    },
+    "both": {
+     "people": [
+      620,
+      2165
+     ],
+     "gap": -1.476,
+     "low": -1.683,
+     "high": -1.273
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      220,
+      432
+     ],
+     "gap": 1.049,
+     "low": 0.468,
+     "high": 1.602
+    },
+    "B": {
+     "people": [
+      62,
+      205
+     ],
+     "gap": 1.057,
+     "low": 0.121,
+     "high": 1.952
+    },
+    "both": {
+     "people": [
+      273,
+      620
+     ],
+     "gap": 0.984,
+     "low": 0.487,
+     "high": 1.448
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      220,
+      1398
+     ],
+     "gap": -0.44,
+     "low": -0.982,
+     "high": 0.093
+    },
+    "B": {
+     "people": [
+      62,
+      837
+     ],
+     "gap": -0.404,
+     "low": -1.36,
+     "high": 0.501
+    },
+    "both": {
+     "people": [
+      273,
+      2165
+     ],
+     "gap": -0.493,
+     "low": -0.973,
+     "high": -0.024
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      160,
+      1271
+     ],
+     "gap": -0.693,
+     "low": -1.004,
+     "high": -0.391
+    },
+    "B": {
+     "people": [
+      72,
+      776
+     ],
+     "gap": -0.781,
+     "low": -1.197,
+     "high": -0.339
+    },
+    "both": {
+     "people": [
+      225,
+      1984
+     ],
+     "gap": -0.724,
+     "low": -0.985,
+     "high": -0.464
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      251,
+      1198
+     ],
+     "gap": -0.632,
+     "low": -0.964,
+     "high": -0.301
+    },
+    "B": {
+     "people": [
+      175,
+      680
+     ],
+     "gap": -0.595,
+     "low": -0.953,
+     "high": -0.247
+    },
+    "both": {
+     "people": [
+      412,
+      1820
+     ],
+     "gap": -0.621,
+     "low": -0.873,
+     "high": -0.383
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      155,
+      1275
+     ],
+     "gap": 0.795,
+     "low": 0.469,
+     "high": 1.112
+    },
+    "B": {
+     "people": [
+      102,
+      742
+     ],
+     "gap": 0.655,
+     "low": 0.298,
+     "high": 1.011
+    },
+    "both": {
+     "people": [
+      252,
+      1952
+     ],
+     "gap": 0.728,
+     "low": 0.49,
+     "high": 0.97
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      372,
+      904
+     ],
+     "gap": 0.785,
+     "low": 0.55,
+     "high": 1.011
+    },
+    "B": {
+     "people": [
+      241,
+      491
+     ],
+     "gap": 0.835,
+     "low": 0.545,
+     "high": 1.111
+    },
+    "both": {
+     "people": [
+      598,
+      1350
+     ],
+     "gap": 0.801,
+     "low": 0.615,
+     "high": 0.986
+    }
+   }
+  },
+  "the spectrum's spacing": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1449
+     ],
+     "gap": -1.866,
+     "low": -2.208,
+     "high": -1.537
+    },
+    "B": {
+     "people": [
+      216,
+      887
+     ],
+     "gap": -1.882,
+     "low": -2.353,
+     "high": -1.441
+    },
+    "both": {
+     "people": [
+      652,
+      2262
+     ],
+     "gap": -1.869,
+     "low": -2.148,
+     "high": -1.596
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      249,
+      453
+     ],
+     "gap": -0.183,
+     "low": -1.073,
+     "high": 0.665
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": 0.002,
+     "low": -1.564,
+     "high": 1.47
+    },
+    "both": {
+     "people": [
+      315,
+      652
+     ],
+     "gap": -0.273,
+     "low": -1.034,
+     "high": 0.488
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      249,
+      1449
+     ],
+     "gap": -2.049,
+     "low": -2.882,
+     "high": -1.262
+    },
+    "B": {
+     "people": [
+      76,
+      887
+     ],
+     "gap": -1.88,
+     "low": -3.43,
+     "high": -0.472
+    },
+    "both": {
+     "people": [
+      315,
+      2262
+     ],
+     "gap": -2.142,
+     "low": -2.845,
+     "high": -1.448
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "gap": -0.92,
+     "low": -1.355,
+     "high": -0.513
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "gap": -0.503,
+     "low": -1.053,
+     "high": 0.02
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "gap": -0.77,
+     "low": -1.142,
+     "high": -0.425
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "gap": -0.872,
+     "low": -1.339,
+     "high": -0.434
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "gap": -0.512,
+     "low": -0.966,
+     "high": -0.051
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "gap": -0.709,
+     "low": -1.041,
+     "high": -0.379
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "gap": 0.735,
+     "low": 0.263,
+     "high": 1.187
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "gap": 0.462,
+     "low": -0.026,
+     "high": 0.953
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "gap": 0.629,
+     "low": 0.287,
+     "high": 0.978
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.78,
+     "low": 0.437,
+     "high": 1.111
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.757,
+     "low": 0.332,
+     "high": 1.165
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.752,
+     "low": 0.473,
+     "high": 1.018
+    }
+   }
+  },
+  "the comb's best spacing near the spectrum's": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1446
+     ],
+     "gap": -1.655,
+     "low": -1.957,
+     "high": -1.363
+    },
+    "B": {
+     "people": [
+      216,
+      886
+     ],
+     "gap": -1.534,
+     "low": -1.892,
+     "high": -1.183
+    },
+    "both": {
+     "people": [
+      652,
+      2259
+     ],
+     "gap": -1.612,
+     "low": -1.849,
+     "high": -1.377
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      245,
+      453
+     ],
+     "gap": 0.204,
+     "low": -0.53,
+     "high": 0.902
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": 0.713,
+     "low": -0.46,
+     "high": 1.761
+    },
+    "both": {
+     "people": [
+      311,
+      652
+     ],
+     "gap": 0.204,
+     "low": -0.434,
+     "high": 0.813
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      245,
+      1446
+     ],
+     "gap": -1.451,
+     "low": -2.143,
+     "high": -0.789
+    },
+    "B": {
+     "people": [
+      76,
+      886
+     ],
+     "gap": -0.822,
+     "low": -1.956,
+     "high": 0.209
+    },
+    "both": {
+     "people": [
+      311,
+      2259
+     ],
+     "gap": -1.407,
+     "low": -1.992,
+     "high": -0.857
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1318
+     ],
+     "gap": -0.731,
+     "low": -1.132,
+     "high": -0.358
+    },
+    "B": {
+     "people": [
+      75,
+      823
+     ],
+     "gap": -0.434,
+     "low": -0.919,
+     "high": 0.017
+    },
+    "both": {
+     "people": [
+      229,
+      2075
+     ],
+     "gap": -0.62,
+     "low": -0.943,
+     "high": -0.309
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      262,
+      1237
+     ],
+     "gap": -0.954,
+     "low": -1.368,
+     "high": -0.558
+    },
+    "B": {
+     "people": [
+      187,
+      719
+     ],
+     "gap": -0.489,
+     "low": -0.881,
+     "high": -0.104
+    },
+    "both": {
+     "people": [
+      434,
+      1895
+     ],
+     "gap": -0.755,
+     "low": -1.058,
+     "high": -0.473
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      158,
+      1320
+     ],
+     "gap": 0.796,
+     "low": 0.445,
+     "high": 1.13
+    },
+    "B": {
+     "people": [
+      108,
+      787
+     ],
+     "gap": 0.486,
+     "low": 0.048,
+     "high": 0.917
+    },
+    "both": {
+     "people": [
+      261,
+      2039
+     ],
+     "gap": 0.674,
+     "low": 0.398,
+     "high": 0.935
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      387,
+      933
+     ],
+     "gap": 0.898,
+     "low": 0.645,
+     "high": 1.141
+    },
+    "B": {
+     "people": [
+      254,
+      521
+     ],
+     "gap": 0.75,
+     "low": 0.439,
+     "high": 1.06
+    },
+    "both": {
+     "people": [
+      624,
+      1407
+     ],
+     "gap": 0.832,
+     "low": 0.634,
+     "high": 1.033
+    }
+   }
+  }
+ },
+ "harmonic_contrast_db": {
+  "meter, as it reads": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1449
+     ],
+     "gap": -1.15,
+     "low": -1.401,
+     "high": -0.878
+    },
+    "B": {
+     "people": [
+      216,
+      887
+     ],
+     "gap": -1.223,
+     "low": -1.522,
+     "high": -0.911
+    },
+    "both": {
+     "people": [
+      652,
+      2262
+     ],
+     "gap": -1.142,
+     "low": -1.348,
+     "high": -0.931
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      249,
+      453
+     ],
+     "gap": -1.701,
+     "low": -2.012,
+     "high": -1.375
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": -1.34,
+     "low": -1.812,
+     "high": -0.82
+    },
+    "both": {
+     "people": [
+      315,
+      652
+     ],
+     "gap": -1.547,
+     "low": -1.812,
+     "high": -1.27
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      249,
+      1449
+     ],
+     "gap": -2.851,
+     "low": -3.113,
+     "high": -2.575
+    },
+    "B": {
+     "people": [
+      76,
+      887
+     ],
+     "gap": -2.563,
+     "low": -3.02,
+     "high": -2.084
+    },
+    "both": {
+     "people": [
+      315,
+      2262
+     ],
+     "gap": -2.689,
+     "low": -2.922,
+     "high": -2.444
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "gap": 0.841,
+     "low": 0.371,
+     "high": 1.309
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "gap": 1.297,
+     "low": 0.682,
+     "high": 1.929
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "gap": 0.988,
+     "low": 0.616,
+     "high": 1.365
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "gap": -0.683,
+     "low": -1.024,
+     "high": -0.337
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "gap": -0.615,
+     "low": -1.019,
+     "high": -0.208
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "gap": -0.704,
+     "low": -0.965,
+     "high": -0.441
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "gap": 0.389,
+     "low": -0.028,
+     "high": 0.812
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "gap": 0.274,
+     "low": -0.284,
+     "high": 0.842
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "gap": 0.33,
+     "low": -0.022,
+     "high": 0.688
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": -0.005,
+     "low": -0.316,
+     "high": 0.307
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": -0.043,
+     "low": -0.439,
+     "high": 0.351
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": -0.006,
+     "low": -0.249,
+     "high": 0.236
+    }
+   }
+  },
+  "only calls where the meter agrees with the spectrum": {
+   "West against East": {
+    "A": {
+     "people": [
+      432,
+      1398
+     ],
+     "gap": -1.136,
+     "low": -1.382,
+     "high": -0.872
+    },
+    "B": {
+     "people": [
+      205,
+      837
+     ],
+     "gap": -1.292,
+     "low": -1.61,
+     "high": -0.969
+    },
+    "both": {
+     "people": [
+      620,
+      2165
+     ],
+     "gap": -1.154,
+     "low": -1.35,
+     "high": -0.946
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      220,
+      432
+     ],
+     "gap": -1.61,
+     "low": -1.967,
+     "high": -1.245
+    },
+    "B": {
+     "people": [
+      62,
+      205
+     ],
+     "gap": -1.3,
+     "low": -1.826,
+     "high": -0.767
+    },
+    "both": {
+     "people": [
+      273,
+      620
+     ],
+     "gap": -1.466,
+     "low": -1.754,
+     "high": -1.174
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      220,
+      1398
+     ],
+     "gap": -2.747,
+     "low": -3.051,
+     "high": -2.42
+    },
+    "B": {
+     "people": [
+      62,
+      837
+     ],
+     "gap": -2.592,
+     "low": -3.064,
+     "high": -2.092
+    },
+    "both": {
+     "people": [
+      273,
+      2165
+     ],
+     "gap": -2.62,
+     "low": -2.885,
+     "high": -2.348
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      160,
+      1271
+     ],
+     "gap": 0.772,
+     "low": 0.304,
+     "high": 1.229
+    },
+    "B": {
+     "people": [
+      72,
+      776
+     ],
+     "gap": 1.056,
+     "low": 0.398,
+     "high": 1.758
+    },
+    "both": {
+     "people": [
+      225,
+      1984
+     ],
+     "gap": 0.859,
+     "low": 0.482,
+     "high": 1.259
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      251,
+      1198
+     ],
+     "gap": -0.661,
+     "low": -1.006,
+     "high": -0.295
+    },
+    "B": {
+     "people": [
+      175,
+      680
+     ],
+     "gap": -0.533,
+     "low": -0.957,
+     "high": -0.108
+    },
+    "both": {
+     "people": [
+      412,
+      1820
+     ],
+     "gap": -0.651,
+     "low": -0.922,
+     "high": -0.38
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      155,
+      1275
+     ],
+     "gap": 0.378,
+     "low": -0.055,
+     "high": 0.812
+    },
+    "B": {
+     "people": [
+      102,
+      742
+     ],
+     "gap": 0.101,
+     "low": -0.484,
+     "high": 0.668
+    },
+    "both": {
+     "people": [
+      252,
+      1952
+     ],
+     "gap": 0.271,
+     "low": -0.076,
+     "high": 0.624
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      372,
+      904
+     ],
+     "gap": 0.095,
+     "low": -0.217,
+     "high": 0.403
+    },
+    "B": {
+     "people": [
+      241,
+      491
+     ],
+     "gap": -0.208,
+     "low": -0.636,
+     "high": 0.191
+    },
+    "both": {
+     "people": [
+      598,
+      1350
+     ],
+     "gap": -0.013,
+     "low": -0.262,
+     "high": 0.24
+    }
+   }
+  },
+  "only calls under 740 Hz where the meter agrees": {
+   "West against East": {
+    "A": {
+     "people": [
+      425,
+      1304
+     ],
+     "gap": -0.929,
+     "low": -1.201,
+     "high": -0.658
+    },
+    "B": {
+     "people": [
+      200,
+      739
+     ],
+     "gap": -0.947,
+     "low": -1.275,
+     "high": -0.626
+    },
+    "both": {
+     "people": [
+      608,
+      1987
+     ],
+     "gap": -0.905,
+     "low": -1.115,
+     "high": -0.705
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      192,
+      425
+     ],
+     "gap": -1.338,
+     "low": -1.739,
+     "high": -0.911
+    },
+    "B": {
+     "people": [
+      44,
+      200
+     ],
+     "gap": -1.179,
+     "low": -1.807,
+     "high": -0.526
+    },
+    "both": {
+     "people": [
+      230,
+      608
+     ],
+     "gap": -1.209,
+     "low": -1.544,
+     "high": -0.863
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      192,
+      1304
+     ],
+     "gap": -2.267,
+     "low": -2.634,
+     "high": -1.888
+    },
+    "B": {
+     "people": [
+      44,
+      739
+     ],
+     "gap": -2.126,
+     "low": -2.704,
+     "high": -1.525
+    },
+    "both": {
+     "people": [
+      230,
+      1987
+     ],
+     "gap": -2.115,
+     "low": -2.435,
+     "high": -1.785
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      158,
+      1178
+     ],
+     "gap": 0.856,
+     "low": 0.391,
+     "high": 1.335
+    },
+    "B": {
+     "people": [
+      66,
+      681
+     ],
+     "gap": 1.204,
+     "low": 0.498,
+     "high": 1.943
+    },
+    "both": {
+     "people": [
+      217,
+      1810
+     ],
+     "gap": 0.95,
+     "low": 0.557,
+     "high": 1.341
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      238,
+      1115
+     ],
+     "gap": -0.575,
+     "low": -0.93,
+     "high": -0.194
+    },
+    "B": {
+     "people": [
+      166,
+      591
+     ],
+     "gap": -0.362,
+     "low": -0.793,
+     "high": 0.069
+    },
+    "both": {
+     "people": [
+      393,
+      1659
+     ],
+     "gap": -0.53,
+     "low": -0.808,
+     "high": -0.239
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      135,
+      1198
+     ],
+     "gap": 0.36,
+     "low": -0.072,
+     "high": 0.806
+    },
+    "B": {
+     "people": [
+      80,
+      666
+     ],
+     "gap": 0.265,
+     "low": -0.393,
+     "high": 0.908
+    },
+    "both": {
+     "people": [
+      214,
+      1809
+     ],
+     "gap": 0.34,
+     "low": -0.025,
+     "high": 0.712
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      332,
+      851
+     ],
+     "gap": 0.021,
+     "low": -0.308,
+     "high": 0.357
+    },
+    "B": {
+     "people": [
+      199,
+      439
+     ],
+     "gap": -0.265,
+     "low": -0.684,
+     "high": 0.147
+    },
+    "both": {
+     "people": [
+      521,
+      1251
+     ],
+     "gap": -0.079,
+     "low": -0.339,
+     "high": 0.18
+    }
+   }
+  },
+  "the comb's best score near the spectrum's spacing": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1446
+     ],
+     "gap": -1.219,
+     "low": -1.481,
+     "high": -0.947
+    },
+    "B": {
+     "people": [
+      216,
+      886
+     ],
+     "gap": -1.46,
+     "low": -1.811,
+     "high": -1.11
+    },
+    "both": {
+     "people": [
+      652,
+      2259
+     ],
+     "gap": -1.286,
+     "low": -1.498,
+     "high": -1.061
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      245,
+      453
+     ],
+     "gap": -1.242,
+     "low": -1.609,
+     "high": -0.882
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": -1.066,
+     "low": -1.668,
+     "high": -0.465
+    },
+    "both": {
+     "people": [
+      311,
+      652
+     ],
+     "gap": -1.139,
+     "low": -1.443,
+     "high": -0.817
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      245,
+      1446
+     ],
+     "gap": -2.461,
+     "low": -2.782,
+     "high": -2.133
+    },
+    "B": {
+     "people": [
+      76,
+      886
+     ],
+     "gap": -2.526,
+     "low": -3.084,
+     "high": -1.962
+    },
+    "both": {
+     "people": [
+      311,
+      2259
+     ],
+     "gap": -2.425,
+     "low": -2.71,
+     "high": -2.134
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1318
+     ],
+     "gap": 0.003,
+     "low": -0.461,
+     "high": 0.475
+    },
+    "B": {
+     "people": [
+      75,
+      823
+     ],
+     "gap": 0.018,
+     "low": -0.705,
+     "high": 0.722
+    },
+    "both": {
+     "people": [
+      229,
+      2075
+     ],
+     "gap": 0.003,
+     "low": -0.396,
+     "high": 0.409
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      262,
+      1237
+     ],
+     "gap": -0.548,
+     "low": -0.945,
+     "high": -0.165
+    },
+    "B": {
+     "people": [
+      187,
+      719
+     ],
+     "gap": -0.824,
+     "low": -1.322,
+     "high": -0.336
+    },
+    "both": {
+     "people": [
+      434,
+      1895
+     ],
+     "gap": -0.704,
+     "low": -1.012,
+     "high": -0.406
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      158,
+      1320
+     ],
+     "gap": 0.592,
+     "low": 0.094,
+     "high": 1.086
+    },
+    "B": {
+     "people": [
+      108,
+      787
+     ],
+     "gap": 0.501,
+     "low": -0.119,
+     "high": 1.124
+    },
+    "both": {
+     "people": [
+      261,
+      2039
+     ],
+     "gap": 0.523,
+     "low": 0.118,
+     "high": 0.919
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      387,
+      933
+     ],
+     "gap": 0.327,
+     "low": -0.019,
+     "high": 0.678
+    },
+    "B": {
+     "people": [
+      254,
+      521
+     ],
+     "gap": 0.5,
+     "low": 0.046,
+     "high": 0.96
+    },
+    "both": {
+     "people": [
+      624,
+      1407
+     ],
+     "gap": 0.405,
+     "low": 0.133,
+     "high": 0.682
+    }
+   }
+  },
+  "the same, only calls where the meter and the spectrum disagree": {
+   "West against East": {
+    "A": {
+     "people": [
+      326,
+      948
+     ],
+     "gap": -0.475,
+     "low": -0.753,
+     "high": -0.208
+    },
+    "B": {
+     "people": [
+      138,
+      473
+     ],
+     "gap": -0.625,
+     "low": -1.06,
+     "high": -0.199
+    },
+    "both": {
+     "people": [
+      454,
+      1383
+     ],
+     "gap": -0.531,
+     "low": -0.762,
+     "high": -0.298
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      211,
+      326
+     ],
+     "gap": -0.803,
+     "low": -1.161,
+     "high": -0.428
+    },
+    "B": {
+     "people": [
+      56,
+      138
+     ],
+     "gap": -1.023,
+     "low": -1.705,
+     "high": -0.346
+    },
+    "both": {
+     "people": [
+      258,
+      454
+     ],
+     "gap": -0.776,
+     "low": -1.084,
+     "high": -0.443
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      211,
+      948
+     ],
+     "gap": -1.279,
+     "low": -1.614,
+     "high": -0.921
+    },
+    "B": {
+     "people": [
+      56,
+      473
+     ],
+     "gap": -1.648,
+     "low": -2.313,
+     "high": -0.972
+    },
+    "both": {
+     "people": [
+      258,
+      1383
+     ],
+     "gap": -1.307,
+     "low": -1.608,
+     "high": -1.001
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      100,
+      868
+     ],
+     "gap": 0.144,
+     "low": -0.375,
+     "high": 0.669
+    },
+    "B": {
+     "people": [
+      34,
+      443
+     ],
+     "gap": 0.3,
+     "low": -0.884,
+     "high": 1.387
+    },
+    "both": {
+     "people": [
+      131,
+      1276
+     ],
+     "gap": 0.145,
+     "low": -0.325,
+     "high": 0.603
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      167,
+      812
+     ],
+     "gap": -0.599,
+     "low": -1.04,
+     "high": -0.17
+    },
+    "B": {
+     "people": [
+      103,
+      379
+     ],
+     "gap": -0.721,
+     "low": -1.305,
+     "high": -0.144
+    },
+    "both": {
+     "people": [
+      263,
+      1159
+     ],
+     "gap": -0.647,
+     "low": -1.006,
+     "high": -0.277
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      90,
+      875
+     ],
+     "gap": 0.397,
+     "low": -0.268,
+     "high": 1.017
+    },
+    "B": {
+     "people": [
+      49,
+      426
+     ],
+     "gap": 0.485,
+     "low": -0.307,
+     "high": 1.214
+    },
+    "both": {
+     "people": [
+      136,
+      1266
+     ],
+     "gap": 0.412,
+     "low": -0.075,
+     "high": 0.89
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      236,
+      626
+     ],
+     "gap": 0.33,
+     "low": -0.101,
+     "high": 0.743
+    },
+    "B": {
+     "people": [
+      124,
+      287
+     ],
+     "gap": 0.507,
+     "low": -0.106,
+     "high": 1.116
+    },
+    "both": {
+     "people": [
+      349,
+      889
+     ],
+     "gap": 0.375,
+     "low": 0.027,
+     "high": 0.731
+    }
+   }
+  }
+ }
+}

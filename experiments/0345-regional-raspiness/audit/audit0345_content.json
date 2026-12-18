@@ -1,0 +1,106 @@
+{
+ "drawn from A, scored on B": {
+  "people_scored_by_side": {
+   "East": 809,
+   "West": 198,
+   "coast": 64
+  },
+  "borderless map, everyone": [
+   0.1006,
+   0.0451,
+   0.1639
+  ],
+  "three plain averages (East, West, coast), everyone": [
+   0.0779,
+   0.023,
+   0.1406
+  ],
+  "two plain averages (East, the rest), everyone": [
+   0.0658,
+   0.0064,
+   0.1256
+  ],
+  "borderless map beyond the three averages": [
+   0.0246,
+   0.0056,
+   0.0431
+  ],
+  "borderless map, scored inside the East only": [
+   0.0168,
+   0.0002,
+   0.0329
+  ],
+  "borderless map, scored inside the West only": [
+   0.0615,
+   -0.0376,
+   0.1352
+  ],
+  "borderless map, scored inside the coast only": [
+   0.0651,
+   0.012,
+   0.1627
+  ],
+  "borderless map, scored inside the West and coast together": [
+   0.1314,
+   0.0363,
+   0.207
+  ],
+  "map drawn from the East alone, scored inside the East": [
+   0.017,
+   0.0003,
+   0.0331
+  ]
+ },
+ "drawn from B, scored on A": {
+  "people_scored_by_side": {
+   "East": 1374,
+   "West": 435,
+   "coast": 238
+  },
+  "borderless map, everyone": [
+   0.1197,
+   0.0425,
+   0.2112
+  ],
+  "three plain averages (East, West, coast), everyone": [
+   0.1209,
+   0.0492,
+   0.2096
+  ],
+  "two plain averages (East, the rest), everyone": [
+   0.0919,
+   0.0348,
+   0.1552
+  ],
+  "borderless map beyond the three averages": [
+   -0.0014,
+   -0.0274,
+   0.0207
+  ],
+  "borderless map, scored inside the East only": [
+   -0.0016,
+   -0.0242,
+   0.0189
+  ],
+  "borderless map, scored inside the West only": [
+   0.0224,
+   -0.0186,
+   0.0685
+  ],
+  "borderless map, scored inside the coast only": [
+   -0.0348,
+   -0.3882,
+   0.1089
+  ],
+  "borderless map, scored inside the West and coast together": [
+   0.1096,
+   0.0095,
+   0.1946
+  ],
+  "map drawn from the East alone, scored inside the East": [
+   -0.002,
+   -0.0248,
+   0.0185
+  ]
+ }
+}

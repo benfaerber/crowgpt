@@ -1,0 +1,77 @@
+{
+ "spread_db": 2.247,
+ "no_geography": {
+  "maps": 200,
+  "passing_from_A_to_B": 0,
+  "passing_from_B_to_A": 0,
+  "passing_both": 0,
+  "average_skill": [
+   -0.0048,
+   -0.016
+  ],
+  "largest_skill": [
+   0.0057,
+   0.0014
+  ],
+  "share_of_maps_with_skill_above_zero": [
+   0.135,
+   0.01
+  ]
+ },
+ "planted_west": {
+  "0.7 spreads (1.57 dB)": {
+   "maps": 50,
+   "passing_from_A_to_B": 50,
+   "passing_from_B_to_A": 50,
+   "passing_both": 50,
+   "average_skill": [
+    0.0716,
+    0.0775
+   ],
+   "largest_skill": [
+    0.1078,
+    0.0996
+   ],
+   "share_of_maps_with_skill_above_zero": [
+    1.0,
+    1.0
+   ]
+  },
+  "0.35 spreads (0.79 dB)": {
+   "maps": 50,
+   "passing_from_A_to_B": 21,
+   "passing_from_B_to_A": 15,
+   "passing_both": 3,
+   "average_skill": [
+    0.0181,
+    0.0114
+   ],
+   "largest_skill": [
+    0.0431,
+    0.0323
+   ],
+   "share_of_maps_with_skill_above_zero": [
+    0.98,
+    0.88
+   ]
+  },
+  "0.175 spreads (0.39 dB)": {
+   "maps": 50,
+   "passing_from_A_to_B": 2,
+   "passing_from_B_to_A": 3,
+   "passing_both": 0,
+   "average_skill": [
+    0.0016,
+    -0.0069
+   ],
+   "largest_skill": [
+    0.0152,
+    0.016
+   ],
+   "share_of_maps_with_skill_above_zero": [
+    0.6,
+    0.22
+   ]
+  }
+ }
+}

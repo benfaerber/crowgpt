@@ -1,0 +1,556 @@
+{
+ "without_the_most_recorded": {
+  "recordings_by_the_coast's_ten_most_recorded_people": [
+   52,
+   40,
+   26,
+   23,
+   15,
+   12,
+   9,
+   9,
+   8,
+   8
+  ],
+  "coast_recordings": 704,
+  "without the 5 most recorded": {
+   "A": {
+    "people": [
+     244,
+     1449
+    ],
+    "gap": -2.643,
+    "low": -2.912,
+    "high": -2.373
+   },
+   "B": {
+    "people": [
+     76,
+     887
+    ],
+    "gap": -2.56,
+    "low": -3.01,
+    "high": -2.048
+   },
+   "both": {
+    "people": [
+     310,
+     2262
+    ],
+    "gap": -2.554,
+    "low": -2.785,
+    "high": -2.314
+   }
+  },
+  "without the 10 most recorded": {
+   "A": {
+    "people": [
+     239,
+     1449
+    ],
+    "gap": -2.651,
+    "low": -2.917,
+    "high": -2.366
+   },
+   "B": {
+    "people": [
+     75,
+     887
+    ],
+    "gap": -2.551,
+    "low": -3.03,
+    "high": -2.063
+   },
+   "both": {
+    "people": [
+     305,
+     2262
+    ],
+    "gap": -2.559,
+    "low": -2.792,
+    "high": -2.323
+   }
+  },
+  "without the 20 most recorded": {
+   "A": {
+    "people": [
+     229,
+     1449
+    ],
+    "gap": -2.622,
+    "low": -2.896,
+    "high": -2.337
+   },
+   "B": {
+    "people": [
+     73,
+     887
+    ],
+    "gap": -2.517,
+    "low": -3.009,
+    "high": -2.027
+   },
+   "both": {
+    "people": [
+     295,
+     2262
+    ],
+    "gap": -2.538,
+    "low": -2.771,
+    "high": -2.298
+   }
+  }
+ },
+ "without_the_roughest": {
+  "without the roughest 10% of coast people": {
+   "A": {
+    "people": [
+     224,
+     1449
+    ],
+    "gap": -2.369,
+    "low": -2.623,
+    "high": -2.107
+   },
+   "B": {
+    "people": [
+     68,
+     887
+    ],
+    "gap": -2.256,
+    "low": -2.7,
+    "high": -1.788
+   },
+   "both": {
+    "people": [
+     283,
+     2262
+    ],
+    "gap": -2.274,
+    "low": -2.504,
+    "high": -2.034
+   }
+  },
+  "without the roughest 25% of coast people": {
+   "A": {
+    "people": [
+     188,
+     1449
+    ],
+    "gap": -2.003,
+    "low": -2.27,
+    "high": -1.722
+   },
+   "B": {
+    "people": [
+     54,
+     887
+    ],
+    "gap": -1.835,
+    "low": -2.353,
+    "high": -1.317
+   },
+   "both": {
+    "people": [
+     236,
+     2262
+    ],
+    "gap": -1.902,
+    "low": -2.144,
+    "high": -1.667
+   }
+  }
+ },
+ "medians": {
+  "A": {
+   "coast_median_minus_east_median": -2.715,
+   "coast_median_minus_west_median": -1.592,
+   "share_of_coast_people_below_the_east_median": 0.904,
+   "share_of_coast_people_below_the_east_lower_quartile": 0.799
+  },
+  "B": {
+   "coast_median_minus_east_median": -2.783,
+   "coast_median_minus_west_median": -1.66,
+   "share_of_coast_people_below_the_east_median": 0.895,
+   "share_of_coast_people_below_the_east_lower_quartile": 0.776
+  },
+  "both": {
+   "coast_median_minus_east_median": -2.637,
+   "coast_median_minus_west_median": -1.478,
+   "share_of_coast_people_below_the_east_median": 0.898,
+   "share_of_coast_people_below_the_east_lower_quartile": 0.784
+  }
+ },
+ "leave_one_hexagon_out": {
+  "left_out_in_turn": 40,
+  "A": {
+   "weakest_gap": -2.53,
+   "strongest_gap": -2.897
+  },
+  "B": {
+   "weakest_gap": -2.376,
+   "strongest_gap": -2.68
+  },
+  "both": {
+   "weakest_gap": -2.424,
+   "strongest_gap": -2.772
+  }
+ },
+ "leave_one_city_out": {
+  "left_out_in_turn": 109,
+  "A": {
+   "weakest_gap": -2.579,
+   "strongest_gap": -2.723
+  },
+  "B": {
+   "weakest_gap": -2.487,
+   "strongest_gap": -2.659
+  },
+  "both": {
+   "weakest_gap": -2.487,
+   "strongest_gap": -2.623
+  }
+ },
+ "each_hexagon": {
+  "places": {
+   "-15:9": {
+    "people": [
+     76,
+     2262
+    ],
+    "gap": -3.167,
+    "low": -3.515,
+    "high": -2.81,
+    "lat": 48.05,
+    "lng": -122.47,
+    "people_by_archive": {
+     "A": 54,
+     "B": 25
+    }
+   },
+   "-15:7": {
+    "people": [
+     53,
+     2262
+    ],
+    "gap": -1.415,
+    "low": -1.91,
+    "high": -0.938,
+    "lat": 45.25,
+    "lng": -122.97,
+    "people_by_archive": {
+     "A": 41,
+     "B": 14
+    }
+   },
+   "-16:9": {
+    "people": [
+     41,
+     2262
+    ],
+    "gap": -3.106,
+    "low": -3.676,
+    "high": -2.513,
+    "lat": 48.33,
+    "lng": -123.69,
+    "people_by_archive": {
+     "A": 40,
+     "B": 2
+    }
+   },
+   "-16:10": {
+    "people": [
+     49,
+     2262
+    ],
+    "gap": -2.92,
+    "low": -3.389,
+    "high": -2.415,
+    "lat": 49.25,
+    "lng": -123.16,
+    "people_by_archive": {
+     "A": 31,
+     "B": 19
+    }
+   },
+   "-15:8": {
+    "people": [
+     26,
+     2262
+    ],
+    "gap": -2.352,
+    "low": -3.054,
+    "high": -1.577,
+    "lat": 47.29,
+    "lng": -122.58,
+    "people_by_archive": {
+     "A": 23,
+     "B": 3
+    }
+   },
+   "-18:14": {
+    "people": [
+     5,
+     2262
+    ],
+    "gap": -0.526,
+    "low": -2.366,
+    "high": 2.355,
+    "lat": 55.23,
+    "lng": -127.61,
+    "people_by_archive": {
+     "A": 5,
+     "B": 0
+    }
+   },
+   "-22:17": {
+    "people": [
+     7,
+     2262
+    ],
+    "gap": -3.124,
+    "low": -4.17,
+    "high": -1.618,
+    "lat": 58.22,
+    "lng": -134.75,
+    "people_by_archive": {
+     "A": 7,
+     "B": 0
+    }
+   },
+   "-15:6": {
+    "people": [
+     16,
+     2262
+    ],
+    "gap": -3.025,
+    "low": -3.51,
+    "high": -2.497,
+    "lat": 43.92,
+    "lng": -123.52,
+    "people_by_archive": {
+     "A": 15,
+     "B": 1
+    }
+   },
+   "-28:21": {
+    "people": [
+     10,
+     2262
+    ],
+    "gap": -3.134,
+    "low": -4.229,
+    "high": -2.094,
+    "lat": 59.82,
+    "lng": -150.8,
+    "people_by_archive": {
+     "A": 10,
+     "B": 0
+    }
+   },
+   "-20:15": {
+    "people": [
+     6,
+     2262
+    ],
+    "gap": -2.425,
+    "low": -3.845,
+    "high": -1.146,
+    "lat": 55.6,
+    "lng": -130.57,
+    "people_by_archive": {
+     "A": 5,
+     "B": 1
+    }
+   },
+   "-16:8": {
+    "people": [
+     6,
+     2262
+    ],
+    "gap": -2.429,
+    "low": -4.182,
+    "high": -0.14,
+    "lat": 46.56,
+    "lng": -124.06,
+    "people_by_archive": {
+     "A": 4,
+     "B": 2
+    }
+   },
+   "-17:10": {
+    "people": [
+     5,
+     2262
+    ],
+    "gap": -4.869,
+    "low": -5.905,
+    "high": -3.591,
+    "lat": 48.83,
+    "lng": -125.32,
+    "people_by_archive": {
+     "A": 3,
+     "B": 3
+    }
+   }
+  },
+  "rougher_than_the_east": 12,
+  "of": 12
+ },
+ "each_city": {
+  "places": {
+   "47.5,-122.5": {
+    "people": [
+     54,
+     2262
+    ],
+    "gap": -3.075,
+    "low": -3.482,
+    "high": -2.654,
+    "lat": 47.7,
+    "lng": -122.31,
+    "people_by_archive": {
+     "A": 38,
+     "B": 18
+    }
+   },
+   "48.0,-123.5": {
+    "people": [
+     21,
+     2262
+    ],
+    "gap": -3.49,
+    "low": -4.051,
+    "high": -2.857,
+    "lat": 48.43,
+    "lng": -123.36,
+    "people_by_archive": {
+     "A": 21,
+     "B": 1
+    }
+   },
+   "49.0,-123.5": {
+    "people": [
+     25,
+     2262
+    ],
+    "gap": -2.766,
+    "low": -3.531,
+    "high": -2.017,
+    "lat": 49.25,
+    "lng": -123.12,
+    "people_by_archive": {
+     "A": 20,
+     "B": 5
+    }
+   },
+   "45.5,-123.0": {
+    "people": [
+     21,
+     2262
+    ],
+    "gap": -1.648,
+    "low": -2.351,
+    "high": -0.788,
+    "lat": 45.59,
+    "lng": -122.68,
+    "people_by_archive": {
+     "A": 14,
+     "B": 7
+    }
+   },
+   "47.0,-123.0": {
+    "people": [
+     12,
+     2262
+    ],
+    "gap": -2.471,
+    "low": -3.062,
+    "high": -1.771,
+    "lat": 47.12,
+    "lng": -122.81,
+    "people_by_archive": {
+     "A": 11,
+     "B": 1
+    }
+   },
+   "49.0,-123.0": {
+    "people": [
+     16,
+     2262
+    ],
+    "gap": -2.825,
+    "low": -3.538,
+    "high": -2.017,
+    "lat": 49.2,
+    "lng": -122.83,
+    "people_by_archive": {
+     "A": 9,
+     "B": 8
+    }
+   },
+   "45.0,-123.0": {
+    "people": [
+     9,
+     2262
+    ],
+    "gap": -1.783,
+    "low": -2.44,
+    "high": -1.117,
+    "lat": 45.38,
+    "lng": -122.71,
+    "people_by_archive": {
+     "A": 9,
+     "B": 0
+    }
+   },
+   "44.5,-123.5": {
+    "people": [
+     14,
+     2262
+    ],
+    "gap": -1.507,
+    "low": -2.396,
+    "high": -0.559,
+    "lat": 44.66,
+    "lng": -123.23,
+    "people_by_archive": {
+     "A": 9,
+     "B": 5
+    }
+   },
+   "44.0,-123.5": {
+    "people": [
+     9,
+     2262
+    ],
+    "gap": -2.688,
+    "low": -3.407,
+    "high": -1.975,
+    "lat": 44.06,
+    "lng": -123.13,
+    "people_by_archive": {
+     "A": 8,
+     "B": 1
+    }
+   },
+   "48.0,-123.0": {
+    "people": [
+     8,
+     2262
+    ],
+    "gap": -3.028,
+    "low": -4.294,
+    "high": -1.882,
+    "lat": 48.11,
+    "lng": -122.83,
+    "people_by_archive": {
+     "A": 7,
+     "B": 1
+    }
+   }
+  },
+  "rougher_than_the_east": 10,
+  "of": 10
+ }
+}

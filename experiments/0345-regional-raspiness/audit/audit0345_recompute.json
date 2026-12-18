@@ -1,0 +1,641 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "people": 3061,
+  "people_in_both_archives": 96,
+  "average_as_measured_db": 12.0
+ },
+ "yardstick": {
+  "spread_inside_hexagons_db": 2.247,
+  "spread_inside_hexagons_as_measured_db": 2.496,
+  "pairs_of_people_in_one_hexagon": 67654,
+  "pair_difference_db_every_pair": {
+   "median": 1.88,
+   "mean": 2.371,
+   "root_mean_square": 3.102
+  },
+  "pair_difference_db_each_person_counted_once": {
+   "median": 1.924,
+   "mean": 2.428,
+   "root_mean_square": 3.179
+  },
+  "people_with_one_recording": 1950,
+  "people": 3061
+ },
+ "every_measure_in_its_own_spreads": {
+  "duration": {
+   "West against East": 0.12,
+   "coast against West": 0.31,
+   "coast against East": 0.42,
+   "far Northeast against rest of East": 0.23
+  },
+  "peak_position": {
+   "West against East": -0.07,
+   "coast against West": -0.11,
+   "coast against East": -0.19,
+   "far Northeast against rest of East": -0.18
+  },
+  "pitch": {
+   "West against East": -0.56,
+   "coast against West": 0.65,
+   "coast against East": 0.09,
+   "far Northeast against rest of East": -0.31
+  },
+  "pitch_rise": {
+   "West against East": 0.26,
+   "coast against West": -0.03,
+   "coast against East": 0.23,
+   "far Northeast against rest of East": 0.1
+  },
+  "pitch_fall": {
+   "West against East": 0.05,
+   "coast against West": 0.29,
+   "coast against East": 0.35,
+   "far Northeast against rest of East": 0.19
+  },
+  "harmonic_contrast": {
+   "West against East": -0.51,
+   "coast against West": -0.63,
+   "coast against East": -1.14,
+   "far Northeast against rest of East": -0.28
+  },
+  "onset_spacing": {
+   "West against East": 0.02,
+   "coast against West": 0.13,
+   "coast against East": 0.15,
+   "far Northeast against rest of East": 0.2
+  }
+ },
+ "everything_outside_the_east_against_the_east": {
+  "people": [
+   918,
+   2262
+  ],
+  "gap": -1.588,
+  "low": -1.746,
+  "high": -1.415,
+  "in_spreads": -0.71
+ },
+ "pitch_across_archives": {
+  "drawn from A, scored on B": {
+   "people_scored": 1054,
+   "skill": [
+    0.0712,
+    0.0379,
+    0.1053
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1911,
+   "skill": [
+    0.0322,
+    -0.0349,
+    0.0801
+   ]
+  }
+ },
+ "harmonic_across_archives": {
+  "drawn from A, scored on B": {
+   "people_scored": 1054,
+   "skill": [
+    0.1006,
+    0.0451,
+    0.1637
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1911,
+   "skill": [
+    0.1197,
+    0.0402,
+    0.2131
+   ]
+  }
+ },
+ "harmonic_across_archives_as_measured": {
+  "drawn from A, scored on B": {
+   "people_scored": 1054,
+   "skill": [
+    0.0952,
+    0.0428,
+    0.1572
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1911,
+   "skill": [
+    0.1164,
+    0.0461,
+    0.2057
+   ]
+  }
+ },
+ "harmonic_across_archives_close": {
+  "drawn from A, scored on B": {
+   "people_scored": 604,
+   "skill": [
+    0.0997,
+    0.0257,
+    0.1748
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1139,
+   "skill": [
+    0.1546,
+    0.0509,
+    0.2811
+   ]
+  }
+ },
+ "harmonic_across_archives_map_drawn_without_shared_people": {
+  "drawn from A, scored on B": {
+   "people_scored": 1054,
+   "skill": [
+    0.1007,
+    0.0449,
+    0.1642
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1911,
+   "skill": [
+    0.1075,
+    0.0266,
+    0.2025
+   ]
+  }
+ },
+ "places": {
+  "West against East": {
+   "A": {
+    "people": [
+     453,
+     1449
+    ],
+    "gap": -1.135,
+    "low": -1.36,
+    "high": -0.895
+   },
+   "B": {
+    "people": [
+     216,
+     887
+    ],
+    "gap": -1.237,
+    "low": -1.506,
+    "high": -0.956
+   },
+   "both": {
+    "people": [
+     652,
+     2262
+    ],
+    "gap": -1.142,
+    "low": -1.321,
+    "high": -0.956
+   }
+  },
+  "coast against West": {
+   "A": {
+    "people": [
+     249,
+     453
+    ],
+    "gap": -1.524,
+    "low": -1.828,
+    "high": -1.224
+   },
+   "B": {
+    "people": [
+     76,
+     216
+    ],
+    "gap": -1.324,
+    "low": -1.806,
+    "high": -0.797
+   },
+   "both": {
+    "people": [
+     315,
+     652
+    ],
+    "gap": -1.425,
+    "low": -1.686,
+    "high": -1.163
+   }
+  },
+  "coast against East": {
+   "A": {
+    "people": [
+     249,
+     1449
+    ],
+    "gap": -2.66,
+    "low": -2.923,
+    "high": -2.39
+   },
+   "B": {
+    "people": [
+     76,
+     887
+    ],
+    "gap": -2.56,
+    "low": -3.004,
+    "high": -2.069
+   },
+   "both": {
+    "people": [
+     315,
+     2262
+    ],
+    "gap": -2.567,
+    "low": -2.792,
+    "high": -2.328
+   }
+  },
+  "far Northeast against rest of East": {
+   "A": {
+    "people": [
+     263,
+     1239
+    ],
+    "gap": -0.593,
+    "low": -0.911,
+    "high": -0.263
+   },
+   "B": {
+    "people": [
+     187,
+     720
+    ],
+    "gap": -0.584,
+    "low": -0.965,
+    "high": -0.202
+   },
+   "both": {
+    "people": [
+     435,
+     1898
+    ],
+    "gap": -0.631,
+    "low": -0.876,
+    "high": -0.381
+   }
+  }
+ },
+ "places_as_measured": {
+  "West against East": {
+   "A": {
+    "people": [
+     453,
+     1449
+    ],
+    "gap": -1.15,
+    "low": -1.404,
+    "high": -0.886
+   },
+   "B": {
+    "people": [
+     216,
+     887
+    ],
+    "gap": -1.223,
+    "low": -1.511,
+    "high": -0.917
+   },
+   "both": {
+    "people": [
+     652,
+     2262
+    ],
+    "gap": -1.142,
+    "low": -1.341,
+    "high": -0.937
+   }
+  },
+  "coast against West": {
+   "A": {
+    "people": [
+     249,
+     453
+    ],
+    "gap": -1.701,
+    "low": -2.019,
+    "high": -1.372
+   },
+   "B": {
+    "people": [
+     76,
+     216
+    ],
+    "gap": -1.34,
+    "low": -1.809,
+    "high": -0.834
+   },
+   "both": {
+    "people": [
+     315,
+     652
+    ],
+    "gap": -1.547,
+    "low": -1.816,
+    "high": -1.272
+   }
+  },
+  "coast against East": {
+   "A": {
+    "people": [
+     249,
+     1449
+    ],
+    "gap": -2.851,
+    "low": -3.125,
+    "high": -2.573
+   },
+   "B": {
+    "people": [
+     76,
+     887
+    ],
+    "gap": -2.563,
+    "low": -2.998,
+    "high": -2.08
+   },
+   "both": {
+    "people": [
+     315,
+     2262
+    ],
+    "gap": -2.689,
+    "low": -2.92,
+    "high": -2.443
+   }
+  },
+  "far Northeast against rest of East": {
+   "A": {
+    "people": [
+     263,
+     1239
+    ],
+    "gap": -0.683,
+    "low": -1.022,
+    "high": -0.323
+   },
+   "B": {
+    "people": [
+     187,
+     720
+    ],
+    "gap": -0.615,
+    "low": -1.035,
+    "high": -0.209
+   },
+   "both": {
+    "people": [
+     435,
+     1898
+    ],
+    "gap": -0.704,
+    "low": -0.966,
+    "high": -0.432
+   }
+  }
+ },
+ "places_close": {
+  "West against East": {
+   "A": {
+    "people": [
+     269,
+     873
+    ],
+    "gap": -1.428,
+    "low": -1.797,
+    "high": -1.048
+   },
+   "B": {
+    "people": [
+     133,
+     502
+    ],
+    "gap": -1.439,
+    "low": -1.867,
+    "high": -1.046
+   },
+   "both": {
+    "people": [
+     389,
+     1332
+    ],
+    "gap": -1.401,
+    "low": -1.678,
+    "high": -1.114
+   }
+  },
+  "coast against West": {
+   "A": {
+    "people": [
+     147,
+     269
+    ],
+    "gap": -2.132,
+    "low": -2.574,
+    "high": -1.687
+   },
+   "B": {
+    "people": [
+     48,
+     133
+    ],
+    "gap": -1.6,
+    "low": -2.288,
+    "high": -0.857
+   },
+   "both": {
+    "people": [
+     189,
+     389
+    ],
+    "gap": -1.958,
+    "low": -2.338,
+    "high": -1.59
+   }
+  },
+  "coast against East": {
+   "A": {
+    "people": [
+     147,
+     873
+    ],
+    "gap": -3.56,
+    "low": -3.913,
+    "high": -3.191
+   },
+   "B": {
+    "people": [
+     48,
+     502
+    ],
+    "gap": -3.038,
+    "low": -3.654,
+    "high": -2.349
+   },
+   "both": {
+    "people": [
+     189,
+     1332
+    ],
+    "gap": -3.359,
+    "low": -3.67,
+    "high": -3.041
+   }
+  },
+  "far Northeast against rest of East": {
+   "A": {
+    "people": [
+     143,
+     756
+    ],
+    "gap": -0.426,
+    "low": -0.938,
+    "high": 0.065
+   },
+   "B": {
+    "people": [
+     103,
+     410
+    ],
+    "gap": -0.513,
+    "low": -1.051,
+    "high": 0.073
+   },
+   "both": {
+    "people": [
+     239,
+     1129
+    ],
+    "gap": -0.505,
+    "low": -0.882,
+    "high": -0.119
+   }
+  }
+ },
+ "places_without_people_in_both_archives": {
+  "West against East": {
+   "A": {
+    "people": [
+     434,
+     1374
+    ],
+    "gap": -1.129,
+    "low": -1.368,
+    "high": -0.891
+   },
+   "B": {
+    "people": [
+     198,
+     809
+    ],
+    "gap": -1.159,
+    "low": -1.457,
+    "high": -0.867
+   },
+   "both": {
+    "people": [
+     632,
+     2183
+    ],
+    "gap": -1.126,
+    "low": -1.317,
+    "high": -0.934
+   }
+  },
+  "coast against West": {
+   "A": {
+    "people": [
+     239,
+     434
+    ],
+    "gap": -1.496,
+    "low": -1.818,
+    "high": -1.187
+   },
+   "B": {
+    "people": [
+     63,
+     198
+    ],
+    "gap": -1.196,
+    "low": -1.734,
+    "high": -0.631
+   },
+   "both": {
+    "people": [
+     302,
+     632
+    ],
+    "gap": -1.407,
+    "low": -1.677,
+    "high": -1.131
+   }
+  },
+  "coast against East": {
+   "A": {
+    "people": [
+     239,
+     1374
+    ],
+    "gap": -2.625,
+    "low": -2.903,
+    "high": -2.352
+   },
+   "B": {
+    "people": [
+     63,
+     809
+    ],
+    "gap": -2.355,
+    "low": -2.865,
+    "high": -1.839
+   },
+   "both": {
+    "people": [
+     302,
+     2183
+    ],
+    "gap": -2.533,
+    "low": -2.761,
+    "high": -2.298
+   }
+  },
+  "far Northeast against rest of East": {
+   "A": {
+    "people": [
+     245,
+     1176
+    ],
+    "gap": -0.623,
+    "low": -0.961,
+    "high": -0.294
+   },
+   "B": {
+    "people": [
+     167,
+     654
+    ],
+    "gap": -0.655,
+    "low": -1.035,
+    "high": -0.257
+   },
+   "both": {
+    "people": [
+     412,
+     1830
+    ],
+    "gap": -0.644,
+    "low": -0.892,
+    "high": -0.397
+   }
+  }
+ }
+}
