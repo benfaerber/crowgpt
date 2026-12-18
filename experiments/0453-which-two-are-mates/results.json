@@ -1,0 +1,3708 @@
+{
+ "female": {
+  "matched": [
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "daily": [
+     {
+      "mean": 0.6666666666666666,
+      "median": 0.6666666666666666,
+      "early": 0.75,
+      "all_first": 0.8333333333333334,
+      "reported": 0.8333333333333334
+     },
+     {
+      "mean": 0.6,
+      "median": 0.6,
+      "early": 1.0,
+      "all_first": 0.6,
+      "reported": 0.6
+     }
+    ],
+    "balanced": {
+     "mean": 0.6333333333333333,
+     "median": 0.6333333333333333,
+     "early": 0.875,
+     "all_first": 0.7166666666666667,
+     "reported": 0.7166666666666667
+    },
+    "complete": 11,
+    "trials": 11,
+    "wins": 7,
+    "mean_contrast": 43.51692016462711,
+    "median_contrast": 26.344626160379562,
+    "per_listener": 0.6818181818181818,
+    "per_speaker": 0.6363636363636364,
+    "earlier": 1,
+    "same_order_sum": 3,
+    "detail": [
+     {
+      "day": 1,
+      "kind": "distance",
+      "order": [
+       3,
+       2,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       98,
+       102,
+       186,
+       246
+      ],
+      "mean_delay_ms": [
+       588.9151020408164,
+       521.9298039215686,
+       688.5799462365592,
+       490.539674796748
+      ],
+      "mean": {
+       "margin": 65.52748666028168,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 93.06249999999997,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 37.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 28.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 42.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "stack",
+      "order": [
+       2,
+       3,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       62,
+       84,
+       192,
+       228
+      ],
+      "mean_delay_ms": [
+       850.0956451612903,
+       719.0392857142857,
+       635.1311458333333,
+       634.9376315789474
+      ],
+      "mean": {
+       "margin": -65.4314225963094,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -86.99499999999995,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 0.0,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 7.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 28.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "hat",
+      "order": [
+       1,
+       2,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 1,
+      "n": [
+       108,
+       81,
+       107,
+       250
+      ],
+      "mean_delay_ms": [
+       586.6747222222223,
+       720.759012345679,
+       760.7019626168225,
+       599.6999599999999
+      ],
+      "mean": {
+       "margin": 147.54314637013965,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 206.15000000000003,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 48.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 85.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 154.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "tet",
+      "order": [
+       3,
+       1,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": 1,
+      "n": [
+       100,
+       24,
+       196,
+       106
+      ],
+      "mean_delay_ms": [
+       838.4564,
+       731.8570833333333,
+       676.790918367347,
+       752.8467924528302
+      ],
+      "mean": {
+       "margin": -91.32759537607495,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "median": {
+       "margin": -231.51,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "early": {
+       "margin": -15.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -7.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -21.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "kackle",
+      "order": [
+       2,
+       1,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       100,
+       45,
+       73,
+       103
+      ],
+      "mean_delay_ms": [
+       799.3691,
+       880.9111111111112,
+       733.181506849315,
+       682.5675728155339
+      ],
+      "mean": {
+       "margin": 66.07797257244613,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 104.71749999999997,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 17.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 42.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 65.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "song",
+      "order": [
+       1,
+       3,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       137,
+       8,
+       19,
+       47
+      ],
+      "mean_delay_ms": [
+       742.9048175182483,
+       1093.7775,
+       1058.1210526315788,
+       752.5102127659575
+      ],
+      "mean": {
+       "margin": 328.2417611736864,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 369.92999999999995,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 28.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 78.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 162.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "distance",
+      "order": [
+       1,
+       2,
+       3,
+       2
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       67,
+       22,
+       165,
+       155
+      ],
+      "mean_delay_ms": [
+       744.8668656716418,
+       682.439090909091,
+       581.5338181818182,
+       512.3418709677419
+      ],
+      "mean": {
+       "margin": 3.382086225762748,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -10.545000000000073,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 14.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 17.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 7.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "stack",
+      "order": [
+       3,
+       1,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": 1,
+      "n": [
+       111,
+       57,
+       181,
+       232
+      ],
+      "mean_delay_ms": [
+       745.7754054054054,
+       696.0928070175438,
+       674.5747513812155,
+       628.6127155172414
+      ],
+      "mean": {
+       "margin": -1.8602812619438396,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 22.350000000000023,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 30.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 52.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 107.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "hat",
+      "order": [
+       2,
+       3,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       45,
+       55,
+       157,
+       213
+      ],
+      "mean_delay_ms": [
+       846.1157777777778,
+       713.3592727272727,
+       595.3037579617834,
+       554.3190610328638
+      ],
+      "mean": {
+       "margin": -45.88590406079277,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -75.05999999999995,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 11.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 23.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 76.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "kackle",
+      "order": [
+       2,
+       3,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 1,
+      "n": [
+       64,
+       80,
+       175,
+       161
+      ],
+      "mean_delay_ms": [
+       679.54890625,
+       723.6295,
+       688.8313142857143,
+       640.7634161490682
+      ],
+      "mean": {
+       "margin": 46.07424594332298,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 73.76999999999998,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 1.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -15.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -9.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "song",
+      "order": [
+       3,
+       1,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 3,
+      "n": [
+       35,
+       62,
+       262,
+       252
+      ],
+      "mean_delay_ms": [
+       894.3905714285714,
+       909.306129032258,
+       638.678893129771,
+       600.9051984126985
+      ],
+      "mean": {
+       "margin": 26.344626160379562,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 51.39500000000004,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 0.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -18.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -22.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     }
+    ]
+   },
+   {
+    "pair": [
+     3,
+     5
+    ],
+    "daily": [
+     {
+      "mean": 0.8333333333333334,
+      "median": 0.8333333333333334,
+      "early": 0.5,
+      "all_first": 0.5,
+      "reported": 0.5
+     },
+     {
+      "mean": 0.5833333333333334,
+      "median": 0.5833333333333334,
+      "early": 0.5,
+      "all_first": 0.5,
+      "reported": 0.5
+     }
+    ],
+    "balanced": {
+     "mean": 0.7083333333333334,
+     "median": 0.7083333333333334,
+     "early": 0.5,
+     "all_first": 0.5,
+     "reported": 0.5
+    },
+    "complete": 11,
+    "trials": 12,
+    "wins": 8,
+    "mean_contrast": 61.58441795439068,
+    "median_contrast": 58.39257756266767,
+    "per_listener": 0.6666666666666666,
+    "per_speaker": 0.5833333333333334,
+    "earlier": 5,
+    "same_order_sum": 4,
+    "detail": [
+     {
+      "day": 1,
+      "kind": "distance",
+      "order": [
+       3,
+       1,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 4,
+      "n": [
+       47,
+       32,
+       17,
+       38
+      ],
+      "mean_delay_ms": [
+       725.7712765957447,
+       824.7159375,
+       610.9458823529412,
+       632.7147368421053
+      ],
+      "mean": {
+       "margin": 38.587903207545594,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 43.53499999999997,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 5.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 18.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 25.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "stack",
+      "order": [
+       3,
+       1,
+       3,
+       1
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       4,
+       13,
+       122,
+       156
+      ],
+      "mean_delay_ms": [
+       1015.455,
+       883.9484615384615,
+       758.010655737705,
+       355.76871794871795
+      ],
+      "mean": {
+       "margin": 135.3676996637243,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 191.89499999999992,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 46.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 12.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 22.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "hat",
+      "order": [
+       1,
+       3,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       11,
+       34,
+       115,
+       137
+      ],
+      "mean_delay_ms": [
+       413.51181818181817,
+       760.345,
+       735.2553913043478,
+       719.8595620437956
+      ],
+      "mean": {
+       "margin": 181.11450553936697,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 210.40249999999997,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": -0.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -0.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 5.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "tet",
+      "order": [
+       3,
+       2,
+       3,
+       2
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       67,
+       98,
+       73,
+       17
+      ],
+      "mean_delay_ms": [
+       657.758208955224,
+       791.3079591836735,
+       751.8597260273972,
+       679.2917647058824
+      ],
+      "mean": {
+       "margin": 103.05885577498213,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 132.53250000000003,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": -7.5,
+       "paired": 0.0,
+       "by_listener": 0.25,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -43.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "reported": {
+       "margin": -51.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "kackle",
+      "order": [
+       2,
+       3,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       30,
+       25,
+       113,
+       39
+      ],
+      "mean_delay_ms": [
+       785.8926666666666,
+       593.794,
+       712.4065486725664,
+       663.0523076923077
+      ],
+      "mean": {
+       "margin": -71.37221284320401,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.0
+      },
+      "median": {
+       "margin": -177.80750000000006,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.0
+      },
+      "early": {
+       "margin": -18.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -34.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -45.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "song",
+      "order": [
+       1,
+       3,
+       3,
+       2
+      ],
+      "mate_position_sum_difference": -3,
+      "n": [
+       9,
+       12,
+       109,
+       113
+      ],
+      "mean_delay_ms": [
+       805.1855555555555,
+       674.7533333333333,
+       712.5959633027522,
+       496.9474336283186
+      ],
+      "mean": {
+       "margin": 42.60815372610574,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 0.9424999999999955,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 19.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 0.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -30.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "distance",
+      "order": [
+       2,
+       1,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 3,
+      "n": [
+       53,
+       59,
+       189,
+       130
+      ],
+      "mean_delay_ms": [
+       735.471320754717,
+       839.0393220338983,
+       684.6,
+       671.3828461538461
+      ],
+      "mean": {
+       "margin": 58.39257756266767,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -39.36250000000001,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -3.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -32.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -46.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "stack",
+      "order": [
+       1,
+       3,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       63,
+       55,
+       171,
+       119
+      ],
+      "mean_delay_ms": [
+       715.0007936507936,
+       810.2834545454546,
+       674.313216374269,
+       506.51243697478986
+      ],
+      "mean": {
+       "margin": 131.54172014707007,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 167.41500000000008,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 5.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -22.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -36.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "hat",
+      "order": [
+       2,
+       3,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       104,
+       6,
+       130,
+       3
+      ],
+      "mean_delay_ms": [
+       668.4248076923077,
+       899.1466666666666,
+       670.2114615384615,
+       955.09
+      ],
+      "mean": {
+       "margin": -27.078339743589822,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -105.32999999999998,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -3.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.25
+      },
+      "all_first": {
+       "margin": -14.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.0
+      },
+      "reported": {
+       "margin": -24.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "tet",
+      "order": [
+       3,
+       2,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       33,
+       107,
+       32,
+       128
+      ],
+      "mean_delay_ms": [
+       749.2590909090909,
+       679.8384112149533,
+       824.3365625,
+       572.1075
+      ],
+      "mean": {
+       "margin": 91.40419140293119,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 172.78000000000003,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 14.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 11.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 16.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "kackle",
+      "order": [
+       1,
+       2,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       80,
+       104,
+       117,
+       187
+      ],
+      "mean_delay_ms": [
+       778.216,
+       698.5856730769232,
+       672.4888034188034,
+       605.2513903743315
+      ],
+      "mean": {
+       "margin": -6.196456939302436,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 42.932500000000005,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 15.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 23.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 44.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "song",
+      "order": [
+       2,
+       1,
+       3,
+       1
+      ],
+      "mate_position_sum_difference": -1,
+      "n": [
+       51,
+       0,
+       62,
+       35
+      ],
+      "mean_delay_ms": [
+       905.8735294117647,
+       null,
+       712.3067741935483,
+       788.618
+      ],
+      "mean": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -1.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 12.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 14.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     }
+    ]
+   }
+  ],
+  "choice": {
+   "mean": {
+    "choices": 67,
+    "eligible": 53,
+    "one_type": 0.5323383084577115,
+    "complete_only": 0.5849056603773585,
+    "blocks": 12,
+    "mean_rank": 0.6666666666666666,
+    "daily": 0.6944444444444443,
+    "total": 8.333333333333332,
+    "both_mate": 2.666666666666667,
+    "agree": 2.833333333333333,
+    "ranks": [
+     [
+      0.5833333333333334,
+      0.5,
+      0.4166666666666667
+     ],
+     [
+      0.5833333333333334,
+      0.5833333333333334,
+      0.3333333333333333
+     ],
+     [
+      0.6,
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.2,
+      0.7
+     ],
+     [
+      0.75,
+      0.25,
+      0.5
+     ],
+     [
+      1.0,
+      0.3,
+      0.2
+     ],
+     [
+      0.5833333333333334,
+      0.3333333333333333,
+      0.5833333333333334
+     ],
+     [
+      0.5,
+      0.5,
+      0.5
+     ],
+     [
+      0.6,
+      0.3,
+      0.6
+     ],
+     [
+      0.7,
+      0.2,
+      0.6
+     ],
+     [
+      0.9166666666666666,
+      0.3333333333333333,
+      0.25
+     ],
+     [
+      0.5833333333333334,
+      0.3333333333333333,
+      0.5833333333333334
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ]
+    ]
+   },
+   "median": {
+    "choices": 67,
+    "eligible": 53,
+    "one_type": 0.5323383084577115,
+    "complete_only": 0.5849056603773585,
+    "blocks": 12,
+    "mean_rank": 0.6513888888888889,
+    "daily": 0.6527777777777778,
+    "total": 7.833333333333333,
+    "both_mate": 2.3333333333333335,
+    "agree": 2.333333333333333,
+    "ranks": [
+     [
+      0.5833333333333334,
+      0.5,
+      0.4166666666666667
+     ],
+     [
+      0.6666666666666666,
+      0.5833333333333334,
+      0.25
+     ],
+     [
+      0.6,
+      0.4,
+      0.5
+     ],
+     [
+      0.6,
+      0.2,
+      0.7
+     ],
+     [
+      0.75,
+      0.25,
+      0.5
+     ],
+     [
+      1.0,
+      0.2,
+      0.3
+     ],
+     [
+      0.5833333333333334,
+      0.3333333333333333,
+      0.5833333333333334
+     ],
+     [
+      0.5,
+      0.5833333333333334,
+      0.4166666666666667
+     ],
+     [
+      0.5,
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.2,
+      0.6
+     ],
+     [
+      0.9166666666666666,
+      0.4166666666666667,
+      0.16666666666666666
+     ],
+     [
+      0.4166666666666667,
+      0.4166666666666667,
+      0.6666666666666666
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "early": {
+    "choices": 67,
+    "eligible": 67,
+    "one_type": 0.5497512437810944,
+    "complete_only": 0.5497512437810944,
+    "blocks": 12,
+    "mean_rank": 0.6597222222222222,
+    "daily": 0.8333333333333334,
+    "total": 10.0,
+    "both_mate": 4.0,
+    "agree": 4.0,
+    "ranks": [
+     [
+      0.6666666666666666,
+      0.5416666666666666,
+      0.2916666666666667
+     ],
+     [
+      0.5833333333333334,
+      0.4166666666666667,
+      0.5
+     ],
+     [
+      0.65,
+      0.5,
+      0.35
+     ],
+     [
+      0.55,
+      0.3,
+      0.65
+     ],
+     [
+      0.75,
+      0.25,
+      0.5
+     ],
+     [
+      0.9,
+      0.4,
+      0.2
+     ],
+     [
+      0.3333333333333333,
+      0.5833333333333334,
+      0.5833333333333334
+     ],
+     [
+      0.8333333333333334,
+      0.5,
+      0.16666666666666666
+     ],
+     [
+      0.75,
+      0.45,
+      0.3
+     ],
+     [
+      0.65,
+      0.25,
+      0.6
+     ],
+     [
+      0.6666666666666666,
+      0.5833333333333334,
+      0.25
+     ],
+     [
+      0.5833333333333334,
+      0.5,
+      0.4166666666666667
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "all_first": {
+    "choices": 67,
+    "eligible": 67,
+    "one_type": 0.4626865671641791,
+    "complete_only": 0.4626865671641791,
+    "blocks": 12,
+    "mean_rank": 0.5916666666666667,
+    "daily": 0.625,
+    "total": 7.5,
+    "both_mate": 1.5,
+    "agree": 1.5,
+    "ranks": [
+     [
+      0.6666666666666666,
+      0.5,
+      0.3333333333333333
+     ],
+     [
+      0.5416666666666666,
+      0.4166666666666667,
+      0.5416666666666666
+     ],
+     [
+      0.65,
+      0.5,
+      0.35
+     ],
+     [
+      0.55,
+      0.35,
+      0.6
+     ],
+     [
+      0.75,
+      0.25,
+      0.5
+     ],
+     [
+      0.6,
+      0.6,
+      0.3
+     ],
+     [
+      0.3333333333333333,
+      0.5833333333333334,
+      0.5833333333333334
+     ],
+     [
+      0.7083333333333334,
+      0.6666666666666666,
+      0.125
+     ],
+     [
+      0.7,
+      0.5,
+      0.3
+     ],
+     [
+      0.6,
+      0.3,
+      0.6
+     ],
+     [
+      0.5833333333333334,
+      0.5,
+      0.4166666666666667
+     ],
+     [
+      0.4166666666666667,
+      0.5833333333333334,
+      0.5
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ],
+     [
+      0.0,
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ]
+    ]
+   },
+   "reported": {
+    "choices": 67,
+    "eligible": 67,
+    "one_type": 0.4925373134328358,
+    "complete_only": 0.4925373134328358,
+    "blocks": 12,
+    "mean_rank": 0.5888888888888889,
+    "daily": 0.5416666666666666,
+    "total": 6.5,
+    "both_mate": 2.0,
+    "agree": 2.5,
+    "ranks": [
+     [
+      0.6666666666666666,
+      0.5,
+      0.3333333333333333
+     ],
+     [
+      0.5,
+      0.4166666666666667,
+      0.5833333333333334
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      0.55,
+      0.4,
+      0.55
+     ],
+     [
+      0.8333333333333334,
+      0.2916666666666667,
+      0.375
+     ],
+     [
+      0.7,
+      0.5,
+      0.3
+     ],
+     [
+      0.4166666666666667,
+      0.5833333333333334,
+      0.5
+     ],
+     [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.16666666666666666
+     ],
+     [
+      0.6,
+      0.6,
+      0.3
+     ],
+     [
+      0.7,
+      0.2,
+      0.6
+     ],
+     [
+      0.4166666666666667,
+      0.5,
+      0.5833333333333334
+     ],
+     [
+      0.4166666666666667,
+      0.5833333333333334,
+      0.5
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ]
+    ]
+   }
+  }
+ },
+ "male": {
+  "matched": [
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "daily": [
+     {
+      "mean": 0.4,
+      "median": 0.6,
+      "early": 0.8,
+      "all_first": 0.8,
+      "reported": 0.8
+     },
+     {
+      "mean": 0.6,
+      "median": 0.4,
+      "early": 0.8,
+      "all_first": 0.6,
+      "reported": 0.6
+     }
+    ],
+    "balanced": {
+     "mean": 0.5,
+     "median": 0.5,
+     "early": 0.8,
+     "all_first": 0.7,
+     "reported": 0.7
+    },
+    "complete": 8,
+    "trials": 10,
+    "wins": 4,
+    "mean_contrast": 12.81883123032486,
+    "median_contrast": -4.980066704674989,
+    "per_listener": 0.5,
+    "per_speaker": 0.55,
+    "earlier": 4,
+    "same_order_sum": 4,
+    "detail": [
+     {
+      "day": 1,
+      "kind": "distance",
+      "order": [
+       1,
+       3,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": -1,
+      "n": [
+       165,
+       58,
+       227,
+       263
+      ],
+      "mean_delay_ms": [
+       390.36424242424243,
+       342.6637931034483,
+       228.088281938326,
+       211.74022813688214
+      ],
+      "mean": {
+       "margin": -15.676197759675134,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -15.39500000000001,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 66.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 71.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 67.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "stack",
+      "order": [
+       3,
+       2,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       21,
+       10,
+       37,
+       63
+      ],
+      "mean_delay_ms": [
+       860.5223809523809,
+       906.121,
+       340.10675675675674,
+       440.2598412698412
+      ],
+      "mean": {
+       "margin": -27.2772327327327,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 27.69750000000002,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 8.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 18.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 25.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "hat",
+      "order": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       8,
+       9,
+       16,
+       5
+      ],
+      "mean_delay_ms": [
+       736.09375,
+       735.2422222222223,
+       433.563125,
+       352.19
+      ],
+      "mean": {
+       "margin": 40.26079861111111,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 25.172500000000014,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -4.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.25
+      },
+      "all_first": {
+       "margin": -6.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "reported": {
+       "margin": -5.468085105,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "tet",
+      "order": [
+       1,
+       3,
+       1,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       19,
+       6,
+       1,
+       20
+      ],
+      "mean_delay_ms": [
+       1051.9336842105263,
+       734.9583333333334,
+       448.16,
+       711.2375
+      ],
+      "mean": {
+       "margin": -290.02642543859645,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -266.86249999999995,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 4.5,
+       "paired": 1.0,
+       "by_listener": 0.75,
+       "by_speaker": 0.75
+      },
+      "all_first": {
+       "margin": 16.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 18.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "kackle",
+      "order": [
+       2,
+       1,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       13,
+       6,
+       6,
+       19
+      ],
+      "mean_delay_ms": [
+       641.9369230769231,
+       804.5866666666666,
+       523.5166666666667,
+       632.311052631579
+      ],
+      "mean": {
+       "margin": 26.927678812415593,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 88.305,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 4.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 10.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 13.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "distance",
+      "order": [
+       3,
+       1,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 3,
+      "n": [
+       127,
+       83,
+       125,
+       74
+      ],
+      "mean_delay_ms": [
+       395.0763779527559,
+       422.5472289156627,
+       257.6904,
+       343.1347297297297
+      ],
+      "mean": {
+       "margin": -28.986739383411447,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -35.19999999999999,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 6.0,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -3.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -10.946808489999995,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "stack",
+      "order": [
+       2,
+       1,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       31,
+       103,
+       136,
+       40
+      ],
+      "mean_delay_ms": [
+       765.5387096774194,
+       733.7504854368932,
+       543.6048529411765,
+       500.3845
+      ],
+      "mean": {
+       "margin": 5.716064350325155,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": -74.4550000000001,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -41.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "all_first": {
+       "margin": -84.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "reported": {
+       "margin": -126.65957447,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "hat",
+      "order": [
+       1,
+       3,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -3,
+      "n": [
+       24,
+       0,
+       12,
+       46
+      ],
+      "mean_delay_ms": [
+       841.9608333333334,
+       null,
+       595.6633333333334,
+       630.6784782608695
+      ],
+      "mean": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 8.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 29.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 35.074468085,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "tet",
+      "order": [
+       2,
+       3,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       3,
+       3,
+       82,
+       155
+      ],
+      "mean_delay_ms": [
+       416.4733333333333,
+       1167.4333333333332,
+       689.5624390243902,
+       657.2970322580645
+      ],
+      "mean": {
+       "margin": 391.61270338316274,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 477.24,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 15.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 36.5,
+       "paired": 1.0,
+       "by_listener": 0.75,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 63.4893617,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "kackle",
+      "order": [
+       1,
+       3,
+       3,
+       2
+      ],
+      "mate_position_sum_difference": -3,
+      "n": [
+       3,
+       0,
+       73,
+       136
+      ],
+      "mean_delay_ms": [
+       295.2833333333333,
+       null,
+       667.471095890411,
+       640.8284558823528
+      ],
+      "mean": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 11.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 33.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 43.583037799,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     }
+    ]
+   },
+   {
+    "pair": [
+     3,
+     5
+    ],
+    "daily": [
+     {
+      "mean": 0.875,
+      "median": 0.875,
+      "early": 1.0,
+      "all_first": 1.0,
+      "reported": 1.0
+     },
+     {
+      "mean": 1.0,
+      "median": 1.0,
+      "early": 0.5,
+      "all_first": 0.5,
+      "reported": 0.5
+     }
+    ],
+    "balanced": {
+     "mean": 0.9375,
+     "median": 0.9375,
+     "early": 0.75,
+     "all_first": 0.75,
+     "reported": 0.75
+    },
+    "complete": 7,
+    "trials": 8,
+    "wins": 7,
+    "mean_contrast": 129.60105202593306,
+    "median_contrast": 122.35795802209947,
+    "per_listener": 0.875,
+    "per_speaker": 0.8125,
+    "earlier": 3,
+    "same_order_sum": 2,
+    "detail": [
+     {
+      "day": 1,
+      "kind": "distance",
+      "order": [
+       3,
+       2,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       227,
+       61,
+       115,
+       177
+      ],
+      "mean_delay_ms": [
+       454.6882378854625,
+       497.6475409836065,
+       791.5403478260869,
+       347.10141242937857
+      ],
+      "mean": {
+       "margin": 243.69911924742615,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 264.65,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 121.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 114.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 89.71794869999997,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "stack",
+      "order": [
+       2,
+       1,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       229,
+       51,
+       11,
+       163
+      ],
+      "mean_delay_ms": [
+       470.34096069868997,
+       488.78,
+       694.1045454545454,
+       467.82766871165643
+      ],
+      "mean": {
+       "margin": 122.35795802209947,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 83.11000000000001,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 120.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 165.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 239.13053613,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 1,
+      "kind": "hat",
+      "order": [
+       1,
+       2,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       111,
+       35,
+       46,
+       33
+      ],
+      "mean_delay_ms": [
+       505.1999099099099,
+       504.8817142857143,
+       788.795,
+       683.9163636363636
+      ],
+      "mean": {
+       "margin": 52.280220369720325,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 157.60500000000002,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 27.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": 31.5,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 37.23193472999999,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 1,
+      "kind": "tet",
+      "order": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "mate_position_sum_difference": -4,
+      "n": [
+       2,
+       0,
+       0,
+       6
+      ],
+      "mean_delay_ms": [
+       526.62,
+       null,
+       null,
+       693.2183333333334
+      ],
+      "mean": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": null,
+       "paired": 0.5,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": 1.0,
+       "paired": 1.0,
+       "by_listener": 0.75,
+       "by_speaker": 0.75
+      },
+      "all_first": {
+       "margin": 4.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 5.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "distance",
+      "order": [
+       3,
+       2,
+       1,
+       2
+      ],
+      "mate_position_sum_difference": 2,
+      "n": [
+       176,
+       81,
+       66,
+       181
+      ],
+      "mean_delay_ms": [
+       529.9701136363636,
+       601.3965432098765,
+       656.4333333333334,
+       299.8211602209945
+      ],
+      "mean": {
+       "margin": 214.01930134292587,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 175.4875,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 98.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 105.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "reported": {
+       "margin": 160.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "stack",
+      "order": [
+       1,
+       3,
+       2,
+       3
+      ],
+      "mate_position_sum_difference": -1,
+      "n": [
+       216,
+       85,
+       37,
+       81
+      ],
+      "mean_delay_ms": [
+       511.45444444444445,
+       648.9231764705881,
+       648.3029729729731,
+       416.83444444444444
+      ],
+      "mean": {
+       "margin": 184.46863027733616,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 190.51,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "early": {
+       "margin": 66.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "all_first": {
+       "margin": 87.5,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": 135.0,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      }
+     },
+     {
+      "day": 2,
+      "kind": "hat",
+      "order": [
+       2,
+       3,
+       2,
+       1
+      ],
+      "mate_position_sum_difference": -2,
+      "n": [
+       20,
+       170,
+       51,
+       27
+      ],
+      "mean_delay_ms": [
+       627.145,
+       641.357,
+       659.0415686274509,
+       598.0007407407408
+      ],
+      "mean": {
+       "margin": 37.626413943355146,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 1.0
+      },
+      "median": {
+       "margin": 4.59250000000003,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -36.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "all_first": {
+       "margin": -87.0,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      },
+      "reported": {
+       "margin": -139.5,
+       "paired": 0.0,
+       "by_listener": 0.0,
+       "by_speaker": 0.0
+      }
+     },
+     {
+      "day": 2,
+      "kind": "tet",
+      "order": [
+       3,
+       1,
+       3,
+       1
+      ],
+      "mate_position_sum_difference": 0,
+      "n": [
+       139,
+       108,
+       133,
+       32
+      ],
+      "mean_delay_ms": [
+       623.7997122302157,
+       625.6052777777777,
+       616.4955639097744,
+       512.7896875
+      ],
+      "mean": {
+       "margin": 52.755720978668194,
+       "paired": 1.0,
+       "by_listener": 1.0,
+       "by_speaker": 0.5
+      },
+      "median": {
+       "margin": 42.65999999999997,
+       "paired": 1.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "early": {
+       "margin": -15.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "all_first": {
+       "margin": -35.0,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.5
+      },
+      "reported": {
+       "margin": -58.5,
+       "paired": 0.0,
+       "by_listener": 0.5,
+       "by_speaker": 0.0
+      }
+     }
+    ]
+   }
+  ],
+  "choice": {
+   "mean": {
+    "choices": 56,
+    "eligible": 49,
+    "one_type": 0.4345238095238095,
+    "complete_only": 0.4489795918367347,
+    "blocks": 12,
+    "mean_rank": 0.5875,
+    "daily": 0.4444444444444445,
+    "total": 5.333333333333334,
+    "both_mate": 1.0,
+    "agree": 1.3333333333333333,
+    "ranks": [
+     [
+      0.4,
+      0.4,
+      0.7
+     ],
+     [
+      0.7,
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.6,
+      0.4
+     ],
+     [
+      0.6,
+      0.4,
+      0.5
+     ],
+     [
+      0.4,
+      0.7,
+      0.4
+     ],
+     [
+      0.3,
+      0.3,
+      0.9
+     ],
+     [
+      0.5,
+      0.375,
+      0.625
+     ],
+     [
+      0.875,
+      0.375,
+      0.25
+     ],
+     [
+      0.4,
+      0.7,
+      0.4
+     ],
+     [
+      0.5,
+      0.5,
+      0.5
+     ],
+     [
+      0.875,
+      0.25,
+      0.375
+     ],
+     [
+      1.0,
+      0.25,
+      0.25
+     ]
+    ],
+    "picks": [
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "median": {
+    "choices": 56,
+    "eligible": 49,
+    "one_type": 0.36309523809523814,
+    "complete_only": 0.3673469387755102,
+    "blocks": 12,
+    "mean_rank": 0.5604166666666667,
+    "daily": 0.4583333333333333,
+    "total": 5.5,
+    "both_mate": 1.5,
+    "agree": 2.5,
+    "ranks": [
+     [
+      0.3,
+      0.4,
+      0.8
+     ],
+     [
+      0.5,
+      0.6,
+      0.4
+     ],
+     [
+      0.4,
+      0.8,
+      0.3
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      0.4,
+      0.1,
+      1.0
+     ],
+     [
+      0.625,
+      0.25,
+      0.625
+     ],
+     [
+      0.75,
+      0.5,
+      0.25
+     ],
+     [
+      0.4,
+      0.7,
+      0.4
+     ],
+     [
+      0.4,
+      0.6,
+      0.5
+     ],
+     [
+      0.875,
+      0.375,
+      0.25
+     ],
+     [
+      0.875,
+      0.375,
+      0.25
+     ]
+    ],
+    "picks": [
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "early": {
+    "choices": 56,
+    "eligible": 56,
+    "one_type": 0.4375,
+    "complete_only": 0.4375,
+    "blocks": 12,
+    "mean_rank": 0.6104166666666666,
+    "daily": 0.5833333333333334,
+    "total": 7.0,
+    "both_mate": 2.0,
+    "agree": 2.5,
+    "ranks": [
+     [
+      0.65,
+      0.45,
+      0.4
+     ],
+     [
+      0.7,
+      0.35,
+      0.45
+     ],
+     [
+      0.7,
+      0.6,
+      0.2
+     ],
+     [
+      0.35,
+      0.8,
+      0.35
+     ],
+     [
+      0.6,
+      0.2,
+      0.7
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      0.8125,
+      0.3125,
+      0.375
+     ],
+     [
+      0.5625,
+      0.25,
+      0.6875
+     ],
+     [
+      0.3,
+      0.65,
+      0.55
+     ],
+     [
+      0.3,
+      0.6,
+      0.6
+     ],
+     [
+      1.0,
+      0.125,
+      0.375
+     ],
+     [
+      0.75,
+      0.5,
+      0.25
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "all_first": {
+    "choices": 56,
+    "eligible": 56,
+    "one_type": 0.41964285714285715,
+    "complete_only": 0.41964285714285715,
+    "blocks": 12,
+    "mean_rank": 0.5864583333333334,
+    "daily": 0.625,
+    "total": 7.5,
+    "both_mate": 2.5,
+    "agree": 2.5,
+    "ranks": [
+     [
+      0.7,
+      0.4,
+      0.4
+     ],
+     [
+      0.65,
+      0.4,
+      0.45
+     ],
+     [
+      0.6,
+      0.4,
+      0.5
+     ],
+     [
+      0.4,
+      0.7,
+      0.4
+     ],
+     [
+      0.6,
+      0.3,
+      0.6
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      0.9375,
+      0.125,
+      0.4375
+     ],
+     [
+      0.5,
+      0.125,
+      0.875
+     ],
+     [
+      0.25,
+      0.6,
+      0.65
+     ],
+     [
+      0.3,
+      0.7,
+      0.5
+     ],
+     [
+      0.875,
+      0.375,
+      0.25
+     ],
+     [
+      0.625,
+      0.5,
+      0.375
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "reported": {
+    "choices": 56,
+    "eligible": 56,
+    "one_type": 0.39285714285714285,
+    "complete_only": 0.39285714285714285,
+    "blocks": 12,
+    "mean_rank": 0.5791666666666666,
+    "daily": 0.5833333333333334,
+    "total": 7.0,
+    "both_mate": 2.0,
+    "agree": 2.5,
+    "ranks": [
+     [
+      0.7,
+      0.4,
+      0.4
+     ],
+     [
+      0.8,
+      0.35,
+      0.35
+     ],
+     [
+      0.6,
+      0.4,
+      0.5
+     ],
+     [
+      0.3,
+      0.7,
+      0.5
+     ],
+     [
+      0.6,
+      0.3,
+      0.6
+     ],
+     [
+      0.6,
+      0.5,
+      0.4
+     ],
+     [
+      1.0,
+      0.125,
+      0.375
+     ],
+     [
+      0.5,
+      0.125,
+      0.875
+     ],
+     [
+      0.3,
+      0.6,
+      0.6
+     ],
+     [
+      0.3,
+      0.7,
+      0.5
+     ],
+     [
+      0.625,
+      0.5,
+      0.375
+     ],
+     [
+      0.625,
+      0.625,
+      0.25
+     ]
+    ],
+    "picks": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.5,
+      0.5
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ]
+    ]
+   }
+  }
+ },
+ "passes": false
+}
