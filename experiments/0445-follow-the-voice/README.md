@@ -44,6 +44,7 @@ told there is a match in the reference data.
 | [Juvenile American crows](juvenile.json) | 8 | 65 | 1,364 | 60.7% | 53.9% | 38.8% | 42.9% |
 | [Adult American crows](adult.json) | 6 | 23 | 417 | 52.7% | 50.7% | 43.0% | 41.1% |
 | [Jackdaws](jackdaw.json) | 6 | 125 | 320,234 | 67.9% | 66.2% | 69.8% | 55.7% |
+| [Wild rook A](wild_a.json) | 21 | 452 | 514,014 | 62.5% | 63.2% | 56.0% | 62.1% |
 | [Wild rook B](wild_b.json) | 9 | 92 | 105,130 | 68.8% | 69.6% | 56.0% | 65.6% |
 
 **American crows.** Use [0444's](../0444-marked-american-crows/)
@@ -71,9 +72,12 @@ more comparisons. [0446](../0446-same-length-voices/) checks
 an excerpt of fixed length.
 
 **Wild rooks.** [0442's](../0442-hearing-a-nest-again/)
-calendar dates. Requiring the same tree left three nests in
-B, with 73.2% correct. The targets are nest labels and the
-signal could include the nest's position.
+calendar dates. Requiring the same tree left 18 nests in
+A, with 54.8% correct, and three in B with 73.2% correct.
+The level control gave 60.0% and 72.4% respectively under
+that restriction. The targets are nest labels and the signal
+could include the nest's position. A was scored after B using
+the same frozen comparator.
 
 Run `python rook_distance.py` followed by `python run.py` in
 the representation environment. Requires 0343, 0430, 0442 and

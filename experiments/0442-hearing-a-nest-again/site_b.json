@@ -1,0 +1,1162 @@
+{
+ "voice": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 28,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.5555555555555556,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8143939393939394,
+    "first": 0.09090909090909091,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7222222222222222,
+    "first": 0.16666666666666666,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8055555555555556,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8854166666666666,
+    "first": 0.625,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.2727272727272727,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8333333333333334,
+    "first": 0.2222222222222222,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.8055906285072951,
+  "first": 0.40670594837261503,
+  "chance": 0.07692307692307693,
+  "reference": {
+   "score": 0.8055906285072951,
+   "assignments": 20000,
+   "mean": 0.5000640371639677,
+   "at_least": 1,
+   "p": 5e-05,
+   "null_95": [
+    0.35780627037571483,
+    0.6467691965955854
+   ]
+  },
+  "passes": true
+ },
+ "length": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 17,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8796296296296297,
+    "first": 0.6666666666666666,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.4318181818181818,
+    "first": 0.045454545454545456,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.3333333333333333,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.2777777777777778,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5833333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6458333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.030303030303030304,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8666666666666667,
+    "first": 0.6,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7592592592592593,
+    "first": 0.05555555555555555,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 5,
+  "rank": 0.5342171717171718,
+  "first": 0.15196408529741862,
+  "chance": 0.07692307692307693
+ },
+ "level": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 12,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.6759259259259259,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6212121212121212,
+    "first": 0.13636363636363635,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5138888888888888,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7222222222222222,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6770833333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.4393939393939394,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6064814814814815,
+    "first": 0.2222222222222222,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 7,
+  "rank": 0.6395786569397681,
+  "first": 0.15095398428731763,
+  "chance": 0.07692307692307693
+ },
+ "background": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 4,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8101851851851852,
+    "first": 0.1111111111111111,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.3446969696969697,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.625,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.4444444444444444,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.4166666666666667,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.20833333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.10606060606060606,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.43333333333333335,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6759259259259259,
+    "first": 0.1111111111111111,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 3,
+  "rank": 0.45162738496071836,
+  "first": 0.024691358024691357,
+  "chance": 0.07692307692307693
+ },
+ "spectrum": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 22,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8703703703703703,
+    "first": 0.3888888888888889,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6893939393939394,
+    "first": 0.045454545454545456,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6388888888888888,
+    "first": 0.16666666666666666,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6944444444444444,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8958333333333334,
+    "first": 0.5,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.25,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8194444444444444,
+    "first": 0.2222222222222222,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.752782454171343,
+  "first": 0.2581369248035915,
+  "chance": 0.07692307692307693
+ },
+ "ear": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 24,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.9120370370370371,
+    "first": 0.5,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.875,
+    "first": 0.18181818181818182,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7083333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6944444444444444,
+    "first": 0.3333333333333333,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.875,
+    "first": 0.625,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.2878787878787879,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.95,
+    "first": 0.6,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7592592592592593,
+    "first": 0.1111111111111111,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.7754021698466143,
+  "first": 0.2612514029180696,
+  "chance": 0.07692307692307693
+ },
+ "first": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 20,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8194444444444444,
+    "first": 0.2777777777777778,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8068181818181818,
+    "first": 0.045454545454545456,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5138888888888888,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8333333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.625,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.29545454545454547,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8148148148148148,
+    "first": 0.2222222222222222,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.7685652824541713,
+  "first": 0.24116161616161616,
+  "chance": 0.07692307692307693
+ },
+ "center": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 21,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8287037037037037,
+    "first": 0.3333333333333333,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8371212121212122,
+    "first": 0.09090909090909091,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5833333333333334,
+    "first": 0.16666666666666666,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8055555555555556,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8541666666666666,
+    "first": 0.375,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.3106060606060606,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9666666666666667,
+    "first": 0.6,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8101851851851852,
+    "first": 0.2777777777777778,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.7773709315375981,
+  "first": 0.3159652076318743,
+  "chance": 0.07692307692307693
+ },
+ "reverse": {
+  "date_pairs": 1,
+  "known_calls": 83,
+  "new_calls": 50,
+  "known_firsts": 38,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.9438596491228071,
+    "first": 0.6842105263157895,
+    "chance": 0.0625,
+    "queries": 19,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8166666666666667,
+    "first": 0.25,
+    "chance": 0.0625,
+    "queries": 4,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8444444444444444,
+    "first": 0.3333333333333333,
+    "chance": 0.0625,
+    "queries": 3,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8666666666666667,
+    "first": 0.25,
+    "chance": 0.0625,
+    "queries": 12,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.3037037037037037,
+    "first": 0.0,
+    "chance": 0.0625,
+    "queries": 9,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8666666666666667,
+    "first": 0.5454545454545454,
+    "chance": 0.0625,
+    "queries": 11,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.0625,
+    "queries": 1,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8727272727272727,
+    "first": 0.36363636363636365,
+    "chance": 0.0625,
+    "queries": 11,
+    "rivals": 15
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9435897435897436,
+    "first": 0.6923076923076923,
+    "chance": 0.0625,
+    "queries": 13,
+    "rivals": 15
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.8287027570653301,
+  "first": 0.45766027344974713,
+  "chance": 0.0625
+ },
+ "mutual": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 28,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.9236111111111112,
+    "first": 0.7222222222222222,
+    "chance": 0.1111111111111111,
+    "queries": 18,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8125,
+    "first": 0.09090909090909091,
+    "chance": 0.1111111111111111,
+    "queries": 22,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7291666666666666,
+    "first": 0.16666666666666666,
+    "chance": 0.1111111111111111,
+    "queries": 6,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.875,
+    "first": 0.6666666666666666,
+    "chance": 0.1111111111111111,
+    "queries": 3,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.1111111111111111,
+    "queries": 1,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.875,
+    "first": 0.75,
+    "chance": 0.1111111111111111,
+    "queries": 8,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.23863636363636365,
+    "first": 0.0,
+    "chance": 0.1111111111111111,
+    "queries": 11,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.1111111111111111,
+    "queries": 5,
+    "rivals": 8
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7638888888888888,
+    "first": 0.2222222222222222,
+    "chance": 0.1111111111111111,
+    "queries": 18,
+    "rivals": 8
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.8019781144781146,
+  "first": 0.5131874298540965,
+  "chance": 0.1111111111111111
+ },
+ "tree": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 28,
+  "birds": 3,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8181818181818182,
+    "first": 0.7272727272727273,
+    "chance": 0.3333333333333333,
+    "queries": 22,
+    "rivals": 2
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.4090909090909091,
+    "first": 0.09090909090909091,
+    "chance": 0.3333333333333333,
+    "queries": 11,
+    "rivals": 2
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.3333333333333333,
+    "queries": 5,
+    "rivals": 2
+   }
+  ],
+  "cases": 3,
+  "above_half": 2,
+  "rank": 0.7424242424242425,
+  "first": 0.6060606060606061,
+  "chance": 0.3333333333333333
+ },
+ "minimum": {
+  "date_pairs": 1,
+  "known_calls": 81,
+  "new_calls": 89,
+  "known_firsts": 26,
+  "birds": 8,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.8888888888888888,
+    "first": 0.5,
+    "chance": 0.09090909090909091,
+    "queries": 18,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8045454545454546,
+    "first": 0.09090909090909091,
+    "chance": 0.09090909090909091,
+    "queries": 22,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.6833333333333333,
+    "first": 0.16666666666666666,
+    "chance": 0.09090909090909091,
+    "queries": 6,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7666666666666667,
+    "first": 0.0,
+    "chance": 0.09090909090909091,
+    "queries": 3,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.09090909090909091,
+    "queries": 1,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8625,
+    "first": 0.5,
+    "chance": 0.09090909090909091,
+    "queries": 8,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.09090909090909091,
+    "queries": 5,
+    "rivals": 10
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8222222222222222,
+    "first": 0.2222222222222222,
+    "chance": 0.09090909090909091,
+    "queries": 18,
+    "rivals": 10
+   }
+  ],
+  "cases": 8,
+  "above_half": 8,
+  "rank": 0.8535195707070707,
+  "first": 0.4349747474747475,
+  "chance": 0.09090909090909091
+ },
+ "one": {
+  "date_pairs": 1,
+  "known_calls": 92,
+  "new_calls": 78,
+  "known_firsts": 10,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.5,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5265151515151515,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 22,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8194444444444444,
+    "first": 0.16666666666666666,
+    "chance": 0.07692307692307693,
+    "queries": 6,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.5,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 3,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.75,
+    "first": 0.5,
+    "chance": 0.07692307692307693,
+    "queries": 8,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.696969696969697,
+    "first": 0.18181818181818182,
+    "chance": 0.07692307692307693,
+    "queries": 11,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8333333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 5,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.7268518518518519,
+    "first": 0.1111111111111111,
+    "chance": 0.07692307692307693,
+    "queries": 18,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 7,
+  "rank": 0.7059016086793864,
+  "first": 0.21773288439955107,
+  "chance": 0.07692307692307693
+ },
+ "first_call": {
+  "date_pairs": 1,
+  "known_calls": 9,
+  "new_calls": 7,
+  "known_firsts": 3,
+  "birds": 9,
+  "by_bird": [
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.8333333333333334,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.9166666666666666,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 0.08333333333333333,
+    "first": 0.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   },
+   {
+    "date_pairs": 1,
+    "rank": 1.0,
+    "first": 1.0,
+    "chance": 0.07692307692307693,
+    "queries": 1,
+    "rivals": 12
+   }
+  ],
+  "cases": 9,
+  "above_half": 8,
+  "rank": 0.8425925925925926,
+  "first": 0.3333333333333333,
+  "chance": 0.07692307692307693
+ }
+}
