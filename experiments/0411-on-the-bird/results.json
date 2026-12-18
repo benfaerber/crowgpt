@@ -1,0 +1,535 @@
+{
+  "total_s": 11118.048375,
+  "pooled": {
+    "male": {
+      "n": 750,
+      "blocks": 34,
+      "positive": true,
+      "excess": 0.12720064590854174,
+      "lower": 0.08203198576401671,
+      "calls": 2138,
+      "replies": 149,
+      "quick": 957,
+      "baseline": 0.07146602075812496,
+      "rate": 0.19866666666666666
+    },
+    "female": {
+      "n": 278,
+      "blocks": 35,
+      "positive": true,
+      "excess": 0.24797352869987566,
+      "lower": 0.1861669456120417,
+      "calls": 4386,
+      "replies": 101,
+      "quick": 652,
+      "baseline": 0.11533582381810997,
+      "rate": 0.36330935251798563
+    }
+  },
+  "each": {
+    "87": {
+      "male": {
+        "n": 413,
+        "blocks": 18,
+        "positive": true,
+        "excess": 0.17705600323191323,
+        "lower": 0.1068693875736154,
+        "calls": 1520,
+        "replies": 109,
+        "quick": 631,
+        "baseline": 0.08686651492789306,
+        "rate": 0.2639225181598063
+      },
+      "female": {
+        "n": 158,
+        "blocks": 18,
+        "positive": true,
+        "excess": 0.23501084919586274,
+        "lower": 0.14259082670195483,
+        "calls": 2477,
+        "replies": 56,
+        "quick": 432,
+        "baseline": 0.11941953055097272,
+        "rate": 0.35443037974683544
+      }
+    },
+    "89": {
+      "male": {
+        "n": 294,
+        "blocks": 12,
+        "positive": true,
+        "excess": 0.06372854415473582,
+        "lower": 0.009487431019840384,
+        "calls": 370,
+        "replies": 35,
+        "quick": 266,
+        "baseline": 0.05531907489288322,
+        "rate": 0.11904761904761904
+      },
+      "female": {
+        "n": 97,
+        "blocks": 12,
+        "positive": true,
+        "excess": 0.26922662008958875,
+        "lower": 0.16597501477123805,
+        "calls": 1742,
+        "replies": 38,
+        "quick": 173,
+        "baseline": 0.1225259572299989,
+        "rate": 0.3917525773195876
+      }
+    },
+    "93": {
+      "male": {
+        "n": 43,
+        "blocks": 4,
+        "positive": false,
+        "excess": 0.0823293747705532,
+        "lower": null,
+        "calls": 248,
+        "replies": 5,
+        "quick": 60,
+        "baseline": 0.033949694996888664,
+        "rate": 0.11627906976744186
+      },
+      "female": {
+        "n": 23,
+        "blocks": 5,
+        "positive": false,
+        "excess": 0.2473888981273486,
+        "lower": null,
+        "calls": 167,
+        "replies": 7,
+        "quick": 47,
+        "baseline": 0.05695892795960796,
+        "rate": 0.30434782608695654
+      }
+    }
+  },
+  "mispair": [
+    {
+      "swapped": {
+        "male": {
+          "n": 531,
+          "blocks": 25,
+          "positive": false,
+          "excess": -0.008149012405793533,
+          "lower": -0.02483948869076543,
+          "calls": 1746,
+          "replies": 27,
+          "quick": 221,
+          "baseline": 0.058996470032912175,
+          "rate": 0.05084745762711865
+        },
+        "female": {
+          "n": 337,
+          "blocks": 23,
+          "positive": false,
+          "excess": 0.00649463561207746,
+          "lower": -0.02069307004617629,
+          "calls": 2896,
+          "replies": 28,
+          "quick": 260,
+          "baseline": 0.07659141780038543,
+          "rate": 0.0830860534124629
+        }
+      },
+      "aligned": {
+        "male": {
+          "n": 460,
+          "blocks": 23,
+          "positive": true,
+          "excess": 0.1268355458145136,
+          "lower": 0.0743455153473273,
+          "calls": 1746,
+          "replies": 95,
+          "quick": 705,
+          "baseline": 0.07968619331592118,
+          "rate": 0.20652173913043478
+        },
+        "female": {
+          "n": 215,
+          "blocks": 24,
+          "positive": true,
+          "excess": 0.2547988251486104,
+          "lower": 0.1759731761475855,
+          "calls": 2794,
+          "replies": 80,
+          "quick": 519,
+          "baseline": 0.11729419810720354,
+          "rate": 0.37209302325581395
+        }
+      }
+    },
+    {
+      "swapped": {
+        "male": {
+          "n": 550,
+          "blocks": 26,
+          "positive": false,
+          "excess": -0.0023692929584778247,
+          "lower": -0.022356061651570922,
+          "calls": 1546,
+          "replies": 22,
+          "quick": 154,
+          "baseline": 0.04236929295847782,
+          "rate": 0.04
+        },
+        "female": {
+          "n": 342,
+          "blocks": 23,
+          "positive": false,
+          "excess": 0.0022812904040668885,
+          "lower": -0.020531050746354466,
+          "calls": 2794,
+          "replies": 21,
+          "quick": 154,
+          "baseline": 0.05912221836786293,
+          "rate": 0.06140350877192982
+        }
+      },
+      "aligned": {
+        "male": {
+          "n": 477,
+          "blocks": 24,
+          "positive": true,
+          "excess": 0.0980623615015629,
+          "lower": 0.04683743124410179,
+          "calls": 1546,
+          "replies": 82,
+          "quick": 620,
+          "baseline": 0.07384539531185429,
+          "rate": 0.1719077568134172
+        },
+        "female": {
+          "n": 202,
+          "blocks": 24,
+          "positive": true,
+          "excess": 0.27440380066954123,
+          "lower": 0.19470537924985676,
+          "calls": 2896,
+          "replies": 80,
+          "quick": 450,
+          "baseline": 0.12163580329085483,
+          "rate": 0.39603960396039606
+        }
+      }
+    }
+  ],
+  "perturb": {
+    "remove": {
+      "male": {
+        "n": 754,
+        "blocks": 34,
+        "positive": true,
+        "excess": 0.11244710072259122,
+        "lower": 0.06857873873540041,
+        "calls": 1929,
+        "replies": 136,
+        "quick": 664,
+        "baseline": 0.0679242520625547,
+        "rate": 0.18037135278514588
+      },
+      "female": {
+        "n": 276,
+        "blocks": 35,
+        "positive": true,
+        "excess": 0.2514859354728195,
+        "lower": 0.1869784754810656,
+        "calls": 4178,
+        "replies": 101,
+        "quick": 514,
+        "baseline": 0.11445609351268779,
+        "rate": 0.36594202898550726
+      }
+    },
+    "join": {
+      "male": {
+        "n": 750,
+        "blocks": 34,
+        "positive": true,
+        "excess": 0.12742286813076395,
+        "lower": 0.08227296549517324,
+        "calls": 1978,
+        "replies": 149,
+        "quick": 935,
+        "baseline": 0.07124379853590272,
+        "rate": 0.19866666666666666
+      },
+      "female": {
+        "n": 278,
+        "blocks": 35,
+        "positive": true,
+        "excess": 0.24797352869987566,
+        "lower": 0.1861669456120417,
+        "calls": 4323,
+        "replies": 101,
+        "quick": 644,
+        "baseline": 0.11533582381810997,
+        "rate": 0.36330935251798563
+      }
+    }
+  },
+  "shifts": {
+    "-80": {
+      "male": {
+        "n": 744,
+        "blocks": 33,
+        "positive": false,
+        "excess": -0.016671977452683274,
+        "lower": -0.03350938294617786,
+        "calls": 2138,
+        "replies": 37,
+        "quick": 416,
+        "baseline": 0.0664031602483822,
+        "rate": 0.04973118279569892
+      },
+      "female": {
+        "n": 413,
+        "blocks": 36,
+        "positive": false,
+        "excess": 0.0011334913273196344,
+        "lower": -0.028354518683640015,
+        "calls": 4330,
+        "replies": 50,
+        "quick": 422,
+        "baseline": 0.1199318839753438,
+        "rate": 0.12106537530266344
+      }
+    },
+    "-40": {
+      "male": {
+        "n": 746,
+        "blocks": 34,
+        "positive": false,
+        "excess": -0.00958050327755664,
+        "lower": -0.03132628101078225,
+        "calls": 2138,
+        "replies": 49,
+        "quick": 388,
+        "baseline": 0.07526414939015717,
+        "rate": 0.06568364611260054
+      },
+      "female": {
+        "n": 376,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.005867679502927635,
+        "lower": -0.03201757748736363,
+        "calls": 4364,
+        "replies": 52,
+        "quick": 411,
+        "baseline": 0.14416555184335317,
+        "rate": 0.13829787234042554
+      }
+    },
+    "-20": {
+      "male": {
+        "n": 750,
+        "blocks": 34,
+        "positive": false,
+        "excess": 0.009155093207383086,
+        "lower": -0.015306122474880366,
+        "calls": 2138,
+        "replies": 66,
+        "quick": 420,
+        "baseline": 0.07884490679261692,
+        "rate": 0.088
+      },
+      "female": {
+        "n": 364,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.03411354381706204,
+        "lower": -0.06532407409381917,
+        "calls": 4374,
+        "replies": 44,
+        "quick": 365,
+        "baseline": 0.15499266469618292,
+        "rate": 0.12087912087912088
+      }
+    },
+    "-10": {
+      "male": {
+        "n": 744,
+        "blocks": 35,
+        "positive": false,
+        "excess": 0.017482657535996093,
+        "lower": -0.003137682819128764,
+        "calls": 2138,
+        "replies": 53,
+        "quick": 450,
+        "baseline": 0.05375390160378886,
+        "rate": 0.07123655913978495
+      },
+      "female": {
+        "n": 314,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.03490091652071117,
+        "lower": -0.06950642738828375,
+        "calls": 4377,
+        "replies": 38,
+        "quick": 395,
+        "baseline": 0.15592002480096595,
+        "rate": 0.12101910828025478
+      }
+    },
+    "-5": {
+      "male": {
+        "n": 724,
+        "blocks": 34,
+        "positive": false,
+        "excess": -0.0002277307437594596,
+        "lower": -0.02150410993811088,
+        "calls": 2138,
+        "replies": 52,
+        "quick": 499,
+        "baseline": 0.07205093516364897,
+        "rate": 0.0718232044198895
+      },
+      "female": {
+        "n": 329,
+        "blocks": 35,
+        "positive": false,
+        "excess": 0.00042791257314047146,
+        "lower": -0.04302729534893967,
+        "calls": 4379,
+        "replies": 49,
+        "quick": 414,
+        "baseline": 0.1485082576396255,
+        "rate": 0.14893617021276595
+      }
+    },
+    "5": {
+      "male": {
+        "n": 727,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.01664966454082368,
+        "lower": -0.03911692482753221,
+        "calls": 2138,
+        "replies": 41,
+        "quick": 415,
+        "baseline": 0.07304581309653208,
+        "rate": 0.05639614855570839
+      },
+      "female": {
+        "n": 347,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.005891871270250077,
+        "lower": -0.03727795592381718,
+        "calls": 4385,
+        "replies": 45,
+        "quick": 411,
+        "baseline": 0.1355748683884057,
+        "rate": 0.12968299711815562
+      }
+    },
+    "10": {
+      "male": {
+        "n": 749,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.006069988366115486,
+        "lower": -0.02994896520042379,
+        "calls": 2138,
+        "replies": 57,
+        "quick": 468,
+        "baseline": 0.0821714569909486,
+        "rate": 0.07610146862483311
+      },
+      "female": {
+        "n": 341,
+        "blocks": 35,
+        "positive": false,
+        "excess": -0.0004427059540308228,
+        "lower": -0.040935912639530635,
+        "calls": 4368,
+        "replies": 46,
+        "quick": 433,
+        "baseline": 0.13534006665784312,
+        "rate": 0.1348973607038123
+      }
+    },
+    "20": {
+      "male": {
+        "n": 742,
+        "blocks": 34,
+        "positive": false,
+        "excess": -0.007031921474674903,
+        "lower": -0.03029705184814343,
+        "calls": 2138,
+        "replies": 53,
+        "quick": 410,
+        "baseline": 0.07846049290324633,
+        "rate": 0.07142857142857142
+      },
+      "female": {
+        "n": 342,
+        "blocks": 35,
+        "positive": false,
+        "excess": 0.00010777464785499712,
+        "lower": -0.036789771510603406,
+        "calls": 4332,
+        "replies": 44,
+        "quick": 441,
+        "baseline": 0.12854719611237894,
+        "rate": 0.1286549707602339
+      }
+    },
+    "40": {
+      "male": {
+        "n": 748,
+        "blocks": 34,
+        "positive": false,
+        "excess": -0.027958413588024145,
+        "lower": -0.04587382323656829,
+        "calls": 2138,
+        "replies": 35,
+        "quick": 331,
+        "baseline": 0.07474985743829152,
+        "rate": 0.04679144385026738
+      },
+      "female": {
+        "n": 405,
+        "blocks": 35,
+        "positive": false,
+        "excess": 0.001616368428705897,
+        "lower": -0.03731442887045733,
+        "calls": 4302,
+        "replies": 51,
+        "quick": 371,
+        "baseline": 0.12430955749722002,
+        "rate": 0.1259259259259259
+      }
+    },
+    "80": {
+      "male": {
+        "n": 770,
+        "blocks": 34,
+        "positive": false,
+        "excess": 0.011967349773598828,
+        "lower": -0.008072524578429918,
+        "calls": 2138,
+        "replies": 60,
+        "quick": 375,
+        "baseline": 0.0659547281484791,
+        "rate": 0.07792207792207792
+      },
+      "female": {
+        "n": 387,
+        "blocks": 34,
+        "positive": false,
+        "excess": -0.0019073689024148353,
+        "lower": -0.032336783603690675,
+        "calls": 4266,
+        "replies": 44,
+        "quick": 341,
+        "baseline": 0.11560245934169132,
+        "rate": 0.11369509043927649
+      }
+    }
+  }
+}
