@@ -1,6 +1,7 @@
 <div class="eyebrow issue">Field notes &nbsp; / &nbsp; 0379</div>
   <nav id="volumes" aria-label="Studies">
     <a href="#rooks" aria-current="page">Rooks</a>
+    <a href="#whales">Whales</a>
     <a href="#jays">Jays</a>
     <a href="#magpies">Magpies</a>
     <a href="#bats">Bats</a>
@@ -197,4 +198,79 @@
   </section>
   <footer><div class="brand">CrowGPT <span class="small">Notes 0382 and 0383</span></div>
     <p>These anonymous labels are specific to this notebook. The analysis concerns observational data. It does not test the separate playback study or establish how listeners understand calls.</p><div class="sources" id="sources-elephants"></div></footer>
+</div>
+<div id="whales" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Sperm whales &nbsp; / &nbsp; 13 recording days</div>
+      <h1>When two whales change pace</h1>
+      <p>Whales often start groups of clicks together. When their pace changes, the size of the change can match, too. The timing between groups carries the clearest evidence.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Main sample</span><b>456</b><span>Pairs of starts within one second, in 98 exchanges</span></div>
+  </section>
+  <section class="chapter" id="six-starts">
+    <div class="section-title">
+      <div><span class="eyebrow">01 &nbsp; Listen to the timing</span><h2>Keep the middle starts fixed</h2></div>
+      <label>Exchange example<select id="wv-case"></select></label>
+    </div>
+    <p class="explain">A group of clicks is called a coda. Each mark below is the first click of one coda. Switch the order of whale B’s two intervals and hear how much the timing changes.</p>
+    <div id="wv-lab">
+      <div>
+        <div class="wv-tools"><div class="buttons" id="wv-order" aria-label="Interval order" role="group">
+          <button aria-pressed="true">Recorded times</button><button aria-pressed="false">Swap B’s intervals</button>
+        </div><span id="wv-label" class="small"></span></div>
+        <svg id="wv-score" role="img" aria-label="Two timelines of three starts each"></svg>
+        <div class="wv-tools">
+          <button type="button" id="wv-play">Play timing</button>
+          <span id="wv-elapsed" class="small"></span>
+          <label>Speed<select id="wv-speed"><option value="1">1×</option><option value="2">2×</option></select></label>
+          <audio id="wv-audio" hidden></audio>
+        </div>
+        <p class="small">Synthetic notes mark the measured starts. Whale A has a lower tone on the left, B a higher one on the right. These are two selected voices, with no original animal audio.</p>
+      </div>
+      <div id="wv-change" aria-live="polite">
+        <div class="eyebrow">This comparison</div>
+        <h3 id="wv-status"></h3>
+        <table><thead><tr><th>Spacing</th><th>Before</th><th>After</th></tr></thead><tbody id="wv-values"></tbody></table>
+        <p id="wv-gap"></p>
+        <div class="wv-tools wv-step"><button class="text-action" id="wv-left">← Previous</button><span class="small" id="wv-n"></span><button class="text-action" id="wv-right">Next →</button></div>
+      </div>
+    </div>
+    <details><summary>How the swap works</summary>
+      <p>For each whale, start with three consecutive codas spaced two to eight seconds apart. Only the two middle starts have to be close. Compare the time between starts for the two whales, once before the middle and once after. Average the two absolute differences.</p>
+      <p>Then switch the two intervals for B. The first and last marks for B move. Its middle mark stays still. If both whales had kept a steady pace, switching the order would make no difference. Smaller differences in the original order are evidence for a shared change.</p>
+      <p>The initial example is near the median gain among positive two-voice comparisons. Browse any case, including ties, counterexamples and nine more pairs on an extra day. Each comparison uses a fresh local A and B. Some exchanges include other whales. Overlapping comparisons may reuse a call.</p>
+    </details>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; Across exchanges</span><h2>Where is the timing signal?</h2></div></div>
+    <div id="wv-modes" class="buttons" role="group" aria-label="Measurement"></div>
+    <p class="explain" id="wv-rule"></p>
+    <div class="explorer">
+      <div class="roster" aria-live="polite">
+        <div class="total"><span class="number" id="wv-diff"></span><span id="wv-sense"></span></div>
+        <p class="small" id="wv-limits"></p>
+        <div id="wv-bars"></div>
+        <p class="small" id="wv-size"></p>
+      </div>
+      <div class="ranking">
+        <div class="eyebrow">Each recording day</div>
+        <svg id="wv-days" role="img" aria-label="Daily change in mismatch, measured in milliseconds"></svg>
+        <p id="wv-day-caption" class="small"></p>
+      </div>
+    </div>
+    <details><summary>Can two steady clocks explain this?</summary>
+      <p>Give each whale an even beat from its first to last start. Slide its actual deviations from that beat along the sequence, keeping the same average pace and the same endpoints. Repeat independently for each whale and find all nearby starts again. The average advantage in 19,999 such tests was 24 ms. About 1.9% reached the observed 102 ms.</p>
+      <p>Ten large gains account for about half the net change when every comparison counts equally. Capping each change at 250 ms either way and balancing exchanges and dates leaves a 42 ms advantage. The main analysis uses every observation at its full value.</p>
+    </details>
+    <h3 class="rule-title">How far does this go?</h3>
+    <div class="cautions">
+      <div><h4>Size matters</h4><p>Both whales sped up or both slowed down only 54% of the time after balancing dates and exchanges. Direction alone gave weak evidence.</p></div>
+      <div><h4>Which one leads?</h4><p>Knowing whether a companion started early or late improved a forecast of the next start by just 2.4 ms. Both could be reacting to the same change around them.</p></div>
+      <div><h4>One more day</h4><p>The extra day gave a 124 ms advantage with only nine comparisons in four exchanges. Most of the records in two published tables describe the same calls.</p></div>
+    </div>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0388–0392</span></div>
+    <p>These are reanalyses of tagged recordings. The test concerns shared timing. It cannot tell us what a whale meant or whether one copied another.</p>
+    <div class="sources" id="sources-whales"></div></footer>
 </div>

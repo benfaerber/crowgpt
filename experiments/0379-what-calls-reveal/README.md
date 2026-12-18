@@ -2,11 +2,13 @@
 
 [Open the local interactive notebook](../../data/experiments/0379-what-calls-reveal/index.html)
 in a browser. It works offline. The file contains all data needed to
-operate the controls, five rook excerpts and four slowed bat excerpts.
+operate the controls, five rook excerpts, four slowed bat excerpts and a sonification of
+the measured starts of sperm whale click groups. The latter uses
+two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Three results worth testing again
+## Four results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -25,6 +27,14 @@ links in the local copy are optional. Use headphones indoors.
    one identity error creates a spurious social link. The marked
    clips and the continuous-audio tests answer different questions.
 
+4. **Where do the rhythms line up?** When two sperm whales start
+   close together, the intervals before and after agree better in
+   their real order than if one voice's intervals trade places.
+   Switch the two notes in one comparison and inspect both timings.
+   The mean difference in mismatch is 102 ms. Measuring the pauses
+   alone retains 98 ms. The [time controls](../0391-steady-clock/)
+   still allow responses to shared events.
+
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
 finding here identifies a translated utterance, a causal effect of a
@@ -42,6 +52,7 @@ specific call or a classifier ready to run on an unfamiliar crow.
 | Who was a call for? | [Bat timing](../0380-which-listener/README.md), [waveforms](../0381-who-hears-it/README.md), [frequencies](../0384-often-addressed/README.md) | Uncertain source and unequal sampling of listener pairs |
 | Will a bat leave? | [Matched encounters](../0375-before-a-bat-leaves/README.md) | Early sound was weak and the start of movement was unknown |
 | Do two callers share a label? | [Elephant quartets](../0382-two-callers-two-listeners/README.md), [age check](../0383-rumbles-and-age/README.md) | Only five balanced sets of four animals, some shared |
+| How do two whales keep time? | [Alignment](../0388-between-the-beats/), [forecast](../0389-next-click-train/), [shared changes](../0390-phase-errors/), [pauses](../0392-coda-boundaries/) | Reused calls, five social units and one small extra date |
 | Do other clocks work better? | [Jackdaw departures](../0376-five-minutes-to-flight/README.md) | The audio trend did little at matched times |
 
 ## Reproduce
@@ -64,7 +75,8 @@ node "$d/check.cjs"
 The last command uses the existing browser test package and its
 Firefox installation. With networking disabled it exercises the
 chapter links, audio playback, measurements, filtering, percentages
-and six screen widths. The build checks the jay predictions, magpie
+and eleven screen widths. It checks all 465 swaps, including nine
+from the additional day, and the two sonification speeds. The build checks the jay predictions, magpie
 trials and elephant measurements against their source tables. It
 recomputes bat timing decisions before choosing the examples. The
 output and screenshots stay in the ignored experiment directory.

@@ -28,8 +28,50 @@ async function exercise(page) {
   await id("player").evaluate(a=>{a.muted=true;});
   await id("play").click();
   await page.waitForFunction(()=>!document.querySelector("#player").paused);
-  await show("jays");
+  await show("whales");
   assert(await id("player").evaluate(a=>a.paused));
+  assert.equal(await id("wv-case").locator("option").count(),465);
+  const wv = await page.evaluate(()=>{
+    const result=[];
+    document.querySelectorAll("#wv-modes button").forEach(b=>{
+      b.click();
+      result.push(document.querySelector("#wv-diff").textContent);
+      if(document.querySelectorAll("#wv-days rect").length!==13)throw Error("Lost daily results");
+    });
+    const select=document.querySelector("#wv-case"),first=select.value;
+    for(let i=0;i<select.options.length;i++){
+      select.value=String(i);
+      select.dispatchEvent(new Event("change"));
+      const vals=()=>[...document.querySelectorAll("#wv-values td")].map(cell=>cell.textContent);
+      const rows=vals();
+      if(rows.length!==9 || !document.querySelector("#wv-score circle")) throw Error("Missing timing rows");
+      document.querySelectorAll("#wv-order button")[1].click();
+      const after=vals();
+      if(rows[4]!==after[5] || rows[5]!==after[4] || rows[1]!==after[1] || rows[2]!==after[2])
+        throw Error("Incorrect period swap");
+    }
+    select.value=first;
+    select.dispatchEvent(new Event("change"));
+    document.querySelector("#wv-modes button").click();
+    return result;
+  });
+  assert.deepEqual(wv,["102 ms","98 ms","4 ms","44 ms"]);
+  await id("wv-audio").evaluate(a=>{a.muted=true;});
+  await id("wv-play").click();
+  await page.waitForFunction(()=>document.querySelector("#wv-audio").currentTime>.15);
+  const length=await id("wv-audio").evaluate(a=>a.duration);
+  await id("wv-order").locator("button").nth(1).click();
+  assert(await id("wv-audio").evaluate(a=>a.paused));
+  await id("wv-speed").selectOption("2");
+  await id("wv-play").click();
+  await page.waitForFunction(()=>document.querySelector("#wv-audio").currentTime>.13);
+  assert(Math.abs(length-2*await id("wv-audio").evaluate(a=>a.duration))<.0001);
+  await show("jays");
+  assert(await id("wv-audio").evaluate(a=>a.paused));
+  await show("whales");
+  await id("wv-speed").selectOption("1");
+  await id("wv-order").locator("button").first().click();
+  await show("jays");
   const totals=await page.evaluate(()=>{
     const scores=[];
     for (const m of document.querySelectorAll("#jay-modes button")) {
@@ -105,10 +147,10 @@ async function exercise(page) {
   }
   await show("rooks");
   assert.equal(await id("wins").textContent(),"14 / 16");
-  for (const width of [1280,921,741,520,390,320]) {
+  for (const width of [1280,961,921,791,741,631,521,520,396,390,320]) {
     await page.setViewportSize({width,height:840});
     await page.emulateMedia({colorScheme:width===390?"dark":"light"});
-    for (const s of ["jays","magpies","bats","elephants","rooks"]) {
+    for (const s of ["jays","magpies","bats","elephants","whales","rooks"]) {
       await show(s);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),s+" overflow at "+width);
       if ([1280,390].includes(width)) await page.screenshot({path:path.join(dir,s+"-"+width+".png"),fullPage:true});

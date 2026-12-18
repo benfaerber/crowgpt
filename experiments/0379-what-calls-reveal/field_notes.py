@@ -18,6 +18,7 @@ import jays
 import mammals
 import numpy as np
 import replies
+import whales
 from ledger import OUT as ROOK
 from rook_examples import examples
 
@@ -136,6 +137,8 @@ def surround(base, extra):
         + values(extra)
         + "</script>\n<script>\n"
         + (HERE / "explore.js").read_text()
+        + "\n"
+        + (HERE / "whales.js").read_text()
         + "\n</script>\n</body>\n</html>\n"
     )
 
@@ -158,6 +161,7 @@ def page():
         "bats": mammals.tables(),
         "sound": mammals.bat_sounds(),
         "elephants": mammals.lengths(),
+        "whales": whales.tables(),
         "credits": credits,
     }
     return surround(assemble(graph), extra)

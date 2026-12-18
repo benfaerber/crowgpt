@@ -32,7 +32,7 @@ equally across dates. A coda or interval can enter multiple pairs.
 
 | Included | Comparisons | Bouts | Paired mismatch | Crossed | Gain |
 |---|---:|---:|---:|---:|---:|
-| Main sample | 456 | 98 | 641 ms | 743 ms | 102 ms |
+| Main sample | 456 | 98 | 640.8 ms | 742.5 ms | 102 ms |
 | Two voices only | 229 | 62 | 714 | 838 | 124 |
 | Omit most recorded unit | 267 | 62 | 671 | 765 | 93 |
 | Starts within 0.5 s | 309 | 85 | 681 | 798 | 117 |

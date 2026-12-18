@@ -24,7 +24,7 @@ within a voice was negative.
 | Start to start, 0390 | 456 | 102 ms | +39 to +175 |
 | End to next start | 456 | 98 | +35 to +170 |
 | Duration of click groups themselves | 456 | −4 | −16 to +4 |
-| End to end | 456 | 81 | +22 to +150 |
+| End to end | 456 | 82 | +22 to +150 |
 | Midpoint to midpoint | 456 | 92 | +31 to +161 |
 | Start to start when counts stay fixed within each whale | 327 | 65 | +14 to +122 |
 
@@ -41,7 +41,7 @@ and following starts to stay within a second across the two animals
 even if the two periods of either or both whales trade places. This
 screen is unchanged by the swap. It deliberately restricts the size
 of timing differences. **209 pairs in 62 bouts** on all 13 dates
-meet that condition. They give +44 ms (date interval +10 to +84 ms).
+meet that condition. They give +44 ms (date interval +11 to +84 ms).
 At 1.5 s the gain is +77 ms in 308 pairs. At 2 s it is +107 ms in
 345. The anchor tolerance remains one second. The extra date gives
 four eligible comparisons at 1 s and +38 ms.

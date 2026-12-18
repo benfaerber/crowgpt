@@ -35,3 +35,11 @@ def test_magpie_denominators():
     assert [v["n"] for v in data] == [80, 88, 46, 46]
     assert data[2]["comparisons"] == 95
     assert [v["score"] for v in data] == pytest.approx([0.52878, 0.67695, 0.73125, 0.70635], abs=1e-5)
+
+
+def test_coda_inventory():
+    data = f.whales.tables()
+    assert sum(q["day"] > 0 for q in data["items"]) == 456
+    assert len(data["items"]) == 465
+    assert sum(q["near"] for q in data["items"] if q["day"]) == 209
+    assert [round(1000 * (s["crossed"] - s["paired"])) for s in data["modes"]] == [102, 98, -4, 44]

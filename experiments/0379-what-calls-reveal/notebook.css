@@ -99,3 +99,65 @@ tr.dim td {color:var(--muted)}
  #bat-scores th {font-size:12px}
 }
 
+
+/* Timing of three codas by each whale */
+#wv-lab {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(272px,1fr);gap:24px;padding:25px 0 0;border-top:1px solid var(--line)}
+#wv-score,#wv-days {color:var(--muted);width:100%;display:block}
+#wv-score {height:178px;margin-bottom:5px}
+#wv-days {height:224px}
+#wv-lab>div:first-child {min-width:0}
+#wv-play {border-radius:5px;background:var(--ink);color:var(--inverse);padding:10px 16px;font-weight:700;min-width:116px}
+#wv-order button {font-size:14px;padding:9px 14px}
+.wv-tools,.wv-tools label {display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.wv-tools label {margin-left:auto}
+.wv-tools+p {margin-top:12px;max-width:70ch}
+#wv-change {border-radius:7px;background:var(--panel);padding:22px}
+#wv-gap {font-size:16px;min-height:3em}
+#wv-status {font-size:27px}
+#wv-label {margin-left:auto}
+#wv-lab th,#wv-lab td {font-size:15px;padding:8px 1px}
+#wv-lab table {margin:16px 0}
+#wv-lab tbody tr:last-child {font-weight:700}
+.wv-step {justify-content:space-between;align-items:baseline;margin-top:12px}
+#wv-bars {margin:20px 0}
+#wv-bars>div {display:grid;gap:12px;align-items:center;grid-template-columns:95px minmax(0,1fr) 74px;margin:10px 0;font-size:15px}
+#wv-bars .track {height:14px}
+#wv-bars .track b {background:var(--mate)}
+#wv-bars>div:last-child b {background:var(--bar)}
+#wv-bars>div>:last-child {text-align:right}
+#wv-case {max-width:100%;min-width:210px}
+#wv-days text,#wv-score text {font:13px Lato,Arial,sans-serif}
+#wv-days .strong,#wv-score .strong {font-weight:700}
+#wv-size {max-width:46ch}
+@media(max-width:960px){
+ #volumes {gap:15px}
+ header .issue {display:none}
+ #wv-label {margin:0}
+ #wv-lab {gap:16px}
+ #wv-order button {font-size:14px;padding:10px}
+}
+@media(max-width:790px){
+ #wv-lab {grid-template-columns:minmax(0,1fr)}
+ #wv-change {padding:18px}
+ #wv-gap {min-height:0}
+ #volumes {gap:11px;font-size:14px}
+ #wv-label {margin-left:auto}
+}
+@media(max-width:630px) {
+ header {flex-wrap:wrap;gap:9px;justify-content:center;padding:12px 0 0}
+ #volumes {width:100%;justify-content:space-around;gap:7px;margin:0}
+ #wv-label {margin-left:0}
+ #wv-play {min-width:96px;padding:11px;font-size:14px}
+ .wv-tools label {gap:4px}
+ #wv-speed {min-height:40px;padding:6px}
+ #wv-bars>div {grid-template-columns:85px minmax(0,1fr) 72px}
+}
+@media(max-width:395px){
+ #volumes {display:grid;grid-template-columns:repeat(3,1fr);gap:0 5px;justify-items:center}
+ #volumes a {padding:6px 1px}
+ .wv-tools label {font-size:0;gap:0}
+ #wv-case {min-width:0;width:100%}
+ #wv-order button {padding:9px 8px;font-size:13px}
+ .wv-step {gap:6px}
+}
+
