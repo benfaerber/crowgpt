@@ -1,0 +1,2063 @@
+{
+ "audit": {
+  "rate_totals": 34,
+  "ids": 33,
+  "repeated_ids": 1,
+  "D_positive": 30,
+  "acoustic": 26,
+  "size_conflicts": 2,
+  "few_D": 5,
+  "out_of_season": 4
+ },
+ "acoustic": {
+  "duty": {
+   "all": {
+    "pairs": 160,
+    "wins": 156,
+    "ties": 0,
+    "rank": 0.975
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 44,
+    "ties": 0,
+    "rank": 0.9565217391304348
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 9,
+    "fp": 1,
+    "accuracy": 0.9230769230769231,
+    "balanced": 0.91875,
+    "cut_range": [
+     0.5628868545238517,
+     0.5835377436786484
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.6500783683415867,
+    0.4997109613139204
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 23,
+    "ties": 0,
+    "rank": 0.9583333333333334
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 4,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 2,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 4,
+    "tail": 0.004884004884004884
+   }
+  },
+  "note": {
+   "all": {
+    "pairs": 160,
+    "wins": 142,
+    "ties": 0,
+    "rank": 0.8875
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 40,
+    "ties": 0,
+    "rank": 0.8695652173913043
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 8,
+    "fp": 2,
+    "accuracy": 0.8461538461538461,
+    "balanced": 0.8375,
+    "cut_range": [
+     0.04394444444444444,
+     0.04876328571428571
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.04953619047619048,
+    0.03914466666666667
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 22,
+    "ties": 0,
+    "rank": 0.9166666666666666
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 4,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 1,
+     "ties": 0,
+     "rank": 0.5
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 11,
+    "tail": 0.013431013431013432
+   }
+  },
+  "pause": {
+   "all": {
+    "pairs": 160,
+    "wins": 152,
+    "ties": 0,
+    "rank": 0.95
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 44,
+    "ties": 0,
+    "rank": 0.9565217391304348
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 8,
+    "fp": 1,
+    "accuracy": 0.8846153846153846,
+    "balanced": 0.86875,
+    "cut_range": [
+     -0.031362499999999995,
+     -0.027197
+    ]
+   },
+   "sign": -1,
+   "median": [
+    0.02684537037037037,
+    0.0404635
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 23,
+    "ties": 0,
+    "rank": 0.9583333333333334
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 4,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 2,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 9,
+     "ties": 0,
+     "rank": 0.9
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 12,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 4,
+    "tail": 0.004884004884004884
+   }
+  },
+  "n": {
+   "all": {
+    "pairs": 160,
+    "wins": 77,
+    "ties": 4,
+    "rank": 0.49375
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 20,
+    "ties": 1,
+    "rank": 0.44565217391304346
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 6,
+    "fp": 9,
+    "accuracy": 0.5,
+    "balanced": 0.51875,
+    "cut_range": [
+     5.0,
+     8.0
+    ]
+   },
+   "sign": 1,
+   "median": [
+    6.8,
+    6.9
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 15,
+    "ties": 1,
+    "rank": 0.6458333333333334
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 2,
+    "ties": 1,
+    "rank": 0.625
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 2,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 1,
+     "rank": 0.5416666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 205,
+    "tail": 0.2503052503052503
+   }
+  },
+  "call": {
+   "all": {
+    "pairs": 160,
+    "wins": 71,
+    "ties": 0,
+    "rank": 0.44375
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 19,
+    "ties": 0,
+    "rank": 0.41304347826086957
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 8,
+    "fp": 13,
+    "accuracy": 0.4230769230769231,
+    "balanced": 0.49375,
+    "cut_range": [
+     0.3672,
+     0.42062
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.50566,
+    0.5174799999999999
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 15,
+    "ties": 0,
+    "rank": 0.625
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 3,
+    "ties": 0,
+    "rank": 0.75
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 2,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 0,
+     "rank": 0.5
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 256,
+    "tail": 0.3125763125763126
+   }
+  },
+  "flock": {
+   "all": {
+    "pairs": 160,
+    "wins": 80,
+    "ties": 46,
+    "rank": 0.64375
+   },
+   "same_size": {
+    "pairs": 46,
+    "wins": 0,
+    "ties": 46,
+    "rank": 0.5
+   },
+   "held": {
+    "food": 10,
+    "hawk": 16,
+    "tp": 6,
+    "fp": 12,
+    "accuracy": 0.38461538461538464,
+    "balanced": 0.425,
+    "cut_range": [
+     -3.0,
+     -1.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    2.0,
+    2.0
+   ],
+   "same_month": {
+    "pairs": 24,
+    "wins": 20,
+    "ties": 4,
+    "rank": 0.9166666666666666
+   },
+   "same_month_size": {
+    "pairs": 4,
+    "wins": 0,
+    "ties": 4,
+    "rank": 0.5
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 2,
+     "pairs": 2,
+     "wins": 1,
+     "ties": 1,
+     "rank": 0.75
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 9,
+     "ties": 3,
+     "rank": 0.875
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 819,
+    "at_least": 8,
+    "tail": 0.009768009768009768
+   }
+  },
+  "month_in_sample": {
+   "food": 10,
+   "hawk": 16,
+   "tp": 8,
+   "fp": 2,
+   "accuracy": 0.8461538461538461,
+   "balanced": 0.8375
+  }
+ },
+ "counts": {
+  "per_bird": {
+   "all": {
+    "pairs": 288,
+    "wins": 268,
+    "ties": 0,
+    "rank": 0.9305555555555556
+   },
+   "same_size": {
+    "pairs": 68,
+    "wins": 66,
+    "ties": 0,
+    "rank": 0.9705882352941176
+   },
+   "held": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 14,
+    "fp": 5,
+    "accuracy": 0.7352941176470589,
+    "balanced": 0.7326388888888888,
+    "cut_range": [
+     -10.0,
+     -5.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    1.9444444444444446,
+    14.166666666666666
+   ]
+  },
+  "total": {
+   "all": {
+    "pairs": 288,
+    "wins": 283,
+    "ties": 1,
+    "rank": 0.984375
+   },
+   "same_size": {
+    "pairs": 68,
+    "wins": 66,
+    "ties": 0,
+    "rank": 0.9705882352941176
+   },
+   "held": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 15,
+    "fp": 1,
+    "accuracy": 0.8823529411764706,
+    "balanced": 0.8854166666666667,
+    "cut_range": [
+     -25.0,
+     -20.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    12.0,
+    86.0
+   ]
+  },
+  "D": {
+   "all": {
+    "pairs": 288,
+    "wins": 288,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "same_size": {
+    "pairs": 68,
+    "wins": 68,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "held": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 17,
+    "fp": 0,
+    "accuracy": 0.9705882352941176,
+    "balanced": 0.9722222222222222,
+    "cut_range": [
+     -17.0,
+     -14.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    3.0,
+    80.5
+   ]
+  },
+  "flock": {
+   "all": {
+    "pairs": 288,
+    "wins": 175,
+    "ties": 68,
+    "rank": 0.7256944444444444
+   },
+   "same_size": {
+    "pairs": 68,
+    "wins": 0,
+    "ties": 68,
+    "rank": 0.5
+   },
+   "held": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 11,
+    "fp": 3,
+    "accuracy": 0.7058823529411765,
+    "balanced": 0.7118055555555556,
+    "cut_range": [
+     -1.0,
+     -1.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    1.0,
+    2.0
+   ]
+  }
+ },
+ "season": {
+  "duty": {
+   "all": {
+    "pairs": 112,
+    "wins": 109,
+    "ties": 0,
+    "rank": 0.9732142857142857
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 25,
+    "ties": 0,
+    "rank": 0.9615384615384616
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 7,
+    "fp": 1,
+    "accuracy": 0.9090909090909091,
+    "balanced": 0.9017857142857143,
+    "cut_range": [
+     0.5628868545238517,
+     0.6263996594547575
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.6500783683415867,
+    0.4997109613139204
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "note": {
+   "all": {
+    "pairs": 112,
+    "wins": 100,
+    "ties": 0,
+    "rank": 0.8928571428571429
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 23,
+    "ties": 0,
+    "rank": 0.8846153846153846
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 7,
+    "fp": 4,
+    "accuracy": 0.7727272727272727,
+    "balanced": 0.7946428571428572,
+    "cut_range": [
+     0.04512666666666667,
+     0.04876328571428571
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.04953619047619048,
+    0.03912571428571429
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "pause": {
+   "all": {
+    "pairs": 112,
+    "wins": 105,
+    "ties": 0,
+    "rank": 0.9375
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 25,
+    "ties": 0,
+    "rank": 0.9615384615384616
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 6,
+    "fp": 0,
+    "accuracy": 0.9090909090909091,
+    "balanced": 0.875,
+    "cut_range": [
+     -0.027197,
+     -0.026914666666666663
+    ]
+   },
+   "sign": -1,
+   "median": [
+    0.02684537037037037,
+    0.039027000000000006
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 9,
+     "ties": 0,
+     "rank": 0.9
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 12,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "n": {
+   "all": {
+    "pairs": 112,
+    "wins": 54,
+    "ties": 3,
+    "rank": 0.4955357142857143
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 11,
+    "ties": 1,
+    "rank": 0.4423076923076923
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 7,
+    "fp": 10,
+    "accuracy": 0.5,
+    "balanced": 0.5803571428571428,
+    "cut_range": [
+     5.333333333333333,
+     6.2
+    ]
+   },
+   "sign": 1,
+   "median": [
+    6.8,
+    6.9
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 13,
+    "ties": 1,
+    "rank": 0.6136363636363636
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 1,
+    "ties": 1,
+    "rank": 0.5
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 1,
+     "rank": 0.5416666666666666
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 87,
+    "tail": 0.31868131868131866
+   }
+  },
+  "call": {
+   "all": {
+    "pairs": 112,
+    "wins": 51,
+    "ties": 0,
+    "rank": 0.45535714285714285
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 11,
+    "ties": 0,
+    "rank": 0.4230769230769231
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 7,
+    "fp": 11,
+    "accuracy": 0.45454545454545453,
+    "balanced": 0.5446428571428571,
+    "cut_range": [
+     0.37610000000000005,
+     0.42062
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.50566,
+    0.5174799999999999
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 13,
+    "ties": 0,
+    "rank": 0.5909090909090909
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 2,
+    "ties": 0,
+    "rank": 0.6666666666666666
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 0,
+     "rank": 0.5
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 105,
+    "tail": 0.38461538461538464
+   }
+  },
+  "flock": {
+   "all": {
+    "pairs": 112,
+    "wins": 60,
+    "ties": 26,
+    "rank": 0.6517857142857143
+   },
+   "same_size": {
+    "pairs": 26,
+    "wins": 0,
+    "ties": 26,
+    "rank": 0.5
+   },
+   "held": {
+    "food": 8,
+    "hawk": 14,
+    "tp": 4,
+    "fp": 10,
+    "accuracy": 0.36363636363636365,
+    "balanced": 0.39285714285714285,
+    "cut_range": [
+     -3.0,
+     -1.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    1.5,
+    2.0
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 19,
+    "ties": 3,
+    "rank": 0.9318181818181818
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 0,
+    "ties": 3,
+    "rank": 0.5
+   },
+   "months": {
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 9,
+     "ties": 3,
+     "rank": 0.875
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 4,
+    "tail": 0.014652014652014652
+   }
+  },
+  "month_in_sample": {
+   "food": 8,
+   "hawk": 14,
+   "tp": 7,
+   "fp": 2,
+   "accuracy": 0.8636363636363636,
+   "balanced": 0.8660714285714286
+  }
+ },
+ "no_conflict": {
+  "duty": {
+   "all": {
+    "pairs": 140,
+    "wins": 136,
+    "ties": 0,
+    "rank": 0.9714285714285714
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 38,
+    "ties": 0,
+    "rank": 0.95
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 9,
+    "fp": 1,
+    "accuracy": 0.9166666666666666,
+    "balanced": 0.9142857142857144,
+    "cut_range": [
+     0.5628868545238517,
+     0.5835377436786484
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.6500783683415867,
+    0.4997109613139204
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "note": {
+   "all": {
+    "pairs": 140,
+    "wins": 124,
+    "ties": 0,
+    "rank": 0.8857142857142857
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 34,
+    "ties": 0,
+    "rank": 0.85
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 8,
+    "fp": 4,
+    "accuracy": 0.75,
+    "balanced": 0.7571428571428571,
+    "cut_range": [
+     0.04394444444444444,
+     0.04876328571428571
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.04953619047619048,
+    0.03912571428571429
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 11,
+     "ties": 0,
+     "rank": 0.9166666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "pause": {
+   "all": {
+    "pairs": 140,
+    "wins": 132,
+    "ties": 0,
+    "rank": 0.9428571428571428
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 38,
+    "ties": 0,
+    "rank": 0.95
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 8,
+    "fp": 1,
+    "accuracy": 0.875,
+    "balanced": 0.8642857142857143,
+    "cut_range": [
+     -0.031362499999999995,
+     -0.027197
+    ]
+   },
+   "sign": -1,
+   "median": [
+    0.02684537037037037,
+    0.039027000000000006
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 21,
+    "ties": 0,
+    "rank": 0.9545454545454546
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 3,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 9,
+     "ties": 0,
+     "rank": 0.9
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 12,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 3,
+    "tail": 0.01098901098901099
+   }
+  },
+  "n": {
+   "all": {
+    "pairs": 140,
+    "wins": 66,
+    "ties": 4,
+    "rank": 0.4857142857142857
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 16,
+    "ties": 1,
+    "rank": 0.4125
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 8,
+    "fp": 11,
+    "accuracy": 0.4583333333333333,
+    "balanced": 0.5071428571428571,
+    "cut_range": [
+     5.0,
+     6.2
+    ]
+   },
+   "sign": 1,
+   "median": [
+    6.8,
+    6.9
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 13,
+    "ties": 1,
+    "rank": 0.6136363636363636
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 1,
+    "ties": 1,
+    "rank": 0.5
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 1,
+     "rank": 0.5416666666666666
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 87,
+    "tail": 0.31868131868131866
+   }
+  },
+  "call": {
+   "all": {
+    "pairs": 140,
+    "wins": 63,
+    "ties": 0,
+    "rank": 0.45
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 16,
+    "ties": 0,
+    "rank": 0.4
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 8,
+    "fp": 11,
+    "accuracy": 0.4583333333333333,
+    "balanced": 0.5071428571428571,
+    "cut_range": [
+     0.3672,
+     0.42062
+    ]
+   },
+   "sign": 1,
+   "median": [
+    0.50566,
+    0.5174799999999999
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 13,
+    "ties": 0,
+    "rank": 0.5909090909090909
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 2,
+    "ties": 0,
+    "rank": 0.6666666666666666
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 7,
+     "ties": 0,
+     "rank": 0.7
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 6,
+     "ties": 0,
+     "rank": 0.5
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 105,
+    "tail": 0.38461538461538464
+   }
+  },
+  "flock": {
+   "all": {
+    "pairs": 140,
+    "wins": 68,
+    "ties": 40,
+    "rank": 0.6285714285714286
+   },
+   "same_size": {
+    "pairs": 40,
+    "wins": 0,
+    "ties": 40,
+    "rank": 0.5
+   },
+   "held": {
+    "food": 10,
+    "hawk": 14,
+    "tp": 8,
+    "fp": 10,
+    "accuracy": 0.5,
+    "balanced": 0.5428571428571429,
+    "cut_range": [
+     -3.0,
+     -2.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    2.0,
+    2.0
+   ],
+   "same_month": {
+    "pairs": 22,
+    "wins": 19,
+    "ties": 3,
+    "rank": 0.9318181818181818
+   },
+   "same_month_size": {
+    "pairs": 3,
+    "wins": 0,
+    "ties": 3,
+    "rank": 0.5
+   },
+   "months": {
+    "April": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "December": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "February": {
+     "food": 5,
+     "hawk": 2,
+     "pairs": 10,
+     "wins": 10,
+     "ties": 0,
+     "rank": 1.0
+    },
+    "March": {
+     "food": 1,
+     "hawk": 12,
+     "pairs": 12,
+     "wins": 9,
+     "ties": 3,
+     "rank": 0.875
+    },
+    "May": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    },
+    "November": {
+     "food": 1,
+     "hawk": 0,
+     "pairs": 0
+    }
+   },
+   "reference": {
+    "arrangements": 273,
+    "at_least": 4,
+    "tail": 0.014652014652014652
+   }
+  },
+  "month_in_sample": {
+   "food": 10,
+   "hawk": 14,
+   "tp": 9,
+   "fp": 2,
+   "accuracy": 0.875,
+   "balanced": 0.8785714285714286
+  }
+ },
+ "unique": {
+  "per_bird": {
+   "all": {
+    "pairs": 255,
+    "wins": 237,
+    "ties": 0,
+    "rank": 0.9294117647058824
+   },
+   "same_size": {
+    "pairs": 65,
+    "wins": 63,
+    "ties": 0,
+    "rank": 0.9692307692307692
+   },
+   "held": {
+    "food": 17,
+    "hawk": 15,
+    "tp": 11,
+    "fp": 5,
+    "accuracy": 0.65625,
+    "balanced": 0.6568627450980392,
+    "cut_range": [
+     -10.0,
+     -2.6666666666666665
+    ]
+   },
+   "sign": -1,
+   "median": [
+    1.6666666666666667,
+    14.166666666666666
+   ]
+  },
+  "total": {
+   "all": {
+    "pairs": 255,
+    "wins": 250,
+    "ties": 1,
+    "rank": 0.9823529411764705
+   },
+   "same_size": {
+    "pairs": 65,
+    "wins": 63,
+    "ties": 0,
+    "rank": 0.9692307692307692
+   },
+   "held": {
+    "food": 17,
+    "hawk": 15,
+    "tp": 14,
+    "fp": 1,
+    "accuracy": 0.875,
+    "balanced": 0.8784313725490196,
+    "cut_range": [
+     -25.0,
+     -20.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    10.0,
+    86.0
+   ]
+  },
+  "D": {
+   "all": {
+    "pairs": 255,
+    "wins": 255,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "same_size": {
+    "pairs": 65,
+    "wins": 65,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "held": {
+    "food": 17,
+    "hawk": 15,
+    "tp": 16,
+    "fp": 0,
+    "accuracy": 0.96875,
+    "balanced": 0.9705882352941176,
+    "cut_range": [
+     -17.0,
+     -14.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    3.0,
+    77.0
+   ]
+  },
+  "flock": {
+   "all": {
+    "pairs": 255,
+    "wins": 145,
+    "ties": 65,
+    "rank": 0.696078431372549
+   },
+   "same_size": {
+    "pairs": 65,
+    "wins": 0,
+    "ties": 65,
+    "rank": 0.5
+   },
+   "held": {
+    "food": 17,
+    "hawk": 15,
+    "tp": 10,
+    "fp": 3,
+    "accuracy": 0.6875,
+    "balanced": 0.6941176470588235,
+    "cut_range": [
+     -1.0,
+     -1.0
+    ]
+   },
+   "sign": -1,
+   "median": [
+    1.0,
+    2.0
+   ]
+  }
+ },
+ "passes": true,
+ "D_followup": {
+  "D_totals": [
+   98,
+   1359
+  ],
+  "totals": [
+   235,
+   1591
+  ],
+  "food": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   6,
+   7,
+   13,
+   13,
+   14,
+   14,
+   17
+  ],
+  "hawk": [
+   23,
+   28,
+   35,
+   50,
+   53,
+   62,
+   74,
+   77,
+   84,
+   85,
+   110,
+   123,
+   125,
+   131,
+   134,
+   165
+  ],
+  "worst_gap": 6,
+  "best_midpoint": 20.0,
+  "share": {
+   "all": {
+    "pairs": 288,
+    "wins": 195,
+    "ties": 4,
+    "rank": 0.6840277777777778
+   },
+   "held_site": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 9,
+    "fp": 1,
+    "accuracy": 0.7058823529411765,
+    "balanced": 0.71875,
+    "cut_range": [
+     -0.6,
+     -0.5
+    ]
+   },
+   "held_size": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 9,
+    "fp": 1,
+    "accuracy": 0.7058823529411765,
+    "balanced": 0.71875,
+    "cut_range": [
+     -0.6,
+     -0.5
+    ]
+   },
+   "1": {
+    "pairs": 1,
+    "wins": 1,
+    "ties": 0
+   },
+   "1.25": {
+    "pairs": 6,
+    "wins": 6,
+    "ties": 0
+   },
+   "2": {
+    "pairs": 19,
+    "wins": 19,
+    "ties": 0
+   }
+  },
+  "D_per_min_bird": {
+   "all": {
+    "pairs": 288,
+    "wins": 281,
+    "ties": 1,
+    "rank": 0.9774305555555556
+   },
+   "held_site": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 16,
+    "fp": 0,
+    "accuracy": 0.9411764705882353,
+    "balanced": 0.9444444444444444,
+    "cut_range": [
+     -2.3333333333333335,
+     -2.3333333333333335
+    ]
+   },
+   "held_size": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 16,
+    "fp": 0,
+    "accuracy": 0.9411764705882353,
+    "balanced": 0.9444444444444444,
+    "cut_range": [
+     -2.3333333333333335,
+     -2.3333333333333335
+    ]
+   },
+   "1": {
+    "pairs": 1,
+    "wins": 1,
+    "ties": 0
+   },
+   "1.25": {
+    "pairs": 6,
+    "wins": 6,
+    "ties": 0
+   },
+   "2": {
+    "pairs": 19,
+    "wins": 17,
+    "ties": 0
+   }
+  },
+  "total": {
+   "all": {
+    "pairs": 288,
+    "wins": 283,
+    "ties": 1,
+    "rank": 0.984375
+   },
+   "held_site": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 15,
+    "fp": 1,
+    "accuracy": 0.8823529411764706,
+    "balanced": 0.8854166666666667,
+    "cut_range": [
+     -25.0,
+     -20.0
+    ]
+   },
+   "held_size": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 15,
+    "fp": 1,
+    "accuracy": 0.8823529411764706,
+    "balanced": 0.8854166666666667,
+    "cut_range": [
+     -25.0,
+     -20.0
+    ]
+   },
+   "1": {
+    "pairs": 1,
+    "wins": 0,
+    "ties": 1
+   },
+   "1.25": {
+    "pairs": 6,
+    "wins": 3,
+    "ties": 1
+   },
+   "2": {
+    "pairs": 19,
+    "wins": 15,
+    "ties": 1
+   }
+  },
+  "D": {
+   "all": {
+    "pairs": 288,
+    "wins": 288,
+    "ties": 0,
+    "rank": 1.0
+   },
+   "held_site": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 17,
+    "fp": 0,
+    "accuracy": 0.9705882352941176,
+    "balanced": 0.9722222222222222,
+    "cut_range": [
+     -17.0,
+     -14.0
+    ]
+   },
+   "held_size": {
+    "food": 18,
+    "hawk": 16,
+    "tp": 17,
+    "fp": 0,
+    "accuracy": 0.9705882352941176,
+    "balanced": 0.9722222222222222,
+    "cut_range": [
+     -17.0,
+     -14.0
+    ]
+   },
+   "1": {
+    "pairs": 1,
+    "wins": 1,
+    "ties": 0
+   },
+   "1.25": {
+    "pairs": 6,
+    "wins": 6,
+    "ties": 0
+   },
+   "2": {
+    "pairs": 19,
+    "wins": 19,
+    "ties": 0
+   }
+  },
+  "mid_site": {
+   "food": 18,
+   "hawk": 16,
+   "tp": 18,
+   "fp": 0,
+   "accuracy": 1.0,
+   "balanced": 1.0,
+   "range": [
+    18.5,
+    22.5
+   ]
+  },
+  "mid_flock": {
+   "food": 18,
+   "hawk": 16,
+   "tp": 18,
+   "fp": 1,
+   "accuracy": 0.9705882352941176,
+   "balanced": 0.96875,
+   "range": [
+    18.5,
+    26.0
+   ]
+  }
+ }
+}
