@@ -1,0 +1,366 @@
+{
+ "groups": [
+  {
+   "primary": {
+    "n": 888,
+    "residual": 788.0,
+    "two": 743.0,
+    "entropy": 498.0,
+    "rms": 722.0,
+    "normalize": 796.0,
+    "duration": 404.5
+   },
+   "unpaired": {
+    "n1": 948,
+    "n2": 1142,
+    "true": 925,
+    "false": 139,
+    "auc": 0.8715795813104554
+   },
+   "same_file": {
+    "n": 71,
+    "residual": 64.0,
+    "two": 62.0,
+    "entropy": 38.0,
+    "rms": 53.0,
+    "normalize": 65.0,
+    "duration": 32.0
+   },
+   "same_day": {
+    "n": 361,
+    "residual": 325.0,
+    "two": 307.0,
+    "entropy": 196.0,
+    "rms": 295.0,
+    "normalize": 332.0,
+    "duration": 158.5
+   },
+   "half_or_more": {
+    "n": 703,
+    "residual": 629.0,
+    "two": 593.0,
+    "entropy": 388.0,
+    "rms": 587.0,
+    "normalize": 636.0,
+    "duration": 318.5
+   },
+   "less_than_half": {
+    "n": 185,
+    "residual": 159.0,
+    "two": 150.0,
+    "entropy": 110.0,
+    "rms": 135.0,
+    "normalize": 160.0,
+    "duration": 86.0
+   },
+   "same_speaker": {
+    "n": 341,
+    "residual": 306.0,
+    "two": 292.0,
+    "entropy": 188.0,
+    "rms": 289.0,
+    "normalize": 308.0,
+    "duration": 166.5
+   },
+   "close_length": {
+    "n": 656,
+    "residual": 579.0,
+    "two": 545.0,
+    "entropy": 367.0,
+    "rms": 535.0,
+    "normalize": 581.0,
+    "duration": 315.5
+   },
+   "by_day": [
+    {
+     "n": 198,
+     "residual": 178.0,
+     "two": 167.0,
+     "entropy": 108.0,
+     "rms": 156.0,
+     "normalize": 178.0,
+     "duration": 95.5
+    },
+    {
+     "n": 165,
+     "residual": 149.0,
+     "two": 142.0,
+     "entropy": 96.0,
+     "rms": 134.0,
+     "normalize": 151.0,
+     "duration": 79.5
+    },
+    {
+     "n": 142,
+     "residual": 120.0,
+     "two": 116.0,
+     "entropy": 70.0,
+     "rms": 122.0,
+     "normalize": 122.0,
+     "duration": 62.5
+    },
+    {
+     "n": 98,
+     "residual": 84.0,
+     "two": 79.0,
+     "entropy": 52.0,
+     "rms": 80.0,
+     "normalize": 85.0,
+     "duration": 44.5
+    },
+    {
+     "n": 126,
+     "residual": 116.0,
+     "two": 107.0,
+     "entropy": 75.0,
+     "rms": 100.0,
+     "normalize": 116.0,
+     "duration": 60.0
+    },
+    {
+     "n": 135,
+     "residual": 120.0,
+     "two": 109.0,
+     "entropy": 82.0,
+     "rms": 114.0,
+     "normalize": 121.0,
+     "duration": 53.5
+    },
+    {
+     "n": 8,
+     "residual": 7.0,
+     "two": 7.0,
+     "entropy": 2.0,
+     "rms": 7.0,
+     "normalize": 7.0,
+     "duration": 4.0
+    },
+    {
+     "n": 7,
+     "residual": 7.0,
+     "two": 7.0,
+     "entropy": 7.0,
+     "rms": 5.0,
+     "normalize": 7.0,
+     "duration": 3.5
+    },
+    {
+     "n": 9,
+     "residual": 7.0,
+     "two": 9.0,
+     "entropy": 6.0,
+     "rms": 4.0,
+     "normalize": 9.0,
+     "duration": 1.5
+    }
+   ]
+  },
+  {
+   "primary": {
+    "n": 728,
+    "residual": 628.0,
+    "two": 609.0,
+    "entropy": 409.0,
+    "rms": 548.0,
+    "normalize": 632.0,
+    "duration": 329.5
+   },
+   "unpaired": {
+    "n1": 933,
+    "n2": 1007,
+    "true": 733,
+    "false": 120,
+    "auc": 0.8543677643419961
+   },
+   "same_file": {
+    "n": 106,
+    "residual": 95.0,
+    "two": 90.0,
+    "entropy": 54.0,
+    "rms": 80.0,
+    "normalize": 96.0,
+    "duration": 35.0
+   },
+   "same_day": {
+    "n": 473,
+    "residual": 412.0,
+    "two": 404.0,
+    "entropy": 261.0,
+    "rms": 358.0,
+    "normalize": 413.0,
+    "duration": 208.5
+   },
+   "half_or_more": {
+    "n": 607,
+    "residual": 525.0,
+    "two": 511.0,
+    "entropy": 345.0,
+    "rms": 469.0,
+    "normalize": 531.0,
+    "duration": 283.0
+   },
+   "less_than_half": {
+    "n": 121,
+    "residual": 103.0,
+    "two": 98.0,
+    "entropy": 64.0,
+    "rms": 79.0,
+    "normalize": 101.0,
+    "duration": 46.5
+   },
+   "same_speaker": {
+    "n": 348,
+    "residual": 302.0,
+    "two": 287.0,
+    "entropy": 193.0,
+    "rms": 271.0,
+    "normalize": 305.0,
+    "duration": 151.5
+   },
+   "close_length": {
+    "n": 431,
+    "residual": 373.0,
+    "two": 363.0,
+    "entropy": 242.0,
+    "rms": 328.0,
+    "normalize": 376.0,
+    "duration": 197.5
+   },
+   "by_day": [
+    {
+     "n": 390,
+     "residual": 343.0,
+     "two": 328.0,
+     "entropy": 212.0,
+     "rms": 304.0,
+     "normalize": 347.0,
+     "duration": 174.5
+    },
+    {
+     "n": 300,
+     "residual": 251.0,
+     "two": 249.0,
+     "entropy": 169.0,
+     "rms": 216.0,
+     "normalize": 250.0,
+     "duration": 139.0
+    },
+    {
+     "n": 38,
+     "residual": 34.0,
+     "two": 32.0,
+     "entropy": 28.0,
+     "rms": 28.0,
+     "normalize": 35.0,
+     "duration": 16.0
+    }
+   ]
+  },
+  {
+   "primary": {
+    "n": 21,
+    "residual": 17.0,
+    "two": 15.0,
+    "entropy": 14.0,
+    "rms": 11.0,
+    "normalize": 19.0,
+    "duration": 10.5
+   },
+   "unpaired": {
+    "n1": 1017,
+    "n2": 21,
+    "true": 10,
+    "false": 74,
+    "auc": 0.8299386617970689
+   },
+   "same_file": {
+    "n": 18,
+    "residual": 15.0,
+    "two": 13.0,
+    "entropy": 12.0,
+    "rms": 10.0,
+    "normalize": 17.0,
+    "duration": 9.0
+   },
+   "same_day": {
+    "n": 21,
+    "residual": 17.0,
+    "two": 15.0,
+    "entropy": 14.0,
+    "rms": 11.0,
+    "normalize": 19.0,
+    "duration": 10.5
+   },
+   "half_or_more": {
+    "n": 16,
+    "residual": 13.0,
+    "two": 12.0,
+    "entropy": 10.0,
+    "rms": 10.0,
+    "normalize": 14.0,
+    "duration": 9.0
+   },
+   "less_than_half": {
+    "n": 5,
+    "residual": 4.0,
+    "two": 3.0,
+    "entropy": 4.0,
+    "rms": 1.0,
+    "normalize": 5.0,
+    "duration": 1.5
+   },
+   "same_speaker": {
+    "n": 10,
+    "residual": 7.0,
+    "two": 8.0,
+    "entropy": 5.0,
+    "rms": 5.0,
+    "normalize": 9.0,
+    "duration": 5.0
+   },
+   "close_length": {
+    "n": 16,
+    "residual": 12.0,
+    "two": 11.0,
+    "entropy": 9.0,
+    "rms": 8.0,
+    "normalize": 14.0,
+    "duration": 8.5
+   },
+   "by_day": [
+    {
+     "n": 7,
+     "residual": 4.0,
+     "two": 6.0,
+     "entropy": 5.0,
+     "rms": 3.0,
+     "normalize": 6.0,
+     "duration": 3.0
+    },
+    {
+     "n": 6,
+     "residual": 5.0,
+     "two": 5.0,
+     "entropy": 3.0,
+     "rms": 5.0,
+     "normalize": 5.0,
+     "duration": 2.0
+    },
+    {
+     "n": 8,
+     "residual": 8.0,
+     "two": 4.0,
+     "entropy": 6.0,
+     "rms": 3.0,
+     "normalize": 8.0,
+     "duration": 5.5
+    }
+   ]
+  }
+ ],
+ "examples": [
+  2172,
+  2901
+ ],
+ "passes": true
+}
