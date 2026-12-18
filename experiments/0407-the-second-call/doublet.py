@@ -16,24 +16,26 @@ ORDER = ("neither", "late", "early", "both")
 COEFFICIENT = np.array([1.0, -1.0, -1.0, 1.0])
 
 
-def exposure(d, step):
-    """Immediately neighboring slots with no other assigned playback nearby."""
+def exposure(d, step, distance=1):
+    """Two slots with no other assigned playback nearby."""
+    if not isinstance(distance, int) or distance < 1:
+        raise ValueError(distance)
     n = len(d["time"])
     past = int(2 / step)
     future = int(0.8 / step)
-    a = np.arange(past, n - 1 - future)
+    a = np.arange(past, n - distance - future)
     left = a - past
-    right = a + 1 + future
+    right = a + distance + future
     keep = d["piece"][left] == d["piece"][right]
     keep &= d["time"][left] // 90_000_000 == d["time"][right] // 90_000_000
     # Require coverage in the same held-out portion for all slots of the history.
     unanimous = np.ones(len(a), bool)
     confirmed = np.ones(len(a), bool)
-    for j in range(-past, 2 + future):
+    for j in range(-past, distance + 1 + future):
         ii = a + j
         keep &= d["score"][ii] & (d["support"][ii] > 0)
         sound = d["pred"][ii]
-        if j not in (0, 1):
+        if j not in (0, distance):
             keep &= ~sound
         unanimous &= (d["support"][ii] >= 2) & (
             (d["votes"][ii] == 0) | (d["votes"][ii] == d["support"][ii])
@@ -42,9 +44,9 @@ def exposure(d, step):
     i = a[keep]
     return {
         "a": d["time"][i],
-        "b": d["time"][i + 1],
+        "b": d["time"][i + distance],
         "segment": d["segment"][i],
-        "group": 2 * d["pred"][i].astype(int) + d["pred"][i + 1].astype(int),
+        "group": 2 * d["pred"][i].astype(int) + d["pred"][i + distance].astype(int),
         "unanimous": unanimous[keep],
         "confirmed": confirmed[keep],
     }
@@ -55,7 +57,7 @@ def count(t, starts, lower, upper):
     return np.searchsorted(t, starts + upper) - np.searchsorted(t, starts + lower)
 
 
-def responses(slots, t, segment, bird, day):
+def responses(slots, t, segment, bird, day, augment=None):
     """No exclusion based on the listener's answer to either slot."""
     rows = []
     for g in np.unique(slots["segment"]):
@@ -79,6 +81,8 @@ def responses(slots, t, segment, bird, day):
         d["from250"] = count(y, b, 250_000, 800_001)
         for start, end in [(100, 300), (300, 500), (500, 800)]:
             d["bin" + str(start)] = count(y, b, 1000 * start, 1000 * end + (end == 800))
+        if augment is not None:
+            augment(d, y)
         rows.append(d)
     if not rows:
         return {}

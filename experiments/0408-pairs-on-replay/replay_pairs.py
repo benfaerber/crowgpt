@@ -27,6 +27,7 @@ class Day:
     confirmed: np.ndarray
     replies: np.ndarray
     clean: np.ndarray
+    observed_before: np.ndarray | None = None
 
 
 def available(d, mask, left, right):
@@ -39,7 +40,7 @@ def available(d, mask, left, right):
     return (i >= 0) & (j < len(t)) & (g[i] == g[np.minimum(j, len(g) - 1)])
 
 
-def assign(x, y, which, speaker, recipient, ix, line):
+def assign(x, y, which, speaker, recipient, ix, line, separation=500_000):
     mx = x["day"] == which
     my = y["day"] == which
     rows = np.flatnonzero(mx & (x["side"] == speaker))
@@ -49,12 +50,13 @@ def assign(x, y, which, speaker, recipient, ix, line):
     prev = np.r_[10**15, np.diff(t)]
     gap = np.r_[np.diff(t), 10**15]
     length = (x["end"] - x["t"])[rows]
-    both = (gap >= 400_000) & (gap <= 600_000) & (np.roll(gap, -1) > 800_000)
-    solo = gap > 1_400_000
+    both = (gap >= separation - 100_000) & (gap <= separation + 100_000) & (np.roll(gap, -1) > 800_000)
+    clearance = separation + 900_000
+    solo = gap > clearance
     # Use the actual projected spacing for A-only comparisons.
     delay = np.where(both, np.roll(start, -1) - start, 0)
-    end = np.where(both, t + gap + 800_000, t + 1_400_000)
-    replay_end = np.where(both, start + delay + 800_000, start + 1_400_100)
+    end = np.where(both, t + gap + 800_000, t + clearance)
+    replay_end = np.where(both, start + delay + 800_000, start + clearance + 100)
     ok = (
         (prev >= 2_000_000)
         & available(x, mx, t - 2_000_000, end)
@@ -67,12 +69,26 @@ def assign(x, y, which, speaker, recipient, ix, line):
     filtered = replies
     if len(other) and len(replies):
         filtered = replies[abs(replies - other[B.a.nearest(replies, other)]) > 100_000]
+    run_times = y["t"][my]
+    g = y["segment"][my]
+    ref = np.clip(np.searchsorted(run_times, start), 0, len(g) - 1)
+    first = np.searchsorted(g, g[ref])
     return Day(
-        t, delay, length, np.roll(length, -1), start, solo & ok, both & ok, confirmed, replies, filtered
+        t,
+        delay,
+        length,
+        np.roll(length, -1),
+        start,
+        solo & ok,
+        both & ok,
+        confirmed,
+        replies,
+        filtered,
+        start - run_times[first],
     )
 
 
-def read():
+def read(separation=500_000):
     design, listener, _, _ = B.audit.sd.load()
     stats = json.loads((B.HERE / "results.json").read_text())["sessions"]
     data = {}
@@ -87,7 +103,7 @@ def read():
             ix = ids["original"]
         speaker = list(x["names"]).index(who)
         data[k] = [
-            assign(x, y, int(day), speaker, listener[k], ix, u["line"])
+            assign(x, y, int(day), speaker, listener[k], ix, u["line"], separation)
             for day, u in stats[str(k)]["aligned"]["days"].items()
             if u["line"] is not None
         ]
