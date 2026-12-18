@@ -1,0 +1,1657 @@
+{
+ "candidates": 74,
+ "all": {
+  "listeners": 10,
+  "tests": 23,
+  "effect": 0.09049077574858924,
+  "positive": 7,
+  "positive_events": 15,
+  "listener_id": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "by_listener": [
+   0.1828050145591375,
+   0.32563169544237075,
+   0.44330780922784396,
+   -0.21365166025601554,
+   0.05612603243028316,
+   -0.05441463146893566,
+   0.15782668908815867,
+   -0.07835184139531959,
+   0.0308586256231336,
+   0.05477002423523566
+  ],
+  "symmetric": 1024,
+  "at_least": 91,
+  "tail": 0.0888671875,
+  "before_after": [
+   [
+    0.4955443062328332,
+    0.6497344740586714
+   ],
+   [
+    0.4616165735035464,
+    0.5253159655807953
+   ]
+  ],
+  "n_by_kind": [
+   [
+    1042,
+    1117
+   ],
+   [
+    2330,
+    2415
+   ]
+  ],
+  "families": {
+   "alarm": {
+    "effect": 0.29243133779576547,
+    "listeners": 3,
+    "events": 3
+   },
+   "bond": {
+    "effect": -0.007076781081563931,
+    "listeners": 6,
+    "events": 6
+   },
+   "conflict": {
+    "effect": -0.024902122396011882,
+    "listeners": 7,
+    "events": 7
+   },
+   "contact": {
+    "effect": 0.09028701809613512,
+    "listeners": 5,
+    "events": 7
+   }
+  },
+  "records": [
+   {
+    "bird": 1,
+    "tasks": [
+     "TU",
+     "TE",
+     "BE"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI",
+     "NE"
+    ],
+    "difference": 0.12997441258310816
+   },
+   {
+    "bird": 1,
+    "tasks": [
+     "BE",
+     "DC",
+     "AG"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "TH",
+     "NE"
+    ],
+    "difference": 0.23563561653516685
+   },
+   {
+    "bird": 3,
+    "tasks": [
+     "DC",
+     "TH",
+     "LT"
+    ],
+    "related": [
+     "TU"
+    ],
+    "other": [
+     "AG",
+     "DI",
+     "WH",
+     "NE"
+    ],
+    "difference": 0.32563169544237075
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "NE",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "AG",
+     "DI"
+    ],
+    "difference": 0.3167859952744916
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "WH",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "LT"
+    ],
+    "difference": 0.5698296231811963
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "BE",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "TU",
+     "AG",
+     "DI"
+    ],
+    "difference": -0.03569074488878743
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "SO",
+     "DI",
+     "TE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "TU",
+     "NE"
+    ],
+    "difference": -0.33452380952380945
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "DI",
+     "TE",
+     "NE"
+    ],
+    "related": [
+     "DC",
+     "LT"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": -0.2707404263554497
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TU",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT",
+     "TE"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": 0.1475061703002879
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "DC",
+     "WH",
+     "TE"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TH",
+     "AG",
+     "DI"
+    ],
+    "difference": 0.033231217707024197
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "WH",
+     "TE",
+     "TH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": 0.185959595959596
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TH",
+     "AG",
+     "LT"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "NE"
+    ],
+    "difference": -0.14219285424577544
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TE",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "WH",
+     "NE"
+    ],
+    "difference": -0.018167305236270748
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TU",
+     "DI",
+     "TH"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "WH",
+     "NE"
+    ],
+    "difference": -0.18160419862364952
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "AG",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT"
+    ],
+    "difference": 0.036527609453113286
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "TH",
+     "DI",
+     "BE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "NE"
+    ],
+    "difference": 0.23538983044004566
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "DC",
+     "WH",
+     "LT"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TU",
+     "AG"
+    ],
+    "difference": 0.08026354773627165
+   },
+   {
+    "bird": 9,
+    "tasks": [
+     "LT",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": -0.07835184139531959
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "SO",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "LT",
+     "TU",
+     "TH"
+    ],
+    "difference": 0.2931876078217542
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "AG",
+     "NE",
+     "LT"
+    ],
+    "related": [
+     "WH"
+    ],
+    "other": [
+     "TU",
+     "TH"
+    ],
+    "difference": -0.23147035657548698
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "DC",
+     "AG",
+     "SO"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "NE"
+    ],
+    "difference": 0.03378040875467095
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "BE",
+     "LT",
+     "WH"
+    ],
+    "related": [
+     "TE"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "DI"
+    ],
+    "difference": 0.055851623872554323
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "LT",
+     "WH",
+     "TH"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DI"
+    ],
+    "difference": 0.0746780400784817
+   }
+  ],
+  "during": {
+   "tests": 23,
+   "means": [
+    [
+     0.4955443062328332,
+     0.670826701546391,
+     0.6497344740586714
+    ],
+    [
+     0.4616165735035464,
+     0.46063362141926867,
+     0.5253159655807953
+    ]
+   ]
+  }
+ },
+ "compare": {
+  "maps": 1260,
+  "at_least": 101,
+  "support_range": [
+   7,
+   14,
+   12,
+   31
+  ],
+  "highest": [
+   {
+    "listeners": 11,
+    "tests": 22,
+    "effect": 0.2111869422452358,
+    "groups": [
+     [
+      "TU",
+      "TH",
+      "NE"
+     ],
+     [
+      "DC",
+      "LT"
+     ],
+     [
+      "TE",
+      "DI"
+     ],
+     [
+      "AG",
+      "WH"
+     ]
+    ]
+   },
+   {
+    "listeners": 10,
+    "tests": 24,
+    "effect": 0.2010734586651839,
+    "groups": [
+     [
+      "TE",
+      "TU",
+      "NE"
+     ],
+     [
+      "DC",
+      "LT"
+     ],
+     [
+      "TH",
+      "DI"
+     ],
+     [
+      "AG",
+      "WH"
+     ]
+    ]
+   },
+   {
+    "listeners": 11,
+    "tests": 20,
+    "effect": 0.1748008870158769,
+    "groups": [
+     [
+      "LT",
+      "TH",
+      "DI"
+     ],
+     [
+      "DC",
+      "TE"
+     ],
+     [
+      "TU",
+      "NE"
+     ],
+     [
+      "AG",
+      "WH"
+     ]
+    ]
+   },
+   {
+    "listeners": 12,
+    "tests": 27,
+    "effect": 0.17378143750060634,
+    "groups": [
+     [
+      "DC",
+      "LT",
+      "TE"
+     ],
+     [
+      "TU",
+      "NE"
+     ],
+     [
+      "TH",
+      "DI"
+     ],
+     [
+      "AG",
+      "WH"
+     ]
+    ]
+   },
+   {
+    "listeners": 12,
+    "tests": 26,
+    "effect": 0.1695096139851848,
+    "groups": [
+     [
+      "TE",
+      "AG",
+      "WH"
+     ],
+     [
+      "DC",
+      "LT"
+     ],
+     [
+      "TU",
+      "NE"
+     ],
+     [
+      "TH",
+      "DI"
+     ]
+    ]
+   }
+  ]
+ },
+ "first": {
+  "listeners": 10,
+  "tests": 20,
+  "effect": 0.07942914099223981,
+  "positive": 6,
+  "positive_events": 9,
+  "listener_id": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "by_listener": [
+   0.2836274233013364,
+   0.31402724951089017,
+   0.5,
+   -0.2282677010692001,
+   -0.10931062901787182,
+   -0.13000538763031122,
+   0.14545586828025253,
+   0.0244200244200245,
+   -0.09826663282545642,
+   0.09261119495273423
+  ],
+  "symmetric": 1024,
+  "at_least": 160,
+  "tail": 0.15625,
+  "before_after": [
+   [
+    0.5200126746195894,
+    0.6938344134335005
+   ],
+   [
+    0.4475940519299956,
+    0.5419866497516668
+   ]
+  ],
+  "n_by_kind": [
+   [
+    554,
+    678
+   ],
+   [
+    1142,
+    1496
+   ]
+  ],
+  "families": {
+   "alarm": {
+    "effect": 0.21915881579061758,
+    "listeners": 3,
+    "events": 3
+   },
+   "bond": {
+    "effect": -0.09065174109756083,
+    "listeners": 5,
+    "events": 5
+   },
+   "conflict": {
+    "effect": -0.06085311316060576,
+    "listeners": 6,
+    "events": 6
+   },
+   "contact": {
+    "effect": 0.00899844606107772,
+    "listeners": 4,
+    "events": 6
+   }
+  },
+  "records": [
+   {
+    "bird": 1,
+    "tasks": [
+     "TU",
+     "TE",
+     "BE"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": -0.038690476190476164
+   },
+   {
+    "bird": 1,
+    "tasks": [
+     "BE",
+     "DC",
+     "AG"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "TH",
+     "NE"
+    ],
+    "difference": 0.6059453227931489
+   },
+   {
+    "bird": 3,
+    "tasks": [
+     "DC",
+     "TH",
+     "LT"
+    ],
+    "related": [
+     "TU"
+    ],
+    "other": [
+     "AG",
+     "DI",
+     "WH",
+     "NE"
+    ],
+    "difference": 0.31402724951089017
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "WH",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "LT"
+    ],
+    "difference": 0.5
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "BE",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "TU",
+     "AG",
+     "DI"
+    ],
+    "difference": -0.13257910510542104
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "SO",
+     "DI",
+     "TE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "TU",
+     "NE"
+    ],
+    "difference": -0.29006943033258814
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "DI",
+     "TE",
+     "NE"
+    ],
+    "related": [
+     "DC",
+     "LT"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": -0.2621545677695911
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TU",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT",
+     "TE"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": -0.07671015737377296
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "DC",
+     "WH",
+     "TE"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TH",
+     "AG",
+     "DI"
+    ],
+    "difference": 0.03579209461562394
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "WH",
+     "TE",
+     "TH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": -0.0794703751065643
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TH",
+     "AG",
+     "LT"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "NE"
+    ],
+    "difference": -0.31685407820677397
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TE",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "WH",
+     "NE"
+    ],
+    "difference": -0.1565508021390375
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TU",
+     "DI",
+     "TH"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "WH",
+     "NE"
+    ],
+    "difference": -0.11953339058602208
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "AG",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT"
+    ],
+    "difference": -0.11393197016587409
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "TH",
+     "DI",
+     "BE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "NE"
+    ],
+    "difference": 0.15673966556319507
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "DC",
+     "WH",
+     "LT"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TU",
+     "AG"
+    ],
+    "difference": 0.13417207099731
+   },
+   {
+    "bird": 9,
+    "tasks": [
+     "LT",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": 0.0244200244200245
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "SO",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "LT",
+     "TU",
+     "TH"
+    ],
+    "difference": 0.18017853017853008
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "AG",
+     "NE",
+     "LT"
+    ],
+    "related": [
+     "WH"
+    ],
+    "other": [
+     "TU",
+     "TH"
+    ],
+    "difference": -0.3767117958294429
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "BE",
+     "LT",
+     "WH"
+    ],
+    "related": [
+     "TE"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "DI"
+    ],
+    "difference": 0.09261119495273423
+   }
+  ],
+  "during": {
+   "tests": 19,
+   "means": [
+    [
+     0.5546437125402846,
+     0.7104206359449142,
+     0.729991453522603
+    ],
+    [
+     0.4751812114073086,
+     0.45727922238134183,
+     0.5725644840596643
+    ]
+   ]
+  }
+ },
+ "raw": {
+  "listeners": 10,
+  "tests": 23,
+  "effect": 0.0825727074039235,
+  "positive": 8,
+  "positive_events": 16,
+  "listener_id": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "by_listener": [
+   0.15337858433854923,
+   0.20804420179905098,
+   0.39305703678810155,
+   -0.214287899279195,
+   0.0618089472668303,
+   -0.05294375414535968,
+   0.1680334514132688,
+   0.018427932244911904,
+   0.0430532664533205,
+   0.04715530715975652
+  ],
+  "symmetric": 1024,
+  "at_least": 70,
+  "tail": 0.068359375,
+  "before_after": [
+   [
+    0.4314335009036082,
+    0.578357745785005
+   ],
+   [
+    0.40937768236607486,
+    0.47372921984354804
+   ]
+  ],
+  "n_by_kind": [
+   [
+    1202,
+    1265
+   ],
+   [
+    2748,
+    2789
+   ]
+  ],
+  "families": {
+   "alarm": {
+    "effect": 0.24403330733688564,
+    "listeners": 3,
+    "events": 3
+   },
+   "bond": {
+    "effect": 0.0004542704713312029,
+    "listeners": 6,
+    "events": 6
+   },
+   "conflict": {
+    "effect": -0.004186317026045714,
+    "listeners": 7,
+    "events": 7
+   },
+   "contact": {
+    "effect": 0.06085003026555698,
+    "listeners": 5,
+    "events": 7
+   }
+  },
+  "records": [
+   {
+    "bird": 1,
+    "tasks": [
+     "TU",
+     "TE",
+     "BE"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI",
+     "NE"
+    ],
+    "difference": 0.14679869524697103
+   },
+   {
+    "bird": 1,
+    "tasks": [
+     "BE",
+     "DC",
+     "AG"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "TH",
+     "NE"
+    ],
+    "difference": 0.15995847343012742
+   },
+   {
+    "bird": 3,
+    "tasks": [
+     "DC",
+     "TH",
+     "LT"
+    ],
+    "related": [
+     "TU"
+    ],
+    "other": [
+     "AG",
+     "DI",
+     "WH",
+     "NE"
+    ],
+    "difference": 0.20804420179905098
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "NE",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "AG",
+     "DI"
+    ],
+    "difference": 0.26113242743867143
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "WH",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "LT"
+    ],
+    "difference": 0.5249816461375317
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "BE",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "TU",
+     "AG",
+     "DI"
+    ],
+    "difference": -0.06721731692804622
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "SO",
+     "DI",
+     "TE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "TU",
+     "NE"
+    ],
+    "difference": -0.23062770562770563
+   },
+   {
+    "bird": 5,
+    "tasks": [
+     "DI",
+     "TE",
+     "NE"
+    ],
+    "related": [
+     "DC",
+     "LT"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": -0.3450186752818332
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TU",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT",
+     "TE"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": 0.14478740600182732
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "DC",
+     "WH",
+     "TE"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TH",
+     "AG",
+     "DI"
+    ],
+    "difference": 0.05504515827096479
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "WH",
+     "TE",
+     "TH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": 0.185959595959596
+   },
+   {
+    "bird": 6,
+    "tasks": [
+     "TH",
+     "AG",
+     "LT"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "NE"
+    ],
+    "difference": -0.13855637116506692
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TE",
+     "TU",
+     "DI"
+    ],
+    "related": [
+     "TH"
+    ],
+    "other": [
+     "WH",
+     "NE"
+    ],
+    "difference": -0.0009259259259258856
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "TU",
+     "DI",
+     "TH"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "WH",
+     "NE"
+    ],
+    "difference": -0.18160419862364952
+   },
+   {
+    "bird": 7,
+    "tasks": [
+     "AG",
+     "WH",
+     "SO"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DC",
+     "LT"
+    ],
+    "difference": 0.023698862113496366
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "TH",
+     "DI",
+     "BE"
+    ],
+    "related": [
+     "AG"
+    ],
+    "other": [
+     "DC",
+     "LT",
+     "NE"
+    ],
+    "difference": 0.22798436327848084
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "DC",
+     "WH",
+     "LT"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "TU",
+     "AG"
+    ],
+    "difference": 0.1080825395480568
+   },
+   {
+    "bird": 9,
+    "tasks": [
+     "LT",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "TU"
+    ],
+    "difference": 0.018427932244911904
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "SO",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "LT",
+     "TU",
+     "TH"
+    ],
+    "difference": 0.24819321089487895
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "AG",
+     "NE",
+     "LT"
+    ],
+    "related": [
+     "WH"
+    ],
+    "other": [
+     "TU",
+     "TH"
+    ],
+    "difference": -0.16208667798823795
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "DC",
+     "AG",
+     "SO"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "NE"
+    ],
+    "difference": 0.02687854981583039
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "BE",
+     "LT",
+     "WH"
+    ],
+    "related": [
+     "TE"
+    ],
+    "other": [
+     "TU",
+     "TH",
+     "DI"
+    ],
+    "difference": 0.06938431385168575
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "LT",
+     "WH",
+     "TH"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "DI"
+    ],
+    "difference": 0.04520305781175343
+   }
+  ],
+  "during": {
+   "tests": 23,
+   "means": [
+    [
+     0.4314335009036082,
+     0.5789259225349603,
+     0.578357745785005
+    ],
+    [
+     0.40937768236607486,
+     0.4127527922783808,
+     0.47372921984354804
+    ]
+   ]
+  }
+ },
+ "matched": {
+  "listeners": 5,
+  "tests": 5,
+  "effect": 0.28480392156862744,
+  "positive": 3,
+  "positive_events": 3,
+  "listener_id": [
+   1,
+   4,
+   8,
+   10,
+   11
+  ],
+  "by_listener": [
+   0.0,
+   0.13235294117647056,
+   1.0,
+   0.0,
+   0.29166666666666663
+  ],
+  "symmetric": 32,
+  "at_least": 4,
+  "tail": 0.125,
+  "before_after": [
+   [
+    0.38333333333333336,
+    0.6416666666666667
+   ],
+   [
+    0.3735294117647059,
+    0.34705882352941175
+   ]
+  ],
+  "n_by_kind": [
+   [
+    33,
+    33
+   ],
+   [
+    26,
+    26
+   ]
+  ],
+  "families": {
+   "bond": {
+    "effect": 1.0,
+    "listeners": 1,
+    "events": 1
+   },
+   "conflict": {
+    "effect": 0.14583333333333331,
+    "listeners": 2,
+    "events": 2
+   },
+   "contact": {
+    "effect": 0.06617647058823528,
+    "listeners": 2,
+    "events": 2
+   }
+  },
+  "records": [
+   {
+    "bird": 1,
+    "tasks": [
+     "TU",
+     "TE",
+     "BE"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "DI"
+    ],
+    "difference": 0.0
+   },
+   {
+    "bird": 4,
+    "tasks": [
+     "NE",
+     "DC",
+     "WH"
+    ],
+    "related": [
+     "LT"
+    ],
+    "other": [
+     "AG",
+     "DI"
+    ],
+    "difference": 0.13235294117647056
+   },
+   {
+    "bird": 8,
+    "tasks": [
+     "DC",
+     "WH",
+     "LT"
+    ],
+    "related": [
+     "NE"
+    ],
+    "other": [
+     "AG"
+    ],
+    "difference": 1.0
+   },
+   {
+    "bird": 10,
+    "tasks": [
+     "SO",
+     "AG",
+     "NE"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "LT"
+    ],
+    "difference": 0.0
+   },
+   {
+    "bird": 11,
+    "tasks": [
+     "DC",
+     "AG",
+     "SO"
+    ],
+    "related": [
+     "DI"
+    ],
+    "other": [
+     "NE"
+    ],
+    "difference": 0.29166666666666663
+   }
+  ],
+  "during": {
+   "tests": 2,
+   "means": [
+    [
+     0.08333333333333333,
+     0.25,
+     0.47916666666666663
+    ],
+    [
+     0.25,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ }
+}
