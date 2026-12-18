@@ -54,11 +54,11 @@ for being one. These are the ones to read first.
   Plans were committed before results and two headline results reran to the
   byte. Two folders are about American Crows (0444, 0445) and both missed.
   What carries over to crows is method: mates can be found from call timing
-  when every bird has its own channel (0340, 0397, 0410) and not otherwise
-  (0412); a model trained on artificial mixtures names overlapping callers
-  better (0362, 0373); microphone delays, which calls are kept, and each
-  bird's own rhythm each produce the look of an exchange (0364, 0527,
-  0368).
+  when the caller of every call is already known (0340, 0397, 0410) and
+  much less well when callers are guessed from the sound (0356, 0374); a
+  model trained on artificial mixtures names overlapping callers better
+  (0362, 0373); microphone delays, which calls are kept, and each bird's
+  own rhythm each produce the look of an exchange (0364, 0527, 0368).
 
 ## Layout
 
