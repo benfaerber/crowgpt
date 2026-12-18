@@ -1,0 +1,1187 @@
+{
+ "both": {
+  "sessions": [
+   {
+    "single": 44,
+    "double": 10,
+    "true": 10,
+    "false": 24,
+    "sensitivity": 1.0,
+    "false_rate": 0.5454545454545454,
+    "precision": 0.29411764705882354,
+    "auc": {
+     "length": 0.8056818181818182,
+     "residual": 0.8613636363636363,
+     "entropy": 0.46136363636363636,
+     "level": 0.6659090909090909
+    },
+    "matched": 10,
+    "hits": [
+     3.5,
+     8.0,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "single": 59,
+    "double": 6,
+    "true": 6,
+    "false": 51,
+    "sensitivity": 1.0,
+    "false_rate": 0.864406779661017,
+    "precision": 0.10526315789473684,
+    "auc": {
+     "length": 0.9166666666666666,
+     "residual": 0.9548022598870056,
+     "entropy": 0.7401129943502824,
+     "level": 0.5028248587570622
+    },
+    "matched": 6,
+    "hits": [
+     4.0,
+     6.0,
+     4.0,
+     2.0
+    ]
+   },
+   {
+    "single": 21,
+    "double": 4,
+    "true": 4,
+    "false": 18,
+    "sensitivity": 1.0,
+    "false_rate": 0.8571428571428571,
+    "precision": 0.18181818181818182,
+    "auc": {
+     "length": 0.8690476190476191,
+     "residual": 0.9880952380952381,
+     "entropy": 0.7738095238095238,
+     "level": 0.4642857142857143
+    },
+    "matched": 4,
+    "hits": [
+     2.0,
+     4.0,
+     4.0,
+     2.0
+    ]
+   },
+   {
+    "single": 52,
+    "double": 2,
+    "true": 2,
+    "false": 28,
+    "sensitivity": 1.0,
+    "false_rate": 0.5384615384615384,
+    "precision": 0.06666666666666667,
+    "auc": {
+     "length": 0.7355769230769231,
+     "residual": 0.8173076923076923,
+     "entropy": 0.40384615384615385,
+     "level": 0.33653846153846156
+    },
+    "matched": 2,
+    "hits": [
+     1.5,
+     2.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "single": 24,
+    "double": 20,
+    "true": 19,
+    "false": 21,
+    "sensitivity": 0.95,
+    "false_rate": 0.875,
+    "precision": 0.475,
+    "auc": {
+     "length": 0.7083333333333334,
+     "residual": 0.5,
+     "entropy": 0.2604166666666667,
+     "level": 0.8583333333333333
+    },
+    "matched": 20,
+    "hits": [
+     11.5,
+     10.0,
+     4.0,
+     18.0
+    ]
+   },
+   {
+    "single": 35,
+    "double": 16,
+    "true": 16,
+    "false": 32,
+    "sensitivity": 1.0,
+    "false_rate": 0.9142857142857143,
+    "precision": 0.3333333333333333,
+    "auc": {
+     "length": 0.78125,
+     "residual": 0.9,
+     "entropy": 0.5982142857142857,
+     "level": 0.6482142857142857
+    },
+    "matched": 16,
+    "hits": [
+     11.0,
+     12.0,
+     9.0,
+     11.0
+    ]
+   },
+   {
+    "single": 56,
+    "double": 0,
+    "true": 0,
+    "false": 4,
+    "sensitivity": null,
+    "false_rate": 0.07142857142857142,
+    "precision": 0.0
+   },
+   {
+    "single": 42,
+    "double": 4,
+    "true": 4,
+    "false": 14,
+    "sensitivity": 1.0,
+    "false_rate": 0.3333333333333333,
+    "precision": 0.2222222222222222,
+    "auc": {
+     "length": 0.6071428571428571,
+     "residual": 0.9642857142857143,
+     "entropy": 0.8214285714285714,
+     "level": 0.7678571428571429
+    },
+    "matched": 4,
+    "hits": [
+     3.5,
+     4.0,
+     3.0,
+     4.0
+    ]
+   }
+  ],
+  "all": {
+   "single": 333,
+   "double": 62,
+   "true": 61,
+   "false": 192,
+   "sensitivity": 0.9838709677419355,
+   "false_rate": 0.5765765765765766,
+   "precision": 0.24110671936758893,
+   "auc": {
+    "length": 0.784389227937615,
+    "residual": 0.8679647389324808,
+    "entropy": 0.5671800833091155,
+    "level": 0.5655332752106945
+   },
+   "matched": 62,
+   "hits": [
+    29.0,
+    49.0,
+    35.0,
+    44.0
+   ]
+  },
+  "lengths": [
+   {
+    "single": 234,
+    "double": 18,
+    "true": 17,
+    "false": 132,
+    "sensitivity": 0.9444444444444444,
+    "false_rate": 0.5641025641025641,
+    "precision": 0.11409395973154363,
+    "auc": {
+     "length": 0.7274453941120608,
+     "residual": 0.8034188034188035,
+     "entropy": 0.5135327635327636,
+     "level": 0.7215099715099715
+    },
+    "matched": 18,
+    "hits": [
+     9.0,
+     13.0,
+     8.0,
+     18.0
+    ]
+   },
+   {
+    "single": 74,
+    "double": 31,
+    "true": 31,
+    "false": 44,
+    "sensitivity": 1.0,
+    "false_rate": 0.5945945945945946,
+    "precision": 0.41333333333333333,
+    "auc": {
+     "length": 0.7384481255448997,
+     "residual": 0.8727114210985178,
+     "entropy": 0.574106364428945,
+     "level": 0.548823016564952
+    },
+    "matched": 31,
+    "hits": [
+     16.5,
+     25.0,
+     20.0,
+     22.0
+    ]
+   },
+   {
+    "single": 25,
+    "double": 13,
+    "true": 13,
+    "false": 16,
+    "sensitivity": 1.0,
+    "false_rate": 0.64,
+    "precision": 0.4482758620689655,
+    "auc": {
+     "length": 0.5492307692307692,
+     "residual": 0.8215384615384616,
+     "entropy": 0.6707692307692308,
+     "level": 0.48307692307692307
+    },
+    "matched": 13,
+    "hits": [
+     5.5,
+     11.0,
+     7.0,
+     5.0
+    ]
+   }
+  ],
+  "true_mean": 0.9928571428571429,
+  "false_mean": 0.624939167470947,
+  "auc_mean": {
+   "length": 0.7748141739213167,
+   "residual": 0.855122077277041,
+   "entropy": 0.57988454745416,
+   "level": 0.6062804124850131
+  },
+  "matched": 62,
+  "hits": [
+   37.0,
+   46.0,
+   31.0,
+   46.0
+  ]
+ },
+ "radio": {
+  "sessions": [
+   {
+    "single": 38,
+    "double": 0,
+    "true": 0,
+    "false": 22,
+    "sensitivity": null,
+    "false_rate": 0.5789473684210527,
+    "precision": 0.0
+   },
+   {
+    "single": 59,
+    "double": 7,
+    "true": 7,
+    "false": 51,
+    "sensitivity": 1.0,
+    "false_rate": 0.864406779661017,
+    "precision": 0.1206896551724138,
+    "auc": {
+     "length": 0.9261501210653753,
+     "residual": 0.9588377723970944,
+     "entropy": 0.6634382566585957,
+     "level": 0.5690072639225182
+    },
+    "matched": 7,
+    "hits": [
+     5.0,
+     7.0,
+     5.0,
+     3.0
+    ]
+   },
+   {
+    "single": 17,
+    "double": 4,
+    "true": 4,
+    "false": 16,
+    "sensitivity": 1.0,
+    "false_rate": 0.9411764705882353,
+    "precision": 0.2,
+    "auc": {
+     "length": 0.8529411764705882,
+     "residual": 0.9852941176470589,
+     "entropy": 0.7352941176470589,
+     "level": 0.45588235294117646
+    },
+    "matched": 4,
+    "hits": [
+     2.0,
+     4.0,
+     4.0,
+     2.0
+    ]
+   },
+   {
+    "single": 49,
+    "double": 1,
+    "true": 1,
+    "false": 25,
+    "sensitivity": 1.0,
+    "false_rate": 0.5102040816326531,
+    "precision": 0.038461538461538464,
+    "auc": {
+     "length": 0.5,
+     "residual": 0.6530612244897959,
+     "entropy": 0.2653061224489796,
+     "level": 0.6326530612244898
+    },
+    "matched": 1,
+    "hits": [
+     0.5,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "single": 24,
+    "double": 20,
+    "true": 19,
+    "false": 21,
+    "sensitivity": 0.95,
+    "false_rate": 0.875,
+    "precision": 0.475,
+    "auc": {
+     "length": 0.690625,
+     "residual": 0.4895833333333333,
+     "entropy": 0.3104166666666667,
+     "level": 0.8520833333333333
+    },
+    "matched": 20,
+    "hits": [
+     11.5,
+     10.0,
+     5.0,
+     18.0
+    ]
+   },
+   {
+    "single": 35,
+    "double": 16,
+    "true": 16,
+    "false": 32,
+    "sensitivity": 1.0,
+    "false_rate": 0.9142857142857143,
+    "precision": 0.3333333333333333,
+    "auc": {
+     "length": 0.80625,
+     "residual": 0.9017857142857143,
+     "entropy": 0.6107142857142858,
+     "level": 0.6464285714285715
+    },
+    "matched": 16,
+    "hits": [
+     12.0,
+     13.0,
+     9.0,
+     10.0
+    ]
+   },
+   {
+    "single": 54,
+    "double": 0,
+    "true": 0,
+    "false": 3,
+    "sensitivity": null,
+    "false_rate": 0.05555555555555555,
+    "precision": 0.0
+   },
+   {
+    "single": 36,
+    "double": 4,
+    "true": 4,
+    "false": 12,
+    "sensitivity": 1.0,
+    "false_rate": 0.3333333333333333,
+    "precision": 0.25,
+    "auc": {
+     "length": 0.5902777777777778,
+     "residual": 0.9791666666666666,
+     "entropy": 0.8194444444444444,
+     "level": 0.7569444444444444
+    },
+    "matched": 4,
+    "hits": [
+     3.5,
+     4.0,
+     3.0,
+     4.0
+    ]
+   }
+  ],
+  "all": {
+   "single": 312,
+   "double": 52,
+   "true": 51,
+   "false": 182,
+   "sensitivity": 0.9807692307692307,
+   "false_rate": 0.5833333333333334,
+   "precision": 0.21888412017167383,
+   "auc": {
+    "length": 0.7395525147928994,
+    "residual": 0.8701923076923077,
+    "entropy": 0.6143984220907298,
+    "level": 0.5492480276134122
+   },
+   "matched": 52,
+   "hits": [
+    28.0,
+    41.0,
+    32.0,
+    36.0
+   ]
+  },
+  "lengths": [
+   {
+    "single": 207,
+    "double": 17,
+    "true": 16,
+    "false": 115,
+    "sensitivity": 0.9411764705882353,
+    "false_rate": 0.5555555555555556,
+    "precision": 0.12213740458015267,
+    "auc": {
+     "length": 0.7125603864734299,
+     "residual": 0.7971014492753623,
+     "entropy": 0.5569764137539074,
+     "level": 0.673202614379085
+    },
+    "matched": 17,
+    "hits": [
+     8.5,
+     12.0,
+     8.0,
+     16.0
+    ]
+   },
+   {
+    "single": 72,
+    "double": 26,
+    "true": 26,
+    "false": 43,
+    "sensitivity": 1.0,
+    "false_rate": 0.5972222222222222,
+    "precision": 0.37681159420289856,
+    "auc": {
+     "length": 0.7756410256410257,
+     "residual": 0.8712606837606838,
+     "entropy": 0.5833333333333334,
+     "level": 0.5112179487179487
+    },
+    "matched": 26,
+    "hits": [
+     14.5,
+     20.0,
+     15.0,
+     15.0
+    ]
+   },
+   {
+    "single": 33,
+    "double": 9,
+    "true": 9,
+    "false": 24,
+    "sensitivity": 1.0,
+    "false_rate": 0.7272727272727273,
+    "precision": 0.2727272727272727,
+    "auc": {
+     "length": 0.49158249158249157,
+     "residual": 0.9158249158249159,
+     "entropy": 0.8181818181818182,
+     "level": 0.4175084175084175
+    },
+    "matched": 9,
+    "hits": [
+     6.0,
+     8.0,
+     9.0,
+     4.0
+    ]
+   }
+  ],
+  "true_mean": 0.9916666666666667,
+  "false_mean": 0.6341136629346951,
+  "auc_mean": {
+   "length": 0.7277073458856237,
+   "residual": 0.8279548048032773,
+   "entropy": 0.5674356489300051,
+   "level": 0.652166504549089
+  },
+  "matched": 52,
+  "hits": [
+   34.5,
+   39.0,
+   27.0,
+   38.0
+  ]
+ },
+ "center": {
+  "sessions": [
+   {
+    "single": 44,
+    "double": 10,
+    "true": 1,
+    "false": 5,
+    "sensitivity": 0.1,
+    "false_rate": 0.11363636363636363,
+    "precision": 0.16666666666666666,
+    "auc": {
+     "length": 0.8056818181818182,
+     "residual": 0.3931818181818182,
+     "entropy": 0.3090909090909091,
+     "level": 0.5636363636363636
+    },
+    "matched": 10,
+    "hits": [
+     3.5,
+     6.0,
+     5.0,
+     7.0
+    ]
+   },
+   {
+    "single": 59,
+    "double": 6,
+    "true": 2,
+    "false": 15,
+    "sensitivity": 0.3333333333333333,
+    "false_rate": 0.2542372881355932,
+    "precision": 0.11764705882352941,
+    "auc": {
+     "length": 0.9166666666666666,
+     "residual": 0.4943502824858757,
+     "entropy": 0.4548022598870056,
+     "level": 0.5028248587570622
+    },
+    "matched": 6,
+    "hits": [
+     4.0,
+     5.0,
+     5.0,
+     3.0
+    ]
+   },
+   {
+    "single": 21,
+    "double": 4,
+    "true": 1,
+    "false": 3,
+    "sensitivity": 0.25,
+    "false_rate": 0.14285714285714285,
+    "precision": 0.25,
+    "auc": {
+     "length": 0.8690476190476191,
+     "residual": 0.4642857142857143,
+     "entropy": 0.6071428571428571,
+     "level": 0.5238095238095238
+    },
+    "matched": 4,
+    "hits": [
+     2.0,
+     4.0,
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "single": 52,
+    "double": 2,
+    "true": 0,
+    "false": 10,
+    "sensitivity": 0.0,
+    "false_rate": 0.19230769230769232,
+    "precision": 0.0,
+    "auc": {
+     "length": 0.7355769230769231,
+     "residual": 0.5865384615384616,
+     "entropy": 0.4326923076923077,
+     "level": 0.3076923076923077
+    },
+    "matched": 2,
+    "hits": [
+     1.5,
+     1.0,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "single": 24,
+    "double": 20,
+    "true": 7,
+    "false": 16,
+    "sensitivity": 0.35,
+    "false_rate": 0.6666666666666666,
+    "precision": 0.30434782608695654,
+    "auc": {
+     "length": 0.7083333333333334,
+     "residual": 0.31875,
+     "entropy": 0.3020833333333333,
+     "level": 0.8541666666666666
+    },
+    "matched": 20,
+    "hits": [
+     11.5,
+     6.0,
+     5.0,
+     17.0
+    ]
+   },
+   {
+    "single": 35,
+    "double": 16,
+    "true": 13,
+    "false": 17,
+    "sensitivity": 0.8125,
+    "false_rate": 0.4857142857142857,
+    "precision": 0.43333333333333335,
+    "auc": {
+     "length": 0.78125,
+     "residual": 0.7892857142857143,
+     "entropy": 0.5196428571428572,
+     "level": 0.6303571428571428
+    },
+    "matched": 16,
+    "hits": [
+     11.0,
+     13.0,
+     7.0,
+     11.0
+    ]
+   },
+   {
+    "single": 56,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 42,
+    "double": 4,
+    "true": 3,
+    "false": 1,
+    "sensitivity": 0.75,
+    "false_rate": 0.023809523809523808,
+    "precision": 0.75,
+    "auc": {
+     "length": 0.6071428571428571,
+     "residual": 0.9642857142857143,
+     "entropy": 0.7738095238095238,
+     "level": 0.8571428571428571
+    },
+    "matched": 4,
+    "hits": [
+     3.5,
+     3.0,
+     3.0,
+     4.0
+    ]
+   }
+  ],
+  "all": {
+   "single": 333,
+   "double": 62,
+   "true": 27,
+   "false": 67,
+   "sensitivity": 0.43548387096774194,
+   "false_rate": 0.2012012012012012,
+   "precision": 0.2872340425531915,
+   "auc": {
+    "length": 0.784389227937615,
+    "residual": 0.6485517775840356,
+    "entropy": 0.4798023830281895,
+    "level": 0.5571539281216701
+   },
+   "matched": 62,
+   "hits": [
+    29.0,
+    42.0,
+    38.0,
+    43.0
+   ]
+  },
+  "lengths": [
+   {
+    "single": 234,
+    "double": 18,
+    "true": 7,
+    "false": 46,
+    "sensitivity": 0.3888888888888889,
+    "false_rate": 0.19658119658119658,
+    "precision": 0.1320754716981132,
+    "auc": {
+     "length": 0.7274453941120608,
+     "residual": 0.6087369420702754,
+     "entropy": 0.4506172839506173,
+     "level": 0.7124881291547959
+    },
+    "matched": 18,
+    "hits": [
+     9.0,
+     10.0,
+     8.0,
+     18.0
+    ]
+   },
+   {
+    "single": 74,
+    "double": 31,
+    "true": 18,
+    "false": 16,
+    "sensitivity": 0.5806451612903226,
+    "false_rate": 0.21621621621621623,
+    "precision": 0.5294117647058824,
+    "auc": {
+     "length": 0.7384481255448997,
+     "residual": 0.7807323452484742,
+     "entropy": 0.6050566695727986,
+     "level": 0.5383609415867481
+    },
+    "matched": 31,
+    "hits": [
+     16.5,
+     24.0,
+     24.0,
+     22.0
+    ]
+   },
+   {
+    "single": 25,
+    "double": 13,
+    "true": 2,
+    "false": 5,
+    "sensitivity": 0.15384615384615385,
+    "false_rate": 0.2,
+    "precision": 0.2857142857142857,
+    "auc": {
+     "length": 0.5492307692307692,
+     "residual": 0.6092307692307692,
+     "entropy": 0.5446153846153846,
+     "level": 0.4307692307692308
+    },
+    "matched": 13,
+    "hits": [
+     5.5,
+     10.0,
+     7.0,
+     3.0
+    ]
+   }
+  ],
+  "true_mean": 0.3708333333333333,
+  "false_mean": 0.2349036203909085,
+  "auc_mean": {
+   "length": 0.7748141739213167,
+   "residual": 0.5729539578661855,
+   "entropy": 0.48560914972839914,
+   "level": 0.6056613886517034
+  },
+  "matched": 62,
+  "hits": [
+   37.0,
+   38.0,
+   29.0,
+   45.0
+  ]
+ },
+ "continuous": {
+  "sessions": [
+   {
+    "single": 462,
+    "double": 9,
+    "true": 5,
+    "false": 76,
+    "sensitivity": 0.5555555555555556,
+    "false_rate": 0.1645021645021645,
+    "precision": 0.06172839506172839,
+    "auc": {
+     "length": 0.6884319384319384,
+     "residual": 0.702020202020202,
+     "entropy": 0.6736411736411736,
+     "level": 0.35473785473785474
+    },
+    "matched": 9,
+    "hits": [
+     4.0,
+     7.0,
+     8.0,
+     4.0
+    ]
+   },
+   {
+    "single": 537,
+    "double": 9,
+    "true": 7,
+    "false": 72,
+    "sensitivity": 0.7777777777777778,
+    "false_rate": 0.1340782122905028,
+    "precision": 0.08860759493670886,
+    "auc": {
+     "length": 0.8736809435133458,
+     "residual": 0.787088764742396,
+     "entropy": 0.3823711980136561,
+     "level": 0.41527001862197394
+    },
+    "matched": 9,
+    "hits": [
+     5.5,
+     8.0,
+     5.0,
+     6.0
+    ]
+   }
+  ],
+  "all": {
+   "single": 999,
+   "double": 18,
+   "true": 12,
+   "false": 148,
+   "sensitivity": 0.6666666666666666,
+   "false_rate": 0.14814814814814814,
+   "precision": 0.075,
+   "auc": {
+    "length": 0.7565343120898677,
+    "residual": 0.7535869202535869,
+    "entropy": 0.523412301190079,
+    "level": 0.4089089089089089
+   },
+   "matched": 18,
+   "hits": [
+    8.5,
+    14.0,
+    11.0,
+    7.0
+   ]
+  },
+  "lengths": [
+   {
+    "single": 452,
+    "double": 1,
+    "true": 1,
+    "false": 69,
+    "sensitivity": 1.0,
+    "false_rate": 0.15265486725663716,
+    "precision": 0.014285714285714285,
+    "auc": {
+     "length": 0.9646017699115044,
+     "residual": 1.0,
+     "entropy": 0.9933628318584071,
+     "level": 0.7323008849557522
+    },
+    "matched": 1,
+    "hits": [
+     0.5,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "single": 432,
+    "double": 12,
+    "true": 7,
+    "false": 58,
+    "sensitivity": 0.5833333333333334,
+    "false_rate": 0.13425925925925927,
+    "precision": 0.1076923076923077,
+    "auc": {
+     "length": 0.6119791666666666,
+     "residual": 0.7216435185185185,
+     "entropy": 0.6060956790123457,
+     "level": 0.4045138888888889
+    },
+    "matched": 12,
+    "hits": [
+     5.5,
+     8.0,
+     8.0,
+     5.0
+    ]
+   },
+   {
+    "single": 115,
+    "double": 5,
+    "true": 4,
+    "false": 21,
+    "sensitivity": 0.8,
+    "false_rate": 0.1826086956521739,
+    "precision": 0.16,
+    "auc": {
+     "length": 0.2634782608695652,
+     "residual": 0.8139130434782609,
+     "entropy": 0.3373913043478261,
+     "level": 0.20695652173913043
+    },
+    "matched": 5,
+    "hits": [
+     2.5,
+     5.0,
+     2.0,
+     1.0
+    ]
+   }
+  ],
+  "true_mean": 0.6666666666666667,
+  "false_mean": 0.14929018839633365,
+  "auc_mean": {
+   "length": 0.7810564409726422,
+   "residual": 0.7445544833812989,
+   "entropy": 0.5280061858274149,
+   "level": 0.38500393667991434
+  },
+  "matched": 18,
+  "hits": [
+   9.5,
+   15.0,
+   13.0,
+   10.0
+  ]
+ },
+ "selected": {
+  "sessions": [
+   {
+    "single": 13,
+    "double": 0,
+    "true": 0,
+    "false": 10,
+    "sensitivity": null,
+    "false_rate": 0.7692307692307693,
+    "precision": 0.0
+   },
+   {
+    "single": 21,
+    "double": 0,
+    "true": 0,
+    "false": 12,
+    "sensitivity": null,
+    "false_rate": 0.5714285714285714,
+    "precision": 0.0
+   },
+   {
+    "single": 27,
+    "double": 0,
+    "true": 0,
+    "false": 22,
+    "sensitivity": null,
+    "false_rate": 0.8148148148148148,
+    "precision": 0.0
+   },
+   {
+    "single": 20,
+    "double": 0,
+    "true": 0,
+    "false": 9,
+    "sensitivity": null,
+    "false_rate": 0.45,
+    "precision": 0.0
+   },
+   {
+    "single": 7,
+    "double": 0,
+    "true": 0,
+    "false": 7,
+    "sensitivity": null,
+    "false_rate": 1.0,
+    "precision": 0.0
+   },
+   {
+    "single": 13,
+    "double": 0,
+    "true": 0,
+    "false": 9,
+    "sensitivity": null,
+    "false_rate": 0.6923076923076923,
+    "precision": 0.0
+   },
+   {
+    "single": 19,
+    "double": 0,
+    "true": 0,
+    "false": 15,
+    "sensitivity": null,
+    "false_rate": 0.7894736842105263,
+    "precision": 0.0
+   },
+   {
+    "single": 31,
+    "double": 0,
+    "true": 0,
+    "false": 31,
+    "sensitivity": null,
+    "false_rate": 1.0,
+    "precision": 0.0
+   },
+   {
+    "single": 8,
+    "double": 0,
+    "true": 0,
+    "false": 7,
+    "sensitivity": null,
+    "false_rate": 0.875,
+    "precision": 0.0
+   },
+   {
+    "single": 10,
+    "double": 0,
+    "true": 0,
+    "false": 2,
+    "sensitivity": null,
+    "false_rate": 0.2,
+    "precision": 0.0
+   },
+   {
+    "single": 28,
+    "double": 0,
+    "true": 0,
+    "false": 23,
+    "sensitivity": null,
+    "false_rate": 0.8214285714285714,
+    "precision": 0.0
+   },
+   {
+    "single": 30,
+    "double": 0,
+    "true": 0,
+    "false": 22,
+    "sensitivity": null,
+    "false_rate": 0.7333333333333333,
+    "precision": 0.0
+   },
+   {
+    "single": 20,
+    "double": 0,
+    "true": 0,
+    "false": 19,
+    "sensitivity": null,
+    "false_rate": 0.95,
+    "precision": 0.0
+   },
+   {
+    "single": 14,
+    "double": 0,
+    "true": 0,
+    "false": 14,
+    "sensitivity": null,
+    "false_rate": 1.0,
+    "precision": 0.0
+   },
+   {
+    "single": 23,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 16,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 10,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 36,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 8,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   },
+   {
+    "single": 29,
+    "double": 0,
+    "true": 0,
+    "false": 0,
+    "sensitivity": null,
+    "false_rate": 0.0,
+    "precision": null
+   }
+  ],
+  "all": {
+   "single": 383,
+   "double": 0,
+   "true": 0,
+   "false": 202,
+   "sensitivity": null,
+   "false_rate": 0.5274151436031331,
+   "precision": 0.0
+  },
+  "lengths": [
+   {
+    "single": 178,
+    "double": 0,
+    "true": 0,
+    "false": 92,
+    "sensitivity": null,
+    "false_rate": 0.5168539325842697,
+    "precision": 0.0
+   },
+   {
+    "single": 132,
+    "double": 0,
+    "true": 0,
+    "false": 76,
+    "sensitivity": null,
+    "false_rate": 0.5757575757575758,
+    "precision": 0.0
+   },
+   {
+    "single": 73,
+    "double": 0,
+    "true": 0,
+    "false": 34,
+    "sensitivity": null,
+    "false_rate": 0.4657534246575342,
+    "precision": 0.0
+   }
+  ],
+  "true_mean": null,
+  "false_mean": 0.5333508718377139,
+  "auc_mean": null,
+  "matched": 0,
+  "hits": null
+ },
+ "threshold": 0.06860433688553219,
+ "passes": false
+}
