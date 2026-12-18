@@ -1,0 +1,4773 @@
+{
+ "checks": {
+  "record_counts": {
+   "learning": 1004,
+   "control": 1160,
+   "confusing": 3070,
+   "return-to-normal": 1275
+  },
+  "verified_dc_filenames": 80,
+  "one_box": true,
+  "between_seconds": 56228.668489
+ },
+ "listener_5": {
+  "groups": {
+   "exception": {
+    "control": {
+     "n": 115,
+     "interrupt": 15,
+     "rewards": 80,
+     "min_median_max_seconds": [
+      1.006048,
+      1.126713,
+      1.645241
+     ],
+     "tens": [
+      0,
+      0,
+      2,
+      4,
+      0,
+      3,
+      0,
+      1,
+      3,
+      1,
+      0,
+      1
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 6,
+      "rewards": 22,
+      "min_median_max_seconds": [
+       1.007891,
+       1.0683305,
+       1.633757
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 0,
+      "rewards": 1,
+      "min_median_max_seconds": null
+     }
+    },
+    "reversal": {
+     "n": 1254,
+     "interrupt": 1059,
+     "rewards": 0,
+     "min_median_max_seconds": [
+      1.004301,
+      1.008747,
+      8.079625
+     ],
+     "tens": [
+      5,
+      5,
+      5,
+      4,
+      6,
+      7,
+      8,
+      5,
+      5,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      7,
+      7,
+      9,
+      10,
+      7,
+      8,
+      6,
+      7,
+      8,
+      9,
+      9,
+      7,
+      6,
+      7,
+      8,
+      8,
+      6,
+      6,
+      5,
+      6,
+      6,
+      8,
+      8,
+      7,
+      9,
+      8,
+      7,
+      10,
+      7,
+      7,
+      9,
+      10,
+      10,
+      9,
+      10,
+      8,
+      7,
+      8,
+      9,
+      6,
+      10,
+      6,
+      9,
+      8,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      8,
+      10,
+      8,
+      9,
+      8,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      9,
+      9,
+      10,
+      9,
+      10,
+      9,
+      9,
+      10,
+      9,
+      9,
+      10,
+      9,
+      10,
+      9,
+      9,
+      10,
+      9,
+      10,
+      10,
+      9,
+      9,
+      10,
+      10,
+      9,
+      10,
+      10,
+      8,
+      9,
+      9,
+      10,
+      9,
+      10,
+      9,
+      9,
+      10,
+      8,
+      7,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      10,
+      9,
+      10,
+      10,
+      9,
+      3
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 19,
+      "rewards": 0,
+      "min_median_max_seconds": [
+       1.005676,
+       1.206499,
+       2.959651
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 2,
+      "rewards": 0,
+      "min_median_max_seconds": [
+       1.006039,
+       1.217846,
+       1.429653
+      ]
+     }
+    },
+    "return": {
+     "n": 129,
+     "interrupt": 121,
+     "rewards": 8,
+     "min_median_max_seconds": [
+      1.004417,
+      1.079851,
+      5.779028
+     ],
+     "tens": [
+      8,
+      10,
+      10,
+      10,
+      9,
+      9,
+      10,
+      8,
+      10,
+      10,
+      9,
+      9,
+      9
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 38,
+      "rewards": 2,
+      "min_median_max_seconds": [
+       1.004665,
+       1.0088300000000001,
+       2.673504
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 3,
+      "rewards": 1,
+      "min_median_max_seconds": [
+       1.006022,
+       1.187882,
+       1.542531
+      ]
+     }
+    },
+    "feedback": {
+     "files": 40,
+     "ever_rewarded": 6,
+     "next_same_file": {
+      "n": 6,
+      "interrupt": 5,
+      "rewards": 1,
+      "min_median_max_seconds": [
+       1.006424,
+       1.443183,
+       2.499805
+      ]
+     },
+     "next_same_voice_different_file": {
+      "n": 8,
+      "interrupt": 7,
+      "rewards": 1,
+      "min_median_max_seconds": [
+       1.005392,
+       1.008116,
+       1.443183
+      ]
+     },
+     "rewarded_positions": [
+      1,
+      4,
+      49,
+      51,
+      74,
+      78,
+      109,
+      111
+     ]
+    },
+    "return_per_voice": [
+     {
+      "n": 33,
+      "interrupt": 33,
+      "rewards": 0,
+      "min_median_max_seconds": [
+       1.004857,
+       1.079851,
+       5.779028
+      ]
+     },
+     {
+      "n": 33,
+      "interrupt": 30,
+      "rewards": 3,
+      "min_median_max_seconds": [
+       1.004567,
+       1.1327530000000001,
+       5.657085
+      ]
+     },
+     {
+      "n": 32,
+      "interrupt": 32,
+      "rewards": 0,
+      "min_median_max_seconds": [
+       1.004417,
+       1.020507,
+       4.03025
+      ]
+     },
+     {
+      "n": 31,
+      "interrupt": 26,
+      "rewards": 5,
+      "min_median_max_seconds": [
+       1.005089,
+       1.076552,
+       4.992428
+      ]
+     }
+    ]
+   },
+   "stable": {
+    "control": {
+     "n": 109,
+     "interrupt": 16,
+     "rewards": 85,
+     "min_median_max_seconds": [
+      1.005812,
+      1.2307744999999999,
+      5.220827
+     ],
+     "tens": [
+      3,
+      2,
+      0,
+      2,
+      4,
+      2,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 7,
+      "rewards": 28,
+      "min_median_max_seconds": [
+       1.005812,
+       1.296822,
+       2.034383
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 0,
+      "rewards": 3,
+      "min_median_max_seconds": null
+     }
+    },
+    "reversal": {
+     "n": 281,
+     "interrupt": 29,
+     "rewards": 244,
+     "min_median_max_seconds": [
+      1.005085,
+      1.047252,
+      1.972326
+     ],
+     "tens": [
+      2,
+      2,
+      5,
+      3,
+      4,
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 12,
+      "rewards": 23,
+      "min_median_max_seconds": [
+       1.005364,
+       1.1705679999999998,
+       1.972326
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 0,
+      "rewards": 2,
+      "min_median_max_seconds": null
+     }
+    },
+    "return": {
+     "n": 131,
+     "interrupt": 3,
+     "rewards": 127,
+     "min_median_max_seconds": [
+      1.007702,
+      1.04496,
+      1.976273
+     ],
+     "tens": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "first_file": {
+      "n": 40,
+      "interrupt": 1,
+      "rewards": 39,
+      "min_median_max_seconds": [
+       1.04496,
+       1.04496,
+       1.04496
+      ]
+     },
+     "first_voice": {
+      "n": 4,
+      "interrupt": 0,
+      "rewards": 4,
+      "min_median_max_seconds": null
+     }
+    },
+    "feedback": {
+     "files": 40,
+     "ever_rewarded": 40,
+     "next_same_file": {
+      "n": 90,
+      "interrupt": 2,
+      "rewards": 87,
+      "min_median_max_seconds": [
+       1.007702,
+       1.4919875,
+       1.976273
+      ]
+     },
+     "next_same_voice_different_file": {
+      "n": 123,
+      "interrupt": 3,
+      "rewards": 119,
+      "min_median_max_seconds": [
+       1.007702,
+       1.04496,
+       1.976273
+      ]
+     },
+     "rewarded_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      129,
+      130,
+      131
+     ]
+    },
+    "return_per_voice": [
+     {
+      "n": 31,
+      "interrupt": 0,
+      "rewards": 30,
+      "min_median_max_seconds": null
+     },
+     {
+      "n": 33,
+      "interrupt": 3,
+      "rewards": 30,
+      "min_median_max_seconds": [
+       1.007702,
+       1.04496,
+       1.976273
+      ]
+     },
+     {
+      "n": 35,
+      "interrupt": 0,
+      "rewards": 35,
+      "min_median_max_seconds": null
+     },
+     {
+      "n": 32,
+      "interrupt": 0,
+      "rewards": 32,
+      "min_median_max_seconds": null
+     }
+    ]
+   }
+  },
+  "close": {
+   "first": {
+    "1": {
+     "changed": [
+      8,
+      8
+     ],
+     "stable": [
+      0,
+      8
+     ],
+     "delta": 1.0
+    },
+    "3": {
+     "changed": [
+      17,
+      18
+     ],
+     "stable": [
+      1,
+      18
+     ],
+     "delta": 0.8888888888888888
+    },
+    "10": {
+     "changed": [
+      23,
+      25
+     ],
+     "stable": [
+      1,
+      25
+     ],
+     "delta": 0.88
+    },
+    "20": {
+     "changed": [
+      28,
+      30
+     ],
+     "stable": [
+      1,
+      30
+     ],
+     "delta": 0.9
+    }
+   },
+   "all": {
+    "1": {
+     "changed": [
+      28,
+      29
+     ],
+     "stable": [
+      0,
+      29
+     ],
+     "delta": 0.9655172413793104
+    },
+    "3": {
+     "changed": [
+      51,
+      54
+     ],
+     "stable": [
+      1,
+      54
+     ],
+     "delta": 0.9259259259259259
+    },
+    "10": {
+     "changed": [
+      82,
+      87
+     ],
+     "stable": [
+      3,
+      87
+     ],
+     "delta": 0.9080459770114943
+    },
+    "20": {
+     "changed": [
+      95,
+      101
+     ],
+     "stable": [
+      3,
+      101
+     ],
+     "delta": 0.9108910891089108
+    }
+   }
+  },
+  "all_return": {
+   "n": 1275,
+   "interrupt": 1129,
+   "rewards": 135,
+   "min_median_max_seconds": [
+    1.0043,
+    1.007653,
+    5.877534
+   ]
+  },
+  "return_dc": {
+   "n": 260,
+   "interrupt": 124,
+   "rewards": 135,
+   "min_median_max_seconds": [
+    1.004417,
+    1.0675279999999998,
+    5.779028
+   ]
+  },
+  "added_te_reversal": {
+   "n": 282,
+   "interrupt": 276,
+   "rewards": 5,
+   "min_median_max_seconds": [
+    1.004339,
+    1.007785,
+    5.025266
+   ]
+  }
+ },
+ "paired": [
+  {
+   "id": 1,
+   "pools": {
+    "exception": {
+     "count": 40,
+     "errors": {
+      "first_ever": 25,
+      "first": 12,
+      "last": 31,
+      "return_first": 17,
+      "return_last": 9
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         10,
+         5
+        ],
+        [
+         13,
+         12
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         15,
+         13
+        ],
+        [
+         8,
+         4
+        ]
+       ],
+       "delta": 0.125
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         8,
+         1
+        ],
+        [
+         15,
+         16
+        ]
+       ],
+       "delta": -0.35
+      }
+     }
+    },
+    "stable": {
+     "count": 40,
+     "errors": {
+      "first_ever": 18,
+      "first": 2,
+      "last": 3,
+      "return_first": 3,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         22,
+         0
+        ],
+        [
+         15,
+         3
+        ]
+       ],
+       "delta": -0.375
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         35,
+         3
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": 0.025
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         36,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 3,
+      "first": 2,
+      "last": 8,
+      "return_first": 3,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         2
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "delta": 0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       "delta": -0.5
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 7,
+      "first": 3,
+      "last": 8,
+      "return_first": 4,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         5,
+         2
+        ]
+       ],
+       "delta": -0.3
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": 0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         4,
+         4
+        ]
+       ],
+       "delta": -0.4
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 9,
+      "first": 4,
+      "last": 10,
+      "return_first": 7,
+      "return_last": 8
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         0,
+         1
+        ],
+        [
+         3,
+         6
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         4
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "delta": 0.3
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         7
+        ]
+       ],
+       "delta": -0.3
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": true,
+     "count": 10,
+     "errors": {
+      "first_ever": 6,
+      "first": 3,
+      "last": 5,
+      "return_first": 3,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       "delta": -0.3
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "delta": -0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 6,
+      "first": 1,
+      "last": 0,
+      "return_first": 1,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         5,
+         1
+        ]
+       ],
+       "delta": -0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         8,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.1
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 5,
+      "first": 1,
+      "last": 2,
+      "return_first": 1,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "delta": -0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         8,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "delta": -0.1
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 7,
+      "first": 0,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "delta": -0.6
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   ],
+   "delta": 0.175,
+   "as_large": [
+    12,
+    70
+   ]
+  },
+  {
+   "id": 2,
+   "pools": {
+    "exception": {
+     "count": 40,
+     "errors": {
+      "first_ever": 13,
+      "first": 13,
+      "last": 19,
+      "return_first": 6,
+      "return_last": 6
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         24,
+         3
+        ],
+        [
+         10,
+         3
+        ]
+       ],
+       "delta": -0.175
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         24,
+         3
+        ],
+        [
+         10,
+         3
+        ]
+       ],
+       "delta": -0.175
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         17,
+         4
+        ],
+        [
+         17,
+         2
+        ]
+       ],
+       "delta": -0.325
+      }
+     }
+    },
+    "stable": {
+     "count": 40,
+     "errors": {
+      "first_ever": 12,
+      "first": 12,
+      "last": 11,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         28,
+         0
+        ],
+        [
+         12,
+         0
+        ]
+       ],
+       "delta": -0.3
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         28,
+         0
+        ],
+        [
+         12,
+         0
+        ]
+       ],
+       "delta": -0.3
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         29,
+         0
+        ],
+        [
+         11,
+         0
+        ]
+       ],
+       "delta": -0.275
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 7,
+      "first": 7,
+      "last": 5,
+      "return_first": 4,
+      "return_last": 4
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         2,
+         1
+        ],
+        [
+         4,
+         3
+        ]
+       ],
+       "delta": -0.3
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         1
+        ],
+        [
+         4,
+         3
+        ]
+       ],
+       "delta": -0.3
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "delta": -0.1
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 4,
+      "return_first": 2,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.2
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 6,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "delta": -0.6
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 4,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 3,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.3
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         8,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 4,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      }
+     }
+    }
+   ],
+   "delta": 0.12500000000000006,
+   "as_large": [
+    8,
+    70
+   ]
+  },
+  {
+   "id": 3,
+   "pools": {
+    "exception": {
+     "count": 9,
+     "errors": {
+      "first_ever": 6,
+      "first": 6,
+      "last": 3,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      }
+     }
+    },
+    "stable": {
+     "count": 36,
+     "errors": {
+      "first_ever": 6,
+      "first": 6,
+      "last": 5,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         30,
+         0
+        ],
+        [
+         5,
+         1
+        ]
+       ],
+       "delta": -0.1388888888888889
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         30,
+         0
+        ],
+        [
+         5,
+         1
+        ]
+       ],
+       "delta": -0.1388888888888889
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         30,
+         1
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       "delta": -0.1111111111111111
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 6,
+      "first": 6,
+      "last": 3,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "delta": -0.1111111111111111
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "delta": -0.1111111111111111
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   ],
+   "delta": -0.5277777777777777,
+   "as_large": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": 4,
+   "pools": {
+    "exception": {
+     "count": 9,
+     "errors": {
+      "first_ever": 6,
+      "first": 6,
+      "last": 3,
+      "return_first": 7,
+      "return_last": 5
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "delta": 0.1111111111111111
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "delta": 0.1111111111111111
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.4444444444444444
+      }
+     }
+    },
+    "stable": {
+     "count": 36,
+     "errors": {
+      "first_ever": 8,
+      "first": 8,
+      "last": 7,
+      "return_first": 9,
+      "return_last": 8
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         22,
+         6
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       "delta": 0.027777777777777776
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         22,
+         6
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       "delta": 0.027777777777777776
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         21,
+         8
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "delta": 0.05555555555555555
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 6,
+      "first": 6,
+      "last": 3,
+      "return_first": 7,
+      "return_last": 5
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "delta": 0.1111111111111111
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "delta": 0.1111111111111111
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.4444444444444444
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 1,
+      "return_first": 4,
+      "return_last": 3
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         4
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.3333333333333333
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 3,
+      "first": 3,
+      "last": 2,
+      "return_first": 2,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         5,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       "delta": -0.1111111111111111
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         5,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       "delta": -0.1111111111111111
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 3,
+      "return_first": 1,
+      "return_last": 3
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         1
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 1,
+      "return_first": 2,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.2222222222222222
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.2222222222222222
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.1111111111111111
+      }
+     }
+    }
+   ],
+   "delta": 0.08333333333333333,
+   "as_large": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": 5,
+   "pools": {
+    "exception": {
+     "count": 40,
+     "errors": {
+      "first_ever": 19,
+      "first": 19,
+      "last": 37,
+      "return_first": 38,
+      "return_last": 38
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         20
+        ],
+        [
+         1,
+         18
+        ]
+       ],
+       "delta": 0.475
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         20
+        ],
+        [
+         1,
+         18
+        ]
+       ],
+       "delta": 0.475
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         36
+        ]
+       ],
+       "delta": 0.025
+      }
+     }
+    },
+    "stable": {
+     "count": 40,
+     "errors": {
+      "first_ever": 12,
+      "first": 12,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         28,
+         0
+        ],
+        [
+         11,
+         1
+        ]
+       ],
+       "delta": -0.275
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         28,
+         0
+        ],
+        [
+         11,
+         1
+        ]
+       ],
+       "delta": -0.275
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         39,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 10,
+      "return_first": 10,
+      "return_last": 10
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "delta": 0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "delta": 0.5
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         10
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 10,
+      "return_first": 9,
+      "return_last": 10
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "delta": 0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "delta": 0.4
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         9
+        ]
+       ],
+       "delta": -0.1
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 10,
+      "return_first": 10,
+      "return_last": 10
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "delta": 0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "delta": 0.5
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         10
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": true,
+     "count": 10,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 7,
+      "return_first": 9,
+      "return_last": 8
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         5
+        ],
+        [
+         0,
+         4
+        ]
+       ],
+       "delta": 0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         5
+        ],
+        [
+         0,
+         4
+        ]
+       ],
+       "delta": 0.5
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         7
+        ]
+       ],
+       "delta": 0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "delta": -0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "delta": -0.4
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.4
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 3,
+      "first": 3,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.3
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.3
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   ],
+   "delta": 0.75,
+   "as_large": [
+    1,
+    70
+   ]
+  },
+  {
+   "id": 6,
+   "pools": {
+    "exception": {
+     "count": 13,
+     "errors": {
+      "first_ever": 3,
+      "first": 3,
+      "last": 5,
+      "return_first": 3,
+      "return_last": 3
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "delta": -0.15384615384615385
+      }
+     }
+    },
+    "stable": {
+     "count": 21,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 3,
+      "return_first": 2,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         15,
+         2
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.09523809523809523
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         15,
+         2
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.09523809523809523
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         16,
+         2
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.047619047619047616
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 2,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 3,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 3,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 3,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       "delta": -0.4
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 1,
+      "return_first": 2,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 6,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   ],
+   "delta": 0.08333333333333333,
+   "as_large": [
+    25,
+    70
+   ]
+  },
+  {
+   "id": 7,
+   "pools": {
+    "exception": {
+     "count": 22,
+     "errors": {
+      "first_ever": 9,
+      "first": 9,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         13,
+         0
+        ],
+        [
+         9,
+         0
+        ]
+       ],
+       "delta": -0.4090909090909091
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         13,
+         0
+        ],
+        [
+         9,
+         0
+        ]
+       ],
+       "delta": -0.4090909090909091
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         20,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.09090909090909091
+      }
+     }
+    },
+    "stable": {
+     "count": 20,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 1,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         16,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         16,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         19,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.05
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 3,
+      "first": 3,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.6
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.6
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 8,
+     "errors": {
+      "first_ever": 4,
+      "first": 4,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "delta": -0.5
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.25
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 6,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 3,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.6666666666666666
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 6,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 5,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 1,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.2
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 4,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.5
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.5
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         4,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    }
+   ],
+   "delta": -0.21666666666666665,
+   "as_large": [
+    61,
+    70
+   ]
+  },
+  {
+   "id": 8,
+   "pools": {
+    "exception": {
+     "count": 32,
+     "errors": {
+      "first_ever": 12,
+      "first": 12,
+      "last": 5,
+      "return_first": 7,
+      "return_last": 7
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         15,
+         5
+        ],
+        [
+         10,
+         2
+        ]
+       ],
+       "delta": -0.15625
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         15,
+         5
+        ],
+        [
+         10,
+         2
+        ]
+       ],
+       "delta": -0.15625
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         21,
+         6
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "delta": 0.0625
+      }
+     }
+    },
+    "stable": {
+     "count": 35,
+     "errors": {
+      "first_ever": 3,
+      "first": 3,
+      "last": 3,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         32,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.08571428571428572
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         32,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.08571428571428572
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         32,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "delta": -0.08571428571428572
+      }
+     }
+    }
+   },
+   "voices": [
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 1,
+      "return_first": 3,
+      "return_last": 3
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         3
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.2222222222222222
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 5,
+      "first": 5,
+      "last": 3,
+      "return_first": 2,
+      "return_last": 2
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         2,
+         2
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         2,
+         2
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       "delta": -0.3333333333333333
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       "delta": -0.1111111111111111
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 7,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         6,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.14285714285714285
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         6,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.14285714285714285
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         6,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.14285714285714285
+      }
+     }
+    },
+    {
+     "label": "exception",
+     "unknown": false,
+     "count": 7,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 1,
+      "return_first": 1,
+      "return_last": 1
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         4,
+         1
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.14285714285714285
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         4,
+         1
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.14285714285714285
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         5,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 2,
+      "first": 2,
+      "last": 2,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "delta": -0.2222222222222222
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 9,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 7,
+     "errors": {
+      "first_ever": 0,
+      "first": 0,
+      "last": 0,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         7,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "delta": 0.0
+      }
+     }
+    },
+    {
+     "label": "stable",
+     "unknown": false,
+     "count": 10,
+     "errors": {
+      "first_ever": 1,
+      "first": 1,
+      "last": 1,
+      "return_first": 0,
+      "return_last": 0
+     },
+     "paired": {
+      "first_ever": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "first": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      },
+      "last": {
+       "wait_interrupt": [
+        [
+         9,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "delta": -0.1
+      }
+     }
+    }
+   ],
+   "delta": -0.05833333333333335,
+   "as_large": [
+    50,
+    70
+   ]
+  }
+ ]
+}
