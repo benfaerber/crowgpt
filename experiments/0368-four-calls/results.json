@@ -1,0 +1,528 @@
+{
+  "pooled": {
+    "blocks": 33,
+    "calls": 170,
+    "pairs": 22,
+    "files": 16,
+    "dates": 16,
+    "informative": 25,
+    "informative_dates": 14,
+    "informative_pairs": 18,
+    "forced_yes": 4,
+    "forced_no": 4,
+    "observed": 17,
+    "excess": 0.050587070439935634,
+    "date_interval": [
+      -0.06417132491188232,
+      0.15365694565649848
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 8,
+    "dates_negative": 6,
+    "rhythms": {
+      "expected": 15.330626675482124,
+      "p_high": 0.2725322904580921,
+      "p_low": 0.8686178329188823
+    },
+    "order_only": {
+      "expected": 10.43015873015873,
+      "p_high": 0.013173553744900094,
+      "p_low": 0.9949784189225946
+    },
+    "allow_overlap": {
+      "expected": 16.33258456203095,
+      "p_high": 0.47338156723060737,
+      "p_low": 0.6803688420046325
+    }
+  },
+  "A": {
+    "blocks": 29,
+    "calls": 150,
+    "pairs": 19,
+    "files": 12,
+    "dates": 12,
+    "informative": 23,
+    "informative_dates": 12,
+    "informative_pairs": 16,
+    "forced_yes": 4,
+    "forced_no": 2,
+    "observed": 16,
+    "excess": 0.056476365961251836,
+    "date_interval": [
+      -0.07779802946921124,
+      0.17861640892980074
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 7,
+    "dates_negative": 5,
+    "rhythms": {
+      "expected": 14.362185387123697,
+      "p_high": 0.27659933874659454,
+      "p_low": 0.8665888717059338
+    },
+    "order_only": {
+      "expected": 9.225396825396825,
+      "p_high": 0.007417572644702121,
+      "p_low": 0.9975408750058429
+    },
+    "allow_overlap": {
+      "expected": 14.546508377910099,
+      "p_high": 0.3411575068536365,
+      "p_low": 0.8002111571444535
+    }
+  },
+  "B": {
+    "blocks": 4,
+    "calls": 20,
+    "pairs": 3,
+    "files": 4,
+    "dates": 4,
+    "informative": 2,
+    "informative_dates": 2,
+    "informative_pairs": 2,
+    "forced_yes": 0,
+    "forced_no": 2,
+    "observed": 1,
+    "excess": 0.0078896779103933,
+    "date_interval": [
+      -0.0075179556216287665,
+      0.03088543602948013
+    ],
+    "draws_nonempty": 19867,
+    "dates_positive": 1,
+    "dates_negative": 1,
+    "rhythms": {
+      "expected": 0.9684412883584268,
+      "p_high": 0.959428727037026,
+      "p_low": 0.9909874386785992
+    },
+    "order_only": {
+      "expected": 1.2047619047619047,
+      "p_high": 0.7629629629629628,
+      "p_low": 0.6497354497354497
+    },
+    "allow_overlap": {
+      "expected": 1.786076184120852,
+      "p_high": 0.937986344193061,
+      "p_low": 0.3859574584957119
+    }
+  },
+  "mate": {
+    "blocks": 11,
+    "calls": 54,
+    "pairs": 6,
+    "files": 8,
+    "dates": 8,
+    "informative": 9,
+    "informative_dates": 8,
+    "informative_pairs": 6,
+    "forced_yes": 1,
+    "forced_no": 1,
+    "observed": 6,
+    "excess": 0.10027034335644122,
+    "date_interval": [
+      -0.05296544187045234,
+      0.27947464662135474
+    ],
+    "draws_nonempty": 19997,
+    "dates_positive": 5,
+    "dates_negative": 3,
+    "rhythms": {
+      "expected": 4.897026223079147,
+      "p_high": 0.2836030777794545,
+      "p_low": 0.9279345674720199
+    },
+    "order_only": {
+      "expected": 3.333333333333333,
+      "p_high": 0.08132516762688613,
+      "p_low": 0.9773365044352996
+    },
+    "allow_overlap": {
+      "expected": 5.161891705362293,
+      "p_high": 0.402172202496012,
+      "p_low": 0.8333181184023094
+    }
+  },
+  "other": {
+    "blocks": 22,
+    "calls": 116,
+    "pairs": 16,
+    "files": 11,
+    "dates": 11,
+    "informative": 16,
+    "informative_dates": 8,
+    "informative_pairs": 12,
+    "forced_yes": 3,
+    "forced_no": 3,
+    "observed": 11,
+    "excess": 0.02574543398168284,
+    "date_interval": [
+      -0.17088317215910534,
+      0.15008086192197592
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 4,
+    "dates_negative": 4,
+    "rhythms": {
+      "expected": 10.433600452402978,
+      "p_high": 0.4843216526195917,
+      "p_low": 0.7480431262173952
+    },
+    "order_only": {
+      "expected": 7.0968253968253965,
+      "p_high": 0.06209154315309753,
+      "p_low": 0.9756292509492184
+    },
+    "allow_overlap": {
+      "expected": 11.170692856668657,
+      "p_high": 0.6284185449851306,
+      "p_low": 0.5626994863979604
+    }
+  },
+  "half_block": {
+    "blocks": 37,
+    "calls": 196,
+    "pairs": 24,
+    "files": 17,
+    "dates": 17,
+    "informative": 26,
+    "informative_dates": 14,
+    "informative_pairs": 17,
+    "forced_yes": 4,
+    "forced_no": 7,
+    "observed": 14,
+    "excess": -0.07641076248913323,
+    "date_interval": [
+      -0.19479678576437254,
+      0.04939647201850338
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 4,
+    "dates_negative": 10,
+    "rhythms": {
+      "expected": 16.82719821209793,
+      "p_high": 0.9404112577126527,
+      "p_low": 0.13849218586407588
+    },
+    "order_only": {
+      "expected": 11.642612942612942,
+      "p_high": 0.2502257740071577,
+      "p_low": 0.8458992762128577
+    },
+    "allow_overlap": {
+      "expected": 18.12445965163758,
+      "p_high": 0.9647441826780836,
+      "p_low": 0.07863054825512589
+    }
+  },
+  "four_seconds": {
+    "blocks": 21,
+    "calls": 98,
+    "pairs": 14,
+    "files": 12,
+    "dates": 11,
+    "informative": 16,
+    "informative_dates": 9,
+    "informative_pairs": 11,
+    "forced_yes": 2,
+    "forced_no": 3,
+    "observed": 11,
+    "excess": 0.01622417058292322,
+    "date_interval": [
+      -0.11338147725604722,
+      0.13303289932368553
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 6,
+    "dates_negative": 3,
+    "rhythms": {
+      "expected": 10.659292417758612,
+      "p_high": 0.5397837312660307,
+      "p_low": 0.6839665524675961
+    },
+    "order_only": {
+      "expected": 6.5777777777777775,
+      "p_high": 0.03561451070010373,
+      "p_low": 0.9876091540671603
+    },
+    "allow_overlap": {
+      "expected": 11.069195137528842,
+      "p_high": 0.6160047127477463,
+      "p_low": 0.5831725011593465
+    }
+  },
+  "eight_seconds": {
+    "blocks": 51,
+    "calls": 306,
+    "pairs": 30,
+    "files": 19,
+    "dates": 17,
+    "informative": 42,
+    "informative_dates": 15,
+    "informative_pairs": 24,
+    "forced_yes": 2,
+    "forced_no": 7,
+    "observed": 18,
+    "excess": 0.04394428820510642,
+    "date_interval": [
+      -0.07598276847254498,
+      0.19315853999418314
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 8,
+    "dates_negative": 7,
+    "rhythms": {
+      "expected": 15.758841301539572,
+      "p_high": 0.25405025708793466,
+      "p_low": 0.8482846820231287
+    },
+    "order_only": {
+      "expected": 15.96139971139971,
+      "p_high": 0.31395703451446805,
+      "p_low": 0.7834937036329876
+    },
+    "allow_overlap": {
+      "expected": 21.25277756199359,
+      "p_high": 0.8797605315114705,
+      "p_low": 0.19594543320421776
+    }
+  },
+  "gap_50ms": {
+    "blocks": 27,
+    "calls": 139,
+    "pairs": 17,
+    "files": 15,
+    "dates": 15,
+    "informative": 18,
+    "informative_dates": 13,
+    "informative_pairs": 13,
+    "forced_yes": 4,
+    "forced_no": 5,
+    "observed": 14,
+    "excess": 0.03658243277233005,
+    "date_interval": [
+      -0.0747310568952729,
+      0.16584193569240305
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 8,
+    "dates_negative": 5,
+    "rhythms": {
+      "expected": 13.012274315147089,
+      "p_high": 0.38767549074409474,
+      "p_low": 0.8077302491223277
+    },
+    "order_only": {
+      "expected": 8.658730158730158,
+      "p_high": 0.025093321092830027,
+      "p_low": 0.9905743854180217
+    },
+    "allow_overlap": {
+      "expected": 13.711248856260495,
+      "p_high": 0.5375442659565465,
+      "p_low": 0.6354825811762925
+    }
+  },
+  "without_examples": {
+    "blocks": 32,
+    "calls": 166,
+    "pairs": 22,
+    "files": 15,
+    "dates": 15,
+    "informative": 24,
+    "informative_dates": 13,
+    "informative_pairs": 18,
+    "forced_yes": 4,
+    "forced_no": 4,
+    "observed": 16,
+    "excess": 0.04683368169264179,
+    "date_interval": [
+      -0.07418432922166199,
+      0.1539324664634989
+    ],
+    "draws_nonempty": 20000,
+    "dates_positive": 7,
+    "dates_negative": 6,
+    "rhythms": {
+      "expected": 14.501322185835463,
+      "p_high": 0.29846245587292514,
+      "p_low": 0.8534464335943939
+    },
+    "order_only": {
+      "expected": 10.096825396825396,
+      "p_high": 0.02194789647795216,
+      "p_low": 0.991213617621627
+    },
+    "allow_overlap": {
+      "expected": 15.572581209177242,
+      "p_high": 0.5115669630017571,
+      "p_low": 0.647541075486269
+    }
+  },
+  "returning": {
+    "blocks": 9,
+    "calls": 43,
+    "pairs": 8,
+    "files": 2,
+    "dates": 2,
+    "informative": 7,
+    "informative_dates": 2,
+    "informative_pairs": 7,
+    "forced_yes": 2,
+    "forced_no": 0,
+    "observed": 7,
+    "excess": 0.08600404075967275,
+    "date_interval": [
+      0.04729037194815775,
+      0.3957133912517923
+    ],
+    "draws_nonempty": 17724,
+    "dates_positive": 2,
+    "dates_negative": 0,
+    "rhythms": {
+      "expected": 6.225963633162945,
+      "p_high": 0.41930710200847304,
+      "p_low": 0.8536791550788151
+    },
+    "order_only": {
+      "expected": 2.9952380952380953,
+      "p_high": 0.008015873015873014,
+      "p_low": 0.9990793650793652
+    },
+    "allow_overlap": {
+      "expected": 6.143497833508386,
+      "p_high": 0.40866551969905823,
+      "p_low": 0.8463370959570763
+    }
+  },
+  "clears_plan": false,
+  "finch": {
+    "all": {
+      "blocks": 615,
+      "calls": 4695,
+      "pairs": 28,
+      "files": 4,
+      "dates": 4,
+      "informative": 593,
+      "informative_dates": 4,
+      "informative_pairs": 28,
+      "forced_yes": 4,
+      "forced_no": 18,
+      "observed": 226,
+      "excess": 0.04828278684735714,
+      "date_interval": [
+        0.02306894248939346,
+        0.10551260376931282
+      ],
+      "draws_nonempty": 20000,
+      "dates_positive": 4,
+      "dates_negative": 0,
+      "rhythms": {
+        "expected": 196.30608608887536,
+        "p_high": 0.002002583031994094,
+        "p_low": 0.9985353835008943
+      },
+      "order_only": {
+        "expected": 215.6919196312654,
+        "p_high": 0.19482948358280783,
+        "p_low": 0.8282376184885261
+      },
+      "allow_overlap": {
+        "expected": 196.30627984603183,
+        "p_high": 0.0020027125628222773,
+        "p_low": 0.9985352858974458
+      }
+    },
+    "day_one": {
+      "blocks": 49,
+      "calls": 316,
+      "pairs": 17,
+      "files": 1,
+      "dates": 1,
+      "informative": 47,
+      "informative_dates": 1,
+      "informative_pairs": 17,
+      "forced_yes": 0,
+      "forced_no": 2,
+      "observed": 23,
+      "excess": 0.16516968531371556,
+      "date_interval": [
+        0.16516968531371554,
+        0.16516968531371554
+      ],
+      "draws_nonempty": 20000,
+      "dates_positive": 1,
+      "dates_negative": 0,
+      "rhythms": {
+        "expected": 14.906685419627937,
+        "p_high": 0.003782365882130883,
+        "p_low": 0.9986879722771841
+      },
+      "order_only": {
+        "expected": 16.228030792736675,
+        "p_high": 0.028040133643637076,
+        "p_low": 0.9863105695439119
+      },
+      "allow_overlap": {
+        "expected": 14.906695693071637,
+        "p_high": 0.0037824203927048165,
+        "p_low": 0.9986879508538453
+      }
+    },
+    "later": {
+      "blocks": 566,
+      "calls": 4379,
+      "pairs": 28,
+      "files": 3,
+      "dates": 3,
+      "informative": 546,
+      "informative_dates": 3,
+      "informative_pairs": 28,
+      "forced_yes": 4,
+      "forced_no": 16,
+      "observed": 203,
+      "excess": 0.038163603057866737,
+      "date_interval": [
+        0.02125262309397357,
+        0.06375264668823089
+      ],
+      "draws_nonempty": 20000,
+      "dates_positive": 3,
+      "dates_negative": 0,
+      "rhythms": {
+        "expected": 181.39940066924743,
+        "p_high": 0.015025176610941464,
+        "p_low": 0.9884292226237048
+      },
+      "order_only": {
+        "expected": 199.46388883852873,
+        "p_high": 0.3893423134182141,
+        "p_low": 0.6450920029770202
+      },
+      "allow_overlap": {
+        "expected": 181.39958415296022,
+        "p_high": 0.015025928878232921,
+        "p_low": 0.9884286212092303
+      }
+    }
+  },
+  "controls": {
+    "offset_example": {
+      "possible": 289,
+      "valid": 174,
+      "any_order": 168,
+      "alternating": 84
+    },
+    "blocks": 50,
+    "independent_rounded": {
+      "expected": 24.137931034482758,
+      "p_high": 0.5708949727751368,
+      "p_low": 0.5413833385741071
+    },
+    "imposed_alternation": {
+      "expected": 24.137931034482758,
+      "p_high": 1.53639147585267e-16,
+      "p_low": 0.9999999999999976
+    }
+  }
+}
