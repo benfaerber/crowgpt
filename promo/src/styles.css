@@ -648,6 +648,15 @@ img {
   gap: 1.5rem;
 }
 
+/* The front page links to every other page and to its own sections, which is
+ * one link more than fits on a row at the usual spacing. */
+@media (min-width: 721px) {
+  .hero .nav-links,
+  .hero .nav-icons {
+    gap: 1.1rem;
+  }
+}
+
 .icon-link {
   display: inline-flex;
   align-items: center;
