@@ -1,0 +1,946 @@
+{
+  "windows": {
+    "primary": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 124,
+      "ties": 26,
+      "mean": 0.5198980740991647,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.4789278485070764,
+        0.5594904502481073
+      ]
+    },
+    "timing": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 126,
+      "ties": 27,
+      "mean": 0.5318315833269568,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.48352281075872583,
+        0.5794486789288267
+      ]
+    },
+    "level": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 114,
+      "ties": 36,
+      "mean": 0.48700609428881075,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.4471330167944136,
+        0.5264648776329175
+      ]
+    },
+    "before": {
+      "groups": 250,
+      "dates": 100,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 348,
+      "stays": 1234,
+      "contrasts": 1972,
+      "above": 128,
+      "ties": 27,
+      "mean": 0.5656853887845433,
+      "folds": 71,
+      "smallest_train": 83,
+      "largest_train": 218,
+      "ci": [
+        0.5218344600525514,
+        0.6109626128188603
+      ]
+    },
+    "early40": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 120,
+      "ties": 35,
+      "mean": 0.5022319737372613,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.4644196263578418,
+        0.5419353612182288
+      ]
+    },
+    "early100": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 120,
+      "ties": 34,
+      "mean": 0.4886951258026935,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.43980862165353,
+        0.5352563432764866
+      ]
+    },
+    "first500": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 374,
+      "stays": 1335,
+      "contrasts": 2128,
+      "above": 140,
+      "ties": 28,
+      "mean": 0.5528855590322873,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.5100307521890822,
+        0.5947437805176108
+      ]
+    },
+    "last250": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 122,
+      "ties": 23,
+      "mean": 0.527173584200187,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.48610058462613276,
+        0.5684483862139117
+      ]
+    },
+    "timing_level": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 376,
+      "stays": 1339,
+      "contrasts": 2144,
+      "above": 123,
+      "ties": 31,
+      "mean": 0.5121316591904826,
+      "folds": 71,
+      "smallest_train": 92,
+      "largest_train": 231,
+      "ci": [
+        0.46524259144012625,
+        0.5576404756960875
+      ]
+    }
+  },
+  "comparison": {
+    "timing": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": -0.011933509227792108,
+      "ci": [
+        -0.07202276748306602,
+        0.048292066277993186
+      ]
+    },
+    "level": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": 0.032891979810353904,
+      "ci": [
+        -0.012489399757475681,
+        0.07888964279500281
+      ]
+    },
+    "timing_level": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": 0.007766414908681934,
+      "ci": [
+        -0.05132108220017255,
+        0.06599460027124539
+      ]
+    },
+    "before": {
+      "primary_on_common": 0.5094370603017371,
+      "advantage": -0.056248328482806254,
+      "ci": [
+        -0.1174230938160705,
+        0.00285307693203239
+      ]
+    },
+    "first500": {
+      "primary_on_common": 0.5198910144713186,
+      "advantage": -0.03299454456096888,
+      "ci": [
+        -0.07213822105653582,
+        0.0028132975881855343
+      ]
+    },
+    "early40": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": 0.01766610036190341,
+      "ci": [
+        -0.039802473365406744,
+        0.07174763888765541
+      ]
+    },
+    "early100": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": 0.0312029482964711,
+      "ci": [
+        -0.011272741873048494,
+        0.07459159182737363
+      ]
+    },
+    "last250": {
+      "primary_on_common": 0.5198980740991647,
+      "advantage": -0.007275510101022333,
+      "ci": [
+        -0.06418225969379206,
+        0.04996867664524353
+      ]
+    }
+  },
+  "subsets": {
+    "caller_stay": {
+      "groups": 216,
+      "dates": 93,
+      "callers": 21,
+      "recipients": 15,
+      "departures": 302,
+      "stays": 1052,
+      "contrasts": 1624,
+      "above": 104,
+      "ties": 21,
+      "mean": 0.5352131654555401
+    },
+    "later_voice": {
+      "groups": 184,
+      "dates": 79,
+      "callers": 20,
+      "recipients": 10,
+      "departures": 246,
+      "stays": 808,
+      "contrasts": 1210,
+      "above": 78,
+      "ties": 29,
+      "mean": 0.4982115966762706
+    },
+    "extra250": {
+      "groups": 267,
+      "dates": 104,
+      "callers": 22,
+      "recipients": 17,
+      "departures": 374,
+      "stays": 1335,
+      "contrasts": 2128,
+      "above": 125,
+      "ties": 24,
+      "mean": 0.5198910144713186
+    },
+    "flight_vs_stay": {
+      "groups": 87,
+      "dates": 56,
+      "callers": 17,
+      "recipients": 11,
+      "departures": 116,
+      "stays": 398,
+      "contrasts": 586,
+      "above": 39,
+      "ties": 7,
+      "mean": 0.5090351379144483
+    },
+    "crawl_vs_stay": {
+      "groups": 193,
+      "dates": 85,
+      "callers": 22,
+      "recipients": 16,
+      "departures": 260,
+      "stays": 1036,
+      "contrasts": 1558,
+      "above": 93,
+      "ties": 16,
+      "mean": 0.5264662113260101
+    }
+  },
+  "trial_checks": {
+    "clipping_max": 0.0,
+    "clipping_ge_1pct": 0
+  },
+  "strata": {
+    "block": {
+      "0": {
+        "groups": 89,
+        "dates": 21,
+        "callers": 11,
+        "recipients": 6,
+        "departures": 155,
+        "stays": 570,
+        "contrasts": 1084,
+        "above": 41,
+        "ties": 9,
+        "mean": 0.5054376647073276
+      },
+      "1": {
+        "groups": 51,
+        "dates": 21,
+        "callers": 9,
+        "recipients": 5,
+        "departures": 72,
+        "stays": 257,
+        "contrasts": 410,
+        "above": 27,
+        "ties": 8,
+        "mean": 0.5983974799069954
+      },
+      "2": {
+        "groups": 69,
+        "dates": 21,
+        "callers": 14,
+        "recipients": 9,
+        "departures": 88,
+        "stays": 367,
+        "contrasts": 490,
+        "above": 25,
+        "ties": 7,
+        "mean": 0.477210920177672
+      },
+      "3": {
+        "groups": 27,
+        "dates": 21,
+        "callers": 8,
+        "recipients": 7,
+        "departures": 29,
+        "stays": 56,
+        "contrasts": 64,
+        "above": 12,
+        "ties": 2,
+        "mean": 0.4851290684624018
+      },
+      "4": {
+        "groups": 31,
+        "dates": 20,
+        "callers": 9,
+        "recipients": 6,
+        "departures": 32,
+        "stays": 89,
+        "contrasts": 96,
+        "above": 19,
+        "ties": 0,
+        "mean": 0.5575652841781874
+      }
+    },
+    "receiver": {
+      "111": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 2,
+        "contrasts": 2,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0,
+        "mean_without": 0.5180931796408909
+      },
+      "203": {
+        "groups": 2,
+        "dates": 2,
+        "callers": 2,
+        "recipients": 1,
+        "departures": 2,
+        "stays": 5,
+        "contrasts": 5,
+        "above": 0,
+        "ties": 0,
+        "mean": 0.16666666666666666,
+        "mean_without": 0.5225639715137496
+      },
+      "207": {
+        "groups": 10,
+        "dates": 9,
+        "callers": 4,
+        "recipients": 1,
+        "departures": 10,
+        "stays": 28,
+        "contrasts": 28,
+        "above": 7,
+        "ties": 0,
+        "mean": 0.6931818181818181,
+        "mean_without": 0.5131555159636528
+      },
+      "208": {
+        "groups": 23,
+        "dates": 20,
+        "callers": 5,
+        "recipients": 1,
+        "departures": 25,
+        "stays": 58,
+        "contrasts": 67,
+        "above": 10,
+        "ties": 2,
+        "mean": 0.46273291925465837,
+        "mean_without": 0.5252865927935237
+      },
+      "210": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0,
+        "mean_without": 0.5180931796408909
+      },
+      "213": {
+        "groups": 2,
+        "dates": 2,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 2,
+        "stays": 6,
+        "contrasts": 6,
+        "above": 0,
+        "ties": 1,
+        "mean": 0.25,
+        "mean_without": 0.5219350406961395
+      },
+      "214": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0,
+        "mean_without": 0.5180931796408909
+      },
+      "215": {
+        "groups": 5,
+        "dates": 4,
+        "callers": 3,
+        "recipients": 1,
+        "departures": 5,
+        "stays": 10,
+        "contrasts": 10,
+        "above": 3,
+        "ties": 0,
+        "mean": 0.6,
+        "mean_without": 0.5183694113911335
+      },
+      "216": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0,
+        "mean_without": 0.5180931796408907
+      },
+      "218": {
+        "groups": 64,
+        "dates": 39,
+        "callers": 7,
+        "recipients": 1,
+        "departures": 88,
+        "stays": 314,
+        "contrasts": 475,
+        "above": 32,
+        "ties": 6,
+        "mean": 0.5580707703754579,
+        "mean_without": 0.5078633324159983
+      },
+      "220": {
+        "groups": 5,
+        "dates": 5,
+        "callers": 3,
+        "recipients": 1,
+        "departures": 5,
+        "stays": 8,
+        "contrasts": 8,
+        "above": 1,
+        "ties": 0,
+        "mean": 0.26666666666666666,
+        "mean_without": 0.5247307345463498
+      },
+      "221": {
+        "groups": 13,
+        "dates": 12,
+        "callers": 6,
+        "recipients": 1,
+        "departures": 13,
+        "stays": 37,
+        "contrasts": 37,
+        "above": 8,
+        "ties": 0,
+        "mean": 0.530128205128205,
+        "mean_without": 0.5193744847157885
+      },
+      "226": {
+        "groups": 2,
+        "dates": 2,
+        "callers": 2,
+        "recipients": 1,
+        "departures": 2,
+        "stays": 6,
+        "contrasts": 6,
+        "above": 2,
+        "ties": 0,
+        "mean": 0.9,
+        "mean_without": 0.517029380318781
+      },
+      "228": {
+        "groups": 9,
+        "dates": 6,
+        "callers": 4,
+        "recipients": 1,
+        "departures": 9,
+        "stays": 33,
+        "contrasts": 33,
+        "above": 2,
+        "ties": 1,
+        "mean": 0.31994301994302,
+        "mean_without": 0.5268732504069371
+      },
+      "230": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 2,
+        "stays": 6,
+        "contrasts": 12,
+        "above": 1,
+        "ties": 0,
+        "mean": 0.5833333333333334,
+        "mean_without": 0.5196595956809911
+      },
+      "231": {
+        "groups": 3,
+        "dates": 3,
+        "callers": 2,
+        "recipients": 1,
+        "departures": 3,
+        "stays": 4,
+        "contrasts": 4,
+        "above": 2,
+        "ties": 0,
+        "mean": 0.6666666666666666,
+        "mean_without": 0.5182302491836248
+      },
+      "233": {
+        "groups": 124,
+        "dates": 54,
+        "callers": 7,
+        "recipients": 1,
+        "departures": 206,
+        "stays": 819,
+        "contrasts": 1448,
+        "above": 52,
+        "ties": 16,
+        "mean": 0.5016163492711168,
+        "mean_without": 0.5357507585654439
+      }
+    },
+    "caller": {
+      "111": {
+        "groups": 10,
+        "dates": 10,
+        "callers": 1,
+        "recipients": 4,
+        "departures": 10,
+        "stays": 26,
+        "contrasts": 26,
+        "above": 1,
+        "ties": 3,
+        "mean": 0.28833333333333333
+      },
+      "120": {
+        "groups": 6,
+        "dates": 6,
+        "callers": 1,
+        "recipients": 5,
+        "departures": 7,
+        "stays": 11,
+        "contrasts": 12,
+        "above": 4,
+        "ties": 0,
+        "mean": 0.6333333333333333
+      },
+      "201": {
+        "groups": 7,
+        "dates": 7,
+        "callers": 1,
+        "recipients": 2,
+        "departures": 8,
+        "stays": 26,
+        "contrasts": 32,
+        "above": 4,
+        "ties": 0,
+        "mean": 0.6428571428571429
+      },
+      "203": {
+        "groups": 16,
+        "dates": 16,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 22,
+        "stays": 74,
+        "contrasts": 111,
+        "above": 8,
+        "ties": 0,
+        "mean": 0.5132440476190476
+      },
+      "204": {
+        "groups": 22,
+        "dates": 22,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 34,
+        "stays": 139,
+        "contrasts": 242,
+        "above": 10,
+        "ties": 3,
+        "mean": 0.5271582584082585
+      },
+      "205": {
+        "groups": 9,
+        "dates": 9,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 10,
+        "stays": 38,
+        "contrasts": 40,
+        "above": 4,
+        "ties": 1,
+        "mean": 0.5277777777777778
+      },
+      "207": {
+        "groups": 5,
+        "dates": 5,
+        "callers": 1,
+        "recipients": 3,
+        "departures": 5,
+        "stays": 13,
+        "contrasts": 13,
+        "above": 2,
+        "ties": 0,
+        "mean": 0.39999999999999997
+      },
+      "208": {
+        "groups": 4,
+        "dates": 4,
+        "callers": 1,
+        "recipients": 2,
+        "departures": 4,
+        "stays": 17,
+        "contrasts": 17,
+        "above": 3,
+        "ties": 0,
+        "mean": 0.65625
+      },
+      "210": {
+        "groups": 6,
+        "dates": 6,
+        "callers": 1,
+        "recipients": 2,
+        "departures": 6,
+        "stays": 21,
+        "contrasts": 21,
+        "above": 4,
+        "ties": 0,
+        "mean": 0.6414141414141413
+      },
+      "211": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0
+      },
+      "213": {
+        "groups": 34,
+        "dates": 29,
+        "callers": 1,
+        "recipients": 3,
+        "departures": 55,
+        "stays": 167,
+        "contrasts": 335,
+        "above": 16,
+        "ties": 4,
+        "mean": 0.5397846638655462
+      },
+      "215": {
+        "groups": 9,
+        "dates": 7,
+        "callers": 1,
+        "recipients": 4,
+        "departures": 10,
+        "stays": 27,
+        "contrasts": 33,
+        "above": 4,
+        "ties": 0,
+        "mean": 0.39814814814814814
+      },
+      "216": {
+        "groups": 4,
+        "dates": 4,
+        "callers": 1,
+        "recipients": 3,
+        "departures": 4,
+        "stays": 6,
+        "contrasts": 6,
+        "above": 1,
+        "ties": 0,
+        "mean": 0.25
+      },
+      "220": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0
+      },
+      "221": {
+        "groups": 8,
+        "dates": 8,
+        "callers": 1,
+        "recipients": 3,
+        "departures": 10,
+        "stays": 44,
+        "contrasts": 54,
+        "above": 2,
+        "ties": 2,
+        "mean": 0.46854575163398693
+      },
+      "222": {
+        "groups": 1,
+        "dates": 1,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 1,
+        "stays": 1,
+        "contrasts": 1,
+        "above": 1,
+        "ties": 0,
+        "mean": 1.0
+      },
+      "223": {
+        "groups": 2,
+        "dates": 2,
+        "callers": 1,
+        "recipients": 2,
+        "departures": 5,
+        "stays": 7,
+        "contrasts": 19,
+        "above": 0,
+        "ties": 0,
+        "mean": 0.16666666666666666
+      },
+      "225": {
+        "groups": 9,
+        "dates": 9,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 10,
+        "stays": 34,
+        "contrasts": 35,
+        "above": 5,
+        "ties": 2,
+        "mean": 0.6285714285714286
+      },
+      "226": {
+        "groups": 59,
+        "dates": 45,
+        "callers": 1,
+        "recipients": 3,
+        "departures": 105,
+        "stays": 462,
+        "contrasts": 815,
+        "above": 27,
+        "ties": 6,
+        "mean": 0.5364420682341918
+      },
+      "228": {
+        "groups": 27,
+        "dates": 24,
+        "callers": 1,
+        "recipients": 1,
+        "departures": 39,
+        "stays": 163,
+        "contrasts": 260,
+        "above": 12,
+        "ties": 3,
+        "mean": 0.47946127946127953
+      },
+      "230": {
+        "groups": 12,
+        "dates": 11,
+        "callers": 1,
+        "recipients": 5,
+        "departures": 12,
+        "stays": 22,
+        "contrasts": 22,
+        "above": 9,
+        "ties": 0,
+        "mean": 0.6958333333333333
+      },
+      "231": {
+        "groups": 15,
+        "dates": 15,
+        "callers": 1,
+        "recipients": 2,
+        "departures": 17,
+        "stays": 39,
+        "contrasts": 48,
+        "above": 5,
+        "ties": 2,
+        "mean": 0.39841269841269844
+      }
+    }
+  },
+  "forward": {
+    "primary": {
+      "groups": 178,
+      "dates": 83,
+      "callers": 21,
+      "recipients": 15,
+      "departures": 221,
+      "stays": 769,
+      "contrasts": 1060,
+      "above": 78,
+      "ties": 14,
+      "mean": 0.47966170960015964
+    },
+    "timing": {
+      "groups": 178,
+      "dates": 83,
+      "callers": 21,
+      "recipients": 15,
+      "departures": 221,
+      "stays": 769,
+      "contrasts": 1060,
+      "above": 95,
+      "ties": 16,
+      "mean": 0.55471802537442
+    },
+    "before": {
+      "groups": 165,
+      "dates": 79,
+      "callers": 21,
+      "recipients": 15,
+      "departures": 203,
+      "stays": 705,
+      "contrasts": 973,
+      "above": 87,
+      "ties": 18,
+      "mean": 0.5798763770277612
+    },
+    "timing_level": {
+      "groups": 178,
+      "dates": 83,
+      "callers": 21,
+      "recipients": 15,
+      "departures": 221,
+      "stays": 769,
+      "contrasts": 1060,
+      "above": 83,
+      "ties": 18,
+      "mean": 0.4996185414332308
+    }
+  },
+  "sign": {
+    "mean": 0.4996742546461324,
+    "ci": [
+      0.44248600915467234,
+      0.5540382867787033
+    ],
+    "n": 9999,
+    "p": 0.2417
+  },
+  "shuffle": {
+    "mean": 0.4996071718192528,
+    "ci": [
+      0.44174477402294626,
+      0.5548919139170294
+    ],
+    "n": 1999,
+    "p": 0.244
+  },
+  "refit": {
+    "mean": 0.5137964003214006,
+    "ci": [
+      0.4418854360999019,
+      0.5814094291460804
+    ],
+    "n": 2000
+  },
+  "checks": {
+    "above_target": false,
+    "date_interval": false,
+    "refit_interval": false,
+    "sign": false,
+    "shuffle": false,
+    "beat_timing": false,
+    "frequent_recipients": true
+  },
+  "passes": false
+}
