@@ -1,0 +1,853 @@
+{
+ "logs": {
+  "files": 157,
+  "rows": 64048,
+  "dated_files": 112,
+  "dated_rows": 35330,
+  "after_midnight": 23,
+  "selected_files": 40,
+  "selected_rows": 25445,
+  "mismatch_files": 5,
+  "mismatch_rows": 3273,
+  "selected_only": 641,
+  "dated_only": 10526,
+  "both": 24804,
+  "unique": 35971,
+  "missing_caller": 594,
+  "no_reward_flag": 466,
+  "late_interrupts": 52
+ },
+ "rebuild": {
+  "rows": 70,
+  "trials": 17450,
+  "counts": {
+   "Learning": 4822,
+   "Normal": 4007,
+   "Confusing": 4020,
+   "old_congruant": 2293,
+   "new_congruant": 2308
+  }
+ },
+ "records": [
+  {
+   "id": 1,
+   "test": "DC",
+   "trained": "DC",
+   "included": true,
+   "ledger": 11051,
+   "control": {
+    "day": 1,
+    "trials": 1018,
+    "added_trials": 507,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 194,
+    "logged_rewards": 169
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 1018,
+    "added_trials": 507,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 194,
+    "logged_rewards": 169
+   },
+   "confusing": {
+    "day": 5,
+    "trials": 2005,
+    "added_trials": 1002,
+    "files": [
+     80,
+     80
+    ],
+    "pairs": [
+     8,
+     8
+    ],
+    "voices": [
+     8,
+     8
+    ],
+    "prior_same_design": 1,
+    "earlier_same_rule_and_file": 160,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 1002,
+    "eligible_waits": 211,
+    "logged_rewards": 173
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 1805,
+    "added_trials": 902,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 902,
+    "eligible_waits": 175,
+    "logged_rewards": 91
+   },
+   "return": {
+    "trials": 1871,
+    "files": 160,
+    "seen_changed": 80,
+    "seen_training": 80,
+    "seen_stable": 80,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 2,
+   "test": "TH",
+   "trained": "TH",
+   "included": true,
+   "ledger": 2778,
+   "control": {
+    "day": 1,
+    "trials": 338,
+    "added_trials": 172,
+    "files": [
+     71,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 65,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 56,
+    "logged_rewards": 49
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 338,
+    "added_trials": 172,
+    "files": [
+     71,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 65,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 56,
+    "logged_rewards": 49
+   },
+   "confusing": {
+    "day": 2,
+    "trials": 477,
+    "added_trials": 239,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 239,
+    "eligible_waits": 42,
+    "logged_rewards": 39
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 477,
+    "added_trials": 239,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 239,
+    "eligible_waits": 42,
+    "logged_rewards": 39
+   },
+   "return": {
+    "trials": 497,
+    "files": 160,
+    "seen_changed": 80,
+    "seen_training": 80,
+    "seen_stable": 80,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 3,
+   "test": "DC",
+   "trained": "TE",
+   "included": true,
+   "ledger": 3684,
+   "control": {
+    "day": 7,
+    "trials": 336,
+    "added_trials": 168,
+    "files": [
+     68,
+     68
+    ],
+    "pairs": [
+     8,
+     8
+    ],
+    "voices": [
+     7,
+     7
+    ],
+    "prior_same_design": 3,
+    "earlier_same_rule_and_file": 135,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 59,
+    "logged_rewards": 59
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 565,
+    "added_trials": 287,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 55,
+    "logged_rewards": 47
+   },
+   "confusing": {
+    "day": 9,
+    "trials": 529,
+    "added_trials": 270,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 270,
+    "eligible_waits": 69,
+    "logged_rewards": 69
+   },
+   "first_confusing": {
+    "day": 9,
+    "trials": 529,
+    "added_trials": 270,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 270,
+    "eligible_waits": 69,
+    "logged_rewards": 69
+   },
+   "return": {
+    "trials": 377,
+    "files": 144,
+    "seen_changed": 9,
+    "seen_training": 72,
+    "seen_stable": 72,
+    "not_in_reversal": 63,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 4,
+   "test": "DC",
+   "trained": "TE",
+   "included": true,
+   "ledger": 3289,
+   "control": {
+    "day": 1,
+    "trials": 609,
+    "added_trials": 307,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 116,
+    "logged_rewards": 116
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 609,
+    "added_trials": 307,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 116,
+    "logged_rewards": 116
+   },
+   "confusing": {
+    "day": 2,
+    "trials": 757,
+    "added_trials": 377,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 377,
+    "eligible_waits": 96,
+    "logged_rewards": 96
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 757,
+    "added_trials": 377,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 377,
+    "eligible_waits": 96,
+    "logged_rewards": 96
+   },
+   "return": {
+    "trials": 715,
+    "files": 144,
+    "seen_changed": 9,
+    "seen_training": 72,
+    "seen_stable": 72,
+    "not_in_reversal": 63,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 5,
+   "test": "DC",
+   "trained": "DC",
+   "included": true,
+   "ledger": 7467,
+   "control": {
+    "day": 1,
+    "trials": 1160,
+    "added_trials": 585,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 193,
+    "logged_rewards": 165
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 1160,
+    "added_trials": 585,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 193,
+    "logged_rewards": 165
+   },
+   "confusing": {
+    "day": 2,
+    "trials": 3070,
+    "added_trials": 1536,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 1536,
+    "eligible_waits": 258,
+    "logged_rewards": 249
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 3070,
+    "added_trials": 1536,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     8,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 1536,
+    "eligible_waits": 258,
+    "logged_rewards": 249
+   },
+   "return": {
+    "trials": 1275,
+    "files": 160,
+    "seen_changed": 80,
+    "seen_training": 80,
+    "seen_stable": 80,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 6,
+   "test": "TH",
+   "trained": "TE",
+   "included": true,
+   "ledger": 2476,
+   "control": {
+    "day": 1,
+    "trials": 499,
+    "added_trials": 251,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 96,
+    "logged_rewards": 96
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 499,
+    "added_trials": 251,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 96,
+    "logged_rewards": 96
+   },
+   "confusing": {
+    "day": 2,
+    "trials": 515,
+    "added_trials": 259,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 259,
+    "eligible_waits": 71,
+    "logged_rewards": 71
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 515,
+    "added_trials": 259,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 259,
+    "eligible_waits": 71,
+    "logged_rewards": 71
+   },
+   "return": {
+    "trials": 155,
+    "files": 114,
+    "seen_changed": 53,
+    "seen_training": 61,
+    "seen_stable": 61,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 7,
+   "test": "TH",
+   "trained": "TE",
+   "included": true,
+   "ledger": 2985,
+   "control": {
+    "day": 1,
+    "trials": 641,
+    "added_trials": 318,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 107,
+    "logged_rewards": 107
+   },
+   "first_control": {
+    "day": 1,
+    "trials": 641,
+    "added_trials": 318,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     7,
+     3
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 0,
+    "eligible_waits": 107,
+    "logged_rewards": 107
+   },
+   "confusing": {
+    "day": 2,
+    "trials": 674,
+    "added_trials": 337,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 337,
+    "eligible_waits": 102,
+    "logged_rewards": 101
+   },
+   "first_confusing": {
+    "day": 2,
+    "trials": 674,
+    "added_trials": 337,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 0,
+    "added_reversed": 337,
+    "eligible_waits": 102,
+    "logged_rewards": 101
+   },
+   "return": {
+    "trials": 249,
+    "files": 122,
+    "seen_changed": 62,
+    "seen_training": 60,
+    "seen_stable": 60,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  },
+  {
+   "id": 8,
+   "test": "TH",
+   "trained": "TH",
+   "included": false,
+   "ledger": 2241,
+   "control": null,
+   "first_control": null,
+   "confusing": {
+    "day": 5,
+    "trials": 531,
+    "added_trials": 263,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 10,
+    "added_reversed": 263,
+    "eligible_waits": 81,
+    "logged_rewards": 81
+   },
+   "first_confusing": {
+    "day": 5,
+    "trials": 531,
+    "added_trials": 263,
+    "files": [
+     80,
+     0
+    ],
+    "pairs": [
+     8,
+     0
+    ],
+    "voices": [
+     6,
+     1
+    ],
+    "prior_same_design": 0,
+    "earlier_same_rule_and_file": 80,
+    "earlier_opposite_rule_and_file": 10,
+    "added_reversed": 263,
+    "eligible_waits": 81,
+    "logged_rewards": 81
+   },
+   "return": {
+    "trials": 331,
+    "files": 147,
+    "seen_changed": 72,
+    "seen_training": 60,
+    "seen_stable": 75,
+    "not_in_reversal": 0,
+    "not_previously_present": 0
+   }
+  }
+ ]
+}
