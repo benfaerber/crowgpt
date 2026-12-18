@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The calendar in their mistakes · CrowGPT</title>
+<style><!-- sheet --></style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M2 10v4m5-7v10m5-14v18m5-16v14m5-10v6m5-8v10m5-6v2m5-3v4"/></svg>CrowGPT</div>
+  <div class="eyebrow issue">Field notes &nbsp; / &nbsp; 0485</div>
+  <nav aria-label="Notebook"><a href="#calendar">Orders</a><a href="#evidence">Evidence</a><a href="#checks">Checks</a><a href="#custom">Try it</a></nav>
+</header>
+<section class="intro">
+  <div>
+    <div class="eyebrow">Zebra finches &nbsp; / &nbsp; 12 listeners</div>
+    <h1>The calendar in their mistakes</h1>
+    <p>A bird learned to wait for one kind of call to earn food. When the rule changed, it often kept waiting for the old target. Those errors let us reconstruct much of its training history, even with the dates erased.</p>
+  </div>
+  <div class="sample"><span class="eyebrow">Original errors</span><b>79 / 119</b><span>consecutive tasks linked correctly</span><span class="small">Random orders average 10.9</span></div>
+</section>
+<noscript>JavaScript is needed for the local order search.</noscript>
+
+<section class="chapter" id="calendar">
+  <div class="section-title">
+    <div><span class="eyebrow">01 &nbsp; Recover the sequence</span><h2>Which rule came next?</h2></div>
+    <label>Information to use<select id="model">
+      <option value="primary">Original errors</option>
+      <option value="symmetric">Average both directions</option>
+      <option value="previous">Only the previous task</option>
+      <option value="adjusted">Subtract estimated history</option>
+    </select></label>
+  </div>
+  <div class="row summary-line" aria-live="polite">
+    <div id="mode-total" class="number"></div>
+    <p id="mode-desc"></p>
+  </div>
+  <div class="row picker-head"><h4>Choose a listener</h4><span class="small">Correct links / possible links</span></div>
+  <div class="birds" id="birds" role="group" aria-label="Choose a listener"></div>
+  <div class="panel">
+    <div class="row"><h3 id="bird-title"></h3><span class="small" id="pair-score"></span></div>
+    <p class="small" id="bird-subtitle"></p>
+    <div id="chains" aria-live="polite"></div>
+    <div class="row small legend"><span id="selected-link"></span><span><b class="hit">✓</b> Correct link</span><span><b class="miss">×</b> Wrong link</span></div>
+    <p id="key-score"></p>
+  </div>
+  <p class="small foot">Letters stand for call types, shuffled separately for each listener. A link is right if the second task immediately followed the first anywhere in the actual order. Each row of letters runs from earliest to latest.</p>
+</section>
+
+<section class="chapter" id="evidence">
+  <div class="section-title">
+    <div><span class="eyebrow">02 &nbsp; The evidence for one link</span><h2>What if that link were wrong?</h2></div>
+    <div class="buttons" id="pick" role="group" aria-label="Select a predicted link"><button>Strongest</button><button>Weakest</button><button>Find a miss</button></div>
+  </div>
+  <p class="explain">Select a prediction. The bars measure how far the score falls when that link is forbidden. A short bar means a competing sequence fits almost as well.</p>
+  <div class="split">
+    <div>
+      <div class="row small"><span id="link-label"></span><span>Score loss</span></div>
+      <div id="margins" role="group" aria-label="Select a directed link"></div>
+      <p class="small" id="margin-note"></p>
+    </div>
+    <div class="analysis panel" aria-live="polite">
+      <div id="position" class="eyebrow"></div>
+      <h3 id="why-title"></h3>
+      <p id="why"></p>
+      <div id="comparison"></div>
+      <p id="strong" class="small"></p>
+      <a href="#calendar" class="text-action">Compare with the actual order ↑</a>
+    </div>
+  </div>
+  <div id="cells" class="split cells">
+    <div>
+      <h3>Read the error table</h3>
+      <p class="small" id="grid-context"></p>
+      <div class="buttons" role="group" aria-label="Arrange both axes" id="sort">
+        <button>Shuffled</button><button>Predicted</button><button>Actual</button>
+      </div>
+      <div id="grid" role="group" aria-label="Choose a rate by task and call type"></div>
+      <div class="scale small"><span>0%</span><i></i><span>100%</span><span>Wait rate</span></div>
+    </div>
+    <div id="reading">
+      <div class="eyebrow">Inspect any cell</div>
+      <div aria-live="polite">
+        <h3 id="cell-title"></h3>
+        <p id="cell-text"></p>
+        <div id="cell-rows"></div>
+        <p class="small" id="cell-detail"></p>
+      </div>
+      <div class="buttons"><button id="reverse">Reverse direction</button><button id="follow">Show selected link</button></div>
+      <p class="small">The diagonal is blank. The bird could earn food for that call type, so we leave its decisions out. Use the arrow keys to move between cells.</p>
+    </div>
+  </div>
+  <details><summary>How does the search work?</summary>
+    <p>Take the last test day for each target. In each row, subtract the mean of its off-diagonal rates from every rate. This adjusts for how much the bird tended to wait that day. The mean gives each other call type equal weight.</p>
+    <p>Try an order. In each row score the previous target at its full centered value, the one before that at half, the one before that at a quarter, and so on. Add these values over the rows. The first row contributes zero. Keep the order with the largest total.</p>
+    <p>The browser computes this from the table for one bird. It skips unfinished orders only when a bound on their possible scores shows they can’t improve the answer. A separate program evaluated every order, including each of the 39,916,800 possibilities for a bird with eleven tasks. Both programs agree on the winning orders and the best competitors for every original link.</p>
+  </details>
+</section>
+
+<section class="chapter" id="checks">
+  <div><span class="eyebrow">03 &nbsp; What survives?</span><h2>Remove a clue at a time</h2></div>
+  <p class="explain">Each comparison reuses the same 12 birds. Choose a row to inspect the corresponding results above. The last check uses the known calendar to estimate what happens when we remove a learned response.</p>
+  <div id="comparisons" role="group" aria-label="Compare methods"></div>
+  <div class="two">
+    <div><h3>Can we trust a link?</h3>
+      <p>Keep the strongest two predictions per listener by score loss and <strong>23 of 24</strong> are right. Keep four per bird and the result is <strong>39 of 48</strong>, tied with ranking those same predictions by raw wait rate. Strong links can still be wrong.</p>
+      <p><a id="hard" href="#calendar">Try listener 11</a>. Both correct links rank at the top despite eight errors elsewhere.</p></div>
+    <div><h3>What else is in the errors?</h3>
+      <p>Calls in the same functional family also drew similar choices. When neither alternative had ever been assigned a reward, birds waited on average <strong>58.7%</strong> for a relative of the current target and <strong>46.6%</strong> for other calls from the same vocalizer. Eleven of twelve showed this pattern.</p>
+      <p>The calls can also sound alike. This test measures learned decisions. It cannot tell us what a call means to the listener.</p></div>
+  </div>
+  <details><summary>Study design, shortcuts and limits</summary>
+    <p>One task could span several days. Eleven listeners finished eleven tasks and one finished ten. We reconstructed the study’s 73,329 accepted final-day trials. The analysis uses rates for the unrewarded call types with a corresponding task. Waiting means no interruption response was recorded. A bird can also wait through inattention.</p>
+    <p>The main rule sees only the off-diagonal error fractions. It has no dates, trial counts, names, sound features or other birds’ outcomes. We used the study’s choice of final days. The training order may have been constrained. The random-order comparison is a yardstick, not a population significance test.</p>
+    <p>Other checks gave 74 of 119 links after excluding every filename that could ever earn food for the bird, 64 with equal observation counts, 14 from trial counts alone and 9 from other birds’ average rates. Different recordings can share sound fragments.</p>
+    <p>For the family comparison we used 42 final days, 32 identified speakers and 4,164 trials. Hold listener, day and speaker fixed. Average within call type and then across types, speakers, days and listeners. Earlier training assignments include shaping recorded in the study files.</p>
+    <p>The researchers who gathered these data studied call categories. The calendar search is a later exploratory analysis. The schedules and evidence of carryover were known when designing the rule, which was fixed before scoring the recovered orders. The reruns here all share one study. Independent birds and schedules would be the next test.</p>
+  </details>
+</section>
+
+<section class="chapter" id="custom">
+  <div><span class="eyebrow">04 &nbsp; Reuse the solver</span><h2>Try a different table</h2></div>
+  <p class="explain">Enter 2 to 11 rows of comma-separated fractions from 0 to 1. Use the same task order for rows and columns. No headers. Diagonal values are ignored. Everything runs on this device.</p>
+  <div class="two custom">
+    <div>
+      <label for="input">Wait rates by task and sound</label>
+      <textarea id="input" spellcheck="false" autocapitalize="off" rows="6">,0.1,0.1
+0.9,,0.1
+0.2,0.9,</textarea>
+      <div class="buttons"><button id="solve">Find the order</button><button id="load">Use selected bird</button><button id="example">Example</button></div>
+    </div>
+    <div aria-live="polite" class="panel">
+      <span class="eyebrow">Original scoring rule</span>
+      <h3 id="solution"></h3><p id="solve-note"></p>
+      <div id="solve-links"></div>
+      <p role="alert" id="error"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand">CrowGPT <span class="small">Notes 0469, 0477, 0478, 0481, 0483 and 0484</span></div>
+  <p>Independent analysis of one playback study. Source links open online. The notebook itself works offline.</p>
+  <div id="credits"></div>
+</footer>
+</main>
+<script><!-- solver --></script>
+<script type="application/json" id="study"><!-- payload --></script>
+<script><!-- view --></script>
+</body>
+</html>
