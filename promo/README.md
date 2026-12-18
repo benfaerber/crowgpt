@@ -206,6 +206,18 @@ Both layers use the same two colours, low and rough at one end, so nothing
 else on the page is recoloured. A layer can also doubt a place, which draws
 its hexagons striped: the pitch layer doubts the Northwest coast.
 
+Pressing a place also plays a crow recorded there (`src/accent-voices.ts`):
+three caws from one Xeno-canto recording, credited under the map the way the
+home page credits its clips, and listed for all six places in the table
+behind the toggle. `tools/accent_examples.py` picks them and `make accents`
+cuts them into `src/assets/accents/`. For each place it takes every run of
+three caws in that place's Xeno-canto recordings and keeps the one whose
+pitch and roughness sit nearest the place's own average. The three must be
+plain calls of a grown bird, alike in length, level and pitch, and at least
+20 dB above what is between them. The Northwest coast is matched on
+roughness alone, since its pitch is not settled. Nothing is done to the
+sound but a fade at each end and a common level.
+
 Things the page is careful about, which an edit should keep:
 
 - It says **accent**, and says why not dialect: nothing here shows the crows
@@ -247,6 +259,14 @@ Things the page is careful about, which an edit should keep:
   high.
 - Nobody has **listened** for the roughness yet, and the page says so. A
   rougher voice and a rough call used more often measure the same.
+- The six clips are **one bird each, and say so**. The line under the map
+  gives the clip's own pitch beside its place's average, and the note says
+  not to expect to hear the map in six clips: two neighbours differ more
+  than two places do. Do not swap a clip for one that "sounds more like it".
+  The picker's rule is the only thing that keeps them from being chosen to
+  fit the story.
+- The clips are **Xeno-canto only**, under the licence the home page's clips
+  carry. `accent_examples.py` refuses any other source.
 
 The map and its data load from `src/accents-page.ts`, a script only this page
 includes, so the other pages do not carry the coastlines.

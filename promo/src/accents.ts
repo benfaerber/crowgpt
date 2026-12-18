@@ -1,12 +1,23 @@
 /**
  * The Accents page's data, typed. tools/build_accents.py writes accents.json
- * from experiments 0326, 0331, 0344 and 0345; nothing here is measured in the
- * browser.
+ * from experiments 0326, 0331, 0344 and 0345, with the clip each place plays;
+ * nothing here is measured in the browser.
  */
 
 import document from "./accents.json";
 
 export type Tone = "lower" | "middle" | "higher";
+
+/** The Xeno-canto recording a place plays, and what its credit needs. */
+export interface Clip {
+  xc: string;
+  by: string;
+  where: string;
+  licence: string;
+  licenceUrl: string;
+  hz: number;
+  seconds: number;
+}
 
 export interface Place {
   key: string;
@@ -23,6 +34,7 @@ export interface Place {
   rasp: number;
   x: number;
   y: number;
+  clip: Clip;
 }
 
 export interface Hexagon {

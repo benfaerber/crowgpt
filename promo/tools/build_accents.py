@@ -14,6 +14,9 @@ Draws on three experiments and repeats none of their analysis:
   differ on it in both archives.
 - 0346 for the check that the high-pitched Appalachian piece is not Fish
   Crows.
+- accent_examples.py, beside this file, for the crow each place plays when it
+  is pressed: three caws from the Xeno-canto recording nearest that place's
+  own average.
 
 The prose on the page quotes a handful of these through stats.json, where they
 are typed by hand like every other measurement. This script checks each of
@@ -21,9 +24,11 @@ them against the experiments' own result files and fails if one has drifted.
 
     crowgpt/.venv/bin/python promo/tools/build_accents.py
 
-Writes promo/src/accents.json, which is bundled: no audio, no recording ids,
-nothing finer than a 105 km hexagon. Hexagons that fall in no state or province
-(Bermuda's crows, on their own in the Atlantic) are left off the map.
+Writes promo/src/accents.json, which is bundled: nothing finer than a 105 km
+hexagon, and no recording named but the six Xeno-canto clips, with the credit
+each is played under. The clips themselves go to promo/src/assets/accents.
+Hexagons that fall in no state or province (Bermuda's crows, on their own in
+the Atlantic) are left off the map.
 """
 
 import json
@@ -41,6 +46,7 @@ RASP = REPO / "experiments" / "0345-regional-raspiness"
 FISH = REPO / "experiments" / "0346-fish-crows-in-appalachia"
 STATS = REPO / "promo" / "stats.json"
 OUT = REPO / "promo" / "src" / "accents.json"
+CLIPS = REPO / "promo" / "src" / "assets" / "accents"
 sys.path.insert(0, str(VOICES))
 
 from hexvoices import NAMES, PITCH, Albers, HexGrid, Recordings, region, side_of  # noqa: E402
@@ -48,6 +54,7 @@ from outlines import Outlines  # noqa: E402
 from rivals import Smooth  # noqa: E402
 
 import outlines  # noqa: E402
+from accent_examples import Examples  # noqa: E402
 
 PITCH_REMOVALS = (
     "one line, as the experiment",
@@ -78,8 +85,8 @@ class Place:
         self.key, self.name, self.short, self.where, self.anchor = key, name, short, where, anchor
 
 
-class Places:
-    """Every recording filed under the place it was made in, by the rules each place was tested with.
+class Filing:
+    """Which place a recording was made in, by the rules each place was tested with.
 
     The West and the Pacific Northwest coast are 0326's hand-drawn regions.
     Florida and the far Northeast are the lists of states 0344 tested. The
@@ -87,41 +94,61 @@ class Places:
     held. Everything else east of the Plains is the rest of the East.
     """
 
-    def __init__(self, recordings):
-        self.recordings = r = recordings
+    def __init__(self):
         chart = json.loads((PLACES / "map-6.json").read_text())["hexagons"]
         pieces = json.loads((PLACES / "second-6.json").read_text())["pieces"]
         (held,) = [p["piece"] for p in pieces if p["named"]]
-        grid = HexGrid()
+        self.grid = HexGrid()
         self.full = {(h["q"], h["r"]): h for h in chart}
-        centres = np.array([grid.centre(cell) for cell in self.full])
-        piece = np.array([h["group"] for h in chart])
-        cells, back = np.unique(r.cell, axis=0, return_inverse=True)
-        mine = np.array([grid.centre(tuple(c)) for c in cells])
-        away = np.hypot(*(mine[:, None] - centres[None]).transpose(2, 0, 1))
-        appalachian = (piece[away.argmin(1)] == held)[back]
-        hand = np.array([region(a, b) for a, b in zip(r.lat, r.lng)])
-        side = np.array([side_of(a, b) for a, b in zip(r.lat, r.lng)])
+        self.centres = np.array([self.grid.centre(cell) for cell in self.full])
+        self.appalachian = np.array([h["group"] for h in chart]) == held
+
+    def of(self, lat, lng, state, cell):
+        """A mask over the recordings for each place's key."""
+        cells, back = np.unique(cell, axis=0, return_inverse=True)
+        mine = np.array([self.grid.centre(tuple(c)) for c in cells])
+        away = np.hypot(*(mine[:, None] - self.centres[None]).transpose(2, 0, 1))
+        appalachian = self.appalachian[away.argmin(1)][back]
+        hand = np.array([region(a, b) for a, b in zip(lat, lng)])
+        side = np.array([side_of(a, b) for a, b in zip(lat, lng)])
         east = side == "East"
-        florida = east & (r.state == "Florida")
-        northeast = east & np.isin(r.state, list(FAR_NORTHEAST))
+        florida = east & (state == "Florida")
+        northeast = east & np.isin(state, list(FAR_NORTHEAST))
         rest = east & ~florida & ~northeast
+        return {
+            "west": side == "West",
+            "coast": hand == "Pacific Northwest",
+            "florida": florida,
+            "northeast": northeast,
+            "appalachia": rest & appalachian,
+            "east": rest & ~appalachian,
+        }
+
+
+class Places:
+    """Every recording filed under the place it was made in, and what each place measures."""
+
+    def __init__(self, recordings):
+        self.recordings = r = recordings
+        self.filing = Filing()
+        self.full = self.filing.full
+        where = self.filing.of(r.lat, r.lng, r.state, r.cell)
         self.all = [
-            Place("west", "The West", "The West", side == "West", (-2620, 1010)),
-            Place("coast", "Pacific Northwest coast", "Northwest coast", hand == "Pacific Northwest", (-2830, -1130)),
-            Place("florida", "Florida", "Florida", florida, (2330, 1210)),
-            Place("northeast", "The far Northeast", "Far Northeast", northeast, (2150, -1770)),
-            Place("appalachia", "Appalachia and the mid-Atlantic", "Appalachia", rest & appalachian, (2420, 590)),
-            Place("east", "The rest of the East", "Rest of the East", rest & ~appalachian, (640, 1400)),
+            Place("west", "The West", "The West", where["west"], (-2620, 1010)),
+            Place("coast", "Pacific Northwest coast", "Northwest coast", where["coast"], (-2830, -1130)),
+            Place("florida", "Florida", "Florida", where["florida"], (2330, 1210)),
+            Place("northeast", "The far Northeast", "Far Northeast", where["northeast"], (2150, -1770)),
+            Place("appalachia", "Appalachia and the mid-Atlantic", "Appalachia", where["appalachia"], (2420, 590)),
+            Place("east", "The rest of the East", "Rest of the East", where["east"], (640, 1400)),
         ]
         self.level = float(np.nanmean(r.raw[:, PITCH]))
-        self.rasp_level = float(self._per_person(np.ones(len(r.person), bool), r.calls[:, HARMONIC]).mean())
+        self.rasp_level = float(self.per_person(np.ones(len(r.person), bool), r.calls[:, HARMONIC]).mean())
 
     def rows(self):
         out = []
         for place in self.all:
-            pitch = self._per_person(place.where, self.recordings.raw[:, PITCH])
-            rasp = self._per_person(place.where, self.recordings.calls[:, HARMONIC])
+            pitch = self.per_person(place.where, self.recordings.raw[:, PITCH])
+            rasp = self.per_person(place.where, self.recordings.calls[:, HARMONIC])
             low, lower, upper, high = (round(hertz(v)) for v in np.percentile(pitch, [10, 25, 75, 90]))
             mean = round(hertz(pitch.mean()))
             out.append(
@@ -143,7 +170,7 @@ class Places:
             )
         return out
 
-    def _per_person(self, where, values):
+    def per_person(self, where, values):
         """One average per recordist over their recordings in a place."""
         found = defaultdict(list)
         for who, value in zip(self.recordings.person[where], values[where]):
@@ -399,6 +426,9 @@ def main():
     outlines.TOLERANCE_KM = OUTLINE_KM
     shapes = Outlines(Albers())
     rows, places = hexagons.rows(), hexagons.places.rows()
+    clips = Examples(hexagons.places).write(CLIPS)
+    for place in places:
+        place["clip"] = clips[place["key"]]
     data = {
         "box": BOX,
         "size": HEX_KM,
@@ -416,6 +446,8 @@ def main():
     tally = Counter(r["place"] for r in rows)
     for place in places:
         print(f"  {place['name']}: {place['mean']} Hz, {place['people']} people, {tally[place['key']]} hexagons, {place['tone']}")
+        clip = place["clip"]
+        print(f"    plays XC{clip['xc']}, {clip['by']}, {clip['where']}: {clip['hz']} Hz, {clip['seconds']} s")
     checked = Checked(hexagons, regions, places)
     for name, found in checked.by_archive.items():
         print(f"  {name} by archive:", {a: (found[a]["gap_semitones"], found[a]["low"], found[a]["high"]) for a in "AB"})

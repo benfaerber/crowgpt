@@ -17,6 +17,7 @@ new AccentMap({
   table: document.querySelector("#accent-map-table"),
   toggle: document.querySelector("#accent-map-toggle"),
   crow: document.querySelector("#accent-crow"),
+  credit: document.querySelector("#accent-credit"),
 }).render();
 
 new PlaceRanges({

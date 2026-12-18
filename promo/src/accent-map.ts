@@ -5,14 +5,15 @@
  * Pitch has no borders worth drawing (experiment 0344), so the map draws none.
  * What it names are places: a handful of areas that sound lower or higher than
  * what surrounds them. Pointing at a hexagon lights up the place it belongs
- * to, pressing a place keeps it lit, and the crow flies over to whichever one
- * was pressed.
+ * to, pressing a place keeps it lit and plays a crow recorded there, and the
+ * crow on the wire flies over to whichever one was pressed.
  *
  * Everything a hexagon says on hover it also says to a keyboard (tab to the
  * map, then the arrow keys) and in the table behind the toggle.
  */
 
 import { LAYERS, Layer } from "./accent-layers";
+import { ClipCredit, PlaceVoices } from "./accent-voices";
 import { ACCENTS, Hexagon, Place, grouped } from "./accents";
 import { el } from "./dom";
 import { Perch, PerchingCrow } from "./perching-crow";
@@ -44,6 +45,7 @@ interface Targets {
   table: Element | null;
   toggle: Element | null;
   crow: Element | null;
+  credit: Element | null;
 }
 
 function shape(tag: string, attrs: Record<string, string>): SVGElement {
@@ -63,6 +65,8 @@ export class AccentMap {
   private readonly table: HTMLElement | null;
   private readonly toggle: HTMLButtonElement | null;
   private readonly crow: PerchingCrow | null;
+  private readonly credit: HTMLElement | null;
+  private readonly voices = new PlaceVoices((key) => this.sound(key));
   private readonly hexagons = ACCENTS.hexagons;
   private readonly places = new Map(ACCENTS.places.map((place) => [place.key, place]));
   private readonly cells: SVGElement[] = [];
@@ -88,6 +92,7 @@ export class AccentMap {
     this.table = targets.table as HTMLElement | null;
     this.toggle = targets.toggle as HTMLButtonElement | null;
     this.crow = targets.crow ? new PerchingCrow(targets.crow as HTMLElement) : null;
+    this.credit = targets.credit as HTMLElement | null;
   }
 
   render(): void {
@@ -142,7 +147,9 @@ export class AccentMap {
     this.swatches.get(place.key)?.style.setProperty("background", this.layer.placeColour(place));
     const text = this.notes.get(place.key);
     if (text) text.textContent = note;
-    this.buttons.get(place.key)?.setAttribute("aria-label", `${place.name}, ${note}. Show its hexagons.`);
+    this.buttons
+      .get(place.key)
+      ?.setAttribute("aria-label", `${place.name}, ${note}. Show its hexagons and play a crow recorded there.`);
   }
 
   private renderScale(): void {
@@ -244,6 +251,7 @@ export class AccentMap {
       },
       swatch,
       el("span", { className: "accent-place-text" }, el("strong", { text: place.short }), note),
+      el("span", { className: "accent-place-sound", attrs: { "aria-hidden": "true" } }, el("i"), el("i"), el("i")),
     ) as HTMLButtonElement;
     this.swatches.set(place.key, swatch);
     this.notes.set(place.key, note);
@@ -262,6 +270,29 @@ export class AccentMap {
     this.pinned = this.pinned === key ? null : key;
     this.paint();
     this.crow?.flyTo(this.perch(), this.pinned !== null);
+    this.credited();
+    const place = this.pinned ? this.places.get(this.pinned) : undefined;
+    if (place) this.voices.play(place);
+    else this.voices.stop();
+  }
+
+  /** Which place's crow is sounding, if any: its pill shows it. */
+  private sound(key: string | null): void {
+    for (const [place, button] of this.buttons) button.classList.toggle("is-sounding", place === key);
+  }
+
+  /** Under the map: what the pressed place is playing and whose recording it is. */
+  private credited(): void {
+    if (!this.credit) return;
+    const place = this.pinned ? this.places.get(this.pinned) : undefined;
+    if (!place) {
+      this.credit.replaceChildren();
+      return;
+    }
+    const credit = new ClipCredit(place);
+    const again = el("button", { className: "accent-again", text: "Play again", attrs: { type: "button" } });
+    again.addEventListener("click", () => this.voices.play(place));
+    this.credit.replaceChildren(el("span", { text: credit.sentence() }), credit.links(), again);
   }
 
   private light(key: string | null): void {
@@ -385,6 +416,23 @@ export class AccentMap {
 
   private renderTable(): void {
     if (!this.table) return;
+    const voices = el("tbody");
+    for (const place of ACCENTS.places) {
+      const credit = new ClipCredit(place);
+      voices.append(
+        el(
+          "tr",
+          {},
+          el("th", { text: place.name, attrs: { scope: "row" } }),
+          el("td", { text: credit.sentence() }),
+          el("td", {}, credit.links()),
+        ),
+      );
+    }
+    const voiceHead = el("tr");
+    for (const name of ["Place", "What it plays", "Recording"]) {
+      voiceHead.append(el("th", { text: name, attrs: { scope: "col" } }));
+    }
     const head = el("tr");
     for (const name of ["Hexagon", "Place", "Pitch", "Roughness", "Recordists"]) {
       head.append(el("th", { text: name, attrs: { scope: "col" } }));
@@ -404,6 +452,13 @@ export class AccentMap {
       );
     }
     this.table.replaceChildren(
+      el(
+        "table",
+        {},
+        el("caption", { text: "The crow each place plays when it is pressed" }),
+        el("thead", {}, voiceHead),
+        voices,
+      ),
       el(
         "table",
         {},

@@ -4169,6 +4169,94 @@ audio.scan-media {
   outline-offset: 2px;
 }
 
+/* Three bars at the end of a place's pill: it plays a crow when pressed, and
+ * they move while it does. */
+.accent-place-sound {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 0.9rem;
+  margin-left: 0.15rem;
+  color: var(--text-muted);
+}
+
+.accent-place-sound i {
+  width: 2px;
+  height: 40%;
+  border-radius: 1px;
+  background: currentColor;
+}
+
+.accent-place-sound i:nth-child(2) {
+  height: 85%;
+}
+
+.accent-place-sound i:nth-child(3) {
+  height: 60%;
+}
+
+.accent-place.is-sounding .accent-place-sound {
+  color: var(--accent);
+}
+
+.accent-place.is-sounding .accent-place-sound i {
+  animation: accent-sounding 0.5s ease-in-out infinite alternate;
+}
+
+.accent-place.is-sounding .accent-place-sound i:nth-child(2) {
+  animation-delay: -0.3s;
+}
+
+.accent-place.is-sounding .accent-place-sound i:nth-child(3) {
+  animation-delay: -0.15s;
+}
+
+@keyframes accent-sounding {
+  from {
+    scale: 1 0.35;
+  }
+  to {
+    scale: 1 1.15;
+  }
+}
+
+/* What the pressed place is playing, and whose recording it is. */
+.accent-credit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.7rem;
+  margin: 0.8rem 0 0;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.accent-credit:empty {
+  display: none;
+}
+
+.accent-again {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.accent-again:hover {
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+}
+
+.accent-again:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 /* The crow. --x and --y are where its feet touch, so the perched sheet and
  * the flying one can differ in size without it sliding off. It faces right
  * as drawn. */
@@ -4456,5 +4544,9 @@ audio.scan-media {
   .accent-hex,
   .accent-place {
     transition: none;
+  }
+
+  .accent-place.is-sounding .accent-place-sound i {
+    animation: none;
   }
 }

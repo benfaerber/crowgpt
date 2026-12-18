@@ -22,7 +22,7 @@ import {
   semitonesFrom,
 } from "./accents";
 
-const UNSETTLED_PITCH = "coast";
+export const UNSETTLED_PITCH = "coast";
 
 function striped(colour: string): string {
   return `repeating-linear-gradient(45deg, ${colour} 0 3px, transparent 3px 6px)`;

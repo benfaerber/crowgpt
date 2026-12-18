@@ -86,3 +86,56 @@ test("the pitch layer marks the Northwest coast as not settled, and roughness do
   await expect(coast).toContainText("dB rougher");
   await expect(page.locator("#accent-caution")).toContainText("three regions");
 });
+
+test("pressing a place on the accents map plays a crow recorded there and credits it", async ({ page }) => {
+  await page.goto("/accents.html");
+  await page.evaluate(() => {
+    const played: string[] = [];
+    (window as unknown as { played: string[] }).played = played;
+    HTMLMediaElement.prototype.play = function () {
+      played.push(this.src);
+      return Promise.resolve();
+    };
+  });
+  const credit = page.locator("#accent-credit");
+  const west = page.locator('.accent-place[data-place="west"]');
+  const coast = page.locator('.accent-place[data-place="coast"]');
+  await expect(credit).toBeHidden();
+
+  await west.click();
+  await expect(west).toHaveClass(/is-sounding/);
+  await expect(credit).toContainText("Three caws recorded in");
+  await expect(credit).toContainText("The average here is");
+  await expect(credit.locator('a[href^="https://xeno-canto.org/"]')).toHaveText(/^XC\d+$/);
+  await expect(credit.locator('a[href^="https://creativecommons.org/licenses/"]')).toBeVisible();
+
+  await coast.click();
+  await expect(coast).toHaveClass(/is-sounding/);
+  await expect(west).not.toHaveClass(/is-sounding/);
+  await expect(credit).toContainText("picked for how rough they are");
+  await expect(credit).not.toContainText("Hz");
+
+  await credit.getByRole("button", { name: "Play again" }).click();
+  await coast.click();
+  await expect(coast).not.toHaveClass(/is-sounding/);
+  await expect(credit).toBeHidden();
+
+  const played = await page.evaluate(() => (window as unknown as { played: string[] }).played);
+  expect(played.map((src) => src.replace(/^.*\/([a-z]+)(-[\w-]+)?\.mp3$/, "$1"))).toEqual(["west", "coast", "coast"]);
+});
+
+test("every place's clip is served and credited in the table", async ({ page, request }) => {
+  await page.goto("/accents.html");
+  await page.locator("#accent-map-toggle").click();
+  const rows = page.locator("#accent-map-table table").first().locator("tbody tr");
+  await expect(rows).toHaveCount(6);
+  for (const row of await rows.all()) await expect(row.locator('a[href^="https://xeno-canto.org/"]')).toHaveCount(1);
+  for (const key of ["west", "coast", "florida", "northeast", "appalachia", "east"]) {
+    const src = await page.evaluate(
+      (k) => new URL(`./src/assets/accents/${k}.mp3`, document.baseURI).href,
+      key,
+    );
+    const answer = await request.get(src);
+    expect(answer.ok(), key).toBeTruthy();
+  }
+});
