@@ -27,10 +27,10 @@ def titles(a):
     return tuple(a[k][q] for k in ("bird", "goal", "day", "disputed"))
 
 
-def training(a):
+def last_offered(a):
     """All recorded reward rules, including shaping. Does not require earning food."""
-    b, g, d, _ = titles(a)
-    past = np.zeros((len(b), 11), bool)
+    b, _, d, _ = titles(a)
+    last = np.full((len(b), 11), -1, int)
     with ll.archive() as z:
         cal = ll.schedule(z)
         birds = sorted({who for who, dt in cal})
@@ -55,9 +55,16 @@ def training(a):
                 if tag.endswith("-DC-OPERANT"):
                     tag = "DC"
                 if tag in ll.CLASSES:
-                    past[mask, ll.CLASSES.index(tag)] = True
+                    col = ll.CLASSES.index(tag)
+                    last[mask, col] = np.maximum(last[mask, col], day)
                 else:
                     assert tag == "NC"
+    return last
+
+
+def training(a):
+    b, g, _, _ = titles(a)
+    past = last_offered(a) >= 0
     for i in range(1, len(b)):
         if b[i] == b[i - 1]:
             assert past[i, g[i - 1]] and np.all(~past[i - 1] | past[i])
