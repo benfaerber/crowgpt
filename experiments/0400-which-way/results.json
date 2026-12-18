@@ -1,0 +1,1931 @@
+{
+  "recounted": 59,
+  "source": {
+    "original_sessions": {
+      "n": 8,
+      "reused": 5
+    },
+    "voices": {
+      "n": 13,
+      "reused": 2
+    },
+    "living": {
+      "n": 11,
+      "reused": 4
+    },
+    "same_subject": 2,
+    "contrasts": {
+      "n": 8,
+      "mean": 0.1016705046230095,
+      "median": 0.08212679785379609,
+      "positive": 8,
+      "p": 0.00390625,
+      "omit_range": [
+        0.0804395282449238,
+        0.11115193775959391
+      ],
+      "differences": [
+        0.1297207623309347,
+        0.2502873392696095,
+        0.05168800095618517,
+        0.07995314569680236,
+        0.03530047266691862,
+        0.04694389477115227,
+        0.08430045001078981,
+        0.1351699712816836
+      ]
+    }
+  },
+  "controls": {
+    "swapped": {
+      "n": 14,
+      "calls": 215016,
+      "mean": -0.001958487068988864,
+      "range": [
+        -0.008577068301983737,
+        0.006153442991956075
+      ],
+      "weak": -0.0038042598384434184,
+      "above_5": 0,
+      "above_0": 0,
+      "rhythm_n": 10,
+      "rhythm_positive": 4,
+      "rhythm_excess": 0.0013314887942522267,
+      "sessions": {
+        "91912729": {
+          "n": 11892,
+          "control": [
+            {
+              "initiations": 1794,
+              "matched": 1783,
+              "replies": 77,
+              "actual": 0.04318564217610768,
+              "baseline": 0.0428996037513568,
+              "excess": 0.00028603842475088265,
+              "controls_per_start": 110.03252944475602
+            },
+            {
+              "initiations": 4672,
+              "matched": 4629,
+              "replies": 83,
+              "actual": 0.01793043853964139,
+              "baseline": 0.017994378318464208,
+              "excess": -6.39397788228177e-05,
+              "controls_per_start": 113.74033268524519
+            }
+          ],
+          "eligible": 70,
+          "gain": -0.1925714285714286,
+          "rotation": 0.005097589981512677
+        },
+        "91912830": {
+          "n": 13010,
+          "control": [
+            {
+              "initiations": 4697,
+              "matched": 4672,
+              "replies": 51,
+              "actual": 0.01091609589041096,
+              "baseline": 0.012331806277518193,
+              "excess": -0.001415710387107234,
+              "controls_per_start": 119.8080051369863
+            },
+            {
+              "initiations": 1365,
+              "matched": 1345,
+              "replies": 53,
+              "actual": 0.03940520446096654,
+              "baseline": 0.03325176146901047,
+              "excess": 0.006153442991956075,
+              "controls_per_start": 88.18513011152416
+            }
+          ],
+          "eligible": 87,
+          "gain": 0.022068965517241378,
+          "rotation": 0.008650219051696455
+        },
+        "91912931": {
+          "n": 24667,
+          "control": [
+            {
+              "initiations": 3880,
+              "matched": 3768,
+              "replies": 102,
+              "actual": 0.027070063694267517,
+              "baseline": 0.030550103620111433,
+              "excess": -0.003480039925843916,
+              "controls_per_start": 69.92489384288747
+            },
+            {
+              "initiations": 3804,
+              "matched": 3764,
+              "replies": 95,
+              "actual": 0.02523910733262487,
+              "baseline": 0.030369660027438027,
+              "excess": -0.005130552694813158,
+              "controls_per_start": 100.68304994686504
+            }
+          ],
+          "eligible": 944,
+          "gain": -0.007648305084745763,
+          "rotation": 0.00043289497366841805
+        },
+        "91913032": {
+          "n": 12548,
+          "control": [
+            {
+              "initiations": 1234,
+              "matched": 1213,
+              "replies": 46,
+              "actual": 0.03792250618301731,
+              "baseline": 0.043693836950119795,
+              "excess": -0.005771330767102484,
+              "controls_per_start": 54.624896949711456
+            },
+            {
+              "initiations": 6208,
+              "matched": 6154,
+              "replies": 51,
+              "actual": 0.008287292817679558,
+              "baseline": 0.007772327370014267,
+              "excess": 0.0005149654476652903,
+              "controls_per_start": 128.98618784530387
+            }
+          ],
+          "eligible": 14,
+          "gain": 0.028571428571428574,
+          "rotation": -0.0019180997078281096
+        },
+        "91913133": {
+          "n": 22179,
+          "control": [
+            {
+              "initiations": 4684,
+              "matched": 4622,
+              "replies": 118,
+              "actual": 0.025530073561228904,
+              "baseline": 0.028799084933608637,
+              "excess": -0.0032690113723797334,
+              "controls_per_start": 113.54370402423193
+            },
+            {
+              "initiations": 3175,
+              "matched": 3061,
+              "replies": 130,
+              "actual": 0.04246978111728193,
+              "baseline": 0.045109647068276686,
+              "excess": -0.0026398659509947534,
+              "controls_per_start": 51.86834367853643
+            }
+          ],
+          "eligible": 561,
+          "gain": 0.004438502673796792,
+          "rotation": -0.001317725170116875
+        },
+        "91913234": {
+          "n": 8216,
+          "control": [
+            {
+              "initiations": 3226,
+              "matched": 3165,
+              "replies": 13,
+              "actual": 0.004107424960505529,
+              "baseline": 0.006686096697030531,
+              "excess": -0.002578671736525002,
+              "controls_per_start": 96.63665086887836
+            },
+            {
+              "initiations": 602,
+              "matched": 602,
+              "replies": 14,
+              "actual": 0.023255813953488372,
+              "baseline": 0.02125763919341671,
+              "excess": 0.0019981747600716603,
+              "controls_per_start": 170.11461794019934
+            }
+          ],
+          "eligible": 3,
+          "gain": 0.7466666666666667,
+          "rotation": 0.1285468802135469
+        },
+        "91913335": {
+          "n": 40267,
+          "control": [
+            {
+              "initiations": 6267,
+              "matched": 6003,
+              "replies": 294,
+              "actual": 0.04897551224387806,
+              "baseline": 0.04667625267678316,
+              "excess": 0.0022992595670949037,
+              "controls_per_start": 44.807929368649006
+            },
+            {
+              "initiations": 3456,
+              "matched": 3389,
+              "replies": 240,
+              "actual": 0.07081735025081144,
+              "baseline": 0.07939441855279518,
+              "excess": -0.008577068301983737,
+              "controls_per_start": 84.9167896134553
+            }
+          ],
+          "eligible": 2457,
+          "gain": 0.0002197802197802198,
+          "rotation": 0.00024233720570958667
+        },
+        "91913436": {
+          "n": 17650,
+          "control": [
+            {
+              "initiations": 4133,
+              "matched": 4074,
+              "replies": 156,
+              "actual": 0.03829160530191458,
+              "baseline": 0.04292154477091899,
+              "excess": -0.004629939469004404,
+              "controls_per_start": 117.05031909671085
+            },
+            {
+              "initiations": 3097,
+              "matched": 3011,
+              "replies": 154,
+              "actual": 0.05114579873796081,
+              "baseline": 0.05807578383005578,
+              "excess": -0.00692998509209497,
+              "controls_per_start": 48.545998007306544
+            }
+          ],
+          "eligible": 421,
+          "gain": -0.02838479809976247,
+          "rotation": -0.0024346389719426967
+        },
+        "91913537": {
+          "n": 8919,
+          "control": [
+            {
+              "initiations": 3792,
+              "matched": 3772,
+              "replies": 39,
+              "actual": 0.010339342523860021,
+              "baseline": 0.01081329824695947,
+              "excess": -0.00047395572309944824,
+              "controls_per_start": 143.11903499469778
+            },
+            {
+              "initiations": 1288,
+              "matched": 1272,
+              "replies": 43,
+              "actual": 0.03380503144654088,
+              "baseline": 0.032030218046815453,
+              "excess": 0.0017748133997254265,
+              "controls_per_start": 73.68632075471699
+            }
+          ],
+          "eligible": 14,
+          "gain": -0.08071428571428571,
+          "rotation": -0.022067469035219292
+        },
+        "91913638": {
+          "n": 15019,
+          "control": [
+            {
+              "initiations": 5297,
+              "matched": 5227,
+              "replies": 192,
+              "actual": 0.03673235125310886,
+              "baseline": 0.040400153493096426,
+              "excess": -0.0036678022399875693,
+              "controls_per_start": 106.49091256935145
+            },
+            {
+              "initiations": 3185,
+              "matched": 3155,
+              "replies": 194,
+              "actual": 0.061489698890649765,
+              "baseline": 0.0643225743536773,
+              "excess": -0.0028328754630275385,
+              "controls_per_start": 58.8459587955626
+            }
+          ],
+          "eligible": 92,
+          "gain": 0.075,
+          "rotation": 0.006017613684397996
+        },
+        "91913739": {
+          "n": 7980,
+          "control": [
+            {
+              "initiations": 2238,
+              "matched": 2219,
+              "replies": 23,
+              "actual": 0.010365029292474088,
+              "baseline": 0.01290320859259819,
+              "excess": -0.0025381793001241024,
+              "controls_per_start": 117.13249211356467
+            },
+            {
+              "initiations": 2508,
+              "matched": 2487,
+              "replies": 30,
+              "actual": 0.012062726176115802,
+              "baseline": 0.01425692713450701,
+              "excess": -0.0021942009583912087,
+              "controls_per_start": 116.80458383594693
+            }
+          ],
+          "eligible": 13,
+          "gain": -0.36153846153846153,
+          "rotation": -0.04388366031288724
+        },
+        "91913840": {
+          "n": 11241,
+          "control": [
+            {
+              "initiations": 1913,
+              "matched": 1889,
+              "replies": 51,
+              "actual": 0.026998411858125994,
+              "baseline": 0.031649087134747976,
+              "excess": -0.004650675276621982,
+              "controls_per_start": 125.03493912122816
+            },
+            {
+              "initiations": 2985,
+              "matched": 2929,
+              "replies": 75,
+              "actual": 0.025606008876749745,
+              "baseline": 0.02239575914587938,
+              "excess": 0.003210249730870366,
+              "controls_per_start": 87.89347900307273
+            }
+          ],
+          "eligible": 54,
+          "gain": 0.25055555555555553,
+          "rotation": 0.006459954415554746
+        },
+        "91913927": {
+          "n": 9981,
+          "control": [
+            {
+              "initiations": 1713,
+              "matched": 1697,
+              "replies": 43,
+              "actual": 0.025338833235120803,
+              "baseline": 0.02663334157875401,
+              "excess": -0.0012945083436332085,
+              "controls_per_start": 141.26635238656453
+            },
+            {
+              "initiations": 2434,
+              "matched": 2387,
+              "replies": 41,
+              "actual": 0.01717637201508169,
+              "baseline": 0.01872350212701345,
+              "excess": -0.0015471301119317597,
+              "controls_per_start": 74.47172182656054
+            }
+          ],
+          "eligible": 104,
+          "gain": -0.05211538461538461,
+          "rotation": -0.0024481070189726166
+        },
+        "91914028": {
+          "n": 11447,
+          "control": [
+            {
+              "initiations": 3645,
+              "matched": 3613,
+              "replies": 67,
+              "actual": 0.018544146138942705,
+              "baseline": 0.01928766054366263,
+              "excess": -0.0007435144047199249,
+              "controls_per_start": 105.8303349017437
+            },
+            {
+              "initiations": 1374,
+              "matched": 1364,
+              "replies": 56,
+              "actual": 0.04105571847507331,
+              "baseline": 0.04770134343068716,
+              "excess": -0.006645624955613848,
+              "controls_per_start": 90.91642228739003
+            }
+          ],
+          "eligible": 160,
+          "gain": -0.033125,
+          "rotation": 0.004422861501022504
+        }
+      }
+    },
+    "simulated": {
+      "n": 40,
+      "calls": 1103940,
+      "mean": 0.09020299395681305,
+      "range": [
+        0.000540454428837725,
+        0.32840622309083295
+      ],
+      "weak": 0.04862604302760991,
+      "above_5": 15,
+      "above_0": 40,
+      "rhythm_n": 40,
+      "rhythm_positive": 40,
+      "rhythm_excess": 0.08763937888528366,
+      "sessions": {
+        "1": {
+          "n": 27842,
+          "control": [
+            {
+              "initiations": 6699,
+              "matched": 6539,
+              "replies": 500,
+              "actual": 0.0764642911760208,
+              "baseline": 0.07115532315821851,
+              "excess": 0.005308968017802285,
+              "controls_per_start": 53.864046490289034
+            },
+            {
+              "initiations": 3857,
+              "matched": 3772,
+              "replies": 717,
+              "actual": 0.190084835630965,
+              "baseline": 0.11527443481950325,
+              "excess": 0.07481040081146176,
+              "controls_per_start": 30.13520678685048
+            }
+          ],
+          "eligible": 1173,
+          "gain": 0.05189289514066496,
+          "rotation": 0.0023120386567196207
+        },
+        "2": {
+          "n": 7813,
+          "control": [
+            {
+              "initiations": 3646,
+              "matched": 3578,
+              "replies": 137,
+              "actual": 0.03828954723309111,
+              "baseline": 0.03358301498537701,
+              "excess": 0.004706532247714099,
+              "controls_per_start": 90.8236444941308
+            },
+            {
+              "initiations": 999,
+              "matched": 985,
+              "replies": 319,
+              "actual": 0.3238578680203046,
+              "baseline": 0.11341910564762209,
+              "excess": 0.2104387623726825,
+              "controls_per_start": 25.198984771573603
+            }
+          ],
+          "eligible": 73,
+          "gain": 0.024535890410958903,
+          "rotation": 0.004124341845698175
+        },
+        "3": {
+          "n": 15110,
+          "control": [
+            {
+              "initiations": 4548,
+              "matched": 4360,
+              "replies": 197,
+              "actual": 0.04518348623853211,
+              "baseline": 0.03558862164496319,
+              "excess": 0.009594864593568925,
+              "controls_per_start": 53.97316513761468
+            },
+            {
+              "initiations": 1058,
+              "matched": 1013,
+              "replies": 188,
+              "actual": 0.1855873642645607,
+              "baseline": 0.13822289984756359,
+              "excess": 0.047364464416997126,
+              "controls_per_start": 31.686080947680157
+            }
+          ],
+          "eligible": 382,
+          "gain": 0.02913928272251309,
+          "rotation": 0.005834710913815622
+        },
+        "4": {
+          "n": 25083,
+          "control": [
+            {
+              "initiations": 2966,
+              "matched": 2912,
+              "replies": 607,
+              "actual": 0.2084478021978022,
+              "baseline": 0.1191097920283883,
+              "excess": 0.08933801016941391,
+              "controls_per_start": 22.025755494505493
+            },
+            {
+              "initiations": 9587,
+              "matched": 9432,
+              "replies": 547,
+              "actual": 0.05799406276505513,
+              "baseline": 0.03730322412253897,
+              "excess": 0.02069083864251616,
+              "controls_per_start": 94.80714588634436
+            }
+          ],
+          "eligible": 605,
+          "gain": 0.06842462975206612,
+          "rotation": 0.008950101878418113
+        },
+        "5": {
+          "n": 35829,
+          "control": [
+            {
+              "initiations": 5449,
+              "matched": 5341,
+              "replies": 1556,
+              "actual": 0.29133121138363605,
+              "baseline": 0.1463697169864643,
+              "excess": 0.14496149439717174,
+              "controls_per_start": 21.302939524433626
+            },
+            {
+              "initiations": 6501,
+              "matched": 6380,
+              "replies": 1590,
+              "actual": 0.24921630094043887,
+              "baseline": 0.12534297654929288,
+              "excess": 0.12387332439114598,
+              "controls_per_start": 26.365203761755485
+            }
+          ],
+          "eligible": 2914,
+          "gain": 0.1860652412491421,
+          "rotation": 0.02717188562673784
+        },
+        "6": {
+          "n": 22392,
+          "control": [
+            {
+              "initiations": 4729,
+              "matched": 4534,
+              "replies": 724,
+              "actual": 0.15968239964711073,
+              "baseline": 0.09000062034228991,
+              "excess": 0.06968177930482082,
+              "controls_per_start": 17.27062196735774
+            },
+            {
+              "initiations": 3247,
+              "matched": 3144,
+              "replies": 841,
+              "actual": 0.2674936386768448,
+              "baseline": 0.12956486920690855,
+              "excess": 0.13792876946993624,
+              "controls_per_start": 19.141857506361323
+            }
+          ],
+          "eligible": 611,
+          "gain": 0.07866132078559739,
+          "rotation": 0.01656451792984296
+        },
+        "7": {
+          "n": 49952,
+          "control": [
+            {
+              "initiations": 8249,
+              "matched": 7958,
+              "replies": 1093,
+              "actual": 0.1373460668509676,
+              "baseline": 0.08910415542972944,
+              "excess": 0.048241911421238154,
+              "controls_per_start": 30.83211862276954
+            },
+            {
+              "initiations": 8235,
+              "matched": 7923,
+              "replies": 1120,
+              "actual": 0.14136059573393916,
+              "baseline": 0.09034244367319441,
+              "excess": 0.051018152060744754,
+              "controls_per_start": 20.083554209264168
+            }
+          ],
+          "eligible": 2239,
+          "gain": 0.020897657436355518,
+          "rotation": 0.007421836315751479
+        },
+        "8": {
+          "n": 94442,
+          "control": [
+            {
+              "initiations": 7105,
+              "matched": 6717,
+              "replies": 1878,
+              "actual": 0.2795891022778026,
+              "baseline": 0.17034405433762376,
+              "excess": 0.10924504794017884,
+              "controls_per_start": 12.83578978710734
+            },
+            {
+              "initiations": 6268,
+              "matched": 5954,
+              "replies": 1851,
+              "actual": 0.3108834397044004,
+              "baseline": 0.19443014680151366,
+              "excess": 0.11645329290288675,
+              "controls_per_start": 11.085320792744373
+            }
+          ],
+          "eligible": 14625,
+          "gain": 0.055156063452991455,
+          "rotation": 0.004545106965442488
+        },
+        "9": {
+          "n": 27522,
+          "control": [
+            {
+              "initiations": 4523,
+              "matched": 4299,
+              "replies": 590,
+              "actual": 0.13724121888811353,
+              "baseline": 0.09227036461265328,
+              "excess": 0.04497085427546024,
+              "controls_per_start": 40.489416143289134
+            },
+            {
+              "initiations": 3861,
+              "matched": 3683,
+              "replies": 727,
+              "actual": 0.19739342926961717,
+              "baseline": 0.11098884386133279,
+              "excess": 0.08640458540828438,
+              "controls_per_start": 28.300570187347272
+            }
+          ],
+          "eligible": 1918,
+          "gain": 0.0921740599582899,
+          "rotation": 0.007332373299076246
+        },
+        "10": {
+          "n": 13208,
+          "control": [
+            {
+              "initiations": 4619,
+              "matched": 4480,
+              "replies": 749,
+              "actual": 0.1671875,
+              "baseline": 0.06111971842749124,
+              "excess": 0.10606778157250875,
+              "controls_per_start": 36.93928571428572
+            },
+            {
+              "initiations": 3218,
+              "matched": 3121,
+              "replies": 328,
+              "actual": 0.10509452098686319,
+              "baseline": 0.08041876922975827,
+              "excess": 0.024675751757104916,
+              "controls_per_start": 20.904517782761936
+            }
+          ],
+          "eligible": 25,
+          "gain": 0.2914236,
+          "rotation": -0.03373426610976865
+        },
+        "11": {
+          "n": 19652,
+          "control": [
+            {
+              "initiations": 2708,
+              "matched": 2602,
+              "replies": 753,
+              "actual": 0.28939277478862413,
+              "baseline": 0.13686428754500365,
+              "excess": 0.15252848724362048,
+              "controls_per_start": 16.500384319754037
+            },
+            {
+              "initiations": 4345,
+              "matched": 4112,
+              "replies": 492,
+              "actual": 0.11964980544747082,
+              "baseline": 0.08862720075497116,
+              "excess": 0.031022604692499664,
+              "controls_per_start": 17.861624513618676
+            }
+          ],
+          "eligible": 283,
+          "gain": 0.12062240636042404,
+          "rotation": 0.005837740846838826
+        },
+        "12": {
+          "n": 47239,
+          "control": [
+            {
+              "initiations": 3314,
+              "matched": 3049,
+              "replies": 896,
+              "actual": 0.2938668415874057,
+              "baseline": 0.1752070529231651,
+              "excess": 0.11865978866424062,
+              "controls_per_start": 12.551328304362086
+            },
+            {
+              "initiations": 5262,
+              "matched": 4857,
+              "replies": 1040,
+              "actual": 0.21412394482190653,
+              "baseline": 0.12915202943929033,
+              "excess": 0.0849719153826162,
+              "controls_per_start": 15.610253242742434
+            }
+          ],
+          "eligible": 5182,
+          "gain": 0.04480110536472404,
+          "rotation": 0.006447078093766522
+        },
+        "13": {
+          "n": 32460,
+          "control": [
+            {
+              "initiations": 3422,
+              "matched": 3311,
+              "replies": 829,
+              "actual": 0.2503775294472969,
+              "baseline": 0.1472413722607592,
+              "excess": 0.10313615718653771,
+              "controls_per_start": 16.059196617336152
+            },
+            {
+              "initiations": 5560,
+              "matched": 5361,
+              "replies": 620,
+              "actual": 0.11565006528632718,
+              "baseline": 0.08829592273223695,
+              "excess": 0.02735414255409023,
+              "controls_per_start": 43.160790897220664
+            }
+          ],
+          "eligible": 2653,
+          "gain": 0.04708793742932529,
+          "rotation": 0.007228074396390565
+        },
+        "14": {
+          "n": 19406,
+          "control": [
+            {
+              "initiations": 2209,
+              "matched": 2140,
+              "replies": 405,
+              "actual": 0.18925233644859812,
+              "baseline": 0.08953965552806722,
+              "excess": 0.0997126809205309,
+              "controls_per_start": 50.757009345794394
+            },
+            {
+              "initiations": 4163,
+              "matched": 4012,
+              "replies": 349,
+              "actual": 0.08698903290129611,
+              "baseline": 0.0520749492794949,
+              "excess": 0.03491408362180121,
+              "controls_per_start": 45.77617148554337
+            }
+          ],
+          "eligible": 1394,
+          "gain": 0.06465567288378767,
+          "rotation": 0.006782715429230462
+        },
+        "15": {
+          "n": 53441,
+          "control": [
+            {
+              "initiations": 10463,
+              "matched": 10198,
+              "replies": 2557,
+              "actual": 0.25073543832123946,
+              "baseline": 0.150362485709202,
+              "excess": 0.10037295261203746,
+              "controls_per_start": 17.439595999215534
+            },
+            {
+              "initiations": 15326,
+              "matched": 14887,
+              "replies": 2401,
+              "actual": 0.161281655135353,
+              "baseline": 0.10652959912335963,
+              "excess": 0.05475205601199337,
+              "controls_per_start": 17.655739907301673
+            }
+          ],
+          "eligible": 687,
+          "gain": 0.11876549781659389,
+          "rotation": 0.023053214144350416
+        },
+        "16": {
+          "n": 16429,
+          "control": [
+            {
+              "initiations": 3496,
+              "matched": 3358,
+              "replies": 415,
+              "actual": 0.1235854675402025,
+              "baseline": 0.07295978328834071,
+              "excess": 0.050625684251861786,
+              "controls_per_start": 32.77278141751042
+            },
+            {
+              "initiations": 3115,
+              "matched": 3023,
+              "replies": 683,
+              "actual": 0.22593450215018193,
+              "baseline": 0.08874136035153832,
+              "excess": 0.13719314179864361,
+              "controls_per_start": 24.633476678795898
+            }
+          ],
+          "eligible": 711,
+          "gain": 0.13251896343178624,
+          "rotation": 0.028141417370964313
+        },
+        "17": {
+          "n": 13520,
+          "control": [
+            {
+              "initiations": 2946,
+              "matched": 2860,
+              "replies": 740,
+              "actual": 0.25874125874125875,
+              "baseline": 0.11394249715967833,
+              "excess": 0.14479876158158042,
+              "controls_per_start": 16.075874125874126
+            },
+            {
+              "initiations": 2614,
+              "matched": 2544,
+              "replies": 532,
+              "actual": 0.20911949685534592,
+              "baseline": 0.11294947436001761,
+              "excess": 0.09617002249532831,
+              "controls_per_start": 20.139150943396228
+            }
+          ],
+          "eligible": 480,
+          "gain": 0.16479807916666667,
+          "rotation": 0.03786875410197877
+        },
+        "18": {
+          "n": 10176,
+          "control": [
+            {
+              "initiations": 1171,
+              "matched": 1119,
+              "replies": 522,
+              "actual": 0.46648793565683644,
+              "baseline": 0.1380817125660035,
+              "excess": 0.32840622309083295,
+              "controls_per_start": 18.989276139410187
+            },
+            {
+              "initiations": 3032,
+              "matched": 2902,
+              "replies": 200,
+              "actual": 0.06891798759476224,
+              "baseline": 0.04958808475328739,
+              "excess": 0.01932990284147485,
+              "controls_per_start": 46.75740868366643
+            }
+          ],
+          "eligible": 312,
+          "gain": 0.19667497435897435,
+          "rotation": 0.04273520777413232
+        },
+        "19": {
+          "n": 26881,
+          "control": [
+            {
+              "initiations": 7251,
+              "matched": 7081,
+              "replies": 587,
+              "actual": 0.08289789577743256,
+              "baseline": 0.06157297433774456,
+              "excess": 0.021324921439688005,
+              "controls_per_start": 34.76387515887586
+            },
+            {
+              "initiations": 3353,
+              "matched": 3286,
+              "replies": 985,
+              "actual": 0.29975654290931225,
+              "baseline": 0.12377457718511635,
+              "excess": 0.1759819657241959,
+              "controls_per_start": 21.200547778454048
+            }
+          ],
+          "eligible": 902,
+          "gain": 0.08716988802660754,
+          "rotation": 0.015099031368384773
+        },
+        "20": {
+          "n": 23190,
+          "control": [
+            {
+              "initiations": 4985,
+              "matched": 4803,
+              "replies": 302,
+              "actual": 0.06287736831147199,
+              "baseline": 0.047724919884941666,
+              "excess": 0.015152448426530324,
+              "controls_per_start": 73.44784509681449
+            },
+            {
+              "initiations": 3922,
+              "matched": 3640,
+              "replies": 384,
+              "actual": 0.1054945054945055,
+              "baseline": 0.06994920673692867,
+              "excess": 0.035545298757576824,
+              "controls_per_start": 27.204395604395604
+            }
+          ],
+          "eligible": 390,
+          "gain": 0.11993217692307694,
+          "rotation": 0.019437091593210297
+        },
+        "21": {
+          "n": 22084,
+          "control": [
+            {
+              "initiations": 3017,
+              "matched": 2898,
+              "replies": 1072,
+              "actual": 0.3699102829537612,
+              "baseline": 0.1256487034270207,
+              "excess": 0.24426157952674052,
+              "controls_per_start": 15.52311939268461
+            },
+            {
+              "initiations": 4179,
+              "matched": 3984,
+              "replies": 915,
+              "actual": 0.22966867469879518,
+              "baseline": 0.10415864317512408,
+              "excess": 0.1255100315236711,
+              "controls_per_start": 16.821536144578314
+            }
+          ],
+          "eligible": 1166,
+          "gain": 0.10997233876500857,
+          "rotation": 0.026945422636954347
+        },
+        "22": {
+          "n": 31280,
+          "control": [
+            {
+              "initiations": 1476,
+              "matched": 1370,
+              "replies": 607,
+              "actual": 0.44306569343065694,
+              "baseline": 0.18366857250167984,
+              "excess": 0.2593971209289771,
+              "controls_per_start": 14.575182481751824
+            },
+            {
+              "initiations": 6872,
+              "matched": 6435,
+              "replies": 257,
+              "actual": 0.03993783993783994,
+              "baseline": 0.039397385509002215,
+              "excess": 0.000540454428837725,
+              "controls_per_start": 53.877855477855476
+            }
+          ],
+          "eligible": 1181,
+          "gain": 0.040941922099915325,
+          "rotation": 0.007130638502962789
+        },
+        "23": {
+          "n": 8594,
+          "control": [
+            {
+              "initiations": 942,
+              "matched": 894,
+              "replies": 301,
+              "actual": 0.3366890380313199,
+              "baseline": 0.11493492708953372,
+              "excess": 0.22175411094178615,
+              "controls_per_start": 23.303131991051455
+            },
+            {
+              "initiations": 2193,
+              "matched": 2048,
+              "replies": 201,
+              "actual": 0.09814453125,
+              "baseline": 0.05654100681625936,
+              "excess": 0.04160352443374064,
+              "controls_per_start": 28.1494140625
+            }
+          ],
+          "eligible": 198,
+          "gain": 0.1823689898989899,
+          "rotation": 0.04239948089529445
+        },
+        "24": {
+          "n": 11797,
+          "control": [
+            {
+              "initiations": 6250,
+              "matched": 6131,
+              "replies": 196,
+              "actual": 0.03196868373837873,
+              "baseline": 0.021810156070459445,
+              "excess": 0.010158527667919286,
+              "controls_per_start": 86.07290817158702
+            },
+            {
+              "initiations": 1573,
+              "matched": 1515,
+              "replies": 267,
+              "actual": 0.17623762376237623,
+              "baseline": 0.08675202684988985,
+              "excess": 0.08948559691248638,
+              "controls_per_start": 29.422442244224424
+            }
+          ],
+          "eligible": 38,
+          "gain": 0.13069807894736843,
+          "rotation": 0.12375063489717525
+        },
+        "25": {
+          "n": 8174,
+          "control": [
+            {
+              "initiations": 1588,
+              "matched": 1514,
+              "replies": 379,
+              "actual": 0.25033025099075296,
+              "baseline": 0.09778144429756153,
+              "excess": 0.15254880669319143,
+              "controls_per_start": 26.20871862615588
+            },
+            {
+              "initiations": 1910,
+              "matched": 1802,
+              "replies": 177,
+              "actual": 0.09822419533851276,
+              "baseline": 0.07261568747025916,
+              "excess": 0.025608507868253597,
+              "controls_per_start": 34.70088790233074
+            }
+          ],
+          "eligible": 173,
+          "gain": 0.19364406936416187,
+          "rotation": 0.037980139943047754
+        },
+        "26": {
+          "n": 54859,
+          "control": [
+            {
+              "initiations": 8853,
+              "matched": 8372,
+              "replies": 1503,
+              "actual": 0.17952699474438605,
+              "baseline": 0.1317377962592841,
+              "excess": 0.047789198485101936,
+              "controls_per_start": 25.137959866220736
+            },
+            {
+              "initiations": 8416,
+              "matched": 8083,
+              "replies": 1828,
+              "actual": 0.22615365582085858,
+              "baseline": 0.14183759419190214,
+              "excess": 0.08431606162895644,
+              "controls_per_start": 15.443770877149573
+            }
+          ],
+          "eligible": 2502,
+          "gain": 0.05231498081534772,
+          "rotation": 0.0074276354158293026
+        },
+        "27": {
+          "n": 12361,
+          "control": [
+            {
+              "initiations": 1547,
+              "matched": 1535,
+              "replies": 251,
+              "actual": 0.16351791530944626,
+              "baseline": 0.07654545671093328,
+              "excess": 0.08697245859851298,
+              "controls_per_start": 52.816938110749184
+            },
+            {
+              "initiations": 5479,
+              "matched": 5338,
+              "replies": 300,
+              "actual": 0.05620082427875609,
+              "baseline": 0.026886411249410165,
+              "excess": 0.029314413029345926,
+              "controls_per_start": 63.09535406519296
+            }
+          ],
+          "eligible": 121,
+          "gain": 0.11722076033057852,
+          "rotation": 0.049163223181630085
+        },
+        "28": {
+          "n": 62536,
+          "control": [
+            {
+              "initiations": 7700,
+              "matched": 7494,
+              "replies": 2408,
+              "actual": 0.3213237256471844,
+              "baseline": 0.18738866154236616,
+              "excess": 0.13393506410481826,
+              "controls_per_start": 13.909127301841473
+            },
+            {
+              "initiations": 6690,
+              "matched": 6520,
+              "replies": 3162,
+              "actual": 0.4849693251533742,
+              "baseline": 0.22316270446237152,
+              "excess": 0.2618066206910027,
+              "controls_per_start": 17.506288343558282
+            }
+          ],
+          "eligible": 9664,
+          "gain": 0.1722865771937086,
+          "rotation": 0.01389056669444536
+        },
+        "29": {
+          "n": 20583,
+          "control": [
+            {
+              "initiations": 5704,
+              "matched": 5585,
+              "replies": 476,
+              "actual": 0.08522829006266786,
+              "baseline": 0.05113689202088938,
+              "excess": 0.03409139804177848,
+              "controls_per_start": 47.62632050134288
+            },
+            {
+              "initiations": 2680,
+              "matched": 2645,
+              "replies": 472,
+              "actual": 0.1784499054820416,
+              "baseline": 0.10810892467792377,
+              "excess": 0.07034098080411783,
+              "controls_per_start": 35.918336483931945
+            }
+          ],
+          "eligible": 544,
+          "gain": 0.11083092463235295,
+          "rotation": 0.025853205408076372
+        },
+        "30": {
+          "n": 41528,
+          "control": [
+            {
+              "initiations": 5207,
+              "matched": 5128,
+              "replies": 1491,
+              "actual": 0.2907566302652106,
+              "baseline": 0.15094355311855526,
+              "excess": 0.13981307714665533,
+              "controls_per_start": 18.630265210608425
+            },
+            {
+              "initiations": 6717,
+              "matched": 6611,
+              "replies": 1229,
+              "actual": 0.1859022840720012,
+              "baseline": 0.11613618589433215,
+              "excess": 0.06976609817766906,
+              "controls_per_start": 23.004991680532445
+            }
+          ],
+          "eligible": 4719,
+          "gain": 0.07617232824751007,
+          "rotation": 0.005764502897283644
+        },
+        "31": {
+          "n": 29255,
+          "control": [
+            {
+              "initiations": 4973,
+              "matched": 4854,
+              "replies": 597,
+              "actual": 0.12299134734239803,
+              "baseline": 0.08478306765377118,
+              "excess": 0.03820827968862685,
+              "controls_per_start": 34.53728883395138
+            },
+            {
+              "initiations": 3488,
+              "matched": 3410,
+              "replies": 781,
+              "actual": 0.22903225806451613,
+              "baseline": 0.11732006021113184,
+              "excess": 0.11171219785338429,
+              "controls_per_start": 28.602052785923753
+            }
+          ],
+          "eligible": 2551,
+          "gain": 0.08721394825558604,
+          "rotation": 0.008451476650481151
+        },
+        "32": {
+          "n": 8519,
+          "control": [
+            {
+              "initiations": 1495,
+              "matched": 1466,
+              "replies": 362,
+              "actual": 0.24693042291950887,
+              "baseline": 0.07924302163139013,
+              "excess": 0.16768740128811874,
+              "controls_per_start": 56.67462482946794
+            },
+            {
+              "initiations": 3423,
+              "matched": 3357,
+              "replies": 203,
+              "actual": 0.06047065832588621,
+              "baseline": 0.04092894630843219,
+              "excess": 0.01954171201745402,
+              "controls_per_start": 50.03246946678582
+            }
+          ],
+          "eligible": 80,
+          "gain": 0.2514676375,
+          "rotation": 0.08591157400198841
+        },
+        "33": {
+          "n": 41927,
+          "control": [
+            {
+              "initiations": 5391,
+              "matched": 5303,
+              "replies": 1522,
+              "actual": 0.287007354327739,
+              "baseline": 0.1477650141314398,
+              "excess": 0.1392423401962992,
+              "controls_per_start": 18.842164812370356
+            },
+            {
+              "initiations": 7105,
+              "matched": 6973,
+              "replies": 1234,
+              "actual": 0.1769683063243941,
+              "baseline": 0.11115441042326153,
+              "excess": 0.06581389590113255,
+              "controls_per_start": 25.891725225871216
+            }
+          ],
+          "eligible": 4346,
+          "gain": 0.09319826461113667,
+          "rotation": 0.008892673675121443
+        },
+        "34": {
+          "n": 51363,
+          "control": [
+            {
+              "initiations": 5864,
+              "matched": 5681,
+              "replies": 1947,
+              "actual": 0.34272135187466995,
+              "baseline": 0.15973874419465958,
+              "excess": 0.18298260768001037,
+              "controls_per_start": 19.294138355923252
+            },
+            {
+              "initiations": 5737,
+              "matched": 5566,
+              "replies": 1242,
+              "actual": 0.2231404958677686,
+              "baseline": 0.1466291380875088,
+              "excess": 0.0765113577802598,
+              "controls_per_start": 17.287459575997126
+            }
+          ],
+          "eligible": 7165,
+          "gain": 0.11624739036985346,
+          "rotation": 0.007728755110818671
+        },
+        "35": {
+          "n": 26472,
+          "control": [
+            {
+              "initiations": 6022,
+              "matched": 5970,
+              "replies": 856,
+              "actual": 0.14338358458961473,
+              "baseline": 0.09329563861100326,
+              "excess": 0.050087945978611464,
+              "controls_per_start": 22.560804020100502
+            },
+            {
+              "initiations": 4665,
+              "matched": 4597,
+              "replies": 797,
+              "actual": 0.17337393952577768,
+              "baseline": 0.11063935273585436,
+              "excess": 0.06273458678992332,
+              "controls_per_start": 35.50663476180117
+            }
+          ],
+          "eligible": 698,
+          "gain": 0.06968751432664756,
+          "rotation": 0.015620768695299235
+        },
+        "36": {
+          "n": 14581,
+          "control": [
+            {
+              "initiations": 3480,
+              "matched": 3443,
+              "replies": 684,
+              "actual": 0.19866395585245425,
+              "baseline": 0.08586998471055404,
+              "excess": 0.1127939711419002,
+              "controls_per_start": 35.15190241068835
+            },
+            {
+              "initiations": 4677,
+              "matched": 4648,
+              "replies": 789,
+              "actual": 0.16975043029259898,
+              "baseline": 0.06904088712866124,
+              "excess": 0.10070954316393774,
+              "controls_per_start": 35.69492254733218
+            }
+          ],
+          "eligible": 216,
+          "gain": 0.2070410787037037,
+          "rotation": 0.06443275567580788
+        },
+        "37": {
+          "n": 25782,
+          "control": [
+            {
+              "initiations": 5129,
+              "matched": 5021,
+              "replies": 768,
+              "actual": 0.15295757817167896,
+              "baseline": 0.09076817099292935,
+              "excess": 0.062189407178749614,
+              "controls_per_start": 36.6494722166899
+            },
+            {
+              "initiations": 4256,
+              "matched": 4173,
+              "replies": 814,
+              "actual": 0.19506350347471843,
+              "baseline": 0.10457551017202046,
+              "excess": 0.09048799330269797,
+              "controls_per_start": 29.661873951593577
+            }
+          ],
+          "eligible": 1589,
+          "gain": 0.06973680553807426,
+          "rotation": 0.007648203319595735
+        },
+        "38": {
+          "n": 12920,
+          "control": [
+            {
+              "initiations": 3653,
+              "matched": 3607,
+              "replies": 379,
+              "actual": 0.10507346825616856,
+              "baseline": 0.05537127482833025,
+              "excess": 0.04970219342783831,
+              "controls_per_start": 59.92819517604658
+            },
+            {
+              "initiations": 2727,
+              "matched": 2686,
+              "replies": 725,
+              "actual": 0.2699180938198064,
+              "baseline": 0.08094626799940595,
+              "excess": 0.18897182582040045,
+              "controls_per_start": 45.72226358897989
+            }
+          ],
+          "eligible": 704,
+          "gain": 0.17982261363636362,
+          "rotation": 0.02961412438328676
+        },
+        "39": {
+          "n": 23156,
+          "control": [
+            {
+              "initiations": 3684,
+              "matched": 3636,
+              "replies": 669,
+              "actual": 0.183993399339934,
+              "baseline": 0.0933757917557898,
+              "excess": 0.0906176075841442,
+              "controls_per_start": 36.52942794279428
+            },
+            {
+              "initiations": 5521,
+              "matched": 5433,
+              "replies": 528,
+              "actual": 0.09718387631143015,
+              "baseline": 0.06389728356279101,
+              "excess": 0.03328659274863914,
+              "controls_per_start": 36.604086140254005
+            }
+          ],
+          "eligible": 911,
+          "gain": 0.022622466520307354,
+          "rotation": 0.006045687902546413
+        },
+        "40": {
+          "n": 14582,
+          "control": [
+            {
+              "initiations": 2380,
+              "matched": 2332,
+              "replies": 315,
+              "actual": 0.1350771869639794,
+              "baseline": 0.08292750821452158,
+              "excess": 0.052149678749457834,
+              "controls_per_start": 48.07032590051458
+            },
+            {
+              "initiations": 3765,
+              "matched": 3698,
+              "replies": 328,
+              "actual": 0.08869659275283938,
+              "baseline": 0.05463067160426277,
+              "excess": 0.03406592114857661,
+              "controls_per_start": 57.02947539210384
+            }
+          ],
+          "eligible": 489,
+          "gain": 0.05351027402862985,
+          "rotation": 0.009016708715817884
+        }
+      }
+    }
+  },
+  "direction": {
+    "fixed": {
+      "count": 14,
+      "respondent_first": 11,
+      "correct": {
+        "excess": 13,
+        "actual": 10,
+        "replies": 13,
+        "rate": 13,
+        "calls": 7,
+        "reverse": 0,
+        "restricted": 14
+      },
+      "margins": {
+        "1002": {
+          "excess": 0.06313440499208926,
+          "actual": 0.007410131631082714,
+          "replies": 158,
+          "rate": 0.018020512730062704,
+          "calls": -1965,
+          "reverse": -0.003877389330850793,
+          "restricted": 0.061837594704662824
+        },
+        "1003": {
+          "excess": 0.009187026404376606,
+          "actual": 0.01637557534913678,
+          "replies": 55,
+          "rate": 0.11140632350646257,
+          "calls": 12373,
+          "reverse": -0.006240453317041136,
+          "restricted": 0.010415618629605619
+        },
+        "1004": {
+          "excess": 0.034234036951538316,
+          "actual": 0.06277919953902672,
+          "replies": 206,
+          "rate": 0.07351140547271437,
+          "calls": 2862,
+          "reverse": -0.025538876404198954,
+          "restricted": 0.03066759621697949
+        },
+        "1005": {
+          "excess": 0.06901345046311655,
+          "actual": 0.05538052134488167,
+          "replies": 357,
+          "rate": 0.12029191603349426,
+          "calls": 3501,
+          "reverse": -0.08107184746721027,
+          "restricted": 0.07135020369764156
+        },
+        "1006": {
+          "excess": 0.19870894850464887,
+          "actual": 0.1977734570998495,
+          "replies": 1075,
+          "rate": 0.23626660544996797,
+          "calls": -538,
+          "reverse": -0.21443139277318057,
+          "restricted": 0.22545779968833365
+        },
+        "1007": {
+          "excess": 0.15191211262556645,
+          "actual": 0.12165225671292243,
+          "replies": 1879,
+          "rate": 0.1964449790359012,
+          "calls": -2503,
+          "reverse": -0.14130123554756444,
+          "restricted": 0.15809933145756758
+        },
+        "1008": {
+          "excess": -0.0011147581700737402,
+          "actual": -0.12819819926058834,
+          "replies": 81,
+          "rate": -0.05678765068904895,
+          "calls": -6136,
+          "reverse": -0.012674329039969044,
+          "restricted": 0.0006699552250361111
+        },
+        "1009": {
+          "excess": 0.06582597349462006,
+          "actual": -0.04511099863624221,
+          "replies": 1140,
+          "rate": 0.05918382315662385,
+          "calls": -6009,
+          "reverse": -0.07093907236369654,
+          "restricted": 0.06736026716008733
+        },
+        "1010": {
+          "excess": 0.13468271241839358,
+          "actual": 0.09371964177292047,
+          "replies": 2327,
+          "rate": 0.21596134392663452,
+          "calls": -2848,
+          "reverse": -0.202870830838228,
+          "restricted": 0.13249304858650346
+        },
+        "1011": {
+          "excess": 0.09687639517840518,
+          "actual": 0.0475606653362072,
+          "replies": 1611,
+          "rate": 0.16256375471460544,
+          "calls": 414,
+          "reverse": -0.11018206904919853,
+          "restricted": 0.10464354347555647
+        },
+        "1012": {
+          "excess": 0.07137827401193532,
+          "actual": 0.03291471308327466,
+          "replies": 603,
+          "rate": 0.05853710756376216,
+          "calls": -2904,
+          "reverse": -0.08257845677725402,
+          "restricted": 0.07592171592235941
+        },
+        "1013": {
+          "excess": 0.034887046583555625,
+          "actual": -0.019277438252812043,
+          "replies": 423,
+          "rate": 0.08867778154892604,
+          "calls": 2049,
+          "reverse": -0.05606459740150534,
+          "restricted": 0.03097600415924251
+        },
+        "1014": {
+          "excess": 0.007860697019377789,
+          "actual": 0.035236513194536814,
+          "replies": -159,
+          "rate": 0.2583107051707865,
+          "calls": 37690,
+          "reverse": -0.003756722193486231,
+          "restricted": 0.008392642396149966
+        },
+        "1015": {
+          "excess": 0.008405343977984099,
+          "actual": -0.03138532152068217,
+          "replies": 198,
+          "rate": 0.034085883347045945,
+          "calls": 550,
+          "reverse": -0.02282008403532726,
+          "restricted": 0.009628091198728844
+        }
+      }
+    },
+    "random": {
+      "count": 16,
+      "respondent_first": 6,
+      "correct": {
+        "excess": 15,
+        "actual": 12,
+        "replies": 15,
+        "rate": 13,
+        "calls": 6,
+        "reverse": 2,
+        "restricted": 15
+      },
+      "margins": {
+        "2001": {
+          "excess": 0.021796739338365494,
+          "actual": 0.013849517018849948,
+          "replies": 130,
+          "rate": 0.03868749249185349,
+          "calls": 865,
+          "reverse": -0.018319847815573918,
+          "restricted": 0.02503738419265389
+        },
+        "2002": {
+          "excess": 0.17146551916981378,
+          "actual": 0.16449353989797572,
+          "replies": 822,
+          "rate": 0.15611883549948033,
+          "calls": -686,
+          "reverse": -0.18386480681331593,
+          "restricted": 0.17980034911438147
+        },
+        "2003": {
+          "excess": 0.1262788414789647,
+          "actual": 0.13343242863704038,
+          "replies": 426,
+          "rate": 0.16938862357872925,
+          "calls": 1632,
+          "reverse": -0.0919237520768682,
+          "restricted": 0.1258920375417954
+        },
+        "2004": {
+          "excess": 0.07946877062020999,
+          "actual": 0.060249347350135776,
+          "replies": 578,
+          "rate": 0.16300804244809697,
+          "calls": 3591,
+          "reverse": -0.1002138479545718,
+          "restricted": 0.08467814775129054
+        },
+        "2005": {
+          "excess": 0.2486156263249461,
+          "actual": 0.23066869658591116,
+          "replies": 1172,
+          "rate": 0.22561134861932547,
+          "calls": -529,
+          "reverse": -0.27816213492305325,
+          "restricted": 0.2558805521925602
+        },
+        "2007": {
+          "excess": 0.016800766237281564,
+          "actual": 0.08142719667461884,
+          "replies": 115,
+          "rate": 0.2531917578027067,
+          "calls": 32621,
+          "reverse": 0.007513928232230314,
+          "restricted": 0.014770848995192959
+        },
+        "2008": {
+          "excess": 0.16387944335902827,
+          "actual": 0.06696447311537201,
+          "replies": 1750,
+          "rate": 0.08960320859709506,
+          "calls": -6651,
+          "reverse": -0.532841777578297,
+          "restricted": 0.1760800289498649
+        },
+        "2009": {
+          "excess": 0.0013714968829380615,
+          "actual": -0.07779112545986935,
+          "replies": 43,
+          "rate": -0.09064574428950342,
+          "calls": -9815,
+          "reverse": -0.10570997184672601,
+          "restricted": 0.005869190416199939
+        },
+        "2010": {
+          "excess": -0.0024041014139808943,
+          "actual": -0.04031632726214007,
+          "replies": -1,
+          "rate": -0.04546413600590031,
+          "calls": -6828,
+          "reverse": 0.0019892590807207237,
+          "restricted": -0.007945634571607987
+        },
+        "2011": {
+          "excess": 0.04198685069391617,
+          "actual": 0.004823884056058533,
+          "replies": 414,
+          "rate": 0.010054073359315283,
+          "calls": -3534,
+          "reverse": -0.05358429001573503,
+          "restricted": 0.04312293506349727
+        },
+        "2012": {
+          "excess": 0.04590813645557026,
+          "actual": -0.06533932268419154,
+          "replies": 465,
+          "rate": 0.015372462882916743,
+          "calls": -2400,
+          "reverse": -0.10248209938579017,
+          "restricted": 0.04839686955613211
+        },
+        "2013": {
+          "excess": 0.21810520832666122,
+          "actual": 0.17557573825123685,
+          "replies": 1557,
+          "rate": 0.17252523481504,
+          "calls": -3973,
+          "reverse": -0.5064837715205326,
+          "restricted": 0.22003874637926668
+        },
+        "2014": {
+          "excess": 0.0015977113105255826,
+          "actual": -0.055647838677195874,
+          "replies": 49,
+          "rate": -0.06802004288086677,
+          "calls": -6037,
+          "reverse": -0.06462870160648528,
+          "restricted": 0.003910282159839854
+        },
+        "2015": {
+          "excess": 0.0804963225434608,
+          "actual": 0.05977198313428969,
+          "replies": 714,
+          "rate": 0.09654043593213862,
+          "calls": -952,
+          "reverse": -0.14096232197450587,
+          "restricted": 0.07530613844463388
+        },
+        "2016": {
+          "excess": 0.24904935535471315,
+          "actual": 0.24001833248261642,
+          "replies": 1487,
+          "rate": 0.2703475752665466,
+          "calls": 1577,
+          "reverse": -0.28533692095112384,
+          "restricted": 0.24512379203598467
+        },
+        "2017": {
+          "excess": 0.123942960046537,
+          "actual": 0.12817788242822362,
+          "replies": 729,
+          "rate": 0.16150408527228238,
+          "calls": 2014,
+          "reverse": -0.11689779603528586,
+          "restricted": 0.13355461429916143
+        }
+      }
+    },
+    "yoked": {
+      "count": 15,
+      "respondent_first": 7,
+      "correct": {
+        "excess": 15,
+        "actual": 12,
+        "replies": 14,
+        "rate": 11,
+        "calls": 7,
+        "reverse": 1,
+        "restricted": 15
+      },
+      "margins": {
+        "3012": {
+          "excess": 0.03393964137838697,
+          "actual": -0.13456487846731752,
+          "replies": 872,
+          "rate": -0.1967213768355377,
+          "calls": -10860,
+          "reverse": -0.3946244425061255,
+          "restricted": 0.03447869784474006
+        },
+        "3013": {
+          "excess": 0.22875710220111758,
+          "actual": 0.13110833523398682,
+          "replies": 3026,
+          "rate": 0.0938456253689336,
+          "calls": -6782,
+          "reverse": -0.6478179661530638,
+          "restricted": 0.2384613911418368
+        },
+        "3014": {
+          "excess": 0.003985856043904905,
+          "actual": 0.06382230471771075,
+          "replies": -19,
+          "rate": 0.20596848065529239,
+          "calls": 22320,
+          "reverse": -0.005999976101755726,
+          "restricted": 0.0010211687028934893
+        },
+        "3015": {
+          "excess": 0.054915353469869525,
+          "actual": 0.08180292475584866,
+          "replies": 150,
+          "rate": 0.16217924103830145,
+          "calls": 4484,
+          "reverse": -0.017347977535781507,
+          "restricted": 0.061080225364553875
+        },
+        "3016": {
+          "excess": 0.07070733774002834,
+          "actual": 0.04688016887662319,
+          "replies": 687,
+          "rate": -0.05035967835200769,
+          "calls": -5365,
+          "reverse": -0.10805630084152917,
+          "restricted": 0.07068051954759053
+        },
+        "3017": {
+          "excess": 0.14195854015472748,
+          "actual": 0.12482597038911031,
+          "replies": 907,
+          "rate": -0.022988361119849005,
+          "calls": -4420,
+          "reverse": -0.24729101598888542,
+          "restricted": 0.1428792015175113
+        },
+        "3018": {
+          "excess": 0.01550143930834753,
+          "actual": -0.02904333819631451,
+          "replies": 91,
+          "rate": -0.08768180561322747,
+          "calls": -9116,
+          "reverse": -0.02402497161694228,
+          "restricted": 0.008484750244659372
+        },
+        "3019": {
+          "excess": 0.17029590136581882,
+          "actual": 0.25021244694450395,
+          "replies": 717,
+          "rate": 0.30647676954999364,
+          "calls": 6767,
+          "reverse": -0.014561403530099104,
+          "restricted": 0.15801924318804844
+        },
+        "3020": {
+          "excess": 0.04499790298078869,
+          "actual": 0.06421626863862287,
+          "replies": 163,
+          "rate": 0.018703903598053143,
+          "calls": -1159,
+          "reverse": -0.033026919023234645,
+          "restricted": 0.0400792873696743
+        },
+        "3021": {
+          "excess": 0.44630946458234677,
+          "actual": 0.49572687414713446,
+          "replies": 370,
+          "rate": 0.5044117647058823,
+          "calls": 2007,
+          "reverse": -0.14593843479514906,
+          "restricted": 0.4544763466926518
+        },
+        "3022": {
+          "excess": 0.32068673617037563,
+          "actual": 0.472827236687086,
+          "replies": 498,
+          "rate": 0.5197677919043543,
+          "calls": 13199,
+          "reverse": -0.012592573375249116,
+          "restricted": 0.32115641603637585
+        },
+        "3023": {
+          "excess": 0.01383841093679374,
+          "actual": -0.01847348551006972,
+          "replies": 648,
+          "rate": 0.017358917279210323,
+          "calls": -2015,
+          "reverse": -0.02903124466881895,
+          "restricted": 0.010765273854655644
+        },
+        "3024": {
+          "excess": 0.013005237390409385,
+          "actual": 0.12825880462128336,
+          "replies": 190,
+          "rate": 0.28743361687628116,
+          "calls": 32022,
+          "reverse": 0.0024833652401211465,
+          "restricted": 0.01275969395857756
+        },
+        "3025": {
+          "excess": 0.0511070345087497,
+          "actual": 0.09441425720678306,
+          "replies": 169,
+          "rate": 0.1530808493566912,
+          "calls": 5004,
+          "reverse": -0.011997416339498777,
+          "restricted": 0.04409240462976062
+        },
+        "3026": {
+          "excess": 0.08764457307302342,
+          "actual": 0.061379738042496065,
+          "replies": 1474,
+          "rate": 0.027212999337026728,
+          "calls": -6306,
+          "reverse": -0.17392791996251689,
+          "restricted": 0.08302050242040133
+        }
+      }
+    }
+  }
+}
