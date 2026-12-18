@@ -140,3 +140,27 @@ def test_exchange_is_one_continuous_excerpt():
     with wave.open(BytesIO(payload)) as w:
         assert w.getnframes() / w.getframerate() == data["length"]
     assert 0 < data["segments"][0][0] < data["segments"][-1][1] < data["length"]
+
+
+def test_two_label_sets_share_the_same_recording():
+    import wave
+    from base64 import b64decode
+    from io import BytesIO
+
+    import numpy as np
+
+    for item, n, kept in zip(f.crow_notes.between(), (5, 9), (3, 5), strict=True):
+        assert len(item["labels"]) == n and sum(item["labels"]) == 2 and sum(item["selected"]) == kept
+
+        def samples(uri):
+            with wave.open(BytesIO(b64decode(uri.split(",")[1]))) as w:
+                assert w.getframerate() == 24000 and w.getnchannels() == 1
+                return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2")
+
+        full = samples(item["audio"])
+        for cut, (a, b) in zip(item["clips"], item["segments"], strict=True):
+            x = samples(cut)
+            start, end = round(a * 24000), round(b * 24000)
+            assert len(x) == end - start
+            assert x[0] == x[-1] == 0
+            assert np.array_equal(x[120:-120], full[start + 120 : end - 120])

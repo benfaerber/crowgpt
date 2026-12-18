@@ -301,8 +301,33 @@ async function exercise(page) {
   await page.waitForFunction(()=>document.getElementById("ex-player").paused);
   await id("ex-whole").click();
   await page.waitForFunction(()=>!document.getElementById("ex-player").paused);
-  await show("crows");
+  const newAudio=id("bt-audio");
+  await newAudio.evaluate(a=>{a.muted=true;});
+  await id("bt-slice").evaluate(a=>{a.muted=true;});
+  await id("bt-start").click();
+  await page.waitForFunction(()=>document.getElementById("bt-audio").currentTime>.1);
   assert(await id("ex-player").evaluate(a=>a.paused));
+  assert.equal(await id("bt-list").locator("button").count(),3);
+  const voiceRecording=await newAudio.evaluate(a=>a.src);
+  await id("bt-layer").locator("button").last().click();
+  assert.equal(await id("bt-list").locator("button").count(),5);
+  assert.equal(await newAudio.evaluate(a=>a.src),voiceRecording);
+  assert.match(await id("bt-model").textContent(),/3 of 5/);
+  await id("bt-which").selectOption("broad");
+  assert.match(await id("bt-model").textContent(),/5 of 5/);
+  await id("bt-case").locator("button").last().click();
+  assert.equal(await id("bt-list").locator("button").count(),9);
+  assert.match(await id("bt-model").textContent(),/2 of 9/);
+  await id("bt-which").selectOption("voice");
+  assert.match(await id("bt-model").textContent(),/8 of 9/);
+  await id("bt-speed").selectOption(".5");
+  await id("bt-list").locator("button").nth(4).click();
+  await page.waitForFunction(()=>document.getElementById("bt-slice").ended);
+  assert(Math.abs(await id("bt-slice").evaluate(a=>a.duration)-.13344)<.0001);
+  await id("bt-start").click();
+  await page.waitForFunction(()=>!document.getElementById("bt-audio").paused);
+  await show("crows");
+  assert(await newAudio.evaluate(a=>a.paused));
   const counts=await page.evaluate(()=>{
     const q=k=>document.getElementById(k),result=[];
     for(let m=1;m<8;m++){

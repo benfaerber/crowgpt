@@ -151,7 +151,7 @@ def surround(base, extra):
         + "\n"
         + "\n".join(
             (HERE / f"{name}.js").read_text()
-            for name in ("finches", "note_tools", "listeners", "marmosets", "corvids")
+            for name in ("finches", "note_tools", "listeners", "marmosets", "corvids", "between")
         )
         + "\n</script>\n</body>\n</html>\n"
     )
@@ -171,6 +171,7 @@ def page():
         "crow": crow_notes.absent(),
         "ravens": crow_notes.rivals(),
         "exchange": crow_notes.exchange(files),
+        "between": crow_notes.between(),
         "jay": jay_series(),
         "timing": chattering(),
         "predator": presentations(),

@@ -7,6 +7,7 @@ HERE = Path(__file__).resolve().parent
 sys.path[:0] = [
     str(HERE.parent / k)
     for k in (
+        "0468-the-intervening-voice",
         "0437-three-crows",
         "0439-raven-audience",
         "0434-two-nesting-females",
@@ -14,6 +15,7 @@ sys.path[:0] = [
     )
 ]
 
+import third_voice as tv  # isort: skip
 import absent_rank as ar  # isort: skip
 import audience as au  # isort: skip
 import two_at_nest as tn  # isort: skip
@@ -92,3 +94,45 @@ def exchange(files):
         assert np.isclose(np.mean(comparisons), record["joint"])
         m[key] = scores
     return m
+
+
+def segment(body, a, b):
+    import io
+    import wave
+
+    with wave.open(io.BytesIO(body)) as w:
+        assert w.getnchannels() == 1 and w.getframerate() == clips.RATE and w.getsampwidth() == 2
+        lo, hi = round(a * clips.RATE), round(b * clips.RATE)
+        w.setpos(lo)
+        x = np.frombuffer(w.readframes(hi - lo), dtype="<i2") / 32767.0
+        assert len(x) == hi - lo
+    fade = np.linspace(0, 1, clips.RATE // 200)
+    assert len(x) > 2 * len(fade)
+    x[: len(fade)] *= fade
+    x[-len(fade) :] *= fade[::-1]
+    return clips.data_uri(clips.audio(x), "audio/wav")
+
+
+def between():
+    v = result("0468-the-intervening-voice")
+    out = []
+    for (g, s, events, idx, names, report), trial in zip(tv.excerpts(), v, strict=True):
+        tags = [events[j].name for j in idx]
+        labels = [names.index(x) for x in tags]
+        assert labels == trial["labels"]
+        assert trial["channel"] == 1 and len(g.names) == trial["n"]
+        x = clips.Example(s, idx.tolist(), tags, tags, "between", 1)
+        r, body = clips.render(x, events)
+        item = {k: r[k] for k in ("segments", "audio", "image", "length")}
+        item["clips"] = [segment(body, a, b) for a, b in r["segments"]]
+        item["labels"] = labels
+        item["selected"] = [row[-1] for row in report["events"]]
+        item["names"] = names
+        item["n"] = len(g.names)
+        item["rank"] = {k: trial["results"][k]["ranks"] for k in ("voice", "broad", "length")}
+        assert trial["results"]["voice"]["pair_correct"] == len(idx)
+        for k, (a, b) in enumerate(r["segments"]):
+            assert np.isclose(1000 * (b - a), trial["duration"][k])
+            assert not item["selected"][k] or labels[k] == 0
+        out.append(item)
+    return out

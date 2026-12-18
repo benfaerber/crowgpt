@@ -2,13 +2,13 @@
 
 [Open the local interactive notebook](../../data/experiments/0379-what-calls-reveal/index.html)
 in a browser. It works offline. The file contains all data needed to
-operate the controls, six rook excerpts, four slowed bat excerpts and a sonification of
+operate the controls, eight rook excerpts, four slowed bat excerpts and a sonification of
 the measured starts of sperm whale click groups. The latter uses
 two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Ten results worth testing again
+## Eleven results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -82,6 +82,14 @@ links in the local copy are optional. Use headphones indoors.
     of 18 individual sounds. Move the decision boundary and
     compare with a second model from other nesting days.
 
+11. **Who calls in the gaps?** [Switch labels](../../data/experiments/0379-what-calls-reveal/index.html#between)
+    on the same audio. Three selected nest calls were part of
+    a five-call alternation with a male partner. Compare the
+    shorter calls to another pair’s recording, then check
+    how many names the acoustic model gets right among every
+    candidate in each colony. Only two of 62 disjoint runs
+    revealed such a hidden change of caller.
+
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
 finding here identifies a translated utterance, a causal effect of a
@@ -91,6 +99,7 @@ specific call or a classifier ready to run on an unfamiliar crow.
 
 | Question | Analysis | Main limit |
 |---|---|---|
+| What can a selection hide? | [The two surveys](../0467-hidden-speaker-changes/), [the intervening voices](../0468-the-intervening-voice/), [first encounters](../0443-new-or-returning/), [the next few calls](../0466-next-few-calls/) | The other bird may fall entirely between the marks |
 | Does the audience matter? | [Removal trials](../0437-three-crows/), [measurement error](../0440-counting-errors/), [scolding](../0438-who-speaks-in-company/), [defensive calls](../0439-raven-audience/), [rates](../0441-what-a-rate-hides/) | Small groups and missing exposure time |
 | Do voices carry across contexts? | [Jackdaws](../0430-contact-across-recordings/), [two calls](../0431-two-calls-two-birds/), [winter](../0432-winter-to-the-nest/), [nesting](../0433-around-the-nest-call/), [the exchange](../0434-two-nesting-females/) | Strong on a selected pair and much weaker on new types of calls |
 | Is the partner link robust? | [Timing](../0340-social-timing/README.md), [five-second control](../0341-within-five-seconds/README.md), [spatial check](../0364-across-the-array/README.md) | Two captive colonies, shared locations and observer recognition |

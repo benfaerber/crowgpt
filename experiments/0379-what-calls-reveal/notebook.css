@@ -407,3 +407,37 @@ tr.dim td {color:var(--muted)}
  .cr-choice {gap:10px}
  #ex-scatter>div {grid-template-columns:58px 1fr;font-size:14px}
 }
+
+/* Match the two sets of marks without changing what is played. */
+#between .bt-tools,#between .bt-tools label,#bt-legend {display:flex;align-items:center;flex-wrap:wrap;gap:9px 20px}
+#between .bt-tools {justify-content:space-between;margin:18px 0 12px}
+#between .bt-tools label {gap:9px}
+#bt-legend span {display:flex;align-items:center;gap:8px}
+#bt-legend span:before {content:"";width:17px;height:7px;background:var(--mate)}
+#bt-legend .partner:before {background:var(--miss);height:12px;width:12px;border-radius:50%}
+#bt-view {aspect-ratio:4.2}
+#bt-head {position:absolute;inset:0 auto 0 0;width:2px;background:white}
+#bt-marks {position:absolute;inset:auto 0 10px;height:9px}
+#bt-marks span {position:absolute;background:#72e7cf;height:9px}
+#bt-marks .partner {background:#ffbf7d;top:-15px;border-radius:9px}
+#bt-audio {flex:1;min-width:min(270px,100%);width:100%}
+#between .text-action {margin:0}
+#bt-count {font-weight:600}
+#bt-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(97px,100%),1fr));gap:6px}
+#bt-list button {padding:11px 3px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:14px;border-radius:5px;background:var(--panel)}
+#bt-list b {font-size:16px;color:var(--mate)}
+#bt-list .partner b {color:var(--miss)}
+#bt-list button:hover,#bt-list .now {box-shadow:inset 0 0 0 2px var(--mate);background:var(--wash)}
+#bt-model {margin-top:12px;max-width:78ch}
+@media(max-width:770px){
+ #bt-view {aspect-ratio:2.7}
+ #between .section-title {flex-wrap:wrap}
+ #bt-list {grid-template-columns:repeat(3,minmax(0,1fr))}
+ #between .transport label {font-size:14px;gap:5px}
+}
+@media(max-width:450px){
+ #bt-view {aspect-ratio:2.1}
+ #bt-list button {font-size:13px}
+ #bt-list b {font-size:14px}
+ #between .bt-tools {font-size:15px}
+}
