@@ -1,0 +1,1121 @@
+{
+ "examples": [
+  {
+   "assumed_counts": [
+    1,
+    1
+   ],
+   "duration_ratios": [
+    0.22287736,
+    0.07983193,
+    0.12289916,
+    0.25306122,
+    0.40076336,
+    0.97564688,
+    0.76953125,
+    0.6015625
+   ]
+  },
+  {
+   "assumed_counts": [
+    1,
+    2
+   ],
+   "duration_ratios": [
+    0.11143868,
+    0.03991597,
+    0.06144958,
+    0.12653061,
+    0.20038168,
+    0.48782344,
+    0.38476563,
+    0.30078125
+   ]
+  },
+  {
+   "assumed_counts": [
+    2,
+    1
+   ],
+   "duration_ratios": [
+    0.44575472,
+    0.15966387,
+    0.24579832,
+    0.50612245,
+    0.80152672,
+    1.95129376,
+    1.5390625,
+    1.203125
+   ]
+  }
+ ],
+ "grid": [
+  {
+   "ticks": 100,
+   "limit": 1,
+   "fits": 7,
+   "many": 0,
+   "pairs": 0,
+   "more": 0,
+   "less": 0,
+   "same": 0,
+   "possibilities": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ticks": 100,
+   "limit": 2,
+   "fits": 15,
+   "many": 7,
+   "pairs": 0,
+   "more": 0,
+   "less": 0,
+   "same": 0,
+   "possibilities": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "ticks": 100,
+   "limit": 5,
+   "fits": 47,
+   "many": 15,
+   "pairs": 2,
+   "more": 1,
+   "less": 1,
+   "same": 1,
+   "possibilities": [
+    null,
+    null,
+    {
+     "all_more": true,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      1.0
+     ],
+     "ways": 5
+    },
+    {
+     "all_more": false,
+     "all_less": true,
+     "all_same": false,
+     "range": [
+      0.0,
+      0.0
+     ],
+     "ways": 2
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "ticks": 100,
+   "limit": 10,
+   "fits": 79,
+   "many": 47,
+   "pairs": 3,
+   "more": 3,
+   "less": 2,
+   "same": 3,
+   "possibilities": [
+    null,
+    {
+     "all_more": true,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.25,
+      1.0
+     ],
+     "ways": 4
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 20
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 10
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "ticks": 100,
+   "limit": 20,
+   "fits": 93,
+   "many": 79,
+   "pairs": 5,
+   "more": 5,
+   "less": 4,
+   "same": 4,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": false,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 2
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 32
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 80
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 40
+    },
+    null,
+    {
+     "all_more": true,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.25,
+      1.0
+     ],
+     "ways": 8
+    }
+   ]
+  },
+  {
+   "ticks": 1000,
+   "limit": 1,
+   "fits": 75,
+   "many": 0,
+   "pairs": 3,
+   "more": 0,
+   "less": 0,
+   "same": 3,
+   "possibilities": [
+    null,
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "ticks": 1000,
+   "limit": 2,
+   "fits": 87,
+   "many": 75,
+   "pairs": 4,
+   "more": 4,
+   "less": 3,
+   "same": 4,
+   "possibilities": [
+    null,
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 4
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 4
+    },
+    null,
+    {
+     "all_more": true,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.25,
+      1.0
+     ],
+     "ways": 4
+    }
+   ]
+  },
+  {
+   "ticks": 1000,
+   "limit": 5,
+   "fits": 101,
+   "many": 87,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 5
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 125
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 25
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 25
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 5
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 50
+    }
+   ]
+  },
+  {
+   "ticks": 1000,
+   "limit": 10,
+   "fits": 102,
+   "many": 101,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 30
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 1000
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 100
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 100
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 30
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 500
+    }
+   ]
+  },
+  {
+   "ticks": 1000,
+   "limit": 20,
+   "fits": 103,
+   "many": 102,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 120
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8000
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 400
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 400
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 120
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 4000
+    }
+   ]
+  },
+  {
+   "ticks": 10000,
+   "limit": 1,
+   "fits": 90,
+   "many": 0,
+   "pairs": 4,
+   "more": 0,
+   "less": 0,
+   "same": 4,
+   "possibilities": [
+    null,
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    },
+    null,
+    {
+     "all_more": false,
+     "all_less": false,
+     "all_same": true,
+     "range": [
+      0.5,
+      0.5
+     ],
+     "ways": 1
+    }
+   ]
+  },
+  {
+   "ticks": 10000,
+   "limit": 2,
+   "fits": 94,
+   "many": 90,
+   "pairs": 4,
+   "more": 4,
+   "less": 4,
+   "same": 4,
+   "possibilities": [
+    null,
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 4
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 4
+    },
+    null,
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8
+    }
+   ]
+  },
+  {
+   "ticks": 10000,
+   "limit": 5,
+   "fits": 101,
+   "many": 94,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 5
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 125
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 25
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 25
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 5
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 125
+    }
+   ]
+  },
+  {
+   "ticks": 10000,
+   "limit": 10,
+   "fits": 102,
+   "many": 101,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 30
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 1000
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 100
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 100
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 30
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 1000
+    }
+   ]
+  },
+  {
+   "ticks": 10000,
+   "limit": 20,
+   "fits": 103,
+   "many": 102,
+   "pairs": 6,
+   "more": 6,
+   "less": 6,
+   "same": 6,
+   "possibilities": [
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 120
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8000
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 400
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 400
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 120
+    },
+    {
+     "all_more": true,
+     "all_less": true,
+     "all_same": true,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "ways": 8000
+    }
+   ]
+  }
+ ],
+ "same_opponents": {
+  "groups": 6,
+  "n": 8,
+  "table": [
+   {
+    "factor": 1.0,
+    "necessarily_more": 8,
+    "necessarily_less": 0,
+    "unclear": 0,
+    "weighted_more": 1.0,
+    "groups_all_more": 6
+   },
+   {
+    "factor": 1.1,
+    "necessarily_more": 7,
+    "necessarily_less": 0,
+    "unclear": 1,
+    "weighted_more": 0.8333333333333334,
+    "groups_all_more": 5
+   },
+   {
+    "factor": 1.25,
+    "necessarily_more": 7,
+    "necessarily_less": 0,
+    "unclear": 1,
+    "weighted_more": 0.8333333333333334,
+    "groups_all_more": 5
+   },
+   {
+    "factor": 1.5,
+    "necessarily_more": 6,
+    "necessarily_less": 0,
+    "unclear": 2,
+    "weighted_more": 0.75,
+    "groups_all_more": 4
+   },
+   {
+    "factor": 2.0,
+    "necessarily_more": 5,
+    "necessarily_less": 0,
+    "unclear": 3,
+    "weighted_more": 0.6666666666666666,
+    "groups_all_more": 4
+   },
+   {
+    "factor": 3.0,
+    "necessarily_more": 4,
+    "necessarily_less": 0,
+    "unclear": 4,
+    "weighted_more": 0.5,
+    "groups_all_more": 3
+   },
+   {
+    "factor": 5.0,
+    "necessarily_more": 2,
+    "necessarily_less": 0,
+    "unclear": 6,
+    "weighted_more": 0.16666666666666666,
+    "groups_all_more": 1
+   }
+  ]
+ },
+ "caller": {
+  "groups": 17,
+  "n": 98,
+  "table": [
+   {
+    "factor": 1.0,
+    "necessarily_more": 94,
+    "necessarily_less": 4,
+    "unclear": 0,
+    "weighted_more": 0.9529411764705882,
+    "groups_all_more": 15
+   },
+   {
+    "factor": 1.1,
+    "necessarily_more": 92,
+    "necessarily_less": 1,
+    "unclear": 5,
+    "weighted_more": 0.903921568627451,
+    "groups_all_more": 13
+   },
+   {
+    "factor": 1.25,
+    "necessarily_more": 90,
+    "necessarily_less": 1,
+    "unclear": 7,
+    "weighted_more": 0.8803921568627451,
+    "groups_all_more": 13
+   },
+   {
+    "factor": 1.5,
+    "necessarily_more": 82,
+    "necessarily_less": 0,
+    "unclear": 16,
+    "weighted_more": 0.8249299719887955,
+    "groups_all_more": 11
+   },
+   {
+    "factor": 2.0,
+    "necessarily_more": 69,
+    "necessarily_less": 0,
+    "unclear": 29,
+    "weighted_more": 0.638095238095238,
+    "groups_all_more": 9
+   },
+   {
+    "factor": 3.0,
+    "necessarily_more": 42,
+    "necessarily_less": 0,
+    "unclear": 56,
+    "weighted_more": 0.2973389355742297,
+    "groups_all_more": 1
+   },
+   {
+    "factor": 5.0,
+    "necessarily_more": 20,
+    "necessarily_less": 0,
+    "unclear": 78,
+    "weighted_more": 0.16554621848739495,
+    "groups_all_more": 0
+   }
+  ]
+ },
+ "similar_size": {
+  "groups": 10,
+  "n": 18,
+  "table": [
+   {
+    "factor": 1.0,
+    "necessarily_more": 17,
+    "necessarily_less": 1,
+    "unclear": 0,
+    "weighted_more": 0.95,
+    "groups_all_more": 9
+   },
+   {
+    "factor": 1.1,
+    "necessarily_more": 16,
+    "necessarily_less": 0,
+    "unclear": 2,
+    "weighted_more": 0.85,
+    "groups_all_more": 8
+   },
+   {
+    "factor": 1.25,
+    "necessarily_more": 16,
+    "necessarily_less": 0,
+    "unclear": 2,
+    "weighted_more": 0.85,
+    "groups_all_more": 8
+   },
+   {
+    "factor": 1.5,
+    "necessarily_more": 13,
+    "necessarily_less": 0,
+    "unclear": 5,
+    "weighted_more": 0.7766666666666666,
+    "groups_all_more": 6
+   },
+   {
+    "factor": 2.0,
+    "necessarily_more": 10,
+    "necessarily_less": 0,
+    "unclear": 8,
+    "weighted_more": 0.61,
+    "groups_all_more": 5
+   },
+   {
+    "factor": 3.0,
+    "necessarily_more": 7,
+    "necessarily_less": 0,
+    "unclear": 11,
+    "weighted_more": 0.44,
+    "groups_all_more": 3
+   },
+   {
+    "factor": 5.0,
+    "necessarily_more": 4,
+    "necessarily_less": 0,
+    "unclear": 14,
+    "weighted_more": 0.3,
+    "groups_all_more": 2
+   }
+  ]
+ },
+ "all": {
+  "groups": 1,
+  "n": 2024,
+  "table": [
+   {
+    "factor": 1.0,
+    "necessarily_more": 1934,
+    "necessarily_less": 90,
+    "unclear": 0,
+    "weighted_more": 0.9555335968379447,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 1.1,
+    "necessarily_more": 1902,
+    "necessarily_less": 60,
+    "unclear": 62,
+    "weighted_more": 0.9397233201581028,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 1.25,
+    "necessarily_more": 1806,
+    "necessarily_less": 42,
+    "unclear": 176,
+    "weighted_more": 0.892292490118577,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 1.5,
+    "necessarily_more": 1666,
+    "necessarily_less": 20,
+    "unclear": 338,
+    "weighted_more": 0.8231225296442688,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 2.0,
+    "necessarily_more": 1409,
+    "necessarily_less": 1,
+    "unclear": 614,
+    "weighted_more": 0.6961462450592886,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 3.0,
+    "necessarily_more": 843,
+    "necessarily_less": 0,
+    "unclear": 1181,
+    "weighted_more": 0.41650197628458496,
+    "groups_all_more": 0
+   },
+   {
+    "factor": 5.0,
+    "necessarily_more": 334,
+    "necessarily_less": 0,
+    "unclear": 1690,
+    "weighted_more": 0.1650197628458498,
+    "groups_all_more": 0
+   }
+  ]
+ }
+}
