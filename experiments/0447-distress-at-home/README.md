@@ -8,7 +8,7 @@ the ratio of female begging duration to time together picked
 that visit 12 times with one tie in 13 pairs.
 
 [Plan](PLAN.md) · [Results](results.json) ·
-[Food checks](../0457-which-visit-had-food/PLAN.md)
+[Food checks](../0457-which-visit-had-food/README.md)
 
 ## Same box, same partners
 
