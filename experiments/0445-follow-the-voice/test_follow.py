@@ -77,3 +77,14 @@ def test_new_identity_is_an_allowed_shuffle():
     z = fl.date_permutation(d, c, s, ())
     assert z["score"] == 1 and z["arrangements"] == 6 * 24 and z["p"] == 1 / 24
     assert fl.evaluate(s, ["voice"], c)["score"]["voice"] == 1
+
+
+def test_score_matrix_also_includes_new_later_queries_for_permutations():
+    d = toy()
+    d["ear"] = d["spectrum"] = d["length"] = d["level"] = np.arange(8, dtype=float)[:, None]
+    c = fl.rd.cases(d)
+    p = fl.rd.scales(d, np.arange(4))
+    p["weights"] = np.ones(2)
+    s, _ = fl.scores(d, p, c, new_queries=True)
+    assert np.isfinite(s[7, :4]).all() and np.isnan(s[7, 4:]).all()
+    assert fl.date_permutation(d, c, s, ())["arrangements"] == 144

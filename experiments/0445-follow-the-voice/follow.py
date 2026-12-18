@@ -32,13 +32,14 @@ def distance(x, w, i, j, step=1024):
     return y
 
 
-def scores(d, p, c, quiet=False):
+def scores(d, p, c, quiet=False, new_queries=False):
     """Construct the union of required query-reference pairs, then drop identifiers."""
     n = len(d["name"])
     pair = np.zeros((n, n), bool)
     for r in c:
         ref = np.concatenate([r.correct, *r.rivals.values()])
-        pair[np.ix_(r.query, ref)] = True
+        q = np.flatnonzero(d["date"] == r.day[1]) if new_queries else r.query
+        pair[np.ix_(q, ref)] = True
     i, j = np.where(pair)
     assert np.all(d["date"][i] > d["date"][j]) and np.all(d["sha"][i] != d["sha"][j])
     x = rd.normalize(d, p)
@@ -188,7 +189,7 @@ def compare(d, p, training, name):
     cases = {k: rd.cases(d, match=v, block=block) for k, v in options.items()}
     if new:
         cases["separate"] = rd.cases(d, include=d["separated"], match=primary, block=block)
-    scores_, names = scores(d, p, cases["all" if new else "primary"], quiet=new)
+    scores_, names = scores(d, p, cases["all" if new else "primary"], quiet=new, new_queries=new)
     out = {k: evaluate(scores_, names, c) for k, c in cases.items()}
     if new or name == "jackdaw":
         obs = out["primary"]["score"]["voice"]
