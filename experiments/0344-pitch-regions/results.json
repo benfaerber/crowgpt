@@ -1,0 +1,817 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "people": 3061,
+  "voices": 3829,
+  "by_archive": {
+   "A": {
+    "recordings": 6442,
+    "people": 2007
+   },
+   "B": {
+    "recordings": 2317,
+    "people": 1150
+   }
+  },
+  "pitch_spread_semitones": 2.073
+ },
+ "left_out_places": {
+  "skill": {
+   "1 smoothed groups": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "2 smoothed groups": [
+    0.0152,
+    -0.0176,
+    0.0481
+   ],
+   "3 smoothed groups": [
+    0.0173,
+    -0.0208,
+    0.0548
+   ],
+   "4 smoothed groups": [
+    0.0303,
+    -0.0017,
+    0.0635
+   ],
+   "5 smoothed groups": [
+    0.0432,
+    0.0148,
+    0.0734
+   ],
+   "6 smoothed groups": [
+    0.0496,
+    0.0203,
+    0.0806
+   ],
+   "7 smoothed groups": [
+    0.0543,
+    0.0241,
+    0.0855
+   ],
+   "8 smoothed groups": [
+    0.0563,
+    0.0259,
+    0.0881
+   ],
+   "9 smoothed groups": [
+    0.0567,
+    0.0256,
+    0.0877
+   ],
+   "10 smoothed groups": [
+    0.0552,
+    0.0239,
+    0.0864
+   ],
+   "six hand-drawn regions": [
+    0.0403,
+    0.0128,
+    0.0718
+   ],
+   "hand-drawn West, East and Pacific Northwest": [
+    0.0461,
+    0.0197,
+    0.077
+   ],
+   "no borders": [
+    0.068,
+    0.0404,
+    0.0975
+   ]
+  },
+  "steps": {
+   "2 groups beyond 1": [
+    0.0152,
+    -0.0176,
+    0.0481
+   ],
+   "3 groups beyond 2": [
+    0.0021,
+    -0.011,
+    0.0142
+   ],
+   "4 groups beyond 3": [
+    0.013,
+    0.0007,
+    0.0264
+   ],
+   "5 groups beyond 4": [
+    0.0129,
+    0.0006,
+    0.0281
+   ],
+   "6 groups beyond 5": [
+    0.0064,
+    0.0016,
+    0.0117
+   ],
+   "7 groups beyond 6": [
+    0.0047,
+    0.0017,
+    0.0079
+   ],
+   "8 groups beyond 7": [
+    0.002,
+    -0.0009,
+    0.0054
+   ],
+   "9 groups beyond 8": [
+    0.0004,
+    -0.0029,
+    0.0032
+   ],
+   "10 groups beyond 9": [
+    -0.0015,
+    -0.0071,
+    0.0018
+   ]
+  },
+  "groups_accepted": 1,
+  "accepted_beyond_six_regions": [
+   -0.0403,
+   -0.0718,
+   -0.0128
+  ],
+  "accepted_beyond_sides": [
+   -0.0461,
+   -0.077,
+   -0.0197
+  ],
+  "no_borders_beyond_accepted": [
+   0.068,
+   0.0404,
+   0.0975
+  ],
+  "no_borders_beyond_six_regions": [
+   0.0277,
+   0.0084,
+   0.0479
+  ],
+  "reach_chosen_km": {
+   "150": 18,
+   "300": 32
+  }
+ },
+ "map": {
+  "groups_drawn": 2,
+  "same_group_when_people_drawn_again": 0.888,
+  "groups": [
+   {
+    "group": 0,
+    "people": 923,
+    "hexagons": 77,
+    "settled_hexagons": 77,
+    "pitch_hz": 626,
+    "states_by_people": {
+     "California": 305,
+     "Washington": 116,
+     "British Columbia": 107,
+     "Colorado": 89,
+     "Oregon": 79,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Arizona": 26
+    }
+   },
+   {
+    "group": 1,
+    "people": 2257,
+    "hexagons": 156,
+    "settled_hexagons": 128,
+    "pitch_hz": 653,
+    "states_by_people": {
+     "Florida": 229,
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 148,
+     "Pennsylvania": 122,
+     "Massachusetts": 115,
+     "Virginia": 113,
+     "Qu\u00e9bec": 109
+    }
+   }
+  ]
+ },
+ "across_archives": {
+  "cut from A, scored on B": {
+   "people_scored": 1054,
+   "voices_scored": 1162,
+   "2 groups": [
+    0.0219,
+    -0.011,
+    0.0545
+   ],
+   "no borders": [
+    0.0712,
+    0.0379,
+    0.1041
+   ]
+  },
+  "cut from B, scored on A": {
+   "people_scored": 1911,
+   "voices_scored": 2485,
+   "2 groups": [
+    0.022,
+    -0.011,
+    0.056
+   ],
+   "no borders": [
+    0.0322,
+    -0.0367,
+    0.0793
+   ]
+  }
+ },
+ "tests": {
+  "each_group_against_its_neighbours": {
+   "0": {
+    "touches": [
+     1
+    ],
+    "A": {
+     "people": [
+      661,
+      1445
+     ],
+     "gap_semitones": -0.74,
+     "low": -0.96,
+     "high": -0.52
+    },
+    "B": {
+     "people": [
+      288,
+      886
+     ],
+     "gap_semitones": -0.76,
+     "low": -1.07,
+     "high": -0.44
+    },
+    "both": {
+     "people": [
+      923,
+      2257
+     ],
+     "gap_semitones": -0.73,
+     "low": -0.92,
+     "high": -0.55
+    },
+    "same_sign_in_both_archives": true
+   },
+   "1": {
+    "touches": [
+     0
+    ],
+    "A": {
+     "people": [
+      1445,
+      661
+     ],
+     "gap_semitones": 0.74,
+     "low": 0.52,
+     "high": 0.96
+    },
+    "B": {
+     "people": [
+      886,
+      288
+     ],
+     "gap_semitones": 0.76,
+     "low": 0.44,
+     "high": 1.07
+    },
+    "both": {
+     "people": [
+      2257,
+      923
+     ],
+     "gap_semitones": 0.73,
+     "low": 0.55,
+     "high": 0.92
+    },
+    "same_sign_in_both_archives": true
+   }
+  },
+  "places_picked_by_eye": {
+   "Florida": {
+    "pitch, conditions removed": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "gap_semitones": -0.69,
+      "low": -0.96,
+      "high": -0.42
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap_semitones": -0.62,
+      "low": -1.06,
+      "high": -0.18
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "gap_semitones": -0.65,
+      "low": -0.88,
+      "high": -0.43
+     }
+    },
+    "pitch as measured": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "gap_semitones": -0.74,
+      "low": -1.01,
+      "high": -0.45
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap_semitones": -0.59,
+      "low": -1.01,
+      "high": -0.15
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "gap_semitones": -0.68,
+      "low": -0.92,
+      "high": -0.45
+     }
+    },
+    "borrowed calls, set 1": {
+     "A": {
+      "people": [
+       161,
+       1320
+      ],
+      "gap_semitones": 0.22,
+      "low": -0.19,
+      "high": 0.61
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap_semitones": 0.19,
+      "low": -0.29,
+      "high": 0.68
+     },
+     "both": {
+      "people": [
+       229,
+       2077
+      ],
+      "gap_semitones": 0.2,
+      "low": -0.12,
+      "high": 0.51
+     }
+    },
+    "borrowed calls, set 2": {
+     "A": {
+      "people": [
+       161,
+       1317
+      ],
+      "gap_semitones": 0.26,
+      "low": -0.07,
+      "high": 0.58
+     },
+     "B": {
+      "people": [
+       75,
+       817
+      ],
+      "gap_semitones": 0.24,
+      "low": -0.23,
+      "high": 0.69
+     },
+     "both": {
+      "people": [
+       229,
+       2067
+      ],
+      "gap_semitones": 0.26,
+      "low": -0.01,
+      "high": 0.54
+     }
+    },
+    "borrowed calls, set 3": {
+     "A": {
+      "people": [
+       158,
+       1288
+      ],
+      "gap_semitones": 0.07,
+      "low": -0.33,
+      "high": 0.43
+     },
+     "B": {
+      "people": [
+       73,
+       793
+      ],
+      "gap_semitones": 0.26,
+      "low": -0.21,
+      "high": 0.71
+     },
+     "both": {
+      "people": [
+       224,
+       2015
+      ],
+      "gap_semitones": 0.12,
+      "low": -0.18,
+      "high": 0.42
+     }
+    },
+    "holds": true
+   },
+   "New England, the Maritimes and Quebec": {
+    "pitch, conditions removed": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "gap_semitones": -0.66,
+      "low": -0.96,
+      "high": -0.38
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap_semitones": -0.55,
+      "low": -0.86,
+      "high": -0.24
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "gap_semitones": -0.64,
+      "low": -0.86,
+      "high": -0.42
+     }
+    },
+    "pitch as measured": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "gap_semitones": -0.72,
+      "low": -1.02,
+      "high": -0.43
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap_semitones": -0.56,
+      "low": -0.88,
+      "high": -0.25
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "gap_semitones": -0.66,
+      "low": -0.89,
+      "high": -0.44
+     }
+    },
+    "borrowed calls, set 1": {
+     "A": {
+      "people": [
+       263,
+       1238
+      ],
+      "gap_semitones": 0.09,
+      "low": -0.21,
+      "high": 0.37
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap_semitones": -0.04,
+      "low": -0.38,
+      "high": 0.29
+     },
+     "both": {
+      "people": [
+       435,
+       1897
+      ],
+      "gap_semitones": 0.04,
+      "low": -0.2,
+      "high": 0.26
+     }
+    },
+    "borrowed calls, set 2": {
+     "A": {
+      "people": [
+       262,
+       1236
+      ],
+      "gap_semitones": 0.09,
+      "low": -0.18,
+      "high": 0.35
+     },
+     "B": {
+      "people": [
+       185,
+       715
+      ],
+      "gap_semitones": 0.03,
+      "low": -0.3,
+      "high": 0.35
+     },
+     "both": {
+      "people": [
+       432,
+       1890
+      ],
+      "gap_semitones": 0.05,
+      "low": -0.17,
+      "high": 0.26
+     }
+    },
+    "borrowed calls, set 3": {
+     "A": {
+      "people": [
+       254,
+       1212
+      ],
+      "gap_semitones": 0.28,
+      "low": 0.01,
+      "high": 0.55
+     },
+     "B": {
+      "people": [
+       181,
+       693
+      ],
+      "gap_semitones": 0.14,
+      "low": -0.22,
+      "high": 0.5
+     },
+     "both": {
+      "people": [
+       420,
+       1845
+      ],
+      "gap_semitones": 0.24,
+      "low": 0.02,
+      "high": 0.46
+     }
+    },
+    "holds": true
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee": {
+    "pitch, conditions removed": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "gap_semitones": 0.82,
+      "low": 0.51,
+      "high": 1.11
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap_semitones": 0.61,
+      "low": 0.27,
+      "high": 0.95
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "gap_semitones": 0.72,
+      "low": 0.49,
+      "high": 0.95
+     }
+    },
+    "pitch as measured": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "gap_semitones": 0.88,
+      "low": 0.56,
+      "high": 1.17
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap_semitones": 0.65,
+      "low": 0.29,
+      "high": 0.99
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "gap_semitones": 0.78,
+      "low": 0.54,
+      "high": 1.01
+     }
+    },
+    "borrowed calls, set 1": {
+     "A": {
+      "people": [
+       159,
+       1321
+      ],
+      "gap_semitones": -0.14,
+      "low": -0.53,
+      "high": 0.24
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap_semitones": 0.1,
+      "low": -0.34,
+      "high": 0.52
+     },
+     "both": {
+      "people": [
+       262,
+       2040
+      ],
+      "gap_semitones": -0.04,
+      "low": -0.34,
+      "high": 0.24
+     }
+    },
+    "borrowed calls, set 2": {
+     "A": {
+      "people": [
+       159,
+       1318
+      ],
+      "gap_semitones": -0.17,
+      "low": -0.55,
+      "high": 0.21
+     },
+     "B": {
+      "people": [
+       106,
+       783
+      ],
+      "gap_semitones": -0.05,
+      "low": -0.57,
+      "high": 0.44
+     },
+     "both": {
+      "people": [
+       260,
+       2032
+      ],
+      "gap_semitones": -0.12,
+      "low": -0.43,
+      "high": 0.18
+     }
+    },
+    "borrowed calls, set 3": {
+     "A": {
+      "people": [
+       156,
+       1290
+      ],
+      "gap_semitones": -0.02,
+      "low": -0.4,
+      "high": 0.32
+     },
+     "B": {
+      "people": [
+       102,
+       761
+      ],
+      "gap_semitones": -0.16,
+      "low": -0.65,
+      "high": 0.3
+     },
+     "both": {
+      "people": [
+       253,
+       1983
+      ],
+      "gap_semitones": -0.07,
+      "low": -0.37,
+      "high": 0.21
+     }
+    },
+    "holds": true
+   }
+  }
+ },
+ "borrowed_calls": {
+  "set 1": {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    -0.0035,
+    -0.007,
+    -0.0008
+   ],
+   "skill_of_no_borders": [
+    -0.0012,
+    -0.0029,
+    0.0
+   ]
+  },
+  "set 2": {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    -0.0016,
+    -0.0045,
+    0.0008
+   ],
+   "skill_of_no_borders": [
+    -0.0008,
+    -0.0019,
+    0.0003
+   ]
+  },
+  "set 3": {
+   "groups_accepted": 1,
+   "skill_of_two_groups": [
+    0.0002,
+    -0.0027,
+    0.0031
+   ],
+   "skill_of_no_borders": [
+    -0.0002,
+    -0.003,
+    0.0024
+   ]
+  }
+ },
+ "controls": {
+  "no_geography": {
+   "maps": 200,
+   "accepting_two_or_more": 2,
+   "groups_accepted": {
+    "1": 198,
+    "2": 2
+   }
+  },
+  "planted_florida": {
+   "maps": 50,
+   "west_lowered_by_spreads": -0.64,
+   "florida_lowered_by_spreads": -0.32,
+   "groups_accepted": {
+    "1": 32,
+    "2": 9,
+    "3": 1,
+    "4": 7,
+    "5": 1
+   },
+   "florida_is_a_group_of_the_accepted_map": 8,
+   "groups_needed_before_florida_separates": {
+    "10": 1,
+    "4": 44,
+    "5": 2,
+    "6": 1,
+    "8": 1,
+    "9": 1
+   }
+  }
+ }
+}

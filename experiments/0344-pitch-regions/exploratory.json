@@ -1,0 +1,511 @@
+{
+ "scores": {
+  "2 groups": {
+   "skill": [
+    0.0152,
+    -0.0176,
+    0.0481
+   ],
+   "no_borders_beyond_it": [
+    0.0528,
+    0.0283,
+    0.0777
+   ],
+   "beyond_hand_drawn_sides": [
+    -0.0309,
+    -0.0586,
+    -0.0041
+   ]
+  },
+  "3 groups": {
+   "skill": [
+    0.0173,
+    -0.0208,
+    0.0548
+   ],
+   "no_borders_beyond_it": [
+    0.0507,
+    0.029,
+    0.0738
+   ],
+   "beyond_hand_drawn_sides": [
+    -0.0288,
+    -0.0554,
+    -0.0073
+   ]
+  },
+  "4 groups": {
+   "skill": [
+    0.0303,
+    -0.0017,
+    0.0635
+   ],
+   "no_borders_beyond_it": [
+    0.0376,
+    0.0238,
+    0.0514
+   ],
+   "beyond_hand_drawn_sides": [
+    -0.0158,
+    -0.0355,
+    0.0015
+   ]
+  },
+  "5 groups": {
+   "skill": [
+    0.0432,
+    0.0148,
+    0.0734
+   ],
+   "no_borders_beyond_it": [
+    0.0247,
+    0.0106,
+    0.0398
+   ],
+   "beyond_hand_drawn_sides": [
+    -0.0029,
+    -0.0185,
+    0.0122
+   ]
+  },
+  "6 groups": {
+   "skill": [
+    0.0496,
+    0.0203,
+    0.0806
+   ],
+   "no_borders_beyond_it": [
+    0.0183,
+    0.0046,
+    0.0324
+   ],
+   "beyond_hand_drawn_sides": [
+    0.0035,
+    -0.0134,
+    0.0192
+   ]
+  },
+  "7 groups": {
+   "skill": [
+    0.0543,
+    0.0241,
+    0.0855
+   ],
+   "no_borders_beyond_it": [
+    0.0136,
+    0.0,
+    0.0271
+   ],
+   "beyond_hand_drawn_sides": [
+    0.0083,
+    -0.0091,
+    0.0242
+   ]
+  },
+  "8 groups": {
+   "skill": [
+    0.0563,
+    0.0259,
+    0.0881
+   ],
+   "no_borders_beyond_it": [
+    0.0116,
+    -0.0013,
+    0.0246
+   ],
+   "beyond_hand_drawn_sides": [
+    0.0102,
+    -0.0064,
+    0.0257
+   ]
+  },
+  "9 groups": {
+   "skill": [
+    0.0567,
+    0.0256,
+    0.0877
+   ],
+   "no_borders_beyond_it": [
+    0.0113,
+    -0.0017,
+    0.025
+   ],
+   "beyond_hand_drawn_sides": [
+    0.0106,
+    -0.0074,
+    0.027
+   ]
+  },
+  "10 groups": {
+   "skill": [
+    0.0552,
+    0.0239,
+    0.0864
+   ],
+   "no_borders_beyond_it": [
+    0.0128,
+    0.0002,
+    0.0261
+   ],
+   "beyond_hand_drawn_sides": [
+    0.0091,
+    -0.0099,
+    0.0265
+   ]
+  }
+ },
+ "maps": {
+  "2 groups": [
+   {
+    "people": 923,
+    "hexagons": 77,
+    "pitch_hz": 626,
+    "states_by_people": {
+     "California": 305,
+     "Washington": 116,
+     "British Columbia": 107,
+     "Colorado": 89,
+     "Oregon": 79,
+     "Alberta": 54
+    }
+   },
+   {
+    "people": 2257,
+    "hexagons": 156,
+    "pitch_hz": 653,
+    "states_by_people": {
+     "Florida": 229,
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 148,
+     "Pennsylvania": 122,
+     "Massachusetts": 115
+    }
+   }
+  ],
+  "3 groups": [
+   {
+    "people": 317,
+    "hexagons": 23,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Washington": 108,
+     "British Columbia": 101,
+     "Oregon": 53,
+     "Alaska": 18,
+     "Idaho": 3,
+     "Yukon": 1
+    }
+   },
+   {
+    "people": 646,
+    "hexagons": 54,
+    "pitch_hz": 613,
+    "states_by_people": {
+     "California": 305,
+     "Colorado": 89,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Oregon": 28,
+     "Arizona": 26
+    }
+   },
+   {
+    "people": 2257,
+    "hexagons": 156,
+    "pitch_hz": 653,
+    "states_by_people": {
+     "Florida": 229,
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 148,
+     "Pennsylvania": 122,
+     "Massachusetts": 115
+    }
+   }
+  ],
+  "4 groups": [
+   {
+    "people": 317,
+    "hexagons": 23,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Washington": 108,
+     "British Columbia": 101,
+     "Oregon": 53,
+     "Alaska": 18,
+     "Idaho": 3,
+     "Yukon": 1
+    }
+   },
+   {
+    "people": 646,
+    "hexagons": 54,
+    "pitch_hz": 613,
+    "states_by_people": {
+     "California": 305,
+     "Colorado": 89,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Oregon": 28,
+     "Arizona": 26
+    }
+   },
+   {
+    "people": 1704,
+    "hexagons": 113,
+    "pitch_hz": 645,
+    "states_by_people": {
+     "Florida": 229,
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 148,
+     "Massachusetts": 115,
+     "Qu\u00e9bec": 109
+    }
+   },
+   {
+    "people": 627,
+    "hexagons": 43,
+    "pitch_hz": 675,
+    "states_by_people": {
+     "Virginia": 113,
+     "North Carolina": 96,
+     "Maryland": 70,
+     "Ohio": 69,
+     "Tennessee": 54,
+     "Pennsylvania": 47
+    }
+   }
+  ],
+  "5 groups": [
+   {
+    "people": 317,
+    "hexagons": 23,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Washington": 108,
+     "British Columbia": 101,
+     "Oregon": 53,
+     "Alaska": 18,
+     "Idaho": 3,
+     "Yukon": 1
+    }
+   },
+   {
+    "people": 646,
+    "hexagons": 54,
+    "pitch_hz": 613,
+    "states_by_people": {
+     "California": 305,
+     "Colorado": 89,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Oregon": 28,
+     "Arizona": 26
+    }
+   },
+   {
+    "people": 1407,
+    "hexagons": 91,
+    "pitch_hz": 650,
+    "states_by_people": {
+     "Florida": 229,
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 147,
+     "Massachusetts": 115,
+     "Pennsylvania": 80
+    }
+   },
+   {
+    "people": 627,
+    "hexagons": 43,
+    "pitch_hz": 675,
+    "states_by_people": {
+     "Virginia": 113,
+     "North Carolina": 96,
+     "Maryland": 70,
+     "Ohio": 69,
+     "Tennessee": 54,
+     "Pennsylvania": 47
+    }
+   },
+   {
+    "people": 336,
+    "hexagons": 22,
+    "pitch_hz": 625,
+    "states_by_people": {
+     "Qu\u00e9bec": 100,
+     "Vermont": 56,
+     "Maine": 51,
+     "Nova Scotia": 40,
+     "Newfoundland and Labrador": 10,
+     "New Brunswick": 10
+    }
+   }
+  ],
+  "6 groups": [
+   {
+    "people": 317,
+    "hexagons": 23,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Washington": 108,
+     "British Columbia": 101,
+     "Oregon": 53,
+     "Alaska": 18,
+     "Idaho": 3,
+     "Yukon": 1
+    }
+   },
+   {
+    "people": 646,
+    "hexagons": 54,
+    "pitch_hz": 613,
+    "states_by_people": {
+     "California": 305,
+     "Colorado": 89,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Oregon": 28,
+     "Arizona": 26
+    }
+   },
+   {
+    "people": 1203,
+    "hexagons": 83,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 147,
+     "Massachusetts": 115,
+     "Pennsylvania": 80,
+     "Minnesota": 64
+    }
+   },
+   {
+    "people": 627,
+    "hexagons": 43,
+    "pitch_hz": 675,
+    "states_by_people": {
+     "Virginia": 113,
+     "North Carolina": 96,
+     "Maryland": 70,
+     "Ohio": 69,
+     "Tennessee": 54,
+     "Pennsylvania": 47
+    }
+   },
+   {
+    "people": 336,
+    "hexagons": 22,
+    "pitch_hz": 625,
+    "states_by_people": {
+     "Qu\u00e9bec": 100,
+     "Vermont": 56,
+     "Maine": 51,
+     "Nova Scotia": 40,
+     "Newfoundland and Labrador": 10,
+     "New Brunswick": 10
+    }
+   },
+   {
+    "people": 233,
+    "hexagons": 8,
+    "pitch_hz": 629,
+    "states_by_people": {
+     "Florida": 224,
+     "Georgia": 2
+    }
+   }
+  ],
+  "7 groups": [
+   {
+    "people": 317,
+    "hexagons": 23,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Washington": 108,
+     "British Columbia": 101,
+     "Oregon": 53,
+     "Alaska": 18,
+     "Idaho": 3,
+     "Yukon": 1
+    }
+   },
+   {
+    "people": 340,
+    "hexagons": 17,
+    "pitch_hz": 607,
+    "states_by_people": {
+     "California": 305,
+     "Oregon": 6,
+     "Nevada": 4
+    }
+   },
+   {
+    "people": 323,
+    "hexagons": 37,
+    "pitch_hz": 619,
+    "states_by_people": {
+     "Colorado": 89,
+     "Alberta": 54,
+     "New Mexico": 42,
+     "Arizona": 26,
+     "Utah": 23,
+     "Oregon": 22
+    }
+   },
+   {
+    "people": 1203,
+    "hexagons": 83,
+    "pitch_hz": 654,
+    "states_by_people": {
+     "Ontario": 193,
+     "Texas": 168,
+     "New York": 147,
+     "Massachusetts": 115,
+     "Pennsylvania": 80,
+     "Minnesota": 64
+    }
+   },
+   {
+    "people": 627,
+    "hexagons": 43,
+    "pitch_hz": 675,
+    "states_by_people": {
+     "Virginia": 113,
+     "North Carolina": 96,
+     "Maryland": 70,
+     "Ohio": 69,
+     "Tennessee": 54,
+     "Pennsylvania": 47
+    }
+   },
+   {
+    "people": 336,
+    "hexagons": 22,
+    "pitch_hz": 625,
+    "states_by_people": {
+     "Qu\u00e9bec": 100,
+     "Vermont": 56,
+     "Maine": 51,
+     "Nova Scotia": 40,
+     "Newfoundland and Labrador": 10,
+     "New Brunswick": 10
+    }
+   },
+   {
+    "people": 233,
+    "hexagons": 8,
+    "pitch_hz": 629,
+    "states_by_people": {
+     "Florida": 224,
+     "Georgia": 2
+    }
+   }
+  ]
+ }
+}
