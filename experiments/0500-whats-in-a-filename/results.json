@@ -1,0 +1,146 @@
+{
+ "classes": {
+  "SO": {
+   "files": 3499,
+   "complete": 3120,
+   "opening": 3319,
+   "reference": 0,
+   "unresolved": 379,
+   "different_first": 177,
+   "different_any_complete": 177
+  },
+  "DC": {
+   "files": 3851,
+   "complete": 3851,
+   "opening": 3851,
+   "reference": 36,
+   "different_first": 600,
+   "different_any_complete": 607
+  },
+  "LT": {
+   "files": 3601,
+   "complete": 2738,
+   "opening": 3137,
+   "reference": 0,
+   "unresolved": 863,
+   "different_first": 199,
+   "different_any_complete": 198
+  },
+  "TE": {
+   "files": 3914,
+   "complete": 3914,
+   "opening": 3914,
+   "reference": 67,
+   "different_first": 608,
+   "different_any_complete": 613
+  },
+  "TU": {
+   "files": 3926,
+   "complete": 3844,
+   "opening": 3914,
+   "reference": 0,
+   "nonstandard": 82,
+   "different_first": 239,
+   "different_any_complete": 239
+  },
+  "TH": {
+   "files": 3844,
+   "complete": 3556,
+   "opening": 3556,
+   "reference": 39,
+   "unresolved": 288,
+   "different_first": 290,
+   "different_any_complete": 290
+  },
+  "AG": {
+   "files": 3011,
+   "complete": 2787,
+   "opening": 2868,
+   "reference": 0,
+   "unresolved": 224,
+   "different_first": 195,
+   "different_any_complete": 195
+  },
+  "DI": {
+   "files": 1607,
+   "complete": 1392,
+   "opening": 1392,
+   "reference": 0,
+   "unresolved": 215,
+   "different_first": 18,
+   "different_any_complete": 18
+  },
+  "WH": {
+   "files": 3387,
+   "complete": 2726,
+   "opening": 3206,
+   "reference": 0,
+   "unresolved": 661,
+   "different_first": 167,
+   "different_any_complete": 160
+  },
+  "NE": {
+   "files": 3567,
+   "complete": 2489,
+   "opening": 3118,
+   "reference": 0,
+   "unresolved": 1034,
+   "nonstandard": 44,
+   "different_first": 501,
+   "different_any_complete": 497
+  },
+  "BE": {
+   "files": 3874,
+   "complete": 1160,
+   "opening": 2245,
+   "reference": 0,
+   "nonstandard": 1742,
+   "unresolved": 972,
+   "different_first": 120,
+   "different_any_complete": 105
+  }
+ },
+ "total": {
+  "files": 38081,
+  "unresolved": 4636,
+  "opening": 34520,
+  "reference": 142,
+  "complete": 31577,
+  "nonstandard": 1868,
+  "different_first": 3114,
+  "different_any_complete": 3099
+ },
+ "starts": 245174,
+ "untraceable": 68291,
+ "verified": 171352,
+ "pairs": {
+  "pairs": 15,
+  "direction": 188,
+  "opposite": 40,
+  "switches": 112,
+  "trial_uses": 976,
+  "different_trials": 958,
+  "positive": 14,
+  "mean": 0.37493603618259036,
+  "all_matched": {
+   "files": 488,
+   "complete": 391,
+   "opening": 431,
+   "reference": 0,
+   "unresolved": 58,
+   "nonstandard": 39,
+   "different_first": 320,
+   "different_any_complete": 962
+  },
+  "distinct": {
+   "files": 466,
+   "complete": 377,
+   "opening": 414,
+   "reference": 0,
+   "unresolved": 53,
+   "nonstandard": 36,
+   "different_first": 320,
+   "different_any_complete": 962
+  }
+ }
+}
