@@ -1,0 +1,331 @@
+{
+ "distinct_ids": 37409,
+ "distinct_including_partner_only": 37683,
+ "main_internal": 0,
+ "other_one_name": 154,
+ "references": {
+  "main": 3645,
+  "other": 578,
+  "unknown": 352
+ },
+ "repeated_references": 810,
+ "matched_links": 2576,
+ "longer_main": 2525,
+ "by_table": {
+  "main": {
+   "all": {
+    "n": 33625,
+    "limits": {
+     "-20": 2608,
+     "-10": 2467,
+     "0": 2330,
+     "1": 2305,
+     "20": 2049,
+     "50": 1513,
+     "100": 486
+    },
+    "any": 2307,
+    "distinct": {
+     "video_stem": 249,
+     "date": 15,
+     "bird_name": 10,
+     "experiment": 3
+    },
+    "half_or_more": 653,
+    "median_fraction": 0.393259229626243,
+    "rounded_20": 2056
+   },
+   "groups": [
+    {
+     "n": 16219,
+     "limits": {
+      "-20": 1392,
+      "-10": 1320,
+      "0": 1248,
+      "1": 1235,
+      "20": 1087,
+      "50": 820,
+      "100": 244
+     },
+     "any": 1236,
+     "distinct": {
+      "video_stem": 131,
+      "date": 9,
+      "bird_name": 4,
+      "experiment": 1
+     },
+     "half_or_more": 408,
+     "median_fraction": 0.4278617557306082,
+     "rounded_20": 1092,
+     "by_channel": [
+      [
+       0,
+       3963,
+       44
+      ],
+      [
+       1,
+       2277,
+       159
+      ],
+      [
+       2,
+       4244,
+       550
+      ],
+      [
+       3,
+       5735,
+       334
+      ]
+     ]
+    },
+    {
+     "n": 11577,
+     "limits": {
+      "-20": 1190,
+      "-10": 1123,
+      "0": 1061,
+      "1": 1049,
+      "20": 946,
+      "50": 685,
+      "100": 241
+     },
+     "any": 1050,
+     "distinct": {
+      "video_stem": 106,
+      "date": 3,
+      "bird_name": 3,
+      "experiment": 1
+     },
+     "half_or_more": 238,
+     "median_fraction": 0.3561184971742398,
+     "rounded_20": 948,
+     "by_channel": [
+      [
+       0,
+       2065,
+       105
+      ],
+      [
+       1,
+       4589,
+       668
+      ],
+      [
+       2,
+       4923,
+       173
+      ]
+     ]
+    },
+    {
+     "n": 5829,
+     "limits": {
+      "-20": 26,
+      "-10": 24,
+      "0": 21,
+      "1": 21,
+      "20": 16,
+      "50": 8,
+      "100": 1
+     },
+     "any": 21,
+     "distinct": {
+      "video_stem": 12,
+      "date": 3,
+      "bird_name": 3,
+      "experiment": 1
+     },
+     "half_or_more": 7,
+     "median_fraction": 0.35761384401484,
+     "rounded_20": 16,
+     "by_channel": [
+      [
+       0,
+       2140,
+       3
+      ],
+      [
+       2,
+       3633,
+       11
+      ],
+      [
+       3,
+       56,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  "other": {
+   "all": {
+    "n": 3784,
+    "limits": {
+     "-20": 3638,
+     "-10": 3476,
+     "0": 3307,
+     "1": 3279,
+     "20": 2911,
+     "50": 2091,
+     "100": 594
+    },
+    "any": 3285,
+    "distinct": {
+     "video_stem": 268,
+     "date": 15,
+     "bird_name": 9,
+     "experiment": 3
+    },
+    "half_or_more": 2282,
+    "median_fraction": 0.8285984160430139,
+    "rounded_20": 2922
+   },
+   "groups": [
+    {
+     "n": 2084,
+     "limits": {
+      "-20": 1944,
+      "-10": 1858,
+      "0": 1778,
+      "1": 1762,
+      "20": 1552,
+      "50": 1153,
+      "100": 309
+     },
+     "any": 1765,
+     "distinct": {
+      "video_stem": 139,
+      "date": 9,
+      "bird_name": 4,
+      "experiment": 1
+     },
+     "half_or_more": 1195,
+     "median_fraction": 0.7872862200763089,
+     "rounded_20": 1561,
+     "by_channel": [
+      [
+       0,
+       404,
+       242
+      ],
+      [
+       1,
+       160,
+       136
+      ],
+      [
+       2,
+       521,
+       373
+      ],
+      [
+       3,
+       999,
+       801
+      ]
+     ]
+    },
+    {
+     "n": 1667,
+     "limits": {
+      "-20": 1664,
+      "-10": 1590,
+      "0": 1503,
+      "1": 1491,
+      "20": 1338,
+      "50": 925,
+      "100": 281
+     },
+     "any": 1494,
+     "distinct": {
+      "video_stem": 113,
+      "date": 3,
+      "bird_name": 3,
+      "experiment": 1
+     },
+     "half_or_more": 1071,
+     "median_fraction": 0.8832996222157399,
+     "rounded_20": 1340,
+     "by_channel": [
+      [
+       0,
+       460,
+       349
+      ],
+      [
+       1,
+       292,
+       222
+      ],
+      [
+       2,
+       915,
+       767
+      ]
+     ]
+    },
+    {
+     "n": 33,
+     "limits": {
+      "-20": 30,
+      "-10": 28,
+      "0": 26,
+      "1": 26,
+      "20": 21,
+      "50": 13,
+      "100": 4
+     },
+     "any": 26,
+     "distinct": {
+      "video_stem": 16,
+      "date": 3,
+      "bird_name": 2,
+      "experiment": 1
+     },
+     "half_or_more": 16,
+     "median_fraction": 0.8041529023124115,
+     "rounded_20": 21,
+     "by_channel": [
+      [
+       0,
+       20,
+       15
+      ],
+      [
+       2,
+       12,
+       6
+      ],
+      [
+       3,
+       1,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "available": 25806,
+ "available_shared": 1510,
+ "sample_shared": 144,
+ "poses": {
+  "main_to_context": {
+   "trim_one": 32996,
+   "equal_length": 629
+  },
+  "shared_exact_minus_one_fixed_plus_one": [
+   0,
+   2529,
+   0
+  ],
+  "coordinate_agreement_when_unequal": [
+   0.3333333333333333,
+   0.8333333333333334,
+   0.9722222222222222
+  ]
+ }
+}
