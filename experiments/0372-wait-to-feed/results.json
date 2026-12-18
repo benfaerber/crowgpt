@@ -1,0 +1,289 @@
+{
+  "codes": {
+    "main": {
+      "houses": 17,
+      "blocks": 26,
+      "mean": 0.43137254901960786,
+      "positive": 9,
+      "negative": 13,
+      "tied": 4,
+      "seconds_per_block_mean": 3.923076923076923,
+      "seconds_per_block_median": -4.0,
+      "seconds_per_site": -8.980392156862747,
+      "site_scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.25,
+        0.5,
+        1.0,
+        0.5,
+        0.0,
+        0.75,
+        0.8333333333333334,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "as_high": 99328,
+      "out_of": 131072,
+      "p": 0.7578125,
+      "interval": [
+        0.23529411764705882,
+        0.6323529411764706
+      ],
+      "holm": 1.0,
+      "pass": false
+    },
+    "MT": {
+      "houses": 7,
+      "blocks": 13,
+      "mean": 0.33333333333333337,
+      "positive": 3,
+      "negative": 6,
+      "tied": 4,
+      "seconds_per_block_mean": -9.0,
+      "seconds_per_block_median": 0.0,
+      "seconds_per_site": -43.66666666666667,
+      "site_scores": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        0.8333333333333334,
+        0.0
+      ],
+      "as_high": 112,
+      "out_of": 128,
+      "p": 0.875,
+      "interval": [
+        0.10714285714285714,
+        0.5833333333333333
+      ]
+    },
+    "WA": {
+      "houses": 10,
+      "blocks": 13,
+      "mean": 0.5,
+      "positive": 6,
+      "negative": 7,
+      "tied": 0,
+      "seconds_per_block_mean": 16.846153846153847,
+      "seconds_per_block_median": -10.0,
+      "seconds_per_site": 15.3,
+      "site_scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "as_high": 652,
+      "out_of": 1024,
+      "p": 0.63671875,
+      "interval": [
+        0.24875000000000114,
+        0.7999999999999999
+      ]
+    },
+    "ignore_season": {
+      "houses": 17,
+      "blocks": 27,
+      "mean": 0.43627450980392163,
+      "positive": 10,
+      "negative": 13,
+      "tied": 4,
+      "seconds_per_block_mean": 11.555555555555555,
+      "seconds_per_block_median": 0.0,
+      "seconds_per_site": -5.450980392156863,
+      "site_scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.25,
+        0.5,
+        1.0,
+        0.5,
+        0.0,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "as_high": 96688,
+      "out_of": 131072,
+      "p": 0.7376708984375,
+      "interval": [
+        0.24019607843137256,
+        0.6372549019607843
+      ]
+    },
+    "capped": {
+      "houses": 17,
+      "blocks": 26,
+      "mean": 0.43137254901960786,
+      "positive": 9,
+      "negative": 13,
+      "tied": 4,
+      "seconds_per_block_mean": 3.923076923076923,
+      "seconds_per_block_median": -4.0,
+      "seconds_per_site": -8.980392156862747,
+      "site_scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.25,
+        0.5,
+        1.0,
+        0.5,
+        0.0,
+        0.75,
+        0.8333333333333334,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "as_high": 99328,
+      "out_of": 131072,
+      "p": 0.7578125,
+      "interval": [
+        0.23529411764705882,
+        0.6323529411764706
+      ]
+    },
+    "short": {
+      "houses": 16,
+      "blocks": 23,
+      "mean": 0.39583333333333337,
+      "positive": 7,
+      "negative": 12,
+      "tied": 4,
+      "seconds_per_block_mean": -16.82608695652174,
+      "seconds_per_block_median": -8.0,
+      "seconds_per_site": -35.19791666666667,
+      "site_scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.25,
+        1.0,
+        0.5,
+        0.0,
+        0.75,
+        0.8333333333333334,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "as_high": 54218,
+      "out_of": 65536,
+      "p": 0.827301025390625,
+      "interval": [
+        0.1875,
+        0.6145833333333334
+      ]
+    }
+  },
+  "rank": {
+    "join": {
+      "matched_rows": 101,
+      "complete_blocks": 30,
+      "chosen": 22,
+      "houses": 18
+    },
+    "same_season_join": {
+      "matched_rows": 26,
+      "complete_blocks": 6,
+      "chosen": 6,
+      "houses": 5
+    },
+    "main": {
+      "houses": 18,
+      "site_pairs": 76,
+      "mean": 0.48464912280701755,
+      "taxon_rank": 0.5909090909090909,
+      "p": 0.6179,
+      "interval": [
+        0.3744573059790451,
+        0.5900900900900901
+      ],
+      "null_mean": 0.4998302546706283,
+      "nonempty": 20000,
+      "groups": [
+        5,
+        7,
+        10
+      ],
+      "holm": 1.0,
+      "pass": false
+    },
+    "untransformed": {
+      "houses": 18,
+      "site_pairs": 76,
+      "mean": 0.5394736842105264,
+      "taxon_rank": 0.5909090909090909
+    },
+    "same_season": {
+      "houses": 5,
+      "site_pairs": 10,
+      "mean": 0.5666666666666667,
+      "taxon_rank": 0.6944444444444444
+    },
+    "wek": {
+      "houses": 18,
+      "site_pairs": 76,
+      "mean": 0.5021929824561402,
+      "taxon_rank": 0.4696969696969697
+    },
+    "after": {
+      "houses": 18,
+      "site_pairs": 76,
+      "mean": 0.47149122807017535,
+      "taxon_rank": 0.49242424242424243
+    },
+    "other_houses": 0.6742424242424242,
+    "A": {
+      "rows": 17,
+      "values": {
+        "houses": 17,
+        "site_pairs": 66,
+        "mean": 0.4722222222222223,
+        "taxon_rank": 0.5784313725490197
+      },
+      "other_houses": 0.6666666666666666
+    },
+    "V": {
+      "rows": 5,
+      "values": {
+        "houses": 5,
+        "site_pairs": 10,
+        "mean": 0.5666666666666667,
+        "taxon_rank": 0.6333333333333333
+      },
+      "other_houses": 0.7
+    }
+  }
+}
