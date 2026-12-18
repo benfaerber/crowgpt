@@ -5,8 +5,8 @@ does so in both archives measured separately.** The planned rule accepted one
 group, which is no grouping at all, and a planted control showed the rule was
 too blunt to count groups. A map with no borders predicts a new place better
 than any set of borders. What survives is narrower than a dialect map and
-firmer than nothing: named places on a slope, with the rest of the East as the
-level they differ from.
+firmer than nothing: named places with no lines between them, and the rest of
+the East as the level they differ from.
 
 **Florida is not like the rest of the East.** Its recordists are 0.65
 semitones lower (95% interval 0.43 to 0.88, 229 people), in archive A
@@ -184,7 +184,12 @@ people).
   between them are not settled, and the borderless map predicts left-out
   places best. Across archives that holds from A to B only: from B to A the
   borderless map is 0.032 (−0.037 to 0.079), under the four to seven piece
-  cuts, at a fixed 300 km reach.
+  cuts, at a fixed 300 km reach. 0331's audit found that the borderless map's
+  lead there came from fitting voices within about 100 km of the left-out
+  ones, and that too few recordists live near the West–East line to tell a
+  sharp edge from a slope. The same map is used here and neither check was
+  rerun on pitch alone, so "no borders" means no line is worth drawing, not
+  that the change is gradual.
 - **Places predicted in advance.** Every place here was seen in the data
   before it was tested. Finding it again in each archive separately is the
   check, and it is weaker than a prediction.
