@@ -1,4 +1,4 @@
-from clocks import (
+from voice_clocks import (
     WINDOWS,
     chance,
     clocks,

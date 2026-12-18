@@ -1,6 +1,6 @@
 """Separate confusable voices, close starts and habitat sharing at other scales."""
 
-from clocks import HERE, COUNT, TIMES, matrices, normalize, np  # isort: skip
+from voice_clocks import HERE, COUNT, TIMES, matrices, normalize, np  # isort: skip
 import json
 
 from crowgpt.progress import Run
