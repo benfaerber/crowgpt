@@ -1,0 +1,1767 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "people": 3061,
+  "voices": 3829,
+  "average_as_measured_db": 12.0,
+  "spread_between_people_in_one_hexagon_db": 2.247
+ },
+ "check_pitch_across_archives": {
+  "drawn from A, scored on B": {
+   "people_scored": 1054,
+   "skill": [
+    0.0712,
+    0.0375,
+    0.1043
+   ]
+  },
+  "drawn from B, scored on A": {
+   "people_scored": 1911,
+   "skill": [
+    0.0322,
+    -0.0341,
+    0.0805
+   ]
+  }
+ },
+ "whole_map": {
+  "across_archives": {
+   "drawn from A, scored on B": {
+    "people_scored": 1054,
+    "skill": [
+     0.1006,
+     0.0461,
+     0.1708
+    ]
+   },
+   "drawn from B, scored on A": {
+    "people_scored": 1911,
+    "skill": [
+     0.1197,
+     0.0437,
+     0.2139
+    ]
+   }
+  },
+  "left_out_tiles": [
+   0.1035,
+   0.0402,
+   0.1821
+  ],
+  "places": {
+   "West against East": {
+    "A": {
+     "people": [
+      453,
+      1449
+     ],
+     "gap": -1.135,
+     "low": -1.359,
+     "high": -0.904
+    },
+    "B": {
+     "people": [
+      216,
+      887
+     ],
+     "gap": -1.237,
+     "low": -1.511,
+     "high": -0.949
+    },
+    "both": {
+     "people": [
+      652,
+      2262
+     ],
+     "gap": -1.142,
+     "low": -1.321,
+     "high": -0.959
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      249,
+      453
+     ],
+     "gap": -1.524,
+     "low": -1.831,
+     "high": -1.225
+    },
+    "B": {
+     "people": [
+      76,
+      216
+     ],
+     "gap": -1.324,
+     "low": -1.805,
+     "high": -0.811
+    },
+    "both": {
+     "people": [
+      315,
+      652
+     ],
+     "gap": -1.425,
+     "low": -1.684,
+     "high": -1.164
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      249,
+      1449
+     ],
+     "gap": -2.66,
+     "low": -2.921,
+     "high": -2.393
+    },
+    "B": {
+     "people": [
+      76,
+      887
+     ],
+     "gap": -2.56,
+     "low": -3.024,
+     "high": -2.077
+    },
+    "both": {
+     "people": [
+      315,
+      2262
+     ],
+     "gap": -2.567,
+     "low": -2.799,
+     "high": -2.337
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      161,
+      1321
+     ],
+     "gap": 0.263,
+     "low": -0.142,
+     "high": 0.682
+    },
+    "B": {
+     "people": [
+      75,
+      824
+     ],
+     "gap": 0.69,
+     "low": 0.142,
+     "high": 1.25
+    },
+    "both": {
+     "people": [
+      229,
+      2078
+     ],
+     "gap": 0.407,
+     "low": 0.077,
+     "high": 0.747
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      263,
+      1239
+     ],
+     "gap": -0.593,
+     "low": -0.909,
+     "high": -0.275
+    },
+    "B": {
+     "people": [
+      187,
+      720
+     ],
+     "gap": -0.584,
+     "low": -0.948,
+     "high": -0.204
+    },
+    "both": {
+     "people": [
+      435,
+      1898
+     ],
+     "gap": -0.631,
+     "low": -0.879,
+     "high": -0.381
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      159,
+      1322
+     ],
+     "gap": 0.287,
+     "low": -0.097,
+     "high": 0.659
+    },
+    "B": {
+     "people": [
+      108,
+      788
+     ],
+     "gap": 0.444,
+     "low": -0.059,
+     "high": 0.954
+    },
+    "both": {
+     "people": [
+      262,
+      2041
+     ],
+     "gap": 0.334,
+     "low": 0.008,
+     "high": 0.647
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.114,
+     "low": -0.158,
+     "high": 0.386
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.046,
+     "low": -0.315,
+     "high": 0.4
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.104,
+     "low": -0.115,
+     "high": 0.326
+    }
+   }
+  }
+ },
+ "borrowed_calls": {
+  "set 1": {
+   "across_archives": {
+    "drawn from A, scored on B": {
+     "people_scored": 1054,
+     "skill": [
+      -0.0005,
+      -0.0081,
+      0.0063
+     ]
+    },
+    "drawn from B, scored on A": {
+     "people_scored": 1911,
+     "skill": [
+      -0.0058,
+      -0.0168,
+      0.0019
+     ]
+    }
+   },
+   "left_out_tiles": [
+    -0.0001,
+    -0.001,
+    0.0009
+   ],
+   "places": {
+    "West against East": {
+     "A": {
+      "people": [
+       453,
+       1448
+      ],
+      "gap": 0.082,
+      "low": -0.151,
+      "high": 0.303
+     },
+     "B": {
+      "people": [
+       216,
+       887
+      ],
+      "gap": -0.152,
+      "low": -0.471,
+      "high": 0.175
+     },
+     "both": {
+      "people": [
+       652,
+       2261
+      ],
+      "gap": 0.025,
+      "low": -0.155,
+      "high": 0.209
+     }
+    },
+    "Pacific Northwest coast against the West": {
+     "A": {
+      "people": [
+       249,
+       453
+      ],
+      "gap": 0.127,
+      "low": -0.201,
+      "high": 0.481
+     },
+     "B": {
+      "people": [
+       76,
+       216
+      ],
+      "gap": 0.364,
+      "low": -0.2,
+      "high": 0.98
+     },
+     "both": {
+      "people": [
+       315,
+       652
+      ],
+      "gap": 0.192,
+      "low": -0.095,
+      "high": 0.502
+     }
+    },
+    "Pacific Northwest coast against the East": {
+     "A": {
+      "people": [
+       249,
+       1448
+      ],
+      "gap": 0.209,
+      "low": -0.09,
+      "high": 0.522
+     },
+     "B": {
+      "people": [
+       76,
+       887
+      ],
+      "gap": 0.212,
+      "low": -0.307,
+      "high": 0.744
+     },
+     "both": {
+      "people": [
+       315,
+       2261
+      ],
+      "gap": 0.217,
+      "low": -0.04,
+      "high": 0.492
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       161,
+       1320
+      ],
+      "gap": 0.041,
+      "low": -0.359,
+      "high": 0.476
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap": 0.185,
+      "low": -0.348,
+      "high": 0.753
+     },
+     "both": {
+      "people": [
+       229,
+       2077
+      ],
+      "gap": 0.059,
+      "low": -0.274,
+      "high": 0.394
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       263,
+       1238
+      ],
+      "gap": 0.009,
+      "low": -0.272,
+      "high": 0.29
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap": 0.018,
+      "low": -0.31,
+      "high": 0.344
+     },
+     "both": {
+      "people": [
+       435,
+       1897
+      ],
+      "gap": 0.022,
+      "low": -0.19,
+      "high": 0.235
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       159,
+       1321
+      ],
+      "gap": 0.069,
+      "low": -0.312,
+      "high": 0.427
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap": -0.007,
+      "low": -0.459,
+      "high": 0.46
+     },
+     "both": {
+      "people": [
+       262,
+       2040
+      ],
+      "gap": 0.004,
+      "low": -0.272,
+      "high": 0.297
+     }
+    },
+    "Appalachian piece against the pieces it touches": {
+     "A": {
+      "people": [
+       388,
+       933
+      ],
+      "gap": 0.072,
+      "low": -0.181,
+      "high": 0.317
+     },
+     "B": {
+      "people": [
+       255,
+       522
+      ],
+      "gap": 0.128,
+      "low": -0.181,
+      "high": 0.446
+     },
+     "both": {
+      "people": [
+       626,
+       1407
+      ],
+      "gap": 0.098,
+      "low": -0.103,
+      "high": 0.293
+     }
+    }
+   }
+  },
+  "set 2": {
+   "across_archives": {
+    "drawn from A, scored on B": {
+     "people_scored": 1054,
+     "skill": [
+      -0.0139,
+      -0.0273,
+      -0.0027
+     ]
+    },
+    "drawn from B, scored on A": {
+     "people_scored": 1911,
+     "skill": [
+      -0.0227,
+      -0.0533,
+      -0.0046
+     ]
+    }
+   },
+   "left_out_tiles": [
+    0.0008,
+    -0.0017,
+    0.0031
+   ],
+   "places": {
+    "West against East": {
+     "A": {
+      "people": [
+       452,
+       1445
+      ],
+      "gap": -0.034,
+      "low": -0.247,
+      "high": 0.181
+     },
+     "B": {
+      "people": [
+       216,
+       880
+      ],
+      "gap": 0.111,
+      "low": -0.172,
+      "high": 0.388
+     },
+     "both": {
+      "people": [
+       651,
+       2251
+      ],
+      "gap": 0.005,
+      "low": -0.176,
+      "high": 0.181
+     }
+    },
+    "Pacific Northwest coast against the West": {
+     "A": {
+      "people": [
+       249,
+       452
+      ],
+      "gap": 0.522,
+      "low": 0.189,
+      "high": 0.848
+     },
+     "B": {
+      "people": [
+       76,
+       216
+      ],
+      "gap": 0.179,
+      "low": -0.3,
+      "high": 0.674
+     },
+     "both": {
+      "people": [
+       315,
+       651
+      ],
+      "gap": 0.431,
+      "low": 0.154,
+      "high": 0.715
+     }
+    },
+    "Pacific Northwest coast against the East": {
+     "A": {
+      "people": [
+       249,
+       1445
+      ],
+      "gap": 0.488,
+      "low": 0.205,
+      "high": 0.783
+     },
+     "B": {
+      "people": [
+       76,
+       880
+      ],
+      "gap": 0.29,
+      "low": -0.136,
+      "high": 0.746
+     },
+     "both": {
+      "people": [
+       315,
+       2251
+      ],
+      "gap": 0.435,
+      "low": 0.195,
+      "high": 0.678
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       161,
+       1317
+      ],
+      "gap": 0.149,
+      "low": -0.208,
+      "high": 0.52
+     },
+     "B": {
+      "people": [
+       75,
+       817
+      ],
+      "gap": -0.266,
+      "low": -0.745,
+      "high": 0.238
+     },
+     "both": {
+      "people": [
+       229,
+       2067
+      ],
+      "gap": 0.017,
+      "low": -0.271,
+      "high": 0.308
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       262,
+       1236
+      ],
+      "gap": -0.347,
+      "low": -0.609,
+      "high": -0.08
+     },
+     "B": {
+      "people": [
+       185,
+       715
+      ],
+      "gap": 0.101,
+      "low": -0.234,
+      "high": 0.441
+     },
+     "both": {
+      "people": [
+       432,
+       1890
+      ],
+      "gap": -0.186,
+      "low": -0.394,
+      "high": 0.026
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       159,
+       1318
+      ],
+      "gap": 0.145,
+      "low": -0.201,
+      "high": 0.514
+     },
+     "B": {
+      "people": [
+       106,
+       783
+      ],
+      "gap": 0.096,
+      "low": -0.368,
+      "high": 0.547
+     },
+     "both": {
+      "people": [
+       260,
+       2032
+      ],
+      "gap": 0.143,
+      "low": -0.149,
+      "high": 0.421
+     }
+    },
+    "Appalachian piece against the pieces it touches": {
+     "A": {
+      "people": [
+       388,
+       931
+      ],
+      "gap": 0.024,
+      "low": -0.217,
+      "high": 0.278
+     },
+     "B": {
+      "people": [
+       251,
+       521
+      ],
+      "gap": 0.085,
+      "low": -0.232,
+      "high": 0.405
+     },
+     "both": {
+      "people": [
+       622,
+       1404
+      ],
+      "gap": 0.074,
+      "low": -0.117,
+      "high": 0.272
+     }
+    }
+   }
+  },
+  "set 3": {
+   "across_archives": {
+    "drawn from A, scored on B": {
+     "people_scored": 1054,
+     "skill": [
+      -0.0043,
+      -0.0141,
+      0.0041
+     ]
+    },
+    "drawn from B, scored on A": {
+     "people_scored": 1911,
+     "skill": [
+      -0.0008,
+      -0.0076,
+      0.0064
+     ]
+    }
+   },
+   "left_out_tiles": [
+    -0.0013,
+    -0.0037,
+    0.001
+   ],
+   "places": {
+    "West against East": {
+     "A": {
+      "people": [
+       446,
+       1415
+      ],
+      "gap": -0.071,
+      "low": -0.291,
+      "high": 0.149
+     },
+     "B": {
+      "people": [
+       208,
+       854
+      ],
+      "gap": 0.25,
+      "low": -0.067,
+      "high": 0.563
+     },
+     "both": {
+      "people": [
+       637,
+       2196
+      ],
+      "gap": 0.039,
+      "low": -0.145,
+      "high": 0.227
+     }
+    },
+    "Pacific Northwest coast against the West": {
+     "A": {
+      "people": [
+       244,
+       446
+      ],
+      "gap": 0.066,
+      "low": -0.242,
+      "high": 0.368
+     },
+     "B": {
+      "people": [
+       72,
+       208
+      ],
+      "gap": -0.092,
+      "low": -0.72,
+      "high": 0.568
+     },
+     "both": {
+      "people": [
+       306,
+       637
+      ],
+      "gap": 0.0,
+      "low": -0.268,
+      "high": 0.278
+     }
+    },
+    "Pacific Northwest coast against the East": {
+     "A": {
+      "people": [
+       244,
+       1415
+      ],
+      "gap": -0.005,
+      "low": -0.275,
+      "high": 0.265
+     },
+     "B": {
+      "people": [
+       72,
+       854
+      ],
+      "gap": 0.158,
+      "low": -0.424,
+      "high": 0.761
+     },
+     "both": {
+      "people": [
+       306,
+       2196
+      ],
+      "gap": 0.04,
+      "low": -0.207,
+      "high": 0.297
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       158,
+       1288
+      ],
+      "gap": 0.13,
+      "low": -0.265,
+      "high": 0.537
+     },
+     "B": {
+      "people": [
+       73,
+       793
+      ],
+      "gap": -0.022,
+      "low": -0.476,
+      "high": 0.434
+     },
+     "both": {
+      "people": [
+       224,
+       2015
+      ],
+      "gap": 0.105,
+      "low": -0.189,
+      "high": 0.414
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       254,
+       1212
+      ],
+      "gap": 0.003,
+      "low": -0.266,
+      "high": 0.276
+     },
+     "B": {
+      "people": [
+       181,
+       693
+      ],
+      "gap": -0.104,
+      "low": -0.454,
+      "high": 0.27
+     },
+     "both": {
+      "people": [
+       420,
+       1845
+      ],
+      "gap": -0.039,
+      "low": -0.257,
+      "high": 0.173
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       156,
+       1290
+      ],
+      "gap": 0.16,
+      "low": -0.213,
+      "high": 0.557
+     },
+     "B": {
+      "people": [
+       102,
+       761
+      ],
+      "gap": 0.186,
+      "low": -0.255,
+      "high": 0.642
+     },
+     "both": {
+      "people": [
+       253,
+       1983
+      ],
+      "gap": 0.152,
+      "low": -0.142,
+      "high": 0.444
+     }
+    },
+    "Appalachian piece against the pieces it touches": {
+     "A": {
+      "people": [
+       382,
+       909
+      ],
+      "gap": -0.147,
+      "low": -0.408,
+      "high": 0.119
+     },
+     "B": {
+      "people": [
+       243,
+       505
+      ],
+      "gap": -0.014,
+      "low": -0.302,
+      "high": 0.303
+     },
+     "both": {
+      "people": [
+       608,
+       1367
+      ],
+      "gap": -0.112,
+      "low": -0.319,
+      "high": 0.087
+     }
+    }
+   }
+  }
+ },
+ "close_recordings": {
+  "recordings": 4380,
+  "people": 1823,
+  "across_archives": {
+   "drawn from A, scored on B": {
+    "people_scored": 604,
+    "skill": [
+     0.0997,
+     0.0259,
+     0.1742
+    ]
+   },
+   "drawn from B, scored on A": {
+    "people_scored": 1139,
+    "skill": [
+     0.1546,
+     0.0494,
+     0.2764
+    ]
+   }
+  },
+  "left_out_tiles": [
+   0.1147,
+   0.0401,
+   0.202
+  ],
+  "places": {
+   "West against East": {
+    "A": {
+     "people": [
+      269,
+      873
+     ],
+     "gap": -1.428,
+     "low": -1.792,
+     "high": -1.05
+    },
+    "B": {
+     "people": [
+      133,
+      502
+     ],
+     "gap": -1.439,
+     "low": -1.846,
+     "high": -1.018
+    },
+    "both": {
+     "people": [
+      389,
+      1332
+     ],
+     "gap": -1.401,
+     "low": -1.68,
+     "high": -1.108
+    }
+   },
+   "Pacific Northwest coast against the West": {
+    "A": {
+     "people": [
+      147,
+      269
+     ],
+     "gap": -2.132,
+     "low": -2.576,
+     "high": -1.691
+    },
+    "B": {
+     "people": [
+      48,
+      133
+     ],
+     "gap": -1.6,
+     "low": -2.314,
+     "high": -0.86
+    },
+    "both": {
+     "people": [
+      189,
+      389
+     ],
+     "gap": -1.958,
+     "low": -2.339,
+     "high": -1.581
+    }
+   },
+   "Pacific Northwest coast against the East": {
+    "A": {
+     "people": [
+      147,
+      873
+     ],
+     "gap": -3.56,
+     "low": -3.917,
+     "high": -3.199
+    },
+    "B": {
+     "people": [
+      48,
+      502
+     ],
+     "gap": -3.038,
+     "low": -3.688,
+     "high": -2.36
+    },
+    "both": {
+     "people": [
+      189,
+      1332
+     ],
+     "gap": -3.359,
+     "low": -3.677,
+     "high": -3.03
+    }
+   },
+   "Florida against the rest of the East": {
+    "A": {
+     "people": [
+      119,
+      773
+     ],
+     "gap": -0.056,
+     "low": -0.596,
+     "high": 0.482
+    },
+    "B": {
+     "people": [
+      50,
+      458
+     ],
+     "gap": 0.424,
+     "low": -0.35,
+     "high": 1.204
+    },
+    "both": {
+     "people": [
+      164,
+      1193
+     ],
+     "gap": 0.11,
+     "low": -0.344,
+     "high": 0.563
+    }
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "A": {
+     "people": [
+      143,
+      756
+     ],
+     "gap": -0.426,
+     "low": -0.907,
+     "high": 0.085
+    },
+    "B": {
+     "people": [
+      103,
+      410
+     ],
+     "gap": -0.513,
+     "low": -1.067,
+     "high": 0.045
+    },
+    "both": {
+     "people": [
+      239,
+      1129
+     ],
+     "gap": -0.505,
+     "low": -0.887,
+     "high": -0.13
+    }
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "A": {
+     "people": [
+      98,
+      794
+     ],
+     "gap": 0.175,
+     "low": -0.341,
+     "high": 0.685
+    },
+    "B": {
+     "people": [
+      56,
+      451
+     ],
+     "gap": 0.146,
+     "low": -0.552,
+     "high": 0.899
+    },
+    "both": {
+     "people": [
+      153,
+      1203
+     ],
+     "gap": 0.168,
+     "low": -0.25,
+     "high": 0.582
+    }
+   },
+   "Appalachian piece against the pieces it touches": {
+    "A": {
+     "people": [
+      212,
+      567
+     ],
+     "gap": 0.274,
+     "low": -0.13,
+     "high": 0.684
+    },
+    "B": {
+     "people": [
+      142,
+      301
+     ],
+     "gap": 0.181,
+     "low": -0.305,
+     "high": 0.703
+    },
+    "both": {
+     "people": [
+      344,
+      840
+     ],
+     "gap": 0.225,
+     "low": -0.083,
+     "high": 0.537
+    }
+   }
+  }
+ },
+ "apart_from_pitch": {
+  "harmonics_without_pitch_and_shape": {
+   "share_of_variance_explained": 0.19,
+   "across_archives": {
+    "drawn from A, scored on B": {
+     "people_scored": 1054,
+     "skill": [
+      0.0731,
+      0.0186,
+      0.1409
+     ]
+    },
+    "drawn from B, scored on A": {
+     "people_scored": 1911,
+     "skill": [
+      0.0901,
+      0.0242,
+      0.1732
+     ]
+    }
+   },
+   "left_out_tiles": [
+    0.074,
+    0.0212,
+    0.1371
+   ],
+   "places": {
+    "West against East": {
+     "A": {
+      "people": [
+       453,
+       1449
+      ],
+      "gap": -0.942,
+      "low": -1.155,
+      "high": -0.717
+     },
+     "B": {
+      "people": [
+       216,
+       887
+      ],
+      "gap": -0.804,
+      "low": -1.048,
+      "high": -0.556
+     },
+     "both": {
+      "people": [
+       652,
+       2262
+      ],
+      "gap": -0.868,
+      "low": -1.033,
+      "high": -0.692
+     }
+    },
+    "Pacific Northwest coast against the West": {
+     "A": {
+      "people": [
+       249,
+       453
+      ],
+      "gap": -1.201,
+      "low": -1.508,
+      "high": -0.893
+     },
+     "B": {
+      "people": [
+       76,
+       216
+      ],
+      "gap": -1.392,
+      "low": -1.89,
+      "high": -0.867
+     },
+     "both": {
+      "people": [
+       315,
+       652
+      ],
+      "gap": -1.227,
+      "low": -1.49,
+      "high": -0.967
+     }
+    },
+    "Pacific Northwest coast against the East": {
+     "A": {
+      "people": [
+       249,
+       1449
+      ],
+      "gap": -2.144,
+      "low": -2.409,
+      "high": -1.879
+     },
+     "B": {
+      "people": [
+       76,
+       887
+      ],
+      "gap": -2.195,
+      "low": -2.685,
+      "high": -1.694
+     },
+     "both": {
+      "people": [
+       315,
+       2262
+      ],
+      "gap": -2.095,
+      "low": -2.327,
+      "high": -1.862
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "gap": 0.468,
+      "low": 0.146,
+      "high": 0.789
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap": 0.775,
+      "low": 0.287,
+      "high": 1.268
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "gap": 0.57,
+      "low": 0.294,
+      "high": 0.859
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "gap": -0.255,
+      "low": -0.553,
+      "high": 0.04
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap": -0.221,
+      "low": -0.557,
+      "high": 0.135
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "gap": -0.268,
+      "low": -0.487,
+      "high": -0.035
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "gap": 0.091,
+      "low": -0.251,
+      "high": 0.412
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap": -0.123,
+      "low": -0.586,
+      "high": 0.353
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "gap": -0.013,
+      "low": -0.298,
+      "high": 0.256
+     }
+    },
+    "Appalachian piece against the pieces it touches": {
+     "A": {
+      "people": [
+       389,
+       933
+      ],
+      "gap": 0.077,
+      "low": -0.16,
+      "high": 0.323
+     },
+     "B": {
+      "people": [
+       255,
+       522
+      ],
+      "gap": -0.149,
+      "low": -0.464,
+      "high": 0.172
+     },
+     "both": {
+      "people": [
+       627,
+       1407
+      ],
+      "gap": 0.001,
+      "low": -0.198,
+      "high": 0.201
+     }
+    }
+   }
+  },
+  "pitch_without_harmonics": {
+   "share_of_variance_explained": 0.038,
+   "across_archives": {
+    "drawn from A, scored on B": {
+     "people_scored": 1054,
+     "skill": [
+      0.0624,
+      0.019,
+      0.1056
+     ]
+    },
+    "drawn from B, scored on A": {
+     "people_scored": 1911,
+     "skill": [
+      0.0223,
+      -0.0542,
+      0.0733
+     ]
+    }
+   },
+   "places": {
+    "West against East": {
+     "A": {
+      "people": [
+       453,
+       1449
+      ],
+      "gap": -1.044,
+      "low": -1.272,
+      "high": -0.815
+     },
+     "B": {
+      "people": [
+       216,
+       887
+      ],
+      "gap": -0.803,
+      "low": -1.105,
+      "high": -0.505
+     },
+     "both": {
+      "people": [
+       652,
+       2262
+      ],
+      "gap": -0.946,
+      "low": -1.135,
+      "high": -0.758
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "gap": -0.737,
+      "low": -0.991,
+      "high": -0.482
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap": -0.79,
+      "low": -1.196,
+      "high": -0.366
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "gap": -0.733,
+      "low": -0.955,
+      "high": -0.522
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "gap": -0.566,
+      "low": -0.865,
+      "high": -0.287
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap": -0.404,
+      "low": -0.707,
+      "high": -0.106
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "gap": -0.513,
+      "low": -0.731,
+      "high": -0.301
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "gap": 0.778,
+      "low": 0.476,
+      "high": 1.067
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap": 0.498,
+      "low": 0.191,
+      "high": 0.807
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "gap": 0.654,
+      "low": 0.431,
+      "high": 0.875
+     }
+    }
+   },
+   "places_as_published": {
+    "West against East": {
+     "A": {
+      "people": [
+       453,
+       1449
+      ],
+      "gap": -1.218,
+      "low": -1.441,
+      "high": -0.99
+     },
+     "B": {
+      "people": [
+       216,
+       887
+      ],
+      "gap": -1.111,
+      "low": -1.417,
+      "high": -0.812
+     },
+     "both": {
+      "people": [
+       652,
+       2262
+      ],
+      "gap": -1.158,
+      "low": -1.347,
+      "high": -0.974
+     }
+    },
+    "Florida against the rest of the East": {
+     "A": {
+      "people": [
+       161,
+       1321
+      ],
+      "gap": -0.692,
+      "low": -0.958,
+      "high": -0.418
+     },
+     "B": {
+      "people": [
+       75,
+       824
+      ],
+      "gap": -0.622,
+      "low": -1.061,
+      "high": -0.175
+     },
+     "both": {
+      "people": [
+       229,
+       2078
+      ],
+      "gap": -0.648,
+      "low": -0.884,
+      "high": -0.429
+     }
+    },
+    "New England, the Maritimes and Quebec against the rest of the East": {
+     "A": {
+      "people": [
+       263,
+       1239
+      ],
+      "gap": -0.658,
+      "low": -0.956,
+      "high": -0.377
+     },
+     "B": {
+      "people": [
+       187,
+       720
+      ],
+      "gap": -0.549,
+      "low": -0.859,
+      "high": -0.244
+     },
+     "both": {
+      "people": [
+       435,
+       1898
+      ],
+      "gap": -0.635,
+      "low": -0.856,
+      "high": -0.417
+     }
+    },
+    "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+     "A": {
+      "people": [
+       159,
+       1322
+      ],
+      "gap": 0.817,
+      "low": 0.512,
+      "high": 1.108
+     },
+     "B": {
+      "people": [
+       108,
+       788
+      ],
+      "gap": 0.613,
+      "low": 0.275,
+      "high": 0.949
+     },
+     "both": {
+      "people": [
+       262,
+       2041
+      ],
+      "gap": 0.721,
+      "low": 0.488,
+      "high": 0.949
+     }
+    }
+   }
+  },
+  "pitch_and_harmonics_together": {
+   "across_people_inside_one_hexagon": [
+    0.178,
+    0.128,
+    0.231
+   ],
+   "between_the_two_maps": 0.368
+  }
+ },
+ "xeno_canto": {
+  "harmonic_contrast": {
+   "people": 50,
+   "people_west_and_east": [
+    12,
+    34
+   ],
+   "correlation_with_the_map": [
+    0.573,
+    0.37,
+    0.733
+   ],
+   "west_minus_east": [
+    -3.304,
+    -4.607,
+    -1.915
+   ]
+  },
+  "pitch": {
+   "people": 50,
+   "people_west_and_east": [
+    12,
+    34
+   ],
+   "correlation_with_the_map": [
+    0.131,
+    -0.142,
+    0.505
+   ],
+   "west_minus_east": [
+    -1.684,
+    -2.463,
+    -0.865
+   ]
+  }
+ },
+ "controls": {
+  "no_geography": {
+   "maps": 200,
+   "passing_from_A_to_B": 1,
+   "passing_from_B_to_A": 0,
+   "passing_both": 0
+  },
+  "planted_west": {
+   "maps": 50,
+   "passing_from_A_to_B": 50,
+   "passing_from_B_to_A": 49,
+   "passing_both": 49,
+   "west_lowered_by_spreads": -0.7
+  }
+ },
+ "verdict": {
+  "map_passes_across_archives": true,
+  "borrowed_calls_give_no_such_skill": true,
+  "close_recordings_keep_the_map": true,
+  "raspiness_is_regional": true,
+  "a_second_thing": true,
+  "places": {
+   "West against East": {
+    "holds": true,
+    "robust": true
+   },
+   "Pacific Northwest coast against the West": {
+    "holds": true,
+    "robust": true
+   },
+   "Pacific Northwest coast against the East": {
+    "holds": true,
+    "robust": true
+   },
+   "Florida against the rest of the East": {
+    "holds": false,
+    "robust": false
+   },
+   "New England, the Maritimes and Quebec against the rest of the East": {
+    "holds": true,
+    "robust": true
+   },
+   "Georgia, the Carolinas, Alabama and Tennessee against the rest of the East": {
+    "holds": false,
+    "robust": false
+   },
+   "Appalachian piece against the pieces it touches": {
+    "holds": false,
+    "robust": false
+   }
+  }
+ }
+}
