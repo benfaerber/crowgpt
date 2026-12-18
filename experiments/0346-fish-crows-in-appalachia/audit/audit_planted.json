@@ -1,0 +1,94 @@
+{
+ "rule_on_the_real_sample": {
+  "reading": "not Fish Crows",
+  "parts": {
+   "test_1_keeps": true,
+   "test_2_keeps": true,
+   "test_3_keeps": true,
+   "test_1_loses": false,
+   "country_higher_inside": false
+  },
+  "country_shift": 0.982
+ },
+ "planted": {
+  "whole_patch": {
+   "maps": 100,
+   "readings": {
+    "not Fish Crows": 95,
+    "not settled": 5
+   },
+   "how_often_each_part_held": {
+    "test_1_keeps": 95,
+    "test_2_keeps": 100,
+    "test_3_keeps": 100,
+    "country_higher_inside": 2
+   },
+   "clear_hexagon_contrast_mean": 0.767,
+   "outing_contrast_mean": 0.871
+  },
+  "country_only": {
+   "maps": 100,
+   "readings": {
+    "Fish Crows, at least mostly": 86,
+    "not Fish Crows": 6,
+    "not settled": 8
+   },
+   "how_often_each_part_held": {
+    "test_2_keeps": 99,
+    "test_3_keeps": 100,
+    "test_1_loses": 86,
+    "country_higher_inside": 99,
+    "test_1_keeps": 6
+   },
+   "clear_hexagon_contrast_mean": 0.094,
+   "outing_contrast_mean": 0.846
+  },
+  "nothing": {
+   "maps": 100,
+   "readings": {
+    "not settled": 99,
+    "Fish Crows, at least mostly": 1
+   },
+   "how_often_each_part_held": {
+    "test_1_loses": 88,
+    "test_2_keeps": 10,
+    "test_1_keeps": 6,
+    "country_higher_inside": 1
+   },
+   "clear_hexagon_contrast_mean": 0.1,
+   "outing_contrast_mean": 0.235
+  },
+  "nothing_without_own_scatter": {
+   "maps": 100,
+   "readings": {
+    "not settled": 98,
+    "Fish Crows, at least mostly": 2
+   },
+   "how_often_each_part_held": {
+    "test_1_loses": 93,
+    "test_1_keeps": 4,
+    "test_2_keeps": 1,
+    "country_higher_inside": 2
+   },
+   "clear_hexagon_contrast_mean": 0.015,
+   "outing_contrast_mean": 0.004
+  },
+  "country_only_real_surroundings": {
+   "maps": 100,
+   "readings": {
+    "Fish Crows, at least mostly": 82,
+    "not Fish Crows": 11,
+    "not settled": 7
+   },
+   "how_often_each_part_held": {
+    "test_2_keeps": 98,
+    "test_3_keeps": 100,
+    "test_1_loses": 82,
+    "country_higher_inside": 100,
+    "test_1_keeps": 11
+   },
+   "clear_hexagon_contrast_mean": 0.201,
+   "outing_contrast_mean": 0.812
+  }
+ }
+}

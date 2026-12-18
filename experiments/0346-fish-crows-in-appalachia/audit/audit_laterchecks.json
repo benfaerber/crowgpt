@@ -1,0 +1,143 @@
+{
+ "stricter_clear": {
+  "10 or more complete lists": {
+   "clear_hexagons_in_the_patch": 7,
+   "contrast": {
+    "A": {
+     "people": [
+      86,
+      274
+     ],
+     "gap": 0.655,
+     "low": 0.197,
+     "high": 1.074
+    },
+    "B": {
+     "people": [
+      29,
+      140
+     ],
+     "gap": 0.78,
+     "low": 0.039,
+     "high": 1.512
+    },
+    "both": {
+     "people": [
+      113,
+      396
+     ],
+     "gap": 0.691,
+     "low": 0.296,
+     "high": 1.069
+    }
+   }
+  },
+  "20 or more complete lists": {
+   "clear_hexagons_in_the_patch": 2,
+   "contrast": {
+    "A": {
+     "people": [
+      27,
+      195
+     ],
+     "gap": 0.691,
+     "low": -0.428,
+     "high": 1.589
+    },
+    "B": {
+     "people": [
+      5,
+      90
+     ],
+     "gap": 1.284,
+     "low": 0.285,
+     "high": 2.345
+    },
+    "both": {
+     "people": [
+      32,
+      273
+     ],
+     "gap": 0.836,
+     "low": -0.113,
+     "high": 1.613
+    }
+   }
+  },
+  "40 or more complete lists": {
+   "clear_hexagons_in_the_patch": 1,
+   "contrast": {
+    "A": {
+     "people": [
+      23,
+      63
+     ],
+     "gap": 0.47,
+     "low": -0.862,
+     "high": 1.498
+    },
+    "B": {
+     "people": [
+      4,
+      35
+     ],
+     "gap": null
+    },
+    "both": {
+     "people": [
+      27,
+      94
+     ],
+     "gap": 0.604,
+     "low": -0.554,
+     "high": 1.494
+    }
+   }
+  }
+ },
+ "inland_states_against_everything_around": {
+  "A": {
+   "people": [
+    96,
+    933
+   ],
+   "gap": 0.644,
+   "low": 0.212,
+   "high": 1.059
+  },
+  "B": {
+   "people": [
+    36,
+    522
+   ],
+   "gap": 0.353,
+   "low": -0.304,
+   "high": 0.977
+  },
+  "both": {
+   "people": [
+    127,
+    1407
+   ],
+   "gap": 0.522,
+   "low": 0.156,
+   "high": 0.891
+  }
+ },
+ "slope": {
+  "people": 484,
+  "semitones_per_unit_share": [
+   -0.09,
+   -1.45,
+   1.32
+  ],
+  "share_10th_to_90th": [
+   0.0,
+   0.258
+  ],
+  "semitones_across_that_range": [
+   -0.37,
+   0.34
+  ]
+ }
+}

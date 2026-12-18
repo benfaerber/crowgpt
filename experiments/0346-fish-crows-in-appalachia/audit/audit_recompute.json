@@ -1,0 +1,425 @@
+{
+ "placement": {
+  "recordings": 8759,
+  "hexagons_agreeing_with_the_cached_table": 8759,
+  "sample_hexagons_not_on_the_chart": 97,
+  "of_those_in_patch_or_around": 34,
+  "recordings_in_off_chart_hexagons_patch_or_around": 141,
+  "patch": {
+   "people": 627,
+   "hexagons": 46
+  },
+  "around": {
+   "people": 1407,
+   "hexagons": 122
+  }
+ },
+ "checklists": {
+  "on_disk": 5212,
+  "complete": 4817,
+  "naming_fish_crow": 358,
+  "carrying_american_or_fish_crow_slash": 6,
+  "carrying_crow_sp": 59,
+  "placed_on_the_map": 5185,
+  "not_placed": 27,
+  "lists_whose_recordings_fall_in_two_hexagons": 0,
+  "patch": {
+   "clear_hexagons": 7,
+   "people_in_clear": 113,
+   "country_hexagons": 25,
+   "people_in_country": 428,
+   "recordings_with_complete_list_naming_none": 493,
+   "recordings_with_list_naming_fish_crow": 69
+  },
+  "around": {
+   "clear_hexagons": 21,
+   "people_in_clear": 396,
+   "country_hexagons": 38,
+   "people_in_country": 849,
+   "recordings_with_complete_list_naming_none": 1763,
+   "recordings_with_list_naming_fish_crow": 169
+  }
+ },
+ "claims": {
+  "published": {
+   "A": {
+    "people": [
+     389,
+     933
+    ],
+    "gap": 0.729,
+    "low": 0.504,
+    "high": 0.942
+   },
+   "B": {
+    "people": [
+     255,
+     522
+    ],
+    "gap": 0.65,
+    "low": 0.379,
+    "high": 0.921
+   },
+   "both": {
+    "people": [
+     627,
+     1407
+    ],
+    "gap": 0.674,
+    "low": 0.5,
+    "high": 0.842
+   }
+  },
+  "claim_1_clear_hexagons_only": {
+   "A": {
+    "people": [
+     86,
+     274
+    ],
+    "gap": 0.655,
+    "low": 0.197,
+    "high": 1.074
+   },
+   "B": {
+    "people": [
+     29,
+     140
+    ],
+    "gap": 0.78,
+    "low": 0.039,
+    "high": 1.512
+   },
+   "both": {
+    "people": [
+     113,
+     396
+    ],
+    "gap": 0.691,
+    "low": 0.296,
+    "high": 1.069
+   }
+  },
+  "fish_crow_country_only": {
+   "A": {
+    "people": [
+     247,
+     576
+    ],
+    "gap": 0.637,
+    "low": 0.378,
+    "high": 0.902
+   },
+   "B": {
+    "people": [
+     194,
+     297
+    ],
+    "gap": 0.533,
+    "low": 0.22,
+    "high": 0.852
+   },
+   "both": {
+    "people": [
+     428,
+     849
+    ],
+    "gap": 0.573,
+    "low": 0.363,
+    "high": 0.783
+   }
+  },
+  "inside_patch_country_minus_clear": {
+   "A": {
+    "people": [
+     247,
+     86
+    ],
+    "gap": 0.186,
+    "low": -0.232,
+    "high": 0.643
+   },
+   "B": {
+    "people": [
+     194,
+     29
+    ],
+    "gap": 0.134,
+    "low": -0.545,
+    "high": 0.831
+   },
+   "both": {
+    "people": [
+     428,
+     113
+    ],
+    "gap": 0.157,
+    "low": -0.206,
+    "high": 0.539
+   }
+  },
+  "claim_2_outings_naming_no_fish_crow": {
+   "people": [
+    113,
+    300
+   ],
+   "gap": 0.915,
+   "low": 0.573,
+   "high": 1.22
+  },
+  "inside_patch_named_minus_not": {
+   "people": [
+    39,
+    113
+   ],
+   "gap": -0.426,
+   "low": -1.039,
+   "high": 0.189
+  },
+  "claim_3_no_fish_crow_heard": {
+   "A": {
+    "people": [
+     367,
+     896
+    ],
+    "gap": 0.769,
+    "low": 0.555,
+    "high": 0.982
+   },
+   "B": {
+    "people": [
+     233,
+     504
+    ],
+    "gap": 0.584,
+    "low": 0.31,
+    "high": 0.858
+   },
+   "both": {
+    "people": [
+     584,
+     1354
+    ],
+    "gap": 0.68,
+    "low": 0.501,
+    "high": 0.848
+   }
+  },
+  "recordings_dropped_for_claim_3": {
+   "patch": 163,
+   "around": 245,
+   "lowest_stored_confidence": 0.1
+  }
+ },
+ "other_estimators": {
+  "conditions_removed_recordings_averaged_per_person": {
+   "published": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.728,
+     "low": 0.501,
+     "high": 0.944
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.654,
+     "low": 0.384,
+     "high": 0.924
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.677,
+     "low": 0.504,
+     "high": 0.846
+    }
+   },
+   "claim_1": {
+    "A": {
+     "people": [
+      86,
+      274
+     ],
+     "gap": 0.675,
+     "low": 0.219,
+     "high": 1.101
+    },
+    "B": {
+     "people": [
+      29,
+      140
+     ],
+     "gap": 0.781,
+     "low": 0.04,
+     "high": 1.516
+    },
+    "both": {
+     "people": [
+      113,
+      396
+     ],
+     "gap": 0.707,
+     "low": 0.315,
+     "high": 1.086
+    }
+   },
+   "claim_2": {
+    "people": [
+     113,
+     300
+    ],
+    "gap": 0.916,
+    "low": 0.567,
+    "high": 1.223
+   },
+   "claim_3": {
+    "A": {
+     "people": [
+      367,
+      896
+     ],
+     "gap": 0.767,
+     "low": 0.554,
+     "high": 0.978
+    },
+    "B": {
+     "people": [
+      233,
+      504
+     ],
+     "gap": 0.587,
+     "low": 0.313,
+     "high": 0.863
+    },
+    "both": {
+     "people": [
+      584,
+      1354
+     ],
+     "gap": 0.681,
+     "low": 0.504,
+     "high": 0.848
+    }
+   }
+  },
+  "pitch_as_measured": {
+   "published": {
+    "A": {
+     "people": [
+      389,
+      933
+     ],
+     "gap": 0.777,
+     "low": 0.552,
+     "high": 0.991
+    },
+    "B": {
+     "people": [
+      255,
+      522
+     ],
+     "gap": 0.723,
+     "low": 0.451,
+     "high": 1.001
+    },
+    "both": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.738,
+     "low": 0.563,
+     "high": 0.909
+    }
+   },
+   "claim_1": {
+    "A": {
+     "people": [
+      86,
+      274
+     ],
+     "gap": 0.708,
+     "low": 0.225,
+     "high": 1.145
+    },
+    "B": {
+     "people": [
+      29,
+      140
+     ],
+     "gap": 0.822,
+     "low": 0.07,
+     "high": 1.569
+    },
+    "both": {
+     "people": [
+      113,
+      396
+     ],
+     "gap": 0.709,
+     "low": 0.299,
+     "high": 1.105
+    }
+   },
+   "claim_2": {
+    "people": [
+     113,
+     300
+    ],
+    "gap": 0.919,
+    "low": 0.558,
+    "high": 1.238
+   },
+   "claim_3": {
+    "A": {
+     "people": [
+      367,
+      896
+     ],
+     "gap": 0.808,
+     "low": 0.591,
+     "high": 1.029
+    },
+    "B": {
+     "people": [
+      233,
+      504
+     ],
+     "gap": 0.67,
+     "low": 0.397,
+     "high": 0.953
+    },
+    "both": {
+     "people": [
+      584,
+      1354
+     ],
+     "gap": 0.742,
+     "low": 0.557,
+     "high": 0.915
+    }
+   }
+  }
+ },
+ "seeds": {
+  "claim_1_archive_B_lower_bound_over_10_seeds": [
+   0.032,
+   0.037,
+   0.031,
+   0.034,
+   0.035,
+   0.023,
+   0.051,
+   0.022,
+   0.027,
+   0.078
+  ]
+ }
+}

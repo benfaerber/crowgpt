@@ -1,0 +1,187 @@
+{
+ "clear_hexagons_without_south_florida": {
+  "people_in_the_two_hexagons": 48,
+  "contrast": {
+   "A": {
+    "people": [
+     86,
+     241
+    ],
+    "gap": 0.499,
+    "low": 0.024,
+    "high": 0.93
+   },
+   "B": {
+    "people": [
+     29,
+     124
+    ],
+    "gap": 0.505,
+    "low": -0.276,
+    "high": 1.227
+   },
+   "both": {
+    "people": [
+     113,
+     349
+    ],
+    "gap": 0.495,
+    "low": 0.107,
+    "high": 0.876
+   }
+  }
+ },
+ "recordings_filed_as_fish_crow_in_two_lumps": {
+  "recordings": 94,
+  "under_600_hz": {
+   "recordings": 64,
+   "middle_hz": 348
+  },
+  "at_600_hz_or_more": {
+   "recordings": 30,
+   "middle_hz": 787,
+   "lowest_hz": 629,
+   "highest_hz": 885
+  }
+ },
+ "filed_as_fish_crow_and_passing_the_filter": [
+  {
+   "recording": 99375,
+   "year": 1976,
+   "american_crow_windows_hz": 890
+  }
+ ],
+ "patch_minus_around_semitones_at_each_percentile_of_recordings": {
+  "p1": 0.93,
+  "p5": 0.69,
+  "p10": 0.82,
+  "p25": 0.91,
+  "p50": 0.9,
+  "p75": 0.71,
+  "p90": 0.62,
+  "p95": 0.56,
+  "p99": 0.68
+ },
+ "the_meter_on_made_up_calls": {
+  "flat, 200 Hz apart": {
+   "middle_reading_hz": 598,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "flat, 230 Hz apart": {
+   "middle_reading_hz": 689,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "flat, 260 Hz apart": {
+   "middle_reading_hz": 260,
+   "read_right": 0.6,
+   "read_at_three_times": 0.4
+  },
+  "flat, 285 Hz apart": {
+   "middle_reading_hz": 854,
+   "read_right": 0.15,
+   "read_at_three_times": 0.85
+  },
+  "flat, 300 Hz apart": {
+   "middle_reading_hz": 300,
+   "read_right": 0.7,
+   "read_at_three_times": 0.3
+  },
+  "flat, 330 Hz apart": {
+   "middle_reading_hz": 330,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "flat, 400 Hz apart": {
+   "middle_reading_hz": 399,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "flat, 660 Hz apart": {
+   "middle_reading_hz": 657,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "tilted, 200 Hz apart": {
+   "middle_reading_hz": 598,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "tilted, 230 Hz apart": {
+   "middle_reading_hz": 689,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "tilted, 260 Hz apart": {
+   "middle_reading_hz": 776,
+   "read_right": 0.15,
+   "read_at_three_times": 0.85
+  },
+  "tilted, 285 Hz apart": {
+   "middle_reading_hz": 854,
+   "read_right": 0.1,
+   "read_at_three_times": 0.9
+  },
+  "tilted, 300 Hz apart": {
+   "middle_reading_hz": 300,
+   "read_right": 0.95,
+   "read_at_three_times": 0.05
+  },
+  "tilted, 330 Hz apart": {
+   "middle_reading_hz": 330,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "tilted, 400 Hz apart": {
+   "middle_reading_hz": 399,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "tilted, 660 Hz apart": {
+   "middle_reading_hz": 657,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "resonant, 200 Hz apart": {
+   "middle_reading_hz": 598,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "resonant, 230 Hz apart": {
+   "middle_reading_hz": 689,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "resonant, 260 Hz apart": {
+   "middle_reading_hz": 776,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "resonant, 285 Hz apart": {
+   "middle_reading_hz": 854,
+   "read_right": 0.0,
+   "read_at_three_times": 1.0
+  },
+  "resonant, 300 Hz apart": {
+   "middle_reading_hz": 300,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "resonant, 330 Hz apart": {
+   "middle_reading_hz": 330,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "resonant, 400 Hz apart": {
+   "middle_reading_hz": 399,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  },
+  "resonant, 660 Hz apart": {
+   "middle_reading_hz": 657,
+   "read_right": 1.0,
+   "read_at_three_times": 0.0
+  }
+ }
+}

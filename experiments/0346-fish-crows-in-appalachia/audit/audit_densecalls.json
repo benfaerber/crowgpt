@@ -1,0 +1,646 @@
+{
+ "reread_matches_the_stored_measures": {
+  "recordings": 5884,
+  "largest_difference_semitones": 0.0,
+  "differing_by_more_than_0.01": 0
+ },
+ "loose_flag": {
+  "on_known_recordings": {
+   "fish_crow_recordings_flagged": [
+    79,
+    94
+   ],
+   "fish_crow_recordings_the_meter_reads_at_600_or_more_flagged": [
+    17,
+    30
+   ],
+   "american_crow_recordings_flagged": [
+    0,
+    90
+   ],
+   "fish_crow_calls_flagged": 0.773,
+   "american_crow_calls_flagged": 0.032
+  },
+  "in_the_sample": {
+   "patch": {
+    "recordings": 1592,
+    "flagged": 40,
+    "share": 0.0251,
+    "people": 627,
+    "people_flagged": 30
+   },
+   "around": {
+    "recordings": 4292,
+    "flagged": 125,
+    "share": 0.0291,
+    "people": 1407,
+    "people_flagged": 102
+   },
+   "patch, clear": {
+    "recordings": 221,
+    "flagged": 6,
+    "share": 0.0271,
+    "people": 113,
+    "people_flagged": 5
+   },
+   "patch, country": {
+    "recordings": 1176,
+    "flagged": 27,
+    "share": 0.023,
+    "people": 428,
+    "people_flagged": 20
+   },
+   "patch, unknown": {
+    "recordings": 195,
+    "flagged": 7,
+    "share": 0.0359,
+    "people": 119,
+    "people_flagged": 7
+   },
+   "patch, a faint Fish Crow heard": {
+    "recordings": 163,
+    "flagged": 8,
+    "share": 0.0491,
+    "people": 106,
+    "people_flagged": 6
+   },
+   "patch, archive A": {
+    "recordings": 1073,
+    "flagged": 31,
+    "share": 0.0289,
+    "people": 389,
+    "people_flagged": 23
+   },
+   "patch, archive B": {
+    "recordings": 519,
+    "flagged": 9,
+    "share": 0.0173,
+    "people": 255,
+    "people_flagged": 7
+   },
+   "around, clear": {
+    "recordings": 1535,
+    "flagged": 48,
+    "share": 0.0313,
+    "people": 396,
+    "people_flagged": 34
+   },
+   "around, country": {
+    "recordings": 2155,
+    "flagged": 59,
+    "share": 0.0274,
+    "people": 849,
+    "people_flagged": 55
+   },
+   "around, unknown": {
+    "recordings": 602,
+    "flagged": 18,
+    "share": 0.0299,
+    "people": 255,
+    "people_flagged": 14
+   },
+   "around, a faint Fish Crow heard": {
+    "recordings": 245,
+    "flagged": 9,
+    "share": 0.0367,
+    "people": 163,
+    "people_flagged": 8
+   },
+   "around, archive A": {
+    "recordings": 3205,
+    "flagged": 89,
+    "share": 0.0278,
+    "people": 933,
+    "people_flagged": 72
+   },
+   "around, archive B": {
+    "recordings": 1087,
+    "flagged": 36,
+    "share": 0.0331,
+    "people": 522,
+    "people_flagged": 30
+   }
+  },
+  "patch_minus_around_share_flagged": [
+   -0.004,
+   -0.0151,
+   0.0067
+  ],
+  "where_the_meter_puts_the_flagged": {
+   "patch": {
+    "under_450": 7,
+    "450_to_600": 10,
+    "600_to_760": 20,
+    "760_or_more": 3
+   },
+   "around": {
+    "under_450": 23,
+    "450_to_600": 26,
+    "600_to_760": 60,
+    "760_or_more": 16
+   }
+  }
+ },
+ "strict_flag": {
+  "on_known_recordings": {
+   "fish_crow_recordings_flagged": [
+    72,
+    94
+   ],
+   "fish_crow_recordings_the_meter_reads_at_600_or_more_flagged": [
+    15,
+    30
+   ],
+   "american_crow_recordings_flagged": [
+    0,
+    90
+   ],
+   "fish_crow_calls_flagged": 0.669,
+   "american_crow_calls_flagged": 0.006
+  },
+  "in_the_sample": {
+   "patch": {
+    "recordings": 1592,
+    "flagged": 13,
+    "share": 0.0082,
+    "people": 627,
+    "people_flagged": 10
+   },
+   "around": {
+    "recordings": 4292,
+    "flagged": 42,
+    "share": 0.0098,
+    "people": 1407,
+    "people_flagged": 38
+   },
+   "patch, clear": {
+    "recordings": 221,
+    "flagged": 2,
+    "share": 0.009,
+    "people": 113,
+    "people_flagged": 2
+   },
+   "patch, country": {
+    "recordings": 1176,
+    "flagged": 9,
+    "share": 0.0077,
+    "people": 428,
+    "people_flagged": 7
+   },
+   "patch, unknown": {
+    "recordings": 195,
+    "flagged": 2,
+    "share": 0.0103,
+    "people": 119,
+    "people_flagged": 2
+   },
+   "patch, a faint Fish Crow heard": {
+    "recordings": 163,
+    "flagged": 2,
+    "share": 0.0123,
+    "people": 106,
+    "people_flagged": 2
+   },
+   "patch, archive A": {
+    "recordings": 1073,
+    "flagged": 13,
+    "share": 0.0121,
+    "people": 389,
+    "people_flagged": 10
+   },
+   "patch, archive B": {
+    "recordings": 519,
+    "flagged": 0,
+    "share": 0.0,
+    "people": 255,
+    "people_flagged": 0
+   },
+   "around, clear": {
+    "recordings": 1535,
+    "flagged": 13,
+    "share": 0.0085,
+    "people": 396,
+    "people_flagged": 13
+   },
+   "around, country": {
+    "recordings": 2155,
+    "flagged": 18,
+    "share": 0.0084,
+    "people": 849,
+    "people_flagged": 17
+   },
+   "around, unknown": {
+    "recordings": 602,
+    "flagged": 11,
+    "share": 0.0183,
+    "people": 255,
+    "people_flagged": 8
+   },
+   "around, a faint Fish Crow heard": {
+    "recordings": 245,
+    "flagged": 3,
+    "share": 0.0122,
+    "people": 163,
+    "people_flagged": 3
+   },
+   "around, archive A": {
+    "recordings": 3205,
+    "flagged": 32,
+    "share": 0.01,
+    "people": 933,
+    "people_flagged": 31
+   },
+   "around, archive B": {
+    "recordings": 1087,
+    "flagged": 10,
+    "share": 0.0092,
+    "people": 522,
+    "people_flagged": 7
+   }
+  },
+  "patch_minus_around_share_flagged": [
+   -0.0016,
+   -0.008,
+   0.0044
+  ],
+  "where_the_meter_puts_the_flagged": {
+   "patch": {
+    "under_450": 7,
+    "450_to_600": 3,
+    "600_to_760": 2,
+    "760_or_more": 1
+   },
+   "around": {
+    "under_450": 21,
+    "450_to_600": 5,
+    "600_to_760": 11,
+    "760_or_more": 5
+   }
+  }
+ },
+ "contrast": {
+  "meter_conditions_removed_all": {
+   "A": {
+    "people": [
+     389,
+     933
+    ],
+    "gap": 0.729,
+    "low": 0.504,
+    "high": 0.942
+   },
+   "B": {
+    "people": [
+     255,
+     522
+    ],
+    "gap": 0.65,
+    "low": 0.379,
+    "high": 0.921
+   },
+   "both": {
+    "people": [
+     627,
+     1407
+    ],
+    "gap": 0.674,
+    "low": 0.5,
+    "high": 0.842
+   }
+  },
+  "meter_as_measured": {
+   "A": {
+    "people": [
+     389,
+     933
+    ],
+    "gap": 0.777,
+    "low": 0.552,
+    "high": 0.991
+   },
+   "B": {
+    "people": [
+     255,
+     522
+    ],
+    "gap": 0.723,
+    "low": 0.451,
+    "high": 1.001
+   },
+   "both": {
+    "people": [
+     627,
+     1407
+    ],
+    "gap": 0.738,
+    "low": 0.563,
+    "high": 0.909
+   }
+  },
+  "meter_conditions_removed_without_loose_flagged": {
+   "A": {
+    "people": [
+     381,
+     910
+    ],
+    "gap": 0.71,
+    "low": 0.52,
+    "high": 0.899
+   },
+   "B": {
+    "people": [
+     252,
+     512
+    ],
+    "gap": 0.644,
+    "low": 0.37,
+    "high": 0.901
+   },
+   "both": {
+    "people": [
+     616,
+     1375
+    ],
+    "gap": 0.655,
+    "low": 0.504,
+    "high": 0.808
+   }
+  },
+  "meter_conditions_removed_no_call_loose_flagged": {
+   "A": {
+    "people": [
+     360,
+     842
+    ],
+    "gap": 0.712,
+    "low": 0.521,
+    "high": 0.907
+   },
+   "B": {
+    "people": [
+     236,
+     489
+    ],
+    "gap": 0.628,
+    "low": 0.358,
+    "high": 0.913
+   },
+   "both": {
+    "people": [
+     581,
+     1284
+    ],
+    "gap": 0.66,
+    "low": 0.504,
+    "high": 0.818
+   }
+  },
+  "meter_conditions_removed_without_strict_flagged": {
+   "A": {
+    "people": [
+     386,
+     922
+    ],
+    "gap": 0.718,
+    "low": 0.527,
+    "high": 0.909
+   },
+   "B": {
+    "people": [
+     255,
+     519
+    ],
+    "gap": 0.586,
+    "low": 0.326,
+    "high": 0.848
+   },
+   "both": {
+    "people": [
+     624,
+     1393
+    ],
+    "gap": 0.64,
+    "low": 0.483,
+    "high": 0.797
+   }
+  },
+  "meter_conditions_removed_no_call_strict_flagged": {
+   "A": {
+    "people": [
+     379,
+     902
+    ],
+    "gap": 0.709,
+    "low": 0.514,
+    "high": 0.907
+   },
+   "B": {
+    "people": [
+     253,
+     511
+    ],
+    "gap": 0.583,
+    "low": 0.322,
+    "high": 0.845
+   },
+   "both": {
+    "people": [
+     615,
+     1365
+    ],
+    "gap": 0.632,
+    "low": 0.465,
+    "high": 0.79
+   }
+  },
+  "spectrum_period_hz_as_measured": {
+   "A": {
+    "people": [
+     389,
+     933
+    ],
+    "gap": 0.771,
+    "low": 0.417,
+    "high": 1.106
+   },
+   "B": {
+    "people": [
+     255,
+     522
+    ],
+    "gap": 0.745,
+    "low": 0.325,
+    "high": 1.158
+   },
+   "both": {
+    "people": [
+     627,
+     1407
+    ],
+    "gap": 0.741,
+    "low": 0.47,
+    "high": 1.005
+   }
+  },
+  "spectrum_period_hz_as_measured_without_loose_flagged": {
+   "A": {
+    "people": [
+     381,
+     910
+    ],
+    "gap": 0.82,
+    "low": 0.578,
+    "high": 1.062
+   },
+   "B": {
+    "people": [
+     252,
+     512
+    ],
+    "gap": 0.616,
+    "low": 0.265,
+    "high": 0.953
+   },
+   "both": {
+    "people": [
+     616,
+     1375
+    ],
+    "gap": 0.723,
+    "low": 0.524,
+    "high": 0.919
+   }
+  },
+  "yin_hz_as_measured": {
+   "A": {
+    "people": [
+     389,
+     933
+    ],
+    "gap": 0.608,
+    "low": 0.299,
+    "high": 0.887
+   },
+   "B": {
+    "people": [
+     255,
+     522
+    ],
+    "gap": 0.805,
+    "low": 0.525,
+    "high": 1.097
+   },
+   "both": {
+    "people": [
+     627,
+     1407
+    ],
+    "gap": 0.665,
+    "low": 0.451,
+    "high": 0.871
+   }
+  },
+  "yin_hz_as_measured_without_loose_flagged": {
+   "A": {
+    "people": [
+     381,
+     910
+    ],
+    "gap": 0.591,
+    "low": 0.333,
+    "high": 0.821
+   },
+   "B": {
+    "people": [
+     252,
+     512
+    ],
+    "gap": 0.703,
+    "low": 0.435,
+    "high": 0.973
+   },
+   "both": {
+    "people": [
+     616,
+     1375
+    ],
+    "gap": 0.611,
+    "low": 0.422,
+    "high": 0.782
+   }
+  }
+ },
+ "high_tail": {
+  "patch": {
+   "recordings_at_760_or_more": 253,
+   "share_of_side": 0.1589,
+   "loose_flagged": 3,
+   "strict_flagged": 1
+  },
+  "around": {
+   "recordings_at_760_or_more": 271,
+   "share_of_side": 0.0631,
+   "loose_flagged": 16,
+   "strict_flagged": 5
+  }
+ },
+ "meter_under_450_hz_in_the_sample": {
+  "patch": {
+   "recordings": 1592,
+   "meter_under_450": 7,
+   "share": 0.0044
+  },
+  "around": {
+   "recordings": 4292,
+   "meter_under_450": 23,
+   "share": 0.0054
+  }
+ },
+ "quantiles_of_recordings_as_measured": {
+  "p1": {
+   "patch_hz": 515,
+   "around_hz": 494,
+   "semitones_apart": 0.71
+  },
+  "p5": {
+   "patch_hz": 568,
+   "around_hz": 543,
+   "semitones_apart": 0.77
+  },
+  "p10": {
+   "patch_hz": 584,
+   "around_hz": 563,
+   "semitones_apart": 0.62
+  },
+  "p25": {
+   "patch_hz": 629,
+   "around_hz": 594,
+   "semitones_apart": 0.98
+  },
+  "p50": {
+   "patch_hz": 689,
+   "around_hz": 657,
+   "semitones_apart": 0.82
+  },
+  "p75": {
+   "patch_hz": 740,
+   "around_hz": 708,
+   "semitones_apart": 0.77
+  },
+  "p90": {
+   "patch_hz": 776,
+   "around_hz": 749,
+   "semitones_apart": 0.62
+  },
+  "p95": {
+   "patch_hz": 795,
+   "around_hz": 767,
+   "semitones_apart": 0.62
+  },
+  "p99": {
+   "patch_hz": 834,
+   "around_hz": 804,
+   "semitones_apart": 0.62
+  }
+ }
+}

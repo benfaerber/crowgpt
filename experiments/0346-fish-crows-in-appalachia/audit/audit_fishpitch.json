@@ -1,0 +1,2537 @@
+{
+ "same_calls_as_the_experiment": {
+  "recordings_compared": 94,
+  "largest_difference_semitones": 0.0,
+  "measured_in_one_but_not_the_other": 0
+ },
+ "calls": {
+  "fish_crow": {
+   "recordings": 94,
+   "calls": 704,
+   "per_recording": {
+    "n": 94,
+    "p10": 1.0,
+    "p25": 4.0,
+    "p50": 6.0,
+    "p75": 10.0,
+    "p90": 16.7
+   }
+  },
+  "american_crow_xeno_canto_east": {
+   "recordings": 90,
+   "calls": 928,
+   "per_recording": {
+    "n": 90,
+    "p10": 2.9,
+    "p25": 5.0,
+    "p50": 9.0,
+    "p75": 14.0,
+    "p90": 18.2
+   }
+  },
+  "fish_crow_recordings_by_events": {
+   "events_per_recording": {
+    "n": 94,
+    "p10": 5.0,
+    "p25": 10.25,
+    "p50": 22.0,
+    "p75": 37.75,
+    "p90": 79.8
+   },
+   "isolated_per_recording": {
+    "n": 94,
+    "p10": 3.0,
+    "p25": 6.0,
+    "p50": 13.0,
+    "p75": 25.75,
+    "p90": 42.8
+   },
+   "isolated_in_fish_crow_windows": {
+    "n": 94,
+    "p10": 1.3,
+    "p25": 4.0,
+    "p50": 8.0,
+    "p75": 17.0,
+    "p90": 31.0
+   },
+   "measured_calls_with_no_pitch": 0,
+   "measured_calls": 704,
+   "recordings_with_one_call": 11
+  }
+ },
+ "fish_minus_american_by_estimate": {
+  "meter_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    444,
+    405
+   ],
+   "american_crow_hz_mean_median": [
+    654,
+    658
+   ],
+   "gap_semitones": [
+    -6.7,
+    -8.32,
+    -5.08
+   ]
+  },
+  "spectrum_period_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    418,
+    364
+   ],
+   "american_crow_hz_mean_median": [
+    705,
+    702
+   ],
+   "gap_semitones": [
+    -9.03,
+    -10.7,
+    -7.19
+   ]
+  },
+  "spectrum_period_widest_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    571,
+    557
+   ],
+   "american_crow_hz_mean_median": [
+    733,
+    722
+   ],
+   "gap_semitones": [
+    -4.32,
+    -6.45,
+    -2.22
+   ]
+  },
+  "yin_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    510,
+    507
+   ],
+   "american_crow_hz_mean_median": [
+    682,
+    681
+   ],
+   "gap_semitones": [
+    -5.02,
+    -6.49,
+    -3.58
+   ]
+  },
+  "median_gap_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    355,
+    349
+   ],
+   "american_crow_hz_mean_median": [
+    521,
+    510
+   ],
+   "gap_semitones": [
+    -6.65,
+    -8.83,
+    -4.59
+   ]
+  },
+  "loudest_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    1484,
+    1490
+   ],
+   "american_crow_hz_mean_median": [
+    1402,
+    1406
+   ],
+   "gap_semitones": [
+    0.98,
+    -0.08,
+    1.93
+   ]
+  },
+  "centroid_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    1517,
+    1525
+   ],
+   "american_crow_hz_mean_median": [
+    1538,
+    1544
+   ],
+   "gap_semitones": [
+    -0.23,
+    -1.26,
+    0.76
+   ]
+  },
+  "lowest_peak_hz": {
+   "people": [
+    40,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    734,
+    715
+   ],
+   "american_crow_hz_mean_median": [
+    730,
+    741
+   ],
+   "gap_semitones": [
+    0.09,
+    -2.24,
+    2.36
+   ]
+  }
+ },
+ "meter_against_independent_call_by_call": {
+  "Fish Crow": {
+   "spectrum_period_hz": {
+    "same": [
+     428,
+     0.608
+    ],
+    "other": [
+     134,
+     0.19
+    ],
+    "meter reads 3 times": [
+     105,
+     0.149
+    ],
+    "meter reads 2 times": [
+     16,
+     0.023
+    ],
+    "meter reads 1.5 times": [
+     11,
+     0.016
+    ],
+    "meter reads half": [
+     10,
+     0.014
+    ]
+   },
+   "spectrum_period_widest_hz": {
+    "same": [
+     319,
+     0.453
+    ],
+    "other": [
+     311,
+     0.442
+    ],
+    "meter reads 3 times": [
+     44,
+     0.062
+    ],
+    "meter reads half": [
+     25,
+     0.036
+    ],
+    "meter reads 1.5 times": [
+     3,
+     0.004
+    ],
+    "meter reads 2 times": [
+     2,
+     0.003
+    ]
+   },
+   "yin_hz": {
+    "same": [
+     304,
+     0.432
+    ],
+    "other": [
+     276,
+     0.392
+    ],
+    "meter reads half": [
+     55,
+     0.078
+    ],
+    "meter reads 3 times": [
+     42,
+     0.06
+    ],
+    "meter reads 1.5 times": [
+     16,
+     0.023
+    ],
+    "meter reads 2 times": [
+     11,
+     0.016
+    ]
+   }
+  },
+  "American Crow": {
+   "spectrum_period_hz": {
+    "same": [
+     791,
+     0.852
+    ],
+    "other": [
+     113,
+     0.122
+    ],
+    "meter reads 2 times": [
+     18,
+     0.019
+    ],
+    "meter reads half": [
+     4,
+     0.004
+    ],
+    "meter reads 3 times": [
+     2,
+     0.002
+    ]
+   },
+   "spectrum_period_widest_hz": {
+    "same": [
+     718,
+     0.774
+    ],
+    "other": [
+     192,
+     0.207
+    ],
+    "meter reads half": [
+     18,
+     0.019
+    ]
+   },
+   "yin_hz": {
+    "same": [
+     797,
+     0.859
+    ],
+    "other": [
+     111,
+     0.12
+    ],
+    "meter reads 1.5 times": [
+     9,
+     0.01
+    ],
+    "meter reads half": [
+     5,
+     0.005
+    ],
+    "meter reads 2 times": [
+     3,
+     0.003
+    ],
+    "meter reads 3 times": [
+     3,
+     0.003
+    ]
+   }
+  }
+ },
+ "where_the_readings_fall": {
+  "Fish Crow": {
+   "meter_hz": {
+    "260-300": 0.062,
+    "300-350": 0.315,
+    "350-400": 0.151,
+    "400-450": 0.026,
+    "450-520": 0.024,
+    "520-600": 0.031,
+    "600-680": 0.045,
+    "680-760": 0.067,
+    "760-860": 0.151,
+    "860-951": 0.128
+   },
+   "spectrum_period_hz": {
+    "260-300": 0.143,
+    "300-350": 0.347,
+    "350-400": 0.185,
+    "400-450": 0.031,
+    "450-520": 0.016,
+    "520-600": 0.017,
+    "600-680": 0.01,
+    "680-760": 0.007,
+    "760-860": 0.006,
+    "860-951": 0.007
+   },
+   "yin_hz": {
+    "260-300": 0.047,
+    "300-350": 0.196,
+    "350-400": 0.105,
+    "400-450": 0.031,
+    "450-520": 0.051,
+    "520-600": 0.031,
+    "600-680": 0.055,
+    "680-760": 0.261,
+    "760-860": 0.17,
+    "860-951": 0.038
+   }
+  },
+  "American Crow": {
+   "meter_hz": {
+    "260-300": 0.0,
+    "300-350": 0.002,
+    "350-400": 0.005,
+    "400-450": 0.001,
+    "450-520": 0.032,
+    "520-600": 0.263,
+    "600-680": 0.306,
+    "680-760": 0.317,
+    "760-860": 0.066,
+    "860-951": 0.008
+   },
+   "spectrum_period_hz": {
+    "260-300": 0.0,
+    "300-350": 0.005,
+    "350-400": 0.016,
+    "400-450": 0.006,
+    "450-520": 0.006,
+    "520-600": 0.224,
+    "600-680": 0.281,
+    "680-760": 0.224,
+    "760-860": 0.193,
+    "860-951": 0.029
+   },
+   "yin_hz": {
+    "260-300": 0.003,
+    "300-350": 0.002,
+    "350-400": 0.001,
+    "400-450": 0.005,
+    "450-520": 0.003,
+    "520-600": 0.079,
+    "600-680": 0.441,
+    "680-760": 0.366,
+    "760-860": 0.096,
+    "860-951": 0.002
+   }
+  }
+ },
+ "recording_medians_hz": {
+  "Fish Crow": {
+   "meter_hz": [
+    296,
+    300,
+    300,
+    300,
+    307,
+    311,
+    316,
+    320,
+    322,
+    326,
+    326,
+    326,
+    329,
+    330,
+    330,
+    330,
+    334,
+    334,
+    336,
+    338,
+    338,
+    342,
+    342,
+    343,
+    344,
+    344,
+    344,
+    346,
+    346,
+    346,
+    346,
+    346,
+    350,
+    352,
+    355,
+    356,
+    363,
+    364,
+    364,
+    367,
+    367,
+    370,
+    371,
+    371,
+    371,
+    376,
+    376,
+    383,
+    390,
+    395,
+    400,
+    404,
+    418,
+    439,
+    439,
+    453,
+    455,
+    463,
+    474,
+    503,
+    524,
+    543,
+    553,
+    585,
+    629,
+    667,
+    673,
+    673,
+    685,
+    697,
+    714,
+    729,
+    758,
+    758,
+    767,
+    772,
+    776,
+    776,
+    785,
+    788,
+    790,
+    790,
+    790,
+    804,
+    804,
+    814,
+    824,
+    824,
+    841,
+    846,
+    854,
+    854,
+    885,
+    885
+   ],
+   "spectrum_period_hz": [
+    256,
+    256,
+    267,
+    275,
+    279,
+    283,
+    286,
+    293,
+    294,
+    297,
+    297,
+    298,
+    300,
+    303,
+    305,
+    308,
+    311,
+    314,
+    317,
+    317,
+    319,
+    320,
+    320,
+    323,
+    324,
+    326,
+    330,
+    330,
+    330,
+    332,
+    332,
+    334,
+    334,
+    334,
+    336,
+    337,
+    338,
+    338,
+    341,
+    341,
+    342,
+    342,
+    343,
+    344,
+    346,
+    348,
+    348,
+    350,
+    350,
+    352,
+    352,
+    357,
+    358,
+    359,
+    359,
+    367,
+    369,
+    370,
+    371,
+    375,
+    375,
+    376,
+    377,
+    381,
+    381,
+    381,
+    382,
+    384,
+    395,
+    397,
+    403,
+    438,
+    483,
+    490,
+    524,
+    550,
+    578,
+    663,
+    675,
+    757,
+    943,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983,
+    983
+   ],
+   "yin_hz": [
+    259,
+    276,
+    295,
+    313,
+    324,
+    325,
+    329,
+    331,
+    332,
+    335,
+    337,
+    337,
+    340,
+    341,
+    341,
+    348,
+    348,
+    349,
+    352,
+    355,
+    358,
+    359,
+    371,
+    373,
+    379,
+    379,
+    380,
+    384,
+    385,
+    386,
+    388,
+    395,
+    407,
+    407,
+    413,
+    416,
+    418,
+    444,
+    451,
+    461,
+    472,
+    474,
+    477,
+    484,
+    493,
+    502,
+    504,
+    509,
+    537,
+    538,
+    542,
+    548,
+    556,
+    568,
+    623,
+    641,
+    653,
+    654,
+    673,
+    677,
+    689,
+    701,
+    702,
+    703,
+    706,
+    706,
+    707,
+    708,
+    717,
+    726,
+    735,
+    737,
+    739,
+    742,
+    743,
+    746,
+    747,
+    748,
+    750,
+    755,
+    756,
+    760,
+    773,
+    778,
+    792,
+    793,
+    800,
+    802,
+    815,
+    841,
+    841,
+    849,
+    866,
+    882
+   ]
+  },
+  "American Crow": {
+   "meter_hz": [
+    506,
+    524,
+    524,
+    550,
+    556,
+    556,
+    560,
+    561,
+    563,
+    566,
+    568,
+    570,
+    570,
+    570,
+    570,
+    573,
+    577,
+    584,
+    587,
+    587,
+    587,
+    590,
+    590,
+    592,
+    594,
+    594,
+    605,
+    605,
+    605,
+    612,
+    612,
+    612,
+    612,
+    614,
+    614,
+    616,
+    616,
+    616,
+    617,
+    619,
+    619,
+    623,
+    627,
+    627,
+    634,
+    634,
+    634,
+    634,
+    636,
+    638,
+    642,
+    646,
+    649,
+    649,
+    653,
+    659,
+    661,
+    665,
+    665,
+    665,
+    673,
+    681,
+    689,
+    689,
+    697,
+    697,
+    697,
+    697,
+    697,
+    702,
+    706,
+    706,
+    710,
+    710,
+    714,
+    714,
+    723,
+    723,
+    723,
+    723,
+    729,
+    729,
+    731,
+    734,
+    740,
+    740,
+    749,
+    753,
+    758,
+    767
+   ],
+   "spectrum_period_hz": [
+    561,
+    566,
+    575,
+    581,
+    584,
+    584,
+    584,
+    587,
+    587,
+    590,
+    593,
+    596,
+    596,
+    596,
+    596,
+    596,
+    596,
+    601,
+    602,
+    602,
+    602,
+    602,
+    602,
+    606,
+    609,
+    612,
+    612,
+    616,
+    616,
+    616,
+    616,
+    619,
+    619,
+    623,
+    626,
+    630,
+    630,
+    630,
+    640,
+    640,
+    644,
+    649,
+    659,
+    667,
+    675,
+    675,
+    675,
+    683,
+    683,
+    688,
+    692,
+    696,
+    700,
+    709,
+    718,
+    718,
+    718,
+    718,
+    728,
+    728,
+    732,
+    737,
+    737,
+    737,
+    747,
+    749,
+    752,
+    752,
+    752,
+    757,
+    757,
+    768,
+    768,
+    768,
+    768,
+    768,
+    773,
+    778,
+    778,
+    778,
+    789,
+    789,
+    789,
+    800,
+    806,
+    824,
+    875,
+    875,
+    882,
+    904
+   ],
+   "yin_hz": [
+    408,
+    547,
+    574,
+    589,
+    594,
+    605,
+    607,
+    609,
+    609,
+    610,
+    614,
+    615,
+    616,
+    617,
+    621,
+    621,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    631,
+    632,
+    633,
+    635,
+    635,
+    637,
+    638,
+    639,
+    640,
+    642,
+    642,
+    643,
+    646,
+    646,
+    647,
+    648,
+    651,
+    652,
+    657,
+    661,
+    662,
+    664,
+    665,
+    668,
+    672,
+    672,
+    672,
+    672,
+    673,
+    674,
+    675,
+    677,
+    678,
+    680,
+    683,
+    684,
+    690,
+    692,
+    693,
+    693,
+    698,
+    699,
+    704,
+    705,
+    709,
+    710,
+    711,
+    711,
+    711,
+    712,
+    715,
+    716,
+    716,
+    723,
+    724,
+    726,
+    730,
+    731,
+    733,
+    735,
+    735,
+    738,
+    754,
+    755,
+    759,
+    763,
+    764,
+    791
+   ]
+  }
+ },
+ "subharmonics": {
+  "Fish Crow": {
+   "n": 704,
+   "p10": -2.77,
+   "p25": -0.91,
+   "p50": 0.92,
+   "p75": 4.15,
+   "p90": 9.45
+  },
+  "American Crow": {
+   "n": 928,
+   "p10": -1.49,
+   "p25": 1.09,
+   "p50": 3.79,
+   "p75": 6.23,
+   "p90": 9.13
+  },
+  "fish_crow_calls_read_under_450_with_the_spectrum_agreeing": {
+   "n": 367,
+   "p10": -2.72,
+   "p25": -1.31,
+   "p50": -0.07,
+   "p75": 1.34,
+   "p90": 2.78,
+   "share_with_even_multiples_6_db_over_odd": 0.005
+  }
+ },
+ "high_reading_fish_crow_recordings": {
+  "recordings": 30,
+  "meter_is_3_times_the_spectrum_period": 8,
+  "meter_agrees_with_the_spectrum_period": 2,
+  "rows": [
+   {
+    "id": 1632,
+    "calls": 18,
+    "meter_hz": 673,
+    "spectrum_period_hz": 663,
+    "yin_hz": 477,
+    "median_gap_hz": 303,
+    "meter_per_call": [
+     580,
+     296,
+     340,
+     673,
+     642,
+     649,
+     689,
+     885,
+     933,
+     864,
+     673,
+     917,
+     844,
+     673,
+     685,
+     669,
+     673,
+     681
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     348,
+     295,
+     652,
+     644,
+     283,
+     289,
+     983,
+     290,
+     728,
+     983,
+     983,
+     298,
+     836,
+     692,
+     675,
+     310
+    ]
+   },
+   {
+    "id": 1637,
+    "calls": 20,
+    "meter_hz": 854,
+    "spectrum_period_hz": 314,
+    "yin_hz": 866,
+    "median_gap_hz": 260,
+    "meter_per_call": [
+     854,
+     890,
+     283,
+     612,
+     854,
+     563,
+     906,
+     649,
+     844,
+     580,
+     864,
+     834,
+     885,
+     874,
+     906,
+     906,
+     824,
+     906,
+     885,
+     824
+    ],
+    "spectrum_period_per_call": [
+     290,
+     320,
+     284,
+     983,
+     983,
+     524,
+     313,
+     623,
+     282,
+     279,
+     315,
+     276,
+     590,
+     983,
+     295,
+     539,
+     268,
+     509,
+     298,
+     232
+    ]
+   },
+   {
+    "id": 1645,
+    "calls": 5,
+    "meter_hz": 767,
+    "spectrum_period_hz": 256,
+    "yin_hz": 760,
+    "median_gap_hz": 321,
+    "meter_per_call": [
+     790,
+     785,
+     740,
+     767,
+     740
+    ],
+    "spectrum_period_per_call": [
+     259,
+     256,
+     983,
+     250,
+     251
+    ]
+   },
+   {
+    "id": 1647,
+    "calls": 4,
+    "meter_hz": 673,
+    "spectrum_period_hz": 267,
+    "yin_hz": 747,
+    "median_gap_hz": 248,
+    "meter_per_call": [
+     300,
+     665,
+     906,
+     681
+    ],
+    "spectrum_period_per_call": [
+     305,
+     227,
+     983,
+     234
+    ]
+   },
+   {
+    "id": 1649,
+    "calls": 18,
+    "meter_hz": 885,
+    "spectrum_period_hz": 300,
+    "yin_hz": 746,
+    "median_gap_hz": 324,
+    "meter_per_call": [
+     795,
+     758,
+     795,
+     885,
+     874,
+     895,
+     785,
+     917,
+     885,
+     922,
+     895,
+     859,
+     283,
+     291,
+     895,
+     885,
+     885,
+     906
+    ],
+    "spectrum_period_per_call": [
+     255,
+     983,
+     256,
+     983,
+     983,
+     311,
+     255,
+     983,
+     300,
+     318,
+     983,
+     287,
+     282,
+     290,
+     292,
+     290,
+     301,
+     306
+    ]
+   },
+   {
+    "id": 1650,
+    "calls": 18,
+    "meter_hz": 804,
+    "spectrum_period_hz": 983,
+    "yin_hz": 702,
+    "median_gap_hz": 291,
+    "meter_per_call": [
+     785,
+     814,
+     849,
+     767,
+     697,
+     804,
+     804,
+     303,
+     809,
+     814,
+     834,
+     673,
+     885,
+     895,
+     829,
+     273,
+     795,
+     281
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 1654,
+    "calls": 1,
+    "meter_hz": 776,
+    "spectrum_period_hz": 256,
+    "yin_hz": 259,
+    "median_gap_hz": 273,
+    "meter_per_call": [
+     776
+    ],
+    "spectrum_period_per_call": [
+     256
+    ]
+   },
+   {
+    "id": 12131,
+    "calls": 8,
+    "meter_hz": 758,
+    "spectrum_period_hz": 983,
+    "yin_hz": 755,
+    "median_gap_hz": 372,
+    "meter_per_call": [
+     767,
+     749,
+     928,
+     874,
+     374,
+     336,
+     804,
+     371
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     983,
+     983,
+     397,
+     340,
+     983,
+     366
+    ]
+   },
+   {
+    "id": 12132,
+    "calls": 7,
+    "meter_hz": 814,
+    "spectrum_period_hz": 524,
+    "yin_hz": 800,
+    "median_gap_hz": 502,
+    "meter_per_call": [
+     758,
+     819,
+     390,
+     500,
+     834,
+     814,
+     885
+    ],
+    "spectrum_period_per_call": [
+     272,
+     264,
+     386,
+     524,
+     983,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 12143,
+    "calls": 1,
+    "meter_hz": 685,
+    "spectrum_period_hz": 983,
+    "yin_hz": 689,
+    "median_gap_hz": 202,
+    "meter_per_call": [
+     685
+    ],
+    "spectrum_period_per_call": [
+     983
+    ]
+   },
+   {
+    "id": 12144,
+    "calls": 1,
+    "meter_hz": 785,
+    "spectrum_period_hz": 983,
+    "yin_hz": 742,
+    "median_gap_hz": 436,
+    "meter_per_call": [
+     785
+    ],
+    "spectrum_period_per_call": [
+     983
+    ]
+   },
+   {
+    "id": 12152,
+    "calls": 6,
+    "meter_hz": 758,
+    "spectrum_period_hz": 275,
+    "yin_hz": 276,
+    "median_gap_hz": 269,
+    "meter_per_call": [
+     776,
+     819,
+     740,
+     634,
+     274,
+     824
+    ],
+    "spectrum_period_per_call": [
+     262,
+     282,
+     983,
+     214,
+     277,
+     273
+    ]
+   },
+   {
+    "id": 12157,
+    "calls": 16,
+    "meter_hz": 667,
+    "spectrum_period_hz": 297,
+    "yin_hz": 407,
+    "median_gap_hz": 306,
+    "meter_per_call": [
+     669,
+     293,
+     322,
+     673,
+     758,
+     864,
+     895,
+     314,
+     885,
+     689,
+     293,
+     665,
+     864,
+     307,
+     302,
+     326
+    ],
+    "spectrum_period_per_call": [
+     983,
+     287,
+     334,
+     544,
+     298,
+     306,
+     287,
+     318,
+     293,
+     290,
+     286,
+     283,
+     266,
+     301,
+     296,
+     326
+    ]
+   },
+   {
+    "id": 12158,
+    "calls": 18,
+    "meter_hz": 790,
+    "spectrum_period_hz": 338,
+    "yin_hz": 737,
+    "median_gap_hz": 257,
+    "meter_per_call": [
+     776,
+     758,
+     804,
+     795,
+     767,
+     814,
+     795,
+     531,
+     785,
+     767,
+     928,
+     767,
+     928,
+     864,
+     785,
+     928,
+     776,
+     804
+    ],
+    "spectrum_period_per_call": [
+     355,
+     317,
+     983,
+     983,
+     904,
+     862,
+     306,
+     177,
+     176,
+     789,
+     322,
+     757,
+     184,
+     187,
+     862,
+     305,
+     186,
+     889
+    ]
+   },
+   {
+    "id": 12159,
+    "calls": 10,
+    "meter_hz": 824,
+    "spectrum_period_hz": 983,
+    "yin_hz": 743,
+    "median_gap_hz": 342,
+    "meter_per_call": [
+     316,
+     911,
+     311,
+     885,
+     477,
+     885,
+     874,
+     922,
+     723,
+     776
+    ],
+    "spectrum_period_per_call": [
+     324,
+     983,
+     308,
+     983,
+     983,
+     326,
+     983,
+     983,
+     344,
+     983
+    ]
+   },
+   {
+    "id": 12160,
+    "calls": 6,
+    "meter_hz": 846,
+    "spectrum_period_hz": 983,
+    "yin_hz": 841,
+    "median_gap_hz": 603,
+    "meter_per_call": [
+     885,
+     839,
+     874,
+     824,
+     824,
+     854
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     983,
+     983,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 12165,
+    "calls": 6,
+    "meter_hz": 841,
+    "spectrum_period_hz": 983,
+    "yin_hz": 542,
+    "median_gap_hz": 348,
+    "meter_per_call": [
+     284,
+     706,
+     864,
+     854,
+     864,
+     829
+    ],
+    "spectrum_period_per_call": [
+     983,
+     800,
+     983,
+     983,
+     983,
+     966
+    ]
+   },
+   {
+    "id": 12167,
+    "calls": 4,
+    "meter_hz": 772,
+    "spectrum_period_hz": 983,
+    "yin_hz": 706,
+    "median_gap_hz": 752,
+    "meter_per_call": [
+     745,
+     776,
+     767,
+     809
+    ],
+    "spectrum_period_per_call": [
+     336,
+     983,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 12168,
+    "calls": 14,
+    "meter_hz": 776,
+    "spectrum_period_hz": 317,
+    "yin_hz": 352,
+    "median_gap_hz": 332,
+    "meter_per_call": [
+     776,
+     785,
+     776,
+     758,
+     550,
+     350,
+     342,
+     358,
+     326,
+     928,
+     928,
+     834,
+     864,
+     939
+    ],
+    "spectrum_period_per_call": [
+     259,
+     255,
+     259,
+     266,
+     352,
+     357,
+     350,
+     361,
+     322,
+     311,
+     313,
+     659,
+     983,
+     310
+    ]
+   },
+   {
+    "id": 12170,
+    "calls": 4,
+    "meter_hz": 697,
+    "spectrum_period_hz": 286,
+    "yin_hz": 726,
+    "median_gap_hz": 288,
+    "meter_per_call": [
+     296,
+     673,
+     723,
+     804
+    ],
+    "spectrum_period_per_call": [
+     296,
+     295,
+     248,
+     277
+    ]
+   },
+   {
+    "id": 12171,
+    "calls": 8,
+    "meter_hz": 788,
+    "spectrum_period_hz": 578,
+    "yin_hz": 418,
+    "median_gap_hz": 392,
+    "meter_per_call": [
+     642,
+     809,
+     824,
+     767,
+     844,
+     854,
+     344,
+     681
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     983,
+     322,
+     983,
+     330,
+     340,
+     330
+    ]
+   },
+   {
+    "id": 12176,
+    "calls": 26,
+    "meter_hz": 854,
+    "spectrum_period_hz": 294,
+    "yin_hz": 717,
+    "median_gap_hz": 294,
+    "meter_per_call": [
+     874,
+     869,
+     849,
+     854,
+     854,
+     849,
+     874,
+     300,
+     804,
+     854,
+     859,
+     854,
+     864,
+     854,
+     864,
+     293,
+     854,
+     844,
+     834,
+     824,
+     844,
+     854,
+     302,
+     834,
+     854,
+     844
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     295,
+     290,
+     983,
+     300,
+     296,
+     300,
+     295,
+     287,
+     983,
+     295,
+     290,
+     293,
+     295,
+     298,
+     290,
+     286,
+     284,
+     283,
+     289,
+     293,
+     306,
+     290,
+     287,
+     287
+    ]
+   },
+   {
+    "id": 12179,
+    "calls": 5,
+    "meter_hz": 824,
+    "spectrum_period_hz": 283,
+    "yin_hz": 295,
+    "median_gap_hz": 283,
+    "meter_per_call": [
+     283,
+     814,
+     824,
+     824,
+     849
+    ],
+    "spectrum_period_per_call": [
+     290,
+     275,
+     275,
+     283,
+     286
+    ]
+   },
+   {
+    "id": 12182,
+    "calls": 4,
+    "meter_hz": 790,
+    "spectrum_period_hz": 550,
+    "yin_hz": 653,
+    "median_gap_hz": 329,
+    "meter_per_call": [
+     911,
+     844,
+     740,
+     433
+    ],
+    "spectrum_period_per_call": [
+     308,
+     308,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 12183,
+    "calls": 2,
+    "meter_hz": 729,
+    "spectrum_period_hz": 490,
+    "yin_hz": 413,
+    "median_gap_hz": 273,
+    "meter_per_call": [
+     723,
+     736
+    ],
+    "spectrum_period_per_call": [
+     983,
+     245
+    ]
+   },
+   {
+    "id": 12191,
+    "calls": 5,
+    "meter_hz": 790,
+    "spectrum_period_hz": 279,
+    "yin_hz": 340,
+    "median_gap_hz": 427,
+    "meter_per_call": [
+     834,
+     790,
+     279,
+     844,
+     296
+    ],
+    "spectrum_period_per_call": [
+     279,
+     257,
+     272,
+     300,
+     298
+    ]
+   },
+   {
+    "id": 98803,
+    "calls": 11,
+    "meter_hz": 714,
+    "spectrum_period_hz": 983,
+    "yin_hz": 708,
+    "median_gap_hz": 534,
+    "meter_per_call": [
+     642,
+     503,
+     714,
+     740,
+     665,
+     731,
+     714,
+     749,
+     758,
+     911,
+     634
+    ],
+    "spectrum_period_per_call": [
+     452,
+     983,
+     983,
+     983,
+     983,
+     983,
+     424,
+     983,
+     983,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 98804,
+    "calls": 8,
+    "meter_hz": 629,
+    "spectrum_period_hz": 297,
+    "yin_hz": 504,
+    "median_gap_hz": 297,
+    "meter_per_call": [
+     281,
+     874,
+     296,
+     293,
+     885,
+     885,
+     906,
+     452
+    ],
+    "spectrum_period_per_call": [
+     282,
+     293,
+     300,
+     292,
+     298,
+     296,
+     303,
+     983
+    ]
+   },
+   {
+    "id": 98905,
+    "calls": 7,
+    "meter_hz": 885,
+    "spectrum_period_hz": 983,
+    "yin_hz": 739,
+    "median_gap_hz": 348,
+    "meter_per_call": [
+     300,
+     890,
+     874,
+     303,
+     895,
+     885,
+     890
+    ],
+    "spectrum_period_per_call": [
+     310,
+     983,
+     983,
+     305,
+     301,
+     983,
+     983
+    ]
+   },
+   {
+    "id": 99635,
+    "calls": 3,
+    "meter_hz": 804,
+    "spectrum_period_hz": 983,
+    "yin_hz": 538,
+    "median_gap_hz": 277,
+    "meter_per_call": [
+     874,
+     804,
+     350
+    ],
+    "spectrum_period_per_call": [
+     983,
+     983,
+     359
+    ]
+   }
+  ]
+ },
+ "fish_crow_people_above_the_american_median": {
+  "american_middle_hz": 658,
+  "people": [
+   {
+    "person": "person 8",
+    "recordings": 2,
+    "meter_hz": 790,
+    "meter_by_recording": [
+     758,
+     824
+    ],
+    "spectrum_period_by_recording": [
+     275,
+     983
+    ],
+    "yin_by_recording": [
+     276,
+     743
+    ],
+    "calls_by_recording": [
+     6,
+     10
+    ]
+   },
+   {
+    "person": "person 9",
+    "recordings": 1,
+    "meter_hz": 790,
+    "meter_by_recording": [
+     790
+    ],
+    "spectrum_period_by_recording": [
+     338
+    ],
+    "yin_by_recording": [
+     737
+    ],
+    "calls_by_recording": [
+     18
+    ]
+   },
+   {
+    "person": "person 12",
+    "recordings": 1,
+    "meter_hz": 788,
+    "meter_by_recording": [
+     788
+    ],
+    "spectrum_period_by_recording": [
+     578
+    ],
+    "yin_by_recording": [
+     418
+    ],
+    "calls_by_recording": [
+     8
+    ]
+   },
+   {
+    "person": "person 32",
+    "recordings": 1,
+    "meter_hz": 685,
+    "meter_by_recording": [
+     685
+    ],
+    "spectrum_period_by_recording": [
+     983
+    ],
+    "yin_by_recording": [
+     689
+    ],
+    "calls_by_recording": [
+     1
+    ]
+   },
+   {
+    "person": "person 33",
+    "recordings": 1,
+    "meter_hz": 846,
+    "meter_by_recording": [
+     846
+    ],
+    "spectrum_period_by_recording": [
+     983
+    ],
+    "yin_by_recording": [
+     841
+    ],
+    "calls_by_recording": [
+     6
+    ]
+   }
+  ]
+ },
+ "american_crow_windows_in_fish_crow_recordings": {
+  "American Crow": [
+   {
+    "id": 12171,
+    "xeno_canto": true,
+    "best_fish_crow": 0.996,
+    "best_american_crow": 0.866,
+    "would_pass_the_filter": false,
+    "calls": 8,
+    "meter_hz": 632,
+    "spectrum_period_hz": 616,
+    "yin_hz": 676,
+    "meter_per_call": [
+     612,
+     630,
+     627,
+     605,
+     642,
+     634,
+     702,
+     673
+    ]
+   },
+   {
+    "id": 99375,
+    "xeno_canto": false,
+    "best_fish_crow": 0.151,
+    "best_american_crow": 0.798,
+    "would_pass_the_filter": true,
+    "calls": 8,
+    "meter_hz": 890,
+    "spectrum_period_hz": 983,
+    "yin_hz": 395,
+    "meter_per_call": [
+     895,
+     885,
+     543,
+     731,
+     917,
+     895,
+     879,
+     917
+    ]
+   }
+  ],
+  "American Crow at 0.1 or more": [
+   {
+    "id": 1640,
+    "xeno_canto": true,
+    "best_fish_crow": 0.997,
+    "best_american_crow": 0.364,
+    "would_pass_the_filter": false,
+    "calls": 2,
+    "meter_hz": 437,
+    "spectrum_period_hz": 441,
+    "yin_hz": 438,
+    "meter_per_call": [
+     444,
+     431
+    ]
+   },
+   {
+    "id": 12162,
+    "xeno_canto": true,
+    "best_fish_crow": 0.992,
+    "best_american_crow": 0.119,
+    "would_pass_the_filter": false,
+    "calls": 1,
+    "meter_hz": 293,
+    "spectrum_period_hz": 322,
+    "yin_hz": 295,
+    "meter_per_call": [
+     293
+    ]
+   },
+   {
+    "id": 12171,
+    "xeno_canto": true,
+    "best_fish_crow": 0.996,
+    "best_american_crow": 0.866,
+    "would_pass_the_filter": false,
+    "calls": 8,
+    "meter_hz": 632,
+    "spectrum_period_hz": 616,
+    "yin_hz": 676,
+    "meter_per_call": [
+     612,
+     630,
+     627,
+     605,
+     642,
+     634,
+     702,
+     673
+    ]
+   },
+   {
+    "id": 12182,
+    "xeno_canto": true,
+    "best_fish_crow": 0.999,
+    "best_american_crow": 0.351,
+    "would_pass_the_filter": false,
+    "calls": 2,
+    "meter_hz": 566,
+    "spectrum_period_hz": 983,
+    "yin_hz": 653,
+    "meter_per_call": [
+     740,
+     433
+    ]
+   },
+   {
+    "id": 98805,
+    "xeno_canto": false,
+    "best_fish_crow": 0.891,
+    "best_american_crow": 0.222,
+    "would_pass_the_filter": false,
+    "calls": 1,
+    "meter_hz": 296,
+    "spectrum_period_hz": 295,
+    "yin_hz": 297,
+    "meter_per_call": [
+     296
+    ]
+   },
+   {
+    "id": 98935,
+    "xeno_canto": false,
+    "best_fish_crow": 0.991,
+    "best_american_crow": 0.313,
+    "would_pass_the_filter": false,
+    "calls": 1,
+    "meter_hz": 383,
+    "spectrum_period_hz": 392,
+    "yin_hz": 429,
+    "meter_per_call": [
+     383
+    ]
+   },
+   {
+    "id": 98949,
+    "xeno_canto": false,
+    "best_fish_crow": 0.0,
+    "best_american_crow": 0.49,
+    "would_pass_the_filter": false,
+    "calls": 14,
+    "meter_hz": 866,
+    "spectrum_period_hz": 983,
+    "yin_hz": 421,
+    "meter_per_call": [
+     917,
+     890,
+     570,
+     570,
+     917,
+     917,
+     864,
+     854,
+     336,
+     885,
+     354,
+     330,
+     906,
+     869
+    ]
+   },
+   {
+    "id": 99375,
+    "xeno_canto": false,
+    "best_fish_crow": 0.151,
+    "best_american_crow": 0.798,
+    "would_pass_the_filter": true,
+    "calls": 8,
+    "meter_hz": 869,
+    "spectrum_period_hz": 983,
+    "yin_hz": 264,
+    "meter_per_call": [
+     874,
+     553,
+     824,
+     864,
+     917,
+     844,
+     928,
+     885
+    ]
+   },
+   {
+    "id": 99635,
+    "xeno_canto": false,
+    "best_fish_crow": 0.813,
+    "best_american_crow": 0.233,
+    "would_pass_the_filter": false,
+    "calls": 1,
+    "meter_hz": 350,
+    "spectrum_period_hz": 359,
+    "yin_hz": 519,
+    "meter_per_call": [
+     350
+    ]
+   }
+  ]
+ },
+ "without_the_planned_reading_of_other_sources": {
+  "meter_hz": {
+   "people": [
+    37,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    445,
+    390
+   ],
+   "american_crow_hz_mean_median": [
+    654,
+    658
+   ],
+   "gap_semitones": [
+    -6.67,
+    -8.33,
+    -4.94
+   ]
+  },
+  "spectrum_period_hz": {
+   "people": [
+    37,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    412,
+    361
+   ],
+   "american_crow_hz_mean_median": [
+    705,
+    702
+   ],
+   "gap_semitones": [
+    -9.27,
+    -11.0,
+    -7.38
+   ]
+  },
+  "yin_hz": {
+   "people": [
+    37,
+    34
+   ],
+   "fish_crow_hz_mean_median": [
+    519,
+    522
+   ],
+   "american_crow_hz_mean_median": [
+    682,
+    681
+   ],
+   "gap_semitones": [
+    -4.71,
+    -6.2,
+    -3.22
+   ]
+  }
+ },
+ "sample_draw": {
+  "patch": {
+   "recordings": 200,
+   "calls": 1409,
+   "meter_against_spectrum_period": {
+    "same": [
+     1182,
+     0.839
+    ],
+    "other": [
+     186,
+     0.132
+    ],
+    "meter reads 2 times": [
+     19,
+     0.013
+    ],
+    "meter reads 1.5 times": [
+     12,
+     0.009
+    ],
+    "meter reads half": [
+     5,
+     0.004
+    ],
+    "meter reads 3 times": [
+     5,
+     0.004
+    ]
+   },
+   "meter_against_yin": {
+    "same": [
+     1134,
+     0.805
+    ],
+    "other": [
+     233,
+     0.165
+    ],
+    "meter reads 1.5 times": [
+     25,
+     0.018
+    ],
+    "meter reads 2 times": [
+     9,
+     0.006
+    ],
+    "meter reads 3 times": [
+     8,
+     0.006
+    ]
+   },
+   "recording_median_hz": {
+    "meter_hz": 673,
+    "spectrum_period_hz": 698,
+    "yin_hz": 689
+   },
+   "recording_mean_semitones": {
+    "meter_hz": 7.42,
+    "spectrum_period_hz": 7.9,
+    "yin_hz": 7.59
+   },
+   "meter_bands": {
+    "260-300": 0.0,
+    "300-350": 0.001,
+    "350-400": 0.001,
+    "400-450": 0.001,
+    "450-520": 0.008,
+    "520-600": 0.252,
+    "600-680": 0.334,
+    "680-760": 0.285,
+    "760-860": 0.111,
+    "860-951": 0.008
+   },
+   "share_of_recordings_meter_under_450": 0.0
+  },
+  "around": {
+   "recordings": 200,
+   "calls": 1385,
+   "meter_against_spectrum_period": {
+    "same": [
+     1109,
+     0.801
+    ],
+    "other": [
+     238,
+     0.172
+    ],
+    "meter reads 2 times": [
+     20,
+     0.014
+    ],
+    "meter reads 3 times": [
+     9,
+     0.006
+    ],
+    "meter reads 1.5 times": [
+     6,
+     0.004
+    ],
+    "meter reads half": [
+     3,
+     0.002
+    ]
+   },
+   "meter_against_yin": {
+    "same": [
+     1136,
+     0.82
+    ],
+    "other": [
+     189,
+     0.136
+    ],
+    "meter reads 1.5 times": [
+     32,
+     0.023
+    ],
+    "meter reads 2 times": [
+     18,
+     0.013
+    ],
+    "meter reads 3 times": [
+     7,
+     0.005
+    ],
+    "meter reads half": [
+     3,
+     0.002
+    ]
+   },
+   "recording_median_hz": {
+    "meter_hz": 657,
+    "spectrum_period_hz": 667,
+    "yin_hz": 666
+   },
+   "recording_mean_semitones": {
+    "meter_hz": 6.63,
+    "spectrum_period_hz": 7.06,
+    "yin_hz": 6.76
+   },
+   "meter_bands": {
+    "260-300": 0.0,
+    "300-350": 0.001,
+    "350-400": 0.002,
+    "400-450": 0.001,
+    "450-520": 0.036,
+    "520-600": 0.282,
+    "600-680": 0.326,
+    "680-760": 0.287,
+    "760-860": 0.059,
+    "860-951": 0.006
+   },
+   "share_of_recordings_meter_under_450": 0.005
+  }
+ },
+ "two_lumps": {
+  "recordings_under_600": {
+   "n": 64,
+   "median_hz": 348,
+   "semitones_from_american_middle": -11.0
+  },
+  "recordings_at_600_or_more": {
+   "n": 30,
+   "median_hz": 787,
+   "semitones_from_american_middle": 3.1
+  },
+  "recordings_above_the_american_middle": 29,
+  "people": 40,
+  "people_with_a_recording_at_600_or_more": 15,
+  "people_with_recordings_on_both_sides": 10,
+  "calls_whose_spectrum_period_could_be_read": 565,
+  "of_those_under_300_hz": 0.221,
+  "of_those_under_450_hz": 0.922,
+  "spectrum_period_of_those_hz_quartiles": [
+   306,
+   332,
+   364
+  ]
+ },
+ "comparison_group": {
+  "xeno_canto_east_people": 34,
+  "xeno_canto_east_hz_10th_50th_90th": [
+   586,
+   658,
+   723
+  ],
+  "sample_east_people": 2262,
+  "sample_east_hz_10th_50th_90th": [
+   570,
+   658,
+   749
+  ]
+ },
+ "meter_by_the_spacing_the_spectrum_shows": {
+  "150-260": {
+   "calls": 24,
+   "meter_agrees": 0.0,
+   "meter_reads_3_times": 0.79
+  },
+  "260-300": {
+   "calls": 101,
+   "meter_agrees": 0.31,
+   "meter_reads_3_times": 0.58
+  },
+  "300-330": {
+   "calls": 143,
+   "meter_agrees": 0.7,
+   "meter_reads_3_times": 0.19
+  },
+  "330-450": {
+   "calls": 253,
+   "meter_agrees": 0.92,
+   "meter_reads_3_times": 0.0
+  },
+  "450-950": {
+   "calls": 44,
+   "meter_agrees": 0.7,
+   "meter_reads_3_times": 0.0
+  },
+  "no ripple found": {
+   "calls": 139,
+   "meter_at_600_or_more": 0.77
+  }
+ },
+ "events_that_may_not_be_crow_calls": {
+  "Fish Crow": {
+   "calls": 704,
+   "loudest_partial_outside": 19,
+   "recordings": 94,
+   "recordings_where_most_are_outside": 2,
+   "loudest_partial_hz_quartiles": [
+    1400,
+    1494,
+    1604
+   ]
+  },
+  "American Crow": {
+   "calls": 928,
+   "loudest_partial_outside": 33,
+   "recordings": 90,
+   "recordings_where_most_are_outside": 2,
+   "loudest_partial_hz_quartiles": [
+    1293,
+    1389,
+    1504
+   ]
+  }
+ }
+}
