@@ -103,3 +103,15 @@ def test_two_replies_and_ties():
         for t in kind:
             assert all(len(x) == 14 and sum(x) >= len(t["delays"]) for x in t["all"])
             assert all(100000 <= v <= 800000 for x in t["delays"] for v in x)
+
+
+def test_matched_parent_rates_and_onsets():
+    v = f.primate_notes.tables()
+    rows = v["cases"]
+    assert len(rows) == 819 and sum(len(c["choices"]) for c in rows) == 10117
+    case = rows[9]
+    dt, width, gap = case["choices"][0]
+    assert dt + width + case["off"] + gap == 0
+    assert all(0 <= t < 10000 for c in rows for a in [c["real"], *c["choices"]] for t in a[2:])
+    assert [g["animals"] for g in v["groups"]] == [21, 10, 10, 27]
+    assert [s["real_n"] for s in v["shifts"]] == [[32952, 884]] * 3

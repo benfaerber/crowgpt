@@ -129,6 +129,39 @@ async function exercise(page) {
   assert.deepEqual(diagnostic.all[0],{summary:["13 / 13","12 / 13","60.0%"],decisions:[414,107,286]});
   assert.equal(diagnostic.all[1].summary[2],"44.8%");
   assert.equal(diagnostic.all[1].decisions.reduce((a,b)=>a+b),153);
+  await show("marmosets");
+  const primates=await page.evaluate(()=>{
+    const q=id=>document.getElementById(id);
+    const run=(id,outcome)=>[...q(id).children].map(b=>{b.click();return q(outcome).textContent;});
+    const values=[...q("pa-groups").children].map(b=>{
+      b.click();q("pa-ten").click();const ten=q("pa-diff").textContent;
+      q("pa-five").click();
+      if(q("pa-all").tBodies[0].rows.length!==20)throw Error("Incomplete response curve");
+      return [q("pa-diff").textContent,ten];
+    });
+    q("pa-groups").firstElementChild.click();
+    const gaps=run("sh-clock","sh-diff");q("sh-clock").firstElementChild.click();
+    const matches=run("mi-rules","mi-diff");
+    q("mi-example").click();
+    if(!q("mi-which").textContent.includes("itself"))throw Error("Lost overlapping control");
+    q("mi-rules").firstElementChild.click();
+    const lines=q("mi-case");
+    const cases=lines.length;
+    let pairs=0;
+    for(let i=0;i<cases;i++) {
+      lines.selectedIndex=i;
+      lines.dispatchEvent(new Event("change"));
+      const matches=q("mi-control");
+      pairs+=matches.length;
+      matches.selectedIndex=matches.length-1;
+      matches.dispatchEvent(new Event("change"));
+      if(!q("mi-intervals").querySelector("rect"))throw Error("Missing timeline");
+    }
+    lines.selectedIndex=9;lines.dispatchEvent(new Event("change"));
+    return {values,gaps,matches,cases,pairs};
+  });
+  assert.deepEqual(primates,{values:[["−7.79","−0.73"],["−4.86","+0.02"],["−2.06","−0.99"],["+0.77","+0.16"]],
+    gaps:["−1.17","−6.73","−7.91"],matches:["−0.47","−6.53","+0.82","+1.63"],cases:819,pairs:10117});
   await show("whales");
   assert.equal(await id("wv-case").locator("option").count(),465);
   const wv = await page.evaluate(()=>{
@@ -255,9 +288,18 @@ async function exercise(page) {
   for (const width of [1280,961,921,791,741,631,521,520,396,390,320]) {
     await page.setViewportSize({width,height:840});
     await page.emulateMedia({colorScheme:width===390?"dark":"light"});
-    for (const s of ["jays","magpies","bats","elephants","whales","finches","rooks"]) {
+    for (const s of ["jays","magpies","bats","elephants","whales","marmosets","finches","rooks"]) {
       await show(s);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),s+" overflow at "+width);
+      if(s==="marmosets"){
+        assert(await page.evaluate(()=>["mi-intervals","pa-curve"].every(id=>{
+          const plot=document.getElementById(id),b=plot.getBoundingClientRect();
+          return [...plot.querySelectorAll("text")].every(t=>{
+            const x=t.getBoundingClientRect();
+            return x.left>=b.left-1 && x.right<=b.right+1;
+          });
+        })),"Primate plot width at "+width);
+      }
       if (s==="finches"){
         await id("fn-bins").evaluate(t=>t.parentElement.open=true);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"Bin table overflow at "+width);
@@ -277,6 +319,10 @@ async function exercise(page) {
   await page.reload();
   await id("finches").waitFor({state:"visible"});
   assert.equal(await id("fn-hits").textContent(),"15 / 15");
+  await page.goto(url+"#same-phase");
+  await page.reload();
+  await id("marmosets").waitFor({state:"visible"});
+  assert.equal(await id("mi-case").locator("option").count(),819);
   await page.goto(url+"#magpies");
   await page.reload();
   await id("magpies").waitFor({state:"visible"});

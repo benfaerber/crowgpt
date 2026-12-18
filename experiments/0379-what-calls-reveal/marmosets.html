@@ -1,0 +1,102 @@
+<div id="marmosets" class="volume" hidden>
+  <nav class="jump small" aria-label="Marmosets"><a href="#pause">A short pause</a><a href="#interruptions">Shift the clock</a><a href="#same-phase">Match a call</a></nav>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Common marmosets &nbsp; / &nbsp; Two studies</div>
+      <h1>What silence can tell us</h1>
+      <p>A marmoset often pauses after another starts a call. But it also tends to pause after its own call. Separating those two effects changes what we can say about a parent who falls silent when a youngster interrupts.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Paired recordings</span><b>963</b><span>Matched exchanges from 21 animals with enough observations</span></div>
+  </section>
+  <section class="chapter" id="pause">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; Measure from a partner’s first sound</span><h2>A pause that mostly disappears</h2></div></div>
+    <p class="explain">A finishes calling. B starts 2–5 seconds later. When does A call again? Compare with the same moment after another similar call by A, when B hasn’t started yet. Move the time limit to see how much of the early gap remains.</p>
+    <div id="pa-groups" class="buttons" role="group" aria-label="Choose who A and B are">
+      <button>Paired animals</button><button>Parent listening</button><button>Siblings</button><button>Unrelated solo tracks</button>
+    </div>
+    <div class="audio-panel">
+      <div>
+        <div class="clock-control">
+          <label for="pa-time">Time since B began <output id="pa-where" for="pa-time"></output></label>
+          <div class="buttons"><button id="pa-five">5 s</button><button id="pa-ten">10 s</button></div>
+        </div>
+        <input type="range" id="pa-time" min="1" max="20" step="1" value="10">
+        <div class="legend small"><span><i></i>B started</span><span><i class="fn-dash"></i>B hadn’t started yet</span></div>
+        <svg class="note-trace" id="pa-curve" role="img" aria-label="Cumulative probability of A starting again, with and without a partner onset"></svg>
+        <p id="pa-case" class="small"></p>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow">Difference in restarts</div>
+        <div class="total"><span class="number" id="pa-diff"></span><span>percentage<br>points</span></div>
+        <table id="pa-values"><thead><tr><th>Moment</th><th>A restarted</th></tr></thead><tbody></tbody></table>
+        <p id="pa-insight"></p>
+        <p id="pa-foot" class="small"></p>
+      </div>
+    </div>
+    <details><summary>How are the two moments matched?</summary>
+      <p>Compare A calls in the same recording, 20–300 seconds apart and within 300 ms of the same duration. Use exactly the same lag from A’s end, without any additional starts in between. B can still begin later in the comparison. Count every A restart, including overlaps, at most once per exchange.</p>
+      <p>Average all controls for each exchange, then exchanges per animal and animals equally. Require ten matched exchanges. For parents we use the adult role within each of five twin cohorts. The same two parental pairs recur. This differs from weighting the offspring as in the two panels below.</p>
+      <p>The first group tests a pattern seen in family records on a separate set of pairs. Earlier work already reported that marmosets avoid overlaps and pause after their own calls. These comparisons cannot tell us that an animal had planned a call and delayed it. A longer partner call also failed to predict a consistent extra delay across groups.</p>
+      <table id="pa-all"><thead><tr><th>Seconds</th><th>After B</th><th>Matched</th><th>Gap (pp)</th></tr></thead><tbody></tbody></table>
+    </details>
+  </section>
+  <section class="chapter" id="interruptions">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; Parents and ten young marmosets</span><h2>Does a parent ignore an interruption?</h2></div></div>
+    <p class="explain">A parent rarely starts again right after a youngster interrupts. Now move every call from the youngster by 15–60 seconds, leaving the parent’s calls in place. We still see a gap, even though the two sides are out of sync.</p>
+    <div class="buttons" id="sh-clock" role="group" aria-label="Time measured from the end of the youngster’s call">
+      <button>First 5 seconds</button><button>Next 5 seconds</button><button>Full 10 seconds</button>
+    </div>
+    <div class="audio-panel">
+      <div>
+        <div class="legend small"><span><i></i>Other starts</span><span><i class="pa-overlap"></i>Interruptions</span></div>
+        <div id="sh-chances"></div>
+        <p class="small" id="sh-counts"></p>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow">Gap left after shifting</div>
+        <div class="total"><span class="number" id="sh-diff"></span><span>percentage<br>points</span></div>
+        <p id="sh-read"></p>
+        <p class="small">Time starts when the youngster finishes. An interruption selects a parent who was already calling, which by itself predicts a pause.</p>
+      </div>
+    </div>
+    <details><summary>Why the shifted result needs another check</summary>
+      <p>Sliding the youngster’s sequence changes which adult calls get interrupted. Across 9,999 sets of shifts there were 2,852 interruptions on average, compared with 884 on the real clock. It also disrupts responses to well-timed calls. A remaining gap is ambiguous.</p>
+      <p>Intervals run from first onset to final pulse, including any gap. The recordings have a minute of guard time at each end, plus ten seconds of follow-up. Calculate a rate for each youngster, then average equally. The original study used normalized time histograms. These are separate comparisons.</p>
+    </details>
+  </section>
+  <section class="chapter" id="same-phase">
+    <div class="section-title"><div><span class="eyebrow">03 &nbsp; Inspect 819 real interruptions</span><h2>Compare the parent at the same moment</h2></div></div>
+    <p class="explain">This time compare interrupted calls with other calls by the same parent. Lay a copy of the youngster’s interval over each comparison, at precisely the same time relative to the parent’s last pulse. Count new parent starts within ten seconds after that interval ends.</p>
+    <div class="buttons" id="mi-rules" role="group" aria-label="Choose comparison calls">
+      <button>All matches</button><button>Nearest</button><button>All · ≥20 s apart</button><button>Nearest · ≥20 s apart</button>
+    </div>
+    <div class="audio-panel">
+      <div>
+        <div class="mi-select">
+          <label>Interruption<select id="mi-case"></select></label>
+          <label>Comparison<select id="mi-control"></select></label>
+        </div>
+        <svg class="note-trace" id="mi-intervals" role="img" aria-label="Actual interruption and a comparison call aligned on the parent’s final end"></svg>
+        <div class="legend small"><span><i></i>Parent</span><span><i class="pa-overlap"></i>Youngster</span><span><i class="pa-copy"></i>Placed interval</span></div>
+        <p id="mi-which" class="small" aria-live="polite"></p>
+        <button class="text-action" id="mi-example">Show when a case counts itself</button>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow" id="mi-support"></div>
+        <div class="total"><span class="number" id="mi-diff"></span><span>percentage<br>points</span></div>
+        <table id="mi-results"><thead><tr><th>Across cases</th><th>Returned by 10 s</th></tr></thead><tbody></tbody></table>
+        <p id="mi-text"></p>
+        <p class="small">Choosing an example updates the timeline. The rates use every eligible interruption under the selected rule.</p>
+      </div>
+    </div>
+    <details><summary>Why the nearest call can mislead</summary>
+      <p>Where a control occurs just before the interruption, the interrupted parent call can fall inside the comparison window. That one start is the only return in 14.3% of nearest controls, weighting each youngster equally. Even fictitious interruptions produced a 3.1 point deficit with this rule.</p>
+      <p>We kept first interruptions with unambiguous timing. There were 867 eligible cases and 819 with matches. The comparison requires the same number of pulses, duration within 300 ms and a start within five minutes in the same recording. The control has no interruption during the parent call. It can contain a later youngster call.</p>
+      <p>Count the proportion of controls with a return for each interruption. Then average within each youngster and across youngsters. The timeline shows call boundaries, including gaps between pulses. Only parent starts counted in the response are marked. Matching final call structure can select on the very behavior under study. A small difference does not prove that a parent gives no feedback.</p>
+    </details>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0420–0429</span></div>
+    <p>These analyses reuse published call times. Timing alone cannot tell us whether a parent intended to correct a youngster.</p>
+    <div class="sources" id="sources-marmosets"></div>
+  </footer>
+</div>

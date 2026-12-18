@@ -8,7 +8,7 @@ two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Six results worth testing again
+## Seven results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -53,6 +53,16 @@ links in the local copy are optional. Use headphones indoors.
    to see the mistakes. With two passive playbacks the evidence
    is much weaker.
 
+7. **What does a pause mean?** In paired marmosets the first
+   animal started again 7.79 percentage points less often within
+   five seconds of the second starting, compared with matched
+   moments. By ten seconds the difference was 0.73 points. Try
+   the same comparison with recordings of animals alone. Then
+   [inspect a parent’s interruption](../../data/experiments/0379-what-calls-reveal/index.html#same-phase)
+   and see why the choice of comparison matters. In Case 10 the
+   interrupted call itself gets counted as a return in the nearest
+   control.
+
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
 finding here identifies a translated utterance, a causal effect of a
@@ -76,6 +86,9 @@ specific call or a classifier ready to run on an unfamiliar crow.
 | Does a second call change the effect? | [Shared schedules](../0406-shared-schedules/), [random](../0407-the-second-call/), [natural](../0408-pairs-on-replay/), [relative timing](../0409-moving-the-answer/) | Later replies merit testing, total effect inconclusive |
 | Can both sides adjust? | [Long recordings](../0410-time-to-evidence/), [body sensors](../0411-on-the-bird/), [flocks](../0412-in-a-flock/), [other birds](../0413-first-in-the-flock/), [recent history](../0414-already-calling/) | A responsive model can also pass, and the rule missed many short windows |
 | Can we name a listener? | [Rank 21](../0415-which-bird-is-listening/), [controls](../0416-listener-controls/), [one opening](../0417-one-call-two-answers/), [shared timing](../0418-shared-grid/), [sound vs silence](../0419-which-start-followed-sound/) | Only two comparisons between playback listeners on the same natural sequence |
+| Do reply profiles transfer in primates? | [Trios](../0420-pairs-to-trios/), [twins](../0421-twins/), [parent](../0422-which-parent/), [pulse count](../0423-one-more-pulse/) | Listener profiles changed with the partner |
+| What if a parent goes quiet? | [Shift](../0424-after-an-interruption/), [match](../0425-same-point-in-the-call/), [nearest control](../0426-when-the-control-hears-the-case/), [call end](../0427-around-the-final-pulse/) | Conditioning on call structure and recent history changes the comparison |
+| Can another animal delay a restart? | [Pairs and independent solo tracks](../0428-delaying-the-next-turn/), [duration](../0429-the-length-of-a-turn/) | A temporary dip in pairs was much weaker in sibling recordings |
 | Do other clocks work better? | [Jackdaw departures](../0376-five-minutes-to-flight/README.md) | The audio trend did little at matched times |
 
 ## Reproduce
@@ -106,7 +119,7 @@ reconstructs the finch histograms using aggregate bin counts and
 weighted comparison times. It checks the jay predictions, magpie
 trials and elephant measurements against their source tables. It
 recomputes bat timing decisions before choosing the examples. The
-output and screenshots stay in the ignored experiment directory.
+marmoset chapter reconstructs all 819 matched interruptions with\n10,117 comparisons and checks the independent response curves.\nThe output and screenshots stay in the ignored experiment directory.
 
 ## What changed
 

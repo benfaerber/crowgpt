@@ -19,6 +19,7 @@ import jays
 import listener_notes
 import mammals
 import numpy as np
+import primate_notes
 import replies
 import whales
 from ledger import OUT as ROOK
@@ -130,7 +131,7 @@ def surround(base, extra):
     nav = (HERE / "chapters.html").read_text()
     assert nav.count("<!-- rooks -->") == 1
     nav = nav.replace("<!-- rooks -->", body)
-    for part in ("finches", "listeners"):
+    for part in ("finches", "listeners", "marmosets"):
         marker = f"<!-- {part} -->"
         assert nav.count(marker) == 1
         nav = nav.replace(marker, (HERE / f"{part}.html").read_text())
@@ -146,7 +147,10 @@ def surround(base, extra):
         + "\n"
         + (HERE / "whales.js").read_text()
         + "\n"
-        + "\n".join((HERE / f"{name}.js").read_text() for name in ("finches", "note_tools", "listeners"))
+        + "\n".join(
+            (HERE / f"{name}.js").read_text()
+            for name in ("finches", "note_tools", "listeners", "marmosets")
+        )
         + "\n</script>\n</body>\n</html>\n"
     )
 
@@ -174,6 +178,7 @@ def page():
         "whales": whales.tables(),
         "finches": finch_notes.tables(),
         "listeners": listener_notes.tables(),
+        "primate": primate_notes.tables(),
         "credits": credits,
     }
     return surround(assemble(graph), extra)

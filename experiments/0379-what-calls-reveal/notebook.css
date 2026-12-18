@@ -286,3 +286,56 @@ tr.dim td {color:var(--muted)}
  #id-board button {font-size:14px}
  #listeners .total {gap:10px}
 }
+
+/* Marmoset interruption and later control calls */
+#marmosets .intro {padding-top:26px}
+#marmosets .audio-panel {align-items:start}
+#marmosets .audio-panel>div {min-width:0}
+#marmosets .ranking {border-radius:7px;padding:25px}
+#marmosets .total {margin:12px 0;line-height:1.3}
+#marmosets .ranking .small {margin-top:14px}
+#marmosets .legend i {display:inline-block;width:15px;height:10px;margin-right:7px;background:var(--mate)}
+#marmosets .legend .fn-dash {background:transparent;width:22px;height:4px;border-top:2px dashed var(--miss)}
+#marmosets .legend .pa-overlap {background:var(--miss)}
+#marmosets .legend .pa-copy {background:transparent;border:1.5px dashed var(--miss)}
+#pa-time {accent-color:var(--mate);width:100%;margin:9px 0 0;min-height:36px;cursor:pointer}
+#pa-where {font:27px var(--display);color:var(--mate)}
+#pa-curve {height:268px}
+#mi-intervals {height:255px}
+#pa-all {max-width:650px}
+#sh-chances {margin:5px 0 18px;display:grid;gap:22px}
+.sh-row {display:grid;grid-template-columns:minmax(0,1fr) 85px;gap:8px 12px;align-items:center}
+.sh-row>span {text-align:right}
+.sh-row .track {height:15px}
+.sh-row b {background:var(--mate)}
+.sh-row .track:nth-child(5) b {background:var(--miss)}
+.mi-select {display:flex;gap:10px 22px;flex-wrap:wrap;margin:0 0 18px}
+.mi-select label {display:grid;gap:5px;max-width:100%}
+@media(max-width:1130px) {
+ header .issue {display:none}
+ #volumes {gap:16px}
+}
+@media(max-width:900px) {
+ header {flex-wrap:wrap;gap:9px;justify-content:center;padding:12px 0 0}
+ #volumes {width:100%;justify-content:space-between;margin:0;gap:5px;flex-wrap:wrap}
+ #marmosets .audio-panel {grid-template-columns:minmax(0,1fr)}
+ #marmosets .ranking {padding:20px}
+}
+@media(max-width:650px) {
+ #volumes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;gap:0 5px}
+ #volumes a {padding:9px 0;text-align:center;font-size:14px}
+ #marmosets .jump {justify-content:start;gap:8px 14px}
+ #marmosets .number {font-size:40px}
+ #marmosets .buttons button {font-size:14px;min-height:44px;padding:9px 13px}
+ #marmosets .ranking {padding:16px}
+ #marmosets .legend {gap:7px 13px}
+ #marmosets .total {gap:13px}
+ #marmosets .ranking td,#marmosets .ranking th,#pa-all td,#pa-all th {font-size:14px}
+ .mi-select {gap:9px}
+}
+@media(max-width:370px) {
+ #volumes a {font-size:13px}
+ #marmosets .ranking td,#marmosets .ranking th,#pa-all td,#pa-all th {font-size:13px}
+ #marmosets .legend {font-size:13px}
+ #marmosets .number {font-size:35px}
+}
