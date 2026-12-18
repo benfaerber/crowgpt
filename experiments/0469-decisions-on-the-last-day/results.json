@@ -1,0 +1,236 @@
+{
+ "birds": 12,
+ "dates": 242,
+ "empty_dates": 3,
+ "files": 249,
+ "tiny": 5,
+ "extra_trials": 5531,
+ "extra_outside_group": [
+  11263,
+  12531
+ ],
+ "earlier_matches": 2342,
+ "summary": {
+  "raw": 171352,
+  "accepted": 132938,
+  "close": 37071,
+  "stuck": 1343,
+  "last": 73329,
+  "disputed_trials": 787,
+  "disputed_days": 1,
+  "wrong_target_flag": 241
+ },
+ "checks": 262,
+ "diffs": [],
+ "fisher": {
+  "less": 127,
+  "two-sided": 128,
+  "less_AG": 2,
+  "less_DI": 1,
+  "two-sided_DI": 1,
+  "two-sided_AG": 1,
+  "less_NE": 1,
+  "two-sided_NE": 1
+ },
+ "design": {
+  "last": {
+   "target": {
+    "voices": 49,
+    "labels": 8580,
+    "first_for_bird": 4908,
+    "stem": {
+     "labels": 8580,
+     "shared": 1802,
+     "shared_trials": 6143,
+     "shared_4": 136,
+     "max_birds": 11,
+     "presentations": 14245
+    },
+    "voice": {
+     "labels": 191,
+     "shared": 189,
+     "shared_trials": 14231,
+     "shared_4": 173,
+     "max_birds": 12,
+     "presentations": 14245
+    },
+    "type": {
+     "labels": 11,
+     "shared": 11,
+     "shared_trials": 14245,
+     "shared_4": 11,
+     "max_birds": 12,
+     "presentations": 14245
+    }
+   },
+   "foil": {
+    "voices": 49,
+    "labels": 26812,
+    "first_for_bird": 33630,
+    "stem": {
+     "labels": 48902,
+     "shared": 6439,
+     "shared_trials": 15823,
+     "shared_4": 588,
+     "max_birds": 9,
+     "presentations": 59084
+    },
+    "voice": {
+     "labels": 1918,
+     "shared": 1910,
+     "shared_trials": 59051,
+     "shared_4": 1760,
+     "max_birds": 12,
+     "presentations": 59084
+    },
+    "type": {
+     "labels": 110,
+     "shared": 110,
+     "shared_trials": 59084,
+     "shared_4": 110,
+     "max_birds": 12,
+     "presentations": 59084
+    }
+   }
+  },
+  "all": {
+   "target": {
+    "voices": 49,
+    "labels": 10042,
+    "first_for_bird": 10001,
+    "stem": {
+     "labels": 10042,
+     "shared": 2163,
+     "shared_trials": 11751,
+     "shared_4": 259,
+     "max_birds": 12,
+     "presentations": 25214
+    },
+    "voice": {
+     "labels": 191,
+     "shared": 189,
+     "shared_trials": 25193,
+     "shared_4": 173,
+     "max_birds": 12,
+     "presentations": 25214
+    },
+    "type": {
+     "labels": 11,
+     "shared": 11,
+     "shared_trials": 25214,
+     "shared_4": 11,
+     "max_birds": 12,
+     "presentations": 25214
+    }
+   },
+   "foil": {
+    "voices": 49,
+    "labels": 33388,
+    "first_for_bird": 66478,
+    "stem": {
+     "labels": 67416,
+     "shared": 10497,
+     "shared_trials": 35999,
+     "shared_4": 1141,
+     "max_birds": 10,
+     "presentations": 107220
+    },
+    "voice": {
+     "labels": 1918,
+     "shared": 1912,
+     "shared_trials": 107187,
+     "shared_4": 1779,
+     "max_birds": 12,
+     "presentations": 107220
+    },
+    "type": {
+     "labels": 110,
+     "shared": 110,
+     "shared_trials": 107220,
+     "shared_4": 110,
+     "max_birds": 12,
+     "presentations": 107220
+    }
+   }
+  },
+  "first": {
+   "target": {
+    "voices": 49,
+    "labels": 8501,
+    "first_for_bird": 10001,
+    "stem": {
+     "labels": 8501,
+     "shared": 1290,
+     "shared_trials": 2790,
+     "shared_4": 29,
+     "max_birds": 4,
+     "presentations": 10001
+    },
+    "voice": {
+     "labels": 191,
+     "shared": 187,
+     "shared_trials": 9979,
+     "shared_4": 164,
+     "max_birds": 12,
+     "presentations": 10001
+    },
+    "type": {
+     "labels": 11,
+     "shared": 11,
+     "shared_trials": 10001,
+     "shared_4": 11,
+     "max_birds": 12,
+     "presentations": 10001
+    }
+   },
+   "foil": {
+    "voices": 49,
+    "labels": 32371,
+    "first_for_bird": 66478,
+    "stem": {
+     "labels": 59389,
+     "shared": 6399,
+     "shared_trials": 13488,
+     "shared_4": 53,
+     "max_birds": 4,
+     "presentations": 66478
+    },
+    "voice": {
+     "labels": 1912,
+     "shared": 1874,
+     "shared_trials": 66337,
+     "shared_4": 1644,
+     "max_birds": 12,
+     "presentations": 66478
+    },
+    "type": {
+     "labels": 110,
+     "shared": 110,
+     "shared_trials": 66478,
+     "shared_4": 110,
+     "max_birds": 12,
+     "presentations": 66478
+    }
+   }
+  }
+ },
+ "box_coverage": {
+  "labels": 38081,
+  "shared": 18404,
+  "shared_trials": 136539,
+  "shared_4": 3941,
+  "max_birds": 4,
+  "presentations": 171352
+ },
+ "boxes": 4,
+ "voices": 49,
+ "unique_stems": 38081,
+ "listeners_by_label": {
+  "labels": 38081,
+  "shared": 22151,
+  "shared_trials": 149257,
+  "shared_4": 8637,
+  "max_birds": 12,
+  "presentations": 171352
+ }
+}
