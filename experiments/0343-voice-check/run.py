@@ -19,7 +19,6 @@ import numpy as np
 from crowgpt.progress import Run
 from rooks import SECOND, features, load, score
 from voice import (
-    HERE,
     OUT,
     counts,
     crossfit,
