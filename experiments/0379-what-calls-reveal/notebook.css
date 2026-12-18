@@ -339,3 +339,71 @@ tr.dim td {color:var(--muted)}
  #marmosets .legend {font-size:13px}
  #marmosets .number {font-size:35px}
 }
+/* Named flocks and one selected exchange */
+#crows .intro {padding-top:28px}
+#crows .audio-panel,#exchange .audio-panel {align-items:start}
+#crows .ranking,#exchange .ranking {border-radius:7px}
+.cr-choice {display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.cr-choice .text-action {margin:0}
+#cr-birds button:disabled {cursor:default}
+#cr-board {display:grid;grid-template-columns:70px repeat(2,minmax(0,1fr));gap:6px;align-items:center;text-align:center;font-size:15px;margin:22px 0 13px}
+#cr-board b,#cr-board span:nth-child(3n+1){text-align:left}
+#cr-board button,#ra-ratios button {border-radius:5px;min-height:44px;background:var(--panel)}
+#cr-board .hit {background:var(--wash)}
+#cr-board .miss {background:color-mix(in srgb,var(--miss) 9%,var(--panel))}
+#cr-board button[aria-pressed=true],#ra-ratios button[aria-pressed=true] {box-shadow:inset 0 0 0 2px var(--ink);font-weight:700}
+#cr-board button:hover,#ra-ratios button:hover {text-decoration:underline;text-underline-offset:3px}
+#cr-all,#ra-explain,#exchange .ranking>p {margin-top:18px}
+#ra-explain {margin-bottom:14px}
+#ra-limit,#ex-cut {width:100%;margin:5px 0;accent-color:var(--mate);min-height:35px;cursor:pointer}
+#ra-value,#ex-value {font:26px var(--display);color:var(--mate);padding-left:6px}
+#ra-ratios {display:grid;gap:5px;margin:15px 0}
+#ra-ratios button {display:grid;grid-template-columns:56px 1fr 58px 65px;gap:8px;padding:7px 12px;align-items:center;font-size:15px;text-align:right}
+#ra-ratios button span:first-child{text-align:left}
+#ra-ratios .hit .track b{background:var(--mate)}
+#ra-ratios .track {position:relative}
+#ra-ratios .track:after {content:"";position:absolute;height:21px;left:var(--cut);top:-6px;border-left:1.5px solid var(--ink)}
+#ex-view {aspect-ratio:5.3}
+#ex-lines {position:absolute;inset:auto 0 8px;height:8px}
+#ex-lines i {position:absolute;display:block;height:100%;background:#fff6ca}
+#ex-lines i.second {background:#69d9c3;top:-11px}
+#ex-playhead {position:absolute;top:0;bottom:0;background:white;width:2px}
+#ex-player {flex:1;min-width:min(270px,100%);width:100%}
+#exchange .text-action {margin:0}
+#ex-now {font-size:15px;margin:12px 0}
+#ex-calls {display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:4px}
+#ex-calls button {display:grid;background:var(--panel);padding:6px 2px 9px;font-size:17px;gap:4px;border-radius:4px;color:var(--mate)}
+#ex-calls button span {font-size:13px;color:var(--muted)}
+#ex-calls button b {color:var(--ink)}
+#ex-calls button.miss strong {text-decoration:underline;text-underline-offset:3px;color:var(--miss)}
+#ex-calls button.now,#ex-calls button:hover {box-shadow:inset 0 0 0 2px var(--mate);background:var(--wash)}
+#ex-key {display:block;font-size:15px;color:var(--muted);padding:0 0 8px}
+#ex-scatter {margin:5px 0 20px}
+#ex-scatter>div {display:grid;grid-template-columns:65px 1fr;align-items:center;font-size:16px}
+#ex-scatter>div>div {position:relative;height:45px;background:linear-gradient(90deg,var(--wash) 0 var(--cutoff),var(--panel) var(--cutoff))}
+#ex-scatter>div>div:after {content:"";position:absolute;left:var(--cutoff);top:0;bottom:0;border-left:1.5px solid var(--ink)}
+#ex-scatter i {position:absolute;transform:translate(-50%,-50%);width:10px;height:10px;border-radius:50%;background:var(--mate)}
+#ex-scatter>div+div i {background:var(--miss);border-radius:1px}
+@media(max-width:1000px){header .issue {display:none} #volumes {gap:11px}}
+@media(max-width:920px){
+ #exchange .audio-panel,#crows .audio-panel {grid-template-columns:minmax(0,1fr)}
+ #ex-calls {grid-template-columns:repeat(9,minmax(0,1fr))}
+ #ex-view {aspect-ratio:3.7}
+}
+@media(max-width:740px){
+ #crows .ranking,#exchange .ranking {padding:20px 14px}
+ #cr-board {font-size:14px;grid-template-columns:59px 1fr 1fr}
+ #ra-ratios button {grid-template-columns:44px 1fr 49px 55px;font-size:14px;gap:5px;padding:8px}
+ #ex-view {aspect-ratio:3}
+ .jump {flex-wrap:wrap;gap:6px 12px}
+ #exchange .transport label {font-size:14px;gap:5px}
+ #cr-counts td,#cr-counts th,#ra-rates td {font-size:14px}
+}
+@media(max-width:650px){#volumes {grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px} #volumes a {padding:7px 0}}
+@media(max-width:400px){
+ #ex-calls {grid-template-columns:repeat(6,minmax(0,1fr))}
+ #crows .number,#exchange .number {font-size:40px}
+ #crows .total,#exchange .total {gap:12px}
+ .cr-choice {gap:10px}
+ #ex-scatter>div {grid-template-columns:58px 1fr;font-size:14px}
+}

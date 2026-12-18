@@ -13,6 +13,7 @@ from ledger import DATA, assemble, build  # isort: skip
 import json
 from urllib.parse import urlsplit
 
+import crow_notes
 import encounters
 import finch_notes
 import jays
@@ -130,8 +131,9 @@ def surround(base, extra):
     head = head.replace("</style>", (HERE / "notebook.css").read_text() + "\n</style>")
     nav = (HERE / "chapters.html").read_text()
     assert nav.count("<!-- rooks -->") == 1
-    nav = nav.replace("<!-- rooks -->", body)
-    for part in ("finches", "listeners", "marmosets"):
+    assert body.count("<footer>") == 1
+    nav = nav.replace("<!-- rooks -->", body.replace("<footer>", "<!-- exchange -->\n<footer>"))
+    for part in ("crows", "exchange", "finches", "listeners", "marmosets"):
         marker = f"<!-- {part} -->"
         assert nav.count(marker) == 1
         nav = nav.replace(marker, (HERE / f"{part}.html").read_text())
@@ -149,7 +151,7 @@ def surround(base, extra):
         + "\n"
         + "\n".join(
             (HERE / f"{name}.js").read_text()
-            for name in ("finches", "note_tools", "listeners", "marmosets")
+            for name in ("finches", "note_tools", "listeners", "marmosets", "corvids")
         )
         + "\n</script>\n</body>\n</html>\n"
     )
@@ -166,6 +168,9 @@ def page():
         json.loads((ROOK / "credits.json").read_text()) if (ROOK / "credits.json").exists() else []
     )
     extra = {
+        "crow": crow_notes.absent(),
+        "ravens": crow_notes.rivals(),
+        "exchange": crow_notes.exchange(files),
         "jay": jay_series(),
         "timing": chattering(),
         "predator": presentations(),

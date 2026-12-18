@@ -2,13 +2,13 @@
 
 [Open the local interactive notebook](../../data/experiments/0379-what-calls-reveal/index.html)
 in a browser. It works offline. The file contains all data needed to
-operate the controls, five rook excerpts, four slowed bat excerpts and a sonification of
+operate the controls, six rook excerpts, four slowed bat excerpts and a sonification of
 the measured starts of sperm whale click groups. The latter uses
 two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Seven results worth testing again
+## Ten results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -63,6 +63,25 @@ links in the local copy are optional. Use headphones indoors.
    interrupted call itself gets counted as a return in the nearest
    control.
 
+8. **Who’s missing?** [Select three crows](../../data/experiments/0379-what-calls-reveal/index.html#absence)
+   that stayed for both conditions. The direction of change
+   in their combined count separated all 11 trials. Counting
+   rank 2 alone gives three false alarms. The paired comparison
+   was planned and the single-trial rule was noticed afterwards.
+   The birds come from just two flocks.
+
+9. **What did the audience have in common?** In six pairs
+   of ravens under attack, [compare the rate](../../data/experiments/0379-what-calls-reveal/index.html#audience)
+   in two contrasting social settings. A higher rate need
+   not imply more calls. Change the assumed duration limit
+   to see what the study measurements allow.
+
+10. **Which voice is which?** [Listen to an exchange](../../data/experiments/0379-what-calls-reveal/index.html#exchange)
+    selected because of its labels. The winter model ordered
+    all 81 cross-bird comparisons correctly, while naming 12
+    of 18 individual sounds. Move the decision boundary and
+    compare with a second model from other nesting days.
+
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
 finding here identifies a translated utterance, a causal effect of a
@@ -72,6 +91,8 @@ specific call or a classifier ready to run on an unfamiliar crow.
 
 | Question | Analysis | Main limit |
 |---|---|---|
+| Does the audience matter? | [Removal trials](../0437-three-crows/), [measurement error](../0440-counting-errors/), [scolding](../0438-who-speaks-in-company/), [defensive calls](../0439-raven-audience/), [rates](../0441-what-a-rate-hides/) | Small groups and missing exposure time |
+| Do voices carry across contexts? | [Jackdaws](../0430-contact-across-recordings/), [two calls](../0431-two-calls-two-birds/), [winter](../0432-winter-to-the-nest/), [nesting](../0433-around-the-nest-call/), [the exchange](../0434-two-nesting-females/) | Strong on a selected pair and much weaker on new types of calls |
 | Is the partner link robust? | [Timing](../0340-social-timing/README.md), [five-second control](../0341-within-five-seconds/README.md), [spatial check](../0364-across-the-array/README.md) | Two captive colonies, shared locations and observer recognition |
 | Can a model identify the callers? | [Continuous](../0356-continuous-rooks/README.md), [screened calls](../0357-audio-confidence/README.md), [learned weights](../0374-hearing-partners/README.md), [new dates](../0358-unheard-dates/), [unknown count](../0399-how-many-rooks/) | Even incorrect links can rank mates highly |
 | Do mixtures help? | [Two voices](../0362-mixture-listener/README.md), [three voices](../0373-third-voice/README.md), [unmarked groups](../0369-find-two-voices/README.md) | Exact counts and boundaries make identification easier |
@@ -114,12 +135,19 @@ chapter links, audio playback, measurements, filtering, percentages
 and eleven screen widths. It checks all 465 swaps, including nine
 from the additional day, and the two sonification speeds. It tests
 all 75 finch decisions, both directions, replay links, window
-changes, source comparisons and the possible-echo control. It also\nrechecks 118 whole-session decisions, both sets of 45 ranks and\n960 shared openings. The anonymous bird numbers refer to the same\n21 candidates throughout the finch chapter. The build
+changes, source comparisons and the possible-echo control. It also
+rechecks 118 whole-session decisions, both sets of 45 ranks and
+960 shared openings. The anonymous bird numbers refer to the same
+21 candidates throughout the finch chapter. The build
 reconstructs the finch histograms using aggregate bin counts and
 weighted comparison times. It checks the jay predictions, magpie
 trials and elephant measurements against their source tables. It
 recomputes bat timing decisions before choosing the examples. The
-marmoset chapter reconstructs all 819 matched interruptions with\n10,117 comparisons and checks the independent response curves.\nThe output and screenshots stay in the ignored experiment directory.
+marmoset chapter reconstructs all 819 matched interruptions with
+10,117 comparisons and checks the independent response curves.
+The crow checks exercise all seven caller subsets, the raven
+duration bounds and both training conditions on the 18 calls.
+The output and screenshots stay in the ignored experiment directory.
 
 ## What changed
 

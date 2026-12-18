@@ -285,10 +285,53 @@ async function exercise(page) {
   assert.deepEqual(await names.locator("tbody tr").nth(2).locator("td").allTextContents(),["Add voice scores","120","75"]);
   assert.match(await page.locator("#tests").textContent(),/90 of the 136/);
   assert.equal(await id("wins").textContent(),"14 / 16");
+  assert.equal(await id("ex-hit").textContent(),"12 / 18");
+  assert.equal(await id("ex-calls").locator("button").count(),18);
+  await id("ex-presets").locator("button").last().click();
+  assert.equal(await id("ex-hit").textContent(),"18 / 18");
+  assert.match(await id("ex-paired").textContent(),/81 of 81/);
+  await id("ex-rule").locator("button").last().click();
+  assert.equal(await id("ex-hit").textContent(),"10 / 18");
+  assert.match(await id("ex-paired").textContent(),/70 of 81/);
+  await id("ex-rule").locator("button").first().click();
+  await id("ex-player").evaluate(a=>{a.muted=true;});
+  await id("ex-speed").selectOption("0.5");
+  await id("ex-calls").locator("button").nth(12).click();
+  await page.waitForFunction(()=>document.getElementById("ex-now").textContent.includes("Call 13"));
+  await page.waitForFunction(()=>document.getElementById("ex-player").paused);
+  await id("ex-whole").click();
+  await page.waitForFunction(()=>!document.getElementById("ex-player").paused);
+  await show("crows");
+  assert(await id("ex-player").evaluate(a=>a.paused));
+  const counts=await page.evaluate(()=>{
+    const q=k=>document.getElementById(k),result=[];
+    for(let m=1;m<8;m++){
+      q("cr-reset").click();
+      [...q("cr-birds").children].forEach((z,i)=>{if(!(m&(1<<i)))z.click();});
+      result.push(parseInt(q("cr-score").textContent));
+      for(const trial of q("cr-board").querySelectorAll("button")){
+        trial.click();
+        const row=q("cr-counts").tBodies[0].rows[3];
+        const net=+row.cells[2].textContent-(+row.cells[1].textContent);
+        if(parseInt(trial.textContent.slice(1).replace("−","-"))!==net) throw Error("Crow day mismatch");
+      }
+    }
+    q("cr-reset").click();
+    return result;
+  });
+  assert.deepEqual(counts,[8,7,9,8,10,8,11]);
+  assert.equal(await id("ra-count").textContent(),"5 / 8");
+  await id("ra-limit").fill("100");
+  assert.equal(await id("ra-count").textContent(),"8 / 8");
+  await id("ra-limit").fill("500");
+  assert.equal(await id("ra-count").textContent(),"2 / 8");
+  await id("ra-limit").fill("200");
+  await id("ra-ratios").locator("button").last().click();
+  assert.match(await id("ra-pair").textContent(),/Pair 6/);
   for (const width of [1280,961,921,791,741,631,521,520,396,390,320]) {
     await page.setViewportSize({width,height:840});
     await page.emulateMedia({colorScheme:width===390?"dark":"light"});
-    for (const s of ["jays","magpies","bats","elephants","whales","marmosets","finches","rooks"]) {
+    for (const s of ["jays","magpies","bats","elephants","whales","marmosets","finches","crows","rooks"]) {
       await show(s);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),s+" overflow at "+width);
       if(s==="marmosets"){
@@ -323,6 +366,14 @@ async function exercise(page) {
   await page.reload();
   await id("marmosets").waitFor({state:"visible"});
   assert.equal(await id("mi-case").locator("option").count(),819);
+  await page.goto(url+"#absence");
+  await page.reload();
+  await id("crows").waitFor({state:"visible"});
+  assert.equal(await id("cr-score").textContent(),"11 / 11");
+  await page.goto(url+"#exchange");
+  await page.reload();
+  await id("rooks").waitFor({state:"visible"});
+  assert.equal(await id("ex-hit").textContent(),"12 / 18");
   await page.goto(url+"#magpies");
   await page.reload();
   await id("magpies").waitFor({state:"visible"});

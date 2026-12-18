@@ -1,0 +1,41 @@
+<section id="exchange" class="chapter">
+  <div class="section-title"><div><span class="eyebrow">04 &nbsp; One pair &nbsp; / &nbsp; Colony B</span><h2>Hear two voices trade places</h2></div></div>
+  <p class="explain">An observer marked 18 calls, switching birds 15 times. Can the sound alone recover the names? Follow the spectrogram or replay a single call. Use headphones indoors, away from birds.</p>
+  <div class="spec" id="ex-view">
+    <img id="ex-picture" alt="Spectrogram of a 14-second exchange. Two runs of calls are separated by a longer gap.">
+    <div class="freq"><span>8 kHz</span><span>4</span><span>0</span></div>
+    <div id="ex-lines"></div><div id="ex-playhead"></div>
+  </div>
+  <div class="transport">
+    <audio id="ex-player" preload="metadata" controls aria-label="Two female rooks, real audio, single microphone"></audio>
+    <button id="ex-whole" class="text-action">Play from start</button>
+    <label for="ex-speed">Speed <select id="ex-speed"><option value="1">1×</option><option value="0.65">0.65×</option><option value="0.5">0.5×</option></select></label>
+  </div>
+  <p id="ex-now"></p>
+  <div id="ex-calls" aria-label="Replay one of the 18 calls" role="group"></div>
+  <div class="audio-panel">
+    <div>
+      <div class="buttons" id="ex-rule" role="group" aria-label="Choose training recordings"><button>Winter calls</button><button>Nesting days</button></div>
+      <p id="ex-desc" class="explain"></p>
+      <label for="ex-cut">Decision threshold <output id="ex-value" for="ex-cut"></output></label>
+      <input id="ex-cut" type="range" min="-9" max="2" value="0" step=".1">
+      <div class="legend small" id="ex-key"></div>
+      <div id="ex-scatter"></div>
+      <div class="buttons" id="ex-presets"><button>Original cutoff</button><button>Fit this example</button></div>
+    </div>
+    <div class="ranking" aria-live="polite">
+      <div class="eyebrow" id="ex-source"></div>
+      <div class="total"><span class="number" id="ex-hit"></span><span>individual<br>calls correct</span></div>
+      <p id="ex-summary"></p>
+      <p id="ex-paired"></p>
+      <p class="small">A cutoff fitted to these 18 labels cannot count as an independent result. The two birds were chosen in advance. Other birds could also be calling.</p>
+    </div>
+  </div>
+  <details><summary>How much rests on this one exchange?</summary>
+    <p>The observers’ labels prompted us to select the passage. When we grouped the sounds locally without names and then chose the better of two label assignments, 17 of 18 agreed. Over the surrounding 130 seconds that fell to 40 of 69, worse than guessing the more frequent bird every time.</p>
+    <p>Removing those 130 seconds from the original timing test in colony B takes the number of close mate combinations from 49 to 26. A mate ranked above a same-sex rival 100% of the time with those seconds included and 50% without them. The other colony is unaffected.</p>
+    <p>Across the two colonies the winter model ranked the correct name for a nest call above a rival’s name just 56.9% of the time, giving equal weight to all ten females. This selected clip cannot establish an answer, intent, or the rate of alternation among other birds.</p>
+    <p>Research notes 0432–0434. The audio comes from the second microphone throughout. Frequencies under 240 Hz are attenuated, with one gain for the passage, fades at the edges and resampling to 24 kHz. The display uses log odds between the two names.</p>
+    <div class="sources" id="sources-exchange"></div>
+  </details>
+</section>

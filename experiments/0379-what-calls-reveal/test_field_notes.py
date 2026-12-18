@@ -115,3 +115,28 @@ def test_matched_parent_rates_and_onsets():
     assert all(0 <= t < 10000 for c in rows for a in [c["real"], *c["choices"]] for t in a[2:])
     assert [g["animals"] for g in v["groups"]] == [21, 10, 10, 27]
     assert [s["real_n"] for s in v["shifts"]] == [[32952, 884]] * 3
+
+
+def test_which_bird_stayed():
+    q = f.crow_notes.absent()
+    assert len(q) == 11 and [r["away"] for r in q].count(1) == 6
+    assert all((sum(r["counts"][1]) > sum(r["counts"][0])) == (r["away"] == 1) for r in q)
+    rates = f.crow_notes.rivals()
+    assert len(rates) == 6 and len({r["set"] for r in rates}) == 4
+    assert sum(a > 2 * b for r in rates for a in r["a"] for b in r["b"]) == 5
+
+
+def test_exchange_is_one_continuous_excerpt():
+    import wave
+    from base64 import b64decode
+    from io import BytesIO
+
+    data = f.crow_notes.exchange(f.crow_notes.tn.ro.load()[0])
+    assert len(data["segments"]) == len(data["winter"]) == len(data["nest"]) == 18
+    assert sum(data["labels"]) == 9
+    for k, right in (("winter", 12), ("nest", 10)):
+        assert sum((a > 0) == b for a, b in zip(data[k], data["labels"], strict=True)) == right
+    payload = b64decode(data["audio"].split(",")[1])
+    with wave.open(BytesIO(payload)) as w:
+        assert w.getnframes() / w.getframerate() == data["length"]
+    assert 0 < data["segments"][0][0] < data["segments"][-1][1] < data["length"]

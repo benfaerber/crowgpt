@@ -1,0 +1,71 @@
+<div id="crows" class="volume" hidden>
+  <nav class="jump small" aria-label="Crow family"><a href="#absence">Three crows</a><a href="#audience">Ravens under attack</a><a href="#exchange">Two rooks</a></nav>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Large-billed crows &nbsp; / &nbsp; Two captive flocks</div>
+      <h1>Who’s missing?</h1>
+      <p>When the highest-ranking crow was away, the same three birds called more in all six trials. When the third-ranking crow was away, they never did. Try counting just one of the three and watch the mistakes appear.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">Observed trials</span><b>11</b><span>Two groups of five males, observed in three seasons</span></div>
+  </section>
+  <section id="absence" class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; Count call sequences</span><h2>Which voices matter?</h2></div></div>
+    <div class="cr-choice"><span>Include calls from</span><div id="cr-birds" class="buttons" role="group" aria-label="Include or exclude individual ranks">
+      <button aria-pressed="true">Rank 2</button><button aria-pressed="true">Rank 4</button><button aria-pressed="true">Rank 5</button></div>
+      <button class="text-action" id="cr-reset">All three</button>
+    </div>
+    <p class="explain">An increase predicts rank 1 was away. A tie or a decrease predicts rank 3. This simple rule came from looking at these same records. Select a trial to see the three days of counts.</p>
+    <div class="explorer">
+      <div class="roster">
+        <div class="total" aria-live="polite"><span class="number" id="cr-score"></span><span>absences<br>identified</span></div>
+        <div id="cr-board" role="group" aria-label="Trials by flock, month and absent bird"></div>
+        <p class="small">Cells show the change from baseline. ✓ correct &nbsp; × wrong. One trial did not take place.</p>
+      </div>
+      <div class="ranking" id="cr-trial" aria-live="polite">
+        <div class="eyebrow" id="cr-where"></div>
+        <h3 id="cr-who"></h3>
+        <p id="cr-change"></p>
+        <table id="cr-counts"><thead><tr><th>Rank</th><th>Before</th><th>Away</th><th>Back</th></tr></thead><tbody></tbody></table>
+        <p class="small" id="cr-fragile"></p>
+        <p id="cr-all"></p>
+      </div>
+    </div>
+    <h3 class="rule-title">Does the pattern hold up?</h3>
+    <div class="cautions">
+      <div><h4>Compare two absences</h4><p id="cr-paired"></p></div>
+      <div><h4>Allow one counting error</h4><p id="cr-error"></p></div>
+      <div><h4>Count every bird</h4><p>Using only the total from the four birds on each removal day got 4 of 5 pairs right. The full flock’s counts on the previous days are missing.</p></div>
+    </div>
+    <details><summary>Why the flock matters</summary>
+      <p>The original experiment found that rank affects calling. All three birds shown here remained in the flock under both treatments. The totals are sequences of <i>ka</i> calls with more than a second between sequences, measured over three one-hour periods each day. The rule needs known callers and a comparable baseline.</p>
+      <p>Our planned comparison paired the two removal trials from each flock and month. With all three callers included, one of 32 independent swaps of the five pairs scores as well. Swapping labels by whole flock leaves just four possibilities, one as good. Only two groups of birds contribute. The result cannot establish what a call means.</p>
+    </details>
+  </section>
+  <section id="audience" class="chapter">
+    <div class="section-title"><div><span class="eyebrow">02 &nbsp; Free-ranging ravens</span><h2>Who else was nearby?</h2></div></div>
+    <p class="explain">During attacks involving the same two birds, the raven retreating called faster when its kin were present and the attacker’s partner was absent. The reverse audience gave a lower rate in every comparison. A faster rate could also mean a shorter attack.</p>
+    <div class="audio-panel">
+      <div>
+        <div class="clock-control"><label for="ra-limit">Maximum ratio of attack durations <output id="ra-value" for="ra-limit"></output></label></div>
+        <input id="ra-limit" type="range" min="100" max="500" step="1" value="200">
+        <p class="small">At 2×, the longer attack can last up to twice as long. Rows compare the faster rate to the slower one. Repeated pairs share an attack.</p>
+        <div id="ra-ratios" role="group" aria-label="Rate ratios by pair"></div>
+      </div>
+      <div class="ranking">
+        <div class="eyebrow">Given that duration limit</div>
+        <div class="total" aria-live="polite"><span class="number" id="ra-count"></span><span>would require<br>more calls</span></div>
+        <h3 id="ra-pair"></h3>
+        <table id="ra-rates"><thead><tr><th>Audience</th><th>Measured rate</th></tr></thead><tbody></tbody></table>
+        <p id="ra-explain" aria-live="polite"></p>
+        <p class="small">The archive gives rates only. The duration limit is hypothetical. A ratio above that limit guarantees more calls in the faster condition.</p>
+      </div>
+    </div>
+    <details><summary>How far does the prediction travel?</summary>
+      <p>In 103 retreats involving 40 individuals, 90 had one of the two contrasting audiences. Nine had both cues, four neither. This makes it difficult to separate the two influences. Only six pairs of opponents appeared in both contrasting conditions. Some individuals played different roles in other pairs, leaving four sets of comparisons without shared participants.</p>
+      <p>We also learned a rate cutoff for each attack from all other attacks involving neither participant. It got 40 of 44 kin-only and 37 of 46 partner-only cases right. These events were selected because the victim called. We cannot say if it was seeking help, or if anyone responded.</p>
+    </details>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0437, 0439–0441</span></div>
+    <p>The original studies reported the effects of rank and audience. These comparisons ask how much an outside observer can recover.</p><div class="sources" id="sources-crows"></div>
+  </footer>
+</div>
