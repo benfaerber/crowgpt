@@ -23,7 +23,11 @@ class Outsiders:
         archives = defaultdict(set)
         for r in catalogue.recordings:
             archives[r.person].add(r.archive)
-        known = [r for r in catalogue.recordings if r.archive != OUTSIDE and r.id in cut]
+        known = [
+            r
+            for r in catalogue.recordings
+            if r.archive != OUTSIDE and "sha" in cut.get(r.id, ())
+        ]
         mine = [
             r
             for r in catalogue.recordings

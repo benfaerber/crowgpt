@@ -1,0 +1,33 @@
+{
+ "recordings": {
+  "measured": 159,
+  "without copies": 154,
+  "with a pitch": 154
+ },
+ "people": 50,
+ "west_minus_east": {
+  "people_west": 12,
+  "people_east": 34,
+  "west_hz": 593.8,
+  "east_hz": 654.5,
+  "gap_semitones": -1.68,
+  "low": -2.5,
+  "high": -0.89,
+  "p_as_low_by_chance": 0.0002,
+  "standard_error": 0.41
+ },
+ "against_the_map": {
+  "people_by_group": {
+   "0": 47,
+   "1": 6
+  },
+  "pitch_hz_by_group": {
+   "0": 633.3,
+   "1": 637.3
+  },
+  "correlation": 0.016,
+  "low": -0.232,
+  "high": 0.205,
+  "p_as_high_by_chance": 0.5062
+ }
+}
