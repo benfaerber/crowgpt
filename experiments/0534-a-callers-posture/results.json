@@ -1,0 +1,468 @@
+{
+ "key": "distance_beak-tail_base",
+ "sign": 1,
+ "groups": [
+  {
+   "all": {
+    "n": 4929,
+    "accuracy": 0.5948468249137756,
+    "hits": 2932.0,
+    "median": 2.9360853881232742
+   },
+   "within_second": {
+    "n": 174,
+    "accuracy": 0.5517241379310345,
+    "hits": 96.0,
+    "median": 0.40462078925718714
+   },
+   "same_spot": {
+    "n": 741,
+    "accuracy": 0.5492577597840755,
+    "hits": 407.0,
+    "median": 1.0144512156495296
+   },
+   "strict": {
+    "n": 154,
+    "accuracy": 0.551948051948052,
+    "hits": 85.0,
+    "median": 0.40462078925718714
+   },
+   "learned": {
+    "n": 4929,
+    "accuracy": 0.6029620612700345,
+    "hits": 2972.0,
+    "median": 0.4743349431414996
+   },
+   "frames": [
+    {
+     "n": 4929,
+     "accuracy": 0.5948468249137756,
+     "hits": 2932.0,
+     "median": 2.9360853881232742
+    },
+    {
+     "n": 4929,
+     "accuracy": 0.5828768512882938,
+     "hits": 2873.0,
+     "median": 2.8130844903068635
+    },
+    {
+     "n": 4929,
+     "accuracy": 0.5952525867315885,
+     "hits": 2934.0,
+     "median": 3.061280758893659
+    },
+    {
+     "n": 4929,
+     "accuracy": 0.5944410630959627,
+     "hits": 2930.0,
+     "median": 2.8576449336076877
+    },
+    {
+     "n": 4929,
+     "accuracy": 0.5049705822682086,
+     "hits": 2489.0,
+     "median": 0.07484542365742186
+    }
+   ],
+   "day": [
+    {
+     "n": 616,
+     "accuracy": 0.6022727272727273,
+     "hits": 371.0,
+     "median": 3.1627243317627958
+    },
+    {
+     "n": 413,
+     "accuracy": 0.6004842615012107,
+     "hits": 248.0,
+     "median": 3.3188852167442633
+    },
+    {
+     "n": 638,
+     "accuracy": 0.6081504702194357,
+     "hits": 388.0,
+     "median": 3.4179634759678947
+    },
+    {
+     "n": 541,
+     "accuracy": 0.6044362292051756,
+     "hits": 327.0,
+     "median": 3.438391578209476
+    },
+    {
+     "n": 566,
+     "accuracy": 0.5547703180212014,
+     "hits": 314.0,
+     "median": 1.802567522226532
+    },
+    {
+     "n": 592,
+     "accuracy": 0.6317567567567568,
+     "hits": 374.0,
+     "median": 4.022317439890436
+    },
+    {
+     "n": 602,
+     "accuracy": 0.6046511627906976,
+     "hits": 364.0,
+     "median": 2.4907224589477224
+    },
+    {
+     "n": 271,
+     "accuracy": 0.6014760147601476,
+     "hits": 163.0,
+     "median": 3.400746881053564
+    },
+    {
+     "n": 690,
+     "accuracy": 0.5550724637681159,
+     "hits": 383.0,
+     "median": 1.9901959672015508
+    }
+   ],
+   "signed_all": {
+    "distance_beak-head": 0.5301278149726111,
+    "distance_beak-tag": 0.5747616149320349,
+    "distance_beak-tail_base": 0.5948468249137756,
+    "distance_beak-tail_tip": 0.5940353012781497,
+    "distance_head-tag": 0.5609657131263948,
+    "distance_head-tail_base": 0.5668492594846825,
+    "distance_head-tail_tip": 0.5729356867518767,
+    "distance_tag-tail_base": 0.5341854331507405,
+    "distance_tag-tail_tip": 0.5149117468046257,
+    "distance_tail_base-tail_tip": 0.5041590586325827,
+    "above_beak-head": 0.5195780077094745,
+    "above_beak-tag": 0.5629945222154595,
+    "above_beak-tail_base": 0.5668492594846825,
+    "above_beak-tail_tip": 0.5638060458510854,
+    "above_head-tag": 0.5725299249340637,
+    "above_head-tail_base": 0.5723270440251572,
+    "above_head-tail_tip": 0.5652262122134307,
+    "above_tag-tail_base": 0.55203895313451,
+    "above_tag-tail_tip": 0.5376344086021505,
+    "above_tail_base-tail_tip": 0.5337796713329276,
+    "cos_beak-head": 0.5483870967741935,
+    "cos_beak-tag": 0.5595455467640496,
+    "cos_beak-tail_base": 0.5536620004057619,
+    "cos_beak-tail_tip": 0.5540677622235748,
+    "cos_head-tag": 0.5629945222154595,
+    "cos_head-tail_base": 0.563197403124366,
+    "cos_head-tail_tip": 0.5601541894907689,
+    "cos_tag-tail_base": 0.5437208358693447,
+    "cos_tag-tail_tip": 0.5354027186041793,
+    "cos_tail_base-tail_tip": 0.5354027186041793
+   },
+   "bird": [
+    {
+     "channel": 0,
+     "n": 2263,
+     "accuracy": 0.5885992045956695,
+     "hits": 1332.0,
+     "median": 1.6308993312391493
+    },
+    {
+     "channel": 1,
+     "n": 1785,
+     "accuracy": 0.519327731092437,
+     "hits": 927.0,
+     "median": 0.2864386047870795
+    },
+    {
+     "channel": 2,
+     "n": 2802,
+     "accuracy": 0.5499643112062812,
+     "hits": 1541.0,
+     "median": 0.7996015990756433
+    },
+    {
+     "channel": 3,
+     "n": 3008,
+     "accuracy": 0.5907579787234043,
+     "hits": 1777.0,
+     "median": 1.7397044703759406
+    }
+   ]
+  },
+  {
+   "all": {
+    "n": 3630,
+    "accuracy": 0.6146005509641873,
+    "hits": 2231.0,
+    "median": 4.812376603037073
+   },
+   "within_second": {
+    "n": 55,
+    "accuracy": 0.43636363636363634,
+    "hits": 24.0,
+    "median": -0.6443372320626537
+   },
+   "same_spot": {
+    "n": 600,
+    "accuracy": 0.575,
+    "hits": 345.0,
+    "median": 2.177910429049497
+   },
+   "strict": {
+    "n": 47,
+    "accuracy": 0.46808510638297873,
+    "hits": 22.0,
+    "median": -0.3729460686863746
+   },
+   "learned": {
+    "n": 3630,
+    "accuracy": 0.6292011019283746,
+    "hits": 2284.0,
+    "median": 0.7073105777867839
+   },
+   "frames": [
+    {
+     "n": 3630,
+     "accuracy": 0.6146005509641873,
+     "hits": 2231.0,
+     "median": 4.812376603037073
+    },
+    {
+     "n": 3630,
+     "accuracy": 0.60633608815427,
+     "hits": 2201.0,
+     "median": 4.302656619410875
+    },
+    {
+     "n": 3630,
+     "accuracy": 0.6112947658402204,
+     "hits": 2219.0,
+     "median": 4.6731634720499375
+    },
+    {
+     "n": 3630,
+     "accuracy": 0.6239669421487604,
+     "hits": 2265.0,
+     "median": 5.240681802854571
+    },
+    {
+     "n": 3630,
+     "accuracy": 0.5355371900826447,
+     "hits": 1944.0,
+     "median": 0.48591275750418816
+    }
+   ],
+   "day": [
+    {
+     "n": 1337,
+     "accuracy": 0.6320119670905011,
+     "hits": 845.0,
+     "median": 5.498803313094243
+    },
+    {
+     "n": 1280,
+     "accuracy": 0.58671875,
+     "hits": 751.0,
+     "median": 3.706394790104625
+    },
+    {
+     "n": 1013,
+     "accuracy": 0.6268509378084897,
+     "hits": 635.0,
+     "median": 5.269675066655324
+    }
+   ],
+   "signed_all": {
+    "distance_beak-head": 0.5787878787878787,
+    "distance_beak-tag": 0.6071625344352617,
+    "distance_beak-tail_base": 0.6146005509641873,
+    "distance_beak-tail_tip": 0.6338842975206611,
+    "distance_head-tag": 0.5696969696969697,
+    "distance_head-tail_base": 0.5917355371900826,
+    "distance_head-tail_tip": 0.6104683195592286,
+    "distance_tag-tail_base": 0.5512396694214876,
+    "distance_tag-tail_tip": 0.5727272727272728,
+    "distance_tail_base-tail_tip": 0.5487603305785124,
+    "above_beak-head": 0.5537190082644629,
+    "above_beak-tag": 0.6038567493112947,
+    "above_beak-tail_base": 0.618732782369146,
+    "above_beak-tail_tip": 0.625068870523416,
+    "above_head-tag": 0.6077134986225895,
+    "above_head-tail_base": 0.621763085399449,
+    "above_head-tail_tip": 0.6247933884297521,
+    "above_tag-tail_base": 0.6209366391184573,
+    "above_tag-tail_tip": 0.6148760330578512,
+    "above_tail_base-tail_tip": 0.6024793388429752,
+    "cos_beak-head": 0.5878787878787879,
+    "cos_beak-tag": 0.5972451790633608,
+    "cos_beak-tail_base": 0.59366391184573,
+    "cos_beak-tail_tip": 0.6066115702479339,
+    "cos_head-tag": 0.6016528925619835,
+    "cos_head-tail_base": 0.6107438016528925,
+    "cos_head-tail_tip": 0.6129476584022039,
+    "cos_tag-tail_base": 0.6002754820936639,
+    "cos_tag-tail_tip": 0.6022038567493113,
+    "cos_tail_base-tail_tip": 0.6005509641873278
+   },
+   "bird": [
+    {
+     "channel": 0,
+     "n": 1714,
+     "accuracy": 0.6219369894982497,
+     "hits": 1066.0,
+     "median": 3.118682899190503
+    },
+    {
+     "channel": 1,
+     "n": 2836,
+     "accuracy": 0.5500705218617772,
+     "hits": 1560.0,
+     "median": 1.1762376252688966
+    },
+    {
+     "channel": 2,
+     "n": 2710,
+     "accuracy": 0.588929889298893,
+     "hits": 1596.0,
+     "median": 2.2622542031745922
+    }
+   ]
+  },
+  {
+   "all": {
+    "n": 863,
+    "accuracy": 0.6755504055619931,
+    "hits": 583.0,
+    "median": 7.133742491948524
+   },
+   "within_second": {
+    "n": 7,
+    "accuracy": 0.42857142857142855,
+    "hits": 3.0,
+    "median": -1.34787692969266
+   },
+   "same_spot": {
+    "n": 25,
+    "accuracy": 0.56,
+    "hits": 14.0,
+    "median": 2.039122935031699
+   },
+   "strict": {
+    "n": 7,
+    "accuracy": 0.42857142857142855,
+    "hits": 3.0,
+    "median": -1.34787692969266
+   },
+   "learned": {
+    "n": 863,
+    "accuracy": 0.6987253765932793,
+    "hits": 603.0,
+    "median": 0.8109311008684528
+   },
+   "frames": [
+    {
+     "n": 863,
+     "accuracy": 0.6755504055619931,
+     "hits": 583.0,
+     "median": 7.133742491948524
+    },
+    {
+     "n": 863,
+     "accuracy": 0.660486674391657,
+     "hits": 570.0,
+     "median": 7.290287050105597
+    },
+    {
+     "n": 863,
+     "accuracy": 0.6732329084588644,
+     "hits": 581.0,
+     "median": 6.9404660027519895
+    },
+    {
+     "n": 863,
+     "accuracy": 0.6917728852838934,
+     "hits": 597.0,
+     "median": 7.75131462644265
+    },
+    {
+     "n": 863,
+     "accuracy": 0.5318655851680185,
+     "hits": 459.0,
+     "median": 0.4081511935088713
+    }
+   ],
+   "day": [
+    {
+     "n": 408,
+     "accuracy": 0.6544117647058824,
+     "hits": 267.0,
+     "median": 6.2058323401058395
+    },
+    {
+     "n": 219,
+     "accuracy": 0.6894977168949772,
+     "hits": 151.0,
+     "median": 6.627961491441894
+    },
+    {
+     "n": 236,
+     "accuracy": 0.6991525423728814,
+     "hits": 165.0,
+     "median": 9.067928750348422
+    }
+   ],
+   "signed_all": {
+    "distance_beak-head": 0.5318655851680185,
+    "distance_beak-tag": 0.6349942062572422,
+    "distance_beak-tail_base": 0.6755504055619931,
+    "distance_beak-tail_tip": 0.6755504055619931,
+    "distance_head-tag": 0.6129779837775203,
+    "distance_head-tail_base": 0.6790266512166859,
+    "distance_head-tail_tip": 0.6558516801853997,
+    "distance_tag-tail_base": 0.6234067207415991,
+    "distance_tag-tail_tip": 0.5816917728852838,
+    "distance_tail_base-tail_tip": 0.5237543453070683,
+    "above_beak-head": 0.5283893395133256,
+    "above_beak-tag": 0.5851680185399768,
+    "above_beak-tail_base": 0.6048667439165701,
+    "above_beak-tail_tip": 0.5979142526071842,
+    "above_head-tag": 0.5840092699884125,
+    "above_head-tail_base": 0.6002317497103129,
+    "above_head-tail_tip": 0.589803012746234,
+    "above_tag-tail_base": 0.5979142526071842,
+    "above_tag-tail_tip": 0.5631517960602549,
+    "above_tail_base-tail_tip": 0.5457705677867902,
+    "cos_beak-head": 0.5504055619930475,
+    "cos_beak-tag": 0.5770567786790266,
+    "cos_beak-tail_base": 0.5469293163383546,
+    "cos_beak-tail_tip": 0.526071842410197,
+    "cos_head-tag": 0.5724217844727694,
+    "cos_head-tail_base": 0.5619930475086906,
+    "cos_head-tail_tip": 0.5608342989571263,
+    "cos_tag-tail_base": 0.5619930475086906,
+    "cos_tag-tail_tip": 0.5457705677867902,
+    "cos_tail_base-tail_tip": 0.544611819235226
+   },
+   "bird": [
+    {
+     "channel": 0,
+     "n": 833,
+     "accuracy": 0.6782713085234093,
+     "hits": 565.0,
+     "median": 5.46447078041642
+    },
+    {
+     "channel": 2,
+     "n": 841,
+     "accuracy": 0.582639714625446,
+     "hits": 490.0,
+     "median": 1.5741037903099198
+    },
+    {
+     "channel": 3,
+     "n": 52,
+     "accuracy": 0.5576923076923077,
+     "hits": 29.0,
+     "median": 0.5610552903857169
+    }
+   ]
+  }
+ ],
+ "dates_good": 6,
+ "passes": true
+}
