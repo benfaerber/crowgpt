@@ -42,6 +42,15 @@ all sign assignments. Birds can share a neighbour and recording.
 The marks could describe posture, location or another activity. A
 small delay does not guarantee physical proximity.
 
+## Additional recordings
+
+The [follow-up in 0366](../0366-sound-in-company/additional.json)
+has 21 A-marked and 26 C-marked calls for this test, five birds on
+three dates in the larger colony. At 1.5 ms the rates were 45.1%
+and 45.9% (difference +0.8 points, bird interval −3.2 to +5.6,
+one-sided p = .50). Three birds tied. There was again no matched
+estimate in the smaller colony. This does not validate the codes.
+
 After 0364 run the following from the repository root.
 
 ```sh

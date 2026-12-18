@@ -60,6 +60,18 @@ These are follow-ups. Restricted comparisons retain the original
 per-pair weights within each focal bird, renormalized after selection.
 Position checks lose some birds and many calls.
 
+## Additional recordings
+
+[Measurements on ten additional dates](additional.json) yielded
+161 usable calls from 12 birds on nine dates. There were 271
+comparisons. The acoustic score was 53.8% (p = .351), with six
+birds above half. Background scored 49.4%, the level and microphone
+model 50.5%, and duration 34.2%. Picking the quieter call reached
+60.9% (uncorrected p = .145). These data leave both the code key
+and the sound difference unresolved. The same file includes the
+[0365 delay contrast](../0365-context-marks/README.md). Run
+`additional.py` after the separate extraction in 0364.
+
 ## Reproduce
 
 Run after 0343 and 0364. The additional-date script requires 0358's

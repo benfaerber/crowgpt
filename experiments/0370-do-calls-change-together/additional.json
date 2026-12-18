@@ -1,0 +1,1492 @@
+{
+  "main": {
+    "duration": {
+      "score": 0.4516129032258064,
+      "dates": 4,
+      "date_interval": [
+        0.1818181818181818,
+        0.525
+      ],
+      "nonempty": 19953,
+      "exchanges": 24,
+      "calls": 46,
+      "ordered_pairs": 9,
+      "strata": 9,
+      "comparisons": 19,
+      "colonies": {
+        "2020": {
+          "score": 0.4516129032258064,
+          "dates": 4,
+          "date_interval": [
+            0.1818181818181818,
+            0.525
+          ],
+          "nonempty": 19954
+        },
+        "2022": {
+          "score": null
+        }
+      },
+      "p": 0.6355,
+      "rotation_mean": 0.5246972026020655,
+      "rotation_interval": [
+        0.32258064516129026,
+        0.7419354838709676
+      ],
+      "holm": 0.6355,
+      "meets_development": false,
+      "supported": false
+    },
+    "fine": {
+      "score": 0.29032258064516125,
+      "dates": 4,
+      "date_interval": [
+        0.1111111111111111,
+        0.75
+      ],
+      "nonempty": 19953,
+      "exchanges": 24,
+      "calls": 46,
+      "ordered_pairs": 9,
+      "strata": 9,
+      "comparisons": 19,
+      "colonies": {
+        "2020": {
+          "score": 0.29032258064516125,
+          "dates": 4,
+          "date_interval": [
+            0.1111111111111111,
+            0.75
+          ],
+          "nonempty": 19954
+        },
+        "2022": {
+          "score": null
+        }
+      },
+      "p": 0.2347,
+      "rotation_mean": 0.48273058814231024,
+      "rotation_interval": [
+        0.1935483870967742,
+        0.7419354838709677
+      ],
+      "holm": 0.4694,
+      "meets_development": false,
+      "supported": false
+    },
+    "envelope": {
+      "score": 0.48387096774193544,
+      "dates": 4,
+      "date_interval": [
+        0.16666666666666666,
+        0.75
+      ],
+      "nonempty": 19958,
+      "exchanges": 24,
+      "calls": 46,
+      "ordered_pairs": 9,
+      "strata": 9,
+      "comparisons": 19,
+      "colonies": {
+        "2020": {
+          "score": 0.48387096774193544,
+          "dates": 4,
+          "date_interval": [
+            0.16666666666666666,
+            0.75
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.6774193548387096,
+      "dates": 4,
+      "date_interval": [
+        0.5384615384615384,
+        1.0
+      ],
+      "nonempty": 19958,
+      "exchanges": 24,
+      "calls": 46,
+      "ordered_pairs": 9,
+      "strata": 9,
+      "comparisons": 19,
+      "colonies": {
+        "2020": {
+          "score": 0.6774193548387096,
+          "dates": 4,
+          "date_interval": [
+            0.5384615384615384,
+            1.0
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.8064516129032256,
+      "dates": 4,
+      "date_interval": [
+        0.5714285714285714,
+        0.9230769230769229
+      ],
+      "nonempty": 19958,
+      "exchanges": 24,
+      "calls": 46,
+      "ordered_pairs": 9,
+      "strata": 9,
+      "comparisons": 19,
+      "colonies": {
+        "2020": {
+          "score": 0.8064516129032256,
+          "dates": 4,
+          "date_interval": [
+            0.5714285714285714,
+            0.9230769230769229
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "unique": {
+    "duration": {
+      "score": 0.42857142857142855,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 7,
+      "calls": 14,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 5,
+      "colonies": {
+        "2020": {
+          "score": 0.42857142857142855,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.14285714285714285,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 7,
+      "calls": 14,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 5,
+      "colonies": {
+        "2020": {
+          "score": 0.14285714285714285,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.5714285714285714,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 7,
+      "calls": 14,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 5,
+      "colonies": {
+        "2020": {
+          "score": 0.5714285714285714,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.857142857142857,
+      "dates": 3,
+      "date_interval": [
+        0.6666666666666666,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 7,
+      "calls": 14,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 5,
+      "colonies": {
+        "2020": {
+          "score": 0.857142857142857,
+          "dates": 3,
+          "date_interval": [
+            0.6666666666666666,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.42857142857142855,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 7,
+      "calls": 14,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 5,
+      "colonies": {
+        "2020": {
+          "score": 0.42857142857142855,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "mic": {
+    "duration": {
+      "score": 0.4375,
+      "dates": 4,
+      "date_interval": [
+        0.0,
+        0.5294117647058824
+      ],
+      "nonempty": 19958,
+      "exchanges": 20,
+      "calls": 38,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 14,
+      "colonies": {
+        "2020": {
+          "score": 0.4375,
+          "dates": 4,
+          "date_interval": [
+            0.0,
+            0.5294117647058824
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.375,
+      "dates": 4,
+      "date_interval": [
+        0.18749999999999997,
+        0.8571428571428571
+      ],
+      "nonempty": 19958,
+      "exchanges": 20,
+      "calls": 38,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 14,
+      "colonies": {
+        "2020": {
+          "score": 0.375,
+          "dates": 4,
+          "date_interval": [
+            0.18749999999999997,
+            0.8571428571428571
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.625,
+      "dates": 4,
+      "date_interval": [
+        0.375,
+        0.8571428571428571
+      ],
+      "nonempty": 19958,
+      "exchanges": 20,
+      "calls": 38,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 14,
+      "colonies": {
+        "2020": {
+          "score": 0.625,
+          "dates": 4,
+          "date_interval": [
+            0.375,
+            0.8571428571428571
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.7916666666666667,
+      "dates": 4,
+      "date_interval": [
+        0.6551724137931033,
+        1.0
+      ],
+      "nonempty": 19958,
+      "exchanges": 20,
+      "calls": 38,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 14,
+      "colonies": {
+        "2020": {
+          "score": 0.7916666666666667,
+          "dates": 4,
+          "date_interval": [
+            0.6551724137931033,
+            1.0
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.7916666666666666,
+      "dates": 4,
+      "date_interval": [
+        0.5384615384615385,
+        1.0
+      ],
+      "nonempty": 19958,
+      "exchanges": 20,
+      "calls": 38,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 14,
+      "colonies": {
+        "2020": {
+          "score": 0.7916666666666666,
+          "dates": 4,
+          "date_interval": [
+            0.5384615384615385,
+            1.0
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "position": {
+    "duration": {
+      "exchanges": 0,
+      "score": null
+    },
+    "fine": {
+      "exchanges": 0,
+      "score": null
+    },
+    "envelope": {
+      "exchanges": 0,
+      "score": null
+    },
+    "db": {
+      "exchanges": 0,
+      "score": null
+    },
+    "background": {
+      "exchanges": 0,
+      "score": null
+    }
+  },
+  "local": {
+    "duration": {
+      "score": 0.33333333333333326,
+      "dates": 2,
+      "date_interval": [
+        0.0,
+        0.375
+      ],
+      "nonempty": 18159,
+      "exchanges": 10,
+      "calls": 20,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 9,
+      "colonies": {
+        "2020": {
+          "score": 0.33333333333333326,
+          "dates": 2,
+          "date_interval": [
+            0.0,
+            0.375
+          ],
+          "nonempty": 18147
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.33333333333333326,
+      "dates": 2,
+      "date_interval": [
+        0.0,
+        0.375
+      ],
+      "nonempty": 18159,
+      "exchanges": 10,
+      "calls": 20,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 9,
+      "colonies": {
+        "2020": {
+          "score": 0.33333333333333326,
+          "dates": 2,
+          "date_interval": [
+            0.0,
+            0.375
+          ],
+          "nonempty": 18147
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.6666666666666665,
+      "dates": 2,
+      "date_interval": [
+        0.0,
+        0.75
+      ],
+      "nonempty": 18159,
+      "exchanges": 10,
+      "calls": 20,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 9,
+      "colonies": {
+        "2020": {
+          "score": 0.6666666666666665,
+          "dates": 2,
+          "date_interval": [
+            0.0,
+            0.75
+          ],
+          "nonempty": 18147
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.7777777777777777,
+      "dates": 2,
+      "date_interval": [
+        0.7499999999999999,
+        1.0
+      ],
+      "nonempty": 18159,
+      "exchanges": 10,
+      "calls": 20,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 9,
+      "colonies": {
+        "2020": {
+          "score": 0.7777777777777777,
+          "dates": 2,
+          "date_interval": [
+            0.7499999999999999,
+            1.0
+          ],
+          "nonempty": 18147
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.7777777777777777,
+      "dates": 2,
+      "date_interval": [
+        0.7499999999999999,
+        1.0
+      ],
+      "nonempty": 18159,
+      "exchanges": 10,
+      "calls": 20,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 9,
+      "colonies": {
+        "2020": {
+          "score": 0.7777777777777777,
+          "dates": 2,
+          "date_interval": [
+            0.7499999999999999,
+            1.0
+          ],
+          "nonempty": 18147
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "distant": {
+    "duration": {
+      "score": 0.5,
+      "dates": 4,
+      "date_interval": [
+        0.2,
+        0.6428571428571429
+      ],
+      "nonempty": 19958,
+      "exchanges": 16,
+      "calls": 30,
+      "ordered_pairs": 7,
+      "strata": 7,
+      "comparisons": 10,
+      "colonies": {
+        "2020": {
+          "score": 0.5,
+          "dates": 4,
+          "date_interval": [
+            0.2,
+            0.6428571428571429
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.27272727272727276,
+      "dates": 4,
+      "date_interval": [
+        0.0,
+        0.75
+      ],
+      "nonempty": 19958,
+      "exchanges": 16,
+      "calls": 30,
+      "ordered_pairs": 7,
+      "strata": 7,
+      "comparisons": 10,
+      "colonies": {
+        "2020": {
+          "score": 0.27272727272727276,
+          "dates": 4,
+          "date_interval": [
+            0.0,
+            0.75
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.4090909090909091,
+      "dates": 4,
+      "date_interval": [
+        0.15789473684210528,
+        0.75
+      ],
+      "nonempty": 19958,
+      "exchanges": 16,
+      "calls": 30,
+      "ordered_pairs": 7,
+      "strata": 7,
+      "comparisons": 10,
+      "colonies": {
+        "2020": {
+          "score": 0.4090909090909091,
+          "dates": 4,
+          "date_interval": [
+            0.14285714285714285,
+            0.75
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.6363636363636364,
+      "dates": 4,
+      "date_interval": [
+        0.36363636363636365,
+        1.0
+      ],
+      "nonempty": 19958,
+      "exchanges": 16,
+      "calls": 30,
+      "ordered_pairs": 7,
+      "strata": 7,
+      "comparisons": 10,
+      "colonies": {
+        "2020": {
+          "score": 0.6363636363636364,
+          "dates": 4,
+          "date_interval": [
+            0.36363636363636365,
+            1.0
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.8181818181818182,
+      "dates": 4,
+      "date_interval": [
+        0.5625,
+        1.0
+      ],
+      "nonempty": 19958,
+      "exchanges": 16,
+      "calls": 30,
+      "ordered_pairs": 7,
+      "strata": 7,
+      "comparisons": 10,
+      "colonies": {
+        "2020": {
+          "score": 0.8181818181818182,
+          "dates": 4,
+          "date_interval": [
+            0.5625,
+            1.0
+          ],
+          "nonempty": 19945
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "gap150": {
+    "duration": {
+      "score": 0.36666666666666664,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.5
+      ],
+      "nonempty": 19638,
+      "exchanges": 12,
+      "calls": 24,
+      "ordered_pairs": 5,
+      "strata": 5,
+      "comparisons": 7,
+      "colonies": {
+        "2020": {
+          "score": 0.36666666666666664,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.5
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.26666666666666666,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.5
+      ],
+      "nonempty": 19638,
+      "exchanges": 12,
+      "calls": 24,
+      "ordered_pairs": 5,
+      "strata": 5,
+      "comparisons": 7,
+      "colonies": {
+        "2020": {
+          "score": 0.26666666666666666,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.5
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.4,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.5
+      ],
+      "nonempty": 19638,
+      "exchanges": 12,
+      "calls": 24,
+      "ordered_pairs": 5,
+      "strata": 5,
+      "comparisons": 7,
+      "colonies": {
+        "2020": {
+          "score": 0.4,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.5
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.8,
+      "dates": 3,
+      "date_interval": [
+        0.5,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 12,
+      "calls": 24,
+      "ordered_pairs": 5,
+      "strata": 5,
+      "comparisons": 7,
+      "colonies": {
+        "2020": {
+          "score": 0.8,
+          "dates": 3,
+          "date_interval": [
+            0.5,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.6666666666666666,
+      "dates": 3,
+      "date_interval": [
+        0.5,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 12,
+      "calls": 24,
+      "ordered_pairs": 5,
+      "strata": 5,
+      "comparisons": 7,
+      "colonies": {
+        "2020": {
+          "score": 0.6666666666666666,
+          "dates": 3,
+          "date_interval": [
+            0.5,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "slower": {
+    "duration": {
+      "score": 0.6875,
+      "dates": 3,
+      "date_interval": [
+        0.5,
+        0.8333333333333334
+      ],
+      "nonempty": 19638,
+      "exchanges": 16,
+      "calls": 32,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 8,
+      "colonies": {
+        "2020": {
+          "score": 0.6875,
+          "dates": 3,
+          "date_interval": [
+            0.5,
+            0.8333333333333334
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.25,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.3333333333333333
+      ],
+      "nonempty": 19638,
+      "exchanges": 16,
+      "calls": 32,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 8,
+      "colonies": {
+        "2020": {
+          "score": 0.25,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.3333333333333333
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.5,
+      "dates": 3,
+      "date_interval": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "nonempty": 19638,
+      "exchanges": 16,
+      "calls": 32,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 8,
+      "colonies": {
+        "2020": {
+          "score": 0.5,
+          "dates": 3,
+          "date_interval": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.25,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.3333333333333333
+      ],
+      "nonempty": 19638,
+      "exchanges": 16,
+      "calls": 32,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 8,
+      "colonies": {
+        "2020": {
+          "score": 0.25,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.3333333333333333
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.875,
+      "dates": 3,
+      "date_interval": [
+        0.6666666666666666,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 16,
+      "calls": 32,
+      "ordered_pairs": 8,
+      "strata": 8,
+      "comparisons": 8,
+      "colonies": {
+        "2020": {
+          "score": 0.875,
+          "dates": 3,
+          "date_interval": [
+            0.6666666666666666,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "repeat": {
+    "duration": {
+      "score": 0.5862928451755075,
+      "dates": 9,
+      "date_interval": [
+        0.556345279654419,
+        0.6247829958712996
+      ],
+      "nonempty": 20000,
+      "exchanges": 186,
+      "calls": 297,
+      "ordered_pairs": 12,
+      "strata": 24,
+      "comparisons": 917,
+      "colonies": {
+        "2020": {
+          "score": 0.6369318783769468,
+          "dates": 6,
+          "date_interval": [
+            0.5925101214574899,
+            0.759249540802939
+          ],
+          "nonempty": 20000
+        },
+        "2022": {
+          "score": 0.5025300650588158,
+          "dates": 3,
+          "date_interval": [
+            0.4230769230769231,
+            0.5364238410596026
+          ],
+          "nonempty": 20000
+        }
+      }
+    },
+    "fine": {
+      "score": 0.8423941302212722,
+      "dates": 9,
+      "date_interval": [
+        0.7864564298021199,
+        0.8876032271220341
+      ],
+      "nonempty": 20000,
+      "exchanges": 186,
+      "calls": 297,
+      "ordered_pairs": 12,
+      "strata": 24,
+      "comparisons": 917,
+      "colonies": {
+        "2020": {
+          "score": 0.7931984320372921,
+          "dates": 6,
+          "date_interval": [
+            0.680566182096404,
+            0.8559466267274831
+          ],
+          "nonempty": 20000
+        },
+        "2022": {
+          "score": 0.9237694683577579,
+          "dates": 3,
+          "date_interval": [
+            0.8410596026490066,
+            1.0
+          ],
+          "nonempty": 20000
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.8003020724148462,
+      "dates": 9,
+      "date_interval": [
+        0.7477791646629104,
+        0.8488238236039055
+      ],
+      "nonempty": 20000,
+      "exchanges": 186,
+      "calls": 297,
+      "ordered_pairs": 12,
+      "strata": 24,
+      "comparisons": 917,
+      "colonies": {
+        "2020": {
+          "score": 0.8337217925627716,
+          "dates": 6,
+          "date_interval": [
+            0.7613276151407794,
+            0.9180161943319838
+          ],
+          "nonempty": 20000
+        },
+        "2022": {
+          "score": 0.7450220148518105,
+          "dates": 3,
+          "date_interval": [
+            0.7065527065527066,
+            0.8145695364238411
+          ],
+          "nonempty": 20000
+        }
+      }
+    },
+    "db": {
+      "score": 0.7844639039970948,
+      "dates": 9,
+      "date_interval": [
+        0.7299058653149892,
+        0.8245377969934493
+      ],
+      "nonempty": 20000,
+      "exchanges": 186,
+      "calls": 297,
+      "ordered_pairs": 12,
+      "strata": 24,
+      "comparisons": 917,
+      "colonies": {
+        "2020": {
+          "score": 0.7840343256700923,
+          "dates": 6,
+          "date_interval": [
+            0.7142857142857143,
+            0.8425508917312197
+          ],
+          "nonempty": 20000
+        },
+        "2022": {
+          "score": 0.785174475915095,
+          "dates": 3,
+          "date_interval": [
+            0.6346153846153845,
+            0.8211920529801324
+          ],
+          "nonempty": 20000
+        }
+      }
+    },
+    "background": {
+      "score": 0.9382814885732443,
+      "dates": 9,
+      "date_interval": [
+        0.8989571757733285,
+        0.9676605012622305
+      ],
+      "nonempty": 20000,
+      "exchanges": 186,
+      "calls": 297,
+      "ordered_pairs": 12,
+      "strata": 24,
+      "comparisons": 917,
+      "colonies": {
+        "2020": {
+          "score": 0.9282233287424517,
+          "dates": 6,
+          "date_interval": [
+            0.8565360268439765,
+            0.9737748076144188
+          ],
+          "nonempty": 20000
+        },
+        "2022": {
+          "score": 0.9549188407701913,
+          "dates": 3,
+          "date_interval": [
+            0.9401709401709402,
+            0.9807692307692306
+          ],
+          "nonempty": 20000
+        }
+      }
+    }
+  },
+  "mates": {
+    "duration": {
+      "score": 0.5,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19606,
+      "exchanges": 6,
+      "calls": 12,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 3,
+      "colonies": {
+        "2020": {
+          "score": 0.5,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19600
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.3333333333333333,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19606,
+      "exchanges": 6,
+      "calls": 12,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 3,
+      "colonies": {
+        "2020": {
+          "score": 0.3333333333333333,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19600
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.6666666666666666,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19606,
+      "exchanges": 6,
+      "calls": 12,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 3,
+      "colonies": {
+        "2020": {
+          "score": 0.6666666666666666,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19600
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.6666666666666666,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19606,
+      "exchanges": 6,
+      "calls": 12,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 3,
+      "colonies": {
+        "2020": {
+          "score": 0.6666666666666666,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19600
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.6666666666666666,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19606,
+      "exchanges": 6,
+      "calls": 12,
+      "ordered_pairs": 3,
+      "strata": 3,
+      "comparisons": 3,
+      "colonies": {
+        "2020": {
+          "score": 0.6666666666666666,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19600
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  },
+  "other": {
+    "duration": {
+      "score": 0.43181818181818177,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.5357142857142857
+      ],
+      "nonempty": 19638,
+      "exchanges": 18,
+      "calls": 34,
+      "ordered_pairs": 6,
+      "strata": 6,
+      "comparisons": 16,
+      "colonies": {
+        "2020": {
+          "score": 0.43181818181818177,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.5357142857142857
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "fine": {
+      "score": 0.2727272727272727,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 18,
+      "calls": 34,
+      "ordered_pairs": 6,
+      "strata": 6,
+      "comparisons": 16,
+      "colonies": {
+        "2020": {
+          "score": 0.2727272727272727,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "envelope": {
+      "score": 0.40909090909090906,
+      "dates": 3,
+      "date_interval": [
+        0.0,
+        0.6428571428571428
+      ],
+      "nonempty": 19638,
+      "exchanges": 18,
+      "calls": 34,
+      "ordered_pairs": 6,
+      "strata": 6,
+      "comparisons": 16,
+      "colonies": {
+        "2020": {
+          "score": 0.40909090909090906,
+          "dates": 3,
+          "date_interval": [
+            0.0,
+            0.6428571428571428
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "db": {
+      "score": 0.6818181818181818,
+      "dates": 3,
+      "date_interval": [
+        0.6,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 18,
+      "calls": 34,
+      "ordered_pairs": 6,
+      "strata": 6,
+      "comparisons": 16,
+      "colonies": {
+        "2020": {
+          "score": 0.6818181818181818,
+          "dates": 3,
+          "date_interval": [
+            0.6,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    },
+    "background": {
+      "score": 0.8636363636363635,
+      "dates": 3,
+      "date_interval": [
+        0.7999999999999999,
+        1.0
+      ],
+      "nonempty": 19638,
+      "exchanges": 18,
+      "calls": 34,
+      "ordered_pairs": 6,
+      "strata": 6,
+      "comparisons": 16,
+      "colonies": {
+        "2020": {
+          "score": 0.8636363636363635,
+          "dates": 3,
+          "date_interval": [
+            0.7999999999999999,
+            1.0
+          ],
+          "nonempty": 19606
+        },
+        "2022": {
+          "score": null
+        }
+      }
+    }
+  }
+}

@@ -70,6 +70,14 @@ In B the estimate for other birds is higher. The large same-bird
 result is a useful check that consecutive repetitions preserve
 sound. It does not establish copying between individuals.
 
+## Additional recordings
+
+Only [19 comparisons on four new dates](additional.json) were
+possible. All were in colony A, spanning 24 exchanges and nine
+ordered pairs. Duration scored 45.2%, spectral detail 29.0% and
+the envelope 48.4%. The quiet-interval control still scored 80.6%.
+The spectral tendency in development did not repeat here.
+
 ## Reproduce
 
 Use 0343 and the 0364 arrival-delay cache. For new recordings run

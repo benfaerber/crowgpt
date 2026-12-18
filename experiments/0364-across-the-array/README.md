@@ -90,6 +90,17 @@ for two mates consistently choosing particular parts of the aviary
 or the observer finding those birds easier to identify together.
 A pair of calls can share an endpoint with other comparisons.
 
+## Additional recordings
+
+The [separate test on ten dates](additional.json) weakened the
+case for excess mate timing after this adjustment. In A, 21 of
+45 mate opportunities were close compared with 19.7 expected.
+The residual rank was 49.0% (p = .543, 95% date interval
+40.3–66.6%). Although all nine mate links were represented,
+only 95 changes gave usable delays. B had just four such
+changes and no qualifying mate opportunity in the adjusted
+test. Keep the initial result specific to the development dates.
+
 ## Reproduce
 
 From the repository root after 0343, with the original files still in
