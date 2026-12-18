@@ -1,0 +1,6167 @@
+{
+ "500": {
+  "all": {
+   "deadline": 500,
+   "flight": {
+    "n": 24,
+    "wins": 16,
+    "ties": 4,
+    "units": 17,
+    "equal_unit": 0.7647058823529411,
+    "equal_bird": 0.75,
+    "at_least": 1472,
+    "arrangements": 131072,
+    "tail": 0.01123046875
+   },
+   "first": {
+    "n": 24,
+    "wins": 18,
+    "ties": 1,
+    "units": 17,
+    "equal_unit": 0.7794117647058824,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 848,
+    "arrangements": 131072,
+    "tail": 0.0064697265625
+   },
+   "flights": [
+    18,
+    11
+   ],
+   "any": {
+    "n": 24,
+    "wins": 10,
+    "ties": 11,
+    "units": 17,
+    "equal_unit": 0.6617647058823529,
+    "equal_bird": 0.6458333333333334,
+    "at_least": 4608,
+    "arrangements": 131072,
+    "tail": 0.03515625
+   },
+   "frame_tie": {
+    "n": 24,
+    "wins": 16,
+    "ties": 5,
+    "units": 17,
+    "equal_unit": 0.7941176470588236,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 416,
+    "arrangements": 131072,
+    "tail": 0.003173828125
+   },
+   "final": {
+    "n": 24,
+    "wins": 16,
+    "ties": 5,
+    "units": 17,
+    "equal_unit": 0.7941176470588236,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 240,
+    "arrangements": 131072,
+    "tail": 0.0018310546875
+   },
+   "cover": {
+    "n": 24,
+    "wins": 12,
+    "ties": 11,
+    "units": 17,
+    "equal_unit": 0.75,
+    "equal_bird": 0.7291666666666666,
+    "at_least": 256,
+    "arrangements": 131072,
+    "tail": 0.001953125
+   },
+   "both_fled": {
+    "n": 10,
+    "wins": 8,
+    "ties": 1,
+    "units": 9,
+    "equal_unit": 0.8333333333333333,
+    "equal_bird": 0.85,
+    "at_least": 18,
+    "arrangements": 512,
+    "tail": 0.03515625
+   },
+   "distance": {
+    "n": 24,
+    "wins": 13,
+    "ties": 0,
+    "units": 17,
+    "equal_unit": 0.47058823529411764,
+    "equal_bird": 0.5416666666666666,
+    "at_least": 91276,
+    "arrangements": 131072,
+    "tail": 0.696380615234375
+   },
+   "distance_ms_corrected": {
+    "n": 24,
+    "wins": 16,
+    "ties": 3,
+    "units": 17,
+    "equal_unit": 0.75,
+    "equal_bird": 0.7291666666666666,
+    "at_least": 1472,
+    "arrangements": 131072,
+    "tail": 0.01123046875
+   }
+  },
+  "deadline_250": {
+   "deadline": 250,
+   "flight": {
+    "n": 24,
+    "wins": 16,
+    "ties": 5,
+    "units": 17,
+    "equal_unit": 0.7794117647058824,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 416,
+    "arrangements": 131072,
+    "tail": 0.003173828125
+   },
+   "first": {
+    "n": 24,
+    "wins": 18,
+    "ties": 1,
+    "units": 17,
+    "equal_unit": 0.7794117647058824,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 848,
+    "arrangements": 131072,
+    "tail": 0.0064697265625
+   },
+   "flights": [
+    18,
+    10
+   ],
+   "any": {
+    "n": 24,
+    "wins": 10,
+    "ties": 12,
+    "units": 17,
+    "equal_unit": 0.6764705882352942,
+    "equal_bird": 0.6666666666666666,
+    "at_least": 1536,
+    "arrangements": 131072,
+    "tail": 0.01171875
+   },
+   "frame_tie": {
+    "n": 24,
+    "wins": 16,
+    "ties": 6,
+    "units": 17,
+    "equal_unit": 0.8088235294117647,
+    "equal_bird": 0.7916666666666667,
+    "at_least": 64,
+    "arrangements": 131072,
+    "tail": 0.00048828125
+   }
+  },
+  "checks": {
+   "earlier": {
+    "deadline": 500,
+    "flight": {
+     "n": 12,
+     "wins": 9,
+     "ties": 2,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    },
+    "first": {
+     "n": 12,
+     "wins": 8,
+     "ties": 1,
+     "units": 11,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 112,
+     "arrangements": 2048,
+     "tail": 0.0546875
+    },
+    "flights": [
+     9,
+     4
+    ],
+    "any": {
+     "n": 12,
+     "wins": 6,
+     "ties": 5,
+     "units": 11,
+     "equal_unit": 0.7272727272727273,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 64,
+     "arrangements": 2048,
+     "tail": 0.03125
+    },
+    "frame_tie": {
+     "n": 12,
+     "wins": 9,
+     "ties": 2,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    },
+    "final": {
+     "n": 12,
+     "wins": 9,
+     "ties": 2,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    },
+    "cover": {
+     "n": 12,
+     "wins": 7,
+     "ties": 4,
+     "units": 11,
+     "equal_unit": 0.7954545454545454,
+     "equal_bird": 0.75,
+     "at_least": 16,
+     "arrangements": 2048,
+     "tail": 0.0078125
+    },
+    "both_fled": {
+     "n": 4,
+     "wins": 4,
+     "ties": 0,
+     "units": 4,
+     "equal_unit": 1.0,
+     "equal_bird": 1.0,
+     "at_least": 1,
+     "arrangements": 16,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 12,
+     "wins": 5,
+     "ties": 0,
+     "units": 11,
+     "equal_unit": 0.36363636363636365,
+     "equal_bird": 0.4166666666666667,
+     "at_least": 1816,
+     "arrangements": 2048,
+     "tail": 0.88671875
+    },
+    "distance_ms_corrected": {
+     "n": 12,
+     "wins": 9,
+     "ties": 2,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    }
+   },
+   "later": {
+    "deadline": 500,
+    "flight": {
+     "n": 12,
+     "wins": 7,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.75,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 92,
+     "arrangements": 1024,
+     "tail": 0.08984375
+    },
+    "first": {
+     "n": 12,
+     "wins": 10,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.85,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 20,
+     "arrangements": 1024,
+     "tail": 0.01953125
+    },
+    "flights": [
+     9,
+     7
+    ],
+    "any": {
+     "n": 12,
+     "wins": 4,
+     "ties": 6,
+     "units": 10,
+     "equal_unit": 0.65,
+     "equal_bird": 0.5833333333333334,
+     "at_least": 192,
+     "arrangements": 1024,
+     "tail": 0.1875
+    },
+    "frame_tie": {
+     "n": 12,
+     "wins": 7,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    },
+    "final": {
+     "n": 12,
+     "wins": 7,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.775,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    },
+    "cover": {
+     "n": 12,
+     "wins": 5,
+     "ties": 7,
+     "units": 10,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 32,
+     "arrangements": 1024,
+     "tail": 0.03125
+    },
+    "both_fled": {
+     "n": 6,
+     "wins": 4,
+     "ties": 1,
+     "units": 6,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 12,
+     "arrangements": 64,
+     "tail": 0.1875
+    },
+    "distance": {
+     "n": 12,
+     "wins": 8,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.65,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 260,
+     "arrangements": 1024,
+     "tail": 0.25390625
+    },
+    "distance_ms_corrected": {
+     "n": 12,
+     "wins": 7,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.725,
+     "equal_bird": 0.625,
+     "at_least": 92,
+     "arrangements": 1024,
+     "tail": 0.08984375
+    }
+   },
+   "order_ok": {
+    "deadline": 500,
+    "flight": {
+     "n": 22,
+     "wins": 16,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    },
+    "first": {
+     "n": 22,
+     "wins": 18,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8409090909090908,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    },
+    "flights": [
+     17,
+     9
+    ],
+    "any": {
+     "n": 22,
+     "wins": 10,
+     "ties": 10,
+     "units": 16,
+     "equal_unit": 0.703125,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 1280,
+     "arrangements": 65536,
+     "tail": 0.01953125
+    },
+    "frame_tie": {
+     "n": 22,
+     "wins": 16,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    },
+    "final": {
+     "n": 22,
+     "wins": 16,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 64,
+     "arrangements": 65536,
+     "tail": 0.0009765625
+    },
+    "cover": {
+     "n": 22,
+     "wins": 12,
+     "ties": 10,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 64,
+     "arrangements": 65536,
+     "tail": 0.0009765625
+    },
+    "both_fled": {
+     "n": 9,
+     "wins": 8,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.9375,
+     "equal_bird": 0.9444444444444444,
+     "at_least": 2,
+     "arrangements": 256,
+     "tail": 0.0078125
+    },
+    "distance": {
+     "n": 22,
+     "wins": 12,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5454545454545454,
+     "at_least": 39632,
+     "arrangements": 65536,
+     "tail": 0.604736328125
+    },
+    "distance_ms_corrected": {
+     "n": 22,
+     "wins": 16,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.828125,
+     "equal_bird": 0.7954545454545454,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    }
+   },
+   "clean": {
+    "deadline": 500,
+    "flight": {
+     "n": 18,
+     "wins": 14,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8611111111111112,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    },
+    "first": {
+     "n": 18,
+     "wins": 16,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.90625,
+     "equal_bird": 0.9166666666666667,
+     "at_least": 32,
+     "arrangements": 65536,
+     "tail": 0.00048828125
+    },
+    "flights": [
+     14,
+     6
+    ],
+    "any": {
+     "n": 18,
+     "wins": 9,
+     "ties": 8,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.7222222222222222,
+     "at_least": 1280,
+     "arrangements": 65536,
+     "tail": 0.01953125
+    },
+    "frame_tie": {
+     "n": 18,
+     "wins": 14,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8611111111111112,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    },
+    "final": {
+     "n": 18,
+     "wins": 15,
+     "ties": 2,
+     "units": 16,
+     "equal_unit": 0.875,
+     "equal_bird": 0.8888888888888888,
+     "at_least": 60,
+     "arrangements": 65536,
+     "tail": 0.00091552734375
+    },
+    "cover": {
+     "n": 18,
+     "wins": 11,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.796875,
+     "equal_bird": 0.8055555555555556,
+     "at_least": 64,
+     "arrangements": 65536,
+     "tail": 0.0009765625
+    },
+    "both_fled": {
+     "n": 7,
+     "wins": 7,
+     "ties": 0,
+     "units": 6,
+     "equal_unit": 1.0,
+     "equal_bird": 1.0,
+     "at_least": 1,
+     "arrangements": 64,
+     "tail": 0.015625
+    },
+    "distance": {
+     "n": 18,
+     "wins": 8,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.46875,
+     "equal_bird": 0.4444444444444444,
+     "at_least": 45638,
+     "arrangements": 65536,
+     "tail": 0.696380615234375
+    },
+    "distance_ms_corrected": {
+     "n": 18,
+     "wins": 14,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.84375,
+     "equal_bird": 0.8611111111111112,
+     "at_least": 112,
+     "arrangements": 65536,
+     "tail": 0.001708984375
+    }
+   },
+   "closer": {
+    "deadline": 500,
+    "flight": {
+     "n": 13,
+     "wins": 8,
+     "ties": 2,
+     "units": 9,
+     "equal_unit": 0.7222222222222222,
+     "equal_bird": 0.6923076923076923,
+     "at_least": 56,
+     "arrangements": 512,
+     "tail": 0.109375
+    },
+    "first": {
+     "n": 13,
+     "wins": 9,
+     "ties": 1,
+     "units": 9,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7307692307692308,
+     "at_least": 32,
+     "arrangements": 512,
+     "tail": 0.0625
+    },
+    "flights": [
+     9,
+     7
+    ],
+    "any": {
+     "n": 13,
+     "wins": 5,
+     "ties": 5,
+     "units": 9,
+     "equal_unit": 0.5833333333333334,
+     "equal_bird": 0.5769230769230769,
+     "at_least": 160,
+     "arrangements": 512,
+     "tail": 0.3125
+    },
+    "frame_tie": {
+     "n": 13,
+     "wins": 8,
+     "ties": 2,
+     "units": 9,
+     "equal_unit": 0.7222222222222222,
+     "equal_bird": 0.6923076923076923,
+     "at_least": 56,
+     "arrangements": 512,
+     "tail": 0.109375
+    },
+    "final": {
+     "n": 13,
+     "wins": 7,
+     "ties": 3,
+     "units": 9,
+     "equal_unit": 0.6944444444444444,
+     "equal_bird": 0.6538461538461539,
+     "at_least": 56,
+     "arrangements": 512,
+     "tail": 0.109375
+    },
+    "cover": {
+     "n": 13,
+     "wins": 5,
+     "ties": 7,
+     "units": 9,
+     "equal_unit": 0.6666666666666666,
+     "equal_bird": 0.6538461538461539,
+     "at_least": 48,
+     "arrangements": 512,
+     "tail": 0.09375
+    },
+    "both_fled": {
+     "n": 4,
+     "wins": 3,
+     "ties": 1,
+     "units": 4,
+     "equal_unit": 0.875,
+     "equal_bird": 0.875,
+     "at_least": 2,
+     "arrangements": 16,
+     "tail": 0.125
+    },
+    "distance": {
+     "n": 13,
+     "wins": 13,
+     "ties": 0,
+     "units": 9,
+     "equal_unit": 1.0,
+     "equal_bird": 1.0,
+     "at_least": 1,
+     "arrangements": 512,
+     "tail": 0.001953125
+    },
+    "distance_ms_corrected": {
+     "n": 13,
+     "wins": 8,
+     "ties": 1,
+     "units": 9,
+     "equal_unit": 0.6666666666666666,
+     "equal_bird": 0.6538461538461539,
+     "at_least": 116,
+     "arrangements": 512,
+     "tail": 0.2265625
+    }
+   },
+   "farther": {
+    "deadline": 500,
+    "flight": {
+     "n": 11,
+     "wins": 8,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    },
+    "first": {
+     "n": 11,
+     "wins": 9,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 56,
+     "arrangements": 1024,
+     "tail": 0.0546875
+    },
+    "flights": [
+     9,
+     4
+    ],
+    "any": {
+     "n": 11,
+     "wins": 5,
+     "ties": 6,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.7272727272727273,
+     "at_least": 64,
+     "arrangements": 1024,
+     "tail": 0.0625
+    },
+    "frame_tie": {
+     "n": 11,
+     "wins": 8,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.85,
+     "equal_bird": 0.8636363636363636,
+     "at_least": 8,
+     "arrangements": 1024,
+     "tail": 0.0078125
+    },
+    "final": {
+     "n": 11,
+     "wins": 9,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.9,
+     "equal_bird": 0.9090909090909092,
+     "at_least": 4,
+     "arrangements": 1024,
+     "tail": 0.00390625
+    },
+    "cover": {
+     "n": 11,
+     "wins": 7,
+     "ties": 4,
+     "units": 10,
+     "equal_unit": 0.825,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 8,
+     "arrangements": 1024,
+     "tail": 0.0078125
+    },
+    "both_fled": {
+     "n": 6,
+     "wins": 5,
+     "ties": 0,
+     "units": 6,
+     "equal_unit": 0.8333333333333333,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 7,
+     "arrangements": 64,
+     "tail": 0.109375
+    },
+    "distance": {
+     "n": 11,
+     "wins": 0,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.0,
+     "equal_bird": 0.0,
+     "at_least": 1024,
+     "arrangements": 1024,
+     "tail": 1.0
+    },
+    "distance_ms_corrected": {
+     "n": 11,
+     "wins": 8,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    }
+   },
+   "aerial": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 11,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 6885,
+     "arrangements": 65536,
+     "tail": 0.1050567626953125
+    },
+    "flights": [
+     12,
+     9
+    ],
+    "any": {
+     "n": 16,
+     "wins": 5,
+     "ties": 9,
+     "units": 16,
+     "equal_unit": 0.59375,
+     "equal_bird": 0.59375,
+     "at_least": 14848,
+     "arrangements": 65536,
+     "tail": 0.2265625
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 1264,
+     "arrangements": 65536,
+     "tail": 0.019287109375
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 2144,
+     "arrangements": 65536,
+     "tail": 0.03271484375
+    },
+    "cover": {
+     "n": 16,
+     "wins": 8,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 1280,
+     "arrangements": 65536,
+     "tail": 0.01953125
+    },
+    "both_fled": {
+     "n": 8,
+     "wins": 6,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 16,
+     "arrangements": 256,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 5884,
+     "arrangements": 65536,
+     "tail": 0.08978271484375
+    }
+   },
+   "aerial_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 13,
+     "equal_unit": 0.7307692307692308,
+     "equal_bird": 0.6875,
+     "at_least": 448,
+     "arrangements": 8192,
+     "tail": 0.0546875
+    },
+    "first": {
+     "n": 16,
+     "wins": 13,
+     "ties": 1,
+     "units": 13,
+     "equal_unit": 0.8653846153846154,
+     "equal_bird": 0.84375,
+     "at_least": 26,
+     "arrangements": 8192,
+     "tail": 0.003173828125
+    },
+    "flights": [
+     11,
+     7
+    ],
+    "any": {
+     "n": 16,
+     "wins": 7,
+     "ties": 6,
+     "units": 13,
+     "equal_unit": 0.6923076923076923,
+     "equal_bird": 0.625,
+     "at_least": 512,
+     "arrangements": 8192,
+     "tail": 0.0625
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 13,
+     "equal_unit": 0.7692307692307692,
+     "equal_bird": 0.71875,
+     "at_least": 160,
+     "arrangements": 8192,
+     "tail": 0.01953125
+    },
+    "final": {
+     "n": 16,
+     "wins": 11,
+     "ties": 2,
+     "units": 13,
+     "equal_unit": 0.8076923076923077,
+     "equal_bird": 0.75,
+     "at_least": 88,
+     "arrangements": 8192,
+     "tail": 0.0107421875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 7,
+     "ties": 8,
+     "units": 13,
+     "equal_unit": 0.7115384615384616,
+     "equal_bird": 0.6875,
+     "at_least": 128,
+     "arrangements": 8192,
+     "tail": 0.015625
+    },
+    "both_fled": {
+     "n": 5,
+     "wins": 4,
+     "ties": 0,
+     "units": 4,
+     "equal_unit": 0.75,
+     "equal_bird": 0.8,
+     "at_least": 5,
+     "arrangements": 16,
+     "tail": 0.3125
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 13,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5625,
+     "at_least": 5020,
+     "arrangements": 8192,
+     "tail": 0.61279296875
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 13,
+     "equal_unit": 0.7307692307692308,
+     "equal_bird": 0.6875,
+     "at_least": 448,
+     "arrangements": 8192,
+     "tail": 0.0546875
+    }
+   },
+   "seet": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 11,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 6885,
+     "arrangements": 65536,
+     "tail": 0.1050567626953125
+    },
+    "flights": [
+     12,
+     9
+    ],
+    "any": {
+     "n": 16,
+     "wins": 5,
+     "ties": 9,
+     "units": 16,
+     "equal_unit": 0.59375,
+     "equal_bird": 0.59375,
+     "at_least": 14848,
+     "arrangements": 65536,
+     "tail": 0.2265625
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 1264,
+     "arrangements": 65536,
+     "tail": 0.019287109375
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 2144,
+     "arrangements": 65536,
+     "tail": 0.03271484375
+    },
+    "cover": {
+     "n": 16,
+     "wins": 8,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 1280,
+     "arrangements": 65536,
+     "tail": 0.01953125
+    },
+    "both_fled": {
+     "n": 8,
+     "wins": 6,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 16,
+     "arrangements": 256,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 5884,
+     "arrangements": 65536,
+     "tail": 0.08978271484375
+    }
+   },
+   "seet_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 11,
+     "ties": 2,
+     "units": 12,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 224,
+     "arrangements": 4096,
+     "tail": 0.0546875
+    },
+    "first": {
+     "n": 16,
+     "wins": 11,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.7291666666666666,
+     "equal_bird": 0.71875,
+     "at_least": 224,
+     "arrangements": 4096,
+     "tail": 0.0546875
+    },
+    "flights": [
+     13,
+     7
+    ],
+    "any": {
+     "n": 16,
+     "wins": 8,
+     "ties": 6,
+     "units": 12,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 256,
+     "arrangements": 4096,
+     "tail": 0.0625
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 11,
+     "ties": 3,
+     "units": 12,
+     "equal_unit": 0.7916666666666667,
+     "equal_bird": 0.78125,
+     "at_least": 80,
+     "arrangements": 4096,
+     "tail": 0.01953125
+    },
+    "final": {
+     "n": 16,
+     "wins": 11,
+     "ties": 3,
+     "units": 12,
+     "equal_unit": 0.7916666666666667,
+     "equal_bird": 0.78125,
+     "at_least": 48,
+     "arrangements": 4096,
+     "tail": 0.01171875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 8,
+     "ties": 7,
+     "units": 12,
+     "equal_unit": 0.7708333333333333,
+     "equal_bird": 0.71875,
+     "at_least": 32,
+     "arrangements": 4096,
+     "tail": 0.0078125
+    },
+    "both_fled": {
+     "n": 7,
+     "wins": 5,
+     "ties": 1,
+     "units": 7,
+     "equal_unit": 0.7857142857142857,
+     "equal_bird": 0.7857142857142857,
+     "at_least": 14,
+     "arrangements": 128,
+     "tail": 0.109375
+    },
+    "distance": {
+     "n": 16,
+     "wins": 7,
+     "ties": 0,
+     "units": 12,
+     "equal_unit": 0.375,
+     "equal_bird": 0.4375,
+     "at_least": 3632,
+     "arrangements": 4096,
+     "tail": 0.88671875
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 11,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.7291666666666666,
+     "equal_bird": 0.71875,
+     "at_least": 224,
+     "arrangements": 4096,
+     "tail": 0.0546875
+    }
+   },
+   "both": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 11,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 6885,
+     "arrangements": 65536,
+     "tail": 0.1050567626953125
+    },
+    "flights": [
+     12,
+     9
+    ],
+    "any": {
+     "n": 16,
+     "wins": 5,
+     "ties": 9,
+     "units": 16,
+     "equal_unit": 0.59375,
+     "equal_bird": 0.59375,
+     "at_least": 14848,
+     "arrangements": 65536,
+     "tail": 0.2265625
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 1264,
+     "arrangements": 65536,
+     "tail": 0.019287109375
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 2144,
+     "arrangements": 65536,
+     "tail": 0.03271484375
+    },
+    "cover": {
+     "n": 16,
+     "wins": 8,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 1280,
+     "arrangements": 65536,
+     "tail": 0.01953125
+    },
+    "both_fled": {
+     "n": 8,
+     "wins": 6,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 16,
+     "arrangements": 256,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 16,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 5884,
+     "arrangements": 65536,
+     "tail": 0.08978271484375
+    }
+   },
+   "both_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 11,
+     "wins": 7,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 148,
+     "arrangements": 1024,
+     "tail": 0.14453125
+    },
+    "first": {
+     "n": 11,
+     "wins": 8,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.825,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 20,
+     "arrangements": 1024,
+     "tail": 0.01953125
+    },
+    "flights": [
+     8,
+     4
+    ],
+    "any": {
+     "n": 11,
+     "wins": 6,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 112,
+     "arrangements": 1024,
+     "tail": 0.109375
+    },
+    "frame_tie": {
+     "n": 11,
+     "wins": 7,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7272727272727273,
+     "at_least": 64,
+     "arrangements": 1024,
+     "tail": 0.0625
+    },
+    "final": {
+     "n": 11,
+     "wins": 8,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    },
+    "cover": {
+     "n": 11,
+     "wins": 5,
+     "ties": 5,
+     "units": 10,
+     "equal_unit": 0.725,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 32,
+     "arrangements": 1024,
+     "tail": 0.03125
+    },
+    "both_fled": {
+     "n": 3,
+     "wins": 2,
+     "ties": 0,
+     "units": 3,
+     "equal_unit": 0.6666666666666666,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 4,
+     "arrangements": 8,
+     "tail": 0.5
+    },
+    "distance": {
+     "n": 11,
+     "wins": 5,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.4,
+     "equal_bird": 0.45454545454545453,
+     "at_least": 848,
+     "arrangements": 1024,
+     "tail": 0.828125
+    },
+    "distance_ms_corrected": {
+     "n": 11,
+     "wins": 7,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 148,
+     "arrangements": 1024,
+     "tail": 0.14453125
+    }
+   }
+  },
+  "omit_one_track": [
+   0.7333333333333334,
+   0.8125
+  ],
+  "deadlines": [
+   {
+    "deadline": 20,
+    "flight": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "first": {
+     "n": 24,
+     "wins": 2,
+     "ties": 20,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 90112,
+     "arrangements": 131072,
+     "tail": 0.6875
+    },
+    "flights": [
+     0,
+     0
+    ],
+    "any": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    }
+   },
+   {
+    "deadline": 40,
+    "flight": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "first": {
+     "n": 24,
+     "wins": 3,
+     "ties": 19,
+     "units": 17,
+     "equal_unit": 0.5294117647058824,
+     "equal_bird": 0.5208333333333334,
+     "at_least": 49152,
+     "arrangements": 131072,
+     "tail": 0.375
+    },
+    "flights": [
+     0,
+     0
+    ],
+    "any": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    }
+   },
+   {
+    "deadline": 60,
+    "flight": {
+     "n": 24,
+     "wins": 4,
+     "ties": 20,
+     "units": 17,
+     "equal_unit": 0.5735294117647058,
+     "equal_bird": 0.5833333333333334,
+     "at_least": 16384,
+     "arrangements": 131072,
+     "tail": 0.125
+    },
+    "first": {
+     "n": 24,
+     "wins": 9,
+     "ties": 13,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 2048,
+     "arrangements": 131072,
+     "tail": 0.015625
+    },
+    "flights": [
+     4,
+     0
+    ],
+    "any": {
+     "n": 24,
+     "wins": 4,
+     "ties": 20,
+     "units": 17,
+     "equal_unit": 0.5735294117647058,
+     "equal_bird": 0.5833333333333334,
+     "at_least": 16384,
+     "arrangements": 131072,
+     "tail": 0.125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 4,
+     "ties": 20,
+     "units": 17,
+     "equal_unit": 0.5735294117647058,
+     "equal_bird": 0.5833333333333334,
+     "at_least": 16384,
+     "arrangements": 131072,
+     "tail": 0.125
+    }
+   },
+   {
+    "deadline": 80,
+    "flight": {
+     "n": 24,
+     "wins": 7,
+     "ties": 17,
+     "units": 17,
+     "equal_unit": 0.6323529411764706,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 2048,
+     "arrangements": 131072,
+     "tail": 0.015625
+    },
+    "first": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 5120,
+     "arrangements": 131072,
+     "tail": 0.0390625
+    },
+    "flights": [
+     7,
+     0
+    ],
+    "any": {
+     "n": 24,
+     "wins": 7,
+     "ties": 17,
+     "units": 17,
+     "equal_unit": 0.6323529411764706,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 2048,
+     "arrangements": 131072,
+     "tail": 0.015625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 7,
+     "ties": 17,
+     "units": 17,
+     "equal_unit": 0.6323529411764706,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 2048,
+     "arrangements": 131072,
+     "tail": 0.015625
+    }
+   },
+   {
+    "deadline": 100,
+    "flight": {
+     "n": 24,
+     "wins": 13,
+     "ties": 10,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.75,
+     "at_least": 832,
+     "arrangements": 131072,
+     "tail": 0.00634765625
+    },
+    "first": {
+     "n": 24,
+     "wins": 14,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7058823529411764,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 2848,
+     "arrangements": 131072,
+     "tail": 0.021728515625
+    },
+    "flights": [
+     14,
+     4
+    ],
+    "any": {
+     "n": 24,
+     "wins": 11,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.7058823529411764,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 1152,
+     "arrangements": 131072,
+     "tail": 0.0087890625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 13,
+     "ties": 10,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.75,
+     "at_least": 832,
+     "arrangements": 131072,
+     "tail": 0.00634765625
+    }
+   },
+   {
+    "deadline": 120,
+    "flight": {
+     "n": 24,
+     "wins": 15,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     17,
+     4
+    ],
+    "any": {
+     "n": 24,
+     "wins": 13,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 9,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 140,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.8125,
+     "at_least": 224,
+     "arrangements": 131072,
+     "tail": 0.001708984375
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     5
+    ],
+    "any": {
+     "n": 24,
+     "wins": 13,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.8382352941176471,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 32,
+     "arrangements": 131072,
+     "tail": 0.000244140625
+    }
+   },
+   {
+    "deadline": 160,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     7
+    ],
+    "any": {
+     "n": 24,
+     "wins": 12,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 256,
+     "arrangements": 131072,
+     "tail": 0.001953125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 180,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     8
+    ],
+    "any": {
+     "n": 24,
+     "wins": 11,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 512,
+     "arrangements": 131072,
+     "tail": 0.00390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 200,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     9
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 13,
+     "units": 17,
+     "equal_unit": 0.6911764705882353,
+     "equal_bird": 0.6875,
+     "at_least": 1024,
+     "arrangements": 131072,
+     "tail": 0.0078125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 220,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 240,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 260,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 280,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 300,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 320,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 340,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 360,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 380,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.6666666666666666,
+     "at_least": 1536,
+     "arrangements": 131072,
+     "tail": 0.01171875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    }
+   },
+   {
+    "deadline": 400,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   },
+   {
+    "deadline": 420,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   },
+   {
+    "deadline": 440,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   },
+   {
+    "deadline": 460,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   },
+   {
+    "deadline": 480,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   },
+   {
+    "deadline": 500,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 4,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 1472,
+     "arrangements": 131072,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 24,
+     "wins": 18,
+     "ties": 1,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "flights": [
+     18,
+     11
+    ],
+    "any": {
+     "n": 24,
+     "wins": 10,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.6617647058823529,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4608,
+     "arrangements": 131072,
+     "tail": 0.03515625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 16,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7708333333333333,
+     "at_least": 416,
+     "arrangements": 131072,
+     "tail": 0.003173828125
+    }
+   }
+  ],
+  "counts": [
+   {
+    "5": 16,
+    "2": 3,
+    "4": 5
+   },
+   {
+    "5": 5,
+    "4": 8,
+    "2": 10,
+    "1": 1
+   }
+  ]
+ },
+ "50": {
+  "all": {
+   "deadline": 500,
+   "flight": {
+    "n": 24,
+    "wins": 18,
+    "ties": 2,
+    "units": 17,
+    "equal_unit": 0.7794117647058824,
+    "equal_bird": 0.7916666666666667,
+    "at_least": 848,
+    "arrangements": 131072,
+    "tail": 0.0064697265625
+   },
+   "first": {
+    "n": 24,
+    "wins": 12,
+    "ties": 6,
+    "units": 17,
+    "equal_unit": 0.6764705882352942,
+    "equal_bird": 0.625,
+    "at_least": 4224,
+    "arrangements": 131072,
+    "tail": 0.0322265625
+   },
+   "flights": [
+    22,
+    17
+   ],
+   "any": {
+    "n": 24,
+    "wins": 7,
+    "ties": 15,
+    "units": 17,
+    "equal_unit": 0.5882352941176471,
+    "equal_bird": 0.6041666666666666,
+    "at_least": 16128,
+    "arrangements": 131072,
+    "tail": 0.123046875
+   },
+   "frame_tie": {
+    "n": 24,
+    "wins": 15,
+    "ties": 5,
+    "units": 17,
+    "equal_unit": 0.7205882352941176,
+    "equal_bird": 0.7291666666666666,
+    "at_least": 2528,
+    "arrangements": 131072,
+    "tail": 0.019287109375
+   },
+   "final": {
+    "n": 24,
+    "wins": 15,
+    "ties": 7,
+    "units": 17,
+    "equal_unit": 0.7794117647058824,
+    "equal_bird": 0.7708333333333333,
+    "at_least": 344,
+    "arrangements": 131072,
+    "tail": 0.00262451171875
+   },
+   "cover": {
+    "n": 24,
+    "wins": 15,
+    "ties": 8,
+    "units": 17,
+    "equal_unit": 0.8088235294117647,
+    "equal_bird": 0.7916666666666667,
+    "at_least": 48,
+    "arrangements": 131072,
+    "tail": 0.0003662109375
+   },
+   "both_fled": {
+    "n": 15,
+    "wins": 11,
+    "ties": 2,
+    "units": 14,
+    "equal_unit": 0.7857142857142857,
+    "equal_bird": 0.8,
+    "at_least": 316,
+    "arrangements": 16384,
+    "tail": 0.019287109375
+   },
+   "distance": {
+    "n": 24,
+    "wins": 12,
+    "ties": 1,
+    "units": 17,
+    "equal_unit": 0.5147058823529411,
+    "equal_bird": 0.5208333333333334,
+    "at_least": 65536,
+    "arrangements": 131072,
+    "tail": 0.5
+   },
+   "distance_ms_corrected": {
+    "n": 24,
+    "wins": 20,
+    "ties": 0,
+    "units": 17,
+    "equal_unit": 0.8235294117647058,
+    "equal_bird": 0.8333333333333333,
+    "at_least": 484,
+    "arrangements": 131072,
+    "tail": 0.003692626953125
+   }
+  },
+  "deadline_250": {
+   "deadline": 250,
+   "flight": {
+    "n": 24,
+    "wins": 17,
+    "ties": 5,
+    "units": 17,
+    "equal_unit": 0.8235294117647058,
+    "equal_bird": 0.8125,
+    "at_least": 64,
+    "arrangements": 131072,
+    "tail": 0.00048828125
+   },
+   "first": {
+    "n": 24,
+    "wins": 12,
+    "ties": 6,
+    "units": 17,
+    "equal_unit": 0.6764705882352942,
+    "equal_bird": 0.625,
+    "at_least": 4224,
+    "arrangements": 131072,
+    "tail": 0.0322265625
+   },
+   "flights": [
+    20,
+    10
+   ],
+   "any": {
+    "n": 24,
+    "wins": 11,
+    "ties": 12,
+    "units": 17,
+    "equal_unit": 0.7205882352941176,
+    "equal_bird": 0.7083333333333334,
+    "at_least": 512,
+    "arrangements": 131072,
+    "tail": 0.00390625
+   },
+   "frame_tie": {
+    "n": 24,
+    "wins": 14,
+    "ties": 8,
+    "units": 17,
+    "equal_unit": 0.7647058823529411,
+    "equal_bird": 0.75,
+    "at_least": 192,
+    "arrangements": 131072,
+    "tail": 0.00146484375
+   }
+  },
+  "checks": {
+   "earlier": {
+    "deadline": 500,
+    "flight": {
+     "n": 11,
+     "wins": 9,
+     "ties": 1,
+     "units": 9,
+     "equal_unit": 0.8611111111111112,
+     "equal_bird": 0.8636363636363636,
+     "at_least": 10,
+     "arrangements": 512,
+     "tail": 0.01953125
+    },
+    "first": {
+     "n": 11,
+     "wins": 6,
+     "ties": 3,
+     "units": 9,
+     "equal_unit": 0.6944444444444444,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 56,
+     "arrangements": 512,
+     "tail": 0.109375
+    },
+    "flights": [
+     10,
+     8
+    ],
+    "any": {
+     "n": 11,
+     "wins": 3,
+     "ties": 7,
+     "units": 9,
+     "equal_unit": 0.5555555555555556,
+     "equal_bird": 0.5909090909090909,
+     "at_least": 192,
+     "arrangements": 512,
+     "tail": 0.375
+    },
+    "frame_tie": {
+     "n": 11,
+     "wins": 7,
+     "ties": 3,
+     "units": 9,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 32,
+     "arrangements": 512,
+     "tail": 0.0625
+    },
+    "final": {
+     "n": 11,
+     "wins": 7,
+     "ties": 3,
+     "units": 9,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 32,
+     "arrangements": 512,
+     "tail": 0.0625
+    },
+    "cover": {
+     "n": 11,
+     "wins": 7,
+     "ties": 4,
+     "units": 9,
+     "equal_unit": 0.8055555555555556,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 8,
+     "arrangements": 512,
+     "tail": 0.015625
+    },
+    "both_fled": {
+     "n": 7,
+     "wins": 6,
+     "ties": 1,
+     "units": 7,
+     "equal_unit": 0.9285714285714286,
+     "equal_bird": 0.9285714285714286,
+     "at_least": 2,
+     "arrangements": 128,
+     "tail": 0.015625
+    },
+    "distance": {
+     "n": 11,
+     "wins": 5,
+     "ties": 0,
+     "units": 9,
+     "equal_unit": 0.5,
+     "equal_bird": 0.45454545454545453,
+     "at_least": 326,
+     "arrangements": 512,
+     "tail": 0.63671875
+    },
+    "distance_ms_corrected": {
+     "n": 11,
+     "wins": 10,
+     "ties": 0,
+     "units": 9,
+     "equal_unit": 0.8888888888888888,
+     "equal_bird": 0.9090909090909092,
+     "at_least": 10,
+     "arrangements": 512,
+     "tail": 0.01953125
+    }
+   },
+   "later": {
+    "deadline": 500,
+    "flight": {
+     "n": 13,
+     "wins": 9,
+     "ties": 1,
+     "units": 11,
+     "equal_unit": 0.7272727272727273,
+     "equal_bird": 0.7307692307692308,
+     "at_least": 184,
+     "arrangements": 2048,
+     "tail": 0.08984375
+    },
+    "first": {
+     "n": 13,
+     "wins": 6,
+     "ties": 3,
+     "units": 11,
+     "equal_unit": 0.6136363636363636,
+     "equal_bird": 0.5769230769230769,
+     "at_least": 464,
+     "arrangements": 2048,
+     "tail": 0.2265625
+    },
+    "flights": [
+     12,
+     9
+    ],
+    "any": {
+     "n": 13,
+     "wins": 4,
+     "ties": 8,
+     "units": 11,
+     "equal_unit": 0.5909090909090909,
+     "equal_bird": 0.6153846153846154,
+     "at_least": 448,
+     "arrangements": 2048,
+     "tail": 0.21875
+    },
+    "frame_tie": {
+     "n": 13,
+     "wins": 8,
+     "ties": 2,
+     "units": 11,
+     "equal_unit": 0.6818181818181819,
+     "equal_bird": 0.6923076923076923,
+     "at_least": 296,
+     "arrangements": 2048,
+     "tail": 0.14453125
+    },
+    "final": {
+     "n": 13,
+     "wins": 8,
+     "ties": 4,
+     "units": 11,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7692307692307692,
+     "at_least": 72,
+     "arrangements": 2048,
+     "tail": 0.03515625
+    },
+    "cover": {
+     "n": 13,
+     "wins": 8,
+     "ties": 4,
+     "units": 11,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7692307692307692,
+     "at_least": 72,
+     "arrangements": 2048,
+     "tail": 0.03515625
+    },
+    "both_fled": {
+     "n": 8,
+     "wins": 5,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.6875,
+     "at_least": 58,
+     "arrangements": 256,
+     "tail": 0.2265625
+    },
+    "distance": {
+     "n": 13,
+     "wins": 7,
+     "ties": 1,
+     "units": 11,
+     "equal_unit": 0.5454545454545454,
+     "equal_bird": 0.5769230769230769,
+     "at_least": 1024,
+     "arrangements": 2048,
+     "tail": 0.5
+    },
+    "distance_ms_corrected": {
+     "n": 13,
+     "wins": 10,
+     "ties": 0,
+     "units": 11,
+     "equal_unit": 0.7727272727272727,
+     "equal_bird": 0.7692307692307692,
+     "at_least": 112,
+     "arrangements": 2048,
+     "tail": 0.0546875
+    }
+   },
+   "order_ok": {
+    "deadline": 500,
+    "flight": {
+     "n": 22,
+     "wins": 16,
+     "ties": 2,
+     "units": 16,
+     "equal_unit": 0.765625,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 736,
+     "arrangements": 65536,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 22,
+     "wins": 10,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.625,
+     "equal_bird": 0.5909090909090909,
+     "at_least": 8128,
+     "arrangements": 65536,
+     "tail": 0.1240234375
+    },
+    "flights": [
+     20,
+     15
+    ],
+    "any": {
+     "n": 22,
+     "wins": 7,
+     "ties": 13,
+     "units": 16,
+     "equal_unit": 0.609375,
+     "equal_bird": 0.6136363636363636,
+     "at_least": 6400,
+     "arrangements": 65536,
+     "tail": 0.09765625
+    },
+    "frame_tie": {
+     "n": 22,
+     "wins": 13,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.703125,
+     "equal_bird": 0.7045454545454546,
+     "at_least": 2144,
+     "arrangements": 65536,
+     "tail": 0.03271484375
+    },
+    "final": {
+     "n": 22,
+     "wins": 14,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.7727272727272727,
+     "at_least": 260,
+     "arrangements": 65536,
+     "tail": 0.00396728515625
+    },
+    "cover": {
+     "n": 22,
+     "wins": 14,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.7954545454545454,
+     "at_least": 40,
+     "arrangements": 65536,
+     "tail": 0.0006103515625
+    },
+    "both_fled": {
+     "n": 13,
+     "wins": 9,
+     "ties": 2,
+     "units": 12,
+     "equal_unit": 0.75,
+     "equal_bird": 0.7692307692307692,
+     "at_least": 224,
+     "arrangements": 4096,
+     "tail": 0.0546875
+    },
+    "distance": {
+     "n": 22,
+     "wins": 12,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.578125,
+     "equal_bird": 0.5681818181818181,
+     "at_least": 19040,
+     "arrangements": 65536,
+     "tail": 0.29052734375
+    },
+    "distance_ms_corrected": {
+     "n": 22,
+     "wins": 18,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 424,
+     "arrangements": 65536,
+     "tail": 0.0064697265625
+    }
+   },
+   "clean": {
+    "deadline": 500,
+    "flight": {
+     "n": 20,
+     "wins": 15,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.775,
+     "at_least": 736,
+     "arrangements": 65536,
+     "tail": 0.01123046875
+    },
+    "first": {
+     "n": 20,
+     "wins": 9,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.625,
+     "equal_bird": 0.6,
+     "at_least": 7680,
+     "arrangements": 65536,
+     "tail": 0.1171875
+    },
+    "flights": [
+     18,
+     14
+    ],
+    "any": {
+     "n": 20,
+     "wins": 6,
+     "ties": 12,
+     "units": 16,
+     "equal_unit": 0.609375,
+     "equal_bird": 0.6,
+     "at_least": 7168,
+     "arrangements": 65536,
+     "tail": 0.109375
+    },
+    "frame_tie": {
+     "n": 20,
+     "wins": 12,
+     "ties": 4,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.7,
+     "at_least": 1704,
+     "arrangements": 65536,
+     "tail": 0.0260009765625
+    },
+    "final": {
+     "n": 20,
+     "wins": 12,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.75,
+     "at_least": 260,
+     "arrangements": 65536,
+     "tail": 0.00396728515625
+    },
+    "cover": {
+     "n": 20,
+     "wins": 12,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.775,
+     "at_least": 40,
+     "arrangements": 65536,
+     "tail": 0.0006103515625
+    },
+    "both_fled": {
+     "n": 12,
+     "wins": 9,
+     "ties": 1,
+     "units": 11,
+     "equal_unit": 0.7727272727272727,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 112,
+     "arrangements": 2048,
+     "tail": 0.0546875
+    },
+    "distance": {
+     "n": 20,
+     "wins": 12,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.609375,
+     "equal_bird": 0.625,
+     "at_least": 13892,
+     "arrangements": 65536,
+     "tail": 0.21197509765625
+    },
+    "distance_ms_corrected": {
+     "n": 20,
+     "wins": 16,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8,
+     "at_least": 424,
+     "arrangements": 65536,
+     "tail": 0.0064697265625
+    }
+   },
+   "closer": {
+    "deadline": 500,
+    "flight": {
+     "n": 12,
+     "wins": 10,
+     "ties": 0,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 22,
+     "arrangements": 2048,
+     "tail": 0.0107421875
+    },
+    "first": {
+     "n": 12,
+     "wins": 5,
+     "ties": 3,
+     "units": 11,
+     "equal_unit": 0.5454545454545454,
+     "equal_bird": 0.5416666666666666,
+     "at_least": 1024,
+     "arrangements": 2048,
+     "tail": 0.5
+    },
+    "flights": [
+     12,
+     9
+    ],
+    "any": {
+     "n": 12,
+     "wins": 3,
+     "ties": 9,
+     "units": 11,
+     "equal_unit": 0.6136363636363636,
+     "equal_bird": 0.625,
+     "at_least": 256,
+     "arrangements": 2048,
+     "tail": 0.125
+    },
+    "frame_tie": {
+     "n": 12,
+     "wins": 9,
+     "ties": 1,
+     "units": 11,
+     "equal_unit": 0.8181818181818181,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 40,
+     "arrangements": 2048,
+     "tail": 0.01953125
+    },
+    "final": {
+     "n": 12,
+     "wins": 8,
+     "ties": 4,
+     "units": 11,
+     "equal_unit": 0.8409090909090908,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    },
+    "cover": {
+     "n": 12,
+     "wins": 8,
+     "ties": 4,
+     "units": 11,
+     "equal_unit": 0.8409090909090908,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 8,
+     "arrangements": 2048,
+     "tail": 0.00390625
+    },
+    "both_fled": {
+     "n": 9,
+     "wins": 7,
+     "ties": 0,
+     "units": 9,
+     "equal_unit": 0.7777777777777778,
+     "equal_bird": 0.7777777777777778,
+     "at_least": 46,
+     "arrangements": 512,
+     "tail": 0.08984375
+    },
+    "distance": {
+     "n": 12,
+     "wins": 12,
+     "ties": 0,
+     "units": 11,
+     "equal_unit": 1.0,
+     "equal_bird": 1.0,
+     "at_least": 1,
+     "arrangements": 2048,
+     "tail": 0.00048828125
+    },
+    "distance_ms_corrected": {
+     "n": 12,
+     "wins": 10,
+     "ties": 0,
+     "units": 11,
+     "equal_unit": 0.8636363636363636,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 22,
+     "arrangements": 2048,
+     "tail": 0.0107421875
+    }
+   },
+   "farther": {
+    "deadline": 500,
+    "flight": {
+     "n": 11,
+     "wins": 7,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.725,
+     "equal_bird": 0.7272727272727273,
+     "at_least": 92,
+     "arrangements": 1024,
+     "tail": 0.08984375
+    },
+    "first": {
+     "n": 11,
+     "wins": 6,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.675,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 148,
+     "arrangements": 1024,
+     "tail": 0.14453125
+    },
+    "flights": [
+     9,
+     8
+    ],
+    "any": {
+     "n": 11,
+     "wins": 3,
+     "ties": 6,
+     "units": 10,
+     "equal_unit": 0.525,
+     "equal_bird": 0.5454545454545454,
+     "at_least": 512,
+     "arrangements": 1024,
+     "tail": 0.5
+    },
+    "frame_tie": {
+     "n": 11,
+     "wins": 5,
+     "ties": 4,
+     "units": 10,
+     "equal_unit": 0.625,
+     "equal_bird": 0.6363636363636364,
+     "at_least": 232,
+     "arrangements": 1024,
+     "tail": 0.2265625
+    },
+    "final": {
+     "n": 11,
+     "wins": 6,
+     "ties": 3,
+     "units": 10,
+     "equal_unit": 0.65,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 232,
+     "arrangements": 1024,
+     "tail": 0.2265625
+    },
+    "cover": {
+     "n": 11,
+     "wins": 6,
+     "ties": 4,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.7272727272727273,
+     "at_least": 112,
+     "arrangements": 1024,
+     "tail": 0.109375
+    },
+    "both_fled": {
+     "n": 6,
+     "wins": 4,
+     "ties": 2,
+     "units": 6,
+     "equal_unit": 0.8333333333333333,
+     "equal_bird": 0.8333333333333333,
+     "at_least": 4,
+     "arrangements": 64,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 11,
+     "wins": 0,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.0,
+     "equal_bird": 0.0,
+     "at_least": 1024,
+     "arrangements": 1024,
+     "tail": 1.0
+    },
+    "distance_ms_corrected": {
+     "n": 11,
+     "wins": 9,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 56,
+     "arrangements": 1024,
+     "tail": 0.0546875
+    }
+   },
+   "aerial": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 12,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 1152,
+     "arrangements": 65536,
+     "tail": 0.017578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 8,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.65625,
+     "equal_bird": 0.65625,
+     "at_least": 7424,
+     "arrangements": 65536,
+     "tail": 0.11328125
+    },
+    "flights": [
+     15,
+     13
+    ],
+    "any": {
+     "n": 16,
+     "wins": 3,
+     "ties": 12,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 20480,
+     "arrangements": 65536,
+     "tail": 0.3125
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 704,
+     "arrangements": 65536,
+     "tail": 0.0107421875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 9,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 128,
+     "arrangements": 65536,
+     "tail": 0.001953125
+    },
+    "both_fled": {
+     "n": 12,
+     "wins": 9,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.7916666666666667,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 134,
+     "arrangements": 4096,
+     "tail": 0.03271484375
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 13,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 697,
+     "arrangements": 65536,
+     "tail": 0.0106353759765625
+    }
+   },
+   "aerial_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 14,
+     "ties": 1,
+     "units": 13,
+     "equal_unit": 0.9230769230769231,
+     "equal_bird": 0.90625,
+     "at_least": 4,
+     "arrangements": 8192,
+     "tail": 0.00048828125
+    },
+    "first": {
+     "n": 16,
+     "wins": 9,
+     "ties": 3,
+     "units": 13,
+     "equal_unit": 0.7115384615384616,
+     "equal_bird": 0.65625,
+     "at_least": 288,
+     "arrangements": 8192,
+     "tail": 0.03515625
+    },
+    "flights": [
+     15,
+     10
+    ],
+    "any": {
+     "n": 16,
+     "wins": 6,
+     "ties": 9,
+     "units": 13,
+     "equal_unit": 0.6730769230769231,
+     "equal_bird": 0.65625,
+     "at_least": 256,
+     "arrangements": 8192,
+     "tail": 0.03125
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 12,
+     "ties": 3,
+     "units": 13,
+     "equal_unit": 0.8653846153846154,
+     "equal_bird": 0.84375,
+     "at_least": 8,
+     "arrangements": 8192,
+     "tail": 0.0009765625
+    },
+    "final": {
+     "n": 16,
+     "wins": 12,
+     "ties": 3,
+     "units": 13,
+     "equal_unit": 0.8846153846153846,
+     "equal_bird": 0.84375,
+     "at_least": 6,
+     "arrangements": 8192,
+     "tail": 0.000732421875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 12,
+     "ties": 3,
+     "units": 13,
+     "equal_unit": 0.8846153846153846,
+     "equal_bird": 0.84375,
+     "at_least": 6,
+     "arrangements": 8192,
+     "tail": 0.000732421875
+    },
+    "both_fled": {
+     "n": 9,
+     "wins": 8,
+     "ties": 1,
+     "units": 9,
+     "equal_unit": 0.9444444444444444,
+     "equal_bird": 0.9444444444444444,
+     "at_least": 2,
+     "arrangements": 512,
+     "tail": 0.00390625
+    },
+    "distance": {
+     "n": 16,
+     "wins": 8,
+     "ties": 1,
+     "units": 13,
+     "equal_unit": 0.5384615384615384,
+     "equal_bird": 0.53125,
+     "at_least": 4096,
+     "arrangements": 8192,
+     "tail": 0.5
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 15,
+     "ties": 0,
+     "units": 13,
+     "equal_unit": 0.9615384615384616,
+     "equal_bird": 0.9375,
+     "at_least": 2,
+     "arrangements": 8192,
+     "tail": 0.000244140625
+    }
+   },
+   "seet": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 12,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 1152,
+     "arrangements": 65536,
+     "tail": 0.017578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 8,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.65625,
+     "equal_bird": 0.65625,
+     "at_least": 7424,
+     "arrangements": 65536,
+     "tail": 0.11328125
+    },
+    "flights": [
+     15,
+     13
+    ],
+    "any": {
+     "n": 16,
+     "wins": 3,
+     "ties": 12,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 20480,
+     "arrangements": 65536,
+     "tail": 0.3125
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 704,
+     "arrangements": 65536,
+     "tail": 0.0107421875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 9,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 128,
+     "arrangements": 65536,
+     "tail": 0.001953125
+    },
+    "both_fled": {
+     "n": 12,
+     "wins": 9,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.7916666666666667,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 134,
+     "arrangements": 4096,
+     "tail": 0.03271484375
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 13,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 697,
+     "arrangements": 65536,
+     "tail": 0.0106353759765625
+    }
+   },
+   "seet_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 11,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.6666666666666666,
+     "equal_bird": 0.71875,
+     "at_least": 704,
+     "arrangements": 4096,
+     "tail": 0.171875
+    },
+    "first": {
+     "n": 16,
+     "wins": 8,
+     "ties": 3,
+     "units": 12,
+     "equal_unit": 0.625,
+     "equal_bird": 0.59375,
+     "at_least": 760,
+     "arrangements": 4096,
+     "tail": 0.185546875
+    },
+    "flights": [
+     14,
+     11
+    ],
+    "any": {
+     "n": 16,
+     "wins": 5,
+     "ties": 9,
+     "units": 12,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.59375,
+     "at_least": 1344,
+     "arrangements": 4096,
+     "tail": 0.328125
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 2,
+     "units": 12,
+     "equal_unit": 0.6458333333333334,
+     "equal_bird": 0.6875,
+     "at_least": 704,
+     "arrangements": 4096,
+     "tail": 0.171875
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 5,
+     "units": 12,
+     "equal_unit": 0.7083333333333334,
+     "equal_bird": 0.71875,
+     "at_least": 228,
+     "arrangements": 4096,
+     "tail": 0.0556640625
+    },
+    "cover": {
+     "n": 16,
+     "wins": 9,
+     "ties": 6,
+     "units": 12,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 68,
+     "arrangements": 4096,
+     "tail": 0.0166015625
+    },
+    "both_fled": {
+     "n": 9,
+     "wins": 6,
+     "ties": 1,
+     "units": 8,
+     "equal_unit": 0.6875,
+     "equal_bird": 0.7222222222222222,
+     "at_least": 58,
+     "arrangements": 256,
+     "tail": 0.2265625
+    },
+    "distance": {
+     "n": 16,
+     "wins": 7,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.3958333333333333,
+     "equal_bird": 0.46875,
+     "at_least": 3392,
+     "arrangements": 4096,
+     "tail": 0.828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 12,
+     "ties": 0,
+     "units": 12,
+     "equal_unit": 0.7083333333333334,
+     "equal_bird": 0.75,
+     "at_least": 464,
+     "arrangements": 4096,
+     "tail": 0.11328125
+    }
+   },
+   "both": {
+    "deadline": 500,
+    "flight": {
+     "n": 16,
+     "wins": 12,
+     "ties": 1,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 1152,
+     "arrangements": 65536,
+     "tail": 0.017578125
+    },
+    "first": {
+     "n": 16,
+     "wins": 8,
+     "ties": 5,
+     "units": 16,
+     "equal_unit": 0.65625,
+     "equal_bird": 0.65625,
+     "at_least": 7424,
+     "arrangements": 65536,
+     "tail": 0.11328125
+    },
+    "flights": [
+     15,
+     13
+    ],
+    "any": {
+     "n": 16,
+     "wins": 3,
+     "ties": 12,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 20480,
+     "arrangements": 65536,
+     "tail": 0.3125
+    },
+    "frame_tie": {
+     "n": 16,
+     "wins": 10,
+     "ties": 3,
+     "units": 16,
+     "equal_unit": 0.71875,
+     "equal_bird": 0.71875,
+     "at_least": 3024,
+     "arrangements": 65536,
+     "tail": 0.046142578125
+    },
+    "final": {
+     "n": 16,
+     "wins": 9,
+     "ties": 6,
+     "units": 16,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 704,
+     "arrangements": 65536,
+     "tail": 0.0107421875
+    },
+    "cover": {
+     "n": 16,
+     "wins": 9,
+     "ties": 7,
+     "units": 16,
+     "equal_unit": 0.78125,
+     "equal_bird": 0.78125,
+     "at_least": 128,
+     "arrangements": 65536,
+     "tail": 0.001953125
+    },
+    "both_fled": {
+     "n": 12,
+     "wins": 9,
+     "ties": 1,
+     "units": 12,
+     "equal_unit": 0.7916666666666667,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 134,
+     "arrangements": 4096,
+     "tail": 0.03271484375
+    },
+    "distance": {
+     "n": 16,
+     "wins": 9,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.5625,
+     "equal_bird": 0.5625,
+     "at_least": 26333,
+     "arrangements": 65536,
+     "tail": 0.4018096923828125
+    },
+    "distance_ms_corrected": {
+     "n": 16,
+     "wins": 13,
+     "ties": 0,
+     "units": 16,
+     "equal_unit": 0.8125,
+     "equal_bird": 0.8125,
+     "at_least": 697,
+     "arrangements": 65536,
+     "tail": 0.0106353759765625
+    }
+   },
+   "both_reverse": {
+    "deadline": 500,
+    "flight": {
+     "n": 11,
+     "wins": 9,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.85,
+     "equal_bird": 0.8636363636363636,
+     "at_least": 20,
+     "arrangements": 1024,
+     "tail": 0.01953125
+    },
+    "first": {
+     "n": 11,
+     "wins": 7,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.7,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 148,
+     "arrangements": 1024,
+     "tail": 0.14453125
+    },
+    "flights": [
+     10,
+     6
+    ],
+    "any": {
+     "n": 11,
+     "wins": 5,
+     "ties": 5,
+     "units": 10,
+     "equal_unit": 0.675,
+     "equal_bird": 0.6818181818181819,
+     "at_least": 112,
+     "arrangements": 1024,
+     "tail": 0.109375
+    },
+    "frame_tie": {
+     "n": 11,
+     "wins": 8,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.8,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 36,
+     "arrangements": 1024,
+     "tail": 0.03515625
+    },
+    "final": {
+     "n": 11,
+     "wins": 8,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.825,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 20,
+     "arrangements": 1024,
+     "tail": 0.01953125
+    },
+    "cover": {
+     "n": 11,
+     "wins": 8,
+     "ties": 2,
+     "units": 10,
+     "equal_unit": 0.825,
+     "equal_bird": 0.8181818181818181,
+     "at_least": 20,
+     "arrangements": 1024,
+     "tail": 0.01953125
+    },
+    "both_fled": {
+     "n": 5,
+     "wins": 4,
+     "ties": 1,
+     "units": 5,
+     "equal_unit": 0.9,
+     "equal_bird": 0.9,
+     "at_least": 2,
+     "arrangements": 32,
+     "tail": 0.0625
+    },
+    "distance": {
+     "n": 11,
+     "wins": 3,
+     "ties": 1,
+     "units": 10,
+     "equal_unit": 0.3,
+     "equal_bird": 0.3181818181818182,
+     "at_least": 988,
+     "arrangements": 1024,
+     "tail": 0.96484375
+    },
+    "distance_ms_corrected": {
+     "n": 11,
+     "wins": 10,
+     "ties": 0,
+     "units": 10,
+     "equal_unit": 0.9,
+     "equal_bird": 0.9090909090909092,
+     "at_least": 11,
+     "arrangements": 1024,
+     "tail": 0.0107421875
+    }
+   }
+  },
+  "omit_one_track": [
+   0.7205882352941176,
+   0.828125
+  ],
+  "deadlines": [
+   {
+    "deadline": 20,
+    "flight": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "first": {
+     "n": 24,
+     "wins": 1,
+     "ties": 22,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 98304,
+     "arrangements": 131072,
+     "tail": 0.75
+    },
+    "flights": [
+     0,
+     0
+    ],
+    "any": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 0,
+     "ties": 24,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    }
+   },
+   {
+    "deadline": 40,
+    "flight": {
+     "n": 24,
+     "wins": 0,
+     "ties": 23,
+     "units": 17,
+     "equal_unit": 0.4852941176470588,
+     "equal_bird": 0.4791666666666667,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "first": {
+     "n": 24,
+     "wins": 2,
+     "ties": 20,
+     "units": 17,
+     "equal_unit": 0.5147058823529411,
+     "equal_bird": 0.5,
+     "at_least": 65536,
+     "arrangements": 131072,
+     "tail": 0.5
+    },
+    "flights": [
+     0,
+     1
+    ],
+    "any": {
+     "n": 24,
+     "wins": 0,
+     "ties": 23,
+     "units": 17,
+     "equal_unit": 0.4852941176470588,
+     "equal_bird": 0.4791666666666667,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 0,
+     "ties": 23,
+     "units": 17,
+     "equal_unit": 0.4852941176470588,
+     "equal_bird": 0.4791666666666667,
+     "at_least": 131072,
+     "arrangements": 131072,
+     "tail": 1.0
+    }
+   },
+   {
+    "deadline": 60,
+    "flight": {
+     "n": 24,
+     "wins": 1,
+     "ties": 22,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 98304,
+     "arrangements": 131072,
+     "tail": 0.75
+    },
+    "first": {
+     "n": 24,
+     "wins": 2,
+     "ties": 18,
+     "units": 17,
+     "equal_unit": 0.47058823529411764,
+     "equal_bird": 0.4583333333333333,
+     "at_least": 104448,
+     "arrangements": 131072,
+     "tail": 0.796875
+    },
+    "flights": [
+     1,
+     1
+    ],
+    "any": {
+     "n": 24,
+     "wins": 1,
+     "ties": 22,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 98304,
+     "arrangements": 131072,
+     "tail": 0.75
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 1,
+     "ties": 22,
+     "units": 17,
+     "equal_unit": 0.5,
+     "equal_bird": 0.5,
+     "at_least": 98304,
+     "arrangements": 131072,
+     "tail": 0.75
+    }
+   },
+   {
+    "deadline": 80,
+    "flight": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 4096,
+     "arrangements": 131072,
+     "tail": 0.03125
+    },
+    "first": {
+     "n": 24,
+     "wins": 5,
+     "ties": 13,
+     "units": 17,
+     "equal_unit": 0.4852941176470588,
+     "equal_bird": 0.4791666666666667,
+     "at_least": 94208,
+     "arrangements": 131072,
+     "tail": 0.71875
+    },
+    "flights": [
+     8,
+     2
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 4096,
+     "arrangements": 131072,
+     "tail": 0.03125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 4096,
+     "arrangements": 131072,
+     "tail": 0.03125
+    }
+   },
+   {
+    "deadline": 100,
+    "flight": {
+     "n": 24,
+     "wins": 12,
+     "ties": 10,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 256,
+     "arrangements": 131072,
+     "tail": 0.001953125
+    },
+    "first": {
+     "n": 24,
+     "wins": 9,
+     "ties": 9,
+     "units": 17,
+     "equal_unit": 0.6029411764705882,
+     "equal_bird": 0.5625,
+     "at_least": 16640,
+     "arrangements": 131072,
+     "tail": 0.126953125
+    },
+    "flights": [
+     13,
+     3
+    ],
+    "any": {
+     "n": 24,
+     "wins": 11,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 384,
+     "arrangements": 131072,
+     "tail": 0.0029296875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 11,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7058823529411764,
+     "equal_bird": 0.6875,
+     "at_least": 640,
+     "arrangements": 131072,
+     "tail": 0.0048828125
+    }
+   },
+   {
+    "deadline": 120,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 128,
+     "arrangements": 131072,
+     "tail": 0.0009765625
+    },
+    "first": {
+     "n": 24,
+     "wins": 11,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 7296,
+     "arrangements": 131072,
+     "tail": 0.0556640625
+    },
+    "flights": [
+     17,
+     5
+    ],
+    "any": {
+     "n": 24,
+     "wins": 13,
+     "ties": 10,
+     "units": 17,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 256,
+     "arrangements": 131072,
+     "tail": 0.001953125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 14,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 256,
+     "arrangements": 131072,
+     "tail": 0.001953125
+    }
+   },
+   {
+    "deadline": 140,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 128,
+     "arrangements": 131072,
+     "tail": 0.0009765625
+    },
+    "first": {
+     "n": 24,
+     "wins": 11,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 7296,
+     "arrangements": 131072,
+     "tail": 0.0556640625
+    },
+    "flights": [
+     18,
+     7
+    ],
+    "any": {
+     "n": 24,
+     "wins": 12,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 320,
+     "arrangements": 131072,
+     "tail": 0.00244140625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 13,
+     "ties": 9,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 384,
+     "arrangements": 131072,
+     "tail": 0.0029296875
+    }
+   },
+   {
+    "deadline": 160,
+    "flight": {
+     "n": 24,
+     "wins": 16,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.7941176470588236,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 128,
+     "arrangements": 131072,
+     "tail": 0.0009765625
+    },
+    "first": {
+     "n": 24,
+     "wins": 11,
+     "ties": 7,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 7296,
+     "arrangements": 131072,
+     "tail": 0.0556640625
+    },
+    "flights": [
+     18,
+     7
+    ],
+    "any": {
+     "n": 24,
+     "wins": 12,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 320,
+     "arrangements": 131072,
+     "tail": 0.00244140625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 13,
+     "ties": 9,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 384,
+     "arrangements": 131072,
+     "tail": 0.0029296875
+    }
+   },
+   {
+    "deadline": 180,
+    "flight": {
+     "n": 24,
+     "wins": 17,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     19,
+     7
+    ],
+    "any": {
+     "n": 24,
+     "wins": 13,
+     "ties": 10,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 160,
+     "arrangements": 131072,
+     "tail": 0.001220703125
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 14,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 192,
+     "arrangements": 131072,
+     "tail": 0.00146484375
+    }
+   },
+   {
+    "deadline": 200,
+    "flight": {
+     "n": 24,
+     "wins": 17,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     19,
+     8
+    ],
+    "any": {
+     "n": 24,
+     "wins": 12,
+     "ties": 11,
+     "units": 17,
+     "equal_unit": 0.7352941176470589,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 320,
+     "arrangements": 131072,
+     "tail": 0.00244140625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 14,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 192,
+     "arrangements": 131072,
+     "tail": 0.00146484375
+    }
+   },
+   {
+    "deadline": 220,
+    "flight": {
+     "n": 24,
+     "wins": 17,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     19,
+     9
+    ],
+    "any": {
+     "n": 24,
+     "wins": 11,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 512,
+     "arrangements": 131072,
+     "tail": 0.00390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 14,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 192,
+     "arrangements": 131072,
+     "tail": 0.00146484375
+    }
+   },
+   {
+    "deadline": 240,
+    "flight": {
+     "n": 24,
+     "wins": 17,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.8235294117647058,
+     "equal_bird": 0.8125,
+     "at_least": 64,
+     "arrangements": 131072,
+     "tail": 0.00048828125
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     20,
+     10
+    ],
+    "any": {
+     "n": 24,
+     "wins": 11,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7083333333333334,
+     "at_least": 512,
+     "arrangements": 131072,
+     "tail": 0.00390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 14,
+     "ties": 8,
+     "units": 17,
+     "equal_unit": 0.7647058823529411,
+     "equal_bird": 0.75,
+     "at_least": 192,
+     "arrangements": 131072,
+     "tail": 0.00146484375
+    }
+   },
+   {
+    "deadline": 260,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 3,
+     "units": 17,
+     "equal_unit": 0.8088235294117647,
+     "equal_bird": 0.8125,
+     "at_least": 224,
+     "arrangements": 131072,
+     "tail": 0.001708984375
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     21,
+     14
+    ],
+    "any": {
+     "n": 24,
+     "wins": 9,
+     "ties": 13,
+     "units": 17,
+     "equal_unit": 0.6470588235294118,
+     "equal_bird": 0.6458333333333334,
+     "at_least": 4928,
+     "arrangements": 131072,
+     "tail": 0.03759765625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.75,
+     "equal_bird": 0.75,
+     "at_least": 768,
+     "arrangements": 131072,
+     "tail": 0.005859375
+    }
+   },
+   {
+    "deadline": 280,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     21,
+     15
+    ],
+    "any": {
+     "n": 24,
+     "wins": 9,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 13440,
+     "arrangements": 131072,
+     "tail": 0.1025390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 300,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     21,
+     15
+    ],
+    "any": {
+     "n": 24,
+     "wins": 9,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 13440,
+     "arrangements": 131072,
+     "tail": 0.1025390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 320,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     21,
+     15
+    ],
+    "any": {
+     "n": 24,
+     "wins": 9,
+     "ties": 12,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 13440,
+     "arrangements": 131072,
+     "tail": 0.1025390625
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 340,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     21,
+     16
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 13,
+     "units": 17,
+     "equal_unit": 0.5882352941176471,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 21952,
+     "arrangements": 131072,
+     "tail": 0.16748046875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 360,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     16
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 8960,
+     "arrangements": 131072,
+     "tail": 0.068359375
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 380,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     16
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 8960,
+     "arrangements": 131072,
+     "tail": 0.068359375
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 400,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     16
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 8960,
+     "arrangements": 131072,
+     "tail": 0.068359375
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 420,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     16
+    ],
+    "any": {
+     "n": 24,
+     "wins": 8,
+     "ties": 14,
+     "units": 17,
+     "equal_unit": 0.6176470588235294,
+     "equal_bird": 0.625,
+     "at_least": 8960,
+     "arrangements": 131072,
+     "tail": 0.068359375
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 440,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     17
+    ],
+    "any": {
+     "n": 24,
+     "wins": 7,
+     "ties": 15,
+     "units": 17,
+     "equal_unit": 0.5882352941176471,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 16128,
+     "arrangements": 131072,
+     "tail": 0.123046875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 460,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     17
+    ],
+    "any": {
+     "n": 24,
+     "wins": 7,
+     "ties": 15,
+     "units": 17,
+     "equal_unit": 0.5882352941176471,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 16128,
+     "arrangements": 131072,
+     "tail": 0.123046875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 480,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     17
+    ],
+    "any": {
+     "n": 24,
+     "wins": 7,
+     "ties": 15,
+     "units": 17,
+     "equal_unit": 0.5882352941176471,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 16128,
+     "arrangements": 131072,
+     "tail": 0.123046875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   },
+   {
+    "deadline": 500,
+    "flight": {
+     "n": 24,
+     "wins": 18,
+     "ties": 2,
+     "units": 17,
+     "equal_unit": 0.7794117647058824,
+     "equal_bird": 0.7916666666666667,
+     "at_least": 848,
+     "arrangements": 131072,
+     "tail": 0.0064697265625
+    },
+    "first": {
+     "n": 24,
+     "wins": 12,
+     "ties": 6,
+     "units": 17,
+     "equal_unit": 0.6764705882352942,
+     "equal_bird": 0.625,
+     "at_least": 4224,
+     "arrangements": 131072,
+     "tail": 0.0322265625
+    },
+    "flights": [
+     22,
+     17
+    ],
+    "any": {
+     "n": 24,
+     "wins": 7,
+     "ties": 15,
+     "units": 17,
+     "equal_unit": 0.5882352941176471,
+     "equal_bird": 0.6041666666666666,
+     "at_least": 16128,
+     "arrangements": 131072,
+     "tail": 0.123046875
+    },
+    "frame_tie": {
+     "n": 24,
+     "wins": 15,
+     "ties": 5,
+     "units": 17,
+     "equal_unit": 0.7205882352941176,
+     "equal_bird": 0.7291666666666666,
+     "at_least": 2528,
+     "arrangements": 131072,
+     "tail": 0.019287109375
+    }
+   }
+  ],
+  "counts": [
+   {
+    "5": 21,
+    "2": 2,
+    "4": 1
+   },
+   {
+    "4": 10,
+    "5": 7,
+    "2": 6,
+    "1": 1
+   }
+  ]
+ },
+ "audit": {
+  "suspect": {
+   "Aerial 500": 2,
+   "Aerial 50": 1,
+   "Rosella": 1,
+   "Seet 50": 1,
+   "Seet 500": 2
+  },
+  "bad_order": 2,
+  "tracks": {
+   "Aerial": {
+    "1": 8,
+    "2": 8
+   },
+   "Seet": {
+    "1": 8,
+    "2": 8
+   }
+  },
+  "case_variants": 1,
+  "control": {
+   "0": 15,
+   "2": 3,
+   "1": 6
+  },
+  "control_times": 13,
+  "order_without_control": {
+   "Aerial 50": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "Aerial 500": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "Seet 50": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "Seet 500": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "territories": 17
+ },
+ "stability": {
+  "Aerial": {
+   "time": {
+    "pairs": 276,
+    "wins": 111,
+    "ties": 83,
+    "rank": 0.552536231884058
+   },
+   "flee": {
+    "pairs": 171,
+    "wins": 72,
+    "ties": 42,
+    "rank": 0.543859649122807
+   }
+  },
+  "Seet": {
+   "time": {
+    "pairs": 276,
+    "wins": 132,
+    "ties": 43,
+    "rank": 0.5561594202898551
+   },
+   "flee": {
+    "pairs": 66,
+    "wins": 40,
+    "ties": 9,
+    "rank": 0.6742424242424243
+   }
+  }
+ },
+ "passes": true,
+ "examples": [
+  [
+   [
+    100,
+    100,
+    5,
+    1
+   ],
+   [
+    140,
+    140,
+    5,
+    2
+   ],
+   [
+    100,
+    100,
+    5,
+    4
+   ],
+   [
+    120,
+    120,
+    4,
+    5
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    4
+   ],
+   [
+    160,
+    980,
+    4,
+    1
+   ],
+   [
+    100,
+    100,
+    5,
+    2
+   ],
+   [
+    80,
+    220,
+    4,
+    3
+   ]
+  ],
+  [
+   [
+    280,
+    null,
+    2,
+    2
+   ],
+   [
+    160,
+    160,
+    5,
+    4
+   ],
+   [
+    80,
+    80,
+    5,
+    1
+   ],
+   [
+    120,
+    120,
+    5,
+    3
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    5
+   ],
+   [
+    20,
+    100,
+    5,
+    3
+   ],
+   [
+    100,
+    100,
+    5,
+    4
+   ],
+   [
+    40,
+    40,
+    5,
+    2
+   ]
+  ],
+  [
+   [
+    40,
+    140,
+    5,
+    2
+   ],
+   [
+    60,
+    200,
+    5,
+    1
+   ],
+   [
+    80,
+    80,
+    5,
+    5
+   ],
+   [
+    60,
+    340,
+    4,
+    4
+   ]
+  ],
+  [
+   [
+    60,
+    60,
+    5,
+    5
+   ],
+   [
+    100,
+    100,
+    4,
+    4
+   ],
+   [
+    80,
+    80,
+    5,
+    1
+   ],
+   [
+    100,
+    100,
+    5,
+    2
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    2
+   ],
+   [
+    20,
+    null,
+    2,
+    4
+   ],
+   [
+    120,
+    260,
+    5,
+    1
+   ],
+   [
+    120,
+    null,
+    2,
+    5
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    4
+   ],
+   [
+    80,
+    null,
+    2,
+    5
+   ],
+   [
+    100,
+    null,
+    2,
+    1
+   ],
+   [
+    100,
+    260,
+    4,
+    2
+   ]
+  ],
+  [
+   [
+    20,
+    60,
+    4,
+    2
+   ],
+   [
+    100,
+    100,
+    4,
+    4
+   ],
+   [
+    60,
+    60,
+    5,
+    3
+   ],
+   [
+    60,
+    260,
+    5,
+    5
+   ]
+  ],
+  [
+   [
+    120,
+    680,
+    5,
+    4
+   ],
+   [
+    180,
+    null,
+    2,
+    5
+   ],
+   [
+    40,
+    140,
+    5,
+    2
+   ],
+   [
+    140,
+    140,
+    5,
+    1
+   ]
+  ],
+  [
+   [
+    60,
+    640,
+    5,
+    2
+   ],
+   [
+    380,
+    null,
+    2,
+    5
+   ],
+   [
+    60,
+    80,
+    5,
+    4
+   ],
+   [
+    60,
+    null,
+    2,
+    3
+   ]
+  ],
+  [
+   [
+    60,
+    60,
+    4,
+    4
+   ],
+   [
+    340,
+    null,
+    1,
+    3
+   ],
+   [
+    100,
+    100,
+    5,
+    2
+   ],
+   [
+    260,
+    260,
+    4,
+    1
+   ]
+  ],
+  [
+   [
+    20,
+    null,
+    2,
+    2
+   ],
+   [
+    140,
+    400,
+    4,
+    1
+   ],
+   [
+    80,
+    80,
+    5,
+    5
+   ],
+   [
+    80,
+    260,
+    4,
+    4
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    1
+   ],
+   [
+    140,
+    null,
+    2,
+    2
+   ],
+   [
+    180,
+    180,
+    5,
+    3
+   ],
+   [
+    360,
+    null,
+    2,
+    4
+   ]
+  ],
+  [
+   [
+    120,
+    120,
+    5,
+    3
+   ],
+   [
+    160,
+    160,
+    4,
+    1
+   ],
+   [
+    100,
+    360,
+    4,
+    4
+   ],
+   [
+    120,
+    280,
+    4,
+    2
+   ]
+  ],
+  [
+   [
+    120,
+    120,
+    5,
+    3
+   ],
+   [
+    100,
+    100,
+    5,
+    2
+   ],
+   [
+    120,
+    120,
+    5,
+    4
+   ],
+   [
+    200,
+    200,
+    4,
+    1
+   ]
+  ],
+  [
+   [
+    60,
+    660,
+    4,
+    5
+   ],
+   [
+    120,
+    null,
+    2,
+    4
+   ],
+   [
+    80,
+    80,
+    5,
+    3
+   ],
+   [
+    160,
+    null,
+    2,
+    2
+   ]
+  ],
+  [
+   [
+    60,
+    60,
+    5,
+    1
+   ],
+   [
+    80,
+    180,
+    4,
+    5
+   ],
+   [
+    140,
+    null,
+    2,
+    4
+   ],
+   [
+    80,
+    80,
+    5,
+    2
+   ]
+  ],
+  [
+   [
+    60,
+    80,
+    5,
+    3
+   ],
+   [
+    120,
+    null,
+    2,
+    1
+   ],
+   [
+    20,
+    240,
+    5,
+    2
+   ],
+   [
+    120,
+    240,
+    4,
+    4
+   ]
+  ],
+  [
+   [
+    100,
+    100,
+    5,
+    5
+   ],
+   [
+    140,
+    null,
+    2,
+    2
+   ],
+   [
+    120,
+    120,
+    5,
+    4
+   ],
+   [
+    180,
+    null,
+    1,
+    1
+   ]
+  ],
+  [
+   [
+    120,
+    120,
+    4,
+    1
+   ],
+   [
+    200,
+    null,
+    2,
+    2
+   ],
+   [
+    40,
+    120,
+    5,
+    5
+   ],
+   [
+    40,
+    140,
+    5,
+    4
+   ]
+  ],
+  [
+   [
+    80,
+    80,
+    5,
+    3
+   ],
+   [
+    340,
+    740,
+    4,
+    4
+   ],
+   [
+    100,
+    100,
+    5,
+    2
+   ],
+   [
+    120,
+    440,
+    4,
+    5
+   ]
+  ],
+  [
+   [
+    80,
+    80,
+    4,
+    2
+   ],
+   [
+    80,
+    null,
+    2,
+    5
+   ],
+   [
+    120,
+    120,
+    5,
+    1
+   ],
+   [
+    60,
+    null,
+    2,
+    4
+   ]
+  ],
+  [
+   [
+    120,
+    null,
+    2,
+    3
+   ],
+   [
+    220,
+    220,
+    4,
+    1
+   ],
+   [
+    80,
+    80,
+    5,
+    4
+   ],
+   [
+    20,
+    null,
+    2,
+    2
+   ]
+  ]
+ ]
+}
