@@ -239,7 +239,7 @@ class Checked:
         florida = eye["Florida"][real]
         northeast = eye["New England, the Maritimes and Quebec"][real]
         (appalachia,) = [p for p in second["pieces"] if p["named"]]
-        (coast,) = [p for p in second["pieces"] if "Washington" in list(p["states_by_people"])[:1]]
+        coast = json.loads((PLACES / "handdrawn.json").read_text())["coast_against_the_west"]
         across = min(way["5 groups"][0] for way in second["across_archives"].values())
         by_key = {row["key"]: row for row in places}
         self.expected = {
@@ -275,9 +275,9 @@ class Checked:
             "accent.appalachia.high": appalachia["against_neighbours"]["both"]["high"],
             "accent.appalachia.people": by_key["appalachia"]["people"],
             "accent.appalachia.hz": by_key["appalachia"]["mean"],
-            "accent.coast.gap": coast["against_neighbours"]["both"]["gap_semitones"],
-            "accent.coast.low": coast["against_neighbours"]["both"]["low"],
-            "accent.coast.high": coast["against_neighbours"]["both"]["high"],
+            "accent.coast.gap": coast["both"]["gap_semitones"],
+            "accent.coast.low": coast["both"]["low"],
+            "accent.coast.high": coast["both"]["high"],
             "accent.coast.hz": by_key["coast"]["mean"],
             "accent.across.share": round(100 * across),
         }
@@ -285,7 +285,7 @@ class Checked:
             "Florida": florida,
             "The far Northeast": northeast,
             "Appalachia and the mid-Atlantic": appalachia["against_neighbours"],
-            "Pacific Northwest coast": coast["against_neighbours"],
+            "Pacific Northwest coast": coast,
         }
 
     def drifted(self):

@@ -521,22 +521,22 @@
       "source": "tools/build_accents.py (Places.rows), from experiment 0331's cached measurements"
     },
     "accent.coast.gap": {
-      "value": 1.19,
-      "text": "1.19",
-      "about": "How many semitones higher the Pacific Northwest coast is than the West it touches",
-      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py (A +1.25, B +1.11)"
+      "value": 1.35,
+      "text": "1.35",
+      "about": "How many semitones higher recordists on the Pacific Northwest coast are than recordists in the West beside it, one average per person",
+      "source": "experiments/0344-pitch-regions/handdrawn.json · the hand-drawn Pacific Northwest against the hand-drawn West, the regions the map lights, both archives pooled (A +1.37, B +1.37); the audit's own script gives 1.35, 0.97 to 1.73; checked by tools/build_accents.py"
     },
     "accent.coast.low": {
-      "value": 0.78,
-      "text": "0.78",
+      "value": 0.95,
+      "text": "0.95",
       "about": "Lower end of that gap's 95% interval",
-      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+      "source": "experiments/0344-pitch-regions/handdrawn.json · the hand-drawn Pacific Northwest against the hand-drawn West, the regions the map lights, both archives pooled (A +1.37, B +1.37); the audit's own script gives 1.35, 0.97 to 1.73; checked by tools/build_accents.py"
     },
     "accent.coast.high": {
-      "value": 1.57,
-      "text": "1.57",
+      "value": 1.73,
+      "text": "1.73",
       "about": "Upper end of that gap's 95% interval",
-      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+      "source": "experiments/0344-pitch-regions/handdrawn.json · the hand-drawn Pacific Northwest against the hand-drawn West, the regions the map lights, both archives pooled (A +1.37, B +1.37); the audit's own script gives 1.35, 0.97 to 1.73; checked by tools/build_accents.py"
     },
     "accent.coast.hz": {
       "value": 654,
@@ -548,7 +548,7 @@
       "value": 5,
       "text": "5%",
       "about": "Share of the pitch differences between one archive's own recordists that a five-piece map cut from the other archive accounts for; the smaller of the two directions",
-      "source": "experiments/0344-pitch-regions/second-6.json · across archives, five groups: cut from A and scored on B 0.048 (0.015 to 0.084), cut from B and scored on A 0.054 (0.024 to 0.083); checked by tools/build_accents.py"
+      "source": "experiments/0344-pitch-regions/second-6.json · across archives, five groups: cut from A and scored on B 0.048 (0.015 to 0.084), cut from B and scored on A 0.054 (0.024 to 0.083); checked by tools/build_accents.py; with the 96 people who are in both archives also kept out of the fitting, the audit gets 3.6% and 5.8% (audit/across.json)"
     }
   }
 }

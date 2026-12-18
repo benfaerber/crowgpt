@@ -195,15 +195,18 @@ wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
 phone width, where the names stack under the map, and does not move at all
 under reduced motion).
 
-Four things the page is careful about, which an edit should keep:
+Five things the page is careful about, which an edit should keep:
 
 - It says **accent**, and says why not dialect: nothing here shows the crows
   learn it.
-- It names **places, not groups, and draws no borders**. 0344 found that every
-  place differs from its neighbours in both archives and that only one of six
-  has a border that holds when the recordists are redrawn; a map with no borders
+- It names **places, not groups, and draws no borders**. 0344 found that five
+  places differ from their neighbours in both archives and that none has an
+  outline that stays put when the recordists are redrawn; a map with no borders
   predicts a new place better than any set of them. A name on the map is a part
-  of a slope.
+  of a slope, and the rest of the East is the level the others differ from.
+- Each place's figure is measured on **the recordists its label lights up**.
+  The audit of 0344 caught the coast quoting a slightly different set (1.19
+  where the lit regions give 1.35), which is why `handdrawn.json` exists.
 - The places were seen in the data before they were tested, and the page says
   so under "What this does not show".
 - The second player is the first one pitch-shifted, and the page says so. It is
