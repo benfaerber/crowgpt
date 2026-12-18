@@ -1,5 +1,6 @@
 /**
- * The map on the Accents page: how high crows caw, hexagon by hexagon.
+ * The map on the Accents page: how crows caw, hexagon by hexagon. It has two
+ * layers, how high and how rough, and a pair of pills switches between them.
  *
  * Pitch has no borders worth drawing (experiment 0344), so the map draws none.
  * What it names are places: a handful of areas that sound lower or higher than
@@ -11,7 +12,8 @@
  * map, then the arrow keys) and in the table behind the toggle.
  */
 
-import { ACCENTS, Hexagon, Place, SCALE_ENDS, TONE_SHORT, grouped, pitchColour, semitonesFrom } from "./accents";
+import { LAYERS, Layer } from "./accent-layers";
+import { ACCENTS, Hexagon, Place, grouped } from "./accents";
 import { el } from "./dom";
 import { Perch, PerchingCrow } from "./perching-crow";
 
@@ -20,6 +22,8 @@ const GAP_KM = 7;
 const SOFT_KM = 13;
 const START = "Utah";
 const WIRE = { across: 0.9, down: 0.885 };
+const STRIPE_KM = 26;
+const DOUBT = "accent-doubt";
 const FEET_PX = { inset: 26, sink: 5 };
 
 const MOVES: Record<string, [number, number]> = {
@@ -32,8 +36,11 @@ const MOVES: Record<string, [number, number]> = {
 interface Targets {
   figure: Element | null;
   sky: Element | null;
+  title: Element | null;
+  layers: Element | null;
   map: Element | null;
   scale: Element | null;
+  caution: Element | null;
   table: Element | null;
   toggle: Element | null;
   crow: Element | null;
@@ -48,8 +55,11 @@ function shape(tag: string, attrs: Record<string, string>): SVGElement {
 export class AccentMap {
   private readonly figure: HTMLElement | null;
   private readonly sky: HTMLElement | null;
+  private readonly title: HTMLElement | null;
+  private readonly switcher: HTMLElement | null;
   private readonly map: HTMLElement | null;
   private readonly scale: HTMLElement | null;
+  private readonly caution: HTMLElement | null;
   private readonly table: HTMLElement | null;
   private readonly toggle: HTMLButtonElement | null;
   private readonly crow: PerchingCrow | null;
@@ -57,6 +67,10 @@ export class AccentMap {
   private readonly places = new Map(ACCENTS.places.map((place) => [place.key, place]));
   private readonly cells: SVGElement[] = [];
   private readonly buttons = new Map<string, HTMLButtonElement>();
+  private readonly swatches = new Map<string, HTMLElement>();
+  private readonly notes = new Map<string, HTMLElement>();
+  private readonly choices = new Map<string, HTMLButtonElement>();
+  private layer: Layer = LAYERS[0];
   private readonly tip = el("div", { className: "accent-tip", attrs: { role: "status" } });
   private readonly ring = shape("polygon", { class: "accent-ring" });
   private active = Math.max(0, this.hexagons.findIndex((h) => h.where.startsWith(START)));
@@ -66,8 +80,11 @@ export class AccentMap {
   constructor(targets: Targets) {
     this.figure = targets.figure as HTMLElement | null;
     this.sky = targets.sky as HTMLElement | null;
+    this.title = targets.title as HTMLElement | null;
+    this.switcher = targets.layers as HTMLElement | null;
     this.map = targets.map as HTMLElement | null;
     this.scale = targets.scale as HTMLElement | null;
+    this.caution = targets.caution as HTMLElement | null;
     this.table = targets.table as HTMLElement | null;
     this.toggle = targets.toggle as HTMLButtonElement | null;
     this.crow = targets.crow ? new PerchingCrow(targets.crow as HTMLElement) : null;
@@ -75,26 +92,72 @@ export class AccentMap {
 
   render(): void {
     if (!this.map) return;
-    this.renderScale();
+    this.renderSwitch();
     this.renderMap();
     this.renderTable();
     this.wireToggle();
+    this.choose(this.layer);
     this.crow?.settle(this.perch());
     if (this.figure) new ResizeObserver(() => this.crow?.settle(this.perch())).observe(this.figure);
+  }
+
+  private renderSwitch(): void {
+    if (!this.switcher) return;
+    for (const layer of LAYERS) {
+      const choice = el("button", {
+        className: "accent-layer",
+        text: layer.label,
+        attrs: { type: "button", "aria-pressed": "false", "data-layer": layer.key },
+      }) as HTMLButtonElement;
+      choice.addEventListener("click", () => this.choose(layer));
+      this.choices.set(layer.key, choice);
+    }
+    this.switcher.replaceChildren(...this.choices.values());
+  }
+
+  /** Repaint everything that depends on which measure the map shows. */
+  private choose(layer: Layer): void {
+    this.layer = layer;
+    if (this.figure) this.figure.dataset.layer = layer.key;
+    if (this.title) this.title.textContent = layer.title;
+    for (const [key, choice] of this.choices) choice.setAttribute("aria-pressed", String(key === layer.key));
+    this.cells.forEach((cell, index) => {
+      const hexagon = this.hexagons[index];
+      cell.style.color = layer.colour(hexagon);
+      if (layer.doubts(hexagon.place)) cell.setAttribute("mask", `url(#${DOUBT})`);
+      else cell.removeAttribute("mask");
+    });
+    if (this.caution) this.caution.textContent = layer.caution;
+    for (const place of ACCENTS.places) this.describe(place);
+    this.map?.setAttribute(
+      "aria-label",
+      `Map of ${layer.subject} across North America. Arrow keys move between hexagons.`,
+    );
+    this.renderScale();
+    if (this.tip.dataset.open) this.show(this.active);
+  }
+
+  private describe(place: Place): void {
+    const note = this.layer.placeNote(place);
+    this.swatches.get(place.key)?.style.setProperty("background", this.layer.placeColour(place));
+    const text = this.notes.get(place.key);
+    if (text) text.textContent = note;
+    this.buttons.get(place.key)?.setAttribute("aria-label", `${place.name}, ${note}. Show its hexagons.`);
   }
 
   private renderScale(): void {
     if (!this.scale) return;
     const tick = (text: string, modifier = "") =>
       el("span", { className: `accent-scale-tick ${modifier}`.trim(), text });
+    const [low, middle, high] = this.layer.ticks;
     this.scale.replaceChildren(
       el("span", { className: "accent-scale-bar" }),
       el(
         "span",
         { className: "accent-scale-ticks" },
-        tick(`${SCALE_ENDS.low} Hz or lower`),
-        tick(`${ACCENTS.average} Hz, the average`, "accent-scale-tick-mid"),
-        tick(`${SCALE_ENDS.high} Hz or higher`, "accent-scale-tick-end"),
+        tick(low),
+        tick(middle, "accent-scale-tick-mid"),
+        tick(high, "accent-scale-tick-end"),
       ),
     );
   }
@@ -107,6 +170,7 @@ export class AccentMap {
       "aria-hidden": "true",
     });
     svg.append(
+      this.stripes(),
       shape("path", { class: "accent-land accent-land-far", d: ACCENTS.neighbours }),
       shape("path", { class: "accent-land", d: ACCENTS.land }),
       shape("path", { class: "accent-lake", d: ACCENTS.lakes }),
@@ -117,7 +181,6 @@ export class AccentMap {
         points: this.corners(hexagon, ACCENTS.size - GAP_KM - SOFT_KM),
         "data-index": String(index),
       });
-      cell.style.color = pitchColour(hexagon.shift);
       this.cells.push(cell);
       svg.append(cell);
     });
@@ -127,10 +190,6 @@ export class AccentMap {
     const canvas = this.map!;
     canvas.tabIndex = 0;
     canvas.setAttribute("role", "group");
-    canvas.setAttribute(
-      "aria-label",
-      "Map of crow call pitch across North America. Arrow keys move between hexagons.",
-    );
     canvas.replaceChildren(svg, names, this.tip);
 
     svg.addEventListener("pointermove", (event) => this.point(event));
@@ -141,28 +200,53 @@ export class AccentMap {
     canvas.addEventListener("keydown", (event) => event.target === canvas && this.step(event));
   }
 
+  /** Diagonal stripes over the whole map, which a doubted hexagon is cut down to. */
+  private stripes(): SVGElement {
+    const [left, top, right, bottom] = ACCENTS.box;
+    const pattern = shape("pattern", {
+      id: `${DOUBT}-stripes`,
+      patternUnits: "userSpaceOnUse",
+      width: String(2 * STRIPE_KM),
+      height: String(2 * STRIPE_KM),
+      patternTransform: "rotate(45)",
+    });
+    pattern.append(shape("rect", { width: String(STRIPE_KM), height: String(2 * STRIPE_KM), fill: "#fff" }));
+    const mask = shape("mask", {
+      id: DOUBT,
+      maskUnits: "userSpaceOnUse",
+      x: String(left),
+      y: String(top),
+      width: String(right - left),
+      height: String(bottom - top),
+    });
+    mask.append(
+      shape("rect", {
+        x: String(left),
+        y: String(top),
+        width: String(right - left),
+        height: String(bottom - top),
+        fill: `url(#${DOUBT}-stripes)`,
+      }),
+    );
+    const defs = shape("defs", {});
+    defs.append(pattern, mask);
+    return defs;
+  }
+
   private button(place: Place): HTMLButtonElement {
     const swatch = el("span", { className: "accent-place-swatch" });
-    swatch.style.background = pitchColour(semitonesFrom(place.mean));
+    const note = el("span", { className: "accent-place-note" });
     const button = el(
       "button",
       {
         className: "accent-place",
-        attrs: {
-          type: "button",
-          "aria-pressed": "false",
-          "aria-label": `${place.name}, ${place.mean} hertz. Show its hexagons.`,
-          "data-place": place.key,
-        },
+        attrs: { type: "button", "aria-pressed": "false", "data-place": place.key },
       },
       swatch,
-      el(
-        "span",
-        { className: "accent-place-text" },
-        el("strong", { text: place.short }),
-        el("span", { text: `${place.mean} Hz · ${TONE_SHORT[place.tone]}` }),
-      ),
+      el("span", { className: "accent-place-text" }, el("strong", { text: place.short }), note),
     ) as HTMLButtonElement;
+    this.swatches.set(place.key, swatch);
+    this.notes.set(place.key, note);
     button.style.left = `${this.across(place.x)}%`;
     button.style.top = `${this.down(place.y)}%`;
     button.addEventListener("click", () => this.pin(place.key));
@@ -273,7 +357,7 @@ export class AccentMap {
     this.ring.style.display = "block";
     this.tip.replaceChildren(
       el("strong", { text: hexagon.where }),
-      el("span", { className: "accent-tip-value", text: `${hexagon.hz} Hz` }),
+      el("span", { className: "accent-tip-value", text: this.layer.reading(hexagon) }),
       el("span", { text: `${this.placeName(hexagon)} · ${this.recordists(hexagon.people)}` }),
     );
     const x = this.across(hexagon.x);
@@ -302,7 +386,7 @@ export class AccentMap {
   private renderTable(): void {
     if (!this.table) return;
     const head = el("tr");
-    for (const name of ["Hexagon", "Place", "Pitch", "Recordists"]) {
+    for (const name of ["Hexagon", "Place", "Pitch", "Roughness", "Recordists"]) {
       head.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const body = el("tbody");
@@ -313,7 +397,8 @@ export class AccentMap {
           {},
           el("th", { text: hexagon.where, attrs: { scope: "row" } }),
           el("td", { text: this.placeName(hexagon) }),
-          el("td", { text: `${hexagon.hz} Hz` }),
+          el("td", { text: LAYERS[0].reading(hexagon) }),
+          el("td", { text: LAYERS[1].reading(hexagon) }),
           el("td", { text: grouped(hexagon.people) }),
         ),
       );
@@ -323,7 +408,7 @@ export class AccentMap {
         "table",
         {},
         el("caption", {
-          text: `Pitch on the map, ${this.hexagons.length} hexagons from west to east`,
+          text: `Pitch and roughness on the map, ${this.hexagons.length} hexagons from west to east`,
         }),
         el("thead", {}, head),
         body,

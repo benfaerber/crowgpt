@@ -174,33 +174,43 @@ the likely next two). The story stays on one page.
 ## Accents
 
 `accents.html` is the first page about the crows instead of the models: western
-American Crows call about 1.3 semitones lower than eastern ones, and four more
-places sound lower or higher than what surrounds them. The measurements are
-experiments 0326 (the West–East gap), 0331 (seven measures at once, and the
-check against an archive held out of both) and 0344 (pitch alone, each place
-tested in the two archives separately). All three were audited by a separate
-agent, and the page's figures follow the audits where they differ.
+American Crows call about 1.3 semitones lower than eastern ones, and three more
+places sound lower or higher than what surrounds them. They also differ in how
+rough the caw is, and the Pacific Northwest coast is the roughest by a wide
+margin. The measurements are experiments 0326 (the West–East gap), 0331 (seven
+measures at once, and the check against an archive held out of both), 0344
+(pitch alone, each place tested in the two archives separately), 0345
+(roughness, the same way) and 0346 (the high-pitched Appalachian piece is not
+Fish Crows). All five were audited by a separate agent, and the page's figures
+follow the audits where they differ. Three of its figures are the audits' own.
 
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
-(coastlines, one row per 105 km hexagon with the place it belongs to, each
-place's pitch range and where its label sits) from 0331's cached measurements
-and 0344's six-piece map, and remakes the one clip the page made itself: the
-hero caw raised by the size of the gap, so a visitor can hear how small it is.
-The page's own figures are hand-typed `accent.*` entries in `stats.json`, and the
-exporter exits 1 if any of them no longer matches the experiments' result files.
+(coastlines, one row per 105 km hexagon with its pitch, its roughness and the
+place it belongs to, each place's pitch range and where its label sits) from
+0331's cached measurements, 0344's six-piece map and 0345's roughness map, and
+remakes the one clip the page made itself: the hero caw raised by the size of
+the gap, so a visitor can hear how small it is. The page's own figures are
+hand-typed `accent.*` entries in `stats.json`, and the exporter exits 1 if any
+of them no longer matches the experiments' result files.
 
 The map is drawn like the chat window: a strip of sky with a wire, the dotted
 ground under it, and the place names as the scan page's pills. Pointing at a
 hexagon lights up its place, pressing a name keeps it lit, and the crow on the
 wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
 phone width, where the names stack under the map, and does not move at all
-under reduced motion).
+under reduced motion). Two pills above the map switch it between pitch and
+roughness. A layer (`src/accent-layers.ts`) is everything that changes with
+the switch: the hexagons' colours, the words for a value, the scale's labels,
+the heading, and one line under the scale saying what not to take from it.
+Both layers use the same two colours, low and rough at one end, so nothing
+else on the page is recoloured. A layer can also doubt a place, which draws
+its hexagons striped: the pitch layer doubts the Northwest coast.
 
-Six things the page is careful about, which an edit should keep:
+Things the page is careful about, which an edit should keep:
 
 - It says **accent**, and says why not dialect: nothing here shows the crows
   learn it.
-- It names **places, not groups, and draws no borders**. 0344 found that five
+- It names **places, not groups, and draws no borders**. 0344 found that
   places differ from their neighbours in both archives and that none has an
   outline that stays put when the recordists are redrawn; a map with no borders
   predicts a new place at least as well as any set of plain groups. The rest of
@@ -209,13 +219,34 @@ Six things the page is careful about, which an edit should keep:
   voices**. 0331's audit found that neither follows: too few recordists live
   near the West–East line to tell a sharp edge from a slope, and the test that
   counted two groups could not have seen a third.
+- **The Northwest coast's pitch was taken back, in so many words.** The page
+  was live saying the coast calls 1.35 semitones above the West. 0345 found
+  that a second estimate of pitch gives no gap and agrees with the meter on
+  half that coast's calls. The card says what the page used to say and why it
+  no longer does; the map stripes the coast on the pitch layer. Do not put a
+  pitch figure for the coast back without a meter that handles rough voices.
 - Each place's figure is measured on **the recordists its label lights up**.
-  The audit of 0344 caught the coast quoting a slightly different set (1.19
-  where the lit regions give 1.35), which is why `handdrawn.json` exists.
 - The places were seen in the data before they were tested, and the page says
   so under "What this does not show".
 - The second player is the first one pitch-shifted, and the page says so. It is
   not an eastern crow.
+- Roughness on the map and its labels is **against the average recordist**;
+  the cards compare places with each other. The map's note says which is
+  which.
+- The roughness layer is **three regions**: the East, the West and the coast.
+  0345's audit found nothing inside the East that repeats from one archive to
+  the other, and the line under the scale says so.
+- The **far Northeast is mentioned and not claimed** on roughness: it cannot
+  be told apart from that place's lower pitch. The West's roughness is given
+  with how much is left once pitch is accounted for.
+- The coast's roughness is **a step near the Columbia River, not a slope
+  north**, and the page calls the Northwestern Crow a lead, looked at after
+  the result. Nothing tests it.
+- The Fish Crow figure is the audited one, about half a semitone. The page
+  does **not say Fish Crows measure lower**: the meter reads a third of them
+  high.
+- Nobody has **listened** for the roughness yet, and the page says so. A
+  rougher voice and a rough call used more often measure the same.
 
 The map and its data load from `src/accents-page.ts`, a script only this page
 includes, so the other pages do not carry the coastlines.

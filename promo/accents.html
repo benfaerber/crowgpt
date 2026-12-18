@@ -60,6 +60,11 @@
           recordings.
         </p>
         <p class="section-lede">
+          Pitch is not the only thing that changes. Western crows also sound
+          <strong>rougher</strong>, and the roughest voices on the map belong to the
+          crows of the Pacific Northwest coast. The map below shows both.
+        </p>
+        <p class="section-lede">
           I am calling it an accent. A dialect would mean the crows learn it from each
           other, and nothing here can show that yet.
         </p>
@@ -67,7 +72,7 @@
         <figure class="accent-window" id="accent-map-figure">
           <figcaption class="accent-sky" id="accent-sky">
             <span class="accent-wire" aria-hidden="true"></span>
-            <span class="accent-sky-title">How high crows caw, place by place</span>
+            <span class="accent-sky-title" id="accent-sky-title">How high crows caw, place by place</span>
             <span class="accent-sky-sub"
               >American Crow · {{accent.recordings}} archive recordings by
               {{accent.people}} people</span
@@ -75,16 +80,19 @@
           </figcaption>
           <div class="accent-ground">
             <div class="accent-ground-head">
-              <div class="accent-scale" id="accent-scale"></div>
+              <div class="accent-layers" id="accent-layers" role="group" aria-label="What the map shows"></div>
               <p class="accent-hint">Press a place to light up its hexagons.</p>
             </div>
+            <div class="accent-scale" id="accent-scale"></div>
+            <p class="accent-caution" id="accent-caution"></p>
             <div class="accent-map" id="accent-map"></div>
             <div class="figure-foot">
               <p class="figure-note">
-                Each hexagon is about 180 km across and shows the average pitch around
-                it, fading out over roughly 300 km. Land left blank has fewer than
-                three recordists. No borders are drawn because none held up. Point at a
-                hexagon, or tab to the map and use the arrow keys, for its figures.
+                Each hexagon is about 180 km across and shows the average around it,
+                fading out over roughly 300 km. Land left blank has fewer than
+                three recordists. No borders are drawn because none held up. Roughness
+                is in decibels against the average recordist. Point at a hexagon, or
+                tab to the map and use the arrow keys, for its figures.
               </p>
               <button class="table-toggle" type="button" aria-expanded="false" id="accent-map-toggle">
                 Show as table
@@ -97,12 +105,13 @@
       </section>
 
       <section class="section" id="places">
-        <h2>Five places that stand out</h2>
+        <h2>Four places that stand out</h2>
         <p class="section-lede">
           West against East is the big difference and the one checked hardest. Inside
-          each half the map is not flat. Four more places sound lower or higher than
+          the East the map is not flat. Three more places sound lower or higher than
           what surrounds them, and each does so in both of the main archives when they
-          are measured one at a time.
+          are measured one at a time. A fifth, the Pacific Northwest coast, was on
+          this list and has come off it.
         </p>
         <dl class="split">
           <div class="split-item accent-place-card" data-tone="lower">
@@ -118,14 +127,18 @@
           </div>
           <div class="split-item accent-place-card" data-tone="middle">
             <dt>
-              <span class="split-status">{{accent.coast.hz}} Hz · like the East</span>
+              <span class="split-status">pitch not settled</span>
               Pacific Northwest coast
             </dt>
             <dd>
-              Western Oregon and Washington, coastal British Columbia and Alaska.
-              {{accent.coast.gap}} semitones above the West beside it
-              ({{accent.coast.low}} to {{accent.coast.high}}). Crows on this coast were
-              counted as a separate species, the Northwestern Crow, until 2020.
+              Western Oregon and Washington, coastal British Columbia and Alaska. This
+              page used to say it called {{accent.coast.gap}} semitones above the West
+              beside it. That is what my pitch meter reads. A second way of measuring
+              gives {{accent.coast.second}}, which is no gap, and the two agree on only
+              {{accent.coast.agree}} of this coast's calls against
+              {{accent.east.agree}} in the East. So I have taken it back. What does
+              hold here is the voice: it is the
+              <a href="#rough">roughest on the map</a>.
             </dd>
           </div>
           <div class="split-item accent-place-card" data-tone="lower">
@@ -159,9 +172,9 @@
               Virginia, North Carolina, Maryland, Ohio and Tennessee, mostly.
               {{accent.appalachia.gap}} semitones above the places around it
               ({{accent.appalachia.low}} to {{accent.appalachia.high}}), over
-              {{accent.appalachia.people}} recordists. Fish Crows live here too, and
-              their calls are usually described as higher. I have not checked how many
-              are filed as American Crows.
+              {{accent.appalachia.people}} recordists. Fish Crows live here too, so I
+              <a href="#fish-crows">checked</a> whether some had been filed as American
+              Crows. They do not explain it.
             </dd>
           </div>
         </dl>
@@ -180,6 +193,85 @@
           Great Plains, where West meets East, so these recordings cannot tell a
           sharp edge from a slope. The names are for places, not dialect areas with
           edges.
+        </p>
+      </section>
+
+      <section class="section" id="rough">
+        <h2>They differ in roughness too</h2>
+        <p class="section-lede">
+          A caw is a stack of harmonics. In a clean caw they stand well clear of the
+          noise between them. In a rough, raspy one they barely do. That difference
+          can be measured in decibels, and it follows place at least as closely as
+          pitch does: about {{accent.rough.share}} of the differences between
+          recordists, against {{accent.pitch.share}} for pitch. Nearly all of that
+          is three regions: the East, the West and the Pacific Northwest coast.
+          Press <strong>Roughness</strong> above the map to see them.
+        </p>
+        <dl class="split">
+          <div class="split-item accent-place-card" data-tone="lower">
+            <dt>
+              <span class="split-status">{{accent.rough.coast}} dB rougher</span>
+              Pacific Northwest coast
+            </dt>
+            <dd>
+              Rougher than the East by {{accent.rough.coast}} dB
+              ({{accent.rough.coast.low}} to {{accent.rough.coast.high}}), and rougher
+              than the West beside it by {{accent.rough.coast.west}} dB, in each
+              archive. Two recordists picked from the same place differ by
+              {{accent.rough.pair}} dB on average, so this gap is as large as that.
+              Nothing else on this page comes close. The caws are about
+              {{accent.rough.longer}} longer too.
+            </dd>
+          </div>
+          <div class="split-item accent-place-card" data-tone="lower">
+            <dt>
+              <span class="split-status">{{accent.rough.west}} dB rougher</span>
+              The West
+            </dt>
+            <dd>
+              Rougher than the East by {{accent.rough.west}} dB
+              ({{accent.rough.west.low}} to {{accent.rough.west.high}}). Part of that
+              comes with its lower pitch, since a lower voice measures a little
+              rougher on its own. With pitch and the shape of the call accounted for,
+              {{accent.rough.west.least}} to {{accent.rough.west.most}} dB is left,
+              still in both archives.
+            </dd>
+          </div>
+        </dl>
+        <p class="section-lede section-lede-after">
+          The far Northeast is {{accent.rough.northeast}} dB rougher than the rest of
+          the East, but it is lower-pitched too, and there the two cannot be told
+          apart. Florida leans cleaner without clearing the bar I set. Appalachia
+          stands out in pitch and not in roughness.
+        </p>
+        <p class="section-lede">
+          The coast is the result I trust most on this page. A separate pass tried to
+          explain it away with recording quality, echo, a few busy recordists and the
+          kind of call, and could not. Strangers' calls mixed into the same
+          backgrounds showed nothing. It is there whichever way pitch is measured.
+          And it is not young crows begging, which sound rough: the coast is just as
+          rough from November to February, when nothing is begging.
+        </p>
+
+        <h3 class="subhead">Where the rough voice starts</h3>
+        <p class="section-lede">
+          Going up the Pacific coast the roughness comes in as a step. Against the
+          East, California is {{accent.rough.california}} dB rougher and Oregon
+          {{accent.rough.oregon}}. Washington is {{accent.rough.washington}}, British
+          Columbia {{accent.rough.bc}} and Alaska {{accent.rough.alaska}}, with no
+          trend among those three. The step is near the Columbia River, and only the
+          larger archive has enough recordists there to show it on its own. Going
+          inland it fades: east of the Cascades the voice is as rough as the rest of
+          the West, and from the Rockies on it is like the East's.
+        </p>
+        <p class="section-lede">
+          Until 2020 the crows of this coast were counted as a separate species, the
+          Northwestern Crow, said to differ in voice. It was folded into American
+          Crow after a genetic study found the two blending across western
+          Washington and British Columbia. A rough voice that starts near the
+          Columbia and fades east of the Cascades is what that history would leave
+          behind. I looked at this after seeing the coast's result, so it is a lead
+          and not a test.
         </p>
       </section>
 
@@ -206,8 +298,9 @@
           <div class="accent-ranges" id="accent-ranges"></div>
           <div class="figure-foot">
             <p class="figure-note">
-              The five places on the map and the rest of the East. Hertz, on one scale
-              for every row.
+              The places on the map and the rest of the East. Hertz, on one scale
+              for every row. The Northwest coast's row is what the pitch meter reads,
+              and is not settled.
             </p>
             <button class="table-toggle" type="button" aria-expanded="false" id="accent-ranges-toggle">
               Show as table
@@ -278,6 +371,33 @@
             </p>
           </li>
         </ol>
+
+        <h3 class="subhead" id="second-way">And measured a second way</h3>
+        <p class="section-lede">
+          Everything above used one pitch meter. Measured again from the ripple in
+          each call's spectrum, the West, Florida, the far Northeast and Appalachia
+          all came out the same. The Pacific Northwest coast did not, which is why
+          it is off the list.
+        </p>
+
+        <h3 class="subhead" id="fish-crows">And Appalachia is not Fish Crows</h3>
+        <p class="section-lede">
+          Appalachia's higher voices could have been Fish Crows filed under the wrong
+          name. Birders' checklists say where Fish Crows are, and where nobody listed
+          one the gap is still there: {{accent.fish.gap}} semitones
+          ({{accent.fish.low}} to {{accent.fish.high}}), from far fewer people. It
+          also holds on outings with no Fish Crow on the list, and with every
+          recording dropped in which BirdNET heard even a faint one.
+        </p>
+        <p class="section-lede">
+          A Fish Crow's caw has its harmonics about twice as close together as an
+          American Crow's, and that can be picked out directly. About one recording
+          in a hundred looks like that, in Appalachia
+          ({{accent.fish.close.patch}}) and around it
+          ({{accent.fish.close.around}}) alike. Without them the gap is
+          {{accent.fish.without}} semitones ({{accent.fish.without.low}} to
+          {{accent.fish.without.high}}).
+        </p>
       </section>
 
       <section class="section" id="not-shown">
@@ -299,6 +419,21 @@
             <strong>Places named in advance.</strong> Finding Florida, the far
             Northeast and Appalachia again in each archive is good evidence, and
             weaker than predicting them before looking.
+          </li>
+          <li>
+            <strong>That you can hear it.</strong> The roughness is measured. Nobody
+            has yet sat down and listened for it, and a rougher voice would measure
+            the same as a rough call used more often.
+          </li>
+          <li>
+            <strong>Why the coast is rough.</strong> It fits the old Northwestern
+            Crow. Nothing here tests that.
+          </li>
+          <li>
+            <strong>How high the coast calls.</strong> Two ways of measuring disagree
+            on half its calls. Until someone listens, or the meter is fixed for
+            rough voices, I do not know whether it is higher than the West or the
+            same.
           </li>
           <li>
             <strong>Neighbourhood accents.</strong> Recordings made within 5 km of

@@ -45,3 +45,44 @@ test("pressing a place on the accents map lights only its hexagons", async ({ pa
   await page.mouse.move(0, 0);
   await expect(page.locator(".accent-hex.is-dim")).toHaveCount(0);
 });
+
+test("the accents map switches between pitch and roughness", async ({ page }) => {
+  await page.goto("/accents.html");
+  const pitch = page.locator('.accent-layer[data-layer="pitch"]');
+  const rough = page.locator('.accent-layer[data-layer="rough"]');
+  const coast = page.locator('.accent-place[data-place="coast"]');
+  const florida = page.locator('.accent-place[data-place="florida"]');
+  const title = page.locator("#accent-sky-title");
+  await expect(pitch).toHaveAttribute("aria-pressed", "true");
+  await expect(florida).toContainText("Hz");
+  const before = await page.locator(".accent-hex").first().getAttribute("style");
+
+  await rough.click();
+  await expect(rough).toHaveAttribute("aria-pressed", "true");
+  await expect(pitch).toHaveAttribute("aria-pressed", "false");
+  await expect(title).toHaveText("How rough crows caw, place by place");
+  await expect(coast).toContainText("dB rougher");
+  await expect(page.locator(".accent-scale-tick").first()).toContainText("rougher");
+  expect(await page.locator(".accent-hex").first().getAttribute("style")).not.toBe(before);
+
+  await pitch.click();
+  await expect(title).toHaveText("How high crows caw, place by place");
+  await expect(florida).toContainText("Hz");
+  expect(await page.locator(".accent-hex").first().getAttribute("style")).toBe(before);
+});
+
+test("the pitch layer marks the Northwest coast as not settled, and roughness does not", async ({ page }) => {
+  await page.goto("/accents.html");
+  const coast = page.locator('.accent-place[data-place="coast"]');
+  const striped = page.locator(".accent-hex[mask]");
+  await expect(coast).toContainText("pitch not settled");
+  await expect(page.locator("#accent-caution")).toContainText("Striped");
+  const doubted = await striped.count();
+  expect(doubted).toBeGreaterThan(0);
+  expect(doubted).toBeLessThan(await page.locator(".accent-hex").count());
+
+  await page.locator('.accent-layer[data-layer="rough"]').click();
+  await expect(striped).toHaveCount(0);
+  await expect(coast).toContainText("dB rougher");
+  await expect(page.locator("#accent-caution")).toContainText("three regions");
+});

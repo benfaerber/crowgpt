@@ -9,8 +9,11 @@ import { PlaceRanges } from "./accent-ranges";
 new AccentMap({
   figure: document.querySelector("#accent-map-figure"),
   sky: document.querySelector("#accent-sky"),
+  title: document.querySelector("#accent-sky-title"),
+  layers: document.querySelector("#accent-layers"),
   map: document.querySelector("#accent-map"),
   scale: document.querySelector("#accent-scale"),
+  caution: document.querySelector("#accent-caution"),
   table: document.querySelector("#accent-map-table"),
   toggle: document.querySelector("#accent-map-toggle"),
   crow: document.querySelector("#accent-crow"),

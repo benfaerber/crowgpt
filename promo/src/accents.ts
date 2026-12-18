@@ -1,6 +1,7 @@
 /**
  * The Accents page's data, typed. tools/build_accents.py writes accents.json
- * from experiments 0326, 0331 and 0344; nothing here is measured in the browser.
+ * from experiments 0326, 0331, 0344 and 0345; nothing here is measured in the
+ * browser.
  */
 
 import document from "./accents.json";
@@ -18,6 +19,8 @@ export interface Place {
   p25: number;
   p75: number;
   p90: number;
+  /** Decibels cleaner (above zero) or rougher (below) than the average recordist. */
+  rasp: number;
   x: number;
   y: number;
 }
@@ -27,6 +30,7 @@ export interface Hexagon {
   y: number;
   hz: number;
   shift: number;
+  rasp: number;
   people: number;
   place: string;
   where: string;
@@ -56,6 +60,12 @@ export const TONE_SHORT: Record<Tone, string> = { lower: "lower", middle: "avera
 /** Semitones at which the map's colour stops growing, either way. */
 const FULL = 1.2;
 
+/** The same for roughness, in decibels. */
+export const ROUGH_FULL = 1.5;
+
+/** Closer to the average than this, in decibels, and a place is called average. */
+const ROUGH_MARGIN = 0.25;
+
 export function semitonesFrom(hz: number): number {
   return 12 * Math.log2(hz / ACCENTS.average);
 }
@@ -72,9 +82,23 @@ export const SCALE_ENDS = { low: hertzAt(-FULL), high: hertzAt(FULL) };
  * two series colours are the poles.
  */
 export function pitchColour(semitones: number): string {
-  const share = Math.min(1, Math.abs(semitones) / FULL) * 100;
-  const pole = semitones < 0 ? "--accent-low" : "--accent-high";
-  return `color-mix(in oklab, var(${pole}) ${share.toFixed(0)}%, var(--accent-mid))`;
+  return poled(semitones / FULL);
+}
+
+/** Roughness is a polarity too: rougher or cleaner than the average. */
+export function roughColour(decibels: number): string {
+  return poled(decibels / ROUGH_FULL);
+}
+
+function poled(share: number): string {
+  const percent = Math.min(1, Math.abs(share)) * 100;
+  const pole = share < 0 ? "--accent-low" : "--accent-high";
+  return `color-mix(in oklab, var(${pole}) ${percent.toFixed(0)}%, var(--accent-mid))`;
+}
+
+export function roughWords(decibels: number): string {
+  if (Math.abs(decibels) < ROUGH_MARGIN) return "about average";
+  return `${Math.abs(decibels).toFixed(1)} dB ${decibels < 0 ? "rougher" : "cleaner"}`;
 }
 
 export function grouped(n: number): string {

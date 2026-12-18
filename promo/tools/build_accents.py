@@ -10,6 +10,10 @@ Draws on three experiments and repeats none of their analysis:
   sounds lower or higher than what surrounds it in both archives separately.
 - 0326's audit for the West-East gap, and 0331's outside check for the
   Xeno-canto replication.
+- 0345 for the map's second layer, how rough a caw is, and the places that
+  differ on it in both archives.
+- 0346 for the check that the high-pitched Appalachian piece is not Fish
+  Crows.
 
 The prose on the page quotes a handful of these through stats.json, where they
 are typed by hand like every other measurement. This script checks each of
@@ -33,16 +37,26 @@ REPO = Path(__file__).resolve().parents[2]
 VOICES = REPO / "experiments" / "0331-regional-voices"
 PLACES = REPO / "experiments" / "0344-pitch-regions"
 GAP = REPO / "experiments" / "0326-do-neighbours-sound-alike" / "audit" / "gap.json"
+RASP = REPO / "experiments" / "0345-regional-raspiness"
+FISH = REPO / "experiments" / "0346-fish-crows-in-appalachia"
 STATS = REPO / "promo" / "stats.json"
 OUT = REPO / "promo" / "src" / "accents.json"
 sys.path.insert(0, str(VOICES))
 
-from hexvoices import PITCH, Albers, HexGrid, Recordings, region, side_of  # noqa: E402
+from hexvoices import NAMES, PITCH, Albers, HexGrid, Recordings, region, side_of  # noqa: E402
 from outlines import Outlines  # noqa: E402
 from rivals import Smooth  # noqa: E402
 
 import outlines  # noqa: E402
 
+PITCH_REMOVALS = (
+    "one line, as the experiment",
+    "one line learned inside hexagons",
+    "steps learned inside hexagons",
+    "bent model learned in the East only",
+    "bent model, the same four measures",
+)
+HARMONIC = NAMES.index("harmonic_contrast")
 BOX = (-3330, -2200, 3230, 1560)
 HEX_KM = 105
 REACH_KM = 300
@@ -101,11 +115,13 @@ class Places:
             Place("east", "The rest of the East", "Rest of the East", rest & ~appalachian, (640, 1400)),
         ]
         self.level = float(np.nanmean(r.raw[:, PITCH]))
+        self.rasp_level = float(self._per_person(np.ones(len(r.person), bool), r.calls[:, HARMONIC]).mean())
 
     def rows(self):
         out = []
         for place in self.all:
-            pitch = self._per_person(place.where)
+            pitch = self._per_person(place.where, self.recordings.raw[:, PITCH])
+            rasp = self._per_person(place.where, self.recordings.calls[:, HARMONIC])
             low, lower, upper, high = (round(hertz(v)) for v in np.percentile(pitch, [10, 25, 75, 90]))
             mean = round(hertz(pitch.mean()))
             out.append(
@@ -120,18 +136,19 @@ class Places:
                     "p25": lower,
                     "p75": upper,
                     "p90": high,
+                    "rasp": round(float(rasp.mean() - self.rasp_level), 1),
                     "x": place.anchor[0],
                     "y": place.anchor[1],
                 }
             )
         return out
 
-    def _per_person(self, where):
-        r = self.recordings
+    def _per_person(self, where, values):
+        """One average per recordist over their recordings in a place."""
         found = defaultdict(list)
-        for who, semitones in zip(r.person[where], r.raw[where, PITCH]):
-            if np.isfinite(semitones):
-                found[who].append(semitones)
+        for who, value in zip(self.recordings.person[where], values[where]):
+            if np.isfinite(value):
+                found[who].append(value)
         return np.array([np.mean(v) for v in found.values()])
 
     def _tone(self, semitones, margin=0.25):
@@ -149,7 +166,7 @@ class Places:
 
 
 class Hexagons:
-    """Every hexagon with enough people: its pitch on the borderless map, its place, the states it covers."""
+    """Every hexagon with enough people: its pitch and roughness on the borderless maps, its place, its states."""
 
     def __init__(self):
         self.recordings = Recordings()
@@ -162,6 +179,9 @@ class Hexagons:
         full = list(self.places.full.values())
         centres = np.array([[h["x"], -h["y"]] for h in full], float)
         level = Smooth(self.voices).predict(centres, REACH_KM)[:, PITCH] * self.spread
+        rough = {
+            (h["q"], h["r"]): h["harmonic_db"] for h in json.loads((RASP / "map.json").read_text())["hexagons"]
+        }
         cells = [tuple(c) for c in self.recordings.cell]
         left, top, right, bottom = (edge + inset for edge, inset in zip(BOX, (HEX_KM, HEX_KM, -HEX_KM, -HEX_KM)))
         out = []
@@ -177,6 +197,7 @@ class Hexagons:
                     "y": h["y"],
                     "hz": round(hertz(self.middle + semitones)),
                     "shift": round(float(semitones), 2),
+                    "rasp": round(rough[h["q"], h["r"]], 2),
                     "people": h["people"],
                     "place": place,
                     "where": " / ".join(s for s, _ in sorted(states.items(), key=lambda kv: (-kv[1], kv[0]))[:2]),
@@ -244,7 +265,7 @@ class Checked:
         coast = json.loads((PLACES / "handdrawn.json").read_text())["coast_against_the_west"]
         across = min(way["5 groups"][0] for way in second["across_archives"].values())
         by_key = {row["key"]: row for row in places}
-        self.expected = {
+        self.expected = self._roughness() | self._fish_crows() | {
             "accent.gap": round(-gap["gap"], 1),
             "accent.gap.low": round(-gap["high"], 1),
             "accent.gap.high": round(-gap["low"], 1),
@@ -289,6 +310,80 @@ class Checked:
             "Appalachia and the mid-Atlantic": appalachia["against_neighbours"],
             "Pacific Northwest coast": coast,
         }
+
+    @staticmethod
+    def _roughness():
+        """0345: how much rougher each place is, in decibels, and the coast's follow-ups."""
+        found = json.loads((RASP / "results.json").read_text())
+        later = json.loads((RASP / "exploratory.json").read_text())
+        spots, coast = found["whole_map"]["places"], later["along_the_coast"]
+        far = spots["New England, the Maritimes and Quebec against the rest of the East"]["both"]
+        out = {
+            "accent.rough.share": round(100 * found["whole_map"]["left_out_tiles"][0]),
+            "accent.rough.coast.west": round(-spots["Pacific Northwest coast against the West"]["both"]["gap"], 1),
+            "accent.rough.northeast": round(-far["gap"], 1),
+        }
+        for key, name in (("west", "West against East"), ("coast", "Pacific Northwest coast against the East")):
+            both = spots[name]["both"]
+            out[f"accent.rough.{key}"] = round(-both["gap"], 1)
+            out[f"accent.rough.{key}.low"] = round(-both["high"], 1)
+            out[f"accent.rough.{key}.high"] = round(-both["low"], 1)
+        for key, name in (
+            ("california", "California"),
+            ("oregon", "Oregon, coast side"),
+            ("washington", "Washington, coast side"),
+            ("bc", "British Columbia, coast side"),
+            ("alaska", "Alaska, coast side"),
+        ):
+            out[f"accent.rough.{key}"] = round(-coast[name]["both"]["gap"], 1)
+        length = later["other_measures_on_the_coast"]["duration"]["coast against the East"]["both"]["gap"]
+        out["accent.rough.longer"] = round(100 * (2**length - 1))
+        return out | Checked._audited_roughness() | Checked._second_estimate()
+
+    @staticmethod
+    def _audited_roughness():
+        """0345's audit: how much two recordists of one place differ, and the West with pitch accounted for."""
+        audit = RASP / "audit"
+        pairs = json.loads((audit / "audit0345_recompute.json").read_text())["yardstick"]
+        removals = json.loads((audit / "audit0345_shape.json").read_text())
+        left = [-removals[row]["places"]["West against East"]["both"]["gap"] for row in PITCH_REMOVALS]
+        return {
+            "accent.rough.pair": round(pairs["pair_difference_db_each_person_counted_once"]["mean"], 1),
+            "accent.rough.west.least": round(min(left), 1),
+            "accent.rough.west.most": round(max(left), 1),
+        }
+
+    @staticmethod
+    def _second_estimate():
+        """0345 after its audits: the coast's pitch by a second estimate, and how often the two estimates agree."""
+        found = json.loads((RASP / "coasthumps.json").read_text())
+        second = found["pitch_semitones"]["the comb's best spacing near the spectrum's"]
+        agree = {place: found["calls"][f"{place}, both"]["meter_agrees_with_the_spectrum"] for place in ("Pacific Northwest coast", "East")}
+        return {
+            "accent.coast.second": round(second["Pacific Northwest coast against the West"]["both"]["gap"], 1),
+            "accent.coast.agree": round(100 * agree["Pacific Northwest coast"]),
+            "accent.east.agree": round(100 * agree["East"]),
+        }
+
+    @staticmethod
+    def _fish_crows():
+        """0346 as its audit left it: the Appalachian gap away from Fish Crows, and how few recordings sound like one."""
+        audit = FISH / "audit"
+        lists = json.loads((audit / "audit_checklists.json").read_text())["claim_1_variants"]
+        clear = lists["without_the_two_florida_hexagons"]["both"]
+        dense = json.loads((audit / "audit_densecalls.json").read_text())
+        flagged = dense["strict_flag"]["in_the_sample"]
+        without = dense["contrast"]["meter_conditions_removed_without_strict_flagged"]["both"]
+        out = {
+            f"accent.fish.close.{side}": round(100 * flagged[side]["flagged"] / flagged[side]["recordings"], 1)
+            for side in ("patch", "around")
+        }
+        for gap, ends, found in (
+            ("accent.fish.gap", "accent.fish", clear),
+            ("accent.fish.without", "accent.fish.without", without),
+        ):
+            out |= {gap: round(found["gap"], 1), f"{ends}.low": round(found["low"], 1), f"{ends}.high": round(found["high"], 1)}
+        return out
 
     def drifted(self):
         figures = json.loads(STATS.read_text())["figures"]
