@@ -64,3 +64,12 @@ Report both model conditions regardless of direction. Timing
 adaptation alone may produce matching changes. No statistic in
 this experiment identifies who led, what a call meant or whether a
 bird treated an artificial partner like a living one.
+
+### Recording gaps
+
+The methods report stereo misalignment and missing segments for
+live sessions 1–26. Following a methods check before receiving
+the event tables, split runs on the provided next-call missing-data
+flag as well as at day boundaries. Also repeat the transfer and
+live/yoked contrasts using only the later continuously recorded
+14 live sessions and all playbacks.
