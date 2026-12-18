@@ -1,0 +1,1627 @@
+{
+  "A": {
+    "sizes": {
+      "2": {
+        "all": {
+          "n": 57,
+          "sets": 29,
+          "dates": 6,
+          "mixed": {
+            "correct": 33,
+            "pooled": 0.5789473684210527,
+            "equal_sets": 0.5041871921182266,
+            "equal_dates": 0.432449494949495
+          },
+          "alone": {
+            "correct": 21,
+            "pooled": 0.3684210526315789,
+            "equal_sets": 0.3572249589490969,
+            "equal_dates": 0.3648989898989899
+          }
+        },
+        "observed": {
+          "n": 47,
+          "sets": 24,
+          "dates": 6,
+          "mixed": {
+            "correct": 29,
+            "pooled": 0.6170212765957447,
+            "equal_sets": 0.5467261904761905,
+            "equal_dates": 0.47082166199813263
+          },
+          "alone": {
+            "correct": 18,
+            "pooled": 0.3829787234042553,
+            "equal_sets": 0.34831349206349205,
+            "equal_dates": 0.3760504201680672
+          }
+        },
+        "unseen": {
+          "n": 10,
+          "sets": 5,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 0.4,
+            "equal_sets": 0.3,
+            "equal_dates": 0.4761904761904762
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.4,
+            "equal_dates": 0.2619047619047619
+          }
+        },
+        "never_together": {
+          "n": 6,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.38888888888888884,
+            "equal_dates": 0.5555555555555555
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.38888888888888884
+          }
+        },
+        "within_larger": {
+          "n": 4,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.25,
+            "equal_sets": 0.16666666666666666,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 27,
+          "sets": 22,
+          "dates": 4,
+          "mixed": {
+            "correct": 13,
+            "pooled": 0.48148148148148145,
+            "equal_sets": 0.4090909090909091,
+            "equal_dates": 0.5164141414141414
+          },
+          "alone": {
+            "correct": 8,
+            "pooled": 0.2962962962962963,
+            "equal_sets": 0.2727272727272727,
+            "equal_dates": 0.3529040404040404
+          }
+        },
+        "observed": {
+          "n": 14,
+          "sets": 9,
+          "dates": 4,
+          "mixed": {
+            "correct": 8,
+            "pooled": 0.5714285714285714,
+            "equal_sets": 0.4444444444444444,
+            "equal_dates": 0.6666666666666666
+          },
+          "alone": {
+            "correct": 5,
+            "pooled": 0.35714285714285715,
+            "equal_sets": 0.3333333333333333,
+            "equal_dates": 0.47916666666666663
+          }
+        },
+        "unseen": {
+          "n": 13,
+          "sets": 13,
+          "dates": 4,
+          "mixed": {
+            "correct": 5,
+            "pooled": 0.38461538461538464,
+            "equal_sets": 0.38461538461538464,
+            "equal_dates": 0.325
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.23076923076923078,
+            "equal_sets": 0.23076923076923078,
+            "equal_dates": 0.225
+          }
+        },
+        "never_together": {
+          "n": 3,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 10,
+          "sets": 10,
+          "dates": 4,
+          "mixed": {
+            "correct": 5,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.3,
+            "equal_dates": 0.375
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "n": 9,
+          "sets": 9,
+          "dates": 4,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.2222222222222222,
+            "equal_sets": 0.2222222222222222,
+            "equal_dates": 0.125
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "observed": {
+          "n": 2,
+          "sets": 2,
+          "dates": 2,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "unseen": {
+          "n": 7,
+          "sets": 7,
+          "dates": 4,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.14285714285714285,
+            "equal_sets": 0.14285714285714285,
+            "equal_dates": 0.08333333333333333
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 3,
+          "sets": 3,
+          "dates": 2,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 4,
+          "sets": 4,
+          "dates": 3,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.25,
+            "equal_sets": 0.25,
+            "equal_dates": 0.3333333333333333
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "observed": {
+          "n": 0
+        },
+        "unseen": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "6": {
+        "all": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "observed": {
+          "n": 0
+        },
+        "unseen": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "eligible": {
+        "all": {
+          "n": 48,
+          "sets": 26,
+          "dates": 6,
+          "mixed": {
+            "correct": 28,
+            "pooled": 0.5833333333333334,
+            "equal_sets": 0.5038461538461538,
+            "equal_dates": 0.432449494949495
+          },
+          "alone": {
+            "correct": 18,
+            "pooled": 0.375,
+            "equal_sets": 0.3794871794871795,
+            "equal_dates": 0.35984848484848486
+          }
+        },
+        "observed": {
+          "n": 38,
+          "sets": 21,
+          "dates": 6,
+          "mixed": {
+            "correct": 24,
+            "pooled": 0.631578947368421,
+            "equal_sets": 0.5523809523809524,
+            "equal_dates": 0.47222222222222227
+          },
+          "alone": {
+            "correct": 15,
+            "pooled": 0.39473684210526316,
+            "equal_sets": 0.3746031746031746,
+            "equal_dates": 0.37222222222222223
+          }
+        },
+        "unseen": {
+          "n": 10,
+          "sets": 5,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 0.4,
+            "equal_sets": 0.3,
+            "equal_dates": 0.4761904761904762
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.4,
+            "equal_dates": 0.2619047619047619
+          }
+        },
+        "never_together": {
+          "n": 6,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.38888888888888884,
+            "equal_dates": 0.5555555555555555
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.38888888888888884
+          }
+        },
+        "within_larger": {
+          "n": 4,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.25,
+            "equal_sets": 0.16666666666666666,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "quarter": {
+        "all": {
+          "n": 12,
+          "sets": 8,
+          "dates": 3,
+          "mixed": {
+            "correct": 12,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 6,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.6428571428571429
+          }
+        },
+        "observed": {
+          "n": 10,
+          "sets": 7,
+          "dates": 3,
+          "mixed": {
+            "correct": 10,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 6,
+            "pooled": 0.6,
+            "equal_sets": 0.5714285714285714,
+            "equal_dates": 0.7222222222222222
+          }
+        },
+        "unseen": {
+          "n": 2,
+          "sets": 1,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 2,
+          "sets": 1,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      }
+    },
+    "primary": {
+      "n": 3,
+      "sets": 3,
+      "dates": 3,
+      "mixed": {
+        "correct": 0,
+        "pooled": 0.0,
+        "equal_sets": 0.0,
+        "equal_dates": 0.0
+      },
+      "alone": {
+        "correct": 0,
+        "pooled": 0.0,
+        "equal_sets": 0.0,
+        "equal_dates": 0.0
+      },
+      "expected": 0.0,
+      "excess": 0.0,
+      "informative": 0,
+      "draws": 19999,
+      "p": 1.0
+    },
+    "unseen": {
+      "n": 13,
+      "sets": 13,
+      "dates": 4,
+      "mixed": {
+        "correct": 5,
+        "pooled": 0.38461538461538464,
+        "equal_sets": 0.38461538461538464,
+        "equal_dates": 0.325
+      },
+      "alone": {
+        "correct": 3,
+        "pooled": 0.23076923076923078,
+        "equal_sets": 0.23076923076923078,
+        "equal_dates": 0.225
+      },
+      "expected": 0.10250000000000001,
+      "excess": 0.2225,
+      "informative": 3,
+      "draws": 19999,
+      "p": 0.0017
+    }
+  },
+  "B": {
+    "sizes": {
+      "2": {
+        "all": {
+          "n": 40,
+          "sets": 12,
+          "dates": 3,
+          "mixed": {
+            "correct": 30,
+            "pooled": 0.75,
+            "equal_sets": 0.8231481481481482,
+            "equal_dates": 0.8154761904761904
+          },
+          "alone": {
+            "correct": 27,
+            "pooled": 0.675,
+            "equal_sets": 0.6768518518518518,
+            "equal_dates": 0.7245670995670995
+          }
+        },
+        "observed": {
+          "n": 40,
+          "sets": 12,
+          "dates": 3,
+          "mixed": {
+            "correct": 30,
+            "pooled": 0.75,
+            "equal_sets": 0.8231481481481482,
+            "equal_dates": 0.8154761904761904
+          },
+          "alone": {
+            "correct": 27,
+            "pooled": 0.675,
+            "equal_sets": 0.6768518518518518,
+            "equal_dates": 0.7245670995670995
+          }
+        },
+        "unseen": {
+          "n": 0
+        },
+        "never_together": {
+          "n": 0
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "3": {
+        "all": {
+          "n": 23,
+          "sets": 13,
+          "dates": 3,
+          "mixed": {
+            "correct": 11,
+            "pooled": 0.4782608695652174,
+            "equal_sets": 0.48717948717948717,
+            "equal_dates": 0.48333333333333334
+          },
+          "alone": {
+            "correct": 7,
+            "pooled": 0.30434782608695654,
+            "equal_sets": 0.28205128205128205,
+            "equal_dates": 0.3119047619047619
+          }
+        },
+        "observed": {
+          "n": 23,
+          "sets": 13,
+          "dates": 3,
+          "mixed": {
+            "correct": 11,
+            "pooled": 0.4782608695652174,
+            "equal_sets": 0.48717948717948717,
+            "equal_dates": 0.48333333333333334
+          },
+          "alone": {
+            "correct": 7,
+            "pooled": 0.30434782608695654,
+            "equal_sets": 0.28205128205128205,
+            "equal_dates": 0.3119047619047619
+          }
+        },
+        "unseen": {
+          "n": 0
+        },
+        "never_together": {
+          "n": 0
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "4": {
+        "all": {
+          "n": 12,
+          "sets": 10,
+          "dates": 3,
+          "mixed": {
+            "correct": 6,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 6,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          }
+        },
+        "observed": {
+          "n": 9,
+          "sets": 7,
+          "dates": 3,
+          "mixed": {
+            "correct": 5,
+            "pooled": 0.5555555555555556,
+            "equal_sets": 0.5714285714285714,
+            "equal_dates": 0.5555555555555555
+          },
+          "alone": {
+            "correct": 4,
+            "pooled": 0.4444444444444444,
+            "equal_sets": 0.42857142857142855,
+            "equal_dates": 0.4444444444444444
+          }
+        },
+        "unseen": {
+          "n": 3,
+          "sets": 3,
+          "dates": 2,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.3333333333333333,
+            "equal_sets": 0.3333333333333333,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.6666666666666666,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.75
+          }
+        },
+        "never_together": {
+          "n": 2,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 1,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          }
+        },
+        "within_larger": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 1,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 6,
+          "sets": 6,
+          "dates": 1,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.3333333333333333,
+            "equal_sets": 0.3333333333333333,
+            "equal_dates": 0.3333333333333333
+          }
+        },
+        "observed": {
+          "n": 2,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "unseen": {
+          "n": 4,
+          "sets": 4,
+          "dates": 1,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          }
+        },
+        "never_together": {
+          "n": 3,
+          "sets": 3,
+          "dates": 1,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.6666666666666666,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.6666666666666666
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.6666666666666666,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.6666666666666666
+          }
+        },
+        "within_larger": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "observed": {
+          "n": 0
+        },
+        "unseen": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "eligible": {
+        "all": {
+          "n": 14,
+          "sets": 7,
+          "dates": 3,
+          "mixed": {
+            "correct": 13,
+            "pooled": 0.9285714285714286,
+            "equal_sets": 0.9642857142857143,
+            "equal_dates": 0.9333333333333332
+          },
+          "alone": {
+            "correct": 13,
+            "pooled": 0.9285714285714286,
+            "equal_sets": 0.9642857142857143,
+            "equal_dates": 0.9333333333333332
+          }
+        },
+        "observed": {
+          "n": 14,
+          "sets": 7,
+          "dates": 3,
+          "mixed": {
+            "correct": 13,
+            "pooled": 0.9285714285714286,
+            "equal_sets": 0.9642857142857143,
+            "equal_dates": 0.9333333333333332
+          },
+          "alone": {
+            "correct": 13,
+            "pooled": 0.9285714285714286,
+            "equal_sets": 0.9642857142857143,
+            "equal_dates": 0.9333333333333332
+          }
+        },
+        "unseen": {
+          "n": 0
+        },
+        "never_together": {
+          "n": 0
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "quarter": {
+        "all": {
+          "n": 4,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 4,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          }
+        },
+        "observed": {
+          "n": 4,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 4,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          }
+        },
+        "unseen": {
+          "n": 0
+        },
+        "never_together": {
+          "n": 0
+        },
+        "within_larger": {
+          "n": 0
+        }
+      }
+    },
+    "primary": {
+      "n": 0
+    },
+    "unseen": {
+      "n": 0
+    }
+  },
+  "pooled": {
+    "sizes": {
+      "2": {
+        "all": {
+          "n": 97,
+          "sets": 41,
+          "dates": 9,
+          "mixed": {
+            "correct": 63,
+            "pooled": 0.6494845360824743,
+            "equal_sets": 0.5975416182733255,
+            "equal_dates": 0.5601250601250601
+          },
+          "alone": {
+            "correct": 48,
+            "pooled": 0.4948453608247423,
+            "equal_sets": 0.45077429345722025,
+            "equal_dates": 0.48478835978835977
+          }
+        },
+        "observed": {
+          "n": 87,
+          "sets": 36,
+          "dates": 9,
+          "mixed": {
+            "correct": 59,
+            "pooled": 0.6781609195402298,
+            "equal_sets": 0.6388668430335097,
+            "equal_dates": 0.5857065048241519
+          },
+          "alone": {
+            "correct": 45,
+            "pooled": 0.5172413793103449,
+            "equal_sets": 0.45782627865961195,
+            "equal_dates": 0.49222264663441134
+          }
+        },
+        "unseen": {
+          "n": 10,
+          "sets": 5,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 0.4,
+            "equal_sets": 0.3,
+            "equal_dates": 0.4761904761904762
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.4,
+            "equal_dates": 0.2619047619047619
+          }
+        },
+        "never_together": {
+          "n": 6,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.38888888888888884,
+            "equal_dates": 0.5555555555555555
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.38888888888888884
+          }
+        },
+        "within_larger": {
+          "n": 4,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.25,
+            "equal_sets": 0.16666666666666666,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "3": {
+        "all": {
+          "n": 50,
+          "sets": 35,
+          "dates": 7,
+          "mixed": {
+            "correct": 24,
+            "pooled": 0.48,
+            "equal_sets": 0.43809523809523804,
+            "equal_dates": 0.5022366522366523
+          },
+          "alone": {
+            "correct": 15,
+            "pooled": 0.3,
+            "equal_sets": 0.27619047619047615,
+            "equal_dates": 0.33533292104720674
+          }
+        },
+        "observed": {
+          "n": 37,
+          "sets": 22,
+          "dates": 7,
+          "mixed": {
+            "correct": 19,
+            "pooled": 0.5135135135135135,
+            "equal_sets": 0.4696969696969697,
+            "equal_dates": 0.588095238095238
+          },
+          "alone": {
+            "correct": 12,
+            "pooled": 0.32432432432432434,
+            "equal_sets": 0.30303030303030304,
+            "equal_dates": 0.4074829931972789
+          }
+        },
+        "unseen": {
+          "n": 13,
+          "sets": 13,
+          "dates": 4,
+          "mixed": {
+            "correct": 5,
+            "pooled": 0.38461538461538464,
+            "equal_sets": 0.38461538461538464,
+            "equal_dates": 0.325
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.23076923076923078,
+            "equal_sets": 0.23076923076923078,
+            "equal_dates": 0.225
+          }
+        },
+        "never_together": {
+          "n": 3,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 10,
+          "sets": 10,
+          "dates": 4,
+          "mixed": {
+            "correct": 5,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.3,
+            "equal_dates": 0.375
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "n": 21,
+          "sets": 19,
+          "dates": 7,
+          "mixed": {
+            "correct": 8,
+            "pooled": 0.38095238095238093,
+            "equal_sets": 0.3684210526315789,
+            "equal_dates": 0.2857142857142857
+          },
+          "alone": {
+            "correct": 6,
+            "pooled": 0.2857142857142857,
+            "equal_sets": 0.2631578947368421,
+            "equal_dates": 0.21428571428571427
+          }
+        },
+        "observed": {
+          "n": 11,
+          "sets": 9,
+          "dates": 5,
+          "mixed": {
+            "correct": 6,
+            "pooled": 0.5454545454545454,
+            "equal_sets": 0.5555555555555556,
+            "equal_dates": 0.5333333333333333
+          },
+          "alone": {
+            "correct": 4,
+            "pooled": 0.36363636363636365,
+            "equal_sets": 0.3333333333333333,
+            "equal_dates": 0.26666666666666666
+          }
+        },
+        "unseen": {
+          "n": 10,
+          "sets": 10,
+          "dates": 6,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.13888888888888887
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.25
+          }
+        },
+        "never_together": {
+          "n": 5,
+          "sets": 5,
+          "dates": 3,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.16666666666666666
+          },
+          "alone": {
+            "correct": 1,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.16666666666666666
+          }
+        },
+        "within_larger": {
+          "n": 5,
+          "sets": 5,
+          "dates": 4,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 1,
+            "pooled": 0.2,
+            "equal_sets": 0.2,
+            "equal_dates": 0.25
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 7,
+          "sets": 7,
+          "dates": 2,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.42857142857142855,
+            "equal_sets": 0.42857142857142855,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.2857142857142857,
+            "equal_sets": 0.2857142857142857,
+            "equal_dates": 0.16666666666666666
+          }
+        },
+        "observed": {
+          "n": 2,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.5
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "unseen": {
+          "n": 5,
+          "sets": 5,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.4,
+            "equal_sets": 0.4,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.4,
+            "equal_sets": 0.4,
+            "equal_dates": 0.25
+          }
+        },
+        "never_together": {
+          "n": 4,
+          "sets": 4,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.3333333333333333
+          },
+          "alone": {
+            "correct": 2,
+            "pooled": 0.5,
+            "equal_sets": 0.5,
+            "equal_dates": 0.3333333333333333
+          }
+        },
+        "within_larger": {
+          "n": 1,
+          "sets": 1,
+          "dates": 1,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "n": 2,
+          "sets": 2,
+          "dates": 2,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "observed": {
+          "n": 0
+        },
+        "unseen": {
+          "n": 2,
+          "sets": 2,
+          "dates": 2,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 2,
+          "sets": 2,
+          "dates": 2,
+          "mixed": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      },
+      "eligible": {
+        "all": {
+          "n": 62,
+          "sets": 33,
+          "dates": 9,
+          "mixed": {
+            "correct": 41,
+            "pooled": 0.6612903225806451,
+            "equal_sets": 0.6015151515151514,
+            "equal_dates": 0.5994107744107744
+          },
+          "alone": {
+            "correct": 31,
+            "pooled": 0.5,
+            "equal_sets": 0.5035353535353535,
+            "equal_dates": 0.551010101010101
+          }
+        },
+        "observed": {
+          "n": 52,
+          "sets": 28,
+          "dates": 9,
+          "mixed": {
+            "correct": 37,
+            "pooled": 0.7115384615384616,
+            "equal_sets": 0.6553571428571429,
+            "equal_dates": 0.625925925925926
+          },
+          "alone": {
+            "correct": 28,
+            "pooled": 0.5384615384615384,
+            "equal_sets": 0.5220238095238096,
+            "equal_dates": 0.5592592592592592
+          }
+        },
+        "unseen": {
+          "n": 10,
+          "sets": 5,
+          "dates": 3,
+          "mixed": {
+            "correct": 4,
+            "pooled": 0.4,
+            "equal_sets": 0.3,
+            "equal_dates": 0.4761904761904762
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.3,
+            "equal_sets": 0.4,
+            "equal_dates": 0.2619047619047619
+          }
+        },
+        "never_together": {
+          "n": 6,
+          "sets": 3,
+          "dates": 3,
+          "mixed": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.38888888888888884,
+            "equal_dates": 0.5555555555555555
+          },
+          "alone": {
+            "correct": 3,
+            "pooled": 0.5,
+            "equal_sets": 0.6666666666666666,
+            "equal_dates": 0.38888888888888884
+          }
+        },
+        "within_larger": {
+          "n": 4,
+          "sets": 2,
+          "dates": 1,
+          "mixed": {
+            "correct": 1,
+            "pooled": 0.25,
+            "equal_sets": 0.16666666666666666,
+            "equal_dates": 0.25
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        }
+      },
+      "quarter": {
+        "all": {
+          "n": 16,
+          "sets": 11,
+          "dates": 6,
+          "mixed": {
+            "correct": 16,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 10,
+            "pooled": 0.625,
+            "equal_sets": 0.6363636363636364,
+            "equal_dates": 0.8214285714285715
+          }
+        },
+        "observed": {
+          "n": 14,
+          "sets": 10,
+          "dates": 6,
+          "mixed": {
+            "correct": 14,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 10,
+            "pooled": 0.7142857142857143,
+            "equal_sets": 0.7,
+            "equal_dates": 0.861111111111111
+          }
+        },
+        "unseen": {
+          "n": 2,
+          "sets": 1,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "never_together": {
+          "n": 2,
+          "sets": 1,
+          "dates": 2,
+          "mixed": {
+            "correct": 2,
+            "pooled": 1.0,
+            "equal_sets": 1.0,
+            "equal_dates": 1.0
+          },
+          "alone": {
+            "correct": 0,
+            "pooled": 0.0,
+            "equal_sets": 0.0,
+            "equal_dates": 0.0
+          }
+        },
+        "within_larger": {
+          "n": 0
+        }
+      }
+    },
+    "primary": {
+      "n": 3,
+      "sets": 3,
+      "dates": 3,
+      "mixed": {
+        "correct": 0,
+        "pooled": 0.0,
+        "equal_sets": 0.0,
+        "equal_dates": 0.0
+      },
+      "alone": {
+        "correct": 0,
+        "pooled": 0.0,
+        "equal_sets": 0.0,
+        "equal_dates": 0.0
+      },
+      "expected": 0.0,
+      "excess": 0.0,
+      "informative": 0,
+      "draws": 19999,
+      "p": 1.0
+    },
+    "unseen": {
+      "n": 13,
+      "sets": 13,
+      "dates": 4,
+      "mixed": {
+        "correct": 5,
+        "pooled": 0.38461538461538464,
+        "equal_sets": 0.38461538461538464,
+        "equal_dates": 0.325
+      },
+      "alone": {
+        "correct": 3,
+        "pooled": 0.23076923076923078,
+        "equal_sets": 0.23076923076923078,
+        "equal_dates": 0.225
+      },
+      "expected": 0.10250000000000001,
+      "excess": 0.2225,
+      "informative": 3,
+      "draws": 19999,
+      "p": 0.0017
+    }
+  }
+}
