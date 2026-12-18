@@ -1,0 +1,1527 @@
+{
+ "passes": false,
+ "groups": {
+  "A": {
+   "locations": 8,
+   "treatments": [
+    {
+     "total": 49,
+     "zeros": 2,
+     "mean": 6.125,
+     "median": 2.5,
+     "max": 27
+    },
+    {
+     "total": 85,
+     "zeros": 1,
+     "mean": 10.625,
+     "median": 10.0,
+     "max": 22
+    },
+    {
+     "total": 185,
+     "zeros": 1,
+     "mean": 23.125,
+     "median": 18.5,
+     "max": 53
+    }
+   ],
+   "scold": [
+    1,
+    3,
+    3
+   ],
+   "scold_change": {
+    "locations": 8,
+    "wins": 3,
+    "losses": 1,
+    "ties": 4,
+    "rank": 0.625,
+    "difference": 0.25,
+    "median": 0.0,
+    "total_difference": 2
+   },
+   "five_first": 3,
+   "order_counts": [
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     4,
+     2,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ]
+   ],
+   "by_order": [
+    {
+     "total": 164,
+     "zeros": 1,
+     "mean": 20.5,
+     "median": 15.5,
+     "max": 53
+    },
+    {
+     "total": 130,
+     "zeros": 1,
+     "mean": 16.25,
+     "median": 18.5,
+     "max": 47
+    },
+    {
+     "total": 25,
+     "zeros": 2,
+     "mean": 3.125,
+     "median": 3.0,
+     "max": 7
+    }
+   ],
+   "order_first_last": {
+    "locations": 8,
+    "wins": 7,
+    "losses": 0,
+    "ties": 1,
+    "rank": 0.9375,
+    "difference": 17.375,
+    "median": 12.0,
+    "total_difference": 139
+   },
+   "arms": {
+    "3_over_1": {
+     "locations": 8,
+     "wins": 5,
+     "losses": 2,
+     "ties": 1,
+     "rank": 0.6875,
+     "difference": 4.5,
+     "median": 9.5,
+     "total_difference": 36
+    },
+    "5_over_1": {
+     "locations": 8,
+     "wins": 6,
+     "losses": 1,
+     "ties": 1,
+     "rank": 0.8125,
+     "difference": 17.0,
+     "median": 6.5,
+     "total_difference": 136
+    },
+    "5_over_3": {
+     "locations": 8,
+     "wins": 5,
+     "losses": 2,
+     "ties": 1,
+     "rank": 0.6875,
+     "difference": 12.5,
+     "median": 14.0,
+     "total_difference": 100
+    }
+   },
+   "five_strict_most": 4,
+   "one_strict_least": 5,
+   "strict_order": 3,
+   "order_fit": [
+    1.3499999999999996,
+    17.00000000000002
+   ],
+   "pair": {
+    "free": {
+     "rank": {
+      "observed": 5,
+      "n": 256,
+      "mean": 0.0,
+      "at_least": 16,
+      "p": 0.0625
+     },
+     "total": {
+      "observed": 136,
+      "n": 256,
+      "mean": 0.0,
+      "at_least": 12,
+      "p": 0.046875
+     }
+    },
+    "same_early_counts": {
+     "rank": {
+      "observed": 5,
+      "n": 56,
+      "mean": -0.25,
+      "at_least": 4,
+      "p": 0.07142857142857142
+     },
+     "total": {
+      "observed": 136,
+      "n": 56,
+      "mean": -30.5,
+      "at_least": 1,
+      "p": 0.017857142857142856
+     }
+    },
+    "same_slots": {
+     "rank": {
+      "observed": 5,
+      "n": 4,
+      "mean": 2.5,
+      "at_least": 1,
+      "p": 0.25
+     },
+     "total": {
+      "observed": 136,
+      "n": 4,
+      "mean": 62.0,
+      "at_least": 1,
+      "p": 0.25
+     }
+    }
+   },
+   "all": {
+    "rank": {
+     "observed": 5,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 104976,
+     "p": 0.0625
+    },
+    "total": {
+     "observed": 136,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 11592,
+     "p": 0.006901577503429355
+    },
+    "trend": {
+     "observed": 11,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 38352,
+     "p": 0.02283379058070416
+    }
+   },
+   "fixed_schedule": {
+    "rank": {
+     "observed": 5,
+     "n": 1680,
+     "mean": 0.25,
+     "at_least": 66,
+     "p": 0.039285714285714285
+    },
+    "total": {
+     "observed": 136,
+     "n": 1680,
+     "mean": 0.0,
+     "at_least": 3,
+     "p": 0.0017857142857142857
+    },
+    "trend": {
+     "observed": 11,
+     "n": 1680,
+     "mean": -0.25,
+     "at_least": 15,
+     "p": 0.008928571428571428
+    }
+   }
+  },
+  "B": {
+   "locations": 8,
+   "treatments": [
+    {
+     "total": 132,
+     "zeros": 3,
+     "mean": 16.5,
+     "median": 4.0,
+     "max": 57
+    },
+    {
+     "total": 80,
+     "zeros": 1,
+     "mean": 10.0,
+     "median": 6.5,
+     "max": 32
+    },
+    {
+     "total": 43,
+     "zeros": 2,
+     "mean": 5.375,
+     "median": 2.0,
+     "max": 27
+    }
+   ],
+   "scold": [
+    3,
+    2,
+    1
+   ],
+   "scold_change": {
+    "locations": 8,
+    "wins": 1,
+    "losses": 3,
+    "ties": 4,
+    "rank": 0.375,
+    "difference": -0.25,
+    "median": 0.0,
+    "total_difference": -2
+   },
+   "five_first": 1,
+   "order_counts": [
+    [
+     6,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     4
+    ],
+    [
+     0,
+     5,
+     3
+    ]
+   ],
+   "by_order": [
+    {
+     "total": 162,
+     "zeros": 3,
+     "mean": 20.25,
+     "median": 13.5,
+     "max": 57
+    },
+    {
+     "total": 49,
+     "zeros": 2,
+     "mean": 6.125,
+     "median": 3.5,
+     "max": 27
+    },
+    {
+     "total": 44,
+     "zeros": 1,
+     "mean": 5.5,
+     "median": 2.5,
+     "max": 22
+    }
+   ],
+   "order_first_last": {
+    "locations": 8,
+    "wins": 5,
+    "losses": 3,
+    "ties": 0,
+    "rank": 0.625,
+    "difference": 14.75,
+    "median": 9.0,
+    "total_difference": 118
+   },
+   "arms": {
+    "3_over_1": {
+     "locations": 8,
+     "wins": 3,
+     "losses": 5,
+     "ties": 0,
+     "rank": 0.375,
+     "difference": -6.5,
+     "median": -2.5,
+     "total_difference": -52
+    },
+    "5_over_1": {
+     "locations": 8,
+     "wins": 3,
+     "losses": 4,
+     "ties": 1,
+     "rank": 0.4375,
+     "difference": -11.125,
+     "median": -3.0,
+     "total_difference": -89
+    },
+    "5_over_3": {
+     "locations": 8,
+     "wins": 3,
+     "losses": 5,
+     "ties": 0,
+     "rank": 0.375,
+     "difference": -4.625,
+     "median": -4.5,
+     "total_difference": -37
+    }
+   },
+   "five_strict_most": 1,
+   "one_strict_least": 3,
+   "strict_order": 1,
+   "order_fit": [
+    0.7458100558659275,
+    -0.55307262569832
+   ],
+   "pair": {
+    "free": {
+     "rank": {
+      "observed": -1,
+      "n": 256,
+      "mean": 0.0,
+      "at_least": 198,
+      "p": 0.7734375
+     },
+     "total": {
+      "observed": -89,
+      "n": 256,
+      "mean": 0.0,
+      "at_least": 218,
+      "p": 0.8515625
+     }
+    },
+    "same_early_counts": {
+     "rank": {
+      "observed": -1,
+      "n": 8,
+      "mean": -2.25,
+      "at_least": 5,
+      "p": 0.625
+     },
+     "total": {
+      "observed": -89,
+      "n": 8,
+      "mean": -74.25,
+      "at_least": 5,
+      "p": 0.625
+     }
+    },
+    "same_slots": {
+     "rank": {
+      "observed": -1,
+      "n": 2,
+      "mean": -2.0,
+      "at_least": 1,
+      "p": 0.5
+     },
+     "total": {
+      "observed": -89,
+      "n": 2,
+      "mean": -94.0,
+      "at_least": 1,
+      "p": 0.5
+     }
+    }
+   },
+   "all": {
+    "rank": {
+     "observed": -1,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 1145988,
+     "p": 0.6822916666666666
+    },
+    "total": {
+     "observed": -89,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 1512024,
+     "p": 0.9002200502972107
+    },
+    "trend": {
+     "observed": -5,
+     "n": 1679616,
+     "mean": 0.0,
+     "at_least": 1460166,
+     "p": 0.8693451360310929
+    }
+   },
+   "fixed_schedule": {
+    "rank": {
+     "observed": -1,
+     "n": 840,
+     "mean": -1.5,
+     "at_least": 360,
+     "p": 0.42857142857142855
+    },
+    "total": {
+     "observed": -89,
+     "n": 840,
+     "mean": -86.0,
+     "at_least": 452,
+     "p": 0.5380952380952381
+    },
+    "trend": {
+     "observed": -5,
+     "n": 840,
+     "mean": -3.25,
+     "at_least": 636,
+     "p": 0.7571428571428571
+    }
+   }
+  },
+  "pooled": {
+   "locations": 16,
+   "treatments": [
+    {
+     "total": 181,
+     "zeros": 5,
+     "mean": 11.3125,
+     "median": 2.5,
+     "max": 57
+    },
+    {
+     "total": 165,
+     "zeros": 2,
+     "mean": 10.3125,
+     "median": 6.5,
+     "max": 32
+    },
+    {
+     "total": 228,
+     "zeros": 3,
+     "mean": 14.25,
+     "median": 5.0,
+     "max": 53
+    }
+   ],
+   "scold": [
+    4,
+    5,
+    4
+   ],
+   "scold_change": {
+    "locations": 16,
+    "wins": 4,
+    "losses": 4,
+    "ties": 8,
+    "rank": 0.5,
+    "difference": 0.0,
+    "median": 0.0,
+    "total_difference": 0
+   },
+   "five_first": 4,
+   "order_counts": [
+    [
+     8,
+     4,
+     4
+    ],
+    [
+     6,
+     4,
+     6
+    ],
+    [
+     2,
+     8,
+     6
+    ]
+   ],
+   "by_order": [
+    {
+     "total": 326,
+     "zeros": 4,
+     "mean": 20.375,
+     "median": 15.5,
+     "max": 57
+    },
+    {
+     "total": 179,
+     "zeros": 3,
+     "mean": 11.1875,
+     "median": 5.0,
+     "max": 47
+    },
+    {
+     "total": 69,
+     "zeros": 3,
+     "mean": 4.3125,
+     "median": 2.5,
+     "max": 22
+    }
+   ],
+   "order_first_last": {
+    "locations": 16,
+    "wins": 12,
+    "losses": 3,
+    "ties": 1,
+    "rank": 0.78125,
+    "difference": 16.0625,
+    "median": 12.0,
+    "total_difference": 257
+   },
+   "arms": {
+    "3_over_1": {
+     "locations": 16,
+     "wins": 8,
+     "losses": 7,
+     "ties": 1,
+     "rank": 0.53125,
+     "difference": -1.0,
+     "median": 2.5,
+     "total_difference": -16
+    },
+    "5_over_1": {
+     "locations": 16,
+     "wins": 9,
+     "losses": 5,
+     "ties": 2,
+     "rank": 0.625,
+     "difference": 2.9375,
+     "median": 3.5,
+     "total_difference": 47
+    },
+    "5_over_3": {
+     "locations": 16,
+     "wins": 8,
+     "losses": 7,
+     "ties": 1,
+     "rank": 0.53125,
+     "difference": 3.9375,
+     "median": 0.5,
+     "total_difference": 63
+    }
+   },
+   "five_strict_most": 5,
+   "one_strict_least": 8,
+   "strict_order": 4,
+   "order_fit": [
+    2.477477477477475,
+    10.528528528528524
+   ],
+   "pair": {
+    "free": {
+     "rank": {
+      "observed": 4,
+      "n": 65536,
+      "mean": 0.0,
+      "at_least": 13892,
+      "p": 0.21197509765625
+     },
+     "total": {
+      "observed": 47,
+      "n": 65536,
+      "mean": 0.0,
+      "at_least": 22564,
+      "p": 0.34429931640625
+     }
+    },
+    "same_early_counts": {
+     "rank": {
+      "observed": 4,
+      "n": 448,
+      "mean": -2.5,
+      "at_least": 20,
+      "p": 0.044642857142857144
+     },
+     "total": {
+      "observed": 47,
+      "n": 448,
+      "mean": -104.75,
+      "at_least": 22,
+      "p": 0.049107142857142856
+     }
+    },
+    "same_slots": {
+     "rank": {
+      "observed": 4,
+      "n": 8,
+      "mean": 0.5,
+      "at_least": 1,
+      "p": 0.125
+     },
+     "total": {
+      "observed": 47,
+      "n": 8,
+      "mean": -32.0,
+      "at_least": 1,
+      "p": 0.125
+     }
+    }
+   },
+   "all": {
+    "rank": {
+     "observed": 4,
+     "n": 2821109907456,
+     "mean": 0.0,
+     "at_least": 483099000876,
+     "p": 0.17124430338541666
+    },
+    "total": {
+     "observed": 47,
+     "n": 2821109907456,
+     "mean": 0.0,
+     "at_least": 865831797036,
+     "p": 0.30691175652095865
+    },
+    "trend": {
+     "observed": 6,
+     "n": 2821109907456,
+     "mean": 0.0,
+     "at_least": 702323244972,
+     "p": 0.24895281219487686
+    }
+   },
+   "fixed_schedule": {
+    "rank": {
+     "observed": 4,
+     "n": 1411200,
+     "mean": -1.25,
+     "at_least": 50760,
+     "p": 0.03596938775510204
+    },
+    "total": {
+     "observed": 47,
+     "n": 1411200,
+     "mean": -86.0,
+     "at_least": 19644,
+     "p": 0.013920068027210884
+    },
+    "trend": {
+     "observed": 6,
+     "n": 1411200,
+     "mean": -3.5,
+     "at_least": 80016,
+     "p": 0.056700680272108846
+    }
+   }
+  }
+ },
+ "records": [
+  {
+   "colony": "A",
+   "row": 1,
+   "recruits": [
+    0,
+    14,
+    47
+   ],
+   "responded": [
+    false,
+    false,
+    true
+   ],
+   "order": [
+    3,
+    1,
+    2
+   ],
+   "solo_also_in_five": true,
+   "interval_days": -2
+  },
+  {
+   "colony": "A",
+   "row": 2,
+   "recruits": [
+    10,
+    1,
+    19
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": true,
+   "interval_days": 19
+  },
+  {
+   "colony": "A",
+   "row": 3,
+   "recruits": [
+    3,
+    17,
+    7
+   ],
+   "responded": [
+    false,
+    true,
+    false
+   ],
+   "order": [
+    2,
+    1,
+    3
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 24
+  },
+  {
+   "colony": "A",
+   "row": 4,
+   "recruits": [
+    6,
+    20,
+    53
+   ],
+   "responded": [
+    false,
+    true,
+    true
+   ],
+   "order": [
+    3,
+    2,
+    1
+   ],
+   "solo_also_in_five": false,
+   "interval_days": -14
+  },
+  {
+   "colony": "A",
+   "row": 5,
+   "recruits": [
+    0,
+    0,
+    0
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    2,
+    1,
+    3
+   ],
+   "solo_also_in_five": true,
+   "interval_days": 2
+  },
+  {
+   "colony": "A",
+   "row": 6,
+   "recruits": [
+    2,
+    22,
+    37
+   ],
+   "responded": [
+    false,
+    true,
+    true
+   ],
+   "order": [
+    3,
+    2,
+    1
+   ],
+   "solo_also_in_five": true,
+   "interval_days": -4
+  },
+  {
+   "colony": "A",
+   "row": 7,
+   "recruits": [
+    27,
+    5,
+    18
+   ],
+   "responded": [
+    true,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 19
+  },
+  {
+   "colony": "A",
+   "row": 8,
+   "recruits": [
+    1,
+    6,
+    4
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    2,
+    1,
+    3
+   ],
+   "solo_also_in_five": true,
+   "interval_days": 5
+  },
+  {
+   "colony": "B",
+   "row": 9,
+   "recruits": [
+    21,
+    6,
+    0
+   ],
+   "responded": [
+    true,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 10
+  },
+  {
+   "colony": "B",
+   "row": 10,
+   "recruits": [
+    57,
+    9,
+    2
+   ],
+   "responded": [
+    true,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    2,
+    3
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 45
+  },
+  {
+   "colony": "B",
+   "row": 11,
+   "recruits": [
+    0,
+    7,
+    27
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 3
+  },
+  {
+   "colony": "B",
+   "row": 12,
+   "recruits": [
+    46,
+    1,
+    2
+   ],
+   "responded": [
+    true,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    2,
+    3
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 7
+  },
+  {
+   "colony": "B",
+   "row": 13,
+   "recruits": [
+    2,
+    0,
+    2
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    2,
+    1,
+    3
+   ],
+   "solo_also_in_five": false,
+   "interval_days": 7
+  },
+  {
+   "colony": "B",
+   "row": 14,
+   "recruits": [
+    6,
+    3,
+    0
+   ],
+   "responded": [
+    false,
+    false,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": true,
+   "interval_days": 1
+  },
+  {
+   "colony": "B",
+   "row": 15,
+   "recruits": [
+    0,
+    32,
+    5
+   ],
+   "responded": [
+    false,
+    true,
+    true
+   ],
+   "order": [
+    3,
+    1,
+    2
+   ],
+   "solo_also_in_five": false,
+   "interval_days": -15
+  },
+  {
+   "colony": "B",
+   "row": 16,
+   "recruits": [
+    0,
+    22,
+    5
+   ],
+   "responded": [
+    false,
+    true,
+    false
+   ],
+   "order": [
+    1,
+    3,
+    2
+   ],
+   "solo_also_in_five": true,
+   "interval_days": 6
+  }
+ ],
+ "subgroups": {
+  "solo_present": {
+   "locations": 7,
+   "wins": 5,
+   "losses": 1,
+   "ties": 1,
+   "rank": 0.7857142857142857,
+   "difference": 13.285714285714286,
+   "median": 5.0,
+   "total_difference": 93
+  },
+  "solo_absent": {
+   "locations": 9,
+   "wins": 4,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.5,
+   "difference": -5.111111111111111,
+   "median": 0.0,
+   "total_difference": -46
+  },
+  "five_earlier": {
+   "locations": 4,
+   "wins": 4,
+   "losses": 0,
+   "ties": 0,
+   "rank": 1.0,
+   "difference": 33.5,
+   "median": 41.0,
+   "total_difference": 134
+  },
+  "one_earlier": {
+   "locations": 12,
+   "wins": 5,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.5,
+   "difference": -7.25,
+   "median": 0.0,
+   "total_difference": -87
+  },
+  "neither_scold": {
+   "locations": 8,
+   "wins": 5,
+   "losses": 1,
+   "ties": 2,
+   "rank": 0.75,
+   "difference": 5.25,
+   "median": 3.5,
+   "total_difference": 42
+  },
+  "both_scold": {
+   "locations": 0
+  },
+  "only_five": {
+   "locations": 4,
+   "wins": 4,
+   "losses": 0,
+   "ties": 0,
+   "rank": 1.0,
+   "difference": 33.5,
+   "median": 41.0,
+   "total_difference": 134
+  },
+  "only_one": {
+   "locations": 4,
+   "wins": 0,
+   "losses": 4,
+   "ties": 0,
+   "rank": 0.0,
+   "difference": -32.25,
+   "median": -32.5,
+   "total_difference": -129
+  }
+ },
+ "leave_site": [
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 0.0,
+   "median": 3.0,
+   "total_difference": 0
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.533333333333333,
+   "median": 3.0,
+   "total_difference": 38
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.8666666666666667,
+   "median": 3.0,
+   "total_difference": 43
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 0.0,
+   "median": 3.0,
+   "total_difference": 0
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 5,
+   "ties": 1,
+   "rank": 0.6333333333333333,
+   "difference": 3.1333333333333333,
+   "median": 4.0,
+   "total_difference": 47
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 0.8,
+   "median": 3.0,
+   "total_difference": 12
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 3.7333333333333334,
+   "median": 4.0,
+   "total_difference": 56
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.933333333333333,
+   "median": 4.0,
+   "total_difference": 44
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 4.533333333333333,
+   "median": 4.0,
+   "total_difference": 68
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 6.8,
+   "median": 4.0,
+   "total_difference": 102
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 1.3333333333333333,
+   "median": 3.0,
+   "total_difference": 20
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 6.066666666666666,
+   "median": 4.0,
+   "total_difference": 91
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 5,
+   "ties": 1,
+   "rank": 0.6333333333333333,
+   "difference": 3.1333333333333333,
+   "median": 4.0,
+   "total_difference": 47
+  },
+  {
+   "locations": 15,
+   "wins": 9,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 3.533333333333333,
+   "median": 4.0,
+   "total_difference": 53
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.8,
+   "median": 3.0,
+   "total_difference": 42
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.8,
+   "median": 3.0,
+   "total_difference": 42
+  }
+ ],
+ "leave_caller": [
+  {
+   "locations": 10,
+   "wins": 4,
+   "losses": 5,
+   "ties": 1,
+   "rank": 0.45,
+   "difference": -8.9,
+   "median": -3.0,
+   "total_difference": -89
+  },
+  {
+   "locations": 14,
+   "wins": 7,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.5714285714285714,
+   "difference": -2.5,
+   "median": 1.5,
+   "total_difference": -35
+  },
+  {
+   "locations": 11,
+   "wins": 6,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.5909090909090909,
+   "difference": 3.6363636363636362,
+   "median": 5.0,
+   "total_difference": 40
+  },
+  {
+   "locations": 12,
+   "wins": 6,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.5833333333333334,
+   "difference": -0.3333333333333333,
+   "median": 1.5,
+   "total_difference": -4
+  },
+  {
+   "locations": 10,
+   "wins": 5,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.55,
+   "difference": -7.7,
+   "median": 1.5,
+   "total_difference": -77
+  },
+  {
+   "locations": 11,
+   "wins": 5,
+   "losses": 5,
+   "ties": 1,
+   "rank": 0.5,
+   "difference": -4.2727272727272725,
+   "median": 0.0,
+   "total_difference": -47
+  },
+  {
+   "locations": 9,
+   "wins": 4,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.5,
+   "difference": -9.555555555555555,
+   "median": 0.0,
+   "total_difference": -86
+  },
+  {
+   "locations": 12,
+   "wins": 6,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.5833333333333334,
+   "difference": -0.25,
+   "median": 2.0,
+   "total_difference": -3
+  },
+  {
+   "locations": 12,
+   "wins": 6,
+   "losses": 4,
+   "ties": 2,
+   "rank": 0.5833333333333334,
+   "difference": 0.16666666666666666,
+   "median": 2.5,
+   "total_difference": 2
+  },
+  {
+   "locations": 13,
+   "wins": 8,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.6538461538461539,
+   "difference": 2.0,
+   "median": 4.0,
+   "total_difference": 26
+  },
+  {
+   "locations": 12,
+   "wins": 8,
+   "losses": 2,
+   "ties": 2,
+   "rank": 0.75,
+   "difference": 11.666666666666666,
+   "median": 4.5,
+   "total_difference": 140
+  },
+  {
+   "locations": 13,
+   "wins": 8,
+   "losses": 4,
+   "ties": 1,
+   "rank": 0.6538461538461539,
+   "difference": 6.615384615384615,
+   "median": 4.0,
+   "total_difference": 86
+  },
+  {
+   "locations": 12,
+   "wins": 9,
+   "losses": 2,
+   "ties": 1,
+   "rank": 0.7916666666666667,
+   "difference": 13.916666666666666,
+   "median": 5.0,
+   "total_difference": 167
+  },
+  {
+   "locations": 13,
+   "wins": 9,
+   "losses": 3,
+   "ties": 1,
+   "rank": 0.7307692307692308,
+   "difference": 8.615384615384615,
+   "median": 5.0,
+   "total_difference": 112
+  },
+  {
+   "locations": 10,
+   "wins": 8,
+   "losses": 1,
+   "ties": 1,
+   "rank": 0.85,
+   "difference": 16.8,
+   "median": 7.0,
+   "total_difference": 168
+  },
+  {
+   "locations": 10,
+   "wins": 6,
+   "losses": 3,
+   "ties": 1,
+   "rank": 0.65,
+   "difference": 8.6,
+   "median": 3.5,
+   "total_difference": 86
+  },
+  {
+   "locations": 14,
+   "wins": 7,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.5714285714285714,
+   "difference": 2.642857142857143,
+   "median": 1.5,
+   "total_difference": 37
+  },
+  {
+   "locations": 11,
+   "wins": 6,
+   "losses": 3,
+   "ties": 2,
+   "rank": 0.6363636363636364,
+   "difference": 6.454545454545454,
+   "median": 3.0,
+   "total_difference": 71
+  },
+  {
+   "locations": 12,
+   "wins": 7,
+   "losses": 3,
+   "ties": 2,
+   "rank": 0.6666666666666666,
+   "difference": 6.333333333333333,
+   "median": 3.5,
+   "total_difference": 76
+  },
+  {
+   "locations": 11,
+   "wins": 7,
+   "losses": 2,
+   "ties": 2,
+   "rank": 0.7272727272727273,
+   "difference": 7.818181818181818,
+   "median": 4.0,
+   "total_difference": 86
+  },
+  {
+   "locations": 15,
+   "wins": 8,
+   "losses": 5,
+   "ties": 2,
+   "rank": 0.6,
+   "difference": 2.8,
+   "median": 3.0,
+   "total_difference": 42
+  }
+ ],
+ "all_scold": [
+  {
+   "yes": {
+    "total": 151,
+    "zeros": 0,
+    "mean": 37.75,
+    "median": 36.5,
+    "max": 57
+   },
+   "no": {
+    "total": 30,
+    "zeros": 5,
+    "mean": 2.5,
+    "median": 1.5,
+    "max": 10
+   }
+  },
+  {
+   "yes": {
+    "total": 113,
+    "zeros": 0,
+    "mean": 22.6,
+    "median": 22.0,
+    "max": 32
+   },
+   "no": {
+    "total": 52,
+    "zeros": 2,
+    "mean": 4.7272727272727275,
+    "median": 5.0,
+    "max": 14
+   }
+  },
+  {
+   "yes": {
+    "total": 142,
+    "zeros": 0,
+    "mean": 35.5,
+    "median": 42.0,
+    "max": 53
+   },
+   "no": {
+    "total": 86,
+    "zeros": 3,
+    "mean": 7.166666666666667,
+    "median": 3.0,
+    "max": 27
+   }
+  }
+ ],
+ "hours": [
+  8,
+  20
+ ]
+}
