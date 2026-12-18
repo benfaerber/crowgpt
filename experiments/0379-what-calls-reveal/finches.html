@@ -1,0 +1,104 @@
+<div id="finches" class="volume" hidden>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Female zebra finches &nbsp; / &nbsp; 11 listeners</div>
+      <h1>Which side could listen?</h1>
+      <p>A live bird can answer a recording. A recording can’t answer back. Both streams still changed pace together in every replay. Counting replies above each side’s usual rate identified the live bird in all 15 sessions.</p>
+    </div>
+    <div class="sample"><span class="eyebrow">After quiet</span><b>81,358</b><span>Starts with a comparison time in the same recording</span></div>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">01 &nbsp; Two unnamed streams of call times</span><h2>What gives the listener away?</h2></div></div>
+    <div class="buttons" id="fn-rules" role="group" aria-label="Choose how to identify the listener"></div>
+    <p class="explain" id="fn-rule"></p>
+    <div class="explorer">
+      <div class="roster">
+        <div class="total" aria-live="polite"><span id="fn-hits" class="number"></span><span>replays with the<br>listener identified</span></div>
+        <div id="fn-grid" role="group" aria-label="Select a playback session"></div>
+        <div class="legend small"><span class="hit">✓ Correct</span><span class="miss">× Incorrect</span></div>
+        <p class="small">Select a replay to see both sides. A and B were assigned separately for each session. The same bird may appear more than once.</p>
+      </div>
+      <div class="ranking" id="fn-card" aria-live="polite">
+        <div class="eyebrow" id="fn-code"></div>
+        <h3 id="fn-winner"></h3>
+        <p id="fn-key"></p>
+        <table id="fn-scores">
+          <thead><tr><th>Measure</th><th>Side A</th><th>Side B</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="small" id="fn-note"></p>
+      </div>
+    </div>
+    <details><summary>What counts as a reply?</summary>
+      <p>Start with a call by A after two seconds in which neither side started a call. Look for the first start by B, counting it as a reply if it falls 100–800 milliseconds later. Then swap the roles. A connection here means timing alone.</p>
+      <p>Each side has its own baseline. Compare the same listener at nearby times with the same quiet period and a similar time since that listener last called. Average these comparisons for each start, then average the starts. Subtract the baseline from the observed rate to get the difference in percentage points.</p>
+      <p>Giving each of the 11 birds equal weight, live listeners replied 22.4% of the time, against a baseline of 7.9%. For recordings the corresponding figures were 6.84% and 6.77%. An independent reading of the timing files reproduced the results. The data already assigned each start to a side.</p>
+    </details>
+  </section>
+  <section class="chapter" id="finch-window">
+    <div class="section-title">
+      <div><span class="eyebrow">02 &nbsp; Inspect the reply times</span><h2>Move the window</h2></div>
+      <label>Same selection as above<select id="fn-session"></select></label>
+    </div>
+    <p class="explain">Each bar shows when the other side first called after a quiet start. The dashed line shows how often it called after comparable quiet moments. Choose which part counts as a reply.</p>
+    <div class="fn-tools">
+      <div class="buttons" id="fn-presets" role="group" aria-label="Choose reply window">
+        <button>100–800 ms</button><button>200–1,000 ms</button>
+      </div>
+      <label>Start<select id="fn-from"></select></label>
+      <label>End<select id="fn-to"></select></label>
+    </div>
+    <div class="audio-panel" id="fn-panel">
+      <div>
+        <div class="legend small"><span><i></i>After a call</span><span><i class="fn-dash"></i>Baseline</span><span><i class="fn-out"></i>Excluded</span></div>
+        <svg id="fn-chart" role="img" aria-label="Timing of first replies on both sides"></svg>
+        <p class="small">Each bar covers 50 ms. The final bar includes the endpoint. Both plots share a scale. The end time sets the required recording coverage.</p>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow">Above baseline &nbsp; / &nbsp; All replays</div>
+        <div class="total"><span class="number" id="fn-found"></span><span>identified at<br>these times</span></div>
+        <h4 id="fn-window-result"></h4>
+        <table id="fn-window-stats"><thead><tr><th>Selected replay</th><th>A</th><th>B</th></tr></thead><tbody></tbody></table>
+        <p class="small" id="fn-window-note"></p>
+      </div>
+    </div>
+    <details><summary>All bins for this replay</summary>
+      <table id="fn-bins"><thead><tr><th>Time (ms)</th><th>A</th><th>A baseline</th><th>B</th><th>B baseline</th></tr></thead><tbody></tbody></table>
+      <p>Each value is a percentage of eligible starts in that direction. The selected window is highlighted. A first call before the window precludes a later reply for that start.</p>
+    </details>
+  </section>
+  <section class="chapter">
+    <div class="section-title"><div><span class="eyebrow">03 &nbsp; The same sequence in two settings</span><h2>When both birds could answer</h2></div></div>
+    <p class="explain">We matched 109,750 playback starts to their original calls. Compare the weaker of the two directions when both birds were live and when one side was replayed. A high score requires replies above baseline on both sides.</p>
+    <div class="buttons" id="fn-exclude" role="group" aria-label="Remove possible duplicate listener calls">
+      <button>Matched calls</button><button>Exclude possible echoes</button>
+    </div>
+    <div class="audio-panel">
+      <div>
+        <div class="legend small"><span><i class="fn-dot"></i>Both live</span><span><i class="fn-square"></i>One replayed</span></div>
+        <svg id="fn-sources" role="img" aria-label="The weaker direction above baseline for eight original sessions, compared with replays"></svg>
+        <p class="small">Percentage points above baseline, using 100–800 ms. Each row averages replays from the same original session. The selected replay’s source is highlighted.</p>
+      </div>
+      <div class="ranking" aria-live="polite">
+        <div class="eyebrow">Both live minus one replayed</div>
+        <div class="total"><span id="fn-advantage" class="number"></span><span>points on<br>average</span></div>
+        <p id="fn-why"></p>
+        <table id="fn-one"><thead><tr><th>Selected source</th><th>Both live</th><th>Replay</th></tr></thead><tbody></tbody></table>
+        <p class="small" id="fn-echo"></p>
+      </div>
+    </div>
+    <details><summary>Why check for echoes?</summary>
+      <p>The recording could contain faint traces of the original partner. We estimated when that bird’s calls would have occurred on replay and removed every new listener start within 100 ms on either side. That removes real replies too. Recomputing with only the matched stimuli, this changes 15 correct decisions to 14.</p>
+      <p>Even two-way timing can have other causes. A responsive model also produced it. With a cutoff of five points on both sides, only 20 of 40 live sessions would pass. A single threshold would miss many interactions.</p>
+    </details>
+    <h3 class="rule-title">What else travels across recordings?</h3>
+    <div class="cautions">
+      <div><h4>Shared rhythm</h4><p>The <a href="#whales">pace comparison used for whales</a>, with shorter intervals, found alignment in all 40 live sessions and all 15 natural replays. A single listener can produce the pattern.</p></div>
+      <div><h4>Length of a call</h4><p>Given two calls from the same ten-minute block with one answered on replay, choosing the longer one worked 54.5% of the time. The acoustic model correctly matched a reply to one of two calls only 46% of the time.</p></div>
+      <div><h4>A second sound</h4><p>With random timing, listeners called 8.9 percentage points more often after a single sound than after predicted silence. A second sound added 10.7 points over the first alone. The difference was inconclusive.</p></div>
+    </div>
+  </section>
+  <footer><div class="brand">CrowGPT <span class="small">Notes 0396, 0397 and 0400–0409</span></div>
+    <p>Secondary analyses of a controlled study. Repeated birds, common schedules and possible detection errors limit the conclusions. No code here communicates with a bird.</p>
+    <div class="sources" id="sources-finches"></div></footer>
+</div>

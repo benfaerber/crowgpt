@@ -1,7 +1,7 @@
 "use strict";
 (() => {
   const $ = id => document.getElementById(id);
-  const {jay,timing,predator,credits,network,bats,sound,elephants} = JSON.parse($("evidence").textContent);
+  const {jay,timing,predator,credits,network,bats,sound,elephants,groups,triples} = JSON.parse($("evidence").textContent);
   const el = (tag,content,name) => {
     const node = document.createElement(tag);
     if (content !== undefined) node.textContent = content;
@@ -211,7 +211,20 @@
   }
   section.append(table,el("p","Each number counts partnered rooks for which a mate ranked first. The observer counts include separate calls and two-name overlaps. The combined model estimates which links to trust using recordings from the other colony. Both audio models learned voices from the same birds on other dates."),
     el("p","Some mate rankings survive when we keep only links for which the combined model got at least one name wrong or lacked a matching annotation. Nearby individuals and shared errors can mimic a relationship."));
-  $("tests").after(section);
+  const howMany=el("details");
+  howMany.id="how-many";
+  howMany.append(el("summary","Can the model tell how many birds are calling?"),
+    el("p","On the additional dates the observer marked "+groups.mixed.n+" groups of two to six birds. For this test the listener gets the interval and knows at least two birds took part. Every name must be right and there can be no extras."));
+  const countTable=el("table");
+  const h=countTable.createTHead().insertRow();
+  for (const caption of ["How many names?","Right count","All names"]) h.append(el("th",caption));
+  const cbody=countTable.createTBody();
+  for (const [k,name] of Object.entries({two:"Always two", length:"Length and colony",mixed:"Add voice scores",supplied:"Observer gives count"})) {
+    const q=groups[k];
+    row(cbody,[name,q.size_correct,q.exact],k==="mixed"?"strong":"");
+  }
+  howMany.append(countTable,el("p","The gain over the length rule missed the planned target. When told there were three birds, a model trained with at most two at a time got all three names in "+triples.exact_count+" of "+triples.events+" groups. It got at least two in "+triples.two_count+". Most of those trios had appeared together on earlier dates."));
+  $("tests").after(howMany,section);
 
   function showAudio(k) {
     const example=sound[k];

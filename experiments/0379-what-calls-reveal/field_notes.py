@@ -14,6 +14,7 @@ import json
 from urllib.parse import urlsplit
 
 import encounters
+import finch_notes
 import jays
 import mammals
 import numpy as np
@@ -128,6 +129,8 @@ def surround(base, extra):
     nav = (HERE / "chapters.html").read_text()
     assert nav.count("<!-- rooks -->") == 1
     nav = nav.replace("<!-- rooks -->", body)
+    assert nav.count("<!-- finches -->") == 1
+    nav = nav.replace("<!-- finches -->", (HERE / "finches.html").read_text())
     return (
         head
         + logo
@@ -139,6 +142,8 @@ def surround(base, extra):
         + (HERE / "explore.js").read_text()
         + "\n"
         + (HERE / "whales.js").read_text()
+        + "\n"
+        + (HERE / "finches.js").read_text()
         + "\n</script>\n</body>\n</html>\n"
     )
 
@@ -158,10 +163,13 @@ def page():
         "timing": chattering(),
         "predator": presentations(),
         "network": mammals.network(),
+        "groups": mammals.result("0399-how-many-rooks")["all"],
+        "triples": mammals.result("0373-third-voice", "additional")["pooled"]["identify"],
         "bats": mammals.tables(),
         "sound": mammals.bat_sounds(),
         "elephants": mammals.lengths(),
         "whales": whales.tables(),
+        "finches": finch_notes.tables(),
         "credits": credits,
     }
     return surround(assemble(graph), extra)

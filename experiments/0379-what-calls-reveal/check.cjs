@@ -28,8 +28,45 @@ async function exercise(page) {
   await id("player").evaluate(a=>{a.muted=true;});
   await id("play").click();
   await page.waitForFunction(()=>!document.querySelector("#player").paused);
-  await show("whales");
+  await show("finches");
   assert(await id("player").evaluate(a=>a.paused));
+  const outcomes=await page.evaluate(()=>{
+    const q=s=>document.getElementById("fn-"+s);
+    const scores=[];
+    for (const rule of q("rules").children) {
+      rule.click();
+      scores.push(q("hits").textContent);
+      for (const b of q("grid").children){
+        b.click();
+        if (!q("code").textContent.includes(b.textContent.slice(-2))) throw Error("Wrong replay");
+        if (!q("scores").querySelector(".strong")) throw Error("Lost decision row");
+      }
+    }
+    q("rules").firstElementChild.click();
+    q("grid").firstElementChild.click();
+    return scores;
+  });
+  assert.deepEqual(outcomes,["15 / 15","12 / 15","14 / 15","7 / 15","1 / 15"]);
+  assert.equal(await id("fn-advantage").textContent(),"+9.83");
+  await id("fn-exclude").locator("button").last().click();
+  assert.equal(await id("fn-advantage").textContent(),"+10.08");
+  assert.equal(await id("fn-sources").locator("circle").count(),8);
+  await id("fn-exclude").locator("button").first().click();
+  await id("fn-presets").locator("button").last().click();
+  await id("fn-session").selectOption("2");
+  assert.equal(await id("fn-found").textContent(),"13 / 15");
+  assert.match(await id("fn-window-result").textContent(),/is the recording/);
+  assert.equal(await id("fn-chart").locator("rect").count(),40);
+  await id("fn-from").selectOption("950");
+  assert.equal(await id("fn-bins").locator(".strong").count(),1);
+  await id("fn-from").selectOption("50");
+  await id("fn-to").selectOption("400");
+  assert.equal(await id("fn-bins").locator(".strong").count(),7);
+  assert.equal(await id("fn-chart").locator("rect").count(),16);
+  await id("fn-presets").locator("button").first().click();
+  assert.equal(await id("fn-found").textContent(),"15 / 15");
+  await id("fn-session").selectOption("0");
+  await show("whales");
   assert.equal(await id("wv-case").locator("option").count(),465);
   const wv = await page.evaluate(()=>{
     const result=[];
@@ -146,16 +183,37 @@ async function exercise(page) {
     assert.equal(await page.locator(".rumble.hit").count(),i===4?4:2);
   }
   await show("rooks");
+  const names=page.locator("#how-many");
+  await names.locator("summary").click();
+  assert.match(await names.textContent(),/24 of 50 groups/);
+  assert.deepEqual(await names.locator("tbody tr").nth(2).locator("td").allTextContents(),["Add voice scores","120","75"]);
+  assert.match(await page.locator("#tests").textContent(),/90 of the 136/);
   assert.equal(await id("wins").textContent(),"14 / 16");
   for (const width of [1280,961,921,791,741,631,521,520,396,390,320]) {
     await page.setViewportSize({width,height:840});
     await page.emulateMedia({colorScheme:width===390?"dark":"light"});
-    for (const s of ["jays","magpies","bats","elephants","whales","rooks"]) {
+    for (const s of ["jays","magpies","bats","elephants","whales","finches","rooks"]) {
       await show(s);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),s+" overflow at "+width);
+      if (s==="finches"){
+        await id("fn-bins").evaluate(t=>t.parentElement.open=true);
+        assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"Bin table overflow at "+width);
+        assert(await page.evaluate(()=>["fn-chart","fn-sources"].every(id=>{
+          const plot=document.getElementById(id),b=plot.getBoundingClientRect();
+          return [...plot.querySelectorAll("text")].every(t=>{
+            const x=t.getBoundingClientRect();
+            return x.left>=b.left-1 && x.right<=b.right+1;
+          });
+        })),"Plot width at "+width);
+        await id("fn-bins").evaluate(t=>t.parentElement.open=false);
+      }
       if ([1280,390].includes(width)) await page.screenshot({path:path.join(dir,s+"-"+width+".png"),fullPage:true});
     }
   }
+  await page.goto(url+"#finches");
+  await page.reload();
+  await id("finches").waitFor({state:"visible"});
+  assert.equal(await id("fn-hits").textContent(),"15 / 15");
   await page.goto(url+"#magpies");
   await page.reload();
   await id("magpies").waitFor({state:"visible"});

@@ -8,7 +8,7 @@ two synthetic notes. It contains no original whale sound.
 It needs no account, collects no scores and sends nothing. The source
 links in the local copy are optional. Use headphones indoors.
 
-## Four results worth testing again
+## Five results worth testing again
 
 1. **Who calls with whom?** The closest timing match for 13 of 16
    partnered rooks was a documented mate. This uses known identities.
@@ -26,7 +26,8 @@ links in the local copy are optional. Use headphones indoors.
    from 113 to 165 of 383. In the recording with the false exchange,
    one identity error creates a spurious social link. The marked
    clips and the continuous-audio tests answer different questions.
-
+   At 17.22 hours on ten withheld dates the continuous version
+   ranked mates first for 6 of 16 birds.
 4. **Where do the rhythms line up?** When two sperm whales start
    close together, the intervals before and after agree better in
    their real order than if one voice's intervals trade places.
@@ -34,6 +35,14 @@ links in the local copy are optional. Use headphones indoors.
    The mean difference in mismatch is 102 ms. Measuring the pauses
    alone retains 98 ms. The [time controls](../0391-steady-clock/)
    still allow responses to shared events.
+5. **Which side could listen?** Shared timing was also strong in
+   all 15 zebra finch replays. Each time, one side could hear and
+   the other could never adjust. A rule based only on the two
+   series of starts picked the listener in all 15. Counting all
+   quick replies got 14 right. Try Replay 01 with and without
+   the baseline, move the reply window and compare both
+   directions in the original live session and on playback.
+   Repeated birds and shared recordings limit the comparison.
 
 These are reanalyses of published recordings and observations.
 The authors of the original studies collected the evidence. No
@@ -45,7 +54,7 @@ specific call or a classifier ready to run on an unfamiliar crow.
 | Question | Analysis | Main limit |
 |---|---|---|
 | Is the partner link robust? | [Timing](../0340-social-timing/README.md), [five-second control](../0341-within-five-seconds/README.md), [spatial check](../0364-across-the-array/README.md) | Two captive colonies, shared locations and observer recognition |
-| Can a model identify the callers? | [Continuous](../0356-continuous-rooks/README.md), [screened calls](../0357-audio-confidence/README.md), [learned weights](../0374-hearing-partners/README.md) | Even incorrect links can rank mates highly |
+| Can a model identify the callers? | [Continuous](../0356-continuous-rooks/README.md), [screened calls](../0357-audio-confidence/README.md), [learned weights](../0374-hearing-partners/README.md), [new dates](../0358-unheard-dates/), [unknown count](../0399-how-many-rooks/) | Even incorrect links can rank mates highly |
 | Do mixtures help? | [Two voices](../0362-mixture-listener/README.md), [three voices](../0373-third-voice/README.md), [unmarked groups](../0369-find-two-voices/README.md) | Exact counts and boundaries make identification easier |
 | How specific is a warning? | [Jays](../0371-seen-or-heard/README.md), [feeding](../0372-wait-to-feed/README.md), [magpie threats](../0378-which-threat/README.md) | Flock-level measurements and very few controls |
 | Does a reply arrive early? | [Magpie playback](../0377-magpie-response/README.md) | Eight seconds was selected after looking. Move the time slider |
@@ -53,6 +62,9 @@ specific call or a classifier ready to run on an unfamiliar crow.
 | Will a bat leave? | [Matched encounters](../0375-before-a-bat-leaves/README.md) | Early sound was weak and the start of movement was unknown |
 | Do two callers share a label? | [Elephant quartets](../0382-two-callers-two-listeners/README.md), [age check](../0383-rumbles-and-age/README.md) | Only five balanced sets of four animals, some shared |
 | How do two whales keep time? | [Alignment](../0388-between-the-beats/), [forecast](../0389-next-click-train/), [shared changes](../0390-phase-errors/), [pauses](../0392-coda-boundaries/) | Reused calls, five social units and one small extra date |
+| Can a single listener explain shared timing? | [Live and recorded](../0396-live-and-replayed/), [direction](../0397-which-side-listens/), [independent count](../0400-which-way/), [original calls](../0401-replay-clocks/) | Known sides and automatic detection are prerequisites |
+| Can a second bird predict an answer? | [Same sound](../0402-same-call/), [ordering](../0403-which-call-draws-a-reply/), [pairing](../0404-match-the-answer/), [clocks](../0405-when-the-answer-starts/) | Modest advantages, sensitive to comparison windows |
+| Does a second call change the effect? | [Shared schedules](../0406-shared-schedules/), [random](../0407-the-second-call/), [natural](../0408-pairs-on-replay/), [relative timing](../0409-moving-the-answer/) | Later replies merit testing, total effect inconclusive |
 | Do other clocks work better? | [Jackdaw departures](../0376-five-minutes-to-flight/README.md) | The audio trend did little at matched times |
 
 ## Reproduce
@@ -76,7 +88,11 @@ The last command uses the existing browser test package and its
 Firefox installation. With networking disabled it exercises the
 chapter links, audio playback, measurements, filtering, percentages
 and eleven screen widths. It checks all 465 swaps, including nine
-from the additional day, and the two sonification speeds. The build checks the jay predictions, magpie
+from the additional day, and the two sonification speeds. It tests
+all 75 finch decisions, both directions, replay links, window
+changes, source comparisons and the possible-echo control. The build
+reconstructs the finch histograms using aggregate bin counts and
+weighted comparison times. It checks the jay predictions, magpie
 trials and elephant measurements against their source tables. It
 recomputes bat timing decisions before choosing the examples. The
 output and screenshots stay in the ignored experiment directory.

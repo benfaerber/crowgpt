@@ -43,3 +43,37 @@ def test_coda_inventory():
     assert len(data["items"]) == 465
     assert sum(q["near"] for q in data["items"] if q["day"]) == 209
     assert [round(1000 * (s["crossed"] - s["paired"])) for s in data["modes"]] == [102, 98, -4, 44]
+
+
+def test_finch_horizons_and_controls():
+    import numpy as np
+
+    a = f.finch_notes
+    rng = np.random.default_rng(379)
+    s = rng.integers(0, 2, 600, dtype=np.int8)
+    t = np.cumsum(rng.integers(0, 60, len(s)) * 50000)
+    g = np.arange(len(s)) // 100
+    y = [a.histogram(t, s, g, k) for k in (0, 1)]
+    for hi in a.ENDS:
+        for lo in (50, 100, hi - 50):
+            expected = a.audit.ls.compare(t, s, g, lo=lo / 1000, hi=hi / 1000)
+            for v, reference in zip(y, expected, strict=True):
+                z = a.recover(v, lo, hi)
+                assert z[:2] == (reference["matched"], reference["replies"])
+                assert z[2:] == pytest.approx([reference["baseline"], reference["excess"]], abs=1e-9)
+
+
+def test_finch_session_keys():
+    data = f.finch_notes.tables()
+    assert len(data) == 15
+    assert sum(x["times"][800][0] for r in data for x in r["sides"]) == 81358
+    assert len({r["source"] for r in data}) == 8
+    m = f.finch_notes.recover
+    assert sum(m(r["sides"][r["living"]])[3] > m(r["sides"][1 - r["living"]])[3] for r in data) == 15
+    assert (
+        sum(
+            m(r["sides"][r["living"]], 200, 1000)[3] > m(r["sides"][1 - r["living"]], 200, 1000)[3]
+            for r in data
+        )
+        == 13
+    )
