@@ -103,7 +103,8 @@ def load():
             for row in csv.DictReader(src, delimiter="\t"):
                 name = row["Source"]
                 if name not in UNKNOWN:
-                    assert sex[year].setdefault(name, row["Sex"]) == row["Sex"] in ("Male", "Female")
+                    previous = sex[year].setdefault(name, row["Sex"])
+                    assert previous == row["Sex"] in ("Male", "Female")
                 assert row["Song"] in ("FALSE", "TRUE")
                 mark = Mark(
                     clock(row["Start"]),
