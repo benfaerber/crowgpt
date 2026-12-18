@@ -85,7 +85,7 @@ def ci(values):
     return np.quantile(values, [0.025, 0.975]).tolist()
 
 
-def pool(reports, draws):
+def pool(reports, draws, primary="random", target=0.5):
     budget = sum(c for c, h in draws)
     pred = {method: sum(h[method] for _, h in draws) / budget for method in draws[0][1]}
     out = {}
@@ -98,10 +98,10 @@ def pool(reports, draws):
         row.update(precision=row["correct"] / row["n"], ci=ci(x), change_ci=ci(x - pred["previous"]))
         out[method] = row
     out["passes"] = (
-        out["random"]["precision"] >= 0.5
-        and out["random"]["change_ci"][0] > 0
+        out[primary]["precision"] >= target
+        and out[primary]["change_ci"][0] > 0
         and all(
-            r["random"]["pair"]["rate"]["5"]["correct"] >= r["previous"]["pair"]["rate"]["5"]["correct"]
+            r[primary]["pair"]["rate"]["5"]["correct"] >= r["previous"]["pair"]["rate"]["5"]["correct"]
             for r in reports.values()
         )
     )

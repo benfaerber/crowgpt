@@ -1,0 +1,949 @@
+{
+  "A": {
+    "hours": 11.695071805833333,
+    "dates": 10,
+    "individual": 6649,
+    "changes": 1065,
+    "groups": 376,
+    "previous": {
+      "voice": {
+        "references": 7401,
+        "guesses": 40190,
+        "correct": 5251,
+        "ap": 0.4581694372122933,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 12,
+            "precision": 1.0,
+            "recall": 0.0016214025131738954,
+            "time": 12,
+            "separate": 12,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 58,
+            "precision": 0.9830508474576272,
+            "recall": 0.007836778813673827,
+            "time": 58,
+            "separate": 57,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 111,
+            "precision": 0.9487179487179487,
+            "recall": 0.014997973246858533,
+            "time": 111,
+            "separate": 110,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 222,
+            "precision": 0.9487179487179487,
+            "recall": 0.029995946493717066,
+            "time": 222,
+            "separate": 221,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 1441,
+        "guesses": 6383,
+        "correct": 493,
+        "ap": 0.14691313392992428,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.005551700208188758,
+            "time": 8,
+            "separate": 8,
+            "overlap": 0,
+            "mate_correct": 1,
+            "mate_proposals": 1
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 32,
+            "precision": 0.5423728813559322,
+            "recall": 0.02220680083275503,
+            "time": 37,
+            "separate": 32,
+            "overlap": 0,
+            "mate_correct": 4,
+            "mate_proposals": 6
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 62,
+            "precision": 0.5299145299145299,
+            "recall": 0.04302567661346287,
+            "time": 73,
+            "separate": 61,
+            "overlap": 1,
+            "mate_correct": 7,
+            "mate_proposals": 13
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 122,
+            "precision": 0.5213675213675214,
+            "recall": 0.08466342817487855,
+            "time": 141,
+            "separate": 121,
+            "overlap": 1,
+            "mate_correct": 16,
+            "mate_proposals": 33
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            317.177562,
+            3599.919396,
+            1585.225292,
+            10800.663417,
+            6599.911042,
+            6120.111729,
+            3781.261917,
+            3619.818875,
+            3588.169271,
+            2090.0
+          ],
+          "hits": [
+            0,
+            8,
+            38,
+            132,
+            101,
+            78,
+            62,
+            34,
+            22,
+            18
+          ]
+        },
+        "ci": [
+          0.4117647058823529,
+          0.7608695652173914
+        ],
+        "change_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "random": {
+      "voice": {
+        "references": 7401,
+        "guesses": 52667,
+        "correct": 5483,
+        "ap": 0.3987971158618243,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 10,
+            "precision": 0.8333333333333334,
+            "recall": 0.0013511687609782462,
+            "time": 10,
+            "separate": 10,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 54,
+            "precision": 0.9152542372881356,
+            "recall": 0.007296311309282529,
+            "time": 54,
+            "separate": 54,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 104,
+            "precision": 0.8888888888888888,
+            "recall": 0.014052155114173761,
+            "time": 104,
+            "separate": 104,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 211,
+            "precision": 0.9017094017094017,
+            "recall": 0.028509660856640993,
+            "time": 212,
+            "separate": 210,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 1441,
+        "guesses": 12622,
+        "correct": 385,
+        "ap": 0.07936645593850543,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.005551700208188758,
+            "time": 8,
+            "separate": 8,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 43,
+            "precision": 0.7288135593220338,
+            "recall": 0.029840388619014575,
+            "time": 45,
+            "separate": 43,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 66,
+            "precision": 0.5641025641025641,
+            "recall": 0.04580152671755725,
+            "time": 74,
+            "separate": 64,
+            "overlap": 2,
+            "mate_correct": 1,
+            "mate_proposals": 1
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 101,
+            "precision": 0.43162393162393164,
+            "recall": 0.07009021512838307,
+            "time": 134,
+            "separate": 95,
+            "overlap": 6,
+            "mate_correct": 6,
+            "mate_proposals": 9
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            317.177562,
+            3599.919396,
+            1585.225292,
+            10800.663417,
+            6599.911042,
+            6120.111729,
+            3781.261917,
+            3619.818875,
+            3588.169271,
+            2090.0
+          ],
+          "hits": [
+            0,
+            11,
+            35,
+            111,
+            64,
+            54,
+            54,
+            19,
+            18,
+            19
+          ]
+        },
+        "ci": [
+          0.5713736263736264,
+          0.8863636363636364
+        ],
+        "change_ci": [
+          -0.04920081967213113,
+          0.3392857142857143
+        ]
+      }
+    },
+    "natural": {
+      "voice": {
+        "references": 7401,
+        "guesses": 58252,
+        "correct": 5685,
+        "ap": 0.42506010528317106,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 9,
+            "precision": 0.75,
+            "recall": 0.0012160518848804217,
+            "time": 9,
+            "separate": 9,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 52,
+            "precision": 0.8813559322033898,
+            "recall": 0.0070260775570868805,
+            "time": 52,
+            "separate": 52,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 105,
+            "precision": 0.8974358974358975,
+            "recall": 0.014187271990271585,
+            "time": 105,
+            "separate": 105,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 214,
+            "precision": 0.9145299145299145,
+            "recall": 0.02891501148493447,
+            "time": 214,
+            "separate": 213,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 1441,
+        "guesses": 17989,
+        "correct": 485,
+        "ap": 0.10888651457698807,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 9,
+            "precision": 0.75,
+            "recall": 0.006245662734212352,
+            "time": 9,
+            "separate": 9,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 59,
+            "filled": 59,
+            "correct": 37,
+            "precision": 0.6271186440677966,
+            "recall": 0.025676613462873005,
+            "time": 38,
+            "separate": 37,
+            "overlap": 0,
+            "mate_correct": 1,
+            "mate_proposals": 2
+          },
+          "10": {
+            "n": 117,
+            "filled": 117,
+            "correct": 67,
+            "precision": 0.5726495726495726,
+            "recall": 0.046495489243580844,
+            "time": 72,
+            "separate": 63,
+            "overlap": 4,
+            "mate_correct": 5,
+            "mate_proposals": 12
+          },
+          "20": {
+            "n": 234,
+            "filled": 234,
+            "correct": 112,
+            "precision": 0.47863247863247865,
+            "recall": 0.0777238029146426,
+            "time": 132,
+            "separate": 101,
+            "overlap": 11,
+            "mate_correct": 13,
+            "mate_proposals": 32
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            317.177562,
+            3599.919396,
+            1585.225292,
+            10800.663417,
+            6599.911042,
+            6120.111729,
+            3781.261917,
+            3619.818875,
+            3588.169271,
+            2090.0
+          ],
+          "hits": [
+            0,
+            10,
+            38,
+            135,
+            78,
+            73,
+            68,
+            39,
+            25,
+            19
+          ]
+        },
+        "ci": [
+          0.52,
+          0.8
+        ],
+        "change_ci": [
+          -0.10204081632653061,
+          0.28205128205128205
+        ]
+      }
+    }
+  },
+  "B": {
+    "hours": 11.555729062222222,
+    "dates": 8,
+    "individual": 1829,
+    "changes": 208,
+    "groups": 122,
+    "previous": {
+      "voice": {
+        "references": 2073,
+        "guesses": 10283,
+        "correct": 1492,
+        "ap": 0.5146925503562435,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 12,
+            "precision": 1.0,
+            "recall": 0.005788712011577424,
+            "time": 12,
+            "separate": 12,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 54,
+            "precision": 0.9310344827586207,
+            "recall": 0.02604920405209841,
+            "time": 55,
+            "separate": 54,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 109,
+            "precision": 0.9396551724137931,
+            "recall": 0.052580800771828265,
+            "time": 110,
+            "separate": 109,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 207,
+            "precision": 0.8922413793103449,
+            "recall": 0.09985528219971057,
+            "time": 208,
+            "separate": 205,
+            "overlap": 2,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 330,
+        "guesses": 1451,
+        "correct": 137,
+        "ap": 0.17300344015095867,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 7,
+            "precision": 0.5833333333333334,
+            "recall": 0.021212121212121213,
+            "time": 9,
+            "separate": 7,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 1
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 32,
+            "precision": 0.5517241379310345,
+            "recall": 0.09696969696969697,
+            "time": 37,
+            "separate": 32,
+            "overlap": 0,
+            "mate_correct": 1,
+            "mate_proposals": 8
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 49,
+            "precision": 0.4224137931034483,
+            "recall": 0.1484848484848485,
+            "time": 63,
+            "separate": 40,
+            "overlap": 9,
+            "mate_correct": 1,
+            "mate_proposals": 10
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 82,
+            "precision": 0.35344827586206895,
+            "recall": 0.24848484848484848,
+            "time": 105,
+            "separate": 52,
+            "overlap": 30,
+            "mate_correct": 5,
+            "mate_proposals": 20
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            2100.000021,
+            4800.114792,
+            6330.471833,
+            5640.086062,
+            7620.052146,
+            6295.328562,
+            4968.996312,
+            3845.574896
+          ],
+          "hits": [
+            7,
+            11,
+            10,
+            20,
+            31,
+            18,
+            28,
+            12
+          ]
+        },
+        "ci": [
+          0.42857142857142855,
+          0.6721311475409836
+        ],
+        "change_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "random": {
+      "voice": {
+        "references": 2073,
+        "guesses": 14712,
+        "correct": 1610,
+        "ap": 0.42541417591322506,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 11,
+            "precision": 0.9166666666666666,
+            "recall": 0.005306319343945972,
+            "time": 11,
+            "separate": 11,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 47,
+            "precision": 0.8103448275862069,
+            "recall": 0.022672455378678243,
+            "time": 47,
+            "separate": 47,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 91,
+            "precision": 0.7844827586206896,
+            "recall": 0.04389773275446213,
+            "time": 91,
+            "separate": 90,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 177,
+            "precision": 0.7629310344827587,
+            "recall": 0.085383502170767,
+            "time": 177,
+            "separate": 170,
+            "overlap": 7,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 330,
+        "guesses": 4549,
+        "correct": 176,
+        "ap": 0.13792074458924902,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 6,
+            "precision": 0.5,
+            "recall": 0.01818181818181818,
+            "time": 6,
+            "separate": 6,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 4
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 29,
+            "precision": 0.5,
+            "recall": 0.08787878787878788,
+            "time": 31,
+            "separate": 27,
+            "overlap": 2,
+            "mate_correct": 1,
+            "mate_proposals": 17
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 39,
+            "precision": 0.33620689655172414,
+            "recall": 0.11818181818181818,
+            "time": 43,
+            "separate": 36,
+            "overlap": 3,
+            "mate_correct": 1,
+            "mate_proposals": 32
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 62,
+            "precision": 0.2672413793103448,
+            "recall": 0.18787878787878787,
+            "time": 68,
+            "separate": 55,
+            "overlap": 7,
+            "mate_correct": 4,
+            "mate_proposals": 63
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            2100.000021,
+            4800.114792,
+            6330.471833,
+            5640.086062,
+            7620.052146,
+            6295.328562,
+            4968.996312,
+            3845.574896
+          ],
+          "hits": [
+            12,
+            6,
+            12,
+            19,
+            49,
+            25,
+            45,
+            8
+          ]
+        },
+        "ci": [
+          0.2549019607843137,
+          0.5892857142857143
+        ],
+        "change_ci": [
+          -0.37037037037037035,
+          0.14285714285714285
+        ]
+      }
+    },
+    "natural": {
+      "voice": {
+        "references": 2073,
+        "guesses": 19435,
+        "correct": 1643,
+        "ap": 0.42793650705873293,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 12,
+            "precision": 1.0,
+            "recall": 0.005788712011577424,
+            "time": 12,
+            "separate": 12,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 49,
+            "precision": 0.8448275862068966,
+            "recall": 0.02363724071394115,
+            "time": 49,
+            "separate": 49,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 86,
+            "precision": 0.7413793103448276,
+            "recall": 0.04148576941630487,
+            "time": 86,
+            "separate": 86,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 160,
+            "precision": 0.6896551724137931,
+            "recall": 0.07718282682103232,
+            "time": 160,
+            "separate": 159,
+            "overlap": 1,
+            "mate_correct": 0,
+            "mate_proposals": 0
+          }
+        }
+      },
+      "pair": {
+        "references": 330,
+        "guesses": 5994,
+        "correct": 170,
+        "ap": 0.17483104070025665,
+        "rate": {
+          "1": {
+            "n": 12,
+            "filled": 12,
+            "correct": 11,
+            "precision": 0.9166666666666666,
+            "recall": 0.03333333333333333,
+            "time": 11,
+            "separate": 11,
+            "overlap": 0,
+            "mate_correct": 0,
+            "mate_proposals": 1
+          },
+          "5": {
+            "n": 58,
+            "filled": 58,
+            "correct": 33,
+            "precision": 0.5689655172413793,
+            "recall": 0.1,
+            "time": 33,
+            "separate": 33,
+            "overlap": 0,
+            "mate_correct": 2,
+            "mate_proposals": 12
+          },
+          "10": {
+            "n": 116,
+            "filled": 116,
+            "correct": 48,
+            "precision": 0.41379310344827586,
+            "recall": 0.14545454545454545,
+            "time": 50,
+            "separate": 47,
+            "overlap": 1,
+            "mate_correct": 3,
+            "mate_proposals": 23
+          },
+          "20": {
+            "n": 232,
+            "filled": 232,
+            "correct": 67,
+            "precision": 0.28879310344827586,
+            "recall": 0.20303030303030303,
+            "time": 74,
+            "separate": 62,
+            "overlap": 5,
+            "mate_correct": 5,
+            "mate_proposals": 48
+          }
+        },
+        "days": {
+          "duration_seconds": [
+            2100.000021,
+            4800.114792,
+            6330.471833,
+            5640.086062,
+            7620.052146,
+            6295.328562,
+            4968.996312,
+            3845.574896
+          ],
+          "hits": [
+            9,
+            8,
+            10,
+            23,
+            47,
+            26,
+            40,
+            7
+          ]
+        },
+        "ci": [
+          0.32653061224489793,
+          0.7457694377185902
+        ],
+        "change_ci": [
+          -0.2692307692307692,
+          0.2982521602513746
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "previous": {
+      "n": 117,
+      "correct": 64,
+      "time": 74,
+      "separate": 64,
+      "overlap": 0,
+      "mate_correct": 5,
+      "mate_proposals": 14,
+      "precision": 0.5470085470085471,
+      "ci": [
+        0.45535714285714285,
+        0.6666666666666666
+      ],
+      "change_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "n": 117,
+      "correct": 72,
+      "time": 76,
+      "separate": 70,
+      "overlap": 2,
+      "mate_correct": 1,
+      "mate_proposals": 17,
+      "precision": 0.6153846153846154,
+      "ci": [
+        0.4623630553864881,
+        0.6930783406807832
+      ],
+      "change_ci": [
+        -0.1414165237278445,
+        0.1923148148148148
+      ]
+    },
+    "natural": {
+      "n": 117,
+      "correct": 70,
+      "time": 71,
+      "separate": 70,
+      "overlap": 0,
+      "mate_correct": 3,
+      "mate_proposals": 14,
+      "precision": 0.5982905982905983,
+      "ci": [
+        0.4838709677419355,
+        0.7265625
+      ],
+      "change_ci": [
+        -0.11965811965811968,
+        0.23484848484848486
+      ]
+    },
+    "passes": false
+  }
+}
