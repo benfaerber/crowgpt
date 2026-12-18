@@ -14,6 +14,15 @@ semitones lower (95% interval 0.43 to 0.88, 229 people), in archive A
 because that cut used seven measures at once and only two groups passed. This
 is the answer to the question that started the experiment.
 
+**Added 2026-12-18: the coast's pitch does not hold up.** Of the five places,
+four hold on four other estimates of pitch (the West, Florida, the far
+Northeast and Appalachia, and the inland Southeast with them). The Pacific
+Northwest coast does not. Its 1.35 semitones above the West is what the pitch
+meter reads, and a second estimate of harmonic spacing puts it level with the
+West (−0.3 to +0.2). On the coast the two estimates agree on only half the
+calls. See [0345, "The coast's pitch"](../0345-regional-raspiness/README.md).
+Every coast figure below is the meter's and should be read with that doubt.
+
 [Plan](PLAN.md) · [Second-stage plan](PLAN-2.md) · [Results](results.json) ·
 [Unplanned look](exploratory.json) · [Seven pieces](second.json) ·
 [Six pieces](second-6.json) · [Coast on the hand-drawn regions](handdrawn.json) ·
