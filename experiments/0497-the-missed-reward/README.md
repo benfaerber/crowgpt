@@ -14,7 +14,7 @@ after seeing that contrast.
 ## Same files, changing decisions
 
 For listener 5, four speaker labels with ten DC filenames
-each always paid for waiting. Another four labels entered
+each always allowed food for waiting. Four other labels entered
 the reversal session with the opposite rule. The next
 morning all 80 DC files were eligible for reward again.
 The bird could end a trial early or wait. Here are
@@ -69,16 +69,20 @@ this listener was picked because of the outcome.
 
 ## Could the bird find out?
 
-Only **six** former exception files earned a logged reward
-on return, eight rewards altogether. In six cases with a
+Only **six** former exception files had a positive reward flag
+on return, eight flags altogether. In six cases with a
 later presentation of that exact file, the next one
 brought five interruptions. The next different DC file
 from that voice was interrupted 7/8 times. For the stable
-files, all 40 had a reward and there were two interruptions
-on 90 next presentations after a reward. The program did
+files, all 40 had a positive flag and there were two interruptions
+on 90 next presentations after such a flag. The program did
 not log a positive outcome on an interrupted trial. A
 strategy of interrupting thus left few opportunities to
-discover the change. Other kinds of feedback are unknown.
+discover the change. All eight waits on former exceptions
+on return had a positive reward flag. One of 128 waits on
+stable files did not. A peck during feeder access can clear
+this flag. See [0507](../0507-eligible-without-food/) for
+the timing check and limits of this measure.
 
 The other type of call, Te, offers a sharp qualification.
 The same bird interrupted **276/282** added Te trials

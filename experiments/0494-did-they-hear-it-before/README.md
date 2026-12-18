@@ -44,8 +44,9 @@ reversed stimuli. Novelty can be checked more strictly.
   a distinct animal or waveform.
 * Correctness and assigned contingency agree with the
   interruption flag. The reward flag is off on **466**
-  eligible waits. Preserve the distinction between the
-  assignment and feedback. Also preserve 52 recorded
+  eligible waits. A peck during feeder access can clear
+  this flag. See [0507](../0507-eligible-without-food/)
+  before drawing any inference about missing feedback. Also preserve 52 recorded
   interruptions with times over six seconds. No additional
   duration filter. Check against all **70/70** rows for
   17,450 selected trials in the decision summary.
@@ -60,7 +61,7 @@ reversed stimuli. Novelty can be checked more strictly.
 Listener 1 has **1,805 starts** under the reversal design
 three days before the selected 2,005. All 160 basenames
 match with the same assignments, including all 80 added
-files. The log records rewards on 91 of 175 eligible waits
+files. The reward flag was on for 91 of 175 eligible waits
 in that earlier session. For listener 3 the first logged
 control has 565 starts six days before the selected 336.
 All 135 filenames in the selected session, including the
