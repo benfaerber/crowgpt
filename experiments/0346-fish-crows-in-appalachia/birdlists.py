@@ -57,14 +57,14 @@ class Checklists:
         names = np.array([self.names.get(c, False) for c in lists])
         return on_disk, complete, names
 
-    def kind(self, cells):
-        return np.array([self._kind(self.tally.get(tuple(int(v) for v in c))) for c in cells])
+    def kind(self, cells, fewest=FEWEST_LISTS):
+        return np.array([self._kind(self.tally.get(tuple(int(v) for v in c)), fewest) for c in cells])
 
     @staticmethod
-    def _kind(found):
+    def _kind(found, fewest):
         if found and found["naming"]:
             return "country"
-        if found and found["complete"] >= FEWEST_LISTS:
+        if found and found["complete"] >= fewest:
             return "clear"
         return "unknown"
 

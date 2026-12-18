@@ -1,0 +1,196 @@
+{
+ "refused_for_a_fish_crow_by_what_the_lists_say": {
+  "patch, clear": {
+   "recordings": 355,
+   "refused_for_a_fish_crow": 16,
+   "share": 0.0451
+  },
+  "patch, country": {
+   "recordings": 2075,
+   "refused_for_a_fish_crow": 201,
+   "share": 0.0969
+  },
+  "patch, unknown": {
+   "recordings": 314,
+   "refused_for_a_fish_crow": 18,
+   "share": 0.0573
+  },
+  "around, clear": {
+   "recordings": 2498,
+   "refused_for_a_fish_crow": 15,
+   "share": 0.006
+  },
+  "around, country": {
+   "recordings": 3403,
+   "refused_for_a_fish_crow": 286,
+   "share": 0.084
+  },
+  "around, unknown": {
+   "recordings": 990,
+   "refused_for_a_fish_crow": 19,
+   "share": 0.0192
+  }
+ },
+ "people_in_clear_hexagons_by_state": {
+  "patch": {
+   "Ohio": 44,
+   "Pennsylvania": 40,
+   "Kentucky": 14,
+   "Indiana": 9,
+   "West Virginia": 5,
+   "Illinois": 3,
+   "New York": 1
+  },
+  "around": {
+   "Texas": 109,
+   "Ontario": 76,
+   "Wisconsin": 48,
+   "Illinois": 42,
+   "Minnesota": 42,
+   "Florida": 41,
+   "Michigan": 18,
+   "Iowa": 7
+  }
+ },
+ "stricter_clear": {
+  "10 or more complete lists": {
+   "clear_hexagons_in_the_patch": 7,
+   "contrast": {
+    "A": {
+     "people": [
+      86,
+      274
+     ],
+     "gap": 0.655,
+     "low": 0.176,
+     "high": 1.077
+    },
+    "B": {
+     "people": [
+      29,
+      140
+     ],
+     "gap": 0.78,
+     "low": 0.034,
+     "high": 1.525
+    },
+    "both": {
+     "people": [
+      113,
+      396
+     ],
+     "gap": 0.691,
+     "low": 0.302,
+     "high": 1.057
+    }
+   }
+  },
+  "20 or more complete lists": {
+   "clear_hexagons_in_the_patch": 2,
+   "contrast": {
+    "A": {
+     "people": [
+      27,
+      195
+     ],
+     "gap": 0.691,
+     "low": -0.434,
+     "high": 1.591
+    },
+    "B": {
+     "people": [
+      5,
+      90
+     ],
+     "gap": 1.284,
+     "low": 0.292,
+     "high": 2.322
+    },
+    "both": {
+     "people": [
+      32,
+      273
+     ],
+     "gap": 0.836,
+     "low": -0.141,
+     "high": 1.616
+    }
+   }
+  },
+  "40 or more complete lists": {
+   "clear_hexagons_in_the_patch": 1,
+   "contrast": {
+    "A": {
+     "people": [
+      23,
+      63
+     ],
+     "gap": 0.47,
+     "low": -0.806,
+     "high": 1.525
+    },
+    "B": {
+     "people": [
+      4,
+      35
+     ],
+     "gap": null
+    },
+    "both": {
+     "people": [
+      27,
+      94
+     ],
+     "gap": 0.604,
+     "low": -0.513,
+     "high": 1.499
+    }
+   }
+  },
+  "Ohio, Kentucky, Indiana and West Virginia against everything around the patch": {
+   "A": {
+    "people": [
+     96,
+     933
+    ],
+    "gap": 0.644,
+    "low": 0.193,
+    "high": 1.041
+   },
+   "B": {
+    "people": [
+     36,
+     522
+    ],
+    "gap": 0.353,
+    "low": -0.317,
+    "high": 0.985
+   },
+   "both": {
+    "people": [
+     127,
+     1407
+    ],
+    "gap": 0.522,
+    "low": 0.156,
+    "high": 0.88
+   }
+  }
+ },
+ "fish_crow_pitch": {
+  "fish_crow_hz_10th_50th_90th": [
+   330,
+   405,
+   695
+  ],
+  "american_crow_hz_10th_50th_90th": [
+   586,
+   658,
+   723
+  ],
+  "fish_crow_people_below_every_american_crow_person": 31,
+  "fish_crow_people_above_the_american_median": 5,
+  "fish_crow_people": 40,
+  "recordings_with_both_species_measured": 1
+ }
+}
