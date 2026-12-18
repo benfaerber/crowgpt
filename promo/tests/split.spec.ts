@@ -26,7 +26,22 @@ test("the accents page draws its map and says what a hexagon holds", async ({ pa
   await expect(page.locator(".accent-hex").first()).toBeVisible();
   await page.locator(".accent-hex").first().hover();
   await expect(page.locator(".accent-tip")).toContainText("Hz");
-  await expect(page.locator(".range-row[data-voice]")).toHaveCount(6);
+  await expect(page.locator(".range-row[data-tone]")).toHaveCount(6);
   await page.locator("#accent-ranges-toggle").click();
   await expect(page.locator("#accent-ranges-table tbody tr")).toHaveCount(6);
+});
+
+test("pressing a place on the accents map lights only its hexagons", async ({ page }) => {
+  await page.goto("/accents.html");
+  await expect(page.locator(".accent-place")).toHaveCount(6);
+  const florida = page.locator('.accent-place[data-place="florida"]');
+  await florida.click();
+  await page.mouse.move(0, 0);
+  await expect(florida).toHaveAttribute("aria-pressed", "true");
+  const lit = await page.locator(".accent-hex:not(.is-dim)").count();
+  expect(lit).toBeGreaterThan(0);
+  expect(lit).toBeLessThan(await page.locator(".accent-hex").count());
+  await florida.click();
+  await page.mouse.move(0, 0);
+  await expect(page.locator(".accent-hex.is-dim")).toHaveCount(0);
 });

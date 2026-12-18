@@ -416,7 +416,7 @@
       "value": 7,
       "text": "7%",
       "about": "Share of the pitch differences between recordists that the place of recording accounts for, on places left out of the fitting",
-      "source": "experiments/0331-regional-voices/results.json · skill of the borderless map for pitch (0.071, 0.043 to 0.101)"
+      "source": "experiments/0344-pitch-regions/results.json · skill of the borderless map on pitch alone, left-out places (0.068, 0.040 to 0.098)"
     },
     "accent.lower.share": {
       "value": 69,
@@ -429,6 +429,126 @@
       "text": "1.7",
       "about": "Median difference in pitch, in semitones, between two recordists on the same side of the continent",
       "source": "tools/build_accents.py (Overlap.typical_difference), from experiment 0331's cached measurements"
+    },
+    "accent.florida.gap": {
+      "value": 0.65,
+      "text": "0.65",
+      "about": "How many semitones lower Florida's recordists are than the rest of the East, one average per person",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py (A −0.69, B −0.62)"
+    },
+    "accent.florida.low": {
+      "value": 0.43,
+      "text": "0.43",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.florida.high": {
+      "value": 0.88,
+      "text": "0.88",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.florida.people": {
+      "value": 229,
+      "text": "229",
+      "about": "Recordists in Florida",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.florida.hz": {
+      "value": 631,
+      "text": "631",
+      "about": "Average pitch of Florida's recordists, in hertz",
+      "source": "tools/build_accents.py (Places.rows), from experiment 0331's cached measurements"
+    },
+    "accent.northeast.gap": {
+      "value": 0.64,
+      "text": "0.64",
+      "about": "How many semitones lower recordists in New England, Quebec and the Maritimes are than the rest of the East",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py (A −0.66, B −0.55)"
+    },
+    "accent.northeast.low": {
+      "value": 0.42,
+      "text": "0.42",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.northeast.high": {
+      "value": 0.86,
+      "text": "0.86",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.northeast.people": {
+      "value": 435,
+      "text": "435",
+      "about": "Recordists in New England, Quebec and the Maritimes",
+      "source": "experiments/0344-pitch-regions/results.json · places picked by eye, both archives pooled, conditions removed; checked by tools/build_accents.py"
+    },
+    "accent.northeast.hz": {
+      "value": 634,
+      "text": "634",
+      "about": "Average pitch of those recordists, in hertz",
+      "source": "tools/build_accents.py (Places.rows), from experiment 0331's cached measurements"
+    },
+    "accent.appalachia.gap": {
+      "value": 0.67,
+      "text": "0.67",
+      "about": "How many semitones higher the Appalachian and mid-Atlantic piece is than the places it touches",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py (A +0.73, B +0.65)"
+    },
+    "accent.appalachia.low": {
+      "value": 0.5,
+      "text": "0.50",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+    },
+    "accent.appalachia.high": {
+      "value": 0.85,
+      "text": "0.85",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+    },
+    "accent.appalachia.people": {
+      "value": 627,
+      "text": "627",
+      "about": "Recordists in the Appalachian and mid-Atlantic piece",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+    },
+    "accent.appalachia.hz": {
+      "value": 679,
+      "text": "679",
+      "about": "Average pitch of those recordists, in hertz",
+      "source": "tools/build_accents.py (Places.rows), from experiment 0331's cached measurements"
+    },
+    "accent.coast.gap": {
+      "value": 1.19,
+      "text": "1.19",
+      "about": "How many semitones higher the Pacific Northwest coast is than the West it touches",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py (A +1.25, B +1.11)"
+    },
+    "accent.coast.low": {
+      "value": 0.78,
+      "text": "0.78",
+      "about": "Lower end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+    },
+    "accent.coast.high": {
+      "value": 1.57,
+      "text": "1.57",
+      "about": "Upper end of that gap's 95% interval",
+      "source": "experiments/0344-pitch-regions/second-6.json · the piece against its neighbours, both archives pooled; checked by tools/build_accents.py"
+    },
+    "accent.coast.hz": {
+      "value": 654,
+      "text": "654",
+      "about": "Average pitch of recordists on the Pacific Northwest coast, in hertz",
+      "source": "tools/build_accents.py (Places.rows), from experiment 0331's cached measurements"
+    },
+    "accent.across.share": {
+      "value": 5,
+      "text": "5%",
+      "about": "Share of the pitch differences between one archive's own recordists that a five-piece map cut from the other archive accounts for; the smaller of the two directions",
+      "source": "experiments/0344-pitch-regions/second-6.json · across archives, five groups: cut from A and scored on B 0.048 (0.015 to 0.084), cut from B and scored on A 0.054 (0.024 to 0.083); checked by tools/build_accents.py"
     }
   }
 }

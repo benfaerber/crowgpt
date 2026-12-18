@@ -4,16 +4,19 @@
  */
 
 import { AccentMap } from "./accent-map";
-import { RegionRanges } from "./accent-ranges";
+import { PlaceRanges } from "./accent-ranges";
 
 new AccentMap({
+  figure: document.querySelector("#accent-map-figure"),
+  sky: document.querySelector("#accent-sky"),
   map: document.querySelector("#accent-map"),
   scale: document.querySelector("#accent-scale"),
   table: document.querySelector("#accent-map-table"),
   toggle: document.querySelector("#accent-map-toggle"),
+  crow: document.querySelector("#accent-crow"),
 }).render();
 
-new RegionRanges({
+new PlaceRanges({
   chart: document.querySelector("#accent-ranges"),
   legend: document.querySelector("#accent-ranges-legend"),
   table: document.querySelector("#accent-ranges-table"),

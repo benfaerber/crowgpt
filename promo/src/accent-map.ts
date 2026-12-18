@@ -1,29 +1,26 @@
 /**
  * The map on the Accents page: how high crows caw, hexagon by hexagon.
  *
- * Pitch is a polarity, lower or higher than the continent's average, so the
- * colour runs from one hue through a neutral middle to the other and stops
- * growing at FULL semitones either way. The page's two series colours are the
- * poles, which keeps the western voice the same colour here and in the chart
- * below it.
+ * Pitch has no borders worth drawing (experiment 0344), so the map draws none.
+ * What it names are places: a handful of areas that sound lower or higher than
+ * what surrounds them. Pointing at a hexagon lights up the place it belongs
+ * to, pressing a place keeps it lit, and the crow flies over to whichever one
+ * was pressed.
  *
  * Everything a hexagon says on hover it also says to a keyboard (tab to the
  * map, then the arrow keys) and in the table behind the toggle.
  */
 
-import { ACCENTS, Hexagon, VOICE_NAMES, Voice, grouped } from "./accents";
+import { ACCENTS, Hexagon, Place, SCALE_ENDS, TONE_SHORT, grouped, pitchColour, semitonesFrom } from "./accents";
 import { el } from "./dom";
+import { Perch, PerchingCrow } from "./perching-crow";
 
 const SVG = "http://www.w3.org/2000/svg";
-const FULL = 1.2;
 const GAP_KM = 7;
+const SOFT_KM = 13;
 const START = "Utah";
-
-const LABELS: { voice: Voice; text: string; x: number; y: number }[] = [
-  { voice: "west", text: VOICE_NAMES.west, x: -2450, y: 540 },
-  { voice: "east", text: VOICE_NAMES.east, x: 2440, y: 470 },
-  { voice: "coast", text: "Northwest coast", x: -2640, y: -1960 },
-];
+const WIRE = { across: 0.9, down: 0.885 };
+const FEET_PX = { inset: 26, sink: 5 };
 
 const MOVES: Record<string, [number, number]> = {
   ArrowLeft: [-1, 0],
@@ -33,10 +30,13 @@ const MOVES: Record<string, [number, number]> = {
 };
 
 interface Targets {
+  figure: Element | null;
+  sky: Element | null;
   map: Element | null;
   scale: Element | null;
   table: Element | null;
   toggle: Element | null;
+  crow: Element | null;
 }
 
 function shape(tag: string, attrs: Record<string, string>): SVGElement {
@@ -45,32 +45,32 @@ function shape(tag: string, attrs: Record<string, string>): SVGElement {
   return node;
 }
 
-function hertz(shift: number): number {
-  return Math.round(ACCENTS.average * 2 ** (shift / 12));
-}
-
-function colour(shift: number): string {
-  const share = Math.min(1, Math.abs(shift) / FULL) * 100;
-  const pole = shift < 0 ? "--accent-low" : "--accent-high";
-  return `color-mix(in oklab, var(${pole}) ${share.toFixed(0)}%, var(--accent-mid))`;
-}
-
 export class AccentMap {
+  private readonly figure: HTMLElement | null;
+  private readonly sky: HTMLElement | null;
   private readonly map: HTMLElement | null;
   private readonly scale: HTMLElement | null;
   private readonly table: HTMLElement | null;
   private readonly toggle: HTMLButtonElement | null;
+  private readonly crow: PerchingCrow | null;
   private readonly hexagons = ACCENTS.hexagons;
+  private readonly places = new Map(ACCENTS.places.map((place) => [place.key, place]));
   private readonly cells: SVGElement[] = [];
+  private readonly buttons = new Map<string, HTMLButtonElement>();
   private readonly tip = el("div", { className: "accent-tip", attrs: { role: "status" } });
   private readonly ring = shape("polygon", { class: "accent-ring" });
-  private active = Math.max(0, this.hexagons.findIndex((h) => h.place.startsWith(START)));
+  private active = Math.max(0, this.hexagons.findIndex((h) => h.where.startsWith(START)));
+  private pinned: string | null = null;
+  private lit: string | null = null;
 
   constructor(targets: Targets) {
+    this.figure = targets.figure as HTMLElement | null;
+    this.sky = targets.sky as HTMLElement | null;
     this.map = targets.map as HTMLElement | null;
     this.scale = targets.scale as HTMLElement | null;
     this.table = targets.table as HTMLElement | null;
     this.toggle = targets.toggle as HTMLButtonElement | null;
+    this.crow = targets.crow ? new PerchingCrow(targets.crow as HTMLElement) : null;
   }
 
   render(): void {
@@ -79,6 +79,8 @@ export class AccentMap {
     this.renderMap();
     this.renderTable();
     this.wireToggle();
+    this.crow?.settle(this.perch());
+    if (this.figure) new ResizeObserver(() => this.crow?.settle(this.perch())).observe(this.figure);
   }
 
   private renderScale(): void {
@@ -90,9 +92,9 @@ export class AccentMap {
       el(
         "span",
         { className: "accent-scale-ticks" },
-        tick(`${hertz(-FULL)} Hz or lower`),
+        tick(`${SCALE_ENDS.low} Hz or lower`),
         tick(`${ACCENTS.average} Hz, the average`, "accent-scale-tick-mid"),
-        tick(`${hertz(FULL)} Hz or higher`, "accent-scale-tick-end"),
+        tick(`${SCALE_ENDS.high} Hz or higher`, "accent-scale-tick-end"),
       ),
     );
   }
@@ -112,22 +114,16 @@ export class AccentMap {
     this.hexagons.forEach((hexagon, index) => {
       const cell = shape("polygon", {
         class: "accent-hex",
-        points: this.corners(hexagon, ACCENTS.size - GAP_KM),
+        points: this.corners(hexagon, ACCENTS.size - GAP_KM - SOFT_KM),
         "data-index": String(index),
       });
-      cell.style.fill = colour(hexagon.shift);
+      cell.style.color = pitchColour(hexagon.shift);
       this.cells.push(cell);
       svg.append(cell);
     });
     svg.append(this.ring);
 
-    const labels = LABELS.map(({ voice, text, x, y }) => {
-      const label = el("span", { className: "accent-label", text, attrs: { "data-voice": voice } });
-      label.style.left = `${this.across(x)}%`;
-      label.style.top = `${this.down(y)}%`;
-      return label;
-    });
-
+    const names = el("div", { className: "accent-places" }, ...ACCENTS.places.map((p) => this.button(p)));
     const canvas = this.map!;
     canvas.tabIndex = 0;
     canvas.setAttribute("role", "group");
@@ -135,14 +131,95 @@ export class AccentMap {
       "aria-label",
       "Map of crow call pitch across North America. Arrow keys move between hexagons.",
     );
-    canvas.replaceChildren(svg, ...labels, this.tip);
+    canvas.replaceChildren(svg, names, this.tip);
 
     svg.addEventListener("pointermove", (event) => this.point(event));
     svg.addEventListener("pointerdown", (event) => this.point(event));
-    canvas.addEventListener("pointerleave", () => this.hide());
+    svg.addEventListener("pointerleave", () => this.hide());
     canvas.addEventListener("focus", () => canvas.matches(":focus-visible") && this.show(this.active));
     canvas.addEventListener("blur", () => this.hide());
-    canvas.addEventListener("keydown", (event) => this.step(event));
+    canvas.addEventListener("keydown", (event) => event.target === canvas && this.step(event));
+  }
+
+  private button(place: Place): HTMLButtonElement {
+    const swatch = el("span", { className: "accent-place-swatch" });
+    swatch.style.background = pitchColour(semitonesFrom(place.mean));
+    const button = el(
+      "button",
+      {
+        className: "accent-place",
+        attrs: {
+          type: "button",
+          "aria-pressed": "false",
+          "aria-label": `${place.name}, ${place.mean} hertz. Show its hexagons.`,
+          "data-place": place.key,
+        },
+      },
+      swatch,
+      el(
+        "span",
+        { className: "accent-place-text" },
+        el("strong", { text: place.short }),
+        el("span", { text: `${place.mean} Hz · ${TONE_SHORT[place.tone]}` }),
+      ),
+    ) as HTMLButtonElement;
+    button.style.left = `${this.across(place.x)}%`;
+    button.style.top = `${this.down(place.y)}%`;
+    button.addEventListener("click", () => this.pin(place.key));
+    button.addEventListener("pointerenter", () => this.light(place.key));
+    button.addEventListener("pointerleave", () => this.light(null));
+    button.addEventListener("focus", () => this.light(place.key));
+    button.addEventListener("blur", () => this.light(null));
+    this.buttons.set(place.key, button);
+    return button;
+  }
+
+  private pin(key: string): void {
+    this.pinned = this.pinned === key ? null : key;
+    this.paint();
+    this.crow?.flyTo(this.perch(), this.pinned !== null);
+  }
+
+  private light(key: string | null): void {
+    this.lit = key;
+    this.paint();
+  }
+
+  private paint(): void {
+    const key = this.lit ?? this.pinned;
+    this.cells.forEach((cell, index) =>
+      cell.classList.toggle("is-dim", key !== null && this.hexagons[index].place !== key),
+    );
+    for (const [place, button] of this.buttons) {
+      button.setAttribute("aria-pressed", String(this.pinned === place));
+      button.classList.toggle("is-lit", key === place);
+    }
+  }
+
+  /**
+   * Where the crow's feet go: the pressed place's label, or the wire when
+   * nothing is pressed. On a phone the labels stack under the map with no room
+   * above them, so it stays on the wire and caws from there.
+   */
+  private perch(): Perch {
+    const stage = this.figure?.getBoundingClientRect();
+    const button = this.pinned ? this.buttons.get(this.pinned) : undefined;
+    if (!stage) return { x: 0, y: 0, facing: "left" };
+    if (!button || getComputedStyle(button).position === "static") {
+      const sky = (this.sky ?? this.figure!).getBoundingClientRect();
+      return {
+        x: sky.left - stage.left + sky.width * WIRE.across,
+        y: sky.top - stage.top + sky.height * WIRE.down,
+        facing: "left",
+      };
+    }
+    const box = button.getBoundingClientRect();
+    const onLeft = box.left + box.width / 2 < stage.left + stage.width / 2;
+    return {
+      x: (onLeft ? box.left + FEET_PX.inset : box.right - FEET_PX.inset) - stage.left,
+      y: box.top - stage.top + FEET_PX.sink,
+      facing: onLeft ? "right" : "left",
+    };
   }
 
   private corners(hexagon: Hexagon, radius: number): string {
@@ -195,20 +272,27 @@ export class AccentMap {
     this.ring.setAttribute("points", this.corners(hexagon, ACCENTS.size - GAP_KM));
     this.ring.style.display = "block";
     this.tip.replaceChildren(
-      el("strong", { text: hexagon.place }),
+      el("strong", { text: hexagon.where }),
       el("span", { className: "accent-tip-value", text: `${hexagon.hz} Hz` }),
-      el("span", { text: `${VOICE_NAMES[hexagon.voice]} · ${this.recordists(hexagon.people)}` }),
+      el("span", { text: `${this.placeName(hexagon)} · ${this.recordists(hexagon.people)}` }),
     );
     const x = this.across(hexagon.x);
+    const svg = this.cells[index].ownerSVGElement!;
     this.tip.style.left = `${x}%`;
-    this.tip.style.top = `${this.down(hexagon.y - ACCENTS.size)}%`;
+    this.tip.style.top = `${(this.down(hexagon.y - ACCENTS.size) / 100) * svg.clientHeight}px`;
     this.tip.dataset.side = x > 70 ? "left" : x < 30 ? "right" : "middle";
     this.tip.dataset.open = "true";
+    this.light(hexagon.place);
   }
 
   private hide(): void {
     this.ring.style.display = "none";
     delete this.tip.dataset.open;
+    this.light(null);
+  }
+
+  private placeName(hexagon: Hexagon): string {
+    return this.places.get(hexagon.place)?.name ?? "";
   }
 
   private recordists(people: number): string {
@@ -218,7 +302,7 @@ export class AccentMap {
   private renderTable(): void {
     if (!this.table) return;
     const head = el("tr");
-    for (const name of ["Place", "Voice", "Pitch", "Recordists"]) {
+    for (const name of ["Hexagon", "Place", "Pitch", "Recordists"]) {
       head.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const body = el("tbody");
@@ -227,8 +311,8 @@ export class AccentMap {
         el(
           "tr",
           {},
-          el("th", { text: hexagon.place, attrs: { scope: "row" } }),
-          el("td", { text: VOICE_NAMES[hexagon.voice] }),
+          el("th", { text: hexagon.where, attrs: { scope: "row" } }),
+          el("td", { text: this.placeName(hexagon) }),
           el("td", { text: `${hexagon.hz} Hz` }),
           el("td", { text: grouped(hexagon.people) }),
         ),

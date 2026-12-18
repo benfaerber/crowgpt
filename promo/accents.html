@@ -64,88 +64,124 @@
           other, and nothing here can show that yet.
         </p>
 
-        <figure class="figure" id="accent-map-figure">
-          <figcaption class="figure-head">
-            <span class="figure-title">How high crows caw, place by place</span>
-            <span class="figure-sub"
+        <figure class="accent-window" id="accent-map-figure">
+          <figcaption class="accent-sky" id="accent-sky">
+            <span class="accent-wire" aria-hidden="true"></span>
+            <span class="accent-sky-title">How high crows caw, place by place</span>
+            <span class="accent-sky-sub"
               >American Crow · {{accent.recordings}} archive recordings by
-              {{accent.people}} people · each hexagon is about 180 km across and shows
-              the average pitch around it, fading out over roughly 300 km</span
+              {{accent.people}} people</span
             >
           </figcaption>
-          <div class="accent-scale" id="accent-scale"></div>
-          <div class="accent-map" id="accent-map"></div>
-          <div class="figure-foot">
-            <p class="figure-note">
-              Only West against East has been tested. The lower patches in New
-              England, eastern Canada and Florida have not. Land left blank has fewer
-              than three recordists. Point at a hexagon, or tab to the map and use the
-              arrow keys, for its figures.
-            </p>
-            <button class="table-toggle" type="button" aria-expanded="false" id="accent-map-toggle">
-              Show as table
-            </button>
+          <div class="accent-ground">
+            <div class="accent-ground-head">
+              <div class="accent-scale" id="accent-scale"></div>
+              <p class="accent-hint">Press a place to light up its hexagons.</p>
+            </div>
+            <div class="accent-map" id="accent-map"></div>
+            <div class="figure-foot">
+              <p class="figure-note">
+                Each hexagon is about 180 km across and shows the average pitch around
+                it, fading out over roughly 300 km. Land left blank has fewer than
+                three recordists. No borders are drawn because none held up. Point at a
+                hexagon, or tab to the map and use the arrow keys, for its figures.
+              </p>
+              <button class="table-toggle" type="button" aria-expanded="false" id="accent-map-toggle">
+                Show as table
+              </button>
+            </div>
+            <div class="table-wrap accent-table" id="accent-map-table" hidden></div>
           </div>
-          <div class="table-wrap accent-table" id="accent-map-table" hidden></div>
+          <span class="accent-crow" id="accent-crow" aria-hidden="true"></span>
         </figure>
       </section>
 
-      <section class="section" id="two-voices">
-        <h2>Two voices, and a coast that fits neither</h2>
+      <section class="section" id="places">
+        <h2>Five places that stand out</h2>
         <p class="section-lede">
-          I did not want to draw the borders myself, so I let the calls cut the map.
-          The cut I planned in advance failed: it drew a patch around New York and
-          Pennsylvania that moved whenever I redrew the recordists at random.
-        </p>
-        <p class="section-lede">
-          A second cut, tried only after seeing that, averaged each place with its
-          neighbours first. In two pieces it split West from East along the Great
-          Plains, and 99% of the map stayed on the same side under redrawing. In
-          three, the Pacific Northwest coast came away from the rest of the West.
-          Nothing finer held up.
+          West against East is the big difference and the one checked hardest. Inside
+          each half the map is not flat. Four more places sound lower or higher than
+          what surrounds them, and each does so in both of the main archives when they
+          are measured one at a time.
         </p>
         <dl class="split">
-          <div class="split-item accent-voice" data-voice="west">
+          <div class="split-item accent-place-card" data-tone="lower">
             <dt>
-              <span class="split-status">Around {{accent.west.hz}} Hz</span>
-              The western voice
+              <span class="split-status">{{accent.west.hz}} Hz · lower</span>
+              The West
             </dt>
             <dd>
-              California and the interior West, from the Rockies to the coast south of
-              Oregon. My own crows in Salt Lake City are in it. Averaged over
-              {{accent.west.people}} recordists.
+              California and the interior West: everything west of the Great Plains
+              except the Northwest coast. {{accent.gap}} semitones below the East. My
+              own crows in Salt Lake City are in it.
             </dd>
           </div>
-          <div class="split-item accent-voice" data-voice="east">
+          <div class="split-item accent-place-card" data-tone="middle">
             <dt>
-              <span class="split-status">Around {{accent.east.hz}} Hz</span>
-              The eastern voice
+              <span class="split-status">{{accent.coast.hz}} Hz · like the East</span>
+              Pacific Northwest coast
             </dt>
             <dd>
-              Everything east of the Plains, from Texas to Ontario to Florida. Averaged
-              over {{accent.east.people}} recordists.
+              Western Oregon and Washington, coastal British Columbia and Alaska.
+              {{accent.coast.gap}} semitones above the West beside it
+              ({{accent.coast.low}} to {{accent.coast.high}}). Crows on this coast were
+              counted as a separate species, the Northwestern Crow, until 2020.
+            </dd>
+          </div>
+          <div class="split-item accent-place-card" data-tone="lower">
+            <dt>
+              <span class="split-status">{{accent.florida.hz}} Hz · lower</span>
+              Florida
+            </dt>
+            <dd>
+              {{accent.florida.gap}} semitones below the rest of the East
+              ({{accent.florida.low}} to {{accent.florida.high}}), over
+              {{accent.florida.people}} recordists.
+            </dd>
+          </div>
+          <div class="split-item accent-place-card" data-tone="lower">
+            <dt>
+              <span class="split-status">{{accent.northeast.hz}} Hz · lower</span>
+              The far Northeast
+            </dt>
+            <dd>
+              New England, Quebec and the Maritimes. {{accent.northeast.gap}} semitones
+              below the rest of the East ({{accent.northeast.low}} to
+              {{accent.northeast.high}}), over {{accent.northeast.people}} recordists.
+            </dd>
+          </div>
+          <div class="split-item accent-place-card" data-tone="higher">
+            <dt>
+              <span class="split-status">{{accent.appalachia.hz}} Hz · higher</span>
+              Appalachia and the mid-Atlantic
+            </dt>
+            <dd>
+              Virginia, North Carolina, Maryland, Ohio and Tennessee, mostly.
+              {{accent.appalachia.gap}} semitones above the places around it
+              ({{accent.appalachia.low}} to {{accent.appalachia.high}}), over
+              {{accent.appalachia.people}} recordists. Fish Crows live here too, and
+              their calls are usually described as higher. I have not checked how many
+              are filed as American Crows.
             </dd>
           </div>
         </dl>
-        <p class="section-lede section-lede-after">
-          Oregon, Washington, British Columbia and Alaska fit neither. Pitch there is
-          like the East's, and recordings disagree with each other more than anywhere
-          else. Crows on that coast were counted as a separate species, the
-          Northwestern Crow, until 2020. I am not naming it a third voice until it has
-          had a test of its own.
-        </p>
 
         <h3 class="subhead">A slope, not a patchwork</h3>
         <p class="section-lede">
-          No set of borders described the map as well as no borders at all. Guessing
-          how a place sounds from the places within about 300 km of it did better than
-          the regions I drew by hand, and better than the ones the calls drew. So
-          these are the two ends of a gradual change, not dialect areas with edges.
+          I tried to let the calls draw the borders, twice. On seven measures of a
+          call at once, only West against East held. On pitch alone the cut pulled out
+          the places above, but for five of the six pieces the border shifted when I
+          redrew the recordists at random. Both times a map with no borders guessed a
+          new place better than any set of them.
+        </p>
+        <p class="section-lede">
+          So there are no lines on the map. The names are for parts of a slope, not
+          dialect areas with edges.
         </p>
       </section>
 
       <section class="section" id="overlap">
-        <h2>The two voices overlap more than they differ</h2>
+        <h2>The places overlap more than they differ</h2>
         <p class="section-lede">
           Two recordists on the same side of the continent typically differ by
           {{accent.within}} semitones, which is more than the gap between the sides.
@@ -157,9 +193,9 @@
 
         <figure class="figure" id="accent-ranges-figure">
           <figcaption class="figure-head">
-            <span class="figure-title">Pitch of recordists' calls, by region</span>
+            <span class="figure-title">Pitch of recordists' calls, by place</span>
             <span class="figure-sub"
-              >Each dot is a region's average. The thick band holds the middle half of
+              >Each dot is a place's average. The thick band holds the middle half of
               its recordists and the thin line the middle four fifths.</span
             >
           </figcaption>
@@ -167,8 +203,8 @@
           <div class="accent-ranges" id="accent-ranges"></div>
           <div class="figure-foot">
             <p class="figure-note">
-              Six regions drawn by hand along lines of latitude and longitude. Hertz,
-              on one scale for every row.
+              The five places on the map and the rest of the East. Hertz, on one scale
+              for every row.
             </p>
             <button class="table-toggle" type="button" aria-expanded="false" id="accent-ranges-toggle">
               Show as table
@@ -198,7 +234,7 @@
       </section>
 
       <section class="section" id="checked">
-        <h2>Checked three ways</h2>
+        <h2>Checked four ways</h2>
         <ol class="steps">
           <li>
             <h3>A second analysis</h3>
@@ -228,6 +264,16 @@
               between {{accent.outside.low}} and {{accent.outside.high}}.
             </p>
           </li>
+          <li>
+            <h3>One archive at a time</h3>
+            <p>
+              I picked Florida, the far Northeast and Appalachia out by looking at a
+              map of both main archives together, so each was measured again in one
+              archive at a time. All of them came out the same way in both. A
+              five-piece map cut from either archive also predicted the other's own
+              recordists, about {{accent.across.share}} of their pitch differences.
+            </p>
+          </li>
         </ol>
       </section>
 
@@ -239,6 +285,17 @@
             the same distances, and recordings cannot tell those from learning. Western
             crows are described as smaller, and smaller birds usually call higher, so
             size alone would point the other way.
+          </li>
+          <li>
+            <strong>Dialect areas.</strong> The borders the calls drew did not hold
+            still, and the test I planned for counting groups turned out too blunt to
+            count anything: it missed a difference the size of West against East two
+            times in three when I planted one.
+          </li>
+          <li>
+            <strong>Places named in advance.</strong> Finding Florida, the far
+            Northeast and Appalachia again in each archive is good evidence, and
+            weaker than predicting them before looking.
           </li>
           <li>
             <strong>Neighbourhood accents.</strong> Recordings made within 5 km of

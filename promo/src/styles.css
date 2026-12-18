@@ -3887,22 +3887,85 @@ audio.scan-media {
   --accent-low: var(--series-1);
   --accent-high: var(--series-2);
   --accent-mid: #4a4640;
-  --accent-coast: #8d8478;
+  --accent-middle-mark: #8d8478;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --accent-mid: #d9d4cb;
-    --accent-coast: #8b8072;
+    --accent-middle-mark: #8b8072;
   }
 }
 
+/* The map sits in the same kind of window as the chat: a strip of sky with a
+ * wire across it, and the page's dotted ground underneath. The crow on the
+ * wire is the map's, and flies to whichever place is pressed. */
+.accent-window {
+  position: relative;
+  margin: 2.5rem 0 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  overflow: hidden;
+  box-shadow: 0 24px 60px -30px rgb(0 0 0 / 0.55);
+}
+
+.accent-sky {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.5rem 7rem 1.7rem 1.75rem;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-mid) 60%, var(--sky-low));
+  overflow: hidden;
+}
+
+.accent-sky-title {
+  position: relative;
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: #fff;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+}
+
+.accent-sky-sub {
+  position: relative;
+  max-width: 44rem;
+  font-size: 0.86rem;
+  color: rgb(255 255 255 / 0.88);
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+}
+
+.accent-ground {
+  padding: 1.4rem 1.75rem 1.6rem;
+  background:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--text-muted) 16%, transparent) 1px, transparent 0) 0 0 / 18px 18px,
+    var(--surface-0);
+}
+
+.accent-ground-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.accent-hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
 .accent-scale {
+  flex: 1 1 18rem;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
-  max-width: 30rem;
-  margin-bottom: 1.25rem;
+  max-width: 28rem;
 }
 
 .accent-scale-bar {
@@ -3948,20 +4011,35 @@ audio.scan-media {
 
 .accent-land {
   fill: var(--surface-2);
-  stroke: var(--border-strong);
+  stroke: var(--border);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 
 .accent-land-far {
-  fill: none;
+  fill: color-mix(in srgb, var(--surface-2) 45%, transparent);
+  stroke: none;
 }
 
 .accent-lake {
-  fill: var(--surface-1);
-  stroke: var(--border-strong);
+  fill: var(--surface-0);
+  stroke: var(--border);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
+}
+
+/* Soft corners: the stroke is the fill's own colour with round joins, so each
+ * hexagon is drawn a little small and grows back out to a rounded shape. */
+.accent-hex {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 26;
+  stroke-linejoin: round;
+  transition: opacity 0.18s ease;
+}
+
+.accent-hex.is-dim {
+  opacity: 0.2;
 }
 
 .accent-ring {
@@ -3969,21 +4047,113 @@ audio.scan-media {
   fill: none;
   stroke: var(--text-primary);
   stroke-width: 2;
+  stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
 
-.accent-label {
+.accent-places {
   position: absolute;
-  transform: translate(-50%, -50%);
-  padding: 0.15rem 0.55rem;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* A place's name, in the same pill the scan page uses for what it accepts.
+ * The dot is the place's own average on the map's scale. */
+.accent-place {
+  position: absolute;
+  translate: -50% -50%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.85rem 0.35rem 0.4rem;
   border-radius: 999px;
   border: 1px solid var(--border-strong);
-  background: var(--surface-0);
-  color: var(--text-primary);
-  font-size: 0.78rem;
-  font-weight: 600;
+  background: color-mix(in srgb, var(--surface-1) 92%, transparent);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.74rem;
+  line-height: 1.25;
+  text-align: left;
   white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: border-color 0.15s ease, translate 0.15s ease, box-shadow 0.15s ease;
+}
+
+.accent-place strong {
+  display: block;
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.accent-place-swatch {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--surface-1);
+}
+
+.accent-place:hover,
+.accent-place.is-lit {
+  border-color: var(--text-secondary);
+  translate: -50% calc(-50% - 2px);
+  box-shadow: 0 12px 24px -16px rgb(0 0 0 / 0.7);
+}
+
+.accent-place[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.accent-place:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The crow. --x and --y are where its feet touch, so the perched sheet and
+ * the flying one can differ in size without it sliding off. It faces right
+ * as drawn. */
+.accent-crow {
+  position: absolute;
+  z-index: 3;
+  left: var(--x, 90%);
+  top: var(--y, 4rem);
+  translate: -50% -100%;
+  width: 60px;
+  aspect-ratio: 84 / 74;
+  background: url("./assets/crow-caw.png") 0 0 / 1600% 100% no-repeat;
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.35));
+  pointer-events: none;
+  transition: left 0.62s ease-in-out, top 0.62s ease-in-out;
+}
+
+.accent-crow[data-facing="left"] {
+  scale: -1 1;
+}
+
+.accent-crow.is-still {
+  transition: none;
+}
+
+.accent-crow.is-flying {
+  width: 48px;
+  aspect-ratio: 130 / 180;
+  background: url("./assets/crow-fly.png") 0 0 / 600% 100% no-repeat;
+  animation: flap 0.54s steps(6, jump-none) infinite;
+}
+
+.accent-crow.is-cawing {
+  animation: flap 0.85s steps(16, jump-none) 2, land 0.3s ease-out;
+}
+
+.accent-wire {
+  position: absolute;
+  inset: 0;
+  background: url('data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20400%20100%22%20preserveAspectRatio=%22none%22%3E%3Cpath%20d=%22M-5%2084%20Q200%2096%20405%2084%22%20fill=%22none%22%20stroke=%22rgb(20%2016%2018%20/%200.75)%22%20stroke-width=%221.6%22%20vector-effect=%22non-scaling-stroke%22/%3E%3C/svg%3E') 0 0 / 100% 100% no-repeat;
   pointer-events: none;
 }
 
@@ -3993,10 +4163,10 @@ audio.scan-media {
   display: none;
   flex-direction: column;
   gap: 0.1rem;
-  padding: 0.55rem 0.75rem;
-  border-radius: 8px;
+  padding: 0.6rem 0.95rem;
+  border-radius: 18px;
   border: 1px solid var(--border-strong);
-  background: var(--surface-0);
+  background: var(--surface-2);
   box-shadow: 0 8px 24px rgb(0 0 0 / 0.28);
   font-size: 0.82rem;
   color: var(--text-secondary);
@@ -4018,8 +4188,10 @@ audio.scan-media {
 }
 
 .accent-tip strong {
-  color: var(--text-primary);
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-size: 0.98rem;
   font-weight: 600;
+  color: var(--text-primary);
 }
 
 .accent-tip-value {
@@ -4027,42 +4199,38 @@ audio.scan-media {
   font-variant-numeric: tabular-nums;
 }
 
+.accent-window .figure-foot {
+  margin-top: 0.75rem;
+}
+
 .accent-table {
   max-height: 22rem;
   overflow-y: auto;
 }
 
-.accent-voice .split-status {
+.accent-place-card dt {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--tone);
+}
+
+.accent-place-card .split-status {
   font-variant-numeric: tabular-nums;
 }
 
-.accent-voice[data-voice="west"] dt {
-  border-left: 3px solid var(--accent-low);
-  padding-left: 0.75rem;
+[data-tone="lower"] {
+  --tone: var(--accent-low);
 }
 
-.accent-voice[data-voice="east"] dt {
-  border-left: 3px solid var(--accent-high);
-  padding-left: 0.75rem;
+[data-tone="higher"] {
+  --tone: var(--accent-high);
 }
 
-.legend-swatch[data-voice="west"],
-.range-row[data-voice="west"] {
-  --voice: var(--accent-low);
+[data-tone="middle"] {
+  --tone: var(--accent-middle-mark);
 }
 
-.legend-swatch[data-voice="east"],
-.range-row[data-voice="east"] {
-  --voice: var(--accent-high);
-}
-
-.legend-swatch[data-voice="coast"],
-.range-row[data-voice="coast"] {
-  --voice: var(--accent-coast);
-}
-
-.legend-swatch[data-voice] {
-  background: var(--voice);
+.legend-swatch[data-tone] {
+  background: var(--tone);
 }
 
 .accent-ranges {
@@ -4074,19 +4242,11 @@ audio.scan-media {
 .range-row {
   position: relative;
   display: grid;
-  grid-template-columns: 9.5rem 1fr 4rem;
+  grid-template-columns: 15.5rem 1fr 4rem;
   align-items: center;
   gap: 0.9rem;
   padding: 0.3rem 0;
   border-radius: 6px;
-}
-
-.range-row[data-voice="coast"] {
-  margin-top: 0.9rem;
-}
-
-.range-row[data-voice="coast"] .range-grid {
-  top: -1.9rem;
 }
 
 .range-name {
@@ -4118,20 +4278,20 @@ audio.scan-media {
 .range-whisker {
   height: 2px;
   border-radius: 1px;
-  background: color-mix(in oklab, var(--voice) 55%, var(--surface-1));
+  background: color-mix(in oklab, var(--tone) 55%, var(--surface-1));
 }
 
 .range-band {
   height: 10px;
   border-radius: 5px;
-  background: color-mix(in oklab, var(--voice) 55%, var(--surface-1));
+  background: color-mix(in oklab, var(--tone) 55%, var(--surface-1));
 }
 
 .range-dot {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--voice);
+  background: var(--tone);
   box-shadow: 0 0 0 2px var(--surface-1);
   transform: translate(-50%, -50%);
 }
@@ -4145,7 +4305,7 @@ audio.scan-media {
 
 .range-row:hover .range-band,
 .range-row:focus-visible .range-band {
-  background: color-mix(in oklab, var(--voice) 75%, var(--surface-1));
+  background: color-mix(in oklab, var(--tone) 75%, var(--surface-1));
 }
 
 .range-row:focus-visible {
@@ -4154,7 +4314,7 @@ audio.scan-media {
 }
 
 .range-row .bar-tip {
-  left: 10.4rem;
+  left: 16.4rem;
 }
 
 .range-row:hover .bar-tip,
@@ -4184,9 +4344,41 @@ audio.scan-media {
   color: var(--text-muted);
 }
 
-@media (max-width: 40rem) {
+/* On a phone the names leave the map and line up under it, still pressable. */
+@media (max-width: 52rem) {
+  .accent-sky {
+    padding: 1.25rem 5rem 1.5rem 1.1rem;
+  }
+
+  .accent-sky-title {
+    font-size: 1.2rem;
+  }
+
+  .accent-ground {
+    padding: 1.1rem 1.1rem 1.3rem;
+  }
+
+  .accent-places {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+  }
+
+  .accent-place,
+  .accent-place:hover,
+  .accent-place.is-lit {
+    position: static;
+    translate: none;
+  }
+
+  .accent-crow {
+    width: 40px;
+  }
+
   .range-row {
-    grid-template-columns: 6.2rem 1fr 3.4rem;
+    grid-template-columns: 8.5rem 1fr 3.4rem;
     gap: 0.5rem;
   }
 
@@ -4198,8 +4390,16 @@ audio.scan-media {
   .range-row .bar-tip {
     left: 0;
   }
+}
 
-  .accent-label {
-    display: none;
+@media (prefers-reduced-motion: reduce) {
+  .accent-crow {
+    transition: none;
+    animation: none !important;
+  }
+
+  .accent-hex,
+  .accent-place {
+    transition: none;
   }
 }

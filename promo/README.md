@@ -174,25 +174,38 @@ the likely next two). The story stays on one page.
 ## Accents
 
 `accents.html` is the first page about the crows instead of the models: western
-American Crows call about 1.3 semitones lower than eastern ones. The
-measurements are experiments 0326 (the gap, audited) and 0331 (how many regional
-voices the calls support, and the check against an archive held out of both).
+American Crows call about 1.3 semitones lower than eastern ones, and four more
+places sound lower or higher than what surrounds them. The measurements are
+experiments 0326 (the West–East gap, audited), 0331 (seven measures at once, and
+the check against an archive held out of both) and 0344 (pitch alone, each place
+tested in the two archives separately).
 
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
-(coastlines, one row per 105 km hexagon, the six regions' pitch ranges) from
-0331's cached measurements, and remakes the one clip the page made itself: the
+(coastlines, one row per 105 km hexagon with the place it belongs to, each
+place's pitch range and where its label sits) from 0331's cached measurements
+and 0344's six-piece map, and remakes the one clip the page made itself: the
 hero caw raised by the size of the gap, so a visitor can hear how small it is.
 The page's own figures are hand-typed `accent.*` entries in `stats.json`, and the
 exporter exits 1 if any of them no longer matches the experiments' result files.
 
-Three things the page is careful about, which an edit should keep:
+The map is drawn like the chat window: a strip of sky with a wire, the dotted
+ground under it, and the place names as the scan page's pills. Pointing at a
+hexagon lights up its place, pressing a name keeps it lit, and the crow on the
+wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
+phone width, where the names stack under the map, and does not move at all
+under reduced motion).
+
+Four things the page is careful about, which an edit should keep:
 
 - It says **accent**, and says why not dialect: nothing here shows the crows
   learn it.
-- It names two voices, West and East. 0331 tested finer groups and none held, and
-  a map with no borders predicted better than any set of them, so the page says
-  the change is gradual. The Pacific Northwest coast is drawn and described but
-  not named as a third voice.
+- It names **places, not groups, and draws no borders**. 0344 found that every
+  place differs from its neighbours in both archives and that only one of six
+  has a border that holds when the recordists are redrawn; a map with no borders
+  predicts a new place better than any set of them. A name on the map is a part
+  of a slope.
+- The places were seen in the data before they were tested, and the page says
+  so under "What this does not show".
 - The second player is the first one pitch-shifted, and the page says so. It is
   not an eastern crow.
 
