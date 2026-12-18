@@ -18,19 +18,19 @@ when it has a shape and a reason to happen now.
     Xeno-canto recordists no earlier analysis had used (1.7, 0.9 to 2.5; only
     12 western people). 0331 let seven measures draw the groups and only West
     and East held. 0344 asked the same of pitch alone: no bordered grouping is
-    accepted and the borderless map predicts best, but six places differ from
-    their surroundings with the same sign in both archives. Florida is 0.65
-    semitones below the rest of the East, the far Northeast 0.64 below,
-    Appalachia and the mid-Atlantic 0.67 above its neighbours, the Pacific
-    Northwest coast 1.19 above the West. `promo/accents.html` presents them as
+    accepted and the borderless map predicts best, but five places differ from
+    their surroundings with the same sign in both archives (audited). Florida
+    is 0.65 semitones below the rest of the East, the far Northeast 0.64
+    below, Appalachia and the mid-Atlantic 0.67 above its neighbours, the
+    Pacific Northwest coast 1.35 above the West. `promo/accents.html` presents them as
     named places on a map with no borders (commit 82b4d3f0;
     `make -C promo accents` rebuilds its data). Publishing it with
     `make -C promo deploy` is Ben's call.
 
     Open, cheapest first:
 
-      - Fish Crows. The Appalachian and mid-Atlantic piece (about 679 Hz, the
-        one piece whose border holds when recordists are redrawn) is where
+      - Fish Crows. The Appalachian and mid-Atlantic piece (about 679 Hz; its
+        core holds when recordists are redrawn, its outline does not) is where
         Fish Crows live and are easy to file as American Crows. Run the
         species classifier over that piece's recordings before reading
         anything into it. It would not explain Florida, which has Fish Crows
@@ -51,7 +51,10 @@ when it has a shape and a reason to happen now.
 
     Decided not to: count regional groups with a stop-at-first-failure rule.
     0344 planted a West-sized difference and the rule missed it on 32 of 50
-    maps. Test named places across archives instead.
+    maps (39 of 50 at the plan's five deals). Test named places across
+    archives instead, and draw the pieces from one archive when testing on
+    the other: pieces chosen by a pooled cut pass a per-archive test 8% of
+    the time on maps with no geography.
 
     Consequence for our own work: anything that reads meaning from pitch
     compares western birds with western birds. A pitch rule tuned on the
