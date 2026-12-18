@@ -1,0 +1,2854 @@
+{
+ "confusing": {
+  "caller": {
+   "summary": {
+    "n": 31,
+    "follows": 23,
+    "stay": [
+     11,
+     15
+    ],
+    "interrupt": [
+     12,
+     16
+    ],
+    "before_feedback": [
+     4,
+     6
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.7559523809523808,
+    "higher": 6,
+    "flip": [
+     3,
+     128
+    ],
+    "conditional": [
+     2880,
+     192000
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 4,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      3,
+      3
+     ],
+     "balanced": 1.0,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      1,
+      2
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.3333333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      1,
+      3
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": 0.6666666666666666,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 3,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      3,
+      4
+     ],
+     "balanced": 0.875,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      2,
+      2
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "unique": {
+   "summary": {
+    "n": 25,
+    "follows": 18,
+    "stay": [
+     8,
+     12
+    ],
+    "interrupt": [
+     10,
+     13
+    ],
+    "before_feedback": [
+     4,
+     6
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.7261904761904762,
+    "higher": 5,
+    "flip": [
+     6,
+     128
+    ],
+    "conditional": [
+     150,
+     3456
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 4,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      3,
+      3
+     ],
+     "balanced": 1.0,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 3,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": 1.0,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.3333333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      1,
+      3
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": 0.6666666666666666,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 3,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 2,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      1,
+      2
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 2,
+     "stay": [
+      0,
+      1
+     ],
+     "interrupt": [
+      2,
+      2
+     ],
+     "balanced": 0.5,
+     "before_feedback": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "pair": {
+   "summary": {
+    "n": 52,
+    "follows": 40,
+    "stay": [
+     20,
+     26
+    ],
+    "interrupt": [
+     20,
+     26
+    ],
+    "before_feedback": [
+     6,
+     8
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.7678571428571427,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ],
+    "conditional": [
+     30976952,
+     164708600000
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 7,
+     "follows": 7,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      4,
+      4
+     ],
+     "balanced": 1.0,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 8,
+     "follows": 6,
+     "stay": [
+      4,
+      4
+     ],
+     "interrupt": [
+      2,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 7,
+     "follows": 5,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.7083333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 7,
+     "follows": 4,
+     "stay": [
+      2,
+      4
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.5833333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 7,
+     "follows": 5,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      3,
+      4
+     ],
+     "balanced": 0.7083333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 8,
+     "follows": 6,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      3,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 8,
+     "follows": 7,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      4,
+      4
+     ],
+     "balanced": 0.875,
+     "before_feedback": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "stem": {
+   "summary": {
+    "n": 560,
+    "follows": 366,
+    "stay": [
+     163,
+     280
+    ],
+    "interrupt": [
+     203,
+     280
+    ],
+    "before_feedback": [
+     6,
+     8
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.6535714285714286,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 55,
+     "stay": [
+      15,
+      40
+     ],
+     "interrupt": [
+      40,
+      40
+     ],
+     "balanced": 0.6875,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 80,
+     "follows": 63,
+     "stay": [
+      27,
+      40
+     ],
+     "interrupt": [
+      36,
+      40
+     ],
+     "balanced": 0.7875000000000001,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 42,
+     "stay": [
+      25,
+      40
+     ],
+     "interrupt": [
+      17,
+      40
+     ],
+     "balanced": 0.525,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 48,
+     "stay": [
+      25,
+      40
+     ],
+     "interrupt": [
+      23,
+      40
+     ],
+     "balanced": 0.6,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 59,
+     "stay": [
+      21,
+      40
+     ],
+     "interrupt": [
+      38,
+      40
+     ],
+     "balanced": 0.7375,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 80,
+     "follows": 48,
+     "stay": [
+      29,
+      40
+     ],
+     "interrupt": [
+      19,
+      40
+     ],
+     "balanced": 0.6,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 80,
+     "follows": 51,
+     "stay": [
+      21,
+      40
+     ],
+     "interrupt": [
+      30,
+      40
+     ],
+     "balanced": 0.6375,
+     "before_feedback": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "first": {
+   "summary": {
+    "n": 7,
+    "follows": 5,
+    "stay": [
+     5,
+     6
+    ],
+    "interrupt": [
+     0,
+     1
+    ],
+    "before_feedback": [
+     5,
+     7
+    ],
+    "listeners": 7,
+    "eligible": 0,
+    "mean": null,
+    "higher": 0,
+    "flip": null
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 0,
+     "stay": [
+      0,
+      1
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "all": {
+   "summary": {
+    "n": 3920,
+    "follows": 1889,
+    "stay": [
+     1343,
+     3167
+    ],
+    "interrupt": [
+     546,
+     753
+    ],
+    "before_feedback": [
+     6,
+     8
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.6009215488207781,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 902,
+     "follows": 421,
+     "stay": [
+      306,
+      722
+     ],
+     "interrupt": [
+      115,
+      180
+     ],
+     "balanced": 0.5313558017851646,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 239,
+     "follows": 163,
+     "stay": [
+      119,
+      190
+     ],
+     "interrupt": [
+      44,
+      49
+     ],
+     "balanced": 0.7621374865735768,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 270,
+     "follows": 171,
+     "stay": [
+      154,
+      221
+     ],
+     "interrupt": [
+      17,
+      49
+     ],
+     "balanced": 0.5218856773478622,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 377,
+     "follows": 240,
+     "stay": [
+      209,
+      307
+     ],
+     "interrupt": [
+      31,
+      70
+     ],
+     "balanced": 0.5618194509073988,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 1536,
+     "follows": 471,
+     "stay": [
+      195,
+      1254
+     ],
+     "interrupt": [
+      276,
+      282
+     ],
+     "balanced": 0.5671128982999084,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 259,
+     "follows": 177,
+     "stay": [
+      154,
+      208
+     ],
+     "interrupt": [
+      23,
+      51
+     ],
+     "balanced": 0.5956825037707391,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 337,
+     "follows": 246,
+     "stay": [
+      206,
+      265
+     ],
+     "interrupt": [
+      40,
+      72
+     ],
+     "balanced": 0.6664570230607967,
+     "before_feedback": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "selected_caller": {
+   "summary": {
+    "n": 27,
+    "follows": 19,
+    "stay": [
+     10,
+     14
+    ],
+    "interrupt": [
+     9,
+     13
+    ],
+    "before_feedback": [
+     4,
+     6
+    ],
+    "listeners": 7,
+    "eligible": 6,
+    "mean": 0.7152777777777777,
+    "higher": 5,
+    "flip": [
+     3,
+     64
+    ],
+    "conditional": [
+     2232,
+     48000
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 0,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      1,
+      2
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.3333333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 2,
+     "stay": [
+      1,
+      3
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": 0.6666666666666666,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 4,
+     "follows": 3,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      1,
+      1
+     ],
+     "interrupt": [
+      3,
+      4
+     ],
+     "balanced": 0.875,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      2,
+      2
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "selected_all": {
+   "summary": {
+    "n": 4020,
+    "follows": 1996,
+    "stay": [
+     1349,
+     3221
+    ],
+    "interrupt": [
+     647,
+     799
+    ],
+    "before_feedback": [
+     6,
+     8
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.6220002962842892,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 1002,
+     "follows": 528,
+     "stay": [
+      312,
+      776
+     ],
+     "interrupt": [
+      216,
+      226
+     ],
+     "balanced": 0.6789070340297418,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 239,
+     "follows": 163,
+     "stay": [
+      119,
+      190
+     ],
+     "interrupt": [
+      44,
+      49
+     ],
+     "balanced": 0.7621374865735768,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 270,
+     "follows": 171,
+     "stay": [
+      154,
+      221
+     ],
+     "interrupt": [
+      17,
+      49
+     ],
+     "balanced": 0.5218856773478622,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 377,
+     "follows": 240,
+     "stay": [
+      209,
+      307
+     ],
+     "interrupt": [
+      31,
+      70
+     ],
+     "balanced": 0.5618194509073988,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 1536,
+     "follows": 471,
+     "stay": [
+      195,
+      1254
+     ],
+     "interrupt": [
+      276,
+      282
+     ],
+     "balanced": 0.5671128982999084,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 259,
+     "follows": 177,
+     "stay": [
+      154,
+      208
+     ],
+     "interrupt": [
+      23,
+      51
+     ],
+     "balanced": 0.5956825037707391,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 337,
+     "follows": 246,
+     "stay": [
+      206,
+      265
+     ],
+     "interrupt": [
+      40,
+      72
+     ],
+     "balanced": 0.6664570230607967,
+     "before_feedback": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "DC": {
+   "n": 16,
+   "follows": 11,
+   "stay": [
+    5,
+    8
+   ],
+   "interrupt": [
+    6,
+    8
+   ],
+   "before_feedback": [
+    2,
+    3
+   ],
+   "listeners": 4,
+   "eligible": 4,
+   "mean": 0.7083333333333333,
+   "higher": 3,
+   "flip": [
+    3,
+    16
+   ],
+   "conditional": [
+    75,
+    384
+   ]
+  },
+  "TH": {
+   "n": 15,
+   "follows": 12,
+   "stay": [
+    6,
+    7
+   ],
+   "interrupt": [
+    6,
+    8
+   ],
+   "before_feedback": [
+    2,
+    3
+   ],
+   "listeners": 3,
+   "eligible": 3,
+   "mean": 0.8194444444444443,
+   "higher": 3,
+   "flip": [
+    1,
+    8
+   ],
+   "conditional": [
+    24,
+    500
+   ]
+  },
+  "omit_1": {
+   "n": 27,
+   "follows": 19,
+   "stay": [
+    10,
+    14
+   ],
+   "interrupt": [
+    9,
+    13
+   ],
+   "before_feedback": [
+    4,
+    6
+   ],
+   "listeners": 6,
+   "eligible": 6,
+   "mean": 0.7152777777777777,
+   "higher": 5,
+   "flip": [
+    3,
+    64
+   ],
+   "conditional": [
+    2232,
+    48000
+   ]
+  },
+  "omit_5": {
+   "n": 27,
+   "follows": 20,
+   "stay": [
+    10,
+    14
+   ],
+   "interrupt": [
+    10,
+    13
+   ],
+   "before_feedback": [
+    3,
+    5
+   ],
+   "listeners": 6,
+   "eligible": 6,
+   "mean": 0.7430555555555555,
+   "higher": 5,
+   "flip": [
+    3,
+    64
+   ],
+   "conditional": [
+    888,
+    32000
+   ]
+  }
+ },
+ "control": {
+  "caller": {
+   "summary": {
+    "n": 33,
+    "follows": 20,
+    "stay": [
+     12,
+     14
+    ],
+    "interrupt": [
+     8,
+     19
+    ],
+    "before_feedback": [
+     5,
+     8
+    ],
+    "listeners": 7,
+    "eligible": 6,
+    "mean": 0.6319444444444444,
+    "higher": 4,
+    "flip": [
+     8,
+     64
+    ],
+    "conditional": [
+     7272,
+     60750
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 3,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      1,
+      4
+     ],
+     "balanced": 0.625,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      3
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 5,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 5,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      3,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 4,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      2,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 1,
+     "stay": [
+      1,
+      2
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.25,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 2,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.5,
+     "before_feedback": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "unique": {
+   "summary": {
+    "n": 26,
+    "follows": 16,
+    "stay": [
+     12,
+     14
+    ],
+    "interrupt": [
+     4,
+     12
+    ],
+    "before_feedback": [
+     2,
+     5
+    ],
+    "listeners": 7,
+    "eligible": 4,
+    "mean": 0.6874999999999999,
+    "higher": 3,
+    "flip": [
+     2,
+     16
+    ],
+    "conditional": [
+     18,
+     250
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 5,
+     "follows": 2,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      0,
+      3
+     ],
+     "balanced": 0.5,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 2,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      2
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      1,
+      2
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 5,
+     "follows": 4,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      2,
+      2
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 5,
+     "follows": 3,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      1,
+      3
+     ],
+     "balanced": 0.6666666666666666,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 2,
+     "follows": 1,
+     "stay": [
+      1,
+      2
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 2,
+     "follows": 2,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "pair": {
+   "summary": {
+    "n": 53,
+    "follows": 36,
+    "stay": [
+     24,
+     27
+    ],
+    "interrupt": [
+     12,
+     26
+    ],
+    "before_feedback": [
+     7,
+     11
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.6785714285714286,
+    "higher": 6,
+    "flip": [
+     2,
+     128
+    ],
+    "conditional": [
+     610176,
+     258155520
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 8,
+     "follows": 5,
+     "stay": [
+      4,
+      4
+     ],
+     "interrupt": [
+      1,
+      4
+     ],
+     "balanced": 0.625,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 7,
+     "follows": 3,
+     "stay": [
+      3,
+      3
+     ],
+     "interrupt": [
+      0,
+      4
+     ],
+     "balanced": 0.5,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 8,
+     "follows": 6,
+     "stay": [
+      4,
+      4
+     ],
+     "interrupt": [
+      2,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 8,
+     "follows": 7,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      4,
+      4
+     ],
+     "balanced": 0.875,
+     "before_feedback": [
+      3,
+      3
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 8,
+     "follows": 6,
+     "stay": [
+      4,
+      4
+     ],
+     "interrupt": [
+      2,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 7,
+     "follows": 4,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      1,
+      3
+     ],
+     "balanced": 0.5416666666666666,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 7,
+     "follows": 5,
+     "stay": [
+      3,
+      4
+     ],
+     "interrupt": [
+      2,
+      3
+     ],
+     "balanced": 0.7083333333333333,
+     "before_feedback": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "stem": {
+   "summary": {
+    "n": 551,
+    "follows": 430,
+    "stay": [
+     221,
+     271
+    ],
+    "interrupt": [
+     209,
+     280
+    ],
+    "before_feedback": [
+     10,
+     16
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.7839285714285715,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 65,
+     "stay": [
+      36,
+      40
+     ],
+     "interrupt": [
+      29,
+      40
+     ],
+     "balanced": 0.8125,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 71,
+     "follows": 46,
+     "stay": [
+      31,
+      31
+     ],
+     "interrupt": [
+      15,
+      40
+     ],
+     "balanced": 0.6875,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 54,
+     "stay": [
+      22,
+      40
+     ],
+     "interrupt": [
+      32,
+      40
+     ],
+     "balanced": 0.675,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 73,
+     "stay": [
+      35,
+      40
+     ],
+     "interrupt": [
+      38,
+      40
+     ],
+     "balanced": 0.9125,
+     "before_feedback": [
+      4,
+      5
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 80,
+     "follows": 70,
+     "stay": [
+      34,
+      40
+     ],
+     "interrupt": [
+      36,
+      40
+     ],
+     "balanced": 0.875,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 80,
+     "follows": 60,
+     "stay": [
+      35,
+      40
+     ],
+     "interrupt": [
+      25,
+      40
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 80,
+     "follows": 62,
+     "stay": [
+      28,
+      40
+     ],
+     "interrupt": [
+      34,
+      40
+     ],
+     "balanced": 0.7749999999999999,
+     "before_feedback": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "first": {
+   "summary": {
+    "n": 7,
+    "follows": 5,
+    "stay": [
+     0,
+     0
+    ],
+    "interrupt": [
+     5,
+     7
+    ],
+    "before_feedback": [
+     5,
+     7
+    ],
+    "listeners": 7,
+    "eligible": 0,
+    "mean": null,
+    "higher": 0,
+    "flip": null
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 1,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 1,
+     "follows": 1,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      1,
+      1
+     ],
+     "balanced": null,
+     "before_feedback": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "all": {
+   "summary": {
+    "n": 2427,
+    "follows": 1919,
+    "stay": [
+     414,
+     485
+    ],
+    "interrupt": [
+     1505,
+     1942
+    ],
+    "before_feedback": [
+     10,
+     16
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.7886178017643221,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 507,
+     "follows": 429,
+     "stay": [
+      95,
+      102
+     ],
+     "interrupt": [
+      334,
+      405
+     ],
+     "balanced": 0.8780319535221497,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 172,
+     "follows": 110,
+     "stay": [
+      31,
+      31
+     ],
+     "interrupt": [
+      79,
+      141
+     ],
+     "balanced": 0.7801418439716312,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 287,
+     "follows": 158,
+     "stay": [
+      31,
+      52
+     ],
+     "interrupt": [
+      127,
+      235
+     ],
+     "balanced": 0.5682896890343698,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 307,
+     "follows": 235,
+     "stay": [
+      61,
+      68
+     ],
+     "interrupt": [
+      174,
+      239
+     ],
+     "balanced": 0.8125461481663796,
+     "before_feedback": [
+      4,
+      5
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 585,
+     "follows": 551,
+     "stay": [
+      100,
+      115
+     ],
+     "interrupt": [
+      451,
+      470
+     ],
+     "balanced": 0.9145698427382054,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 251,
+     "follows": 170,
+     "stay": [
+      47,
+      52
+     ],
+     "interrupt": [
+      123,
+      199
+     ],
+     "balanced": 0.7609683030537302,
+     "before_feedback": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 318,
+     "follows": 266,
+     "stay": [
+      49,
+      65
+     ],
+     "interrupt": [
+      217,
+      253
+     ],
+     "balanced": 0.8057768318637883,
+     "before_feedback": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "selected_caller": {
+   "summary": {
+    "n": 27,
+    "follows": 15,
+    "stay": [
+     9,
+     11
+    ],
+    "interrupt": [
+     6,
+     16
+    ],
+    "before_feedback": [
+     4,
+     7
+    ],
+    "listeners": 7,
+    "eligible": 5,
+    "mean": 0.5916666666666666,
+    "higher": 3,
+    "flip": [
+     8,
+     32
+    ],
+    "conditional": [
+     1092,
+     4050
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 3,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      1,
+      4
+     ],
+     "balanced": 0.625,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      3
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 0,
+     "follows": 0,
+     "stay": [
+      0,
+      0
+     ],
+     "interrupt": [
+      0,
+      0
+     ],
+     "balanced": null,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 5,
+     "stay": [
+      2,
+      3
+     ],
+     "interrupt": [
+      3,
+      3
+     ],
+     "balanced": 0.8333333333333333,
+     "before_feedback": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 6,
+     "follows": 4,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      2,
+      4
+     ],
+     "balanced": 0.75,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 1,
+     "stay": [
+      1,
+      2
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.25,
+     "before_feedback": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 3,
+     "follows": 2,
+     "stay": [
+      2,
+      2
+     ],
+     "interrupt": [
+      0,
+      1
+     ],
+     "balanced": 0.5,
+     "before_feedback": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "selected_all": {
+   "summary": {
+    "n": 2308,
+    "follows": 1865,
+    "stay": [
+     414,
+     469
+    ],
+    "interrupt": [
+     1451,
+     1839
+    ],
+    "before_feedback": [
+     9,
+     15
+    ],
+    "listeners": 7,
+    "eligible": 7,
+    "mean": 0.8084436614837988,
+    "higher": 7,
+    "flip": [
+     1,
+     128
+    ]
+   },
+   "individual": [
+    {
+     "id": 1,
+     "contrast": "DC",
+     "n": 507,
+     "follows": 429,
+     "stay": [
+      95,
+      102
+     ],
+     "interrupt": [
+      334,
+      405
+     ],
+     "balanced": 0.8780319535221497,
+     "before_feedback": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": 2,
+     "contrast": "TH",
+     "n": 172,
+     "follows": 110,
+     "stay": [
+      31,
+      31
+     ],
+     "interrupt": [
+      79,
+      141
+     ],
+     "balanced": 0.7801418439716312,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "contrast": "DC",
+     "n": 168,
+     "follows": 104,
+     "stay": [
+      31,
+      36
+     ],
+     "interrupt": [
+      73,
+      132
+     ],
+     "balanced": 0.7070707070707071,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "contrast": "DC",
+     "n": 307,
+     "follows": 235,
+     "stay": [
+      61,
+      68
+     ],
+     "interrupt": [
+      174,
+      239
+     ],
+     "balanced": 0.8125461481663796,
+     "before_feedback": [
+      4,
+      5
+     ]
+    },
+    {
+     "id": 5,
+     "contrast": "DC",
+     "n": 585,
+     "follows": 551,
+     "stay": [
+      100,
+      115
+     ],
+     "interrupt": [
+      451,
+      470
+     ],
+     "balanced": 0.9145698427382054,
+     "before_feedback": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "contrast": "TH",
+     "n": 251,
+     "follows": 170,
+     "stay": [
+      47,
+      52
+     ],
+     "interrupt": [
+      123,
+      199
+     ],
+     "balanced": 0.7609683030537302,
+     "before_feedback": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": 7,
+     "contrast": "TH",
+     "n": 318,
+     "follows": 266,
+     "stay": [
+      49,
+      65
+     ],
+     "interrupt": [
+      217,
+      253
+     ],
+     "balanced": 0.8057768318637883,
+     "before_feedback": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "DC": {
+   "n": 24,
+   "follows": 17,
+   "stay": [
+    9,
+    10
+   ],
+   "interrupt": [
+    8,
+    14
+   ],
+   "before_feedback": [
+    4,
+    6
+   ],
+   "listeners": 4,
+   "eligible": 4,
+   "mean": 0.7604166666666666,
+   "higher": 4,
+   "flip": [
+    1,
+    16
+   ],
+   "conditional": [
+    216,
+    20250
+   ]
+  },
+  "TH": {
+   "n": 9,
+   "follows": 3,
+   "stay": [
+    3,
+    4
+   ],
+   "interrupt": [
+    0,
+    5
+   ],
+   "before_feedback": [
+    1,
+    2
+   ],
+   "listeners": 3,
+   "eligible": 2,
+   "mean": 0.375,
+   "higher": 0,
+   "flip": [
+    4,
+    4
+   ],
+   "conditional": [
+    3,
+    3
+   ]
+  },
+  "omit_1": {
+   "n": 27,
+   "follows": 17,
+   "stay": [
+    10,
+    12
+   ],
+   "interrupt": [
+    7,
+    15
+   ],
+   "before_feedback": [
+    4,
+    6
+   ],
+   "listeners": 6,
+   "eligible": 5,
+   "mean": 0.6333333333333333,
+   "higher": 3,
+   "flip": [
+    6,
+    32
+   ],
+   "conditional": [
+    1593,
+    10125
+   ]
+  },
+  "omit_5": {
+   "n": 27,
+   "follows": 16,
+   "stay": [
+    10,
+    12
+   ],
+   "interrupt": [
+    6,
+    15
+   ],
+   "before_feedback": [
+    5,
+    7
+   ],
+   "listeners": 6,
+   "eligible": 5,
+   "mean": 0.6083333333333333,
+   "higher": 3,
+   "flip": [
+    6,
+    32
+   ],
+   "conditional": [
+    846,
+    4050
+   ]
+  }
+ },
+ "separate": [
+  {
+   "id": 8,
+   "contrast": "TH",
+   "n": 5,
+   "follows": 4,
+   "stay": [
+    4,
+    4
+   ],
+   "interrupt": [
+    0,
+    1
+   ],
+   "balanced": 0.5,
+   "before_feedback": [
+    1,
+    1
+   ]
+  }
+ ],
+ "passes": true
+}
