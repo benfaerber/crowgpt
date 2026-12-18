@@ -1,0 +1,464 @@
+{
+  "sessions": {
+    "2001": {
+      "raw": 4307,
+      "runs": 6,
+      "covered": 3838,
+      "all_slots": 38719,
+      "covered_slots": 38719,
+      "voters": [
+        0,
+        0,
+        0,
+        60,
+        19,
+        1411,
+        8239,
+        28990
+      ],
+      "predictions": 3839,
+      "true_positive": 3813,
+      "predictive_value": 0.9932274029695233,
+      "recovery": 0.9934861907243356,
+      "tolerance": {
+        "20": 3813,
+        "40": 3813,
+        "80": 3813,
+        "160": 3813
+      },
+      "occupied_in_predicted_silence": 1,
+      "multiple": 6,
+      "pass": true
+    },
+    "2002": {
+      "raw": 5008,
+      "runs": 6,
+      "covered": 4489,
+      "all_slots": 45126,
+      "covered_slots": 45126,
+      "voters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1205,
+        2483,
+        13456,
+        27982
+      ],
+      "predictions": 4500,
+      "true_positive": 4483,
+      "predictive_value": 0.9962222222222222,
+      "recovery": 0.9986633994208064,
+      "tolerance": {
+        "20": 4469,
+        "40": 4483,
+        "80": 4483,
+        "160": 4483
+      },
+      "occupied_in_predicted_silence": 0,
+      "multiple": 2,
+      "pass": true
+    },
+    "2003": {
+      "raw": 2746,
+      "runs": 6,
+      "covered": 35,
+      "all_slots": 44455,
+      "covered_slots": 525,
+      "voters": [
+        0,
+        525
+      ],
+      "predictions": 30,
+      "true_positive": 14,
+      "predictive_value": 0.4666666666666667,
+      "recovery": 0.4,
+      "tolerance": {
+        "20": 14,
+        "40": 14,
+        "80": 14,
+        "160": 14
+      },
+      "occupied_in_predicted_silence": 16,
+      "multiple": 5,
+      "pass": false
+    },
+    "2004": {
+      "raw": 5002,
+      "runs": 6,
+      "covered": 4474,
+      "all_slots": 45172,
+      "covered_slots": 45172,
+      "voters": [
+        0,
+        0,
+        0,
+        8,
+        1083,
+        1333,
+        11179,
+        31569
+      ],
+      "predictions": 4497,
+      "true_positive": 4460,
+      "predictive_value": 0.9917722926395375,
+      "recovery": 0.9968708091193563,
+      "tolerance": {
+        "20": 4454,
+        "40": 4460,
+        "80": 4460,
+        "160": 4460
+      },
+      "occupied_in_predicted_silence": 0,
+      "multiple": 9,
+      "pass": true
+    },
+    "2005": {
+      "raw": 5028,
+      "runs": 6,
+      "covered": 4520,
+      "all_slots": 45183,
+      "covered_slots": 45183,
+      "voters": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1191,
+        2705,
+        12670,
+        28616
+      ],
+      "predictions": 4505,
+      "true_positive": 4463,
+      "predictive_value": 0.9906770255271921,
+      "recovery": 0.9873893805309735,
+      "tolerance": {
+        "20": 4458,
+        "40": 4462,
+        "80": 4463,
+        "160": 4463
+      },
+      "occupied_in_predicted_silence": 1,
+      "multiple": 51,
+      "pass": true
+    },
+    "2007": {
+      "raw": 9822,
+      "runs": 6,
+      "covered": 8792,
+      "all_slots": 91202,
+      "covered_slots": 91202,
+      "voters": [
+        0,
+        0,
+        727,
+        6584,
+        38138,
+        1703,
+        2589,
+        13890,
+        27571
+      ],
+      "predictions": 9083,
+      "true_positive": 8700,
+      "predictive_value": 0.9578333149840361,
+      "recovery": 0.9895359417652412,
+      "tolerance": {
+        "20": 8533,
+        "40": 8657,
+        "80": 8700,
+        "160": 8700
+      },
+      "occupied_in_predicted_silence": 15,
+      "multiple": 33,
+      "pass": true
+    },
+    "2008": {
+      "raw": 9988,
+      "runs": 6,
+      "covered": 8946,
+      "all_slots": 90434,
+      "covered_slots": 90434,
+      "voters": [
+        0,
+        0,
+        457,
+        3446,
+        41343,
+        1416,
+        2328,
+        13432,
+        28012
+      ],
+      "predictions": 8978,
+      "true_positive": 8875,
+      "predictive_value": 0.9885275116952551,
+      "recovery": 0.9920634920634921,
+      "tolerance": {
+        "20": 8826,
+        "40": 8875,
+        "80": 8875,
+        "160": 8875
+      },
+      "occupied_in_predicted_silence": 8,
+      "multiple": 26,
+      "pass": true
+    },
+    "2009": {
+      "raw": 10171,
+      "runs": 6,
+      "covered": 9123,
+      "all_slots": 90431,
+      "covered_slots": 90431,
+      "voters": [
+        0,
+        0,
+        458,
+        5597,
+        39192,
+        1397,
+        10854,
+        32933
+      ],
+      "predictions": 8989,
+      "true_positive": 8899,
+      "predictive_value": 0.9899877628212259,
+      "recovery": 0.9754466732434506,
+      "tolerance": {
+        "20": 8797,
+        "40": 8888,
+        "80": 8899,
+        "160": 8901
+      },
+      "occupied_in_predicted_silence": 16,
+      "multiple": 141,
+      "pass": true
+    },
+    "2010": {
+      "raw": 7473,
+      "runs": 6,
+      "covered": 6712,
+      "all_slots": 90462,
+      "covered_slots": 90462,
+      "voters": [
+        0,
+        0,
+        2150,
+        88312
+      ],
+      "predictions": 6116,
+      "true_positive": 5990,
+      "predictive_value": 0.9793982995421844,
+      "recovery": 0.8924314660309892,
+      "tolerance": {
+        "20": 5928,
+        "40": 5990,
+        "80": 5990,
+        "160": 5990
+      },
+      "occupied_in_predicted_silence": 678,
+      "multiple": 35,
+      "pass": false
+    },
+    "2011": {
+      "raw": 9950,
+      "runs": 7,
+      "covered": 8197,
+      "all_slots": 91338,
+      "covered_slots": 83748,
+      "voters": [
+        0,
+        1309,
+        18,
+        6003,
+        37222,
+        918,
+        32,
+        8347,
+        29899
+      ],
+      "predictions": 8367,
+      "true_positive": 7789,
+      "predictive_value": 0.9309190868889685,
+      "recovery": 0.9502256923264609,
+      "tolerance": {
+        "20": 7550,
+        "40": 7769,
+        "80": 7789,
+        "160": 7789
+      },
+      "occupied_in_predicted_silence": 107,
+      "multiple": 119,
+      "pass": true
+    },
+    "2012": {
+      "raw": 10016,
+      "runs": 7,
+      "covered": 8446,
+      "all_slots": 90153,
+      "covered_slots": 85420,
+      "voters": [
+        0,
+        1445,
+        109,
+        3411,
+        38880,
+        66,
+        11792,
+        29717
+      ],
+      "predictions": 8444,
+      "true_positive": 8210,
+      "predictive_value": 0.9722880151586926,
+      "recovery": 0.9720577788302155,
+      "tolerance": {
+        "20": 8038,
+        "40": 8203,
+        "80": 8210,
+        "160": 8213
+      },
+      "occupied_in_predicted_silence": 127,
+      "multiple": 58,
+      "pass": true
+    },
+    "2013": {
+      "raw": 6980,
+      "runs": 6,
+      "covered": 6271,
+      "all_slots": 90319,
+      "covered_slots": 90319,
+      "voters": [
+        0,
+        0,
+        90319
+      ],
+      "predictions": 6004,
+      "true_positive": 5936,
+      "predictive_value": 0.988674217188541,
+      "recovery": 0.9465794929038431,
+      "tolerance": {
+        "20": 5849,
+        "40": 5919,
+        "80": 5936,
+        "160": 5952
+      },
+      "occupied_in_predicted_silence": 128,
+      "multiple": 90,
+      "pass": true
+    },
+    "2014": {
+      "raw": 6878,
+      "runs": 6,
+      "covered": 6155,
+      "all_slots": 90393,
+      "covered_slots": 90393,
+      "voters": [
+        0,
+        2149,
+        88244
+      ],
+      "predictions": 6045,
+      "true_positive": 5966,
+      "predictive_value": 0.9869313482216708,
+      "recovery": 0.9692932575142161,
+      "tolerance": {
+        "20": 5886,
+        "40": 5962,
+        "80": 5966,
+        "160": 5966
+      },
+      "occupied_in_predicted_silence": 52,
+      "multiple": 126,
+      "pass": true
+    },
+    "2015": {
+      "raw": 6738,
+      "runs": 6,
+      "covered": 6014,
+      "all_slots": 90386,
+      "covered_slots": 90386,
+      "voters": [
+        0,
+        2148,
+        88238
+      ],
+      "predictions": 6027,
+      "true_positive": 5941,
+      "predictive_value": 0.9857308777169405,
+      "recovery": 0.9878616561356834,
+      "tolerance": {
+        "20": 5912,
+        "40": 5929,
+        "80": 5941,
+        "160": 5941
+      },
+      "occupied_in_predicted_silence": 53,
+      "multiple": 10,
+      "pass": true
+    },
+    "2016": {
+      "raw": 5902,
+      "runs": 6,
+      "covered": 4616,
+      "all_slots": 91696,
+      "covered_slots": 82434,
+      "voters": [
+        0,
+        82434
+      ],
+      "predictions": 4063,
+      "true_positive": 3995,
+      "predictive_value": 0.9832635983263598,
+      "recovery": 0.8654679376083189,
+      "tolerance": {
+        "20": 3950,
+        "40": 3992,
+        "80": 3995,
+        "160": 3995
+      },
+      "occupied_in_predicted_silence": 253,
+      "multiple": 96,
+      "pass": false
+    },
+    "2017": {
+      "raw": 5130,
+      "runs": 6,
+      "covered": 4438,
+      "all_slots": 90329,
+      "covered_slots": 87064,
+      "voters": [
+        0,
+        87064
+      ],
+      "predictions": 4518,
+      "true_positive": 4200,
+      "predictive_value": 0.9296148738379814,
+      "recovery": 0.9463722397476341,
+      "tolerance": {
+        "20": 4129,
+        "40": 4198,
+        "80": 4200,
+        "160": 4200
+      },
+      "occupied_in_predicted_silence": 73,
+      "multiple": 64,
+      "pass": true
+    }
+  },
+  "n_subjects": 12,
+  "passed_subjects": 10,
+  "passes": true,
+  "totals": {
+    "raw": 111139,
+    "covered": 95066,
+    "predictions": 94005,
+    "true_positive": 91734,
+    "all_slots": 1215798,
+    "covered_slots": 1147018,
+    "multiple": 871
+  }
+}

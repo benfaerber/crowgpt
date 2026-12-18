@@ -1,0 +1,112 @@
+{
+  "2001": {
+    "raw": 4307,
+    "runs": 6,
+    "covered": 3838,
+    "all_slots": 38719,
+    "covered_slots": 38719,
+    "voters": [
+      0,
+      0,
+      1393,
+      8287,
+      29039
+    ],
+    "predictions": 3829,
+    "true_positive": 3803,
+    "predictive_value": 0.9932097153303735,
+    "recovery": 0.9908806670140698,
+    "tolerance": {
+      "20": 3803,
+      "40": 3803,
+      "80": 3803,
+      "160": 3803
+    },
+    "occupied_in_predicted_silence": 11,
+    "multiple": 6,
+    "pass": true
+  },
+  "2002": {
+    "raw": 5008,
+    "runs": 6,
+    "covered": 4489,
+    "all_slots": 45126,
+    "covered_slots": 45126,
+    "voters": [
+      0,
+      0,
+      0,
+      2347,
+      10780,
+      31999
+    ],
+    "predictions": 4498,
+    "true_positive": 4481,
+    "predictive_value": 0.996220542463317,
+    "recovery": 0.9982178658944085,
+    "tolerance": {
+      "20": 4467,
+      "40": 4481,
+      "80": 4481,
+      "160": 4481
+    },
+    "occupied_in_predicted_silence": 2,
+    "multiple": 2,
+    "pass": true
+  },
+  "2004": {
+    "raw": 5002,
+    "runs": 6,
+    "covered": 4474,
+    "all_slots": 45172,
+    "covered_slots": 45172,
+    "voters": [
+      0,
+      8,
+      1083,
+      8384,
+      35697
+    ],
+    "predictions": 4490,
+    "true_positive": 4453,
+    "predictive_value": 0.9917594654788419,
+    "recovery": 0.9953062136790344,
+    "tolerance": {
+      "20": 4447,
+      "40": 4453,
+      "80": 4453,
+      "160": 4453
+    },
+    "occupied_in_predicted_silence": 7,
+    "multiple": 9,
+    "pass": true
+  },
+  "2005": {
+    "raw": 5028,
+    "runs": 6,
+    "covered": 4520,
+    "all_slots": 45183,
+    "covered_slots": 45183,
+    "voters": [
+      0,
+      0,
+      1,
+      2537,
+      10024,
+      32621
+    ],
+    "predictions": 4504,
+    "true_positive": 4462,
+    "predictive_value": 0.9906749555950266,
+    "recovery": 0.9871681415929203,
+    "tolerance": {
+      "20": 4457,
+      "40": 4461,
+      "80": 4462,
+      "160": 4462
+    },
+    "occupied_in_predicted_silence": 2,
+    "multiple": 51,
+    "pass": true
+  }
+}
