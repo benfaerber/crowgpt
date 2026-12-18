@@ -8,6 +8,58 @@ numpy. Those answers kept evaporating. "Is my mic good enough", "is that a real
 call type or the model guessing", "would a denoiser help" were each measured
 properly and then lost, so the next time they came up the work started over.
 
+## Where the findings are
+
+Written 2026-12-18, when the folder count passed 490. Most folders are
+measured nulls, which is as it should be, and nothing here should be deleted
+for being one. These are the ones to read first.
+
+**About American Crows, and checked by someone other than their author**
+
+- **Accents.** 0326, 0331, 0344, 0345, 0346. Western crows call about 1.3
+  semitones lower than eastern ones; four more places differ from what
+  surrounds them; the Pacific Northwest coast has the roughest voice; the
+  high Appalachian piece is not Fish Crows. Each was audited and the audits
+  changed them. On the public site.
+- **Caws slow down within a run.** 0141, 0145 and 0148 (the gaps grow by
+  about 20 ms a step, the caws do not), 0162 (the next run starts fast
+  again), 0171 and 0172 (other corvids lean the same way), 0257 and 0260
+  (hand-marked calls of known birds). 0347 found it again with a detector
+  that shares no code with them: 64% in each archive.
+- **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
+  reaction by listeners, no hush at a raptor, no change at an arrival, each
+  with how large an effect the test could have seen. Audited.
+
+**Tools that passed their own tests, and that nobody else has rerun**
+
+- 0208 and 0209: two callers in a stereo recording, and the calls that
+  collide.
+- 0213 and 0248: a rattle finder that carries from American to Hooded
+  Crows.
+- 0137: bill tips in video stills.
+- 0200, 0205 and 0210: the event detector produces the look of turn-taking
+  on its own, by losing calls that overlap. Read these before believing any
+  reply or exchange counted from one microphone.
+
+**The blocks, so a number says roughly what it is**
+
+- 0001 to 0131: the project's own history. The microphone, BirdNET, the
+  codec, the generator, the field recordings.
+- 0132 to 0278: one long session on rhythm, two named Hooded Crows,
+  rattles, and begging on video. `POSITIVE-FINDINGS-0195.md` is its own
+  summary of the first third. Eleven folders have no write-up.
+- 0320 to 0331 and 0344 to 0347: tests of the archive, and the accents.
+- 0340 to 0343 and 0350 to 0538: one sixteen-hour session on other
+  studies' recordings of other animals, mostly rooks and zebra finches.
+  Plans were committed before results and two headline results reran to the
+  byte. Two folders are about American Crows (0444, 0445) and both missed.
+  What carries over to crows is method: mates can be found from call timing
+  when every bird has its own channel (0340, 0397, 0410) and not otherwise
+  (0412); a model trained on artificial mixtures names overlapping callers
+  better (0362, 0373); microphone delays, which calls are kept, and each
+  bird's own rhythm each produce the look of an exchange (0364, 0527,
+  0368).
+
 ## Layout
 
 ```

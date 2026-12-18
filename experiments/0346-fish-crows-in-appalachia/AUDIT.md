@@ -158,7 +158,7 @@ kHz dominates it returns half that partial. Nobody listened here either.
 [`audit_witnesses.json`](audit/audit_witnesses.json)
 
 **Other entries.** 316 codes on the lists are missing from `taxonomy.json`,
-which holds species only. Named from the public eBird taxonomy, two matter. The
+which holds species only. Named from the public list of species codes, two matter. The
 American/Fish Crow slash (`y00414`) is on 6 lists, all of which also name a
 Fish Crow. "crow sp." (`crow`) is on 59 lists (Rhode Island 26, Virginia 7,
 Maryland 6, Pennsylvania 5, Florida 4, Louisiana 4), 38 of them without a Fish
