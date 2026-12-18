@@ -1,0 +1,500 @@
+{
+ "published_contrast_reproduced": {
+  "A": {
+   "people": [
+    389,
+    933
+   ],
+   "gap": 0.729,
+   "low": 0.517,
+   "high": 0.943
+  },
+  "B": {
+   "people": [
+    255,
+    522
+   ],
+   "gap": 0.65,
+   "low": 0.372,
+   "high": 0.916
+  },
+  "both": {
+   "people": [
+    627,
+    1407
+   ],
+   "gap": 0.674,
+   "low": 0.507,
+   "high": 0.844
+  }
+ },
+ "checklists": {
+  "checklists_on_disk": 5212,
+  "complete": 4817,
+  "naming_fish_crow": 358,
+  "sizes": {
+   "patch": {
+    "people": 627,
+    "hexagons": 46,
+    "people_in_clear_hexagons": 113,
+    "clear_hexagons": 7,
+    "people_in_fish_crow_country": 428,
+    "fish_crow_country_hexagons": 25,
+    "archive_A_recordings": 1073,
+    "with_a_list_on_disk": 597,
+    "with_a_complete_list_naming_no_fish_crow": 493,
+    "people_with_such_a_list": 113,
+    "with_a_list_naming_fish_crow": 69,
+    "people_with_a_list_naming_fish_crow": 39,
+    "recordings_with_a_fish_crow_heard_under_0.25": 163
+   },
+   "around": {
+    "people": 1407,
+    "hexagons": 122,
+    "people_in_clear_hexagons": 396,
+    "clear_hexagons": 21,
+    "people_in_fish_crow_country": 849,
+    "fish_crow_country_hexagons": 38,
+    "archive_A_recordings": 3205,
+    "with_a_list_on_disk": 2073,
+    "with_a_complete_list_naming_no_fish_crow": 1763,
+    "people_with_such_a_list": 300,
+    "with_a_list_naming_fish_crow": 169,
+    "people_with_a_list_naming_fish_crow": 65,
+    "recordings_with_a_fish_crow_heard_under_0.25": 245
+   }
+  }
+ },
+ "tests": {
+  "by_place": {
+   "clear_hexagons_only": {
+    "A": {
+     "people": [
+      86,
+      274
+     ],
+     "gap": 0.655,
+     "low": 0.176,
+     "high": 1.077
+    },
+    "B": {
+     "people": [
+      29,
+      140
+     ],
+     "gap": 0.78,
+     "low": 0.034,
+     "high": 1.525
+    },
+    "both": {
+     "people": [
+      113,
+      396
+     ],
+     "gap": 0.691,
+     "low": 0.302,
+     "high": 1.057
+    }
+   },
+   "fish_crow_country_only": {
+    "A": {
+     "people": [
+      247,
+      576
+     ],
+     "gap": 0.637,
+     "low": 0.38,
+     "high": 0.897
+    },
+    "B": {
+     "people": [
+      194,
+      297
+     ],
+     "gap": 0.533,
+     "low": 0.215,
+     "high": 0.862
+    },
+    "both": {
+     "people": [
+      428,
+      849
+     ],
+     "gap": 0.573,
+     "low": 0.367,
+     "high": 0.778
+    }
+   },
+   "inside_the_patch_country_minus_clear": {
+    "A": {
+     "people": [
+      247,
+      86
+     ],
+     "gap": 0.186,
+     "low": -0.238,
+     "high": 0.65
+    },
+    "B": {
+     "people": [
+      194,
+      29
+     ],
+     "gap": 0.134,
+     "low": -0.51,
+     "high": 0.817
+    },
+    "both": {
+     "people": [
+      428,
+      113
+     ],
+     "gap": 0.157,
+     "low": -0.209,
+     "high": 0.538
+    }
+   },
+   "slope_inside_the_patch": {
+    "people": 484,
+    "share_of_lists_naming_fish_crow_10th_to_90th": [
+     0.0,
+     0.258
+    ],
+    "semitones_per_unit_share": [
+     -0.09,
+     -1.51,
+     1.37
+    ]
+   }
+  },
+  "by_outing": {
+   "lists_naming_no_fish_crow": {
+    "people": [
+     113,
+     300
+    ],
+    "gap": 0.915,
+    "low": 0.558,
+    "high": 1.228
+   },
+   "inside_the_patch_named_minus_not": {
+    "people": [
+     39,
+     113
+    ],
+    "gap": -0.426,
+    "low": -1.047,
+    "high": 0.18
+   }
+  },
+  "by_ear": {
+   "A": {
+    "people": [
+     367,
+     896
+    ],
+    "gap": 0.769,
+    "low": 0.555,
+    "high": 0.981
+   },
+   "B": {
+    "people": [
+     233,
+     504
+    ],
+    "gap": 0.584,
+    "low": 0.312,
+    "high": 0.869
+   },
+   "both": {
+    "people": [
+     584,
+     1354
+    ],
+    "gap": 0.68,
+    "low": 0.503,
+    "high": 0.859
+   }
+  }
+ },
+ "borrowed_calls_in_clear_hexagons": {
+  "set 1": {
+   "A": {
+    "people": [
+     86,
+     274
+    ],
+    "gap": -0.145,
+    "low": -0.785,
+    "high": 0.46
+   },
+   "B": {
+    "people": [
+     29,
+     140
+    ],
+    "gap": 0.002,
+    "low": -0.818,
+    "high": 0.838
+   },
+   "both": {
+    "people": [
+     113,
+     396
+    ],
+    "gap": -0.04,
+    "low": -0.554,
+    "high": 0.474
+   }
+  },
+  "set 2": {
+   "A": {
+    "people": [
+     86,
+     274
+    ],
+    "gap": -0.031,
+    "low": -0.597,
+    "high": 0.521
+   },
+   "B": {
+    "people": [
+     29,
+     140
+    ],
+    "gap": -0.361,
+    "low": -1.025,
+    "high": 0.28
+   },
+   "both": {
+    "people": [
+     113,
+     396
+    ],
+    "gap": -0.145,
+    "low": -0.602,
+    "high": 0.288
+   }
+  },
+  "set 3": {
+   "A": {
+    "people": [
+     84,
+     266
+    ],
+    "gap": 0.535,
+    "low": 0.027,
+    "high": 1.059
+   },
+   "B": {
+    "people": [
+     25,
+     134
+    ],
+    "gap": -0.117,
+    "low": -0.894,
+    "high": 0.671
+   },
+   "both": {
+    "people": [
+     107,
+     383
+    ],
+    "gap": 0.352,
+    "low": -0.062,
+    "high": 0.779
+   }
+  }
+ },
+ "verdict": {
+  "reading": "not Fish Crows",
+  "parts": {
+   "clear_hexagons_keep_the_gap": true,
+   "outings_without_fish_crow_keep_the_gap": true,
+   "stricter_listening_keeps_the_gap": true,
+   "clear_hexagons_lose_the_gap": false,
+   "fish_crow_country_is_higher_inside_the_patch": false
+  },
+  "published_gap": 0.67
+ },
+ "recordings_filed_as_fish_crow": {
+  "slipping_through": {
+   "all": {
+    "recordings": 107,
+    "fish_crow_named_at_0.25_or_more": 101,
+    "fish_crow_named_at_all": 103,
+    "american_crow_named_at_0.5_or_more": 3,
+    "passing_the_filter": 1,
+    "passing_and_yielding_a_call": 1
+   },
+   "recorded_2024_or_later": {
+    "recordings": 7,
+    "fish_crow_named_at_0.25_or_more": 6,
+    "fish_crow_named_at_all": 6,
+    "american_crow_named_at_0.5_or_more": 0,
+    "passing_the_filter": 0,
+    "passing_and_yielding_a_call": 0
+   },
+   "heard_before_this_experiment": {
+    "recordings": 91,
+    "fish_crow_named_at_0.25_or_more": 90,
+    "fish_crow_named_at_all": 90,
+    "american_crow_named_at_0.5_or_more": 2,
+    "passing_the_filter": 0,
+    "passing_and_yielding_a_call": 0
+   },
+   "heard_now_without_location": {
+    "recordings": 16,
+    "fish_crow_named_at_0.25_or_more": 11,
+    "fish_crow_named_at_all": 13,
+    "american_crow_named_at_0.5_or_more": 1,
+    "passing_the_filter": 1,
+    "passing_and_yielding_a_call": 1
+   }
+  },
+  "measured": {
+   "fish_crow_people": 40,
+   "american_crow_people": 34,
+   "gap": {
+    "pitch": {
+     "people": [
+      40,
+      34
+     ],
+     "fish_crow": 0.172,
+     "american_crow": 6.873,
+     "gap": [
+      -6.701,
+      -8.321,
+      -5.011
+     ]
+    },
+    "duration": {
+     "people": [
+      40,
+      34
+     ],
+     "fish_crow": 4.176,
+     "american_crow": 4.276,
+     "gap": [
+      -0.1,
+      -0.322,
+      0.112
+     ]
+    },
+    "harmonic_contrast": {
+     "people": [
+      40,
+      34
+     ],
+     "fish_crow": 11.907,
+     "american_crow": 13.875,
+     "gap": [
+      -1.968,
+      -3.295,
+      -0.637
+     ]
+    }
+   }
+  },
+  "share_needed": {
+   "pitch": {
+    "patch_gap": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.674,
+     "low": 0.507,
+     "high": 0.844
+    },
+    "fish_minus_american": [
+     -6.701,
+     -8.321,
+     -5.011
+    ],
+    "share_of_fish_crows_needed": -0.101
+   },
+   "duration": {
+    "patch_gap": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": -0.039,
+     "low": -0.088,
+     "high": 0.013
+    },
+    "fish_minus_american": [
+     -0.1,
+     -0.322,
+     0.112
+    ],
+    "share_of_fish_crows_needed": 0.39
+   },
+   "harmonic_contrast": {
+    "patch_gap": {
+     "people": [
+      627,
+      1407
+     ],
+     "gap": 0.101,
+     "low": -0.12,
+     "high": 0.312
+    },
+    "fish_minus_american": [
+     -1.968,
+     -3.295,
+     -0.637
+    ],
+    "share_of_fish_crows_needed": -0.051
+   }
+  }
+ },
+ "refused_for_a_fish_crow": {
+  "patch": {
+   "recordings_with_a_confident_american_crow": 2744,
+   "refused_for_a_fish_crow": 235,
+   "share": 0.0856,
+   "people": 945,
+   "people_with_a_refusal": 150,
+   "reasons": {
+    "kept": 2509,
+    "no confident American Crow": 1567,
+    "Fish Crow present": 235
+   }
+  },
+  "around": {
+   "recordings_with_a_confident_american_crow": 6891,
+   "refused_for_a_fish_crow": 320,
+   "share": 0.0464,
+   "people": 1992,
+   "people_with_a_refusal": 194,
+   "reasons": {
+    "kept": 6571,
+    "no confident American Crow": 2811,
+    "Fish Crow present": 320
+   }
+  }
+ },
+ "planted_answers": {
+  "the_whole_patch_is_high": {
+   "maps": 200,
+   "not Fish Crows": 184,
+   "Fish Crows, at least mostly": 0,
+   "not settled": 16
+  },
+  "only_fish_crow_country_is_high": {
+   "maps": 200,
+   "not Fish Crows": 8,
+   "Fish Crows, at least mostly": 185,
+   "not settled": 7
+  },
+  "no_gap_at_all": {
+   "maps": 200,
+   "not Fish Crows": 1,
+   "Fish Crows, at least mostly": 0,
+   "not settled": 199
+  }
+ }
+}
