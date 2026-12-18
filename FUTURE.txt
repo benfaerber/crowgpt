@@ -10,34 +10,48 @@ few days, this one is everything after. An item graduates from here to there
 when it has a shape and a reason to happen now.
 
 
-[ ] The accent page is built and not deployed; three questions the map left
+[ ] The accent page is built and not deployed; four questions the map left
     open (Yucatan Jay, 2026-12-17)
 
     0326 and 0331: western American Crows call about 1.3 semitones lower than
     eastern ones (607 Hz against 654 Hz), and the gap is there again in
     Xeno-canto recordists no earlier analysis had used (1.7, 0.9 to 2.5; only
-    12 western people). 0331 let the calls draw the groups. Only West and East
-    held, and a map with no borders predicted left-out places better than any
-    set of groups, so the change is gradual. `promo/accents.html` presents it
-    (commit 58119ba1, `make -C promo accents` rebuilds its data). Publishing it
-    with `make -C promo deploy` is Ben's call.
+    12 western people). 0331 let seven measures draw the groups and only West
+    and East held. 0344 asked the same of pitch alone: no bordered grouping is
+    accepted and the borderless map predicts best, but six places differ from
+    their surroundings with the same sign in both archives. Florida is 0.65
+    semitones below the rest of the East, the far Northeast 0.64 below,
+    Appalachia and the mid-Atlantic 0.67 above its neighbours, the Pacific
+    Northwest coast 1.19 above the West. `promo/accents.html` presents them as
+    named places on a map with no borders (commit 82b4d3f0;
+    `make -C promo accents` rebuilds its data). Publishing it with
+    `make -C promo deploy` is Ben's call.
 
     Open, cheapest first:
 
-      - The planned cut drew a patch around New York, Pennsylvania and the
-        Carolinas (about 672 Hz, shorter calls) that moved when people were
-        redrawn. Fish Crows live there and are easy to file as American Crows.
-        Run the species classifier over that patch's recordings before reading
-        anything into it.
-      - The Pacific Northwest coast separates third: pitch like the East,
-        weaker harmonics, longer calls, and recordists disagreeing more than
-        anywhere else. It adds nothing to prediction as a group. It needs a
-        test of its own, planned first: coast against interior West on those
-        measures, scored on recordings 0331 never saw. The old Northwestern
+      - Fish Crows. The Appalachian and mid-Atlantic piece (about 679 Hz, the
+        one piece whose border holds when recordists are redrawn) is where
+        Fish Crows live and are easy to file as American Crows. Run the
+        species classifier over that piece's recordings before reading
+        anything into it. It would not explain Florida, which has Fish Crows
+        and is lower.
+      - A prediction made before looking. Every place on the page was seen in
+        the data and then found again in each archive. The stronger test is
+        to write the six gaps down now and score them on recordings that do
+        not exist yet: next year's uploads, or a third archive larger than
+        the 46 Xeno-canto people.
+      - The Pacific Northwest coast: pitch like the East, weaker harmonics,
+        longer calls, and recordists disagreeing more than anywhere else. Its
+        pitch gap from the West holds in both archives (0344); the other
+        measures need a test of their own, planned first. The old Northwestern
         Crow range is the boundary to test against.
       - Learned or inherited cannot be answered from archives. Birds of known
         origin recorded after moving could (releases, banded dispersers).
         Not ours to do soon.
+
+    Decided not to: count regional groups with a stop-at-first-failure rule.
+    0344 planted a West-sized difference and the rule missed it on 32 of 50
+    maps. Test named places across archives instead.
 
     Consequence for our own work: anything that reads meaning from pitch
     compares western birds with western birds. A pitch rule tuned on the
