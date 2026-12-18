@@ -1,0 +1,1178 @@
+{
+  "audit": {
+    "mornings": 30,
+    "series": 6,
+    "sites": 5,
+    "first_before_largest": 11,
+    "absent_seconds": 214,
+    "mornings_missing_power": 1,
+    "mismatch_gt_1min": 9,
+    "max_abs_min": 13.5,
+    "grid_ticks": 249,
+    "positive_ticks": 30
+  },
+  "primary": {
+    "level": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 15,
+      "ties": 0,
+      "median_raw_difference": -3.1463976382499794,
+      "rate": 0.3577777777777778,
+      "series": {
+        "Bissoe": {
+          "rate": 0.7333333333333334,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.2222222222222222,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.3333333333333333,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.5,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.14444444444444443,
+        0.5844444444444445
+      ],
+      "omit_site": {
+        "Bissoe": 0.2638888888888889,
+        "Gweek": 0.39166666666666666,
+        "CR": 0.36388888888888893,
+        "Trevales": 0.32222222222222224,
+        "Bosvathick": 0.44722222222222224
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.875,
+      "holm_p": 1.0
+    },
+    "rise": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 19,
+      "ties": 0,
+      "median_raw_difference": -0.07160400028331537,
+      "rate": 0.4622222222222222,
+      "series": {
+        "Bissoe": {
+          "rate": 0.5333333333333333,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.8888888888888888,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.2222222222222222,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.17777777777777776,
+        0.7288888888888888
+      ],
+      "omit_site": {
+        "Bissoe": 0.4444444444444444,
+        "Gweek": 0.3555555555555555,
+        "CR": 0.5222222222222221,
+        "Trevales": 0.4111111111111111,
+        "Bosvathick": 0.5777777777777777
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.59375,
+      "holm_p": 1.0
+    },
+    "median": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 15,
+      "ties": 0,
+      "median_raw_difference": -2.9504821250000077,
+      "rate": 0.35777777777777775,
+      "series": {
+        "Bissoe": {
+          "rate": 0.7333333333333334,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.05555555555555555,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.3333333333333333,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.08888888888888888,
+        0.6266666666666667
+      ],
+      "omit_site": {
+        "Bissoe": 0.26388888888888884,
+        "Gweek": 0.43333333333333335,
+        "CR": 0.36388888888888893,
+        "Trevales": 0.28055555555555556,
+        "Bosvathick": 0.4472222222222222
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.84375
+    },
+    "previous": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 8,
+      "ties": 0,
+      "median_raw_difference": -2.8992210210166576,
+      "rate": 0.14666666666666667,
+      "series": {
+        "Bissoe": {
+          "rate": 0.2333333333333333,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.0,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.5,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.0,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.0,
+        0.3466666666666667
+      ],
+      "omit_site": {
+        "Bissoe": 0.125,
+        "Gweek": 0.18333333333333332,
+        "CR": 0.05833333333333333,
+        "Trevales": 0.18333333333333332,
+        "Bosvathick": 0.18333333333333332
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 1.0
+    }
+  },
+  "seven": {
+    "level": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 12,
+      "ties": 0,
+      "median_raw_difference": -1.8959643845833227,
+      "rate": 0.2644444444444444,
+      "series": {
+        "Bissoe": {
+          "rate": 0.6,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.0,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.38888888888888884,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.3333333333333333,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.06666666666666667,
+        0.4622222222222222
+      ],
+      "omit_site": {
+        "Bissoe": 0.18055555555555552,
+        "Gweek": 0.33055555555555555,
+        "CR": 0.23333333333333334,
+        "Trevales": 0.2472222222222222,
+        "Bosvathick": 0.33055555555555555
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.96875
+    },
+    "rise": {
+      "comparisons": 39,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 24,
+      "ties": 0,
+      "median_raw_difference": 0.8502535361333514,
+      "rate": 0.7366666666666667,
+      "series": {
+        "Bissoe": {
+          "rate": 0.6,
+          "cases": 6,
+          "comparisons": 12
+        },
+        "Gweek": {
+          "rate": 0.7222222222222222,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.3611111111111111,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 1.0,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 1.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.5288888888888889,
+        0.9444444444444444
+      ],
+      "omit_site": {
+        "Bissoe": 0.7708333333333333,
+        "Gweek": 0.7402777777777778,
+        "CR": 0.8305555555555555,
+        "Trevales": 0.6708333333333334,
+        "Bosvathick": 0.6708333333333334
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.09375
+    }
+  },
+  "twelve": {
+    "level": {
+      "comparisons": 36,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 11,
+      "ties": 0,
+      "median_raw_difference": -1.8519318531666613,
+      "rate": 0.20277777777777778,
+      "series": {
+        "Bissoe": {
+          "rate": 0.2916666666666667,
+          "cases": 6,
+          "comparisons": 9
+        },
+        "Gweek": {
+          "rate": 0.05555555555555555,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.5,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.16666666666666666,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.05555555555555556,
+        0.36944444444444446
+      ],
+      "omit_site": {
+        "Bissoe": 0.18055555555555555,
+        "Gweek": 0.23958333333333334,
+        "CR": 0.1284722222222222,
+        "Trevales": 0.21180555555555555,
+        "Bosvathick": 0.2534722222222222
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 1.0
+    },
+    "rise": {
+      "comparisons": 36,
+      "mornings": 27,
+      "cases": 19,
+      "wins": 21,
+      "ties": 0,
+      "median_raw_difference": 1.0503471830749973,
+      "rate": 0.44444444444444436,
+      "series": {
+        "Bissoe": {
+          "rate": 0.3333333333333333,
+          "cases": 6,
+          "comparisons": 9
+        },
+        "Gweek": {
+          "rate": 0.7777777777777777,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.4444444444444444,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.2,
+        0.6666666666666666
+      ],
+      "omit_site": {
+        "Bissoe": 0.4722222222222222,
+        "Gweek": 0.36111111111111105,
+        "CR": 0.4444444444444444,
+        "Trevales": 0.38888888888888884,
+        "Bosvathick": 0.5555555555555555
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.6875
+    }
+  },
+  "one": {
+    "level": {
+      "comparisons": 46,
+      "mornings": 28,
+      "cases": 20,
+      "wins": 13,
+      "ties": 0,
+      "median_raw_difference": -3.691632606041665,
+      "rate": 0.3938888888888889,
+      "series": {
+        "Bissoe": {
+          "rate": 0.5666666666666667,
+          "cases": 6,
+          "comparisons": 13
+        },
+        "Gweek": {
+          "rate": 0.05555555555555555,
+          "cases": 6,
+          "comparisons": 14
+        },
+        "CR A": {
+          "rate": 0.2222222222222222,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 0.625,
+          "cases": 4,
+          "comparisons": 7
+        },
+        "Bosvathick": {
+          "rate": 0.5,
+          "cases": 1,
+          "comparisons": 2
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.1911111111111111,
+        0.5766666666666667
+      ],
+      "omit_site": {
+        "Bissoe": 0.3506944444444444,
+        "Gweek": 0.4784722222222222,
+        "CR": 0.43680555555555556,
+        "Trevales": 0.33611111111111114,
+        "Bosvathick": 0.36736111111111114
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.8125
+    },
+    "rise": {
+      "comparisons": 46,
+      "mornings": 28,
+      "cases": 20,
+      "wins": 17,
+      "ties": 0,
+      "median_raw_difference": -0.7824733354083335,
+      "rate": 0.45777777777777773,
+      "series": {
+        "Bissoe": {
+          "rate": 0.39999999999999997,
+          "cases": 6,
+          "comparisons": 13
+        },
+        "Gweek": {
+          "rate": 0.38888888888888884,
+          "cases": 6,
+          "comparisons": 14
+        },
+        "CR A": {
+          "rate": 0.0,
+          "cases": 3,
+          "comparisons": 10
+        },
+        "Trevales": {
+          "rate": 1.0,
+          "cases": 4,
+          "comparisons": 7
+        },
+        "Bosvathick": {
+          "rate": 0.5,
+          "cases": 1,
+          "comparisons": 2
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.18,
+        0.76
+      ],
+      "omit_site": {
+        "Bissoe": 0.4722222222222222,
+        "Gweek": 0.475,
+        "CR": 0.5722222222222222,
+        "Trevales": 0.3222222222222222,
+        "Bosvathick": 0.4472222222222222
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.75
+    }
+  },
+  "rain": {
+    "level": {
+      "comparisons": 17,
+      "mornings": 20,
+      "cases": 9,
+      "wins": 7,
+      "ties": 0,
+      "median_raw_difference": -1.1791558642500064,
+      "rate": 0.3,
+      "series": {
+        "Gweek": {
+          "rate": 0.25,
+          "cases": 2,
+          "comparisons": 4
+        },
+        "Trevales": {
+          "rate": 0.5,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bissoe": {
+          "rate": 0.75,
+          "cases": 2,
+          "comparisons": 5
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        },
+        "CR A": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.05,
+        0.55
+      ],
+      "omit_site": {
+        "Gweek": 0.3125,
+        "Trevales": 0.25,
+        "Bissoe": 0.1875,
+        "Bosvathick": 0.375,
+        "CR": 0.375
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.9375
+    },
+    "rise": {
+      "comparisons": 17,
+      "mornings": 20,
+      "cases": 9,
+      "wins": 7,
+      "ties": 0,
+      "median_raw_difference": -0.40439623650000556,
+      "rate": 0.2583333333333333,
+      "series": {
+        "Gweek": {
+          "rate": 0.5,
+          "cases": 2,
+          "comparisons": 4
+        },
+        "Trevales": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bissoe": {
+          "rate": 0.125,
+          "cases": 2,
+          "comparisons": 5
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        },
+        "CR A": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.025,
+        0.5
+      ],
+      "omit_site": {
+        "Gweek": 0.19791666666666666,
+        "Trevales": 0.15625,
+        "Bissoe": 0.29166666666666663,
+        "Bosvathick": 0.32291666666666663,
+        "CR": 0.32291666666666663
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.9375
+    }
+  },
+  "intact": {
+    "level": {
+      "comparisons": 23,
+      "mornings": 17,
+      "cases": 12,
+      "wins": 7,
+      "ties": 0,
+      "median_raw_difference": -5.470105736916679,
+      "rate": 0.4074074074074074,
+      "series": {
+        "Bissoe": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 3
+        },
+        "Gweek": {
+          "rate": 0.2222222222222222,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.3333333333333333,
+          "cases": 3,
+          "comparisons": 10
+        }
+      },
+      "sites": 3,
+      "ci": [
+        0.2222222222222222,
+        0.6666666666666666
+      ],
+      "omit_site": {
+        "Bissoe": 0.2777777777777778,
+        "Gweek": 0.5,
+        "CR": 0.4444444444444444
+      },
+      "descriptive": false,
+      "assignments": 8,
+      "minimum": 0.125,
+      "p": 0.875
+    },
+    "rise": {
+      "comparisons": 23,
+      "mornings": 17,
+      "cases": 12,
+      "wins": 12,
+      "ties": 0,
+      "median_raw_difference": 0.46165189981665833,
+      "rate": 0.5925925925925926,
+      "series": {
+        "Bissoe": {
+          "rate": 0.6666666666666666,
+          "cases": 3,
+          "comparisons": 3
+        },
+        "Gweek": {
+          "rate": 0.8888888888888888,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.2222222222222222,
+          "cases": 3,
+          "comparisons": 10
+        }
+      },
+      "sites": 3,
+      "ci": [
+        0.2222222222222222,
+        0.8888888888888888
+      ],
+      "omit_site": {
+        "Bissoe": 0.5555555555555556,
+        "Gweek": 0.4444444444444444,
+        "CR": 0.7777777777777777
+      },
+      "descriptive": false,
+      "assignments": 8,
+      "minimum": 0.125,
+      "p": 0.375
+    }
+  },
+  "posthoc": {
+    "previous_same_rain": {
+      "comparisons": 17,
+      "mornings": 20,
+      "cases": 9,
+      "wins": 3,
+      "ties": 0,
+      "median_raw_difference": -1.09093540858332,
+      "rate": 0.325,
+      "series": {
+        "Gweek": {
+          "rate": 0.0,
+          "cases": 2,
+          "comparisons": 4
+        },
+        "Trevales": {
+          "rate": 0.0,
+          "cases": 3,
+          "comparisons": 6
+        },
+        "Bissoe": {
+          "rate": 0.625,
+          "cases": 2,
+          "comparisons": 5
+        },
+        "Bosvathick": {
+          "rate": 0.0,
+          "cases": 1,
+          "comparisons": 1
+        },
+        "CR A": {
+          "rate": 1.0,
+          "cases": 1,
+          "comparisons": 1
+        }
+      },
+      "sites": 5,
+      "ci": [
+        0.0,
+        0.725
+      ],
+      "omit_site": {
+        "Gweek": 0.40625,
+        "Trevales": 0.40625,
+        "Bissoe": 0.25,
+        "Bosvathick": 0.40625,
+        "CR": 0.15625
+      },
+      "descriptive": false,
+      "assignments": 32,
+      "minimum": 0.03125,
+      "p": 0.8125
+    },
+    "previous_intact": {
+      "comparisons": 23,
+      "mornings": 17,
+      "cases": 12,
+      "wins": 5,
+      "ties": 0,
+      "median_raw_difference": -4.021578394550005,
+      "rate": 0.16666666666666666,
+      "series": {
+        "Bissoe": {
+          "rate": 0.0,
+          "cases": 3,
+          "comparisons": 3
+        },
+        "Gweek": {
+          "rate": 0.0,
+          "cases": 6,
+          "comparisons": 10
+        },
+        "CR A": {
+          "rate": 0.5,
+          "cases": 3,
+          "comparisons": 10
+        }
+      },
+      "sites": 3,
+      "ci": [
+        0.0,
+        0.5
+      ],
+      "omit_site": {
+        "Bissoe": 0.25,
+        "Gweek": 0.25,
+        "CR": 0.0
+      },
+      "descriptive": false,
+      "assignments": 8,
+      "minimum": 0.125,
+      "p": 1.0
+    }
+  },
+  "operating": {
+    "level": {
+      "pooled": {
+        "tp": 6,
+        "fn": 24,
+        "fp": 40,
+        "tn": 179,
+        "sensitivity": 0.2,
+        "specificity": 0.817351598173516,
+        "precision": 0.13043478260869565,
+        "balanced": 0.508675799086758,
+        "first_alert": {
+          "on_time": 0,
+          "too_early": 7,
+          "no_alarm": 23,
+          "no_case_tick": 0,
+          "median_minutes": 33.0
+        }
+      },
+      "by_site": {
+        "Bissoe": {
+          "threshold": -63.80540912175,
+          "tp": 0,
+          "fn": 7,
+          "fp": 0,
+          "tn": 47,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "precision": null,
+          "balanced": 0.5,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 0,
+            "no_alarm": 7,
+            "no_case_tick": 0,
+            "median_minutes": null
+          }
+        },
+        "Bosvathick": {
+          "threshold": -63.80540912175,
+          "tp": 0,
+          "fn": 3,
+          "fp": 0,
+          "tn": 21,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "precision": null,
+          "balanced": 0.5,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 0,
+            "no_alarm": 3,
+            "no_case_tick": 0,
+            "median_minutes": null
+          }
+        },
+        "CR": {
+          "threshold": -70.4793551185,
+          "tp": 6,
+          "fn": 2,
+          "fp": 40,
+          "tn": 24,
+          "sensitivity": 0.75,
+          "specificity": 0.375,
+          "precision": 0.13043478260869565,
+          "balanced": 0.5625,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 7,
+            "no_alarm": 1,
+            "no_case_tick": 0,
+            "median_minutes": 33.0
+          }
+        },
+        "Gweek": {
+          "threshold": -63.80540912175,
+          "tp": 0,
+          "fn": 7,
+          "fp": 0,
+          "tn": 53,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "precision": null,
+          "balanced": 0.5,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 0,
+            "no_alarm": 7,
+            "no_case_tick": 0,
+            "median_minutes": null
+          }
+        },
+        "Trevales": {
+          "threshold": -63.80540912175,
+          "tp": 0,
+          "fn": 5,
+          "fp": 0,
+          "tn": 34,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "precision": null,
+          "balanced": 0.5,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 0,
+            "no_alarm": 5,
+            "no_case_tick": 0,
+            "median_minutes": null
+          }
+        }
+      }
+    },
+    "rise": {
+      "pooled": {
+        "tp": 17,
+        "fn": 13,
+        "fp": 126,
+        "tn": 93,
+        "sensitivity": 0.5666666666666667,
+        "specificity": 0.4246575342465753,
+        "precision": 0.11888111888111888,
+        "balanced": 0.49566210045662096,
+        "first_alert": {
+          "on_time": 0,
+          "too_early": 28,
+          "no_alarm": 2,
+          "no_case_tick": 0,
+          "median_minutes": 41.5
+        }
+      },
+      "by_site": {
+        "Bissoe": {
+          "threshold": 0.31891754550001394,
+          "tp": 2,
+          "fn": 5,
+          "fp": 15,
+          "tn": 32,
+          "sensitivity": 0.2857142857142857,
+          "specificity": 0.6808510638297872,
+          "precision": 0.11764705882352941,
+          "balanced": 0.48328267477203646,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 6,
+            "no_alarm": 1,
+            "no_case_tick": 0,
+            "median_minutes": 39.5
+          }
+        },
+        "Bosvathick": {
+          "threshold": -1.3313430235000112,
+          "tp": 1,
+          "fn": 2,
+          "fp": 18,
+          "tn": 3,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.14285714285714285,
+          "precision": 0.05263157894736842,
+          "balanced": 0.23809523809523808,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 3,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 37.0
+          }
+        },
+        "CR": {
+          "threshold": -1.3313430235000112,
+          "tp": 6,
+          "fn": 2,
+          "fp": 56,
+          "tn": 8,
+          "sensitivity": 0.75,
+          "specificity": 0.125,
+          "precision": 0.0967741935483871,
+          "balanced": 0.4375,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 8,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 42.0
+          }
+        },
+        "Gweek": {
+          "threshold": 0.112015489983321,
+          "tp": 5,
+          "fn": 2,
+          "fp": 31,
+          "tn": 22,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.41509433962264153,
+          "precision": 0.1388888888888889,
+          "balanced": 0.5646900269541779,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 7,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 42.0
+          }
+        },
+        "Trevales": {
+          "threshold": -0.8186630843166682,
+          "tp": 3,
+          "fn": 2,
+          "fp": 6,
+          "tn": 28,
+          "sensitivity": 0.6,
+          "specificity": 0.8235294117647058,
+          "precision": 0.3333333333333333,
+          "balanced": 0.7117647058823529,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 4,
+            "no_alarm": 1,
+            "no_case_tick": 0,
+            "median_minutes": 37.5
+          }
+        }
+      }
+    },
+    "clock": {
+      "pooled": {
+        "tp": 27,
+        "fn": 3,
+        "fp": 48,
+        "tn": 171,
+        "sensitivity": 0.9,
+        "specificity": 0.7808219178082192,
+        "precision": 0.36,
+        "balanced": 0.8404109589041096,
+        "first_alert": {
+          "on_time": 6,
+          "too_early": 21,
+          "no_alarm": 3,
+          "no_case_tick": 0,
+          "median_minutes": 12.0
+        }
+      },
+      "by_site": {
+        "Bissoe": {
+          "threshold": -35.0,
+          "tp": 7,
+          "fn": 0,
+          "fp": 19,
+          "tn": 28,
+          "sensitivity": 1.0,
+          "specificity": 0.5957446808510638,
+          "precision": 0.2692307692307692,
+          "balanced": 0.7978723404255319,
+          "first_alert": {
+            "on_time": 1,
+            "too_early": 6,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 18.0
+          }
+        },
+        "Bosvathick": {
+          "threshold": -35.0,
+          "tp": 3,
+          "fn": 0,
+          "fp": 9,
+          "tn": 12,
+          "sensitivity": 1.0,
+          "specificity": 0.5714285714285714,
+          "precision": 0.25,
+          "balanced": 0.7857142857142857,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 3,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 20.0
+          }
+        },
+        "CR": {
+          "threshold": -35.0,
+          "tp": 5,
+          "fn": 3,
+          "fp": 5,
+          "tn": 59,
+          "sensitivity": 0.625,
+          "specificity": 0.921875,
+          "precision": 0.5,
+          "balanced": 0.7734375,
+          "first_alert": {
+            "on_time": 0,
+            "too_early": 5,
+            "no_alarm": 3,
+            "no_case_tick": 0,
+            "median_minutes": 7.0
+          }
+        },
+        "Gweek": {
+          "threshold": -35.0,
+          "tp": 7,
+          "fn": 0,
+          "fp": 10,
+          "tn": 43,
+          "sensitivity": 1.0,
+          "specificity": 0.8113207547169812,
+          "precision": 0.4117647058823529,
+          "balanced": 0.9056603773584906,
+          "first_alert": {
+            "on_time": 2,
+            "too_early": 5,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 7.0
+          }
+        },
+        "Trevales": {
+          "threshold": -35.0,
+          "tp": 5,
+          "fn": 0,
+          "fp": 5,
+          "tn": 29,
+          "sensitivity": 1.0,
+          "specificity": 0.8529411764705882,
+          "precision": 0.5,
+          "balanced": 0.9264705882352942,
+          "first_alert": {
+            "on_time": 3,
+            "too_early": 2,
+            "no_alarm": 0,
+            "no_case_tick": 0,
+            "median_minutes": 5.0
+          }
+        }
+      }
+    }
+  },
+  "quiet": {
+    "tp": 0,
+    "fn": 30,
+    "fp": 0,
+    "tn": 219,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "precision": null,
+    "balanced": 0.5,
+    "first_alert": {
+      "on_time": 0,
+      "too_early": 0,
+      "no_alarm": 30,
+      "no_case_tick": 0,
+      "median_minutes": null
+    }
+  }
+}
