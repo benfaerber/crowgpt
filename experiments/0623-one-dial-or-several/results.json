@@ -1,0 +1,875 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "recordists": 3061,
+  "by_region": {
+   "California": [
+    732,
+    325
+   ],
+   "Interior West": [
+    691,
+    340
+   ],
+   "Pacific Northwest": [
+    704,
+    315
+   ],
+   "Midwest": [
+    1077,
+    402
+   ],
+   "South": [
+    2347,
+    764
+   ],
+   "Northeast": [
+    3208,
+    1192
+   ]
+  }
+ },
+ "contests": {
+  "calls": {
+   "six_regions": {
+    "dials_1": [
+     0.406,
+     0.39,
+     0.422
+    ],
+    "dials_2": [
+     0.44,
+     0.423,
+     0.457
+    ],
+    "dials_3": [
+     0.492,
+     0.475,
+     0.509
+    ],
+    "dials_4": [
+     0.5,
+     0.482,
+     0.516
+    ],
+    "dials_5": [
+     0.517,
+     0.5,
+     0.533
+    ],
+    "every_direction": [
+     0.524,
+     0.506,
+     0.539
+    ],
+    "two_over_one": [
+     0.034,
+     0.02,
+     0.048
+    ],
+    "all_over_one": [
+     0.111,
+     0.093,
+     0.129
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.917,
+       0.904,
+       0.929
+      ],
+      "Interior West": [
+       0.797,
+       0.775,
+       0.82
+      ],
+      "Pacific Northwest": [
+       0.956,
+       0.944,
+       0.965
+      ],
+      "Midwest": [
+       0.644,
+       0.618,
+       0.667
+      ],
+      "South": [
+       0.684,
+       0.664,
+       0.703
+      ],
+      "Northeast": [
+       0.698,
+       0.681,
+       0.716
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.936,
+       0.924,
+       0.947
+      ],
+      "Interior West": [
+       0.811,
+       0.788,
+       0.833
+      ],
+      "Pacific Northwest": [
+       0.959,
+       0.948,
+       0.969
+      ],
+      "Midwest": [
+       0.647,
+       0.622,
+       0.671
+      ],
+      "South": [
+       0.679,
+       0.658,
+       0.697
+      ],
+      "Northeast": [
+       0.717,
+       0.7,
+       0.734
+      ]
+     },
+     "dials_5": {
+      "California": [
+       0.939,
+       0.926,
+       0.95
+      ],
+      "Interior West": [
+       0.853,
+       0.831,
+       0.874
+      ],
+      "Pacific Northwest": [
+       0.959,
+       0.948,
+       0.969
+      ],
+      "Midwest": [
+       0.703,
+       0.678,
+       0.728
+      ],
+      "South": [
+       0.795,
+       0.776,
+       0.812
+      ],
+      "Northeast": [
+       0.79,
+       0.774,
+       0.806
+      ]
+     }
+    }
+   },
+   "california_interior_east": {
+    "dials_1": [
+     0.668,
+     0.645,
+     0.69
+    ],
+    "dials_2": [
+     0.713,
+     0.692,
+     0.736
+    ],
+    "every_direction": [
+     0.723,
+     0.702,
+     0.744
+    ],
+    "two_over_one": [
+     0.045,
+     0.026,
+     0.065
+    ],
+    "all_over_one": [
+     0.045,
+     0.026,
+     0.065
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.958,
+       0.948,
+       0.968
+      ],
+      "Interior West": [
+       0.739,
+       0.712,
+       0.767
+      ],
+      "East": [
+       0.91,
+       0.897,
+       0.923
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.956,
+       0.946,
+       0.967
+      ],
+      "Interior West": [
+       0.838,
+       0.816,
+       0.859
+      ],
+      "East": [
+       0.935,
+       0.924,
+       0.945
+      ]
+     }
+    }
+   }
+  },
+  "quiet_gaps": {
+   "six_regions": {
+    "dials_1": [
+     0.225,
+     0.212,
+     0.24
+    ],
+    "dials_2": [
+     0.247,
+     0.233,
+     0.262
+    ],
+    "dials_3": [
+     0.241,
+     0.227,
+     0.256
+    ],
+    "dials_4": [
+     0.257,
+     0.242,
+     0.273
+    ],
+    "dials_5": [
+     0.26,
+     0.245,
+     0.275
+    ],
+    "every_direction": [
+     0.264,
+     0.249,
+     0.279
+    ],
+    "two_over_one": [
+     0.022,
+     0.006,
+     0.037
+    ],
+    "all_over_one": [
+     0.034,
+     0.017,
+     0.052
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.698,
+       0.67,
+       0.727
+      ],
+      "Interior West": [
+       0.594,
+       0.562,
+       0.624
+      ],
+      "Pacific Northwest": [
+       0.716,
+       0.689,
+       0.743
+      ],
+      "Midwest": [
+       0.549,
+       0.519,
+       0.577
+      ],
+      "South": [
+       0.64,
+       0.618,
+       0.663
+      ],
+      "Northeast": [
+       0.549,
+       0.529,
+       0.57
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.697,
+       0.669,
+       0.727
+      ],
+      "Interior West": [
+       0.578,
+       0.547,
+       0.608
+      ],
+      "Pacific Northwest": [
+       0.723,
+       0.697,
+       0.749
+      ],
+      "Midwest": [
+       0.557,
+       0.527,
+       0.586
+      ],
+      "South": [
+       0.647,
+       0.625,
+       0.67
+      ],
+      "Northeast": [
+       0.557,
+       0.536,
+       0.577
+      ]
+     },
+     "dials_5": {
+      "California": [
+       0.679,
+       0.65,
+       0.709
+      ],
+      "Interior West": [
+       0.623,
+       0.594,
+       0.65
+      ],
+      "Pacific Northwest": [
+       0.716,
+       0.688,
+       0.742
+      ],
+      "Midwest": [
+       0.561,
+       0.531,
+       0.59
+      ],
+      "South": [
+       0.655,
+       0.632,
+       0.677
+      ],
+      "Northeast": [
+       0.59,
+       0.57,
+       0.61
+      ]
+     }
+    }
+   },
+   "california_interior_east": {
+    "dials_1": [
+     0.45,
+     0.428,
+     0.474
+    ],
+    "dials_2": [
+     0.448,
+     0.425,
+     0.472
+    ],
+    "every_direction": [
+     0.464,
+     0.44,
+     0.487
+    ],
+    "two_over_one": [
+     -0.003,
+     -0.024,
+     0.02
+    ],
+    "all_over_one": [
+     -0.003,
+     -0.024,
+     0.02
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.72,
+       0.69,
+       0.749
+      ],
+      "Interior West": [
+       0.583,
+       0.553,
+       0.614
+      ],
+      "East": [
+       0.675,
+       0.652,
+       0.697
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.707,
+       0.677,
+       0.737
+      ],
+      "Interior West": [
+       0.621,
+       0.593,
+       0.65
+      ],
+      "East": [
+       0.685,
+       0.662,
+       0.706
+      ]
+     }
+    }
+   }
+  },
+  "calls_less_the_recording": {
+   "six_regions": {
+    "dials_1": [
+     0.364,
+     0.348,
+     0.381
+    ],
+    "dials_2": [
+     0.403,
+     0.386,
+     0.42
+    ],
+    "dials_3": [
+     0.459,
+     0.442,
+     0.475
+    ],
+    "dials_4": [
+     0.467,
+     0.45,
+     0.484
+    ],
+    "dials_5": [
+     0.484,
+     0.467,
+     0.5
+    ],
+    "every_direction": [
+     0.492,
+     0.475,
+     0.508
+    ],
+    "two_over_one": [
+     0.039,
+     0.024,
+     0.054
+    ],
+    "all_over_one": [
+     0.12,
+     0.101,
+     0.138
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.873,
+       0.856,
+       0.891
+      ],
+      "Interior West": [
+       0.679,
+       0.648,
+       0.707
+      ],
+      "Pacific Northwest": [
+       0.946,
+       0.932,
+       0.958
+      ],
+      "Midwest": [
+       0.649,
+       0.624,
+       0.675
+      ],
+      "South": [
+       0.632,
+       0.611,
+       0.652
+      ],
+      "Northeast": [
+       0.678,
+       0.66,
+       0.695
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.911,
+       0.894,
+       0.926
+      ],
+      "Interior West": [
+       0.735,
+       0.707,
+       0.761
+      ],
+      "Pacific Northwest": [
+       0.947,
+       0.933,
+       0.959
+      ],
+      "Midwest": [
+       0.648,
+       0.623,
+       0.674
+      ],
+      "South": [
+       0.648,
+       0.626,
+       0.668
+      ],
+      "Northeast": [
+       0.694,
+       0.676,
+       0.711
+      ]
+     },
+     "dials_5": {
+      "California": [
+       0.916,
+       0.898,
+       0.931
+      ],
+      "Interior West": [
+       0.816,
+       0.79,
+       0.84
+      ],
+      "Pacific Northwest": [
+       0.946,
+       0.933,
+       0.959
+      ],
+      "Midwest": [
+       0.705,
+       0.681,
+       0.731
+      ],
+      "South": [
+       0.763,
+       0.743,
+       0.782
+      ],
+      "Northeast": [
+       0.77,
+       0.753,
+       0.786
+      ]
+     }
+    }
+   },
+   "california_interior_east": {
+    "dials_1": [
+     0.629,
+     0.606,
+     0.652
+    ],
+    "dials_2": [
+     0.696,
+     0.674,
+     0.718
+    ],
+    "every_direction": [
+     0.7,
+     0.679,
+     0.722
+    ],
+    "two_over_one": [
+     0.066,
+     0.044,
+     0.087
+    ],
+    "all_over_one": [
+     0.066,
+     0.044,
+     0.087
+    ],
+    "told_from_the_rest": {
+     "dials_1": {
+      "California": [
+       0.944,
+       0.93,
+       0.957
+      ],
+      "Interior West": [
+       0.661,
+       0.629,
+       0.691
+      ],
+      "East": [
+       0.878,
+       0.862,
+       0.894
+      ]
+     },
+     "dials_2": {
+      "California": [
+       0.941,
+       0.927,
+       0.955
+      ],
+      "Interior West": [
+       0.811,
+       0.785,
+       0.836
+      ],
+      "East": [
+       0.918,
+       0.905,
+       0.93
+      ]
+     }
+    }
+   }
+  }
+ },
+ "extra_dials_in_calls_over_quiet_gaps": {
+  "six_regions": [
+   0.077,
+   0.053,
+   0.101
+  ],
+  "california_interior_east": [
+   0.048,
+   0.02,
+   0.077
+  ]
+ },
+ "labels_dealt": {
+  "six_regions": {
+   "dials_1": 0.165,
+   "dials_2": 0.168,
+   "dials_3": 0.165,
+   "dials_4": 0.169,
+   "dials_5": 0.166,
+   "every_direction": 0.165
+  },
+  "california_interior_east": {
+   "dials_1": 0.334,
+   "dials_2": 0.344,
+   "every_direction": 0.341
+  }
+ },
+ "distances": {
+  "calls": {
+   "share_of_the_distance_between_six_regions_by_dial": [
+    0.762,
+    0.155,
+    0.067,
+    0.01,
+    0.005
+   ],
+   "squared_distance_between_regions": {
+    "California": {
+     "California": 0.0,
+     "Interior West": 4.94,
+     "Pacific Northwest": 8.03,
+     "Midwest": 11.06,
+     "South": 11.37,
+     "Northeast": 10.76
+    },
+    "Interior West": {
+     "California": 4.94,
+     "Interior West": 0.0,
+     "Pacific Northwest": 12.29,
+     "Midwest": 3.63,
+     "South": 4.98,
+     "Northeast": 2.94
+    },
+    "Pacific Northwest": {
+     "California": 8.03,
+     "Interior West": 12.29,
+     "Pacific Northwest": 0.0,
+     "Midwest": 19.78,
+     "South": 20.28,
+     "Northeast": 18.61
+    },
+    "Midwest": {
+     "California": 11.06,
+     "Interior West": 3.63,
+     "Pacific Northwest": 19.78,
+     "Midwest": 0.0,
+     "South": 0.64,
+     "Northeast": 0.31
+    },
+    "South": {
+     "California": 11.37,
+     "Interior West": 4.98,
+     "Pacific Northwest": 20.28,
+     "Midwest": 0.64,
+     "South": 0.0,
+     "Northeast": 0.98
+    },
+    "Northeast": {
+     "California": 10.76,
+     "Interior West": 2.94,
+     "Pacific Northwest": 18.61,
+     "Midwest": 0.31,
+     "South": 0.98,
+     "Northeast": 0.0
+    }
+   },
+   "interior_west_between_east_and_california": {
+    "along_the_line": [
+     0.409,
+     0.366,
+     0.455
+    ],
+    "off_the_line_squared": [
+     0.114,
+     0.092,
+     0.137
+    ],
+    "off_the_line": 0.337
+   },
+   "not_planned_northwest_coast_between_east_and_california": {
+    "along_the_line": [
+     1.013,
+     0.945,
+     1.102
+    ],
+    "off_the_line_squared": [
+     0.739,
+     0.483,
+     1.002
+    ],
+    "off_the_line": 0.86
+   }
+  },
+  "quiet_gaps": {
+   "share_of_the_distance_between_six_regions_by_dial": [
+    0.667,
+    0.149,
+    0.102,
+    0.065,
+    0.018
+   ],
+   "squared_distance_between_regions": {
+    "California": {
+     "California": 0.0,
+     "Interior West": 0.41,
+     "Pacific Northwest": 0.25,
+     "Midwest": 0.85,
+     "South": 1.27,
+     "Northeast": 0.8
+    },
+    "Interior West": {
+     "California": 0.41,
+     "Interior West": 0.0,
+     "Pacific Northwest": 0.39,
+     "Midwest": 0.49,
+     "South": 0.83,
+     "Northeast": 0.38
+    },
+    "Pacific Northwest": {
+     "California": 0.25,
+     "Interior West": 0.39,
+     "Pacific Northwest": 0.0,
+     "Midwest": 0.96,
+     "South": 1.12,
+     "Northeast": 0.76
+    },
+    "Midwest": {
+     "California": 0.85,
+     "Interior West": 0.49,
+     "Pacific Northwest": 0.96,
+     "Midwest": 0.0,
+     "South": 0.27,
+     "Northeast": 0.13
+    },
+    "South": {
+     "California": 1.27,
+     "Interior West": 0.83,
+     "Pacific Northwest": 1.12,
+     "Midwest": 0.27,
+     "South": 0.0,
+     "Northeast": 0.39
+    },
+    "Northeast": {
+     "California": 0.8,
+     "Interior West": 0.38,
+     "Pacific Northwest": 0.76,
+     "Midwest": 0.13,
+     "South": 0.39,
+     "Northeast": 0.0
+    }
+   },
+   "interior_west_between_east_and_california": {
+    "along_the_line": [
+     0.517,
+     0.382,
+     0.66
+    ],
+    "off_the_line_squared": [
+     0.247,
+     0.112,
+     0.482
+    ],
+    "off_the_line": 0.497
+   },
+   "not_planned_northwest_coast_between_east_and_california": {
+    "along_the_line": [
+     0.827,
+     0.671,
+     1.048
+    ],
+    "off_the_line_squared": [
+     0.251,
+     0.053,
+     0.463
+    ],
+    "off_the_line": 0.501
+   }
+  }
+ },
+ "not_planned_leanings": {
+  "California": {
+   "recordists": 325,
+   "sound_eastern": 0.022,
+   "in_between": 0.083,
+   "sound_western": 0.895
+  },
+  "Interior West": {
+   "recordists": 340,
+   "sound_eastern": 0.165,
+   "in_between": 0.232,
+   "sound_western": 0.603
+  },
+  "East": {
+   "recordists": 2262,
+   "sound_eastern": 0.784,
+   "in_between": 0.145,
+   "sound_western": 0.071
+  }
+ },
+ "verdict": {
+  "place_has_more_than_one_dial": true,
+  "a_second_dial_finds_the_interior_west": true,
+  "the_interior_west_is_off_the_line": true,
+  "the_interior_west_is_its_own_thing": "yes",
+  "it_could_be_the_place": false
+ }
+}
