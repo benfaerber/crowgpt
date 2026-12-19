@@ -19,7 +19,10 @@ Draws on three experiments and repeats none of their analysis:
   model that never heard it. 0349's audit for what that model is reading.
 - 0623 for the three layers that break that one dial down: how much each
   place sounds like California, the interior West and the Pacific Northwest
-  coast, from models that never heard the recordist.
+  coast, from models that never heard the recordist. Its audit for how far
+  each of those layers borrows: at the pitch map's 300 km the coast was
+  painted across the Cascades, so each takes the distance that guessed an
+  unheard recordist best.
 - accent_examples.py, beside this file, for the crow each place plays when it
   is pressed: three caws from the Xeno-canto recording nearest that place's
   own average.
@@ -263,9 +266,24 @@ class Hexagons:
         return np.clip(Smooth(voices).predict(centres, REACH_KM)[:, 0] * voices.spread[0], 0, 1)
 
     def sounds_like(self, centres):
-        """The chance of California, the interior West and the Northwest coast around each centre, smoothed the same way."""
+        """The chance of California, the interior West and the Northwest coast around each centre, each over its own reach."""
         voices = self.recordings.voices(self.places.like)
-        return np.clip(Smooth(voices).predict(centres, REACH_KM) * voices.spread, 0, 1)
+        smooth, reaches = Smooth(voices), Reaches()
+        columns = [
+            smooth.predict(centres, reaches.km[key])[:, k] * voices.spread[k] for k, key in enumerate(LIKE)
+        ]
+        return np.clip(np.column_stack(columns), 0, 1)
+
+
+class Reaches:
+    """How far each region layer borrows: the distance at which 0623's audit guessed an unheard recordist's hexagon best."""
+
+    def __init__(self):
+        tried = json.loads((DIALS / "audit" / "maps.json").read_text())["how_far_to_borrow"]
+        self.km = {
+            key: int(max(tried, key=lambda reach: tried[reach][region]).removesuffix("_km"))
+            for key, region in LIKE.items()
+        }
 
 
 class Regions:
@@ -310,7 +328,7 @@ class Overlap:
 class Checked:
     """The figures the prose quotes, each compared with the result file it came from."""
 
-    def __init__(self, hexagons, regions, places):
+    def __init__(self, hexagons, regions, places, rows):
         gap = regions.found["comb tracker, semitones"]
         outside = json.loads((VOICES / "outside.json").read_text())["west_minus_east"]
         checked = json.loads((VOICES / "audit" / "outside-audit.json").read_text())
@@ -327,7 +345,7 @@ class Checked:
         coast = json.loads((PLACES / "handdrawn.json").read_text())["coast_against_the_west"]
         across = min(way["5 groups"][0] for way in second["across_archives"].values())
         by_key = {row["key"]: row for row in places}
-        self.expected = self._roughness() | self._fish_crows() | self._model() | self._dials() | {
+        self.expected = self._roughness() | self._fish_crows() | self._model() | self._dials(rows) | {
             "accent.gap": round(-gap["gap"], 1),
             "accent.gap.low": round(-gap["high"], 1),
             "accent.gap.high": round(-gap["low"], 1),
@@ -490,14 +508,26 @@ class Checked:
         }
 
     @staticmethod
-    def _dials():
-        """0623: how many dials six regions need, and where the interior West and the Northwest coast sit."""
+    def _dials(rows):
+        """0623 and its audit: how many dials six regions need, where the interior West and the coast sit, what stood."""
         found = json.loads((DIALS / "results.json").read_text())
         six = found["contests"]["calls"]["six_regions"]
         gaps = found["contests"]["quiet_gaps"]["six_regions"]
-        apart = found["distances"]["calls"]
-        interior = apart["interior_west_between_east_and_california"]
-        coast = apart["not_planned_northwest_coast_between_east_and_california"]
+        interior = found["distances"]["calls"]["interior_west_between_east_and_california"]
+        audit = {name: json.loads((DIALS / "audit" / f"{name}.json").read_text()) for name in ("dials", "line", "others", "maps")}
+        again = audit["dials"]["mine"]["first_dealing"]
+        coast = audit["line"]["parts_of_the_coast"]
+        spaces = [
+            space["interior_west"]["off"]
+            for name, space in audit["line"]["other_spaces"].items()
+            if not name.startswith("8_")
+        ]
+        blend = audit["line"]["planted_blend"]
+        others = audit["others"]["six_regions"]["32_directions"]
+        oregon = audit["maps"]["coast_by_latitude"]["Oregon, 42 to 46"]["recordists_held_out"]
+        strictest = audit["maps"]["recordings"]["map_blocks_5_by_5_and_everything_within_100_km"]
+        kept = [strictest[region]["lift_kept"] for region in LIKE.values()]
+        reaches = sorted(set(Reaches().km.values()))
         return {
             "accent.dials.one": round(100 * six["dials_1"][0]),
             "accent.dials.three": round(100 * six["dials_3"][0]),
@@ -505,7 +535,27 @@ class Checked:
             "accent.dials.gaps": round(100 * gaps["dials_5"][0]),
             "accent.dials.interior.along": round(100 * interior["along_the_line"][0]),
             "accent.dials.interior.off": round(interior["off_the_line"], 2),
-            "accent.dials.coast.off": round(coast["off_the_line"], 2),
+            "accent.dials.interior.off.low": min(spaces),
+            "accent.dials.interior.off.high": max(spaces),
+            "accent.dials.interior.highest": round(100 * max(row["interior"] for row in rows)),
+            "accent.dials.again.one": round(100 * again["dials_1"][0]),
+            "accent.dials.again.five": round(100 * again["dials_5"][0]),
+            "accent.dials.blend.above": sum(blend[who]["intervals_wholly_above_zero"] for who in blend),
+            "accent.dials.blend.tries": max(blend[who]["of"] for who in blend),
+            "accent.dials.coast.washington": round(coast["Washington, 46 to 49"]["off"], 2),
+            "accent.dials.coast.north": round(coast["British Columbia and Alaska, 49 and north"]["off"], 2),
+            "accent.dials.coast.oregon": coast["Oregon, 42 to 46"]["off"],
+            "accent.dials.oregon.california": round(100 * oregon["California"]),
+            "accent.dials.oregon.coast": round(100 * oregon["Pacific Northwest"]),
+            "accent.dials.others.recordings": others["recordings"],
+            "accent.dials.others": round(100 * others["no_crow_sounds_models_taught_on_them"]["dials_5"][0]),
+            "accent.dials.others.one": round(100 * others["no_crow_sounds_models_taught_on_them"]["dials_1"][0]),
+            "accent.dials.others.calls.one": round(100 * others["their_crow_calls_models_taught_on_them"]["dials_1"][0]),
+            "accent.dials.others.calls": round(100 * others["their_crow_calls_models_taught_on_them"]["dials_5"][0]),
+            "accent.dials.held.low": round(100 * min(kept)),
+            "accent.dials.held.high": round(100 * max(kept)),
+            "accent.dials.reach": reaches[-1],
+            "accent.dials.reach.coast": reaches[0],
         }
 
     def drifted(self):
@@ -547,7 +597,7 @@ def main():
         )
         clip = place["clip"]
         print(f"    plays XC{clip['xc']}, {clip['by']}, {clip['where']}: {clip['hz']} Hz, {clip['seconds']} s")
-    checked = Checked(hexagons, regions, places)
+    checked = Checked(hexagons, regions, places, rows)
     for name, found in checked.by_archive.items():
         print(f"  {name} by archive:", {a: (found[a]["gap_semitones"], found[a]["low"], found[a]["high"]) for a in "AB"})
     drifted = checked.drifted()

@@ -9,10 +9,12 @@
  * a model gives the recordings around a hexagon from BirdNET's fingerprint of
  * their calls (experiments 0349 and 0621), each state scored by a model that
  * never heard it. One dial makes every place a blend of two ends, so three
- * more layers break it down (experiment 0623): the chance of California, of
- * the interior West and of the Pacific Northwest coast, from a model asked
- * which of six regions a crow is from. Layers that share a group share one
- * pill above the map and are chosen between on a second row.
+ * more layers break it down (experiment 0623, audited): the chance of
+ * California, of the interior West and of the Pacific Northwest coast, from
+ * a model asked which of six regions a crow is from. Each says under its
+ * scale what the audit found the layer cannot be read for. Layers that share
+ * a group share one pill above the map and are chosen between on a second
+ * row.
  *
  * A layer can doubt a place. The pitch meter and a second estimate disagree
  * on half the Pacific Northwest coast's calls (experiment 0345), so the pitch
@@ -187,15 +189,16 @@ class LikeLayer implements Layer {
     `${Math.round(LIKE_FULL * 50)}%`,
     `${Math.round(LIKE_FULL * 100)}% or more`,
   ];
-  readonly caution =
-    "A model's guess, and not checked a second time yet. A coin among six regions would say 17% everywhere.";
+  readonly caution: string;
 
   constructor(
     readonly key: Region,
     readonly label: string,
     private readonly name: string,
     private readonly short: string,
+    aside: string,
   ) {
+    this.caution = `A model's guess, not a measurement. ${aside}A coin among six regions would say 17% everywhere.`;
     this.column = `Model: ${label}`;
     this.title = `Where crows sound like ${name} to a model`;
     this.subject = `how much crow calls sound like ${name} to a model`;
@@ -231,9 +234,21 @@ export const LAYERS: Layer[] = [
   new PitchLayer(),
   new RoughLayer(),
   new WestLayer(),
-  new LikeLayer("california", "California", "California", "California"),
-  new LikeLayer("interior", "Interior West", "the interior West", "interior West"),
-  new LikeLayer("coast", "Northwest coast", "the Northwest coast", "Northwest coast"),
+  new LikeLayer("california", "California", "California", "California", ""),
+  new LikeLayer(
+    "interior",
+    "Interior West",
+    "the interior West",
+    "interior West",
+    "It is faint everywhere, and the scale is not stretched to hide that. ",
+  ),
+  new LikeLayer(
+    "coast",
+    "Northwest coast",
+    "the Northwest coast",
+    "Northwest coast",
+    "It is strong from the Columbia River north; Oregon's coast sounds as much like California. ",
+  ),
 ];
 
 /** One pill above the map, and the layers under it. */

@@ -189,8 +189,9 @@ measure" are experiments 0349 (West or East from BirdNET's fingerprint of a
 recording's calls, audited) and 0621 (whether a map drawn from that
 fingerprint repeats better than the pitch map, not audited, and the page says
 so). The three layers that break the model's one dial down, and "The West is
-three voices, not one", are experiment 0623; its audit was started on
-2026-12-19 and the page says this part has had no second pass.
+three voices, not one", are experiment 0623 and its audit of 2026-12-19,
+which stood on both findings and changed what the page says about the coast
+and how far the three layers borrow.
 
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
 (coastlines, one row per 105 km hexagon with its pitch, its roughness and the
@@ -283,10 +284,21 @@ Things the page is careful about, which an edit should keep:
   the layer drawn**. The two agree at 0.87 and the page calls them close. Do
   not caption the patterns inside a side until they have names.
 - The three region layers are **chances from a six-region model, by models
-  that never heard the recordist**, not the state: California is its own
-  region. The line under the scale says they have not been checked a second
-  time and what a coin would give. They are weaker evidence than the West or
-  East layer, and the section says in which two ways.
+  that never heard the recordist**, not the place. The audit redrew them
+  with the place unheard and they kept 81 to 88% of their contrast, which is
+  the figure the section gives; do not say "never heard the place" of the
+  layers as drawn.
+- **Each region layer borrows from its own distance**, 150 km for California
+  and the Interior West and 75 km for the Northwest coast, read from
+  `audit/maps.json` by `Reaches` in the builder. At the pitch map's 300 km
+  the coast was painted across the Cascades onto crows that do not sound
+  like it. Do not put them back on one reach for tidiness.
+- **The Northwest coast is two things**, and the page never prints one
+  figure for all of it: strong from the Columbia north, and Oregon's coast
+  taken for California as readily as for the coast. The line under that
+  layer's scale says so.
+- **The Interior West layer is faint** and the three layers share one scale.
+  Do not give it a scale of its own.
 - There are **no layers for the Midwest, the South or the Northeast**. 0623
   found them nearly one voice by distance; their maps are three shades of one
   East. Do not add them to fill the row.

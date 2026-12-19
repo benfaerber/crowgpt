@@ -836,43 +836,163 @@
       "value": 41,
       "text": "41%",
       "about": "How often a model allowed one dial (the one direction of BirdNET's fingerprint along which six regions differ most) names the region a recording came from, on recordists it never heard; a coin among six is 17%",
-      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_1 (0.406, 95% interval 0.390 to 0.422); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_1 (0.406, 95% interval 0.390 to 0.422); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
     "accent.dials.three": {
       "value": 49,
       "text": "49%",
       "about": "The same with three dials",
-      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_3 (0.492, 95% interval 0.475 to 0.509); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_3 (0.492, 95% interval 0.475 to 0.509); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
     "accent.dials.five": {
       "value": 52,
       "text": "52%",
       "about": "The same with all five dials six regions can have",
-      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_5 (0.517, 95% interval 0.500 to 0.533; five over one is 11.1 points, 9.3 to 12.9); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · contests, calls, six_regions, dials_5 (0.517, 95% interval 0.500 to 0.533; five over one is 11.1 points, 9.3 to 12.9); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
     "accent.dials.gaps": {
       "value": 26,
       "text": "26%",
       "about": "The same guess from BirdNET's view of each recording's quiet gaps, with no crow in them, five dials",
-      "source": "experiments/0623-one-dial-or-several/results.json · contests, quiet_gaps, six_regions, dials_5 (0.260, 95% interval 0.245 to 0.275; 22.5% with one dial); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · contests, quiet_gaps, six_regions, dials_5 (0.260, 95% interval 0.245 to 0.275; 22.5% with one dial); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
     "accent.dials.interior.along": {
       "value": 41,
       "text": "41%",
       "about": "How far along the line from the East to California the interior West sits, from distances between region averages estimated on two halves of the recordists",
-      "source": "experiments/0623-one-dial-or-several/results.json · distances, calls, interior_west_between_east_and_california, along_the_line (0.409, 95% interval 0.366 to 0.455); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · distances, calls, interior_west_between_east_and_california, along_the_line (0.409, 95% interval 0.366 to 0.455); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
     "accent.dials.interior.off": {
       "value": 0.34,
       "text": "a third",
       "about": "How far off that line the interior West is, as a share of the California-to-East distance",
-      "source": "experiments/0623-one-dial-or-several/results.json · distances, calls, interior_west_between_east_and_california, off_the_line (0.337; squared 0.114, 95% interval 0.092 to 0.137); checked by tools/build_accents.py; not audited"
+      "source": "experiments/0623-one-dial-or-several/results.json · distances, calls, interior_west_between_east_and_california, off_the_line (0.337; squared 0.114, 95% interval 0.092 to 0.137); checked by tools/build_accents.py; audited 2026-12-19 (AUDIT.md there), stands"
     },
-    "accent.dials.coast.off": {
-      "value": 0.86,
-      "text": "0.86",
-      "about": "How far off the California-to-East line the Pacific Northwest coast is, as a share of that line's length; it is 1.01 of the way along it",
-      "source": "experiments/0623-one-dial-or-several/results.json · distances, calls, not_planned_northwest_coast_between_east_and_california, off_the_line (0.860; squared 0.739, 95% interval 0.483 to 1.002); not in the plan; checked by tools/build_accents.py; not audited"
+    "accent.dials.interior.off.low": {
+      "value": 0.272,
+      "text": "a quarter",
+      "about": "The least the interior West is off the California-to-East line across the audit's other ways of cutting the fingerprint down, 16 directions or more; with only the 8 strongest directions it is on the line (squared 0.014, interval -0.001 to 0.034)",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · other_spaces, 16_directions_made_round, interior_west, off (0.272); checked by tools/build_accents.py"
+    },
+    "accent.dials.interior.off.high": {
+      "value": 0.465,
+      "text": "nearly half",
+      "about": "The most the interior West is off that line across the same spaces",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · other_spaces, 64_directions_standardised_not_made_round, interior_west, off (0.465); checked by tools/build_accents.py"
+    },
+    "accent.dials.interior.highest": {
+      "value": 48,
+      "text": "48%",
+      "about": "The highest chance of the interior West in any hexagon on the Accents map's Interior West layer",
+      "source": "promo/src/accents.json · hexagons, the largest interior; the layer is experiments/0623-one-dial-or-several/regionchances.py smoothed over 150 km; checked by tools/build_accents.py"
+    },
+    "accent.dials.again.one": {
+      "value": 40,
+      "text": "40%",
+      "about": "The six-region guess through one dial, rebuilt by the audit with its own folds, dials, reader and scoring",
+      "source": "experiments/0623-one-dial-or-several/audit/dials.json · mine, first_dealing, dials_1 (0.403, 95% interval 0.387 to 0.420); checked by tools/build_accents.py"
+    },
+    "accent.dials.again.five": {
+      "value": 51,
+      "text": "51%",
+      "about": "The same through five dials",
+      "source": "experiments/0623-one-dial-or-several/audit/dials.json · mine, first_dealing, dials_5 (0.509, 95% interval 0.493 to 0.526; five over one 10.6 points, 8.8 to 12.4); checked by tools/build_accents.py"
+    },
+    "accent.dials.blend.tries": {
+      "value": 20,
+      "text": "twenty",
+      "about": "How many blends the audit planted, each a mix of real California and East recordists in the interior West's proportion, each measured with two estimators",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · planted_blend, of (20 with each estimator); checked by tools/build_accents.py"
+    },
+    "accent.dials.blend.above": {
+      "value": 0,
+      "text": "none",
+      "about": "How many of those planted blends came out off the line, by either estimator",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · planted_blend, intervals_wholly_above_zero (0 of 20 and 0 of 20; squared distance off -0.005 and -0.001); checked by tools/build_accents.py"
+    },
+    "accent.dials.coast.washington": {
+      "value": 1.13,
+      "text": "1.13",
+      "about": "How far off the California-to-East line the coast of Washington is, 46 to 49 degrees north, as a share of that line's length",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · parts_of_the_coast, Washington, off (1.134; squared 1.286, 95% interval 1.020 to 1.579; 308 recordings, 144 recordists); checked by tools/build_accents.py"
+    },
+    "accent.dials.coast.north": {
+      "value": 1.01,
+      "text": "1.01",
+      "about": "The same for coastal British Columbia and Alaska",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · parts_of_the_coast, British Columbia and Alaska, off (1.007; squared 1.015, 95% interval 0.723 to 1.364; 252 recordings, 102 recordists); checked by tools/build_accents.py"
+    },
+    "accent.dials.coast.oregon": {
+      "value": 0.355,
+      "text": "about a third",
+      "about": "The same for Oregon west of 121 degrees west",
+      "source": "experiments/0623-one-dial-or-several/audit/line.json · parts_of_the_coast, Oregon, off (0.355; squared 0.126, 95% interval 0.043 to 0.215; 144 recordings, 79 recordists); checked by tools/build_accents.py"
+    },
+    "accent.dials.oregon.california": {
+      "value": 37,
+      "text": "37%",
+      "about": "The chance of California the six-region model gives recordings from Oregon's coast, recordist held out",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · coast_by_latitude, Oregon, recordists_held_out, California (0.371); checked by tools/build_accents.py"
+    },
+    "accent.dials.oregon.coast": {
+      "value": 34,
+      "text": "34%",
+      "about": "The chance of the Pacific Northwest coast it gives the same recordings",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · coast_by_latitude, Oregon, recordists_held_out, Pacific Northwest (0.340; Washington 0.760, British Columbia and Alaska 0.686); checked by tools/build_accents.py"
+    },
+    "accent.dials.others.recordings": {
+      "value": 1386,
+      "text": "1,386",
+      "about": "Recordings that also hold a loud sound with no crow in it (every crow species under 0.02 to BirdNET), across the six regions, 860 recordists",
+      "source": "experiments/0623-one-dial-or-several/audit/others.json · six_regions, 32_directions, recordings; checked by tools/build_accents.py"
+    },
+    "accent.dials.others.one": {
+      "value": 19,
+      "text": "19%",
+      "about": "How often those no-crow sounds name the region through one dial, models taught on them",
+      "source": "experiments/0623-one-dial-or-several/audit/others.json · six_regions, 32_directions, no_crow_sounds_models_taught_on_them, dials_1 (0.187, 95% interval 0.161 to 0.214); checked by tools/build_accents.py"
+    },
+    "accent.dials.others": {
+      "value": 19,
+      "text": "19%",
+      "about": "The same through five dials",
+      "source": "experiments/0623-one-dial-or-several/audit/others.json · six_regions, 32_directions, no_crow_sounds_models_taught_on_them, dials_5 (0.193, 95% interval 0.165 to 0.222; gain over one dial 0.6 points, -2.7 to 4.2); checked by tools/build_accents.py"
+    },
+    "accent.dials.others.calls.one": {
+      "value": 37,
+      "text": "37%",
+      "about": "The crow calls of those same recordings, through one dial",
+      "source": "experiments/0623-one-dial-or-several/audit/others.json · six_regions, 32_directions, their_crow_calls_models_taught_on_them, dials_1 (0.368, 95% interval 0.335 to 0.400); checked by tools/build_accents.py"
+    },
+    "accent.dials.others.calls": {
+      "value": 46,
+      "text": "46%",
+      "about": "The same through five dials",
+      "source": "experiments/0623-one-dial-or-several/audit/others.json · six_regions, 32_directions, their_crow_calls_models_taught_on_them, dials_5 (0.461, 95% interval 0.427 to 0.497; gain 9.3 points, 5.7 to 13.2); checked by tools/build_accents.py"
+    },
+    "accent.dials.held.low": {
+      "value": 81,
+      "text": "81%",
+      "about": "The least of the three western layers' contrast (the chance a region's own recordists get for it, less what recordists elsewhere get) that is kept when the model never heard anyone in the recording's 5 by 5 degree block or within 100 km of it: California",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · recordings, map_blocks_5_by_5_and_everything_within_100_km, lift_kept (California 0.812, Pacific Northwest 0.864, Interior West 0.876); checked by tools/build_accents.py"
+    },
+    "accent.dials.held.high": {
+      "value": 88,
+      "text": "88%",
+      "about": "The most kept: the interior West",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · recordings, map_blocks_5_by_5_and_everything_within_100_km, Interior West, lift_kept (0.876); checked by tools/build_accents.py"
+    },
+    "accent.dials.reach": {
+      "value": 150,
+      "text": "150 km",
+      "about": "How far the California and Interior West layers borrow around a hexagon: the distance at which a map drawn without a recordist guessed their hexagon's average best",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · how_far_to_borrow (California 0.509, 0.521, 0.512, 0.492 and Interior West 0.218, 0.252, 0.237, 0.168 at 75, 150, 300 and 600 km); checked by tools/build_accents.py"
+    },
+    "accent.dials.reach.coast": {
+      "value": 75,
+      "text": "75 km",
+      "about": "The same for the Northwest coast layer",
+      "source": "experiments/0623-one-dial-or-several/audit/maps.json · how_far_to_borrow, Pacific Northwest (0.677, 0.672, 0.630, 0.565 at 75, 150, 300 and 600 km); checked by tools/build_accents.py"
     },
     "finding.slow.share": {
       "value": 68,

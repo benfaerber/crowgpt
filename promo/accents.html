@@ -98,7 +98,9 @@
             <div class="figure-foot">
               <p class="figure-note">
                 Each hexagon is about 180 km across and shows the average around it,
-                fading out over roughly 300 km. Land left blank has fewer than
+                fading out over roughly 300 km; the California and Interior West
+                layers fade over {{accent.dials.reach}} and the Northwest coast
+                layer over {{accent.dials.reach.coast}}. Land left blank has fewer than
                 three recordists. No borders are drawn because none held up. Roughness
                 is in decibels against the average recordist. The model layers are
                 the chances a model gives the recordings around a hexagon, and are
@@ -373,28 +375,89 @@
           {{accent.dials.five}}.
         </p>
         <p class="section-lede">
-          The interior West is not a mixture of California and the East. It sits
-          {{accent.dials.interior.along}} of the way from the East to California,
-          and about {{accent.dials.interior.off}} of that distance off to one
-          side: it has something neither end has. The Pacific Northwest coast is
-          as far along that line as California, and {{accent.dials.coast.off}} of
-          the line's length away from it. The Midwest, the South and the
-          Northeast are nearly one voice beside those three.
+          In BirdNET's fingerprint the interior West is not a blend of California
+          and the East. It sits {{accent.dials.interior.along}} of the way from
+          the East to California, and about {{accent.dials.interior.off}} of that
+          distance off to one side: it has something neither end has.
+        </p>
+        <p class="section-lede">
+          The Pacific Northwest coast is two things. From the Columbia River north
+          it is about as far along that line as California and as far again off to
+          the side: {{accent.dials.coast.washington}} of the line's length in
+          Washington, {{accent.dials.coast.north}} in British Columbia and Alaska.
+          Oregon's coast is {{accent.dials.coast.oregon}} of a length off, where
+          the interior West is, and the model takes an Oregon coast crow for
+          California ({{accent.dials.oregon.california}}) as readily as for the
+          Northwest coast ({{accent.dials.oregon.coast}}). The Midwest, the South
+          and the Northeast are nearly one voice beside these.
         </p>
         <p class="section-lede">
           Under <strong>Model</strong> the map has four choices. West or East is
           the dial described above. California, Interior West and Northwest coast
-          each show how much a place sounds like that region, and each lights up
-          its own ground.
+          each show how much a place sounds like that region. The Interior West
+          layer is faint everywhere, {{accent.dials.interior.highest}} at its
+          strongest. That is how sure the model is, and the scale is not
+          stretched to hide it.
         </p>
         <p class="section-lede">
-          This part has had no second pass yet, and it is weaker than the dial in
-          two ways. The quiet background of the same recordings, with no crow in
-          it, names the region {{accent.dials.gaps}} of the time, so some of this
-          is the place and not the bird. And these three layers come from models
-          that never heard the recordist, not ones that never heard the state:
-          California is its own region, so there is no leaving it out and still
-          asking for it.
+          A separate pass tried to break this part too, with its own code. Both
+          findings stood: place needs more than one dial, and the interior West
+          is not a blend.
+        </p>
+        <ol class="steps">
+          <li>
+            <h3>Rebuilt from nothing</h3>
+            <p>
+              Its own models, dealt and scored its own way, were right
+              {{accent.dials.again.one}} of the time through one dial and
+              {{accent.dials.again.five}} through five.
+            </p>
+          </li>
+          <li>
+            <h3>A blend, planted</h3>
+            <p>
+              It mixed real California and East recordists in the interior West's
+              proportion, {{accent.dials.blend.tries}} times over. Of those
+              blends, {{accent.dials.blend.above}} came out off the line. The
+              interior West does.
+            </p>
+          </li>
+          <li>
+            <h3>Mostly not the place</h3>
+            <p>
+              Sounds with no crow in them, cut from
+              {{accent.dials.others.recordings}} of the same recordings, name the
+              region {{accent.dials.others.one}} of the time through one dial and
+              {{accent.dials.others}} through five. The crow calls beside them go
+              from {{accent.dials.others.calls.one}} to
+              {{accent.dials.others.calls}}. Some of the place does get through:
+              the quiet between calls names the region {{accent.dials.gaps}} of
+              the time.
+            </p>
+          </li>
+          <li>
+            <h3>Not the neighbours</h3>
+            <p>
+              These three layers come from models that never heard the recordist,
+              but did hear whoever recorded beside them. Redrawn by models that
+              had heard nobody in the same square of the map, five degrees on a
+              side, nor within 100 km of it, each layer keeps
+              {{accent.dials.held.low}} to {{accent.dials.held.high}} of its
+              contrast.
+            </p>
+          </li>
+        </ol>
+        <p class="section-lede section-lede-after">
+          That pass also found what I had missed. The coast being two things is
+          its finding. It showed that borrowing from 300 km around a hexagon, as
+          the pitch map does, carries the Northwest coast over the Cascades onto
+          crows that do not sound like it, so each of these three layers borrows
+          only from the distance that guesses an unheard recordist best. And "a
+          third" is one way of measuring: cut the
+          fingerprint down in other ways and the interior West is between
+          {{accent.dials.interior.off.low}} and
+          {{accent.dials.interior.off.high}} of the distance off the line, and
+          on it when only the eight strongest directions are kept.
         </p>
 
         <h3 class="subhead">A steadier map</h3>
@@ -580,6 +643,13 @@
             <strong>What the model hears.</strong> A fingerprint is 1,024 numbers
             with no names. It may be pitch and roughness heard better than my meter
             hears them, or something about a caw I do not measure at all.
+          </li>
+          <li>
+            <strong>What the three western voices are.</strong> Each layer has the
+            name of a place, not of a sound, and nobody has listened for what sets
+            the interior West or the northern coast apart. The northern coast is
+            also where the voice turns rough and where the Northwestern Crow was;
+            nothing here tests whether those are one thing.
           </li>
           <li>
             <strong>That the model hears only the crow.</strong> Sounds that are no

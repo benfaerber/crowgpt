@@ -120,6 +120,8 @@ test("the model layer breaks the West into three regions on a second row", async
   await expect(page.locator(".accent-scale-bar-rising")).toBeVisible();
   await expect(page.locator(".accent-scale-tick").last()).toContainText("50% or more");
   await expect(page.locator("#accent-caution")).toContainText("17%");
+  await expect(page.locator("#accent-caution")).toContainText("Columbia River north");
+  await expect(page.locator("#accent-caution")).not.toContainText("checked a second time");
   expect(await page.locator(".accent-hex").first().getAttribute("style")).not.toBe(california);
 
   await page.locator('.accent-layer[data-layer="pitch"]').click();
