@@ -117,11 +117,15 @@ when it has a shape and a reason to happen now.
     0.5 to 0.7 semitones or more if European recordists vary as American
     ones do.
 
-    A question for Ben before anything larger: one archive, the one that
-    gave 13,256 of the 22,208 American Crow recordings, holds no European
-    crows in the corpus. Fetching them is the only thing that would make a
-    European map possible, and fetching is his call. The 1,146 catalogued
-    Xeno-canto recordings with no audio yet would add few new people.
+    One archive, the one that gave 13,256 of the 22,208 American Crow
+    recordings, holds no European crows in the corpus. Fetching them is the
+    only thing that would make a European map possible, and fetching is
+    Ben's call. The 1,146 catalogued Xeno-canto recordings with no audio yet
+    would add few new people.
+
+    Decided not to, for now (Ben, 2026-12-19): "Lets not do Europe for now."
+    Neither the three-country test nor the fetch. Revisit when he asks, or
+    when a European visitor to the site does.
 
 [ ] What BirdNET's fingerprint hears that seven measures miss, and the map
     it would draw (Yucatan Jay, 2026-12-19)
@@ -155,11 +159,13 @@ when it has a shape and a reason to happen now.
     East to California and a third of that distance off the line. The
     Northwest coast is as far along as California and 0.86 off. So the page
     could show a layer per region, or one map of which region a place sounds
-    most like; `experiments/0623-one-dial-or-several/map.json` has the
-    chances on the page's hexagons. Ben's call, and 0623 wants an audit
-    first: the quiet gaps show a third of the gain, and the other-sounds
-    control was not run. Worth one look: whether the coast's own dial is its
-    roughness.
+    most like. Ben chose the layers the same day: the Model pill on the
+    Accents page now opens a second row, West or East, California, Interior
+    West, Northwest coast (committed, not deployed). An audit of 0623 was
+    started alongside; when it reports, fold it into the README there, into
+    the page's "The West is three voices, not one", and into the line under
+    the scale, before the page is deployed. Worth one look after that:
+    whether the coast's own dial is its roughness.
 
     Ben asked (2026-12-19) whether BirdNET's insides can be read the way
     language models' are. They can, and it is the same experiment one from
