@@ -278,7 +278,14 @@ export type OrphanCapture = {
   modifiedAt: number;
 };
 
+/** What a tap on the Quick Settings tile asked for. */
+export type PocketTileRequest = "on" | "off";
+
+/** How the user answered Android's offer to add the tile. */
+export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";
+
 type RawAudioEvents = {
+  onPocketTile: () => void;
   onAudioLevel: (event: AudioLevelEvent) => void;
   onInputsChanged: (event: InputsChangedEvent) => void;
   onMediaButton: (event: MediaButtonEvent) => void;
@@ -330,6 +337,8 @@ declare class RawAudioNativeModule extends NativeModule<RawAudioEvents> {
   recoverOrphans(known: string[]): Promise<OrphanCapture[]>;
   setIdle(options: IdleOptions | null): Promise<void>;
   idleState(): IdleState | null;
+  takePocketTileRequest(): PocketTileRequest | null;
+  offerPocketTile(): Promise<PocketTileOffer>;
 }
 
 const RawAudioModule = requireNativeModule<RawAudioNativeModule>("RawAudio");
@@ -634,7 +643,25 @@ export function addIdleListener(
   return RawAudioModule.addListener("onIdle", listener);
 }
 
+/** The waiting tile tap, handed over once. Null when there is none. */
+export function takePocketTileRequest(): PocketTileRequest | null {
+  return RawAudioModule.takePocketTileRequest();
+}
+
+/** Fires when a tile tap is waiting in `takePocketTileRequest`. */
+export function addPocketTileListener(listener: () => void): EventSubscription {
+  return RawAudioModule.addListener("onPocketTile", listener);
+}
+
+/** Show Android's own "add this tile" dialog. Android 13 and later. */
+export function offerPocketTile(): Promise<PocketTileOffer> {
+  return RawAudioModule.offerPocketTile();
+}
+
 export default {
+  takePocketTileRequest,
+  addPocketTileListener,
+  offerPocketTile,
   addInputsChangedListener,
   addMediaButtonListener,
   addSessionFailureListener,

@@ -86,6 +86,10 @@ class RawAudioModule : Module() {
         }
     }
 
+    private fun announceTileRequest() {
+        sendEvent("onPocketTile", mapOf<String, Any>())
+    }
+
     private fun acquireMediaButton() {
         // Already holding one: re-enter the contest rather than returning.
         //
@@ -444,7 +448,37 @@ class RawAudioModule : Module() {
         // "start" and "stop" ask JS to drive the normal record path (the same
         // shape as onMediaButton, so capture rows are made in exactly one
         // place), and "disarmed" says the session ended and why.
-        Events("onAudioLevel", "onInputsChanged", "onMediaButton", "onSessionFailure", "onIdle")
+        // onPocketTile says a Quick Settings tap is waiting in
+        // takePocketTileRequest. It carries nothing itself, because the same
+        // tap may have launched the app before anything was listening.
+        Events(
+            "onAudioLevel", "onInputsChanged", "onMediaButton", "onSessionFailure", "onIdle",
+            "onPocketTile",
+        )
+
+        OnCreate {
+            PocketTileState.isRecording = { recorder?.isRecording() == true }
+            PocketTileState.onRequest = ::announceTileRequest
+        }
+
+        // A request to turn on waits for this: the microphone can only be
+        // opened once the app is on screen.
+        OnActivityEntersForeground {
+            if (PocketTileState.hasRequest) announceTileRequest()
+        }
+
+        Function("takePocketTileRequest") {
+            PocketTileState.take(SystemClock.elapsedRealtime())?.wire
+        }
+
+        AsyncFunction("offerPocketTile") { promise: Promise ->
+            val activity = appContext.currentActivity
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU || activity == null) {
+                promise.resolve("unsupported")
+            } else {
+                PocketTileService.offer(activity) { promise.resolve(it) }
+            }
+        }
 
         OnStartObserving("onInputsChanged") {
             watchInputs()
@@ -717,6 +751,7 @@ class RawAudioModule : Module() {
                 // for; anything else — the recordist, a dictation — suspends
                 // the trigger rather than being auto-stopped by it.
                 idle?.recordingStarted()
+                PocketTileService.refresh()
                 promise.resolve(path)
             } catch (e: Exception) {
                 promise.reject("ERR_RECORD_START", e.message, e)
@@ -742,6 +777,7 @@ class RawAudioModule : Module() {
             try {
                 val summary = recorder().stop()
                 idle?.recordingStopped()
+                PocketTileService.refresh()
                 promise.resolve(summary)
             } catch (e: Exception) {
                 promise.reject("ERR_RECORD_STOP", e.message, e)
@@ -900,6 +936,8 @@ class RawAudioModule : Module() {
             VolumeShutterState.enabled = false
             VolumeShutterState.onPress = null
             ListeningService.onStopRequested = null
+            PocketTileState.onRequest = null
+            PocketTileState.isRecording = { false }
             stopHeartbeats()
             idle?.destroy()
             idle = null

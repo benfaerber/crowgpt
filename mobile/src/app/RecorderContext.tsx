@@ -1,6 +1,6 @@
 import { createContext, createElement, useContext, type ReactNode } from "react";
 
-import type { AppServices } from "./AppServices";
+import type { AppServices, Settings } from "./AppServices";
 import type { RecorderView } from "./recorderView";
 import { useRecorder } from "./useRecorder";
 
@@ -32,13 +32,15 @@ const RecorderContext = createContext<RecorderView | null>(null);
 export function RecorderProvider({
   services,
   onRecorded,
+  onSettingsChange,
   children,
 }: {
   services: AppServices;
   onRecorded: () => void;
+  onSettingsChange: (settings: Settings) => void;
   children: ReactNode;
 }) {
-  const recorder = useRecorder(services, onRecorded);
+  const recorder = useRecorder(services, onRecorded, onSettingsChange);
   return createElement(RecorderContext.Provider, { value: recorder }, children);
 }
 

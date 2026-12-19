@@ -14,6 +14,8 @@ import type {
   IdleArmOptions,
   IdleChange,
   IdleSessionState,
+  PocketTileOffer,
+  PocketTileRequest,
 } from "./Recorder";
 
 /**
@@ -24,6 +26,7 @@ import type {
  */
 export class RawAudioRecorder implements Recorder {
   private attached: AudioInput[] = [];
+  private asking: Promise<boolean> | null = null;
 
   constructor(private readonly sampleRate = 48000) {}
 
@@ -31,7 +34,18 @@ export class RawAudioRecorder implements Recorder {
     return RawAudio.setBackground(enabled);
   }
 
-  async requestPermission(): Promise<boolean> {
+  /**
+   * Callers that ask at the same moment share one dialog. Android answers a
+   * second request made during the first as refused, whatever the user taps.
+   */
+  requestPermission(): Promise<boolean> {
+    this.asking ??= this.askForMicrophone().finally(() => {
+      this.asking = null;
+    });
+    return this.asking;
+  }
+
+  private async askForMicrophone(): Promise<boolean> {
     if (Platform.OS !== "android") return true;
     const result = await PermissionsAndroid.request(
       PermissionsAndroid.PERMISSIONS.RECORD_AUDIO,
@@ -186,5 +200,18 @@ export class RawAudioRecorder implements Recorder {
   onIdle(listener: (change: IdleChange) => void): () => void {
     const subscription = RawAudio.addIdleListener(listener);
     return () => subscription.remove();
+  }
+
+  takePocketTileRequest(): PocketTileRequest | null {
+    return RawAudio.takePocketTileRequest();
+  }
+
+  onPocketTile(listener: () => void): () => void {
+    const subscription = RawAudio.addPocketTileListener(listener);
+    return () => subscription.remove();
+  }
+
+  offerPocketTile(): Promise<PocketTileOffer> {
+    return RawAudio.offerPocketTile();
   }
 }

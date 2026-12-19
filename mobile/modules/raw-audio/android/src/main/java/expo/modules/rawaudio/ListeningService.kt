@@ -43,6 +43,7 @@ class ListeningService : Service() {
      */
     override fun onTaskRemoved(rootIntent: Intent?) {
         onStopRequested?.invoke()
+        running = false
         stopSelf()
         super.onTaskRemoved(rootIntent)
     }
@@ -196,7 +197,10 @@ class ListeningService : Service() {
         /** Whether the service is currently holding the microphone permission. */
         @Volatile
         var running = false
-            private set
+            private set(value) {
+                field = value
+                PocketTileService.refresh()
+            }
 
         /**
          * Set when a stop arrives before the service has been delivered.
@@ -210,10 +214,12 @@ class ListeningService : Service() {
         private var stopRequested = false
 
         fun start(context: Context) {
-            running = true
             stopRequested = false
             val intent = Intent(context, ListeningService::class.java)
+            // Throws when Android refuses a start from the background, and a
+            // refused service must not be reported as running.
             context.startForegroundService(intent)
+            running = true
         }
 
         fun stop(context: Context) {

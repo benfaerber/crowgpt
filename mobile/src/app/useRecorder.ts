@@ -14,10 +14,11 @@ import { idleConfigFrom } from "../domain/idle";
 import { planDictation, shouldReopenListening } from "../domain/dictationSession";
 import { deviceRandomBytes } from "../platform/random";
 import type { NewCapture } from "../domain/types";
-import type { AppServices } from "./AppServices";
+import type { AppServices, Settings } from "./AppServices";
 import { PRE_ROLL_SEC, type InputsChange } from "../recording/Recorder";
 import type { DictationControl, IdleControl, RecorderView } from "./recorderView";
 import { log } from "./Log";
+import { usePocketTile } from "./usePocketTile";
 import { wantsFix } from "../domain/location";
 import { withTimeout } from "../domain/timeout";
 import { FIX_TIMEOUT_MS } from "../recording/LocationProvider";
@@ -40,7 +41,11 @@ const STUCK_PRESS_MS = 3_000;
  * touches the network, and it is what makes the rest of the app local-first
  * rather than a UI over an upload queue.
  */
-export function useRecorder(services: AppServices, onRecorded: () => void): RecorderView {
+export function useRecorder(
+  services: AppServices,
+  onRecorded: () => void,
+  onSettingsChange: (settings: Settings) => void,
+): RecorderView {
   const [recording, setRecording] = useState(false);
   const [listening, setListening] = useState(false);
   const [bufferedMs, setBufferedMs] = useState(0);
@@ -146,6 +151,8 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
    */
   const backgroundRef = useRef(inBackground);
   backgroundRef.current = inBackground;
+  /** A session is being opened. A second open is refused, and takes the service down with it. */
+  const opening = useRef(false);
 
   /**
    * The microphone this recording would use, and whether it is the first choice.
@@ -388,6 +395,7 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
       return;
     }
     let cancelled = false;
+    opening.current = true;
     void (async () => {
       if (!(await recorder.requestPermission())) {
         log.warn("recorder", "microphone permission denied while starting to listen");
@@ -428,7 +436,9 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
         });
         setError(failure instanceof Error ? failure.message : String(failure));
       }
-    })();
+    })().finally(() => {
+      opening.current = false;
+    });
     return () => {
       cancelled = true;
       // With background listening on, leaving the screen is not a request to
@@ -497,6 +507,35 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
   // ERR_LISTEN_START — harmless, logged, and pure noise.
   const closedOnLeaving = useRef(false);
 
+  const openBuffer = useCallback(async () => {
+    const { recorder } = services;
+    if (opening.current || recorder.isListening?.() || recorder.isRecording()) return;
+    opening.current = true;
+    try {
+      await recorder.startListening?.({
+        input: services.microphoneNow(),
+        preRollSeconds: PRE_ROLL_SEC,
+        background: backgroundRef.current,
+      });
+      closedOnLeaving.current = false;
+      listeningSince.current = Date.now();
+      meterOn();
+      setListening(true);
+    } finally {
+      opening.current = false;
+    }
+  }, [meterOn, services]);
+
+  const closeOnLeaving = useCallback(() => {
+    closedOnLeaving.current = true;
+    setListening(false);
+    setBufferedMs(0);
+    meterOff();
+    void services.recorder.stopListening?.().catch((failure) =>
+      log.warn("recorder", "stopListening failed — the microphone may still be held", failure));
+    log.info("recorder", "microphone closed on leaving the app");
+  }, [meterOff, services]);
+
   useEffect(() => {
     if (!preRollEnabled) return;
     const subscription = AppState.addEventListener("change", (next) => {
@@ -504,18 +543,7 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
       if (next === "active") {
         if (closedOnLeaving.current && !recorder.isRecording?.()) {
           closedOnLeaving.current = false;
-          void recorder
-            .startListening?.({
-              input: services.microphoneNow(),
-              preRollSeconds: PRE_ROLL_SEC,
-              background: backgroundRef.current,
-            })
-            .then(() => {
-              listeningSince.current = Date.now();
-              meterOn();
-              setListening(true);
-            })
-            .catch((failure) => log.warn("recorder", "could not resume listening", failure));
+          void openBuffer().catch((failure) => log.warn("recorder", "could not resume listening", failure));
         }
         return;
       }
@@ -525,16 +553,10 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
       // its own service, and going home to wait out the hour is the intended
       // use, not a request to stop.
       if (backgroundRef.current || idleArmedRef.current || recorder.isRecording?.()) return;
-      closedOnLeaving.current = true;
-      setListening(false);
-      setBufferedMs(0);
-      meterOff();
-      void recorder.stopListening?.().catch((failure) =>
-        log.warn("recorder", "stopListening failed — the microphone may still be held", failure));
-      log.info("recorder", "microphone closed on leaving the app");
+      closeOnLeaving();
     });
     return () => subscription.remove();
-  }, [meterOff, meterOn, preRollEnabled, services]);
+  }, [closeOnLeaving, openBuffer, preRollEnabled, services]);
 
   useEffect(() => () => unsubscribe.current?.(), []);
 
@@ -1263,6 +1285,33 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
     });
     return () => subscription.remove();
   }, [services]);
+
+  const openPocket = useCallback(async () => {
+    const { recorder, permissions } = services;
+    // One at a time: Android drops a permission request made during another.
+    if (!(await recorder.requestPermission())) {
+      setError("Microphone permission denied");
+      return;
+    }
+    await permissions.request("notifications");
+    const { settings } = services;
+    backgroundRef.current = true;
+    if (!settings.preRoll || !settings.backgroundListening) {
+      onSettingsChange({ ...settings, preRoll: true, backgroundListening: true });
+    }
+    // Switching the buffer on opens the microphone by itself. If it was on
+    // already, the session may have died since, and nothing else reopens it.
+    if (settings.preRoll) await openBuffer();
+  }, [onSettingsChange, openBuffer, services]);
+
+  const closePocket = useCallback(async () => {
+    if (idleArmedRef.current) await disarmIdle();
+    backgroundRef.current = false;
+    onSettingsChange({ ...services.settings, backgroundListening: false });
+    if (AppState.currentState !== "active") closeOnLeaving();
+  }, [closeOnLeaving, disarmIdle, onSettingsChange, services]);
+
+  usePocketTile(services, { open: openPocket, close: closePocket });
 
   return {
     recording, listening, bufferedMs, level, elapsedMs, error, micNote, micLabel,

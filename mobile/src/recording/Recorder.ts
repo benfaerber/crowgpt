@@ -151,6 +151,10 @@ export interface IdleSessionState {
   thresholdDb: number;
 }
 
+export type PocketTileRequest = "on" | "off";
+
+export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";
+
 export interface Recorder {
   /** Ask for microphone access. Resolves false if the user declined. */
   requestPermission(): Promise<boolean>;
@@ -277,6 +281,12 @@ export interface Recorder {
   idleState?(): IdleSessionState | null;
   /** Call back with the trigger's requests; returns an unsubscribe. */
   onIdle?(listener: (change: IdleChange) => void): () => void;
+  /** The Quick Settings tap waiting to be acted on, handed over once. */
+  takePocketTileRequest?(): PocketTileRequest | null;
+  /** Call back when a tile tap is waiting; returns an unsubscribe. */
+  onPocketTile?(listener: () => void): () => void;
+  /** Show Android's dialog offering to add the tile. */
+  offerPocketTile?(): Promise<PocketTileOffer>;
 }
 
 /**

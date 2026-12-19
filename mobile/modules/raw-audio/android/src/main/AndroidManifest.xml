@@ -24,5 +24,20 @@
             android:name=".ListeningService"
             android:exported="false"
             android:foregroundServiceType="microphone" />
+
+        <!-- Exported because SystemUI binds it; the permission keeps everyone else out. -->
+        <service
+            android:name=".PocketTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_pocket_tile"
+            android:label="@string/pocket_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
     </application>
 </manifest>
