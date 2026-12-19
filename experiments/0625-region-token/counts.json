@@ -1,0 +1,148 @@
+{
+  "teach": {
+    "people": 506,
+    "recordings": 1400,
+    "by_region": {
+      "South": 335,
+      "Northeast": 633,
+      "Interior West": 123,
+      "Pacific Northwest": 87,
+      "Midwest": 147,
+      "California": 75
+    }
+  },
+  "check": {
+    "people": 162,
+    "recordings": 410,
+    "by_region": {
+      "Midwest": 39,
+      "Northeast": 148,
+      "Interior West": 37,
+      "Pacific Northwest": 31,
+      "South": 119,
+      "California": 36
+    }
+  },
+  "train": {
+    "before": 134093,
+    "after": 122932,
+    "dropped_groups": 2641,
+    "exclusions_nonexclusive": {
+      "site": 8361,
+      "joined_person": 7536,
+      "name": 9353,
+      "audio_copy": 6757,
+      "index_name": 3255,
+      "account": 8113
+    },
+    "overlaps_after": {},
+    "closest_known_site_km": 0.20987,
+    "recordings_without_mapped_site": 610,
+    "american_crow": 46383,
+    "by_region": {
+      "California": 3045,
+      "Interior West": 2425,
+      "Pacific Northwest": 4098,
+      "Midwest": 4368,
+      "South": 8538,
+      "Northeast": 12745,
+      "unknown": 11164
+    }
+  },
+  "val": {
+    "before": 12666,
+    "after": 11655,
+    "dropped_groups": 254,
+    "exclusions_nonexclusive": {
+      "joined_person": 673,
+      "name": 891,
+      "audio_copy": 602,
+      "index_name": 342,
+      "site": 717,
+      "account": 793
+    },
+    "overlaps_after": {},
+    "closest_known_site_km": 0.22241,
+    "recordings_without_mapped_site": 63,
+    "american_crow": 4173,
+    "by_region": {
+      "California": 224,
+      "Interior West": 267,
+      "Pacific Northwest": 316,
+      "Midwest": 601,
+      "South": 779,
+      "Northeast": 1052,
+      "unknown": 934
+    }
+  },
+  "test": {
+    "before": 13745,
+    "after": 12613,
+    "dropped_groups": 270,
+    "exclusions_nonexclusive": {
+      "site": 858,
+      "joined_person": 686,
+      "name": 876,
+      "audio_copy": 579,
+      "index_name": 293,
+      "account": 754
+    },
+    "overlaps_after": {},
+    "closest_known_site_km": 0.20591,
+    "recordings_without_mapped_site": 59,
+    "american_crow": 4574,
+    "by_region": {
+      "California": 134,
+      "Interior West": 232,
+      "Pacific Northwest": 306,
+      "Midwest": 399,
+      "South": 896,
+      "Northeast": 1179,
+      "unknown": 1428
+    }
+  },
+  "channels": {
+    "training_recordings": 31318,
+    "described_training_recordings": 30994,
+    "clusters": 32,
+    "pinned_training_recordings": {
+      "channel-011": {
+        "California": 79,
+        "Interior West": 50,
+        "Pacific Northwest": 74,
+        "Midwest": 99,
+        "South": 226,
+        "Northeast": 351,
+        "unknown": 99
+      },
+      "channel-031": {
+        "California": 42,
+        "Interior West": 44,
+        "Pacific Northwest": 41,
+        "Midwest": 61,
+        "South": 127,
+        "Northeast": 188,
+        "unknown": 122
+      },
+      "channel-015": {
+        "California": 70,
+        "Interior West": 50,
+        "Pacific Northwest": 63,
+        "Midwest": 76,
+        "South": 154,
+        "Northeast": 245,
+        "unknown": 38
+      },
+      "channel-022": {
+        "California": 68,
+        "Interior West": 50,
+        "Pacific Northwest": 70,
+        "Midwest": 84,
+        "South": 209,
+        "Northeast": 300,
+        "unknown": 38
+      }
+    }
+  },
+  "split_sha256": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5"
+}
