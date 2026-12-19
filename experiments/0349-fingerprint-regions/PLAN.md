@@ -76,3 +76,30 @@ gain in the voice than the headline suggests.
 What the extra information is. If the fingerprint beats the measures in the
 voice, this says that something is there and how much. Naming it is another
 experiment.
+
+## Added before the first run, while writing the code
+
+Five things the plan above left open. None was chosen after seeing a result.
+
+- **Which model scores a twin.** A twin's donor is somebody else's recording,
+  and in four folds out of five that recording was in the training set with
+  its true side. A model with 64 inputs could recognise the donor instead of
+  reading a western voice. So each twin is scored twice: for the voice, by
+  the model that never saw the donor; for the background, by the model that
+  never saw the host. Twins whose host and donor fall in the same fold were
+  seen by neither and are reported as a check. 0348 scored every twin by its
+  host's model, which mattered less with seven inputs.
+- **Who weighs the same.** The recordist being guessed at: the donor for the
+  voice, the host for the background.
+- **One figure for the voice.** The chance that a western stranger scores
+  more western than an eastern one is taken among twins in western
+  backgrounds, again among twins in eastern ones, and the two are averaged.
+  The fingerprint's gain over the measures is the difference of those
+  averages, resampled together.
+- **The same twin for both.** BirdNET heard one twin per recording, the first
+  of the three that were measured. The measures are scored on that twin and
+  not the other two. 8,641 of 8,759 recordings have it.
+- **"Everything the seven measures can predict"** is a straight-line fit from
+  the seven measures, and a flag for a missing one, to each of the 64
+  directions, fitted in the training folds. Call spacing is missing for the
+  1,364 recordings with a single call.
