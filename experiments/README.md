@@ -46,7 +46,10 @@ for being one. These are the ones to read first.
   the Columbia north and by a third in Oregon, which was the audit's
   finding; the page has a layer for each of the three western voices.
   0622 is a count, not a finding: the corpus has enough Carrion Crows to set
-  Germany against the UK and not enough to map either.
+  Germany against the UK and not enough to map either. 0624: the generator
+  could be given a region. Every region has thousands of training bouts, and
+  a call through CrowGPT2's codec and back still tells West from East 82%
+  of the time against 84% untouched. Nothing trained yet; not audited.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.

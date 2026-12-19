@@ -174,6 +174,26 @@ when it has a shape and a reason to happen now.
     ran from Puget Sound north. Nobody has tested either against that
     range, and nobody has listened for what any of the three voices is.
 
+  - A region token for the generator ("make an alarm call of a Utah crow",
+    Ben, 2026-12-19). 0624 says it is worth a training run and did not
+    start one: each of the six regions has 3,700 to 20,000 American Crow
+    training bouts (0021 found about 2,000 buys usable control of a prefix
+    token), and a call through CrowGPT2's codec and back still tells West
+    from East 82.0% of the time against 84.1% untouched; the five codebooks
+    the generator learns keep 80.5%.
+
+    Needs the GPU and Ben's word. The build follows the microphone token
+    (`crowgpt/src/crowgpt/channel.py`): a file mapping each recording to a
+    region or "unknown", one more prefix slot in `Vocabulary`, the token
+    spliced by `Batcher` so nothing is re-encoded, `region=` on `Sampler`.
+    The judge is 0349's model on generated calls, West token against East
+    token with the microphone token pinned, bar set before sampling; 80.5%
+    is the most a perfect generator could show.
+
+    Two things to tell anyone who asks for it: Utah has 233 bouts from 36
+    recordists and gets the interior West's token, and the head's "alarm
+    call" is 77% of everything it labels, so it is close to "a caw".
+
     Ben asked (2026-12-19) whether BirdNET's insides can be read the way
     language models' are. They can, and it is the same experiment one from
     the other end. Three routes, cheapest first. Occlusion: mute a band or a
