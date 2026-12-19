@@ -1,0 +1,124 @@
+{
+ "pull_towards_west": {
+  "duration": -0.003,
+  "peak_position": 0.061,
+  "pitch": -0.685,
+  "pitch_rise": 0.647,
+  "pitch_fall": -0.096,
+  "harmonic_contrast": -0.534,
+  "onset_spacing": 0.031
+ },
+ "one_measure_at_a_time": {
+  "duration": [
+   0.534,
+   0.514,
+   0.553
+  ],
+  "peak_position": [
+   0.494,
+   0.474,
+   0.513
+  ],
+  "pitch": [
+   0.626,
+   0.606,
+   0.644
+  ],
+  "pitch_rise": [
+   0.534,
+   0.515,
+   0.554
+  ],
+  "pitch_fall": [
+   0.507,
+   0.488,
+   0.526
+  ],
+  "harmonic_contrast": [
+   0.594,
+   0.575,
+   0.613
+  ],
+  "onset_spacing": [
+   0.525,
+   0.506,
+   0.545
+  ]
+ },
+ "without_one_measure": {
+  "duration": [
+   0.693,
+   0.675,
+   0.711
+  ],
+  "peak_position": [
+   0.688,
+   0.669,
+   0.705
+  ],
+  "pitch": [
+   0.627,
+   0.608,
+   0.645
+  ],
+  "pitch_rise": [
+   0.649,
+   0.631,
+   0.668
+  ],
+  "pitch_fall": [
+   0.689,
+   0.671,
+   0.707
+  ],
+  "harmonic_contrast": [
+   0.68,
+   0.661,
+   0.698
+  ],
+  "onset_spacing": [
+   0.691,
+   0.673,
+   0.709
+  ]
+ },
+ "conditions_by_kind": {
+  "background spectrum": [
+   0.619,
+   0.601,
+   0.637
+  ],
+  "noise and level": [
+   0.51,
+   0.492,
+   0.529
+  ],
+  "season": [
+   0.528,
+   0.507,
+   0.546
+  ],
+  "hour": [
+   0.496,
+   0.476,
+   0.516
+  ],
+  "file format": [
+   0.486,
+   0.466,
+   0.505
+  ]
+ },
+ "western_scores_more_western_row_by_row": {
+  "real_calls": [
+   0.738,
+   0.724,
+   0.753
+  ],
+  "twins_by_their_donor": [
+   0.739,
+   0.731,
+   0.747
+  ]
+ }
+}

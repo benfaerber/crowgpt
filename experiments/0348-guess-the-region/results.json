@@ -1,0 +1,709 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "recordists": 3061,
+  "single_calls": 62920,
+  "by_side": {
+   "West": [
+    1423,
+    652
+   ],
+   "East": [
+    6632,
+    2262
+   ],
+   "Pacific Northwest": [
+    704,
+    315
+   ]
+  },
+  "by_archive": {
+   "A": 6442,
+   "B": 2317
+  }
+ },
+ "tasks": {
+  "west_or_east": {
+   "classes": [
+    "West",
+    "East"
+   ],
+   "chance": 0.5,
+   "recordings": 8055,
+   "recordists_by_class": [
+    652,
+    2262
+   ],
+   "logistic": {
+    "one_recording": [
+     0.692,
+     0.674,
+     0.71
+    ],
+    "one_recordist": [
+     0.723,
+     0.703,
+     0.742
+    ],
+    "first_class_recordist_scores_higher": [
+     0.762,
+     0.741,
+     0.782
+    ]
+   },
+   "recordists_right_by_class": {
+    "West": 0.741,
+    "East": 0.705
+   },
+   "boosted": {
+    "one_recording": [
+     0.689,
+     0.67,
+     0.707
+    ],
+    "one_recordist": [
+     0.712,
+     0.691,
+     0.732
+    ],
+    "first_class_recordist_scores_higher": [
+     0.797,
+     0.778,
+     0.816
+    ]
+   },
+   "pitch_alone": {
+    "one_recording": [
+     0.626,
+     0.606,
+     0.644
+    ],
+    "one_recordist": [
+     0.646,
+     0.625,
+     0.667
+    ],
+    "first_class_recordist_scores_higher": [
+     0.679,
+     0.655,
+     0.703
+    ]
+   },
+   "as_measured": {
+    "one_recording": [
+     0.686,
+     0.667,
+     0.703
+    ],
+    "one_recordist": [
+     0.713,
+     0.693,
+     0.732
+    ],
+    "first_class_recordist_scores_higher": [
+     0.767,
+     0.746,
+     0.786
+    ]
+   },
+   "conditions_alone": {
+    "one_recording": [
+     0.621,
+     0.602,
+     0.639
+    ],
+    "one_recordist": [
+     0.637,
+     0.617,
+     0.657
+    ],
+    "first_class_recordist_scores_higher": [
+     0.686,
+     0.664,
+     0.709
+    ]
+   },
+   "labels_dealt": {
+    "one_recording": [
+     0.503,
+     0.485,
+     0.522
+    ],
+    "one_recordist": [
+     0.502,
+     0.48,
+     0.525
+    ],
+    "first_class_recordist_scores_higher": [
+     0.514,
+     0.49,
+     0.541
+    ]
+   },
+   "calls": 57337,
+   "one_call": [
+    0.65,
+    0.636,
+    0.663
+   ]
+  },
+  "three_sides": {
+   "classes": [
+    "West",
+    "East",
+    "Pacific Northwest"
+   ],
+   "chance": 0.333,
+   "recordings": 8759,
+   "recordists_by_class": [
+    652,
+    2262,
+    315
+   ],
+   "logistic": {
+    "one_recording": [
+     0.563,
+     0.542,
+     0.584
+    ],
+    "one_recordist": [
+     0.604,
+     0.58,
+     0.626
+    ]
+   },
+   "recordists_right_by_class": {
+    "West": 0.512,
+    "East": 0.655,
+    "Pacific Northwest": 0.644
+   },
+   "boosted": {
+    "one_recording": [
+     0.58,
+     0.559,
+     0.601
+    ],
+    "one_recordist": [
+     0.603,
+     0.579,
+     0.626
+    ]
+   },
+   "pitch_alone": {
+    "one_recording": [
+     0.431,
+     0.411,
+     0.451
+    ],
+    "one_recordist": [
+     0.444,
+     0.422,
+     0.466
+    ]
+   },
+   "as_measured": {
+    "one_recording": [
+     0.557,
+     0.535,
+     0.578
+    ],
+    "one_recordist": [
+     0.594,
+     0.57,
+     0.617
+    ]
+   },
+   "conditions_alone": {
+    "one_recording": [
+     0.456,
+     0.435,
+     0.48
+    ],
+    "one_recordist": [
+     0.471,
+     0.448,
+     0.496
+    ]
+   },
+   "labels_dealt": {
+    "one_recording": [
+     0.327,
+     0.306,
+     0.349
+    ],
+    "one_recordist": [
+     0.336,
+     0.313,
+     0.361
+    ]
+   },
+   "calls": 62920,
+   "one_call": [
+    0.518,
+    0.502,
+    0.533
+   ]
+  },
+  "six_pieces": {
+   "classes": [
+    "Washington, British Columbia, Oregon",
+    "California, Colorado, Alberta",
+    "Ontario, Texas, New York",
+    "Virginia, North Carolina, Maryland",
+    "Qu\u00e9bec, Vermont, Maine",
+    "Florida, Georgia"
+   ],
+   "chance": 0.167,
+   "recordings": 8759,
+   "recordists_by_class": [
+    317,
+    646,
+    1203,
+    627,
+    336,
+    233
+   ],
+   "logistic": {
+    "one_recording": [
+     0.316,
+     0.3,
+     0.332
+    ],
+    "one_recordist": [
+     0.351,
+     0.333,
+     0.369
+    ]
+   },
+   "recordists_right_by_class": {
+    "Washington, British Columbia, Oregon": 0.565,
+    "California, Colorado, Alberta": 0.412,
+    "Ontario, Texas, New York": 0.214,
+    "Virginia, North Carolina, Maryland": 0.427,
+    "Qu\u00e9bec, Vermont, Maine": 0.205,
+    "Florida, Georgia": 0.283
+   },
+   "boosted": {
+    "one_recording": [
+     0.309,
+     0.295,
+     0.324
+    ],
+    "one_recordist": [
+     0.334,
+     0.317,
+     0.351
+    ]
+   },
+   "pitch_alone": {
+    "one_recording": [
+     0.225,
+     0.215,
+     0.236
+    ],
+    "one_recordist": [
+     0.238,
+     0.226,
+     0.25
+    ]
+   },
+   "as_measured": {
+    "one_recording": [
+     0.323,
+     0.307,
+     0.339
+    ],
+    "one_recordist": [
+     0.358,
+     0.339,
+     0.376
+    ]
+   },
+   "conditions_alone": {
+    "one_recording": [
+     0.294,
+     0.277,
+     0.311
+    ],
+    "one_recordist": [
+     0.313,
+     0.294,
+     0.332
+    ]
+   },
+   "labels_dealt": {
+    "one_recording": [
+     0.162,
+     0.148,
+     0.176
+    ],
+    "one_recordist": [
+     0.165,
+     0.149,
+     0.18
+    ]
+   },
+   "calls": 62920,
+   "one_call": [
+    0.282,
+    0.271,
+    0.294
+   ]
+  }
+ },
+ "across_archives": {
+  "learned_on_A_scored_on_B": {
+   "learned_from_recordists": 1742,
+   "scored_on_recordists": [
+    198,
+    809
+   ],
+   "one_recording": [
+    0.677,
+    0.643,
+    0.71
+   ],
+   "one_recordist": [
+    0.692,
+    0.654,
+    0.727
+   ],
+   "first_class_recordist_scores_higher": [
+    0.737,
+    0.698,
+    0.775
+   ]
+  },
+  "learned_on_B_scored_on_A": {
+   "learned_from_recordists": 997,
+   "scored_on_recordists": [
+    434,
+    1374
+   ],
+   "one_recording": [
+    0.682,
+    0.66,
+    0.703
+   ],
+   "one_recordist": [
+    0.706,
+    0.682,
+    0.73
+   ],
+   "first_class_recordist_scores_higher": [
+    0.766,
+    0.741,
+    0.79
+   ]
+  }
+ },
+ "borrowed_calls": {
+  "twins": 23845,
+  "twins_with_a_donor_on_either_side": 21557,
+  "real_calls_same_recordings": [
+   0.762,
+   0.741,
+   0.782
+  ],
+  "donor_side_from_the_twin": [
+   0.802,
+   0.787,
+   0.817
+  ],
+  "host_side_from_the_twin": [
+   0.469,
+   0.443,
+   0.495
+  ],
+  "host_side_donors_from_one_side": {
+   "West donors": {
+    "twins_in_western_and_eastern_backgrounds": [
+     527,
+     3635
+    ],
+    "western_background_scores_more_western": [
+     0.487,
+     0.45,
+     0.526
+    ]
+   },
+   "East donors": {
+    "twins_in_western_and_eastern_backgrounds": [
+     3324,
+     14071
+    ],
+    "western_background_scores_more_western": [
+     0.5,
+     0.475,
+     0.524
+    ]
+   }
+  }
+ },
+ "xeno_canto": {
+  "recordings": 123,
+  "recordists_by_class": [
+   12,
+   34
+  ],
+  "one_recording": [
+   0.814,
+   0.698,
+   0.906
+  ],
+  "one_recordist": [
+   0.885,
+   0.771,
+   0.97
+  ],
+  "first_class_recordist_scores_higher": [
+   0.907,
+   0.8,
+   0.986
+  ]
+ },
+ "states": {
+  "by_state": {
+   "British Columbia": {
+    "side": "West",
+    "recordists": 22,
+    "guessed_west": 0.773,
+    "mean_chance_of_west": 0.612
+   },
+   "Arizona": {
+    "side": "West",
+    "recordists": 23,
+    "guessed_west": 0.739,
+    "mean_chance_of_west": 0.58
+   },
+   "New Mexico": {
+    "side": "West",
+    "recordists": 40,
+    "guessed_west": 0.75,
+    "mean_chance_of_west": 0.578
+   },
+   "California": {
+    "side": "West",
+    "recordists": 292,
+    "guessed_west": 0.747,
+    "mean_chance_of_west": 0.576
+   },
+   "Utah": {
+    "side": "West",
+    "recordists": 22,
+    "guessed_west": 0.682,
+    "mean_chance_of_west": 0.574
+   },
+   "Colorado": {
+    "side": "West",
+    "recordists": 84,
+    "guessed_west": 0.75,
+    "mean_chance_of_west": 0.562
+   },
+   "Alberta": {
+    "side": "West",
+    "recordists": 54,
+    "guessed_west": 0.648,
+    "mean_chance_of_west": 0.536
+   },
+   "Nova Scotia": {
+    "side": "East",
+    "recordists": 36,
+    "guessed_west": 0.583,
+    "mean_chance_of_west": 0.526
+   },
+   "Maine": {
+    "side": "East",
+    "recordists": 39,
+    "guessed_west": 0.487,
+    "mean_chance_of_west": 0.488
+   },
+   "Qu\u00e9bec": {
+    "side": "East",
+    "recordists": 95,
+    "guessed_west": 0.432,
+    "mean_chance_of_west": 0.474
+   },
+   "Vermont": {
+    "side": "East",
+    "recordists": 56,
+    "guessed_west": 0.393,
+    "mean_chance_of_west": 0.469
+   },
+   "Massachusetts": {
+    "side": "East",
+    "recordists": 102,
+    "guessed_west": 0.333,
+    "mean_chance_of_west": 0.468
+   },
+   "Connecticut": {
+    "side": "East",
+    "recordists": 22,
+    "guessed_west": 0.318,
+    "mean_chance_of_west": 0.451
+   },
+   "Wisconsin": {
+    "side": "East",
+    "recordists": 52,
+    "guessed_west": 0.385,
+    "mean_chance_of_west": 0.441
+   },
+   "Florida": {
+    "side": "East",
+    "recordists": 210,
+    "guessed_west": 0.314,
+    "mean_chance_of_west": 0.428
+   },
+   "Alabama": {
+    "side": "East",
+    "recordists": 28,
+    "guessed_west": 0.286,
+    "mean_chance_of_west": 0.427
+   },
+   "Ontario": {
+    "side": "East",
+    "recordists": 185,
+    "guessed_west": 0.319,
+    "mean_chance_of_west": 0.419
+   },
+   "Louisiana": {
+    "side": "East",
+    "recordists": 26,
+    "guessed_west": 0.308,
+    "mean_chance_of_west": 0.408
+   },
+   "Texas": {
+    "side": "East",
+    "recordists": 160,
+    "guessed_west": 0.306,
+    "mean_chance_of_west": 0.408
+   },
+   "New York": {
+    "side": "East",
+    "recordists": 135,
+    "guessed_west": 0.267,
+    "mean_chance_of_west": 0.407
+   },
+   "Illinois": {
+    "side": "East",
+    "recordists": 47,
+    "guessed_west": 0.34,
+    "mean_chance_of_west": 0.405
+   },
+   "Minnesota": {
+    "side": "East",
+    "recordists": 59,
+    "guessed_west": 0.254,
+    "mean_chance_of_west": 0.401
+   },
+   "South Carolina": {
+    "side": "East",
+    "recordists": 30,
+    "guessed_west": 0.233,
+    "mean_chance_of_west": 0.401
+   },
+   "Arkansas": {
+    "side": "East",
+    "recordists": 21,
+    "guessed_west": 0.19,
+    "mean_chance_of_west": 0.396
+   },
+   "New Jersey": {
+    "side": "East",
+    "recordists": 38,
+    "guessed_west": 0.237,
+    "mean_chance_of_west": 0.394
+   },
+   "Tennessee": {
+    "side": "East",
+    "recordists": 45,
+    "guessed_west": 0.2,
+    "mean_chance_of_west": 0.394
+   },
+   "Indiana": {
+    "side": "East",
+    "recordists": 22,
+    "guessed_west": 0.182,
+    "mean_chance_of_west": 0.383
+   },
+   "North Carolina": {
+    "side": "East",
+    "recordists": 87,
+    "guessed_west": 0.253,
+    "mean_chance_of_west": 0.379
+   },
+   "Pennsylvania": {
+    "side": "East",
+    "recordists": 116,
+    "guessed_west": 0.198,
+    "mean_chance_of_west": 0.376
+   },
+   "Ohio": {
+    "side": "East",
+    "recordists": 63,
+    "guessed_west": 0.254,
+    "mean_chance_of_west": 0.375
+   },
+   "Maryland": {
+    "side": "East",
+    "recordists": 65,
+    "guessed_west": 0.215,
+    "mean_chance_of_west": 0.374
+   },
+   "Missouri": {
+    "side": "East",
+    "recordists": 29,
+    "guessed_west": 0.207,
+    "mean_chance_of_west": 0.367
+   },
+   "Virginia": {
+    "side": "East",
+    "recordists": 97,
+    "guessed_west": 0.165,
+    "mean_chance_of_west": 0.367
+   },
+   "Georgia": {
+    "side": "East",
+    "recordists": 47,
+    "guessed_west": 0.191,
+    "mean_chance_of_west": 0.354
+   },
+   "Kentucky": {
+    "side": "East",
+    "recordists": 25,
+    "guessed_west": 0.08,
+    "mean_chance_of_west": 0.354
+   },
+   "Michigan": {
+    "side": "East",
+    "recordists": 59,
+    "guessed_west": 0.153,
+    "mean_chance_of_west": 0.349
+   }
+  },
+  "between_states_on_one_side": {
+   "West": {
+    "states": 7,
+    "recordists": 537,
+    "spread_of_state_averages": 0.015,
+    "spread_with_recordists_dealt_among_states": 0.016,
+    "p": 0.5687
+   },
+   "East": {
+    "states": 29,
+    "recordists": 1996,
+    "spread_of_state_averages": 0.0384,
+    "spread_with_recordists_dealt_among_states": 0.0204,
+    "p": 0.0005
+   }
+  }
+ },
+ "verdict": {
+  "a_guesser_exists": true,
+  "one_recording_interval_above_60": true,
+  "above_55_across_archives_both_ways": true,
+  "worth_showing_a_visitor": false,
+  "background_gives_nothing_away": true,
+  "conditions_alone_guess_as_well_as_the_calls": false
+ }
+}
