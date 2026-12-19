@@ -54,7 +54,7 @@ class Picture:
                 self.borders.append(np.stack([x, y], 1))
 
     def _agree(self, frame, view, k=0):
-        return self.found[frame][view]["agreement"][k][0]
+        return self.found[frame][view]["agreement"][k][0] + 1e-9
 
     def _towards_west(self, values):
         west, east = values[self.side == "West"].mean(), values[self.side == "East"].mean()
