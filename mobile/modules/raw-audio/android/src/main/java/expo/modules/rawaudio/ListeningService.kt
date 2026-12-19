@@ -44,6 +44,7 @@ class ListeningService : Service() {
     override fun onTaskRemoved(rootIntent: Intent?) {
         onStopRequested?.invoke()
         running = false
+        PocketTileService.refresh()
         stopSelf()
         super.onTaskRemoved(rootIntent)
     }
@@ -57,8 +58,8 @@ class ListeningService : Service() {
         // followed by a stop before this method ever ran. A stop that arrives
         // early is honoured below instead, after the promise is kept.
         val builder = Notification.Builder(this, CHANNEL)
-            .setContentTitle(DEFAULT_TITLE)
-            .setContentText(DEFAULT_TEXT)
+            .setContentTitle(shownTitle)
+            .setContentText(shownText)
             .setSmallIcon(android.R.drawable.ic_btn_speak_now)
             .setOngoing(true)
             // The text, not "contents hidden", on a locked phone. "Microphone
@@ -153,6 +154,13 @@ class ListeningService : Service() {
         const val DEFAULT_TEXT =
             "Microphone is open. Nothing is saved until you press Record."
 
+        /** Kept because the service may be delivered after its words have changed. */
+        @Volatile
+        private var shownTitle = DEFAULT_TITLE
+
+        @Volatile
+        private var shownText = DEFAULT_TEXT
+
         /**
          * Re-say what the held microphone means, without touching the service.
          *
@@ -163,6 +171,8 @@ class ListeningService : Service() {
          */
         fun update(context: Context, title: String, text: String) {
             if (!running) return
+            shownTitle = title
+            shownText = text
             val manager =
                 context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             val launch = context.packageManager.getLaunchIntentForPackage(context.packageName)
@@ -197,10 +207,7 @@ class ListeningService : Service() {
         /** Whether the service is currently holding the microphone permission. */
         @Volatile
         var running = false
-            private set(value) {
-                field = value
-                PocketTileService.refresh()
-            }
+            private set
 
         /**
          * Set when a stop arrives before the service has been delivered.
@@ -225,6 +232,8 @@ class ListeningService : Service() {
         fun stop(context: Context) {
             running = false
             stopRequested = true
+            shownTitle = DEFAULT_TITLE
+            shownText = DEFAULT_TEXT
             context.stopService(Intent(context, ListeningService::class.java))
         }
     }

@@ -86,6 +86,10 @@ class RawAudioModule : Module() {
         }
     }
 
+    private fun sayOnNotification(title: String, text: String) {
+        appContext.reactContext?.let { ListeningService.update(it, title, text) }
+    }
+
     private fun announceTileRequest() {
         sendEvent("onPocketTile", mapOf<String, Any>())
     }
@@ -751,6 +755,7 @@ class RawAudioModule : Module() {
                 // for; anything else — the recordist, a dictation — suspends
                 // the trigger rather than being auto-stopped by it.
                 idle?.recordingStarted()
+                if (idle == null) sayOnNotification("Recording crows", "Microphone is open and recording.")
                 PocketTileService.refresh()
                 promise.resolve(path)
             } catch (e: Exception) {
@@ -777,6 +782,7 @@ class RawAudioModule : Module() {
             try {
                 val summary = recorder().stop()
                 idle?.recordingStopped()
+                if (idle == null) sayOnNotification(ListeningService.DEFAULT_TITLE, ListeningService.DEFAULT_TEXT)
                 PocketTileService.refresh()
                 promise.resolve(summary)
             } catch (e: Exception) {

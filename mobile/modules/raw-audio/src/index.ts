@@ -279,7 +279,7 @@ export type OrphanCapture = {
 };
 
 /** What a tap on the Quick Settings tile asked for. */
-export type PocketTileRequest = "on" | "off";
+export type PocketTileRequest = "record" | "stop";
 
 /** How the user answered Android's offer to add the tile. */
 export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";

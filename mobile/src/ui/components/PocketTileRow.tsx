@@ -6,7 +6,7 @@ import { colors, radius, spacing } from "../theme";
 
 const BY_HAND =
   "Swipe down twice from the top of the screen, tap the pencil, and drag "
-  + "\u201cListen for crows\u201d into your tiles.";
+  + "\u201cRecord crows\u201d into your tiles.";
 
 const ANSWERS: Record<PocketTileOffer, string> = {
   added:
@@ -18,7 +18,7 @@ const ANSWERS: Record<PocketTileOffer, string> = {
   unsupported: BY_HAND,
 };
 
-/** Offers the Quick Settings tile that turns pocket listening on and off. */
+/** Offers the Quick Settings tile that starts and stops a recording. */
 export function PocketTileRow({ recorder }: { recorder: Recorder }) {
   const [answer, setAnswer] = useState<PocketTileOffer | undefined>();
 
@@ -37,8 +37,8 @@ export function PocketTileRow({ recorder }: { recorder: Recorder }) {
         <Text style={styles.hint}>
           {answer
             ? ANSWERS[answer]
-            : "Turn screen-off listening on and off from the top of your phone. "
-              + "Turning it on opens the app; turning it off does not."}
+            : "Record from the top of your phone. Tap once to start, which opens the app, "
+              + "and again to stop and save. Recording continues with the screen off."}
         </Text>
       </View>
       <Pressable

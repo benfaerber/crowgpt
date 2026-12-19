@@ -290,11 +290,7 @@ export function CrowGPTApp() {
       {/* Outside the routes, so the earbud button survives leaving the capture
           screen. See RecorderProvider — a press from Settings used to be
           swallowed by the native session and then land on nothing. */}
-      <RecorderProvider
-        services={services}
-        onRecorded={handleRecorded}
-        onSettingsChange={handleSettings}
-      >
+      <RecorderProvider services={services} onRecorded={handleRecorded}>
       <View style={{ flex: 1, backgroundColor: colors.background }}>
         <StatusBar style="light" />
         {enrolling && (

@@ -56,13 +56,6 @@ export function SettingsScreen({
     if (inputs.length > 0) setMics(services.rememberAttachedMics());
   }, [inputs, services]);
 
-  // The tile can change these while this screen is open, and the next commit
-  // writes the whole draft back.
-  const { preRoll, backgroundListening } = services.settings;
-  useEffect(() => {
-    setDraft((current) => ({ ...current, preRoll, backgroundListening }));
-  }, [preRoll, backgroundListening]);
-
   // Text fields edit the draft only. Committing on every keystroke would apply
   // a half-typed address as if it were a real server change, and changing server
   // resets every capture's sync state.

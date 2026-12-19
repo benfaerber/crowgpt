@@ -16,15 +16,14 @@ import android.service.quicksettings.TileService
 import androidx.annotation.RequiresApi
 
 /**
- * Pocket listening as a Quick Settings tile.
+ * The record button as a Quick Settings tile.
  *
- * Turning it on goes through the app: Android refuses a microphone service
- * started from the background, and a tile is not among its exemptions. Turning
- * it off needs no screen, so it does not open one.
+ * Starting goes through the app: Android refuses a microphone service started
+ * from the background, and a tile is not among its exemptions. Stopping needs
+ * no screen, so it does not open one.
  *
- * The tile shows whether the microphone is held, not what the setting says. It
- * is deliberately not an "active" tile: those keep their last drawn state, and
- * one whose process had been killed would go on claiming to listen.
+ * It is deliberately not an "active" tile: those keep their last drawn state, and
+ * one whose process had been killed would go on claiming to record.
  */
 class PocketTileService : TileService() {
 
@@ -38,25 +37,12 @@ class PocketTileService : TileService() {
     }
 
     override fun onClick() {
-        when (PocketTile.tap(ListeningService.running, PocketTileState.isRecording())) {
-            PocketTile.Tap.SHOW_APP -> openApp()
-            PocketTile.Tap.TURN_OFF -> turnOff()
-            PocketTile.Tap.TURN_ON -> {
-                PocketTileState.ask(PocketTile.Request.ON, SystemClock.elapsedRealtime())
-                openApp()
-            }
+        val request = PocketTile.tap(PocketTileState.isRecording())
+        PocketTileState.ask(request, SystemClock.elapsedRealtime())
+        when (request) {
+            PocketTile.Request.RECORD -> openApp()
+            PocketTile.Request.STOP -> PocketTileState.onRequest?.invoke()
         }
-    }
-
-    private fun turnOff() {
-        PocketTileState.ask(PocketTile.Request.OFF, SystemClock.elapsedRealtime())
-        val deliver = PocketTileState.onRequest
-        if (deliver != null) {
-            deliver()
-            return
-        }
-        ListeningService.onStopRequested?.invoke()
-        ListeningService.stop(this)
     }
 
     /**
@@ -83,14 +69,10 @@ class PocketTileService : TileService() {
 
     private fun draw() {
         val tile = qsTile ?: return
-        val on = ListeningService.running
-        tile.state = if (on) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
+        val recording = PocketTileState.isRecording()
+        tile.state = if (recording) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            tile.subtitle = when {
-                PocketTileState.isRecording() -> "Recording"
-                on -> "Mic is open"
-                else -> "Off"
-            }
+            tile.subtitle = if (recording) "Recording" else "Tap to record"
         }
         tile.updateTile()
     }

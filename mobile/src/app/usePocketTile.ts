@@ -4,8 +4,8 @@ import type { AppServices } from "./AppServices";
 import { log } from "./Log";
 
 export interface PocketControl {
-  open: () => Promise<void>;
-  close: () => Promise<void>;
+  record: () => Promise<void>;
+  stop: () => Promise<void>;
 }
 
 /**
@@ -24,7 +24,7 @@ export function usePocketTile(services: AppServices, control: PocketControl): vo
       const request = recorder.takePocketTileRequest?.();
       if (!request) return;
       log.info("recorder", "pocket tile tapped", { request });
-      const act = request === "on" ? latest.current.open : latest.current.close;
+      const act = request === "record" ? latest.current.record : latest.current.stop;
       void act().catch((failure) => log.error("recorder", "pocket tile failed", failure, { request }));
     };
     const unsubscribe = recorder.onPocketTile?.(answer);

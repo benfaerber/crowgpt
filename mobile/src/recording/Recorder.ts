@@ -151,7 +151,7 @@ export interface IdleSessionState {
   thresholdDb: number;
 }
 
-export type PocketTileRequest = "on" | "off";
+export type PocketTileRequest = "record" | "stop";
 
 export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";
 

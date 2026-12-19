@@ -12,33 +12,22 @@ class PocketTileTest {
     }
 
     @Test
-    fun `a tap turns on a closed microphone`() =
-        assertEquals(PocketTile.Tap.TURN_ON, PocketTile.tap(holdingMicrophone = false, recording = false))
-
-    @Test
-    fun `a tap turns off a held microphone`() =
-        assertEquals(PocketTile.Tap.TURN_OFF, PocketTile.tap(holdingMicrophone = true, recording = false))
-
-    @Test
-    fun `a tap never ends a recording`() {
-        assertEquals(PocketTile.Tap.SHOW_APP, PocketTile.tap(holdingMicrophone = true, recording = true))
-        assertEquals(PocketTile.Tap.SHOW_APP, PocketTile.tap(holdingMicrophone = false, recording = true))
+    fun `a tap starts a recording, and the next one stops it`() {
+        assertEquals(PocketTile.Request.RECORD, PocketTile.tap(recording = false))
+        assertEquals(PocketTile.Request.STOP, PocketTile.tap(recording = true))
     }
 
     @Test
     fun `a request is delivered once, and the latest wins`() {
-        PocketTileState.ask(PocketTile.Request.OFF, 0)
-        PocketTileState.ask(PocketTile.Request.ON, 0)
-        assertEquals(PocketTile.Request.ON, PocketTileState.take(0))
+        PocketTileState.ask(PocketTile.Request.STOP, 0)
+        PocketTileState.ask(PocketTile.Request.RECORD, 0)
+        assertEquals(PocketTile.Request.RECORD, PocketTileState.take(0))
         assertNull(PocketTileState.take(0))
     }
 
     @Test
-    fun `an abandoned request to turn on lapses, one to turn off does not`() {
-        val late = PocketTileState.ON_LASTS_MS + 1
-        PocketTileState.ask(PocketTile.Request.ON, 0)
-        assertNull(PocketTileState.take(late))
-        PocketTileState.ask(PocketTile.Request.OFF, 0)
-        assertEquals(PocketTile.Request.OFF, PocketTileState.take(late))
+    fun `an abandoned request lapses`() {
+        PocketTileState.ask(PocketTile.Request.RECORD, 0)
+        assertNull(PocketTileState.take(PocketTileState.LASTS_MS + 1))
     }
 }
