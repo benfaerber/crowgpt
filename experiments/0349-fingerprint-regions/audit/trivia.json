@@ -1,0 +1,501 @@
+{
+ "plain_fingerprint_same_folds": {
+  "recordings": 8055,
+  "balanced": [
+   0.844,
+   0.829,
+   0.857
+  ],
+  "ranked": [
+   0.934,
+   0.923,
+   0.944
+  ]
+ },
+ "descriptors_alone_boosted": {
+  "call_lengths": {
+   "recordings": 8055,
+   "balanced": [
+    0.554,
+    0.535,
+    0.571
+   ],
+   "ranked": [
+    0.585,
+    0.559,
+    0.61
+   ]
+  },
+  "calls_averaged": {
+   "recordings": 8055,
+   "balanced": [
+    0.548,
+    0.532,
+    0.563
+   ],
+   "ranked": [
+    0.553,
+    0.533,
+    0.575
+   ]
+  },
+  "signal_above_noise": {
+   "recordings": 8055,
+   "balanced": [
+    0.499,
+    0.481,
+    0.519
+   ],
+   "ranked": [
+    0.508,
+    0.481,
+    0.53
+   ]
+  },
+  "how_much_calling": {
+   "recordings": 8055,
+   "balanced": [
+    0.514,
+    0.494,
+    0.531
+   ],
+   "ranked": [
+    0.519,
+    0.492,
+    0.544
+   ]
+  },
+  "file_and_archive": {
+   "recordings": 8055,
+   "balanced": [
+    0.481,
+    0.462,
+    0.498
+   ],
+   "ranked": [
+    0.477,
+    0.451,
+    0.501
+   ]
+  },
+  "date_and_hour": {
+   "recordings": 8055,
+   "balanced": [
+    0.512,
+    0.495,
+    0.534
+   ],
+   "ranked": [
+    0.523,
+    0.497,
+    0.547
+   ]
+  },
+  "fingerprint_length": {
+   "recordings": 8055,
+   "balanced": [
+    0.503,
+    0.486,
+    0.524
+   ],
+   "ranked": [
+    0.527,
+    0.504,
+    0.549
+   ]
+  },
+  "background_spectrum_and_level": {
+   "recordings": 8055,
+   "balanced": [
+    0.578,
+    0.558,
+    0.596
+   ],
+   "ranked": [
+    0.637,
+    0.61,
+    0.658
+   ]
+  },
+  "all_but_the_background": {
+   "recordings": 8055,
+   "balanced": [
+    0.567,
+    0.549,
+    0.585
+   ],
+   "ranked": [
+    0.627,
+    0.604,
+    0.649
+   ]
+  },
+  "all_of_them": {
+   "recordings": 8055,
+   "balanced": [
+    0.605,
+    0.584,
+    0.625
+   ],
+   "ranked": [
+    0.694,
+    0.673,
+    0.717
+   ]
+  }
+ },
+ "fingerprint_less_what_a_forest_predicts_from": {
+  "all_but_the_background": {
+   "recordings": 8055,
+   "balanced": [
+    0.831,
+    0.816,
+    0.846
+   ],
+   "ranked": [
+    0.926,
+    0.914,
+    0.936
+   ],
+   "share_of_the_64_directions_the_forest_predicts": 0.335
+  },
+  "all_of_them": {
+   "recordings": 8055,
+   "balanced": [
+    0.829,
+    0.811,
+    0.844
+   ],
+   "ranked": [
+    0.925,
+    0.913,
+    0.935
+   ],
+   "share_of_the_64_directions_the_forest_predicts": 0.344
+  },
+  "all_of_them_and_32_directions_of_the_quiet_gaps_fingerprint": {
+   "recordings": 8055,
+   "balanced": [
+    0.83,
+    0.813,
+    0.845
+   ],
+   "ranked": [
+    0.924,
+    0.912,
+    0.934
+   ],
+   "share_of_the_64_directions_the_forest_predicts": 0.347
+  }
+ },
+ "inside_one_slice": {
+  "one call averaged": {
+   "recordings": 959,
+   "balanced": [
+    0.792,
+    0.748,
+    0.825
+   ],
+   "ranked": [
+    0.883,
+    0.841,
+    0.918
+   ],
+   "western_recordings": 121
+  },
+  "two calls averaged": {
+   "recordings": 932,
+   "balanced": [
+    0.806,
+    0.766,
+    0.846
+   ],
+   "ranked": [
+    0.89,
+    0.855,
+    0.93
+   ],
+   "western_recordings": 132
+  },
+  "three calls averaged": {
+   "recordings": 6164,
+   "balanced": [
+    0.852,
+    0.837,
+    0.867
+   ],
+   "ranked": [
+    0.941,
+    0.931,
+    0.951
+   ],
+   "western_recordings": 1170
+  },
+  "mp3": {
+   "recordings": 6143,
+   "balanced": [
+    0.84,
+    0.823,
+    0.86
+   ],
+   "ranked": [
+    0.932,
+    0.918,
+    0.945
+   ],
+   "western_recordings": 1055
+  },
+  "m4a": {
+   "recordings": 1267,
+   "balanced": [
+    0.813,
+    0.778,
+    0.847
+   ],
+   "ranked": [
+    0.904,
+    0.878,
+    0.928
+   ],
+   "western_recordings": 259
+  },
+  "wav": {
+   "recordings": 645,
+   "balanced": [
+    0.844,
+    0.785,
+    0.892
+   ],
+   "ranked": [
+    0.93,
+    0.898,
+    0.96
+   ],
+   "western_recordings": 109
+  },
+  "archive A alone": {
+   "recordings": 5838,
+   "balanced": [
+    0.837,
+    0.818,
+    0.854
+   ],
+   "ranked": [
+    0.932,
+    0.917,
+    0.944
+   ],
+   "western_recordings": 1020
+  },
+  "archive B alone": {
+   "recordings": 2217,
+   "balanced": [
+    0.851,
+    0.824,
+    0.872
+   ],
+   "ranked": [
+    0.929,
+    0.908,
+    0.948
+   ],
+   "western_recordings": 403
+  },
+  "winter": {
+   "recordings": 1975,
+   "balanced": [
+    0.865,
+    0.84,
+    0.89
+   ],
+   "ranked": [
+    0.933,
+    0.909,
+    0.951
+   ],
+   "western_recordings": 323
+  },
+  "spring": {
+   "recordings": 2124,
+   "balanced": [
+    0.824,
+    0.801,
+    0.848
+   ],
+   "ranked": [
+    0.927,
+    0.908,
+    0.944
+   ],
+   "western_recordings": 384
+  },
+  "summer": {
+   "recordings": 1966,
+   "balanced": [
+    0.796,
+    0.767,
+    0.821
+   ],
+   "ranked": [
+    0.892,
+    0.867,
+    0.915
+   ],
+   "western_recordings": 361
+  },
+  "autumn": {
+   "recordings": 1990,
+   "balanced": [
+    0.868,
+    0.84,
+    0.894
+   ],
+   "ranked": [
+    0.939,
+    0.917,
+    0.955
+   ],
+   "western_recordings": 355
+  },
+  "2019 and earlier": {
+   "recordings": 1037,
+   "balanced": [
+    0.824,
+    0.786,
+    0.865
+   ],
+   "ranked": [
+    0.913,
+    0.879,
+    0.942
+   ],
+   "western_recordings": 226
+  },
+  "2020 to 2022": {
+   "recordings": 2682,
+   "balanced": [
+    0.842,
+    0.816,
+    0.866
+   ],
+   "ranked": [
+    0.937,
+    0.921,
+    0.95
+   ],
+   "western_recordings": 470
+  },
+  "2023 and later": {
+   "recordings": 4336,
+   "balanced": [
+    0.836,
+    0.812,
+    0.856
+   ],
+   "ranked": [
+    0.925,
+    0.909,
+    0.94
+   ],
+   "western_recordings": 727
+  },
+  "lowest third of call length": {
+   "recordings": 2566,
+   "balanced": [
+    0.828,
+    0.8,
+    0.853
+   ],
+   "ranked": [
+    0.921,
+    0.9,
+    0.941
+   ],
+   "western_recordings": 350
+  },
+  "middle third of call length": {
+   "recordings": 2738,
+   "balanced": [
+    0.848,
+    0.829,
+    0.871
+   ],
+   "ranked": [
+    0.935,
+    0.919,
+    0.951
+   ],
+   "western_recordings": 530
+  },
+  "highest third of call length": {
+   "recordings": 2751,
+   "balanced": [
+    0.847,
+    0.826,
+    0.867
+   ],
+   "ranked": [
+    0.925,
+    0.91,
+    0.94
+   ],
+   "western_recordings": 543
+  },
+  "lowest third of signal above noise": {
+   "recordings": 2682,
+   "balanced": [
+    0.837,
+    0.816,
+    0.861
+   ],
+   "ranked": [
+    0.925,
+    0.904,
+    0.94
+   ],
+   "western_recordings": 451
+  },
+  "middle third of signal above noise": {
+   "recordings": 2691,
+   "balanced": [
+    0.856,
+    0.837,
+    0.877
+   ],
+   "ranked": [
+    0.933,
+    0.916,
+    0.947
+   ],
+   "western_recordings": 455
+  },
+  "highest third of signal above noise": {
+   "recordings": 2682,
+   "balanced": [
+    0.833,
+    0.812,
+    0.853
+   ],
+   "ranked": [
+    0.926,
+    0.91,
+    0.942
+   ],
+   "western_recordings": 517
+  },
+  "three calls, mp3, archive A, middle third of call length": {
+   "recordings": 1638,
+   "balanced": [
+    0.832,
+    0.807,
+    0.856
+   ],
+   "ranked": [
+    0.925,
+    0.901,
+    0.949
+   ],
+   "western_recordings": 326
+  }
+ }
+}

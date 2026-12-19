@@ -1,0 +1,136 @@
+{
+ "copies": {
+  "pairs_compared": 316365,
+  "of_them_alike_to_birdnet": 5789,
+  "of_them_within_50_km_and_30_days": 5511,
+  "trace_match_above_0.9": 84,
+  "of_those_the_same_length_with_fingerprints_alike": 3,
+  "of_those_a_file_under_10_s_matching_a_longer_one": 73,
+  "near_pairs_with_trace_match_above_0.7": 231,
+  "of_the_copies": {
+   "across_archives": 3,
+   "outside_the_authors_search": 2,
+   "on_different_sides": 0,
+   "kilometres_apart": [
+    48.1,
+    12.1,
+    0.0
+   ],
+   "days_apart": [
+    12,
+    3,
+    0
+   ],
+   "fingerprint_likeness": [
+    0.97,
+    0.96,
+    0.8
+   ],
+   "file_seconds": [
+    [
+     4.2,
+     4.2
+    ],
+    [
+     21.6,
+     21.6
+    ],
+    [
+     4.9,
+     4.9
+    ]
+   ]
+  }
+ },
+ "people": {
+  "by_copy": 231,
+  "by_day": 26,
+  "by_spot": 1746,
+  "recordists": 3061,
+  "stricter_people": 2621,
+  "people_and_outings": 2598,
+  "largest_outing_group_recordings": 567
+ },
+ "as_the_author_grouped": {
+  "recordings": 8055,
+  "balanced": [
+   0.846,
+   0.832,
+   0.86
+  ],
+  "ranked": [
+   0.936,
+   0.925,
+   0.945
+  ],
+  "balanced_run_to_run": 0.0021
+ },
+ "copies_and_near_pairs_matching_above_0.7_dropped": {
+  "recordings": 7884,
+  "balanced": [
+   0.847,
+   0.833,
+   0.861
+  ],
+  "ranked": [
+   0.934,
+   0.924,
+   0.944
+  ],
+  "balanced_run_to_run": 0.0025
+ },
+ "stricter_people": {
+  "recordings": 8055,
+  "balanced": [
+   0.848,
+   0.834,
+   0.861
+  ],
+  "ranked": [
+   0.936,
+   0.925,
+   0.945
+  ],
+  "balanced_run_to_run": 0.0014
+ },
+ "people_and_outings_together": {
+  "recordings": 8055,
+  "balanced": [
+   0.847,
+   0.833,
+   0.861
+  ],
+  "ranked": [
+   0.936,
+   0.925,
+   0.945
+  ],
+  "balanced_run_to_run": 0.0017
+ },
+ "blocks_2_by_2.5_degrees_held_out": {
+  "blocks": 214,
+  "balanced": [
+   0.837,
+   0.823,
+   0.851
+  ],
+  "ranked": [
+   0.928,
+   0.917,
+   0.938
+  ]
+ },
+ "blocks_5_by_5_degrees_held_out": {
+  "blocks": 66,
+  "balanced": [
+   0.832,
+   0.817,
+   0.845
+  ],
+  "ranked": [
+   0.925,
+   0.912,
+   0.935
+  ]
+ }
+}

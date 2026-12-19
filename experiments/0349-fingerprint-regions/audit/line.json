@@ -1,0 +1,524 @@
+{
+ "labels": {
+  "recordings": 8759,
+  "labels_that_differ_from_mine": 0,
+  "west_is_everything_west_of_102W_but_the_northwest_coast": true,
+  "recordings_by_region": {
+   "California": 732,
+   "Interior West": 691,
+   "Midwest": 1077,
+   "Northeast": 3208,
+   "Pacific Northwest": 704,
+   "South": 2347
+  },
+  "recordists_by_region": {
+   "California": 325,
+   "Interior West": 340,
+   "Midwest": 402,
+   "Northeast": 1192,
+   "Pacific Northwest": 315,
+   "South": 764
+  }
+ },
+ "whole": {
+  "recordings_west_east": [
+   1423,
+   6632
+  ],
+  "balanced": [
+   0.844,
+   0.829,
+   0.857
+  ],
+  "ranked": [
+   0.934,
+   0.923,
+   0.944
+  ],
+  "recall_west_east": [
+   0.833,
+   0.854
+  ],
+  "recordists_called_right_by_region": {
+   "California": 0.945,
+   "Interior West": 0.727,
+   "Midwest": NaN,
+   "South": NaN,
+   "Northeast": NaN
+  }
+ },
+ "away_from_the_line": {
+  "2_degrees": {
+   "recordings_west_east": [
+    1412,
+    6622
+   ],
+   "balanced": [
+    0.846,
+    0.832,
+    0.861
+   ],
+   "ranked": [
+    0.936,
+    0.924,
+    0.946
+   ],
+   "recall_west_east": [
+    0.838,
+    0.854
+   ],
+   "dropped": 21
+  },
+  "4_degrees": {
+   "recordings_west_east": [
+    1203,
+    6590
+   ],
+   "balanced": [
+    0.87,
+    0.855,
+    0.883
+   ],
+   "ranked": [
+    0.947,
+    0.937,
+    0.957
+   ],
+   "recall_west_east": [
+    0.867,
+    0.873
+   ],
+   "dropped": 262
+  },
+  "6_degrees": {
+   "recordings_west_east": [
+    1095,
+    6252
+   ],
+   "balanced": [
+    0.873,
+    0.858,
+    0.887
+   ],
+   "ranked": [
+    0.947,
+    0.934,
+    0.959
+   ],
+   "recall_west_east": [
+    0.868,
+    0.878
+   ],
+   "dropped": 708
+  },
+  "10_degrees": {
+   "recordings_west_east": [
+    998,
+    5325
+   ],
+   "balanced": [
+    0.883,
+    0.869,
+    0.898
+   ],
+   "ranked": [
+    0.953,
+    0.942,
+    0.965
+   ],
+   "recall_west_east": [
+    0.874,
+    0.893
+   ],
+   "dropped": 1732
+  },
+  "only_those_within_6_degrees_scored_by_the_whole_model": {
+   "recordings_west_east": [
+    328,
+    380
+   ],
+   "balanced": [
+    0.784,
+    0.745,
+    0.828
+   ],
+   "ranked": [
+    0.909,
+    0.879,
+    0.939
+   ],
+   "recall_west_east": [
+    0.678,
+    0.89
+   ]
+  }
+ },
+ "which_west": {
+  "California against the East": {
+   "recordings_west_east": [
+    732,
+    6632
+   ],
+   "balanced": [
+    0.918,
+    0.905,
+    0.931
+   ],
+   "ranked": [
+    0.979,
+    0.971,
+    0.985
+   ],
+   "recall_west_east": [
+    0.911,
+    0.925
+   ]
+  },
+  "Interior West against the East": {
+   "recordings_west_east": [
+    691,
+    6632
+   ],
+   "balanced": [
+    0.806,
+    0.785,
+    0.825
+   ],
+   "ranked": [
+    0.9,
+    0.883,
+    0.918
+   ],
+   "recall_west_east": [
+    0.805,
+    0.806
+   ]
+  },
+  "Interior West against the Midwest only": {
+   "recordings_west_east": [
+    691,
+    1077
+   ],
+   "balanced": [
+    0.802,
+    0.774,
+    0.828
+   ],
+   "ranked": [
+    0.894,
+    0.869,
+    0.916
+   ],
+   "recall_west_east": [
+    0.808,
+    0.795
+   ]
+  },
+  "both between 36 and 44 N": {
+   "recordings_west_east": [
+    747,
+    3055
+   ],
+   "balanced": [
+    0.837,
+    0.815,
+    0.857
+   ],
+   "ranked": [
+    0.935,
+    0.919,
+    0.949
+   ],
+   "recall_west_east": [
+    0.815,
+    0.858
+   ]
+  }
+ },
+ "learned_on_california_and_northeast_scored_between": {
+  "recordings_west_east": [
+   574,
+   2975
+  ],
+  "balanced": [
+   0.71,
+   0.684,
+   0.739
+  ],
+  "ranked": [
+   0.836,
+   0.813,
+   0.864
+  ],
+  "recall_west_east": [
+   0.502,
+   0.919
+  ]
+ },
+ "by_longitude": {
+  "-125 to -121": {
+   "recordists": 183,
+   "mean_chance_of_west": 0.878,
+   "called_west": 0.945
+  },
+  "-121 to -118": {
+   "recordists": 122,
+   "mean_chance_of_west": 0.865,
+   "called_west": 0.918
+  },
+  "-118 to -114": {
+   "recordists": 133,
+   "mean_chance_of_west": 0.859,
+   "called_west": 0.917
+  },
+  "-114 to -110": {
+   "recordists": 97,
+   "mean_chance_of_west": 0.667,
+   "called_west": 0.732
+  },
+  "-110 to -106": {
+   "recordists": 65,
+   "mean_chance_of_west": 0.7,
+   "called_west": 0.769
+  },
+  "-106 to -104": {
+   "recordists": 98,
+   "mean_chance_of_west": 0.625,
+   "called_west": 0.714
+  },
+  "-104 to -102": {
+   "recordists": 6,
+   "mean_chance_of_west": 0.331,
+   "called_west": 0.333
+  },
+  "-102 to -100": {
+   "recordists": 7,
+   "mean_chance_of_west": 0.579,
+   "called_west": 0.571
+  },
+  "-100 to -97": {
+   "recordists": 121,
+   "mean_chance_of_west": 0.175,
+   "called_west": 0.116
+  },
+  "-97 to -94": {
+   "recordists": 165,
+   "mean_chance_of_west": 0.105,
+   "called_west": 0.024
+  },
+  "-94 to -90": {
+   "recordists": 167,
+   "mean_chance_of_west": 0.178,
+   "called_west": 0.09
+  },
+  "-90 to -85": {
+   "recordists": 228,
+   "mean_chance_of_west": 0.254,
+   "called_west": 0.158
+  },
+  "-85 to -80": {
+   "recordists": 612,
+   "mean_chance_of_west": 0.211,
+   "called_west": 0.127
+  },
+  "-80 to -75": {
+   "recordists": 576,
+   "mean_chance_of_west": 0.224,
+   "called_west": 0.118
+  },
+  "-75 to -70": {
+   "recordists": 460,
+   "mean_chance_of_west": 0.223,
+   "called_west": 0.133
+  },
+  "-70 to -50": {
+   "recordists": 150,
+   "mean_chance_of_west": 0.22,
+   "called_west": 0.12
+  }
+ },
+ "other_lines": {
+  "East split at its middle longitude (-80.8)": {
+   "recordings_west_east": [
+    3316,
+    3316
+   ],
+   "balanced": [
+    0.634,
+    0.617,
+    0.652
+   ],
+   "ranked": [
+    0.693,
+    0.674,
+    0.713
+   ],
+   "recall_west_east": [
+    0.597,
+    0.672
+   ]
+  },
+  "East split at its middle latitude (40.1)": {
+   "recordings_west_east": [
+    3316,
+    3316
+   ],
+   "balanced": [
+    0.639,
+    0.623,
+    0.655
+   ],
+   "ranked": [
+    0.712,
+    0.696,
+    0.731
+   ],
+   "recall_west_east": [
+    0.613,
+    0.665
+   ]
+  },
+  "West split at its middle longitude (-117.6)": {
+   "recordings_west_east": [
+    711,
+    712
+   ],
+   "balanced": [
+    0.733,
+    0.702,
+    0.763
+   ],
+   "ranked": [
+    0.803,
+    0.766,
+    0.836
+   ],
+   "recall_west_east": [
+    0.732,
+    0.733
+   ]
+  },
+  "West split at its middle latitude (37.9)": {
+   "recordings_west_east": [
+    711,
+    712
+   ],
+   "balanced": [
+    0.691,
+    0.662,
+    0.725
+   ],
+   "ranked": [
+    0.762,
+    0.722,
+    0.795
+   ],
+   "recall_west_east": [
+    0.669,
+    0.712
+   ]
+  }
+ },
+ "about_the_recording": {
+  "archive A or B": {
+   "recordings_west_east": [
+    5838,
+    2217
+   ],
+   "balanced": [
+    0.589,
+    0.573,
+    0.605
+   ],
+   "ranked": [
+    0.635,
+    0.616,
+    0.655
+   ],
+   "recall_west_east": [
+    0.516,
+    0.662
+   ]
+  },
+  "mp3 or not": {
+   "recordings_west_east": [
+    6143,
+    1912
+   ],
+   "balanced": [
+    0.595,
+    0.577,
+    0.61
+   ],
+   "ranked": [
+    0.638,
+    0.619,
+    0.659
+   ],
+   "recall_west_east": [
+    0.515,
+    0.674
+   ]
+  },
+  "wav or m4a, archive B": {
+   "recordings_west_east": [
+    645,
+    1267
+   ],
+   "balanced": [
+    0.557,
+    0.527,
+    0.585
+   ],
+   "ranked": [
+    0.61,
+    0.574,
+    0.644
+   ],
+   "recall_west_east": [
+    0.501,
+    0.613
+   ]
+  },
+  "summer or winter": {
+   "recordings_west_east": [
+    1966,
+    1975
+   ],
+   "balanced": [
+    0.644,
+    0.627,
+    0.665
+   ],
+   "ranked": [
+    0.724,
+    0.701,
+    0.75
+   ],
+   "recall_west_east": [
+    0.604,
+    0.685
+   ]
+  },
+  "before 2021 or after 2022": {
+   "recordings_west_east": [
+    1731,
+    4336
+   ],
+   "balanced": [
+    0.593,
+    0.571,
+    0.613
+   ],
+   "ranked": [
+    0.633,
+    0.61,
+    0.657
+   ],
+   "recall_west_east": [
+    0.556,
+    0.631
+   ]
+  }
+ }
+}

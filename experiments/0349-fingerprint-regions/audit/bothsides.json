@@ -1,0 +1,60 @@
+{
+ "who_they_are": {
+  "recordists_on_both_sides": 85,
+  "one_account_on_both_sides": 83,
+  "same_format_on_both_sides": 82,
+  "same_archive_on_both_sides": 84,
+  "more_than_one_account": 10,
+  "within_two_years": 73
+ },
+ "by_recordist": {
+  "all of them": {
+   "recordists": 85,
+   "western_recordings_score_more_western": [
+    0.965,
+    0.918,
+    1.0
+   ],
+   "mean_gap": 0.68
+  },
+  "one account with recordings on both sides": {
+   "recordists": 83,
+   "western_recordings_score_more_western": [
+    0.964,
+    0.916,
+    1.0
+   ],
+   "mean_gap": 0.675
+  },
+  "no account on both sides (joined by name or by turning up together)": {
+   "recordists": 2,
+   "western_recordings_score_more_western": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_gap": 0.865
+  },
+  "one account, same file format, within two years": {
+   "recordists": 70,
+   "western_recordings_score_more_western": [
+    0.971,
+    0.929,
+    1.0
+   ],
+   "mean_gap": 0.689
+  }
+ },
+ "by_account": {
+  "accounts_with_recordings_on_both_sides": 87,
+  "western_recordings_score_more_western": [
+   0.954,
+   0.908,
+   0.989
+  ],
+  "their_western_recordings_called_west": 0.843,
+  "their_eastern_recordings_called_west": 0.136,
+  "everyone_elses_western_recordings_called_west": 0.828,
+  "everyone_elses_eastern_recordings_called_west": 0.15
+ }
+}

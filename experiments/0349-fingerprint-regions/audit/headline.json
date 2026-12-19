@@ -1,0 +1,108 @@
+{
+ "recordings": 8055,
+ "recordists": 2829,
+ "authors_folds_my_scoring": {
+  "balanced": [
+   0.842,
+   0.827,
+   0.855
+  ],
+  "ranked": [
+   0.937,
+   0.927,
+   0.946
+  ],
+  "recall_west_east": [
+   0.833,
+   0.85
+  ],
+  "plain_recording_balanced": 0.853
+ },
+ "my_folds": {
+  "runs": 12,
+  "balanced_mean_min_max": [
+   0.847,
+   0.843,
+   0.85
+  ],
+  "ranked_mean_min_max": [
+   0.936,
+   0.934,
+   0.937
+  ]
+ },
+ "other_readers": {
+  "fingerprint_8_directions": {
+   "balanced": [
+    0.756,
+    0.738,
+    0.773
+   ],
+   "ranked": [
+    0.834,
+    0.814,
+    0.852
+   ]
+  },
+  "fingerprint_16_directions": {
+   "balanced": [
+    0.819,
+    0.807,
+    0.833
+   ],
+   "ranked": [
+    0.911,
+    0.898,
+    0.924
+   ]
+  },
+  "fingerprint_64_directions": {
+   "balanced": [
+    0.844,
+    0.829,
+    0.857
+   ],
+   "ranked": [
+    0.934,
+    0.923,
+    0.944
+   ]
+  },
+  "fingerprint_all_1024": {
+   "balanced": [
+    0.809,
+    0.792,
+    0.824
+   ],
+   "ranked": [
+    0.895,
+    0.882,
+    0.91
+   ]
+  },
+  "seven_measures_line": {
+   "balanced": [
+    0.689,
+    0.671,
+    0.705
+   ],
+   "ranked": [
+    0.761,
+    0.74,
+    0.78
+   ]
+  },
+  "seven_measures_boosted": {
+   "balanced": [
+    0.685,
+    0.668,
+    0.702
+   ],
+   "ranked": [
+    0.791,
+    0.771,
+    0.81
+   ]
+  }
+ }
+}

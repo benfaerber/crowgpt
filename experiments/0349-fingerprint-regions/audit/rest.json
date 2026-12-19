@@ -1,0 +1,223 @@
+{
+ "readme_figures": {
+  "one_recording": {
+   "balanced": [
+    0.842,
+    0.827,
+    0.856
+   ],
+   "ranked": [
+    0.937,
+    0.927,
+    0.946
+   ]
+  },
+  "one_recordist_balanced": 0.874,
+  "three_sides_balanced": 0.762,
+  "six_pieces_balanced": 0.513,
+  "quiet_gaps": {
+   "balanced": [
+    0.618,
+    0.6,
+    0.637
+   ],
+   "ranked": [
+    0.694,
+    0.672,
+    0.714
+   ]
+  },
+  "model_taught_on_calls_shown_the_gaps": {
+   "balanced": [
+    0.549,
+    0.531,
+    0.566
+   ],
+   "ranked": [
+    0.619,
+    0.598,
+    0.641
+   ]
+  },
+  "labels_dealt_among_recordists": [
+   0.504,
+   0.483,
+   0.522
+  ]
+ },
+ "across_archives": {
+  "taught_on_A_scored_on_B": {
+   "balanced": [
+    0.847,
+    0.821,
+    0.871
+   ],
+   "ranked": [
+    0.926,
+    0.904,
+    0.947
+   ]
+  },
+  "taught_on_B_scored_on_A": {
+   "balanced": [
+    0.838,
+    0.822,
+    0.854
+   ],
+   "ranked": [
+    0.928,
+    0.913,
+    0.942
+   ]
+  }
+ },
+ "xeno_canto": {
+  "recordings": 123,
+  "recordists_west_east": [
+   12,
+   34
+  ],
+  "balanced": [
+   0.867,
+   0.74,
+   0.964
+  ],
+  "ranked": [
+   0.951,
+   0.868,
+   1.0
+  ],
+  "recall_west_east": [
+   0.822,
+   0.911
+  ]
+ },
+ "how_much_of_the_quiet_background_a_call_fingerprint_holds": {
+  "own_calls_about_own_gaps": 0.332,
+  "twin_about_its_hosts_gaps": 0.029,
+  "twin_about_its_donors_gaps": 0.188,
+  "donors_own_calls_about_the_hosts_gaps (nothing shared; should be nought)": -0.061
+ },
+ "taught_on_california_and_the_northeast": {
+  "california_recordists_by_the_ordinary_held_out_model": {
+   "recordists": 325,
+   "mean_chance_of_west": 0.891,
+   "called_west": 0.954
+  },
+  "northeast_recordists_by_the_ordinary_held_out_model": {
+   "recordists": 1192,
+   "mean_chance_of_west": 0.224,
+   "called_west": 0.126
+  },
+  "-121 to -114": {
+   "recordists": 90,
+   "mean_chance_of_west": 0.635,
+   "called_west": 0.678
+  },
+  "-114 to -110": {
+   "recordists": 87,
+   "mean_chance_of_west": 0.448,
+   "called_west": 0.448
+  },
+  "-110 to -106": {
+   "recordists": 59,
+   "mean_chance_of_west": 0.455,
+   "called_west": 0.356
+  },
+  "-106 to -102": {
+   "recordists": 86,
+   "mean_chance_of_west": 0.398,
+   "called_west": 0.395
+  },
+  "-102 to -97": {
+   "recordists": 116,
+   "mean_chance_of_west": 0.12,
+   "called_west": 0.078
+  },
+  "-97 to -94": {
+   "recordists": 152,
+   "mean_chance_of_west": 0.067,
+   "called_west": 0.033
+  },
+  "-94 to -90": {
+   "recordists": 154,
+   "mean_chance_of_west": 0.087,
+   "called_west": 0.039
+  },
+  "-90 to -85": {
+   "recordists": 210,
+   "mean_chance_of_west": 0.164,
+   "called_west": 0.11
+  },
+  "-85 to -80": {
+   "recordists": 426,
+   "mean_chance_of_west": 0.125,
+   "called_west": 0.063
+  },
+  "-80 to -50": {
+   "recordists": 68,
+   "mean_chance_of_west": 0.143,
+   "called_west": 0.088
+  }
+ },
+ "plain_caws": {
+  "share_typed_plain_west_east": [
+   0.296,
+   0.267
+  ],
+  "typed plain": {
+   "recordings_west_east": [
+    421,
+    1771
+   ],
+   "balanced": [
+    0.809,
+    0.779,
+    0.836
+   ],
+   "ranked": [
+    0.912,
+    0.893,
+    0.93
+   ]
+  },
+  "not typed plain": {
+   "recordings_west_east": [
+    1002,
+    4861
+   ],
+   "balanced": [
+    0.855,
+    0.837,
+    0.871
+   ],
+   "ranked": [
+    0.935,
+    0.922,
+    0.947
+   ]
+  }
+ },
+ "recordists_west_and_east_in_states_on_both_sides": {
+  "(no state named)": [
+   39,
+   133
+  ],
+  "Nebraska": [
+   2,
+   8
+  ],
+  "North Dakota": [
+   1,
+   6
+  ],
+  "South Dakota": [
+   4,
+   1
+  ],
+  "Texas": [
+   2,
+   168
+  ]
+ }
+}

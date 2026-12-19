@@ -1,27 +1,32 @@
 # 0349 · Does BirdNET's fingerprint of a call place a crow better than seven measures?
 
 **Yes, by a wide margin, and the gain is in the calls.** From BirdNET's
-description of a recording's three clearest calls, a model says West or East
-correctly 84% of the time on recordists it never saw (95% interval 83% to
-86%). 0348's seven measures gave 69% on the same recordings. A stranger's
-calls mixed into a recording still give away the stranger's side, better than
-the measures do (92% against 74%), and say nothing about the recording they
-were put in (49%). With everything the seven measures can predict taken out,
-the fingerprint still guesses 81%. So there is more to where a crow is from
-than pitch and roughness as we measure them. What the more is, this does not
-say.
+description of up to three of a recording's clearest calls, a model says West
+or East correctly 84% of the time on recordists it never saw (95% interval
+83% to 86%). 0348's seven measures gave 69% on the same recordings. The 84%
+is two Wests averaged: California's recordists are called right 94% of the
+time and the interior West's 73%. Other loud sounds cut from the same
+recordings, which are no crow, give 60% where the crow calls beside them
+give 82%. With everything the seven measures can predict taken out, the
+fingerprint still guesses 81%. So there is more to where a crow is from than
+pitch and roughness as we measure them. What the more is, this does not say.
 
 [Plan](PLAN.md) · [Results](results.json) · [After the plan](exploratory.json)
 
 Ben asked whether there is more to an accent than roughness and pitch, and
 whether a BirdNET fingerprint would give better regions.
 
-Not audited yet: one session wrote and ran this.
+[Audited](AUDIT.md) by a separate agent with its own folds, models and
+scoring: the headline stands and every figure here reproduced. It changed
+three things, each marked "audit" below. The twins' background check could
+hardly have failed, and a control of its own does that job better. The West
+is two things. And the guess steps at the plains.
 
 ## What was guessed, and how well
 
 Nothing new was measured. 0326 stored BirdNET's 1,024 numbers for each
-recording's three clearest calls, each cut out and centred in silence. They
+recording's three clearest calls, each cut out and centred in silence (up to
+three: a quarter of recordings have one or two, and score 79% and 81%). They
 are cut to their 64 strongest directions inside the training folds and given
 to 0348's logistic regression, on 0348's recordings, folds and scoring: 8,759
 recordings, 3,061 recordists, a recordist's recordings all in one fold.
@@ -47,7 +52,8 @@ measures together give 84.5%: the measures add nothing the fingerprint lacks.
 
 All of the plan's bars are met. My guesses beforehand were 72 to 78% from one
 recording, which was six points low, and a small leak from the background (52
-to 55%), which is not there.
+to 55%), which was not seen. The intervals reach 53.2% and 53.6%, so a leak
+of two or three points is not ruled out.
 
 ## Is it the crow or the recording?
 
@@ -79,6 +85,27 @@ size as on real recordings.
 Chance in every cell. On the 1,443 twins whose recording and stranger were
 both unseen by the model, the voice is 92.3% (88.8–95.0) and the background
 49.4%.
+
+**Audit: this could hardly have come out otherwise.** The quiet background
+swapped under a twin barely reaches its fingerprint. A model taught on
+purpose to find the host's side in a twin gets 52%, where the host's own
+quiet gaps give 70%. So the 49% says the quiet background is not in the
+fingerprint to be read. It does not say the model ignores the recording.
+`twincheck.py` plants its hiss at full strength, which real twins do not do.
+
+**Audit: other loud sounds from the same recordings.** The control the twins
+cannot give. Up to three other loud sounds were cut from each excerpt the
+same way and described by BirdNET: same recorder, same place, same twenty
+seconds.
+
+| The West or East model shown | Recordings | West or East | The same recordings' calls |
+|---|---:|---:|---:|
+| Other sounds BirdNET calls a crow | 4,681 | 83.0% | 83.4% |
+| Sounds with every crow species under 0.02 | 1,255 | 60.0% (56.1–63.8) | 82.2% |
+| Two models taught on those 1,255 alone | 1,255 | 58.2% | 80.2% |
+
+Something of the recording gets through, six to ten points above chance,
+about what the quiet gaps show. The rest is in crow sounds.
 
 Other checks from the plan:
 
@@ -123,7 +150,8 @@ It is not recognising the neighbours.
 **The same recordist on both sides.** 85 people have recordings in the West
 and in the East. A model that never saw them scores their western recordings
 more western than their eastern ones for 96% of them (92 to 100); the
-measures manage 79%. Same person, and presumably the same recorder.
+measures manage 79%. Same person, and by the audit the same account for 83
+of them; the 70 who used one file format within two years give 97%.
 
 **Only the surest crows.** The half of recordings whose calls BirdNET is
 surest are American Crow (score 0.81 and up), trained and scored alone: 86.0%
@@ -170,30 +198,45 @@ western more than 20% of the time.
 The far Northeast, which the measures took for the West about half the time,
 is placed. The fingerprint is least sure along the east side of the Rockies:
 Colorado and Alberta are called western two times in three, California
-nineteen in twenty. That reads like a voice that changes across the interior
-and not at a line, and nothing here tests it.
+nineteen in twenty.
+
+**Audit: two steps, and nothing drifts in the East.** By longitude, the
+share of recordists called western is 92 to 95% from the Pacific to 114°W,
+71 to 77% from there to 104°W, and 2 to 16% in every band east of 100°W,
+flat to the Atlantic. Only 13 recordists sit between 104 and 100°W. A model
+taught only on California and the Northeast, which never saw the line, puts
+the interior West halfway (a chance of West of 0.40 to 0.46) and everything
+east of the plains at 0.07 to 0.16. California against the East is 91.8%,
+the interior West against the East 80.6%.
 
 ## What this does and does not show
 
 It shows that where a crow was recorded can be read from BirdNET's
 description of its calls far better than from our seven measures, that the
-recording's own background is not what is being read, and that it holds in
-states and for recordists the model never met.
+recording's quiet background is not what is being read and its other loud
+sounds carry little (60% against 82%), and that it holds in states and for
+recordists the model never met.
 
 It does not show what is being read. The candidates are a voice quality we
 do not measure, pitch and roughness heard better than our meter hears them,
-a different mix of call types or ages, how many birds call at once, and how
-sound carries in the country the crow lives in. The last is not the crow. A
-fingerprint cannot be read off, and the plan set that question aside.
+how many birds call at once, and how sound carries in the country the crow
+lives in. The last is not the crow, and the other-sounds control narrows it
+without closing it: a caw carries further than a nearer, fainter sound and
+may bring more echo with it. The audit made two candidates unlikely. A
+different mix of ages: winter alone, with no young calling, gives 86.5%. A
+different mix of call types, as far as the shipped call-type model can tell:
+30% of western and 27% of eastern recordings are typed mostly plain, and
+they score 81% against 86% for the rest. A fingerprint cannot be read off,
+and the plan set that question aside.
 
 It does not show anything about one bird. A recordist is not a crow.
 
 ## What changed
 
 - **0348's "no region guesser for the site" is reopened.** 84% from one
-  recording clears the 75% set beforehand, and the background check that had
-  to come back at chance did. Building one is Ben's call and wants a separate
-  audit first.
+  recording clears the 75% set beforehand and survived a separate audit.
+  Building one is Ben's call. It would say California with more confidence
+  than the interior West.
 - **Use the fingerprint, not the seven measures, wherever an analysis needs
   to know or control for region.** It is 15 to 20 points better at every
   grain and already holds what the measures know.
@@ -202,9 +245,12 @@ It does not show anything about one bird. A recordist is not a crow.
   changes yet.
 - **Two experiments follow from this.** What the fingerprint hears: filter or
   cut the calls, describe them again, and see which change moves the guess.
-  And whether a map drawn from the fingerprint has borders the seven measures
-  could not draw, which is the second half of Ben's question and is not
-  answered here.
+  And whether a map drawn from the fingerprint is better than the pitch map,
+  which 0621 answered: it is.
+- **The audit's other-sounds control is the one to reuse.** For any claim
+  that a model reads the crow and not the recording, cut other loud sounds
+  from the same excerpt and show the model those. The twins swap only the
+  quiet background and cannot say this.
 
 ## Running it
 

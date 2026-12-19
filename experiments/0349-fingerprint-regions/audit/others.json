@@ -1,0 +1,514 @@
+{
+ "rebuilt_from_the_audio": {
+  "fingerprints_made_again": 300,
+  "largest_difference_from_the_stored_one": 0.0,
+  "twins_made_again_from_the_donor_0349_names": 298,
+  "largest_difference_from_the_stored_twin": 0.0
+ },
+ "what_was_found": {
+  "recordings": 8759,
+  "recordings_with_another_loud_sound": 6626,
+  "other_sounds_described": 16367,
+  "by_kind": {
+   "a crow to BirdNET (some crow species at 0.5 or more)": 10132,
+   "no crow (every crow species under 0.02)": 2205,
+   "named as another species (no crow, and some other species at 0.3 or more)": 300,
+   "no crow and nothing named (every species under 0.1)": 1460,
+   "named as another species": 300
+  },
+  "commonest_named_species": {
+   "Blue Jay": 28,
+   "Red-shouldered Hawk": 18,
+   "Cedar Waxwing": 12,
+   "Evening Grosbeak": 9,
+   "Striped Cuckoo": 6,
+   "Red-bellied Woodpecker": 5,
+   "Tawny Owl": 5,
+   "Common Loon": 5,
+   "House Sparrow": 5,
+   "Indian Cuckoo": 5,
+   "Gray Catbird": 4,
+   "Red-winged Blackbird": 4,
+   "Common Greenshank": 4,
+   "Bare-throated Bellbird": 4,
+   "Black Kite": 3
+  }
+ },
+ "crow_call_model_shown": {
+  "a crow to BirdNET (some crow species at 0.5 or more)": {
+   "these_sounds": {
+    "recordings_west_east": [
+     736,
+     3945
+    ],
+    "recordists_west_east": [
+     403,
+     1578
+    ],
+    "balanced": [
+     0.83,
+     0.811,
+     0.848
+    ],
+    "ranked": [
+     0.915,
+     0.896,
+     0.932
+    ],
+    "called_west_west_east": [
+     0.824,
+     0.164
+    ]
+   },
+   "the_same_recordings_crow_calls": {
+    "recordings_west_east": [
+     736,
+     3945
+    ],
+    "recordists_west_east": [
+     403,
+     1578
+    ],
+    "balanced": [
+     0.834,
+     0.814,
+     0.852
+    ],
+    "ranked": [
+     0.931,
+     0.917,
+     0.944
+    ],
+    "called_west_west_east": [
+     0.813,
+     0.146
+    ]
+   },
+   "the_same_recordings_quiet_gaps": {
+    "recordings_west_east": [
+     736,
+     3945
+    ],
+    "recordists_west_east": [
+     403,
+     1578
+    ],
+    "balanced": [
+     0.567,
+     0.543,
+     0.59
+    ],
+    "ranked": [
+     0.637,
+     0.606,
+     0.671
+    ],
+    "called_west_west_east": [
+     0.299,
+     0.166
+    ]
+   }
+  },
+  "no crow (every crow species under 0.02)": {
+   "these_sounds": {
+    "recordings_west_east": [
+     241,
+     1014
+    ],
+    "recordists_west_east": [
+     180,
+     615
+    ],
+    "balanced": [
+     0.6,
+     0.561,
+     0.638
+    ],
+    "ranked": [
+     0.657,
+     0.609,
+     0.699
+    ],
+    "called_west_west_east": [
+     0.445,
+     0.244
+    ]
+   },
+   "the_same_recordings_crow_calls": {
+    "recordings_west_east": [
+     241,
+     1014
+    ],
+    "recordists_west_east": [
+     180,
+     615
+    ],
+    "balanced": [
+     0.822,
+     0.788,
+     0.853
+    ],
+    "ranked": [
+     0.903,
+     0.871,
+     0.928
+    ],
+    "called_west_west_east": [
+     0.817,
+     0.172
+    ]
+   },
+   "the_same_recordings_quiet_gaps": {
+    "recordings_west_east": [
+     241,
+     1014
+    ],
+    "recordists_west_east": [
+     180,
+     615
+    ],
+    "balanced": [
+     0.543,
+     0.516,
+     0.575
+    ],
+    "ranked": [
+     0.614,
+     0.563,
+     0.659
+    ],
+    "called_west_west_east": [
+     0.223,
+     0.138
+    ]
+   }
+  },
+  "named as another species (no crow, and some other species at 0.3 or more)": {
+   "these_sounds": {
+    "recordings_west_east": [
+     33,
+     193
+    ],
+    "recordists_west_east": [
+     29,
+     133
+    ],
+    "balanced": [
+     0.557,
+     0.462,
+     0.644
+    ],
+    "ranked": [
+     0.62,
+     0.489,
+     0.738
+    ],
+    "called_west_west_east": [
+     0.356,
+     0.243
+    ]
+   },
+   "the_same_recordings_crow_calls": {
+    "recordings_west_east": [
+     33,
+     193
+    ],
+    "recordists_west_east": [
+     29,
+     133
+    ],
+    "balanced": [
+     0.835,
+     0.764,
+     0.908
+    ],
+    "ranked": [
+     0.894,
+     0.818,
+     0.962
+    ],
+    "called_west_west_east": [
+     0.81,
+     0.139
+    ]
+   },
+   "the_same_recordings_quiet_gaps": {
+    "recordings_west_east": [
+     33,
+     193
+    ],
+    "recordists_west_east": [
+     29,
+     133
+    ],
+    "balanced": [
+     0.588,
+     0.504,
+     0.675
+    ],
+    "ranked": [
+     0.722,
+     0.617,
+     0.818
+    ],
+    "called_west_west_east": [
+     0.276,
+     0.101
+    ]
+   }
+  },
+  "no crow and nothing named (every species under 0.1)": {
+   "these_sounds": {
+    "recordings_west_east": [
+     189,
+     730
+    ],
+    "recordists_west_east": [
+     150,
+     482
+    ],
+    "balanced": [
+     0.608,
+     0.565,
+     0.649
+    ],
+    "ranked": [
+     0.657,
+     0.61,
+     0.706
+    ],
+    "called_west_west_east": [
+     0.478,
+     0.262
+    ]
+   },
+   "the_same_recordings_crow_calls": {
+    "recordings_west_east": [
+     189,
+     730
+    ],
+    "recordists_west_east": [
+     150,
+     482
+    ],
+    "balanced": [
+     0.823,
+     0.787,
+     0.857
+    ],
+    "ranked": [
+     0.906,
+     0.873,
+     0.935
+    ],
+    "called_west_west_east": [
+     0.811,
+     0.165
+    ]
+   },
+   "the_same_recordings_quiet_gaps": {
+    "recordings_west_east": [
+     189,
+     730
+    ],
+    "recordists_west_east": [
+     150,
+     482
+    ],
+    "balanced": [
+     0.547,
+     0.513,
+     0.581
+    ],
+    "ranked": [
+     0.614,
+     0.562,
+     0.66
+    ],
+    "called_west_west_east": [
+     0.244,
+     0.15
+    ]
+   }
+  }
+ },
+ "taught_on_the_same_recordings_only": {
+  "taught_on_their_no_crow_sounds": {
+   "recordings_west_east": [
+    241,
+    1014
+   ],
+   "recordists_west_east": [
+    180,
+    615
+   ],
+   "balanced": [
+    0.582,
+    0.546,
+    0.621
+   ],
+   "ranked": [
+    0.633,
+    0.588,
+    0.679
+   ],
+   "called_west_west_east": [
+    0.669,
+    0.481
+   ]
+  },
+  "taught_on_their_crow_calls": {
+   "recordings_west_east": [
+    241,
+    1014
+   ],
+   "recordists_west_east": [
+    180,
+    615
+   ],
+   "balanced": [
+    0.802,
+    0.769,
+    0.836
+   ],
+   "ranked": [
+    0.889,
+    0.86,
+    0.915
+   ],
+   "called_west_west_east": [
+    0.774,
+    0.175
+   ]
+  }
+ },
+ "bar_for_no_crow_moved": {
+  "every_crow_species_under_0.005": {
+   "recordings_west_east": [
+    190,
+    798
+   ],
+   "recordists_west_east": [
+    144,
+    503
+   ],
+   "balanced": [
+    0.566,
+    0.526,
+    0.604
+   ],
+   "ranked": [
+    0.603,
+    0.551,
+    0.658
+   ],
+   "called_west_west_east": [
+    0.387,
+    0.256
+   ]
+  },
+  "every_crow_species_under_0.02": {
+   "recordings_west_east": [
+    241,
+    1014
+   ],
+   "recordists_west_east": [
+    180,
+    615
+   ],
+   "balanced": [
+    0.6,
+    0.562,
+    0.636
+   ],
+   "ranked": [
+    0.657,
+    0.61,
+    0.703
+   ],
+   "called_west_west_east": [
+    0.445,
+    0.244
+   ]
+  },
+  "every_crow_species_under_0.1": {
+   "recordings_west_east": [
+    320,
+    1341
+   ],
+   "recordists_west_east": [
+    232,
+    747
+   ],
+   "balanced": [
+    0.651,
+    0.62,
+    0.678
+   ],
+   "ranked": [
+    0.726,
+    0.685,
+    0.764
+   ],
+   "called_west_west_east": [
+    0.538,
+    0.235
+   ]
+  }
+ },
+ "no_crow_sounds_as_long_and_loud_as_calls": {
+  "frames_between": [
+   14.0,
+   27.0
+  ],
+  "at_least_this_far_above_the_floor_db": 21.9,
+  "these_sounds": {
+   "recordings_west_east": [
+    40,
+    234
+   ],
+   "recordists_west_east": [
+    37,
+    177
+   ],
+   "balanced": [
+    0.539,
+    0.462,
+    0.636
+   ],
+   "ranked": [
+    0.555,
+    0.453,
+    0.653
+   ],
+   "called_west_west_east": [
+    0.369,
+    0.292
+   ]
+  },
+  "the_same_recordings_crow_calls": {
+   "recordings_west_east": [
+    40,
+    234
+   ],
+   "recordists_west_east": [
+    37,
+    177
+   ],
+   "balanced": [
+    0.83,
+    0.772,
+    0.894
+   ],
+   "ranked": [
+    0.897,
+    0.828,
+    0.953
+   ],
+   "called_west_west_east": [
+    0.842,
+    0.183
+   ]
+  }
+ }
+}

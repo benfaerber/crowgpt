@@ -1,0 +1,147 @@
+{
+ "mapping": {
+  "twins": 8585,
+  "donor_is_the_first_donor_when_the_jobs_are_drawn_again": 8585,
+  "median_likeness_to_donors_own_calls": 0.943,
+  "median_likeness_to_hosts_own_calls": 0.026,
+  "median_likeness_to_a_random_recording": -0.02,
+  "donor_is_the_most_alike_of_all_8759": 0.857,
+  "donor_among_the_ten_most_alike": 0.91,
+  "host_is_the_most_alike": 0.001,
+  "donor_and_host_same_recordist": 3,
+  "donor_and_host_same_archive": 1.0
+ },
+ "authors_folds_my_scoring": {
+  "twins": 7179,
+  "voice": {
+   "fixed_west": [
+    0.906,
+    0.87,
+    0.937
+   ],
+   "fixed_east": [
+    0.929,
+    0.915,
+    0.943
+   ],
+   "average": 0.917
+  },
+  "background": {
+   "fixed_west": [
+    0.479,
+    0.433,
+    0.532
+   ],
+   "fixed_east": [
+    0.51,
+    0.483,
+    0.537
+   ],
+   "average": 0.494
+  },
+  "voice_if_scored_by_the_hosts_model_as_0348_did": {
+   "fixed_west": [
+    0.919,
+    0.885,
+    0.946
+   ],
+   "fixed_east": [
+    0.933,
+    0.92,
+    0.947
+   ],
+   "average": 0.926
+  },
+  "neither_seen": 1443,
+  "voice_neither_seen": {
+   "fixed_west": [
+    0.91,
+    0.852,
+    0.965
+   ],
+   "fixed_east": [
+    0.936,
+    0.914,
+    0.954
+   ],
+   "average": 0.923
+  }
+ },
+ "other_fold_seeds_voice_and_background_averages": [
+  [
+   0.917,
+   0.492
+  ],
+  [
+   0.918,
+   0.495
+  ],
+  [
+   0.92,
+   0.497
+  ],
+  [
+   0.919,
+   0.496
+  ]
+ ],
+ "power_of_the_background_check": {
+  "taught on twins to name the host's side": {
+   "fixed_west": [
+    0.517,
+    0.466,
+    0.569
+   ],
+   "fixed_east": [
+    0.514,
+    0.49,
+    0.547
+   ],
+   "average": 0.516
+  },
+  "the same, on the twin less its donor's own fingerprint": {
+   "fixed_west": [
+    0.565,
+    0.509,
+    0.621
+   ],
+   "fixed_east": [
+    0.545,
+    0.516,
+    0.568
+   ],
+   "average": 0.555
+  },
+  "the same, shown the host's quiet gaps instead (what it could do with the bed at full level)": {
+   "fixed_west": [
+    0.701,
+    0.662,
+    0.746
+   ],
+   "fixed_east": [
+    0.697,
+    0.674,
+    0.72
+   ],
+   "average": 0.699
+  },
+  "taught on real quiet gaps, shown the twins": {
+   "fixed_west": [
+    0.477,
+    0.433,
+    0.52
+   ],
+   "fixed_east": [
+    0.511,
+    0.487,
+    0.541
+   ],
+   "average": 0.494
+  },
+  "how far the bed moves a twin": {
+   "pairs_of_twins_sharing_a_donor": 2467,
+   "median_likeness_same_donor_different_host": 0.902,
+   "median_likeness_different_donor": 0.014
+  }
+ }
+}
