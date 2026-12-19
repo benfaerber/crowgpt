@@ -91,3 +91,14 @@ recordists dealt at random among the states of their side, 2,000 deals.
 Anything that hears the audio itself. A model given spectrograms or
 embeddings would have the background to read as well as the crow, and that
 is a different experiment with the borrowed-call control at its centre.
+
+## Added before the first run, while writing the code
+
+A twin's donor is drawn from recordings more than 500 km from its host, so a
+western host gets eastern donors more often than an eastern host does. A
+model that reads the donor's voice, as it should, would then guess the
+host's side at less than chance. So the borrowed-call check is read with the
+donor's side held fixed: among twins whose donors are all western, and again
+among those whose donors are all eastern, the chance that a twin in a western
+background scores more western than a twin in an eastern one. Both should be
+50%, interval including it. The unstratified figure is reported beside them.
