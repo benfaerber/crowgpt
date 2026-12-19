@@ -1,0 +1,1322 @@
+{
+ "counts": {
+  "recordings": 8759,
+  "recordists": 3061,
+  "single_calls": 62920,
+  "by_side": {
+   "West": [
+    1423,
+    652
+   ],
+   "East": [
+    6632,
+    2262
+   ],
+   "Pacific Northwest": [
+    704,
+    315
+   ]
+  },
+  "by_archive": {
+   "A": 6442,
+   "B": 2317
+  },
+  "recordings_with_a_twin_birdnet_heard": 8641,
+  "west_and_east_by_archive": {
+   "A": [
+    1020,
+    4818
+   ],
+   "B": [
+    403,
+    1814
+   ]
+  }
+ },
+ "guesses": {
+  "west_or_east": {
+   "classes": [
+    "West",
+    "East"
+   ],
+   "chance": 0.5,
+   "recordings": 8055,
+   "views": {
+    "seven_measures": {
+     "one_recording": [
+      0.692,
+      0.674,
+      0.71
+     ],
+     "one_recordist": [
+      0.723,
+      0.703,
+      0.742
+     ],
+     "first_class_recordist_scores_higher": [
+      0.762,
+      0.741,
+      0.782
+     ]
+    },
+    "fingerprint": {
+     "one_recording": [
+      0.842,
+      0.827,
+      0.855
+     ],
+     "one_recordist": [
+      0.874,
+      0.86,
+      0.888
+     ],
+     "first_class_recordist_scores_higher": [
+      0.937,
+      0.926,
+      0.947
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.807,
+      0.791,
+      0.822
+     ],
+     "one_recordist": [
+      0.838,
+      0.821,
+      0.855
+     ],
+     "first_class_recordist_scores_higher": [
+      0.899,
+      0.884,
+      0.913
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.856,
+      0.842,
+      0.869
+     ],
+     "one_recordist": [
+      0.882,
+      0.868,
+      0.897
+     ],
+     "first_class_recordist_scores_higher": [
+      0.94,
+      0.929,
+      0.95
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.845,
+      0.83,
+      0.858
+     ],
+     "one_recordist": [
+      0.876,
+      0.861,
+      0.89
+     ],
+     "first_class_recordist_scores_higher": [
+      0.937,
+      0.926,
+      0.948
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      0.618,
+      0.599,
+      0.635
+     ],
+     "one_recordist": [
+      0.64,
+      0.619,
+      0.659
+     ],
+     "first_class_recordist_scores_higher": [
+      0.694,
+      0.673,
+      0.714
+     ]
+    }
+   },
+   "gain_over_seven_measures": {
+    "fingerprint": {
+     "one_recording": [
+      0.15,
+      0.13,
+      0.17
+     ],
+     "one_recordist": [
+      0.152,
+      0.131,
+      0.173
+     ],
+     "first_class_recordist_scores_higher": [
+      0.174,
+      0.154,
+      0.195
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.116,
+      0.092,
+      0.139
+     ],
+     "one_recordist": [
+      0.116,
+      0.092,
+      0.141
+     ],
+     "first_class_recordist_scores_higher": [
+      0.137,
+      0.112,
+      0.163
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.164,
+      0.144,
+      0.184
+     ],
+     "one_recordist": [
+      0.16,
+      0.138,
+      0.181
+     ],
+     "first_class_recordist_scores_higher": [
+      0.178,
+      0.158,
+      0.199
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.153,
+      0.132,
+      0.173
+     ],
+     "one_recordist": [
+      0.153,
+      0.132,
+      0.174
+     ],
+     "first_class_recordist_scores_higher": [
+      0.175,
+      0.155,
+      0.195
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.074,
+      -0.1,
+      -0.048
+     ],
+     "one_recordist": [
+      -0.083,
+      -0.11,
+      -0.054
+     ],
+     "first_class_recordist_scores_higher": [
+      -0.069,
+      -0.097,
+      -0.038
+     ]
+    }
+   },
+   "gain_over_fingerprint": {
+    "leftover_fingerprint": {
+     "one_recording": [
+      -0.034,
+      -0.045,
+      -0.023
+     ],
+     "one_recordist": [
+      -0.036,
+      -0.048,
+      -0.024
+     ],
+     "first_class_recordist_scores_higher": [
+      -0.038,
+      -0.046,
+      -0.029
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.014,
+      0.004,
+      0.025
+     ],
+     "one_recordist": [
+      0.008,
+      -0.003,
+      0.019
+     ],
+     "first_class_recordist_scores_higher": [
+      0.003,
+      -0.004,
+      0.011
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.003,
+      -0.002,
+      0.008
+     ],
+     "one_recordist": [
+      0.002,
+      -0.004,
+      0.007
+     ],
+     "first_class_recordist_scores_higher": [
+      0.0,
+      -0.002,
+      0.003
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.224,
+      -0.246,
+      -0.201
+     ],
+     "one_recordist": [
+      -0.235,
+      -0.259,
+      -0.209
+     ],
+     "first_class_recordist_scores_higher": [
+      -0.243,
+      -0.265,
+      -0.22
+     ]
+    }
+   },
+   "recordists_right_by_class": {
+    "seven_measures": {
+     "West": 0.741,
+     "East": 0.705
+    },
+    "fingerprint": {
+     "West": 0.871,
+     "East": 0.878
+    }
+   }
+  },
+  "three_sides": {
+   "classes": [
+    "West",
+    "East",
+    "Pacific Northwest"
+   ],
+   "chance": 0.333,
+   "recordings": 8759,
+   "views": {
+    "seven_measures": {
+     "one_recording": [
+      0.563,
+      0.542,
+      0.584
+     ],
+     "one_recordist": [
+      0.604,
+      0.58,
+      0.626
+     ]
+    },
+    "fingerprint": {
+     "one_recording": [
+      0.762,
+      0.743,
+      0.78
+     ],
+     "one_recordist": [
+      0.795,
+      0.775,
+      0.815
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.717,
+      0.698,
+      0.737
+     ],
+     "one_recordist": [
+      0.757,
+      0.735,
+      0.777
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.754,
+      0.734,
+      0.773
+     ],
+     "one_recordist": [
+      0.785,
+      0.764,
+      0.806
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.762,
+      0.743,
+      0.781
+     ],
+     "one_recordist": [
+      0.795,
+      0.775,
+      0.814
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      0.445,
+      0.424,
+      0.466
+     ],
+     "one_recordist": [
+      0.463,
+      0.441,
+      0.487
+     ]
+    }
+   },
+   "gain_over_seven_measures": {
+    "fingerprint": {
+     "one_recording": [
+      0.199,
+      0.176,
+      0.223
+     ],
+     "one_recordist": [
+      0.191,
+      0.167,
+      0.215
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.154,
+      0.127,
+      0.18
+     ],
+     "one_recordist": [
+      0.153,
+      0.125,
+      0.179
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.191,
+      0.167,
+      0.215
+     ],
+     "one_recordist": [
+      0.181,
+      0.155,
+      0.206
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.199,
+      0.176,
+      0.222
+     ],
+     "one_recordist": [
+      0.191,
+      0.167,
+      0.214
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.118,
+      -0.146,
+      -0.09
+     ],
+     "one_recordist": [
+      -0.141,
+      -0.172,
+      -0.11
+     ]
+    }
+   },
+   "gain_over_fingerprint": {
+    "leftover_fingerprint": {
+     "one_recording": [
+      -0.045,
+      -0.057,
+      -0.032
+     ],
+     "one_recordist": [
+      -0.038,
+      -0.052,
+      -0.025
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      -0.008,
+      -0.023,
+      0.008
+     ],
+     "one_recordist": [
+      -0.01,
+      -0.027,
+      0.007
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.0,
+      -0.008,
+      0.008
+     ],
+     "one_recordist": [
+      -0.0,
+      -0.01,
+      0.009
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.317,
+      -0.344,
+      -0.292
+     ],
+     "one_recordist": [
+      -0.331,
+      -0.358,
+      -0.304
+     ]
+    }
+   },
+   "recordists_right_by_class": {
+    "seven_measures": {
+     "West": 0.512,
+     "East": 0.655,
+     "Pacific Northwest": 0.644
+    },
+    "fingerprint": {
+     "West": 0.742,
+     "East": 0.867,
+     "Pacific Northwest": 0.775
+    }
+   }
+  },
+  "six_pieces": {
+   "classes": [
+    "Washington, British Columbia, Oregon",
+    "California, Colorado, Alberta",
+    "Ontario, Texas, New York",
+    "Virginia, North Carolina, Maryland",
+    "Qu\u00e9bec, Vermont, Maine",
+    "Florida, Georgia"
+   ],
+   "chance": 0.167,
+   "recordings": 8759,
+   "views": {
+    "seven_measures": {
+     "one_recording": [
+      0.316,
+      0.3,
+      0.332
+     ],
+     "one_recordist": [
+      0.351,
+      0.333,
+      0.369
+     ]
+    },
+    "fingerprint": {
+     "one_recording": [
+      0.513,
+      0.496,
+      0.531
+     ],
+     "one_recordist": [
+      0.545,
+      0.526,
+      0.565
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.483,
+      0.466,
+      0.501
+     ],
+     "one_recordist": [
+      0.515,
+      0.496,
+      0.535
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.501,
+      0.483,
+      0.518
+     ],
+     "one_recordist": [
+      0.537,
+      0.517,
+      0.556
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.522,
+      0.505,
+      0.54
+     ],
+     "one_recordist": [
+      0.55,
+      0.531,
+      0.57
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      0.267,
+      0.252,
+      0.283
+     ],
+     "one_recordist": [
+      0.296,
+      0.278,
+      0.313
+     ]
+    }
+   },
+   "gain_over_seven_measures": {
+    "fingerprint": {
+     "one_recording": [
+      0.198,
+      0.177,
+      0.218
+     ],
+     "one_recordist": [
+      0.194,
+      0.172,
+      0.217
+     ]
+    },
+    "leftover_fingerprint": {
+     "one_recording": [
+      0.167,
+      0.145,
+      0.189
+     ],
+     "one_recordist": [
+      0.164,
+      0.14,
+      0.188
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      0.185,
+      0.162,
+      0.206
+     ],
+     "one_recordist": [
+      0.186,
+      0.162,
+      0.21
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.206,
+      0.185,
+      0.226
+     ],
+     "one_recordist": [
+      0.199,
+      0.177,
+      0.222
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.049,
+      -0.07,
+      -0.028
+     ],
+     "one_recordist": [
+      -0.055,
+      -0.08,
+      -0.032
+     ]
+    }
+   },
+   "gain_over_fingerprint": {
+    "leftover_fingerprint": {
+     "one_recording": [
+      -0.03,
+      -0.042,
+      -0.019
+     ],
+     "one_recordist": [
+      -0.03,
+      -0.043,
+      -0.018
+     ]
+    },
+    "fingerprint_256_directions": {
+     "one_recording": [
+      -0.012,
+      -0.028,
+      0.003
+     ],
+     "one_recordist": [
+      -0.008,
+      -0.025,
+      0.009
+     ]
+    },
+    "fingerprint_and_measures": {
+     "one_recording": [
+      0.009,
+      0.001,
+      0.017
+     ],
+     "one_recordist": [
+      0.005,
+      -0.003,
+      0.014
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      -0.246,
+      -0.269,
+      -0.225
+     ],
+     "one_recordist": [
+      -0.249,
+      -0.276,
+      -0.226
+     ]
+    }
+   },
+   "recordists_right_by_class": {
+    "seven_measures": {
+     "Washington, British Columbia, Oregon": 0.565,
+     "California, Colorado, Alberta": 0.412,
+     "Ontario, Texas, New York": 0.214,
+     "Virginia, North Carolina, Maryland": 0.427,
+     "Qu\u00e9bec, Vermont, Maine": 0.205,
+     "Florida, Georgia": 0.283
+    },
+    "fingerprint": {
+     "Washington, British Columbia, Oregon": 0.713,
+     "California, Colorado, Alberta": 0.633,
+     "Ontario, Texas, New York": 0.259,
+     "Virginia, North Carolina, Maryland": 0.541,
+     "Qu\u00e9bec, Vermont, Maine": 0.568,
+     "Florida, Georgia": 0.558
+    }
+   }
+  }
+ },
+ "labels_dealt": {
+  "west_or_east": {
+   "one_recording": [
+    0.49,
+    0.471,
+    0.51
+   ],
+   "one_recordist": [
+    0.485,
+    0.464,
+    0.508
+   ],
+   "first_class_recordist_scores_higher": [
+    0.486,
+    0.46,
+    0.513
+   ]
+  },
+  "three_sides": {
+   "one_recording": [
+    0.33,
+    0.309,
+    0.351
+   ],
+   "one_recordist": [
+    0.325,
+    0.302,
+    0.348
+   ]
+  },
+  "six_pieces": {
+   "one_recording": [
+    0.152,
+    0.138,
+    0.165
+   ],
+   "one_recordist": [
+    0.151,
+    0.136,
+    0.167
+   ]
+  }
+ },
+ "twins": {
+  "real_calls_same_models": {
+   "seven_measures": {
+    "one_recording": [
+     0.692,
+     0.674,
+     0.71
+    ],
+    "one_recordist": [
+     0.723,
+     0.703,
+     0.742
+    ],
+    "first_class_recordist_scores_higher": [
+     0.762,
+     0.741,
+     0.782
+    ]
+   },
+   "fingerprint": {
+    "one_recording": [
+     0.842,
+     0.827,
+     0.855
+    ],
+    "one_recordist": [
+     0.874,
+     0.86,
+     0.888
+    ],
+    "first_class_recordist_scores_higher": [
+     0.937,
+     0.926,
+     0.947
+    ]
+   },
+   "leftover_fingerprint": {
+    "one_recording": [
+     0.807,
+     0.791,
+     0.822
+    ],
+    "one_recordist": [
+     0.838,
+     0.821,
+     0.855
+    ],
+    "first_class_recordist_scores_higher": [
+     0.899,
+     0.884,
+     0.913
+    ]
+   }
+  },
+  "twins": 7179,
+  "twins_by_host_and_donor_side": {
+   "West background, West stranger": 170,
+   "West background, East stranger": 1113,
+   "East background, West stranger": 1233,
+   "East background, East stranger": 4663
+  },
+  "voice": {
+   "seven_measures": {
+    "West backgrounds": [
+     0.719,
+     0.669,
+     0.766
+    ],
+    "East backgrounds": [
+     0.768,
+     0.742,
+     0.792
+    ],
+    "average": [
+     0.744,
+     0.715,
+     0.773
+    ]
+   },
+   "fingerprint": {
+    "West backgrounds": [
+     0.906,
+     0.878,
+     0.934
+    ],
+    "East backgrounds": [
+     0.929,
+     0.915,
+     0.943
+    ],
+    "average": [
+     0.918,
+     0.9,
+     0.934
+    ]
+   },
+   "leftover_fingerprint": {
+    "West backgrounds": [
+     0.869,
+     0.832,
+     0.903
+    ],
+    "East backgrounds": [
+     0.89,
+     0.871,
+     0.908
+    ],
+    "average": [
+     0.88,
+     0.857,
+     0.901
+    ]
+   },
+   "fingerprint_over_seven_measures": [
+    0.174,
+    0.145,
+    0.203
+   ],
+   "leftover_fingerprint_over_seven_measures": [
+    0.136,
+    0.098,
+    0.171
+   ]
+  },
+  "background": {
+   "seven_measures": {
+    "West strangers": [
+     0.503,
+     0.45,
+     0.555
+    ],
+    "East strangers": [
+     0.524,
+     0.497,
+     0.553
+    ],
+    "average": [
+     0.513,
+     0.483,
+     0.543
+    ]
+   },
+   "fingerprint": {
+    "West strangers": [
+     0.479,
+     0.425,
+     0.532
+    ],
+    "East strangers": [
+     0.51,
+     0.482,
+     0.536
+    ],
+    "average": [
+     0.494,
+     0.464,
+     0.523
+    ]
+   },
+   "leftover_fingerprint": {
+    "West strangers": [
+     0.482,
+     0.432,
+     0.532
+    ],
+    "East strangers": [
+     0.506,
+     0.478,
+     0.533
+    ],
+    "average": [
+     0.494,
+     0.465,
+     0.522
+    ]
+   },
+   "fingerprint_over_seven_measures": [
+    -0.019,
+    -0.055,
+    0.015
+   ],
+   "leftover_fingerprint_over_seven_measures": [
+    -0.019,
+    -0.061,
+    0.024
+   ]
+  },
+  "twins_seen_by_neither_model": 1443,
+  "voice_seen_by_neither": {
+   "seven_measures": {
+    "West backgrounds": [
+     0.711,
+     0.605,
+     0.808
+    ],
+    "East backgrounds": [
+     0.771,
+     0.728,
+     0.811
+    ],
+    "average": [
+     0.741,
+     0.68,
+     0.798
+    ]
+   },
+   "fingerprint": {
+    "West backgrounds": [
+     0.91,
+     0.843,
+     0.963
+    ],
+    "East backgrounds": [
+     0.936,
+     0.914,
+     0.955
+    ],
+    "average": [
+     0.923,
+     0.888,
+     0.95
+    ]
+   },
+   "leftover_fingerprint": {
+    "West backgrounds": [
+     0.882,
+     0.808,
+     0.944
+    ],
+    "East backgrounds": [
+     0.892,
+     0.862,
+     0.922
+    ],
+    "average": [
+     0.887,
+     0.846,
+     0.922
+    ]
+   },
+   "fingerprint_over_seven_measures": [
+    0.182,
+    0.125,
+    0.24
+   ],
+   "leftover_fingerprint_over_seven_measures": [
+    0.146,
+    0.076,
+    0.216
+   ]
+  },
+  "background_seen_by_neither": {
+   "seven_measures": {
+    "West strangers": [
+     0.441,
+     0.323,
+     0.558
+    ],
+    "East strangers": [
+     0.487,
+     0.436,
+     0.539
+    ],
+    "average": [
+     0.464,
+     0.396,
+     0.529
+    ]
+   },
+   "fingerprint": {
+    "West strangers": [
+     0.482,
+     0.358,
+     0.605
+    ],
+    "East strangers": [
+     0.506,
+     0.455,
+     0.558
+    ],
+    "average": [
+     0.494,
+     0.426,
+     0.562
+    ]
+   },
+   "leftover_fingerprint": {
+    "West strangers": [
+     0.523,
+     0.402,
+     0.644
+    ],
+    "East strangers": [
+     0.529,
+     0.479,
+     0.581
+    ],
+    "average": [
+     0.526,
+     0.461,
+     0.593
+    ]
+   },
+   "fingerprint_over_seven_measures": [
+    0.03,
+    -0.038,
+    0.105
+   ],
+   "leftover_fingerprint_over_seven_measures": [
+    0.062,
+    -0.025,
+    0.153
+   ]
+  }
+ },
+ "across_archives": {
+  "learned_on_A_scored_on_B": {
+   "learned_from_recordists": 1742,
+   "scored_on_recordists": [
+    198,
+    809
+   ],
+   "views": {
+    "seven_measures": {
+     "one_recording": [
+      0.677,
+      0.643,
+      0.71
+     ],
+     "one_recordist": [
+      0.692,
+      0.654,
+      0.727
+     ],
+     "first_class_recordist_scores_higher": [
+      0.737,
+      0.698,
+      0.775
+     ]
+    },
+    "fingerprint": {
+     "one_recording": [
+      0.847,
+      0.823,
+      0.872
+     ],
+     "one_recordist": [
+      0.868,
+      0.841,
+      0.893
+     ],
+     "first_class_recordist_scores_higher": [
+      0.926,
+      0.904,
+      0.947
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      0.612,
+      0.579,
+      0.643
+     ],
+     "one_recordist": [
+      0.612,
+      0.577,
+      0.646
+     ],
+     "first_class_recordist_scores_higher": [
+      0.67,
+      0.631,
+      0.709
+     ]
+    }
+   },
+   "fingerprint_over_seven_measures": {
+    "one_recording": [
+     0.17,
+     0.134,
+     0.207
+    ],
+    "one_recordist": [
+     0.175,
+     0.139,
+     0.213
+    ],
+    "first_class_recordist_scores_higher": [
+     0.189,
+     0.148,
+     0.229
+    ]
+   }
+  },
+  "learned_on_B_scored_on_A": {
+   "learned_from_recordists": 997,
+   "scored_on_recordists": [
+    434,
+    1374
+   ],
+   "views": {
+    "seven_measures": {
+     "one_recording": [
+      0.682,
+      0.66,
+      0.703
+     ],
+     "one_recordist": [
+      0.706,
+      0.682,
+      0.73
+     ],
+     "first_class_recordist_scores_higher": [
+      0.766,
+      0.741,
+      0.79
+     ]
+    },
+    "fingerprint": {
+     "one_recording": [
+      0.838,
+      0.82,
+      0.856
+     ],
+     "one_recordist": [
+      0.873,
+      0.856,
+      0.892
+     ],
+     "first_class_recordist_scores_higher": [
+      0.928,
+      0.914,
+      0.943
+     ]
+    },
+    "quiet_gaps": {
+     "one_recording": [
+      0.579,
+      0.556,
+      0.602
+     ],
+     "one_recordist": [
+      0.598,
+      0.571,
+      0.624
+     ],
+     "first_class_recordist_scores_higher": [
+      0.655,
+      0.626,
+      0.683
+     ]
+    }
+   },
+   "fingerprint_over_seven_measures": {
+    "one_recording": [
+     0.156,
+     0.129,
+     0.184
+    ],
+    "one_recordist": [
+     0.167,
+     0.139,
+     0.195
+    ],
+    "first_class_recordist_scores_higher": [
+     0.162,
+     0.138,
+     0.188
+    ]
+   }
+  }
+ },
+ "xeno_canto": {
+  "recordings": 123,
+  "recordists_by_class": [
+   12,
+   34
+  ],
+  "views": {
+   "seven_measures": {
+    "one_recording": [
+     0.814,
+     0.698,
+     0.906
+    ],
+    "one_recordist": [
+     0.885,
+     0.771,
+     0.97
+    ],
+    "first_class_recordist_scores_higher": [
+     0.907,
+     0.8,
+     0.986
+    ]
+   },
+   "fingerprint": {
+    "one_recording": [
+     0.867,
+     0.738,
+     0.969
+    ],
+    "one_recordist": [
+     0.887,
+     0.757,
+     0.986
+    ],
+    "first_class_recordist_scores_higher": [
+     0.951,
+     0.864,
+     1.0
+    ]
+   }
+  },
+  "fingerprint_over_seven_measures": {
+   "one_recording": [
+    0.053,
+    -0.127,
+    0.229
+   ],
+   "one_recordist": [
+    0.002,
+    -0.167,
+    0.167
+   ],
+   "first_class_recordist_scores_higher": [
+    0.044,
+    -0.074,
+    0.167
+   ]
+  }
+ },
+ "verdict": {
+  "beats_the_measures_by_over_3_points": true,
+  "the_gain_is_in_the_voice": true,
+  "the_fingerprint_places_a_crow_better": true,
+  "it_is_reading_the_background": false,
+  "more_to_an_accent_than_the_seven_measures": true,
+  "worth_showing_a_visitor": true
+ }
+}

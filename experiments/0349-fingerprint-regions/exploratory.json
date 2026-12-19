@@ -1,0 +1,414 @@
+{
+ "places_never_seen": {
+  "states_held_out_one_at_a_time": 60,
+  "recordings_with_no_state_named": 387,
+  "views": {
+   "seven_measures": {
+    "one_recording": [
+     0.674,
+     0.656,
+     0.692
+    ],
+    "one_recordist": [
+     0.701,
+     0.68,
+     0.721
+    ],
+    "first_class_recordist_scores_higher": [
+     0.747,
+     0.725,
+     0.768
+    ]
+   },
+   "fingerprint": {
+    "one_recording": [
+     0.835,
+     0.819,
+     0.849
+    ],
+    "one_recordist": [
+     0.862,
+     0.847,
+     0.877
+    ],
+    "first_class_recordist_scores_higher": [
+     0.926,
+     0.914,
+     0.938
+    ]
+   }
+  },
+  "fingerprint_over_seven_measures": {
+   "one_recording": [
+    0.161,
+    0.139,
+    0.182
+   ],
+   "one_recordist": [
+    0.161,
+    0.139,
+    0.184
+   ],
+   "first_class_recordist_scores_higher": [
+    0.179,
+    0.157,
+    0.2
+   ]
+  },
+  "by_state": {
+   "California": {
+    "side": "West",
+    "recordists": 292,
+    "called_west_by_seven_measures": 0.688,
+    "called_west_by_fingerprint": 0.952
+   },
+   "British Columbia": {
+    "side": "West",
+    "recordists": 22,
+    "called_west_by_seven_measures": 0.682,
+    "called_west_by_fingerprint": 0.909
+   },
+   "Arizona": {
+    "side": "West",
+    "recordists": 23,
+    "called_west_by_seven_measures": 0.739,
+    "called_west_by_fingerprint": 0.826
+   },
+   "New Mexico": {
+    "side": "West",
+    "recordists": 40,
+    "called_west_by_seven_measures": 0.75,
+    "called_west_by_fingerprint": 0.825
+   },
+   "Utah": {
+    "side": "West",
+    "recordists": 22,
+    "called_west_by_seven_measures": 0.682,
+    "called_west_by_fingerprint": 0.773
+   },
+   "Alberta": {
+    "side": "West",
+    "recordists": 54,
+    "called_west_by_seven_measures": 0.593,
+    "called_west_by_fingerprint": 0.648
+   },
+   "Colorado": {
+    "side": "West",
+    "recordists": 84,
+    "called_west_by_seven_measures": 0.726,
+    "called_west_by_fingerprint": 0.643
+   },
+   "Qu\u00e9bec": {
+    "side": "East",
+    "recordists": 95,
+    "called_west_by_seven_measures": 0.432,
+    "called_west_by_fingerprint": 0.305
+   },
+   "Wisconsin": {
+    "side": "East",
+    "recordists": 52,
+    "called_west_by_seven_measures": 0.385,
+    "called_west_by_fingerprint": 0.212
+   },
+   "Tennessee": {
+    "side": "East",
+    "recordists": 45,
+    "called_west_by_seven_measures": 0.222,
+    "called_west_by_fingerprint": 0.2
+   },
+   "Illinois": {
+    "side": "East",
+    "recordists": 47,
+    "called_west_by_seven_measures": 0.34,
+    "called_west_by_fingerprint": 0.191
+   },
+   "Alabama": {
+    "side": "East",
+    "recordists": 28,
+    "called_west_by_seven_measures": 0.286,
+    "called_west_by_fingerprint": 0.179
+   },
+   "Ohio": {
+    "side": "East",
+    "recordists": 63,
+    "called_west_by_seven_measures": 0.254,
+    "called_west_by_fingerprint": 0.159
+   },
+   "Ontario": {
+    "side": "East",
+    "recordists": 185,
+    "called_west_by_seven_measures": 0.33,
+    "called_west_by_fingerprint": 0.151
+   },
+   "North Carolina": {
+    "side": "East",
+    "recordists": 87,
+    "called_west_by_seven_measures": 0.253,
+    "called_west_by_fingerprint": 0.149
+   },
+   "Georgia": {
+    "side": "East",
+    "recordists": 47,
+    "called_west_by_seven_measures": 0.191,
+    "called_west_by_fingerprint": 0.149
+   },
+   "South Carolina": {
+    "side": "East",
+    "recordists": 30,
+    "called_west_by_seven_measures": 0.233,
+    "called_west_by_fingerprint": 0.133
+   },
+   "Pennsylvania": {
+    "side": "East",
+    "recordists": 116,
+    "called_west_by_seven_measures": 0.198,
+    "called_west_by_fingerprint": 0.129
+   },
+   "New York": {
+    "side": "East",
+    "recordists": 135,
+    "called_west_by_seven_measures": 0.259,
+    "called_west_by_fingerprint": 0.126
+   },
+   "Michigan": {
+    "side": "East",
+    "recordists": 59,
+    "called_west_by_seven_measures": 0.169,
+    "called_west_by_fingerprint": 0.119
+   },
+   "Massachusetts": {
+    "side": "East",
+    "recordists": 102,
+    "called_west_by_seven_measures": 0.363,
+    "called_west_by_fingerprint": 0.118
+   },
+   "Nova Scotia": {
+    "side": "East",
+    "recordists": 36,
+    "called_west_by_seven_measures": 0.556,
+    "called_west_by_fingerprint": 0.111
+   },
+   "Florida": {
+    "side": "East",
+    "recordists": 210,
+    "called_west_by_seven_measures": 0.314,
+    "called_west_by_fingerprint": 0.11
+   },
+   "Virginia": {
+    "side": "East",
+    "recordists": 97,
+    "called_west_by_seven_measures": 0.165,
+    "called_west_by_fingerprint": 0.103
+   },
+   "Missouri": {
+    "side": "East",
+    "recordists": 29,
+    "called_west_by_seven_measures": 0.207,
+    "called_west_by_fingerprint": 0.103
+   },
+   "Maine": {
+    "side": "East",
+    "recordists": 39,
+    "called_west_by_seven_measures": 0.462,
+    "called_west_by_fingerprint": 0.103
+   },
+   "Connecticut": {
+    "side": "East",
+    "recordists": 22,
+    "called_west_by_seven_measures": 0.364,
+    "called_west_by_fingerprint": 0.091
+   },
+   "New Jersey": {
+    "side": "East",
+    "recordists": 38,
+    "called_west_by_seven_measures": 0.237,
+    "called_west_by_fingerprint": 0.079
+   },
+   "Maryland": {
+    "side": "East",
+    "recordists": 65,
+    "called_west_by_seven_measures": 0.215,
+    "called_west_by_fingerprint": 0.077
+   },
+   "Louisiana": {
+    "side": "East",
+    "recordists": 26,
+    "called_west_by_seven_measures": 0.346,
+    "called_west_by_fingerprint": 0.077
+   },
+   "Texas": {
+    "side": "East",
+    "recordists": 161,
+    "called_west_by_seven_measures": 0.323,
+    "called_west_by_fingerprint": 0.075
+   },
+   "Vermont": {
+    "side": "East",
+    "recordists": 56,
+    "called_west_by_seven_measures": 0.393,
+    "called_west_by_fingerprint": 0.071
+   },
+   "Minnesota": {
+    "side": "East",
+    "recordists": 59,
+    "called_west_by_seven_measures": 0.271,
+    "called_west_by_fingerprint": 0.068
+   },
+   "Indiana": {
+    "side": "East",
+    "recordists": 22,
+    "called_west_by_seven_measures": 0.182,
+    "called_west_by_fingerprint": 0.045
+   },
+   "Kentucky": {
+    "side": "East",
+    "recordists": 25,
+    "called_west_by_seven_measures": 0.08,
+    "called_west_by_fingerprint": 0.04
+   },
+   "Arkansas": {
+    "side": "East",
+    "recordists": 21,
+    "called_west_by_seven_measures": 0.19,
+    "called_west_by_fingerprint": 0.0
+   }
+  }
+ },
+ "the_recording_taken_out": {
+  "fingerprint_less_conditions_and_gaps": {
+   "one_recording": [
+    0.824,
+    0.81,
+    0.839
+   ],
+   "one_recordist": [
+    0.855,
+    0.838,
+    0.871
+   ],
+   "first_class_recordist_scores_higher": [
+    0.917,
+    0.904,
+    0.93
+   ]
+  },
+  "over_plain_fingerprint": {
+   "one_recording": [
+    -0.017,
+    -0.029,
+    -0.005
+   ],
+   "one_recordist": [
+    -0.02,
+    -0.032,
+    -0.007
+   ],
+   "first_class_recordist_scores_higher": [
+    -0.019,
+    -0.027,
+    -0.012
+   ]
+  },
+  "model_trained_on_calls_shown_only_the_gaps": {
+   "one_recording": [
+    0.549,
+    0.532,
+    0.566
+   ],
+   "one_recordist": [
+    0.559,
+    0.54,
+    0.577
+   ],
+   "first_class_recordist_scores_higher": [
+    0.619,
+    0.595,
+    0.644
+   ]
+  }
+ },
+ "confident_crows": {
+  "crow_score_at_least": 0.807,
+  "recordings_west_and_east": [
+   675,
+   3353
+  ],
+  "median_crow_score_west_and_east": [
+   0.794,
+   0.81
+  ],
+  "views": {
+   "seven_measures": {
+    "one_recording": [
+     0.726,
+     0.702,
+     0.749
+    ],
+    "one_recordist": [
+     0.751,
+     0.726,
+     0.775
+    ],
+    "first_class_recordist_scores_higher": [
+     0.802,
+     0.776,
+     0.826
+    ]
+   },
+   "fingerprint": {
+    "one_recording": [
+     0.86,
+     0.841,
+     0.878
+    ],
+    "one_recordist": [
+     0.888,
+     0.869,
+     0.906
+    ],
+    "first_class_recordist_scores_higher": [
+     0.943,
+     0.929,
+     0.957
+    ]
+   }
+  },
+  "fingerprint_over_seven_measures": {
+   "one_recording": [
+    0.134,
+    0.108,
+    0.158
+   ],
+   "one_recordist": [
+    0.136,
+    0.111,
+    0.163
+   ],
+   "first_class_recordist_scores_higher": [
+    0.142,
+    0.118,
+    0.167
+   ]
+  }
+ },
+ "same_recordist_both_sides": {
+  "seven_measures": {
+   "recordists_on_both_sides": 85,
+   "western_recordings_score_more_western": [
+    0.788,
+    0.694,
+    0.871
+   ],
+   "mean_gap_in_chance_of_west": 0.174
+  },
+  "fingerprint": {
+   "recordists_on_both_sides": 85,
+   "western_recordings_score_more_western": [
+    0.965,
+    0.918,
+    1.0
+   ],
+   "mean_gap_in_chance_of_west": 0.68
+  }
+ }
+}

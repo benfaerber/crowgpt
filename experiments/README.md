@@ -26,12 +26,14 @@ for being one. These are the ones to read first.
   again), 0171 and 0172 (other corvids lean the same way), 0257 and 0260
   (hand-marked calls of known birds). 0347 found it again with a detector
   that shares no code with them: 64% in each archive.
-- **Guessing the region from the voice.** 0348, and not checked by anyone
-  else yet. A model says West or East from one recording's measured calls
-  69% of the time, 72% from a recordist, and cannot do much with anything
-  finer except pick out the Northwest coast. A recording's background alone
-  is worth 62%, which is the thing to remember before training anything on
-  whole clips.
+- **Guessing the region from the voice.** 0348 and 0349, and not checked by
+  anyone else yet. From seven measures of one recording's calls a model says
+  West or East 69% of the time. From BirdNET's fingerprint of the same calls
+  it is 84%, in states and for recordists it never met, and a stranger's
+  calls mixed into a recording give away the stranger's side and not the
+  recording's. So place is in the calls, and most of it is not in the pitch
+  and roughness we measure. A recording's background alone is worth 62%,
+  which is the thing to remember before training anything on whole clips.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.

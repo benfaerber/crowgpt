@@ -73,18 +73,39 @@ when it has a shape and a reason to happen now.
     far Northeast, Appalachia and the inland Southeast, and nothing else.
 
 
-[x] A "guess where this crow is from" for the site: decided not to
-    (Yucatan Jay, 2026-12-18)
+[ ] A "guess where this crow is from" for the site: 0348 said no, 0349
+    reopened it (Yucatan Jay, 2026-12-18, rewritten 2026-12-19)
 
-    Ben asked whether a model can guess a crow's region. 0348 says yes and
-    not usefully: West or East from one recording's measured calls 69% of
-    the time (67 to 71), 72% from everything a recordist uploaded, against a
-    bar of 75% set beforehand for showing a visitor. The far Northeast is
-    taken for the West about half the time. Revisit only with a model that
-    hears the audio, and then only with 0326's borrowed-call twins as the
-    test: the background of a recording alone says West or East 62% of the
-    time, so a whole-clip model can score well without hearing a crow. 0348
-    has not been audited.
+    0348: West or East from seven measures of one recording's calls, 69%,
+    against a bar of 75% set beforehand for showing a visitor. Decided not
+    to. 0349 the next day: the same guess from BirdNET's fingerprint of the
+    three clearest calls is 84% (83 to 86), 76% for West, East or Northwest
+    coast, and the test 0348 said any such model must pass came back clean:
+    a stranger's calls in a recording's background give away the stranger's
+    side 92% of the time and the recording's 49%. It holds with whole states
+    left out (83.5%) and for 85 people who recorded on both sides.
+
+    Before building anything: a separate pass told to break 0349, which is
+    Ben's usual bar for the site. Then the shape would be the scan page's
+    BirdNET pass keeping its 1,024 numbers for the clearest calls and a
+    64-direction logistic model shipped as a small table of weights. Say
+    "sounds western" or "sounds eastern" with how sure, never a state: the
+    east side of the Rockies is called western only two times in three.
+    What the fingerprint hears is not known, and "how sound carries where
+    the crow lives" has not been ruled out, so the copy cannot say voice.
+
+[ ] What BirdNET's fingerprint hears that seven measures miss, and the map
+    it would draw (Yucatan Jay, 2026-12-19)
+
+    0349 left two experiments. One: filter, shorten or flatten the cut-out
+    calls, describe them again on CPU, and see which change moves the
+    West-or-East guess; that names the part of the call that carries place
+    (pitch heard better, timbre, call type, echo). Two: redraw 0331's and
+    0344's maps from the fingerprint's leading directions with the
+    recording's conditions and quiet gaps taken out, and ask whether it has
+    borders the measures could not draw. The state table in 0349 looks like
+    a gradient across the interior West and not a line; nothing tests it.
+    Both read 0326's cache; the first needs the audio as well.
 
 [ ] Questions the accent work left open; the corrected page is live, and
     since 2026-12-18 each place plays a crow recorded there
