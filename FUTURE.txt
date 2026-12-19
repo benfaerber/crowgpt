@@ -85,8 +85,14 @@ when it has a shape and a reason to happen now.
     side 92% of the time and the recording's 49%. It holds with whole states
     left out (83.5%) and for 85 people who recorded on both sides.
 
-    Before building anything: a separate pass told to break 0349, which is
-    Ben's usual bar for the site. Then the shape would be the scan page's
+    The separate pass told to break 0349 is done (AUDIT.md there): the 84%
+    stands. It is two Wests averaged, California 92% against the East and
+    the interior West 81%, so a guesser would be surer of a Californian
+    crow. And other loud sounds from the same recordings, no crow in them,
+    give 60%, so some of any answer is the place and the recorder. Since
+    2026-12-19 the Accents page shows the model's guess as a map layer; a
+    guess for a visitor's own recording is still not built, and is Ben's
+    call. The shape would be the scan page's
     BirdNET pass keeping its 1,024 numbers for the clearest calls and a
     64-direction logistic model shipped as a small table of weights. Say
     "sounds western" or "sounds eastern" with how sure, never a state: the
@@ -108,13 +114,30 @@ when it has a shape and a reason to happen now.
     cannot hold. `experiments/0621-fingerprint-map/map.json` has it by
     hexagon.
 
-    What is left before the Accents page could use it: a separate audit of
-    0349 and 0621; borders, by 0344's method on the fingerprint's directions
-    instead of pitch; and experiment one, because a map of "direction 1"
-    cannot be captioned. Things to look at when it is done: the Northwest
-    coast and California sit at the same end of the first map, where pitch
-    splits them; the second map inside a side runs south to north and is
-    the one direction with a trace of the place's background (0.06).
+    On the Accents page since 2026-12-19, at Ben's word: a third map layer,
+    Model, the chance of West from a model that never heard the state it is
+    scoring, and a section on what was checked. 0349 is audited. Still owed:
+    a separate audit of 0621, which the page says it has not had; borders,
+    by 0344's method on the fingerprint's directions instead of pitch; and a
+    name for each pattern inside a side before any of them is drawn. Things
+    to look at: the Northwest coast and California sit at the same end of
+    the first map, where pitch splits them; the second map inside a side
+    runs south to north and is the one direction with a trace of the place's
+    background (0.06).
+
+    Ben asked (2026-12-19) whether BirdNET's insides can be read the way
+    language models' are. They can, and it is the same experiment one from
+    the other end. Three routes, cheapest first. Occlusion: mute a band or a
+    slice of the cut-out call, describe it again, and see what moves the
+    guess. A dictionary: describe every call on its own (62,920 in 0326's
+    table, not three per recording), learn a few hundred sparse features
+    over the 1,024 numbers, and for the ones that carry West or East pull
+    the twenty calls that light each most; a feature has no word for it, so
+    it is named by ear and by spectrogram, and a handful of rows on a
+    labelled page is a diagnostic, not a sitting. Earlier layers: BirdNET
+    ships as a TFLite file, so reading anything before the last layer means
+    pulling tensors out of the interpreter. Use the audit's other-sounds
+    control on whatever is found.
 
 [ ] Questions the accent work left open; the corrected page is live, and
     since 2026-12-18 each place plays a crow recorded there

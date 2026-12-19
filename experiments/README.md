@@ -26,17 +26,20 @@ for being one. These are the ones to read first.
   again), 0171 and 0172 (other corvids lean the same way), 0257 and 0260
   (hand-marked calls of known birds). 0347 found it again with a detector
   that shares no code with them: 64% in each archive.
-- **Guessing the region from the voice.** 0348 and 0349, and not checked by
-  anyone else yet. From seven measures of one recording's calls a model says
+- **Guessing the region from the voice.** 0348 and 0349; 0349 audited and it
+  stands. From seven measures of one recording's calls a model says
   West or East 69% of the time. From BirdNET's fingerprint of the same calls
   it is 84%, in states and for recordists it never met, and a stranger's
   calls mixed into a recording give away the stranger's side and not the
-  recording's. So place is in the calls, and most of it is not in the pitch
-  and roughness we measure. A recording's background alone is worth 62%,
+  recording's. The audit's better control: other loud sounds from the same
+  recordings, no crow in them, give 60% where the crow calls give 82%. The
+  84% is California at 92% and the interior West at 81%. So place is in the
+  calls, and most of it is not in the pitch and roughness we measure. A recording's background alone is worth 62%,
   which is the thing to remember before training anything on whole clips.
   0621: the fingerprint also draws a better map. Drawn from two halves of
   the recordists, the pitch map agrees with itself 0.50 and the
-  fingerprint's 0.90, and inside a side 0.39 against 0.61.
+  fingerprint's 0.90, and inside a side 0.39 against 0.61. Not audited. The
+  Accents page shows the model's chance of West as a map layer.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.
