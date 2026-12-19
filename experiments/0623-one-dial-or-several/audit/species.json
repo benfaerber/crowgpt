@@ -1,0 +1,270 @@
+{
+ "what_else_is_heard": {
+  "american_crow_at_0.9_or_more": {
+   "California": 0.219,
+   "Interior West": 0.221,
+   "Pacific Northwest": 0.092,
+   "East": 0.242
+  },
+  "any_other_species_above_0.1": {
+   "California": 0.307,
+   "Interior West": 0.151,
+   "Pacific Northwest": 0.335,
+   "East": 0.174
+  },
+  "sure_crow_and_nothing_else_above_0.1": {
+   "California": 0.152,
+   "Interior West": 0.2,
+   "Pacific Northwest": 0.077,
+   "East": 0.212
+  },
+  "Common Raven_above_0.1": {
+   "California": 0.0,
+   "Interior West": 0.001,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  },
+  "Chihuahuan Raven_above_0.1": {
+   "California": 0.0,
+   "Interior West": 0.0,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  },
+  "Black-billed Magpie_above_0.1": {
+   "California": 0.0,
+   "Interior West": 0.0,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  },
+  "Fish Crow_above_0.1": {
+   "California": 0.245,
+   "Interior West": 0.11,
+   "Pacific Northwest": 0.169,
+   "East": 0.141
+  },
+  "Steller's Jay_above_0.1": {
+   "California": 0.0,
+   "Interior West": 0.0,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  },
+  "Pinyon Jay_above_0.1": {
+   "California": 0.0,
+   "Interior West": 0.0,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  },
+  "Clark's Nutcracker_above_0.1": {
+   "California": 0.001,
+   "Interior West": 0.0,
+   "Pacific Northwest": 0.0,
+   "East": 0.0
+  }
+ },
+ "clean_crows": {
+  "sure_crow_and_nothing_else_above_0.1": {
+   "recordings_cal_int_coast_east": [
+    111,
+    138,
+    54,
+    1409
+   ],
+   "interior_west": {
+    "line_squared": 18.866,
+    "along": [
+     0.414,
+     0.331,
+     0.498
+    ],
+    "off_squared": [
+     0.13,
+     0.084,
+     0.189
+    ],
+    "off": 0.361,
+    "off_squared_in_spreads": [
+     2.455,
+     1.586,
+     3.47
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 17.275,
+    "along": [
+     1.143,
+     0.975,
+     1.353
+    ],
+    "off_squared": [
+     0.816,
+     0.407,
+     1.471
+    ],
+    "off": 0.903,
+    "off_squared_in_spreads": [
+     14.095,
+     6.58,
+     23.79
+    ]
+   }
+  },
+  "nothing_else_above_0.02": {
+   "recordings_cal_int_coast_east": [
+    126,
+    176,
+    130,
+    1148
+   ],
+   "interior_west": {
+    "line_squared": 15.931,
+    "along": [
+     0.451,
+     0.385,
+     0.523
+    ],
+    "off_squared": [
+     0.11,
+     0.073,
+     0.154
+    ],
+    "off": 0.332,
+    "off_squared_in_spreads": [
+     1.752,
+     1.146,
+     2.449
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 14.272,
+    "along": [
+     0.924,
+     0.802,
+     1.048
+    ],
+    "off_squared": [
+     0.841,
+     0.564,
+     1.271
+    ],
+    "off": 0.917,
+    "off_squared_in_spreads": [
+     12.003,
+     8.285,
+     17.41
+    ]
+   }
+  }
+ },
+ "leanings": {
+  "interior_west": {
+   "scores_higher_than_a_blend_would": [
+    {
+     "species": "Golden Eagle",
+     "spreads": 0.403,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Asian Dowitcher",
+     "spreads": 0.387,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Common Raven",
+     "spreads": 0.386,
+     "mean_chance": 0.004
+    },
+    {
+     "species": "Greater Scaup",
+     "spreads": 0.357,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Lesser Nighthawk",
+     "spreads": 0.309,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "American Flamingo",
+     "spreads": 0.303,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Tufted Duck",
+     "spreads": 0.3,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Rufous Hummingbird",
+     "spreads": 0.297,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Chihuahuan Raven",
+     "spreads": 0.293,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Indigo Macaw",
+     "spreads": 0.293,
+     "mean_chance": 0.001
+    }
+   ],
+   "american_crow_against_a_blend_in_spreads": 0.07
+  },
+  "northwest_coast": {
+   "scores_higher_than_a_blend_would": [
+    {
+     "species": "Eurasian Jay",
+     "spreads": 1.232,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Black Hornbill",
+     "spreads": 1.214,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Eurasian Magpie",
+     "spreads": 1.202,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Abyssinian Roller",
+     "spreads": 1.157,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Chaco Chachalaca",
+     "spreads": 1.149,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Hyacinth Macaw",
+     "spreads": 1.141,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Little Egret",
+     "spreads": 1.14,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Little Raven",
+     "spreads": 1.105,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "Spotted Bowerbird",
+     "spreads": 1.098,
+     "mean_chance": 0.0
+    },
+    {
+     "species": "White-collared Jay",
+     "spreads": 1.083,
+     "mean_chance": 0.0
+    }
+   ],
+   "american_crow_against_a_blend_in_spreads": -0.639
+  }
+ }
+}

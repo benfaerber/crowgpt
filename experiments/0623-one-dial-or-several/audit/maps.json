@@ -1,0 +1,1058 @@
+{
+ "recordings": {
+  "recordists_held_out": {
+   "six_regions_guessed": [
+    0.519,
+    0.505,
+    0.534
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.509,
+    "chance_given_to_recordists_elsewhere": 0.072,
+    "told_from_the_rest": 0.943,
+    "share_of_its_recordists_called_it": 0.641,
+    "lift_kept": 1.0
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.389,
+    "chance_given_to_recordists_elsewhere": 0.124,
+    "told_from_the_rest": 0.855,
+    "share_of_its_recordists_called_it": 0.531,
+    "lift_kept": 1.0
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.635,
+    "chance_given_to_recordists_elsewhere": 0.052,
+    "told_from_the_rest": 0.96,
+    "share_of_its_recordists_called_it": 0.701,
+    "lift_kept": 1.0
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.301,
+    "chance_given_to_recordists_elsewhere": 0.191,
+    "told_from_the_rest": 0.711,
+    "share_of_its_recordists_called_it": 0.344,
+    "lift_kept": 1.0
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.36,
+    "chance_given_to_recordists_elsewhere": 0.161,
+    "told_from_the_rest": 0.795,
+    "share_of_its_recordists_called_it": 0.478,
+    "lift_kept": 1.0
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.325,
+    "chance_given_to_recordists_elsewhere": 0.167,
+    "told_from_the_rest": 0.788,
+    "share_of_its_recordists_called_it": 0.421,
+    "lift_kept": 1.0
+   }
+  },
+  "map_blocks_2_by_2.5_held_out": {
+   "six_regions_guessed": [
+    0.505,
+    0.486,
+    0.521
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.498,
+    "chance_given_to_recordists_elsewhere": 0.074,
+    "told_from_the_rest": 0.93,
+    "share_of_its_recordists_called_it": 0.627,
+    "lift_kept": 0.971
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.382,
+    "chance_given_to_recordists_elsewhere": 0.126,
+    "told_from_the_rest": 0.85,
+    "share_of_its_recordists_called_it": 0.524,
+    "lift_kept": 0.968
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.614,
+    "chance_given_to_recordists_elsewhere": 0.05,
+    "told_from_the_rest": 0.949,
+    "share_of_its_recordists_called_it": 0.676,
+    "lift_kept": 0.968
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.284,
+    "chance_given_to_recordists_elsewhere": 0.189,
+    "told_from_the_rest": 0.688,
+    "share_of_its_recordists_called_it": 0.318,
+    "lift_kept": 0.87
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.362,
+    "chance_given_to_recordists_elsewhere": 0.172,
+    "told_from_the_rest": 0.781,
+    "share_of_its_recordists_called_it": 0.479,
+    "lift_kept": 0.953
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.315,
+    "chance_given_to_recordists_elsewhere": 0.169,
+    "told_from_the_rest": 0.767,
+    "share_of_its_recordists_called_it": 0.407,
+    "lift_kept": 0.929
+   }
+  },
+  "map_blocks_2_by_2.5_and_everything_within_100_km": {
+   "six_regions_guessed": [
+    0.475,
+    0.461,
+    0.493
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.451,
+    "chance_given_to_recordists_elsewhere": 0.067,
+    "told_from_the_rest": 0.924,
+    "share_of_its_recordists_called_it": 0.544,
+    "lift_kept": 0.88
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.378,
+    "chance_given_to_recordists_elsewhere": 0.126,
+    "told_from_the_rest": 0.838,
+    "share_of_its_recordists_called_it": 0.52,
+    "lift_kept": 0.951
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.598,
+    "chance_given_to_recordists_elsewhere": 0.056,
+    "told_from_the_rest": 0.946,
+    "share_of_its_recordists_called_it": 0.672,
+    "lift_kept": 0.932
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.275,
+    "chance_given_to_recordists_elsewhere": 0.192,
+    "told_from_the_rest": 0.66,
+    "share_of_its_recordists_called_it": 0.279,
+    "lift_kept": 0.759
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.354,
+    "chance_given_to_recordists_elsewhere": 0.177,
+    "told_from_the_rest": 0.763,
+    "share_of_its_recordists_called_it": 0.451,
+    "lift_kept": 0.89
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.313,
+    "chance_given_to_recordists_elsewhere": 0.173,
+    "told_from_the_rest": 0.749,
+    "share_of_its_recordists_called_it": 0.384,
+    "lift_kept": 0.889
+   }
+  },
+  "map_blocks_5_by_5_held_out": {
+   "six_regions_guessed": [
+    0.465,
+    0.447,
+    0.481
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.439,
+    "chance_given_to_recordists_elsewhere": 0.077,
+    "told_from_the_rest": 0.914,
+    "share_of_its_recordists_called_it": 0.547,
+    "lift_kept": 0.829
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.367,
+    "chance_given_to_recordists_elsewhere": 0.133,
+    "told_from_the_rest": 0.827,
+    "share_of_its_recordists_called_it": 0.476,
+    "lift_kept": 0.887
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.586,
+    "chance_given_to_recordists_elsewhere": 0.054,
+    "told_from_the_rest": 0.944,
+    "share_of_its_recordists_called_it": 0.635,
+    "lift_kept": 0.912
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.295,
+    "chance_given_to_recordists_elsewhere": 0.197,
+    "told_from_the_rest": 0.681,
+    "share_of_its_recordists_called_it": 0.321,
+    "lift_kept": 0.895
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.337,
+    "chance_given_to_recordists_elsewhere": 0.158,
+    "told_from_the_rest": 0.78,
+    "share_of_its_recordists_called_it": 0.425,
+    "lift_kept": 0.901
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.318,
+    "chance_given_to_recordists_elsewhere": 0.173,
+    "told_from_the_rest": 0.764,
+    "share_of_its_recordists_called_it": 0.385,
+    "lift_kept": 0.921
+   }
+  },
+  "map_blocks_5_by_5_and_everything_within_100_km": {
+   "six_regions_guessed": [
+    0.455,
+    0.438,
+    0.47
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.435,
+    "chance_given_to_recordists_elsewhere": 0.08,
+    "told_from_the_rest": 0.908,
+    "share_of_its_recordists_called_it": 0.536,
+    "lift_kept": 0.812
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.364,
+    "chance_given_to_recordists_elsewhere": 0.132,
+    "told_from_the_rest": 0.822,
+    "share_of_its_recordists_called_it": 0.486,
+    "lift_kept": 0.876
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.558,
+    "chance_given_to_recordists_elsewhere": 0.054,
+    "told_from_the_rest": 0.931,
+    "share_of_its_recordists_called_it": 0.616,
+    "lift_kept": 0.864
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.286,
+    "chance_given_to_recordists_elsewhere": 0.197,
+    "told_from_the_rest": 0.664,
+    "share_of_its_recordists_called_it": 0.295,
+    "lift_kept": 0.804
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.333,
+    "chance_given_to_recordists_elsewhere": 0.158,
+    "told_from_the_rest": 0.774,
+    "share_of_its_recordists_called_it": 0.416,
+    "lift_kept": 0.878
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.32,
+    "chance_given_to_recordists_elsewhere": 0.177,
+    "told_from_the_rest": 0.754,
+    "share_of_its_recordists_called_it": 0.378,
+    "lift_kept": 0.905
+   }
+  },
+  "states_held_out_one_at_a_time": {
+   "six_regions_guessed": [
+    0.447,
+    0.431,
+    0.463
+   ],
+   "California": {
+    "chance_given_to_its_own_recordists": 0.345,
+    "chance_given_to_recordists_elsewhere": 0.074,
+    "told_from_the_rest": 0.771,
+    "share_of_its_recordists_called_it": 0.37,
+    "lift_kept": 0.62
+   },
+   "Interior West": {
+    "chance_given_to_its_own_recordists": 0.374,
+    "chance_given_to_recordists_elsewhere": 0.133,
+    "told_from_the_rest": 0.833,
+    "share_of_its_recordists_called_it": 0.509,
+    "lift_kept": 0.909
+   },
+   "Pacific Northwest": {
+    "chance_given_to_its_own_recordists": 0.608,
+    "chance_given_to_recordists_elsewhere": 0.061,
+    "told_from_the_rest": 0.944,
+    "share_of_its_recordists_called_it": 0.659,
+    "lift_kept": 0.939
+   },
+   "Midwest": {
+    "chance_given_to_its_own_recordists": 0.295,
+    "chance_given_to_recordists_elsewhere": 0.197,
+    "told_from_the_rest": 0.69,
+    "share_of_its_recordists_called_it": 0.332,
+    "lift_kept": 0.891
+   },
+   "South": {
+    "chance_given_to_its_own_recordists": 0.329,
+    "chance_given_to_recordists_elsewhere": 0.163,
+    "told_from_the_rest": 0.764,
+    "share_of_its_recordists_called_it": 0.41,
+    "lift_kept": 0.833
+   },
+   "Northeast": {
+    "chance_given_to_its_own_recordists": 0.317,
+    "chance_given_to_recordists_elsewhere": 0.174,
+    "told_from_the_rest": 0.767,
+    "share_of_its_recordists_called_it": 0.406,
+    "lift_kept": 0.91
+   }
+  }
+ },
+ "hexagons": {
+  "my_layer_against_map_json": {
+   "California": {
+    "correlation": 1.0,
+    "largest_difference": 0.012
+   },
+   "Interior West": {
+    "correlation": 1.0,
+    "largest_difference": 0.015
+   },
+   "Pacific Northwest": {
+    "correlation": 1.0,
+    "largest_difference": 0.008
+   }
+  },
+  "hexagons_by_region": {
+   "California": 13,
+   "Interior West": 42,
+   "Pacific Northwest": 14,
+   "Midwest": 43,
+   "South": 59,
+   "Northeast": 52
+  },
+  "recordists_held_out": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.487,
+    "mean_elsewhere": 0.085,
+    "highest": 0.545,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 1.0,
+    "largest_fall_in_one_hexagon": 0.0
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.325,
+    "mean_elsewhere": 0.12,
+    "highest": 0.426,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.738,
+    "correlation_with_the_recordist_held_out_layer": 1.0,
+    "largest_fall_in_one_hexagon": 0.0
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.543,
+    "mean_elsewhere": 0.072,
+    "highest": 0.68,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.929,
+    "correlation_with_the_recordist_held_out_layer": 1.0,
+    "largest_fall_in_one_hexagon": 0.0
+   }
+  },
+  "map_blocks_2_by_2.5_held_out": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.479,
+    "mean_elsewhere": 0.087,
+    "highest": 0.52,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.999,
+    "largest_fall_in_one_hexagon": 0.028
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.32,
+    "mean_elsewhere": 0.122,
+    "highest": 0.419,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.738,
+    "correlation_with_the_recordist_held_out_layer": 0.998,
+    "largest_fall_in_one_hexagon": 0.027
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.522,
+    "mean_elsewhere": 0.07,
+    "highest": 0.665,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.857,
+    "correlation_with_the_recordist_held_out_layer": 1.0,
+    "largest_fall_in_one_hexagon": 0.026
+   }
+  },
+  "map_blocks_2_by_2.5_and_everything_within_100_km": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.436,
+    "mean_elsewhere": 0.079,
+    "highest": 0.471,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.997,
+    "largest_fall_in_one_hexagon": 0.081
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.32,
+    "mean_elsewhere": 0.121,
+    "highest": 0.399,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.738,
+    "correlation_with_the_recordist_held_out_layer": 0.99,
+    "largest_fall_in_one_hexagon": 0.036
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.515,
+    "mean_elsewhere": 0.075,
+    "highest": 0.633,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.929,
+    "correlation_with_the_recordist_held_out_layer": 0.999,
+    "largest_fall_in_one_hexagon": 0.05
+   }
+  },
+  "map_blocks_5_by_5_held_out": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.422,
+    "mean_elsewhere": 0.09,
+    "highest": 0.473,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.989,
+    "largest_fall_in_one_hexagon": 0.072
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.314,
+    "mean_elsewhere": 0.126,
+    "highest": 0.411,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.738,
+    "correlation_with_the_recordist_held_out_layer": 0.99,
+    "largest_fall_in_one_hexagon": 0.039
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.509,
+    "mean_elsewhere": 0.073,
+    "highest": 0.618,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.997,
+    "largest_fall_in_one_hexagon": 0.062
+   }
+  },
+  "map_blocks_5_by_5_and_everything_within_100_km": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.419,
+    "mean_elsewhere": 0.093,
+    "highest": 0.468,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.984,
+    "largest_fall_in_one_hexagon": 0.077
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.313,
+    "mean_elsewhere": 0.125,
+    "highest": 0.405,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.738,
+    "correlation_with_the_recordist_held_out_layer": 0.986,
+    "largest_fall_in_one_hexagon": 0.052
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.48,
+    "mean_elsewhere": 0.07,
+    "highest": 0.589,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.857,
+    "correlation_with_the_recordist_held_out_layer": 0.995,
+    "largest_fall_in_one_hexagon": 0.091
+   }
+  },
+  "states_held_out_one_at_a_time": {
+   "California": {
+    "mean_in_its_own_hexagons": 0.334,
+    "mean_elsewhere": 0.084,
+    "highest": 0.432,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.538,
+    "correlation_with_the_recordist_held_out_layer": 0.966,
+    "largest_fall_in_one_hexagon": 0.193
+   },
+   "Interior West": {
+    "mean_in_its_own_hexagons": 0.318,
+    "mean_elsewhere": 0.127,
+    "highest": 0.422,
+    "own_hexagons_where_it_is_the_likeliest_region": 0.714,
+    "correlation_with_the_recordist_held_out_layer": 0.983,
+    "largest_fall_in_one_hexagon": 0.03
+   },
+   "Pacific Northwest": {
+    "mean_in_its_own_hexagons": 0.532,
+    "mean_elsewhere": 0.077,
+    "highest": 0.665,
+    "own_hexagons_where_it_is_the_likeliest_region": 1.0,
+    "correlation_with_the_recordist_held_out_layer": 0.992,
+    "largest_fall_in_one_hexagon": 0.023
+   }
+  }
+ },
+ "by_state": {
+  "Interior West": {
+   "Alberta": {
+    "recordings": 114,
+    "recordists": 54,
+    "chance_recordist_held_out": 0.344,
+    "chance_state_held_out": 0.324,
+    "called_it_recordist_held_out": 0.505,
+    "called_it_state_held_out": 0.493
+   },
+   "Arizona": {
+    "recordings": 39,
+    "recordists": 26,
+    "chance_recordist_held_out": 0.404,
+    "chance_state_held_out": 0.399,
+    "called_it_recordist_held_out": 0.569,
+    "called_it_state_held_out": 0.503
+   },
+   "British Columbia": {
+    "recordings": 43,
+    "recordists": 24,
+    "chance_recordist_held_out": 0.364,
+    "chance_state_held_out": 0.367,
+    "called_it_recordist_held_out": 0.465,
+    "called_it_state_held_out": 0.526
+   },
+   "Colorado": {
+    "recordings": 208,
+    "recordists": 89,
+    "chance_recordist_held_out": 0.414,
+    "chance_state_held_out": 0.372,
+    "called_it_recordist_held_out": 0.607,
+    "called_it_state_held_out": 0.519
+   },
+   "Idaho": {
+    "recordings": 42,
+    "recordists": 19,
+    "chance_recordist_held_out": 0.393,
+    "chance_state_held_out": 0.374,
+    "called_it_recordist_held_out": 0.529,
+    "called_it_state_held_out": 0.415
+   },
+   "New Mexico": {
+    "recordings": 69,
+    "recordists": 42,
+    "chance_recordist_held_out": 0.433,
+    "chance_state_held_out": 0.439,
+    "called_it_recordist_held_out": 0.595,
+    "called_it_state_held_out": 0.623
+   },
+   "Saskatchewan": {
+    "recordings": 27,
+    "recordists": 16,
+    "chance_recordist_held_out": 0.479,
+    "chance_state_held_out": 0.452,
+    "called_it_recordist_held_out": 0.56,
+    "called_it_state_held_out": 0.565
+   },
+   "Utah": {
+    "recordings": 45,
+    "recordists": 23,
+    "chance_recordist_held_out": 0.388,
+    "chance_state_held_out": 0.399,
+    "called_it_recordist_held_out": 0.505,
+    "called_it_state_held_out": 0.541
+   },
+   "Washington": {
+    "recordings": 31,
+    "recordists": 18,
+    "chance_recordist_held_out": 0.318,
+    "chance_state_held_out": 0.266,
+    "called_it_recordist_held_out": 0.296,
+    "called_it_state_held_out": 0.278
+   },
+   "Wyoming": {
+    "recordings": 19,
+    "recordists": 10,
+    "chance_recordist_held_out": 0.44,
+    "chance_state_held_out": 0.418,
+    "called_it_recordist_held_out": 0.658,
+    "called_it_state_held_out": 0.592
+   }
+  },
+  "Pacific Northwest": {
+   "Alaska": {
+    "recordings": 29,
+    "recordists": 18,
+    "chance_recordist_held_out": 0.852,
+    "chance_state_held_out": 0.826,
+    "called_it_recordist_held_out": 1.0,
+    "called_it_state_held_out": 1.0
+   },
+   "British Columbia": {
+    "recordings": 192,
+    "recordists": 88,
+    "chance_recordist_held_out": 0.701,
+    "chance_state_held_out": 0.697,
+    "called_it_recordist_held_out": 0.778,
+    "called_it_state_held_out": 0.758
+   },
+   "Oregon": {
+    "recordings": 127,
+    "recordists": 71,
+    "chance_recordist_held_out": 0.335,
+    "chance_state_held_out": 0.279,
+    "called_it_recordist_held_out": 0.348,
+    "called_it_state_held_out": 0.266
+   },
+   "Washington": {
+    "recordings": 197,
+    "recordists": 100,
+    "chance_recordist_held_out": 0.685,
+    "chance_state_held_out": 0.655,
+    "called_it_recordist_held_out": 0.776,
+    "called_it_state_held_out": 0.72
+   },
+   "none": {
+    "recordings": 155,
+    "recordists": 72,
+    "chance_recordist_held_out": 0.737,
+    "chance_state_held_out": 0.716,
+    "called_it_recordist_held_out": 0.803,
+    "called_it_state_held_out": 0.78
+   }
+  },
+  "California": {
+   "California": {
+    "recordings": 679,
+    "recordists": 297,
+    "chance_recordist_held_out": 0.506,
+    "chance_state_held_out": 0.329,
+    "called_it_recordist_held_out": 0.643,
+    "called_it_state_held_out": 0.344
+   },
+   "none": {
+    "recordings": 53,
+    "recordists": 39,
+    "chance_recordist_held_out": 0.543,
+    "chance_state_held_out": 0.516,
+    "called_it_recordist_held_out": 0.677,
+    "called_it_state_held_out": 0.639
+   }
+  }
+ },
+ "neighbours": {
+  "California": {
+   "0_to_0_strangers_recordings_within_25_km": {
+    "recordings": 21,
+    "own_region_chance_recordist_held_out": 0.358,
+    "own_region_chance_block_and_100_km_held_out": 0.298
+   },
+   "1_to_4_strangers_recordings_within_25_km": {
+    "recordings": 56,
+    "own_region_chance_recordist_held_out": 0.553,
+    "own_region_chance_block_and_100_km_held_out": 0.44
+   },
+   "5_to_19_strangers_recordings_within_25_km": {
+    "recordings": 123,
+    "own_region_chance_recordist_held_out": 0.578,
+    "own_region_chance_block_and_100_km_held_out": 0.536
+   },
+   "20_to_99_strangers_recordings_within_25_km": {
+    "recordings": 532,
+    "own_region_chance_recordist_held_out": 0.516,
+    "own_region_chance_block_and_100_km_held_out": 0.447
+   }
+  },
+  "Interior West": {
+   "0_to_0_strangers_recordings_within_25_km": {
+    "recordings": 117,
+    "own_region_chance_recordist_held_out": 0.37,
+    "own_region_chance_block_and_100_km_held_out": 0.339
+   },
+   "1_to_4_strangers_recordings_within_25_km": {
+    "recordings": 178,
+    "own_region_chance_recordist_held_out": 0.392,
+    "own_region_chance_block_and_100_km_held_out": 0.379
+   },
+   "5_to_19_strangers_recordings_within_25_km": {
+    "recordings": 211,
+    "own_region_chance_recordist_held_out": 0.394,
+    "own_region_chance_block_and_100_km_held_out": 0.382
+   },
+   "20_to_99_strangers_recordings_within_25_km": {
+    "recordings": 185,
+    "own_region_chance_recordist_held_out": 0.407,
+    "own_region_chance_block_and_100_km_held_out": 0.364
+   }
+  },
+  "Pacific Northwest": {
+   "0_to_0_strangers_recordings_within_25_km": {
+    "recordings": 64,
+    "own_region_chance_recordist_held_out": 0.477,
+    "own_region_chance_block_and_100_km_held_out": 0.424
+   },
+   "1_to_4_strangers_recordings_within_25_km": {
+    "recordings": 179,
+    "own_region_chance_recordist_held_out": 0.579,
+    "own_region_chance_block_and_100_km_held_out": 0.566
+   },
+   "5_to_19_strangers_recordings_within_25_km": {
+    "recordings": 178,
+    "own_region_chance_recordist_held_out": 0.638,
+    "own_region_chance_block_and_100_km_held_out": 0.565
+   },
+   "20_to_99_strangers_recordings_within_25_km": {
+    "recordings": 247,
+    "own_region_chance_recordist_held_out": 0.687,
+    "own_region_chance_block_and_100_km_held_out": 0.582
+   },
+   "100_to_999999_strangers_recordings_within_25_km": {
+    "recordings": 36,
+    "own_region_chance_recordist_held_out": 0.762,
+    "own_region_chance_block_and_100_km_held_out": 0.52
+   }
+  }
+ },
+ "coast_by_latitude": {
+  "Oregon, 42 to 46": {
+   "recordings": 144,
+   "recordists": 79,
+   "recordists_held_out": {
+    "California": 0.371,
+    "Interior West": 0.191,
+    "Pacific Northwest": 0.34,
+    "Midwest": 0.031,
+    "South": 0.022,
+    "Northeast": 0.045
+   },
+   "map_blocks_5_by_5_and_everything_within_100_km": {
+    "California": 0.395,
+    "Interior West": 0.202,
+    "Pacific Northwest": 0.303,
+    "Midwest": 0.032,
+    "South": 0.021,
+    "Northeast": 0.046
+   }
+  },
+  "Washington, 46 to 49": {
+   "recordings": 308,
+   "recordists": 144,
+   "recordists_held_out": {
+    "California": 0.155,
+    "Interior West": 0.046,
+    "Pacific Northwest": 0.76,
+    "Midwest": 0.007,
+    "South": 0.016,
+    "Northeast": 0.016
+   },
+   "map_blocks_5_by_5_and_everything_within_100_km": {
+    "California": 0.216,
+    "Interior West": 0.062,
+    "Pacific Northwest": 0.666,
+    "Midwest": 0.012,
+    "South": 0.02,
+    "Northeast": 0.025
+   }
+  },
+  "British Columbia and Alaska, 49 and north": {
+   "recordings": 252,
+   "recordists": 102,
+   "recordists_held_out": {
+    "California": 0.152,
+    "Interior West": 0.096,
+    "Pacific Northwest": 0.686,
+    "Midwest": 0.02,
+    "South": 0.02,
+    "Northeast": 0.026
+   },
+   "map_blocks_5_by_5_and_everything_within_100_km": {
+    "California": 0.185,
+    "Interior West": 0.127,
+    "Pacific Northwest": 0.609,
+    "Midwest": 0.017,
+    "South": 0.031,
+    "Northeast": 0.031
+   }
+  }
+ },
+ "authors_chances": {
+  "same_recordings_in_the_same_order": true,
+  "largest_difference_from_the_authors_code_run_again": 0.0,
+  "correlation_with_my_recordist_held_out_chances": 0.97,
+  "rows_where_my_likeliest_region_is_the_same": 0.836
+ },
+ "across_the_cascades": {
+  "interior Washington": {
+   "recordings": 31,
+   "recordists": 18,
+   "their_own_chances": {
+    "California": 0.299,
+    "Interior West": 0.318,
+    "Pacific Northwest": 0.248,
+    "Midwest": 0.036,
+    "South": 0.036,
+    "Northeast": 0.062
+   },
+   "map_json_hexagons_in_the_same_box": [
+    {
+     "California": 0.251,
+     "Interior West": 0.147,
+     "Pacific Northwest": 0.514
+    },
+    {
+     "California": 0.218,
+     "Interior West": 0.139,
+     "Pacific Northwest": 0.556
+    },
+    {
+     "California": 0.241,
+     "Interior West": 0.174,
+     "Pacific Northwest": 0.476
+    },
+    {
+     "California": 0.214,
+     "Interior West": 0.177,
+     "Pacific Northwest": 0.491
+    }
+   ]
+  },
+  "interior British Columbia": {
+   "recordings": 43,
+   "recordists": 24,
+   "their_own_chances": {
+    "California": 0.238,
+    "Interior West": 0.364,
+    "Pacific Northwest": 0.241,
+    "Midwest": 0.037,
+    "South": 0.047,
+    "Northeast": 0.072
+   },
+   "map_json_hexagons_in_the_same_box": [
+    {
+     "California": 0.169,
+     "Interior West": 0.161,
+     "Pacific Northwest": 0.551
+    },
+    {
+     "California": 0.181,
+     "Interior West": 0.175,
+     "Pacific Northwest": 0.514
+    },
+    {
+     "California": 0.149,
+     "Interior West": 0.289,
+     "Pacific Northwest": 0.279
+    },
+    {
+     "California": 0.194,
+     "Interior West": 0.201,
+     "Pacific Northwest": 0.458
+    },
+    {
+     "California": 0.174,
+     "Interior West": 0.248,
+     "Pacific Northwest": 0.369
+    },
+    {
+     "California": 0.137,
+     "Interior West": 0.33,
+     "Pacific Northwest": 0.167
+    }
+   ]
+  }
+ },
+ "hexagons_against_their_own": {
+  "hexagons_with_three_or_more_recordists": 223,
+  "California": {
+   "correlation_of_the_layer_with_the_hexagons_own_recordists": 0.913,
+   "mean_gap": 0.034,
+   "hexagons_more_than_0.15_from_their_own": 7,
+   "largest_gaps": [
+    {
+     "lat": 40.883,
+     "lng": -122.517,
+     "recordists": 3,
+     "layer": 0.412,
+     "own_recordists": 0.164
+    },
+    {
+     "lat": 37.426,
+     "lng": -118.038,
+     "recordists": 3,
+     "layer": 0.478,
+     "own_recordists": 0.241
+    },
+    {
+     "lat": 34.099,
+     "lng": -111.999,
+     "recordists": 8,
+     "layer": 0.327,
+     "own_recordists": 0.112
+    },
+    {
+     "lat": 49.959,
+     "lng": -121.297,
+     "recordists": 5,
+     "layer": 0.182,
+     "own_recordists": 0.372
+    }
+   ]
+  },
+  "Interior West": {
+   "correlation_of_the_layer_with_the_hexagons_own_recordists": 0.866,
+   "mean_gap": 0.05,
+   "hexagons_more_than_0.15_from_their_own": 12,
+   "largest_gaps": [
+    {
+     "lat": 44.031,
+     "lng": -121.421,
+     "recordists": 3,
+     "layer": 0.164,
+     "own_recordists": 0.506
+    },
+    {
+     "lat": 46.375,
+     "lng": -116.253,
+     "recordists": 6,
+     "layer": 0.228,
+     "own_recordists": 0.474
+    },
+    {
+     "lat": 50.377,
+     "lng": -118.868,
+     "recordists": 10,
+     "layer": 0.173,
+     "own_recordists": 0.413
+    },
+    {
+     "lat": 53.371,
+     "lng": -105.263,
+     "recordists": 3,
+     "layer": 0.401,
+     "own_recordists": 0.64
+    }
+   ]
+  },
+  "Pacific Northwest": {
+   "correlation_of_the_layer_with_the_hexagons_own_recordists": 0.855,
+   "mean_gap": 0.043,
+   "hexagons_more_than_0.15_from_their_own": 17,
+   "largest_gaps": [
+    {
+     "lat": 53.927,
+     "lng": -124.407,
+     "recordists": 3,
+     "layer": 0.554,
+     "own_recordists": 0.12
+    },
+    {
+     "lat": 47.587,
+     "lng": -117.874,
+     "recordists": 8,
+     "layer": 0.494,
+     "own_recordists": 0.086
+    },
+    {
+     "lat": 50.377,
+     "lng": -118.868,
+     "recordists": 10,
+     "layer": 0.516,
+     "own_recordists": 0.196
+    },
+    {
+     "lat": 45.605,
+     "lng": -120.827,
+     "recordists": 7,
+     "layer": 0.518,
+     "own_recordists": 0.2
+    }
+   ]
+  }
+ },
+ "how_far_to_borrow": {
+  "75_km": {
+   "California": 0.509,
+   "Interior West": 0.218,
+   "Pacific Northwest": 0.677
+  },
+  "150_km": {
+   "California": 0.521,
+   "Interior West": 0.252,
+   "Pacific Northwest": 0.672
+  },
+  "300_km": {
+   "California": 0.512,
+   "Interior West": 0.237,
+   "Pacific Northwest": 0.63
+  },
+  "600_km": {
+   "California": 0.492,
+   "Interior West": 0.168,
+   "Pacific Northwest": 0.565
+  }
+ },
+ "the_pages_west": {
+  "California": {
+   "mean_over_its_recordings": 0.875,
+   "mean_over_its_recordists": 0.87,
+   "page_hexagons": 13,
+   "mean_over_its_page_hexagons": 0.871,
+   "the_same_weighted_by_recordists": 0.87,
+   "lowest_and_highest_hexagon": [
+    0.86,
+    0.88
+   ]
+  },
+  "Interior West": {
+   "mean_over_its_recordings": 0.67,
+   "mean_over_its_recordists": 0.68,
+   "page_hexagons": 42,
+   "mean_over_its_page_hexagons": 0.726,
+   "the_same_weighted_by_recordists": 0.696,
+   "lowest_and_highest_hexagon": [
+    0.51,
+    0.91
+   ]
+  },
+  "Pacific Northwest": {
+   "mean_over_its_recordings": 0.927,
+   "mean_over_its_recordists": 0.929,
+   "page_hexagons": 14,
+   "mean_over_its_page_hexagons": 0.91,
+   "the_same_weighted_by_recordists": 0.921,
+   "lowest_and_highest_hexagon": [
+    0.87,
+    0.93
+   ]
+  },
+  "recordists_and_share_in_between_by_how_many_recordings": {
+   "California": {
+    "recordists": 325,
+    "in_between": 0.083,
+    "with_one_recording": [
+     217,
+     0.097
+    ],
+    "with_two": [
+     55,
+     0.091
+    ],
+    "with_three_or_more": [
+     53,
+     0.019
+    ]
+   },
+   "Interior West": {
+    "recordists": 340,
+    "in_between": 0.232,
+    "with_one_recording": [
+     217,
+     0.166
+    ],
+    "with_two": [
+     66,
+     0.258
+    ],
+    "with_three_or_more": [
+     57,
+     0.456
+    ]
+   },
+   "East": {
+    "recordists": 2262,
+    "in_between": 0.145,
+    "with_one_recording": [
+     1460,
+     0.142
+    ],
+    "with_two": [
+     358,
+     0.19
+    ],
+    "with_three_or_more": [
+     444,
+     0.119
+    ]
+   }
+  }
+ }
+}

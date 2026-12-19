@@ -1,0 +1,2089 @@
+{
+ "authors_code": {
+  "calls": {
+   "interior_west": {
+    "along_the_line": [
+     0.409,
+     0.366,
+     0.455
+    ],
+    "off_the_line_squared": [
+     0.114,
+     0.092,
+     0.137
+    ],
+    "off_the_line": 0.337
+   },
+   "northwest_coast": {
+    "along_the_line": [
+     1.013,
+     0.945,
+     1.102
+    ],
+    "off_the_line_squared": [
+     0.739,
+     0.483,
+     1.002
+    ],
+    "off_the_line": 0.86
+   }
+  },
+  "quiet_gaps": {
+   "interior_west": {
+    "along_the_line": [
+     0.517,
+     0.382,
+     0.66
+    ],
+    "off_the_line_squared": [
+     0.247,
+     0.112,
+     0.482
+    ],
+    "off_the_line": 0.497
+   },
+   "northwest_coast": {
+    "along_the_line": [
+     0.827,
+     0.671,
+     1.048
+    ],
+    "off_the_line_squared": [
+     0.251,
+     0.053,
+     0.463
+    ],
+    "off_the_line": 0.501
+   }
+  }
+ },
+ "mine": {
+  "noise_taken_off_by_formula_a_recordist_one_vote": {
+   "interior_west": {
+    "line_squared": 11.187,
+    "along": [
+     0.426,
+     0.387,
+     0.47
+    ],
+    "off_squared": [
+     0.115,
+     0.088,
+     0.145
+    ],
+    "off": 0.339,
+    "off_squared_in_spreads": [
+     1.288,
+     0.985,
+     1.599
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 9.92,
+    "along": [
+     1.077,
+     0.987,
+     1.15
+    ],
+    "off_squared": [
+     0.769,
+     0.603,
+     0.953
+    ],
+    "off": 0.877,
+    "off_squared_in_spreads": [
+     7.629,
+     6.077,
+     9.251
+    ]
+   }
+  },
+  "the_same_a_recording_one_vote": {
+   "interior_west": {
+    "line_squared": 12.233,
+    "along": [
+     0.409,
+     0.371,
+     0.455
+    ],
+    "off_squared": [
+     0.114,
+     0.092,
+     0.14
+    ],
+    "off": 0.338,
+    "off_squared_in_spreads": [
+     1.39,
+     1.107,
+     1.681
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 10.869,
+    "along": [
+     1.011,
+     0.933,
+     1.087
+    ],
+    "off_squared": [
+     0.732,
+     0.498,
+     0.969
+    ],
+    "off": 0.856,
+    "off_squared_in_spreads": [
+     7.956,
+     5.191,
+     10.621
+    ]
+   }
+  },
+  "my_halves_of_recordists_as_the_author_does": {
+   "interior_west": {
+    "line_squared": 12.222,
+    "along": [
+     0.409,
+     0.367,
+     0.451
+    ],
+    "off_squared": [
+     0.113,
+     0.093,
+     0.133
+    ],
+    "off": 0.337
+   },
+   "northwest_coast": {
+    "line_squared": 10.838,
+    "along": [
+     1.013,
+     0.942,
+     1.103
+    ],
+    "off_squared": [
+     0.74,
+     0.524,
+     0.953
+    ],
+    "off": 0.86
+   }
+  },
+  "recordists_in_two_of_the_three_classes_cal_int__int_east__cal_east": [
+   13,
+   42,
+   45
+  ]
+ },
+ "space_fitted_elsewhere": {
+  "interior_west": {
+   "along_mean_low_high": [
+    0.431,
+    0.386,
+    0.46
+   ],
+   "off_squared_mean_low_high": [
+    0.114,
+    0.083,
+    0.139
+   ],
+   "lowest_end_of_any_interval_for_off_squared": 0.052
+  },
+  "northwest_coast": {
+   "along_mean_low_high": [
+    1.095,
+    1.013,
+    1.182
+   ],
+   "off_squared_mean_low_high": [
+    0.772,
+    0.625,
+    0.953
+   ],
+   "lowest_end_of_any_interval_for_off_squared": 0.447
+  }
+ },
+ "planted_blend": {
+  "the_authors_estimator": {
+   "along_mean": 0.37,
+   "off_squared_mean": -0.005,
+   "off_squared_low_high": [
+    -0.018,
+    0.006
+   ],
+   "intervals_wholly_above_zero": 0,
+   "intervals_wholly_below_zero": 2,
+   "of": 20
+  },
+  "mine": {
+   "along_mean": 0.397,
+   "off_squared_mean": -0.001,
+   "off_squared_low_high": [
+    -0.009,
+    0.012
+   ],
+   "intervals_wholly_above_zero": 0,
+   "intervals_wholly_below_zero": 0,
+   "of": 20
+  }
+ },
+ "other_spaces": {
+  "8_directions_made_round": {
+   "interior_west": {
+    "line_squared": 3.823,
+    "along": [
+     0.427,
+     0.366,
+     0.488
+    ],
+    "off_squared": [
+     0.014,
+     -0.001,
+     0.034
+    ],
+    "off": 0.118,
+    "off_squared_in_spreads": [
+     0.055,
+     -0.002,
+     0.12
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 3.788,
+    "along": [
+     1.462,
+     1.361,
+     1.581
+    ],
+    "off_squared": [
+     0.299,
+     0.18,
+     0.418
+    ],
+    "off": 0.547,
+    "off_squared_in_spreads": [
+     1.134,
+     0.706,
+     1.567
+    ]
+   }
+  },
+  "16_directions_made_round": {
+   "interior_west": {
+    "line_squared": 6.504,
+    "along": [
+     0.499,
+     0.454,
+     0.545
+    ],
+    "off_squared": [
+     0.074,
+     0.05,
+     0.107
+    ],
+    "off": 0.272,
+    "off_squared_in_spreads": [
+     0.479,
+     0.329,
+     0.679
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 6.515,
+    "along": [
+     1.238,
+     1.155,
+     1.317
+    ],
+    "off_squared": [
+     0.596,
+     0.448,
+     0.75
+    ],
+    "off": 0.772,
+    "off_squared_in_spreads": [
+     3.883,
+     2.932,
+     4.819
+    ]
+   }
+  },
+  "32_directions_made_round": {
+   "interior_west": {
+    "line_squared": 8.716,
+    "along": [
+     0.462,
+     0.417,
+     0.504
+    ],
+    "off_squared": [
+     0.099,
+     0.075,
+     0.128
+    ],
+    "off": 0.315,
+    "off_squared_in_spreads": [
+     0.865,
+     0.638,
+     1.131
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 8.144,
+    "along": [
+     1.146,
+     1.061,
+     1.226
+    ],
+    "off_squared": [
+     0.769,
+     0.6,
+     0.949
+    ],
+    "off": 0.877,
+    "off_squared_in_spreads": [
+     6.26,
+     4.979,
+     7.596
+    ]
+   }
+  },
+  "64_directions_made_round": {
+   "interior_west": {
+    "line_squared": 11.187,
+    "along": [
+     0.426,
+     0.39,
+     0.465
+    ],
+    "off_squared": [
+     0.115,
+     0.087,
+     0.146
+    ],
+    "off": 0.339,
+    "off_squared_in_spreads": [
+     1.288,
+     0.983,
+     1.606
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 9.92,
+    "along": [
+     1.077,
+     0.993,
+     1.151
+    ],
+    "off_squared": [
+     0.769,
+     0.593,
+     0.964
+    ],
+    "off": 0.877,
+    "off_squared_in_spreads": [
+     7.629,
+     6.01,
+     9.216
+    ]
+   }
+  },
+  "128_directions_made_round": {
+   "interior_west": {
+    "line_squared": 13.314,
+    "along": [
+     0.413,
+     0.373,
+     0.454
+    ],
+    "off_squared": [
+     0.132,
+     0.107,
+     0.172
+    ],
+    "off": 0.363,
+    "off_squared_in_spreads": [
+     1.759,
+     1.416,
+     2.219
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 11.519,
+    "along": [
+     1.056,
+     0.979,
+     1.131
+    ],
+    "off_squared": [
+     0.78,
+     0.622,
+     0.967
+    ],
+    "off": 0.883,
+    "off_squared_in_spreads": [
+     8.979,
+     7.192,
+     10.823
+    ]
+   }
+  },
+  "256_directions_made_round": {
+   "interior_west": {
+    "line_squared": 15.286,
+    "along": [
+     0.406,
+     0.369,
+     0.447
+    ],
+    "off_squared": [
+     0.146,
+     0.117,
+     0.186
+    ],
+    "off": 0.382,
+    "off_squared_in_spreads": [
+     2.229,
+     1.803,
+     2.764
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 13.362,
+    "along": [
+     1.029,
+     0.959,
+     1.093
+    ],
+    "off_squared": [
+     0.807,
+     0.643,
+     0.992
+    ],
+    "off": 0.898,
+    "off_squared_in_spreads": [
+     10.778,
+     8.784,
+     12.95
+    ]
+   }
+  },
+  "64_directions_standardised_not_made_round": {
+   "interior_west": {
+    "line_squared": 5.307,
+    "along": [
+     0.395,
+     0.353,
+     0.44
+    ],
+    "off_squared": [
+     0.216,
+     0.163,
+     0.279
+    ],
+    "off": 0.465,
+    "off_squared_in_spreads": [
+     1.147,
+     0.878,
+     1.433
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 4.228,
+    "along": [
+     0.752,
+     0.674,
+     0.838
+    ],
+    "off_squared": [
+     1.14,
+     0.893,
+     1.408
+    ],
+    "off": 1.068,
+    "off_squared_in_spreads": [
+     4.821,
+     3.835,
+     5.822
+    ]
+   }
+  },
+  "64_directions_ridge_0.1": {
+   "interior_west": {
+    "line_squared": 9.252,
+    "along": [
+     0.423,
+     0.387,
+     0.461
+    ],
+    "off_squared": [
+     0.125,
+     0.095,
+     0.159
+    ],
+    "off": 0.354,
+    "off_squared_in_spreads": [
+     1.159,
+     0.885,
+     1.447
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 7.925,
+    "along": [
+     1.032,
+     0.952,
+     1.107
+    ],
+    "off_squared": [
+     0.832,
+     0.645,
+     1.041
+    ],
+    "off": 0.912,
+    "off_squared_in_spreads": [
+     6.597,
+     5.205,
+     7.963
+    ]
+   }
+  },
+  "all_1024_numbers_as_they_are": {
+   "interior_west": {
+    "line_squared": 4.527,
+    "along": [
+     0.43,
+     0.373,
+     0.482
+    ],
+    "off_squared": [
+     0.085,
+     0.06,
+     0.114
+    ],
+    "off": 0.292,
+    "off_squared_in_spreads": [
+     0.384,
+     0.262,
+     0.516
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 4.527,
+    "along": [
+     1.344,
+     1.261,
+     1.425
+    ],
+    "off_squared": [
+     0.848,
+     0.594,
+     1.128
+    ],
+    "off": 0.921,
+    "off_squared_in_spreads": [
+     3.84,
+     2.827,
+     4.925
+    ]
+   }
+  }
+ },
+ "near_the_lines": {
+  "interior_and_east_1_degrees_from_any_line_california_1": {
+   "recordings_cal_int_east": [
+    722,
+    659,
+    6626
+   ],
+   "interior_longitudes": [
+    -119.713,
+    -103.016
+   ],
+   "interior_west": {
+    "line_squared": 11.532,
+    "along": [
+     0.409,
+     0.365,
+     0.462
+    ],
+    "off_squared": [
+     0.112,
+     0.089,
+     0.141
+    ],
+    "off": 0.335,
+    "off_squared_in_spreads": [
+     1.297,
+     1.041,
+     1.61
+    ]
+   },
+   "coast_recordings": 673,
+   "northwest_coast": {
+    "line_squared": 10.208,
+    "along": [
+     1.072,
+     1.006,
+     1.144
+    ],
+    "off_squared": [
+     0.819,
+     0.663,
+     0.998
+    ],
+    "off": 0.905,
+    "off_squared_in_spreads": [
+     8.363,
+     6.643,
+     9.925
+    ]
+   }
+  },
+  "interior_and_east_2_degrees_from_any_line_california_1": {
+   "recordings_cal_int_east": [
+    722,
+    627,
+    6622
+   ],
+   "interior_longitudes": [
+    -118.915,
+    -104.61
+   ],
+   "interior_west": {
+    "line_squared": 11.601,
+    "along": [
+     0.4,
+     0.356,
+     0.448
+    ],
+    "off_squared": [
+     0.11,
+     0.085,
+     0.137
+    ],
+    "off": 0.332,
+    "off_squared_in_spreads": [
+     1.274,
+     0.975,
+     1.587
+    ]
+   },
+   "coast_recordings": 382,
+   "northwest_coast": {
+    "line_squared": 10.443,
+    "along": [
+     1.093,
+     1.006,
+     1.182
+    ],
+    "off_squared": [
+     1.072,
+     0.755,
+     1.373
+    ],
+    "off": 1.035,
+    "off_squared_in_spreads": [
+     11.192,
+     7.751,
+     14.274
+    ]
+   }
+  },
+  "interior_and_east_4_degrees_from_any_line_california_1": {
+   "recordings_cal_int_east": [
+    722,
+    345,
+    6590
+   ],
+   "interior_longitudes": [
+    -116.994,
+    -106.043
+   ],
+   "interior_west": {
+    "line_squared": 11.813,
+    "along": [
+     0.401,
+     0.34,
+     0.459
+    ],
+    "off_squared": [
+     0.105,
+     0.07,
+     0.144
+    ],
+    "off": 0.324,
+    "off_squared_in_spreads": [
+     1.245,
+     0.814,
+     1.635
+    ]
+   },
+   "coast_recordings": 166,
+   "northwest_coast": {
+    "line_squared": 11.292,
+    "along": [
+     1.134,
+     1.007,
+     1.261
+    ],
+    "off_squared": [
+     1.894,
+     1.248,
+     2.807
+    ],
+    "off": 1.376,
+    "off_squared_in_spreads": [
+     21.387,
+     13.65,
+     31.215
+    ]
+   }
+  }
+ },
+ "each_archive": {
+  "archive_A_alone": {
+   "recordings_cal_int_coast_east": [
+    470,
+    550,
+    604,
+    4818
+   ],
+   "interior_west": {
+    "line_squared": 11.754,
+    "along": [
+     0.432,
+     0.384,
+     0.484
+    ],
+    "off_squared": [
+     0.104,
+     0.076,
+     0.141
+    ],
+    "off": 0.322,
+    "off_squared_in_spreads": [
+     1.222,
+     0.897,
+     1.557
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 10.057,
+    "along": [
+     1.058,
+     0.977,
+     1.156
+    ],
+    "off_squared": [
+     0.725,
+     0.538,
+     0.923
+    ],
+    "off": 0.851,
+    "off_squared_in_spreads": [
+     7.287,
+     5.423,
+     9.24
+    ]
+   }
+  },
+  "archive_B_alone": {
+   "recordings_cal_int_coast_east": [
+    262,
+    141,
+    100,
+    1814
+   ],
+   "interior_west": {
+    "line_squared": 10.701,
+    "along": [
+     0.429,
+     0.345,
+     0.526
+    ],
+    "off_squared": [
+     0.151,
+     0.093,
+     0.235
+    ],
+    "off": 0.389,
+    "off_squared_in_spreads": [
+     1.62,
+     0.933,
+     2.424
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 10.023,
+    "along": [
+     1.097,
+     0.944,
+     1.284
+    ],
+    "off_squared": [
+     1.045,
+     0.717,
+     1.436
+    ],
+    "off": 1.022,
+    "off_squared_in_spreads": [
+     10.469,
+     7.064,
+     14.904
+    ]
+   }
+  }
+ },
+ "map_halves": {
+  "blocks_2_by_2.5": {
+   "blocks_with_interior_recordings": 59,
+   "blocks_with_coast_recordings": 33,
+   "interior_west": {
+    "line_squared": 12.182,
+    "along": [
+     0.406,
+     0.363,
+     0.447
+    ],
+    "off_squared": [
+     0.11,
+     0.089,
+     0.132
+    ],
+    "off": 0.331
+   },
+   "northwest_coast": {
+    "line_squared": 10.859,
+    "along": [
+     0.995,
+     0.932,
+     1.079
+    ],
+    "off_squared": [
+     0.606,
+     0.387,
+     0.821
+    ],
+    "off": 0.778
+   }
+  },
+  "blocks_5_by_5": {
+   "blocks_with_interior_recordings": 22,
+   "blocks_with_coast_recordings": 13,
+   "interior_west": {
+    "line_squared": 11.594,
+    "along": [
+     0.427,
+     0.388,
+     0.554
+    ],
+    "off_squared": [
+     0.109,
+     0.082,
+     0.149
+    ],
+    "off": 0.33
+   },
+   "northwest_coast": {
+    "line_squared": 9.757,
+    "along": [
+     1.062,
+     0.995,
+     1.157
+    ],
+    "off_squared": [
+     0.468,
+     0.239,
+     0.802
+    ],
+    "off": 0.684
+   }
+  }
+ },
+ "parts_of_the_interior": {
+  "Canada": {
+   "recordings": 184,
+   "recordists": 91,
+   "by_itself": {
+    "line_squared": 11.187,
+    "along": [
+     0.385,
+     0.309,
+     0.466
+    ],
+    "off_squared": [
+     0.155,
+     0.103,
+     0.222
+    ],
+    "off": 0.394,
+    "off_squared_in_spreads": [
+     1.738,
+     1.136,
+     2.418
+    ]
+   },
+   "against_the_rest_of_the_interior": {
+    "line_squared": 11.935,
+    "along": [
+     0.389,
+     0.345,
+     0.438
+    ],
+    "off_squared": [
+     0.105,
+     0.084,
+     0.126
+    ],
+    "off": 0.324
+   }
+  },
+  "north of 42": {
+   "recordings": 110,
+   "recordists": 59,
+   "by_itself": {
+    "line_squared": 11.187,
+    "along": [
+     0.523,
+     0.437,
+     0.628
+    ],
+    "off_squared": [
+     0.143,
+     0.065,
+     0.277
+    ],
+    "off": 0.378,
+    "off_squared_in_spreads": [
+     1.599,
+     0.676,
+     3.221
+    ]
+   },
+   "against_the_rest_of_the_interior": {
+    "line_squared": 11.909,
+    "along": [
+     0.464,
+     0.382,
+     0.544
+    ],
+    "off_squared": [
+     0.067,
+     0.028,
+     0.1
+    ],
+    "off": 0.258
+   }
+  },
+  "36 to 42, west of 109": {
+   "recordings": 63,
+   "recordists": 40,
+   "by_itself": {
+    "line_squared": 11.187,
+    "along": [
+     0.52,
+     0.41,
+     0.618
+    ],
+    "off_squared": [
+     0.09,
+     -0.004,
+     0.213
+    ],
+    "off": 0.3,
+    "off_squared_in_spreads": [
+     1.012,
+     -0.035,
+     2.39
+    ]
+   },
+   "against_the_rest_of_the_interior": {
+    "line_squared": 11.879,
+    "along": [
+     0.454,
+     0.389,
+     0.518
+    ],
+    "off_squared": [
+     0.097,
+     0.062,
+     0.13
+    ],
+    "off": 0.312
+   }
+  },
+  "36 to 42, east of 109": {
+   "recordings": 231,
+   "recordists": 99,
+   "by_itself": {
+    "line_squared": 11.187,
+    "along": [
+     0.379,
+     0.312,
+     0.444
+    ],
+    "off_squared": [
+     0.147,
+     0.085,
+     0.218
+    ],
+    "off": 0.383,
+    "off_squared_in_spreads": [
+     1.643,
+     0.982,
+     2.421
+    ]
+   },
+   "against_the_rest_of_the_interior": {
+    "line_squared": 11.913,
+    "along": [
+     0.39,
+     0.353,
+     0.441
+    ],
+    "off_squared": [
+     0.089,
+     0.068,
+     0.111
+    ],
+    "off": 0.299
+   }
+  },
+  "south of 36": {
+   "recordings": 103,
+   "recordists": 66,
+   "by_itself": {
+    "line_squared": 11.187,
+    "along": [
+     0.394,
+     0.314,
+     0.474
+    ],
+    "off_squared": [
+     0.187,
+     0.1,
+     0.299
+    ],
+    "off": 0.432,
+    "off_squared_in_spreads": [
+     2.097,
+     1.098,
+     3.197
+    ]
+   },
+   "against_the_rest_of_the_interior": {
+    "line_squared": 11.926,
+    "along": [
+     0.389,
+     0.346,
+     0.439
+    ],
+    "off_squared": [
+     0.116,
+     0.089,
+     0.146
+    ],
+    "off": 0.34
+   }
+  }
+ },
+ "the_plane": {
+  "interior_west": {
+   "off_the_line_squared": [
+    0.129,
+    0.105,
+    0.158
+   ],
+   "off_the_flat_through_the_other_three_squared": [
+    0.129,
+    0.103,
+    0.156
+   ]
+  },
+  "northwest_coast": {
+   "off_the_line_squared": [
+    0.769,
+    0.603,
+    0.953
+   ],
+   "off_the_flat_through_the_other_three_squared": [
+    0.766,
+    0.597,
+    0.95
+   ]
+  }
+ },
+ "second_dial": {
+  "my_folds_first_dealing": {
+   "dials_1": [
+    0.666,
+    0.644,
+    0.688
+   ],
+   "dials_2": [
+    0.71,
+    0.689,
+    0.732
+   ],
+   "two_over_one": [
+    0.044,
+    0.025,
+    0.062
+   ],
+   "interior_told_from_the_other_two": [
+    0.738,
+    0.838
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.727,
+    "Interior West": 0.503,
+    "East": 0.768
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.745,
+    "Interior West": 0.584,
+    "East": 0.801
+   }
+  },
+  "across_six_dealings_two_over_one_mean_low_high": [
+   0.049,
+   0.039,
+   0.055
+  ],
+  "map_blocks_2_by_2.5_held_out_whole": {
+   "dials_1": [
+    0.664,
+    0.641,
+    0.687
+   ],
+   "dials_2": [
+    0.708,
+    0.686,
+    0.731
+   ],
+   "two_over_one": [
+    0.045,
+    0.025,
+    0.065
+   ],
+   "interior_told_from_the_other_two": [
+    0.735,
+    0.837
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.709,
+    "Interior West": 0.517,
+    "East": 0.765
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.731,
+    "Interior West": 0.59,
+    "East": 0.804
+   },
+   "across_six_dealings_of_blocks_mean_low_high": {
+    "dials_1": [
+     0.664,
+     0.658,
+     0.67
+    ],
+    "dials_2": [
+     0.708,
+     0.704,
+     0.714
+    ],
+    "two_over_one": [
+     0.045,
+     0.034,
+     0.053
+    ]
+   },
+   "dealings_with_the_interval_clear_of_zero": 6,
+   "interior_told_from_the_other_two_mean": [
+    0.734,
+    0.836
+   ]
+  },
+  "map_blocks_5_by_5_held_out_whole": {
+   "dials_1": [
+    0.654,
+    0.633,
+    0.677
+   ],
+   "dials_2": [
+    0.671,
+    0.649,
+    0.694
+   ],
+   "two_over_one": [
+    0.017,
+    -0.002,
+    0.036
+   ],
+   "interior_told_from_the_other_two": [
+    0.728,
+    0.81
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.692,
+    "Interior West": 0.513,
+    "East": 0.757
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.663,
+    "Interior West": 0.565,
+    "East": 0.785
+   },
+   "across_six_dealings_of_blocks_mean_low_high": {
+    "dials_1": [
+     0.652,
+     0.644,
+     0.659
+    ],
+    "dials_2": [
+     0.681,
+     0.671,
+     0.692
+    ],
+    "two_over_one": [
+     0.029,
+     0.017,
+     0.043
+    ]
+   },
+   "dealings_with_the_interval_clear_of_zero": 5,
+   "interior_told_from_the_other_two_mean": [
+    0.728,
+    0.82
+   ]
+  },
+  "states_held_out_whole_one_at_a_time": {
+   "dials_1": [
+    0.624,
+    0.602,
+    0.646
+   ],
+   "dials_2": [
+    0.66,
+    0.636,
+    0.683
+   ],
+   "two_over_one": [
+    0.036,
+    0.017,
+    0.055
+   ],
+   "interior_told_from_the_other_two": [
+    0.73,
+    0.817
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.584,
+    "Interior West": 0.52,
+    "East": 0.767
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.592,
+    "Interior West": 0.588,
+    "East": 0.799
+   }
+  },
+  "archive_A_alone": {
+   "dials_1": [
+    0.664,
+    0.636,
+    0.689
+   ],
+   "dials_2": [
+    0.712,
+    0.686,
+    0.741
+   ],
+   "two_over_one": [
+    0.049,
+    0.026,
+    0.074
+   ],
+   "interior_told_from_the_other_two": [
+    0.743,
+    0.842
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.718,
+    "Interior West": 0.51,
+    "East": 0.763
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.739,
+    "Interior West": 0.594,
+    "East": 0.805
+   }
+  },
+  "archive_B_alone": {
+   "dials_1": [
+    0.638,
+    0.597,
+    0.677
+   ],
+   "dials_2": [
+    0.721,
+    0.683,
+    0.759
+   ],
+   "two_over_one": [
+    0.084,
+    0.047,
+    0.124
+   ],
+   "interior_told_from_the_other_two": [
+    0.7,
+    0.839
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.714,
+    "Interior West": 0.424,
+    "East": 0.775
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.737,
+    "Interior West": 0.609,
+    "East": 0.818
+   }
+  },
+  "2_degrees_from_any_line": {
+   "dials_1": [
+    0.664,
+    0.641,
+    0.686
+   ],
+   "dials_2": [
+    0.718,
+    0.695,
+    0.739
+   ],
+   "two_over_one": [
+    0.054,
+    0.035,
+    0.074
+   ],
+   "interior_told_from_the_other_two": [
+    0.739,
+    0.846
+   ],
+   "share_right_by_class_one_dial": {
+    "California": 0.731,
+    "Interior West": 0.5,
+    "East": 0.763
+   },
+   "share_right_by_class_two_dials": {
+    "California": 0.758,
+    "Interior West": 0.597,
+    "East": 0.799
+   }
+  }
+ },
+ "a_bend": {
+  "mean_height_east_california_interior": [
+   -0.003,
+   0.013,
+   0.317
+  ],
+  "rows_and_mean_height_by_place_along_the_line": {
+   "along_-inf_to_0": {
+    "east": [
+     3704,
+     -0.035
+    ],
+    "california": [
+     5,
+     null
+    ],
+    "interior": [
+     70,
+     0.265
+    ]
+   },
+   "along_0_to_0.2": {
+    "east": [
+     1749,
+     0.044
+    ],
+    "california": [
+     17,
+     0.195
+    ],
+    "interior": [
+     150,
+     0.37
+    ]
+   },
+   "along_0.2_to_0.4": {
+    "east": [
+     727,
+     0.056
+    ],
+    "california": [
+     53,
+     0.232
+    ],
+    "interior": [
+     161,
+     0.341
+    ]
+   },
+   "along_0.4_to_0.6": {
+    "east": [
+     278,
+     -0.016
+    ],
+    "california": [
+     70,
+     0.113
+    ],
+    "interior": [
+     122,
+     0.337
+    ]
+   },
+   "along_0.6_to_0.8": {
+    "east": [
+     99,
+     0.004
+    ],
+    "california": [
+     109,
+     0.073
+    ],
+    "interior": [
+     88,
+     0.338
+    ]
+   },
+   "along_0.8_to_1": {
+    "east": [
+     46,
+     -0.05
+    ],
+    "california": [
+     133,
+     0.072
+    ],
+    "interior": [
+     54,
+     0.209
+    ]
+   },
+   "along_1_to_inf": {
+    "east": [
+     29,
+     -0.086
+    ],
+    "california": [
+     345,
+     -0.094
+    ],
+    "interior": [
+     46,
+     0.169
+    ]
+   }
+  },
+  "share_of_the_interiors_height_a_bend_fitted_on_the_two_ends_explains": [
+   0.131,
+   0.032,
+   0.209
+  ]
+ },
+ "other_views": {
+  "seven_measures": {
+   "recordings": 7395,
+   "interior_west": {
+    "line_squared": 0.833,
+    "along": [
+     0.898,
+     0.764,
+     1.055
+    ],
+    "off_squared": [
+     0.208,
+     0.056,
+     0.404
+    ],
+    "off": 0.456,
+    "off_squared_in_spreads": [
+     0.173,
+     0.05,
+     0.324
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 0.828,
+    "along": [
+     1.014,
+     0.802,
+     1.245
+    ],
+    "off_squared": [
+     1.155,
+     0.689,
+     1.714
+    ],
+    "off": 1.075,
+    "off_squared_in_spreads": [
+     0.956,
+     0.578,
+     1.348
+    ]
+   }
+  },
+  "quiet_gaps": {
+   "interior_west": {
+    "line_squared": 0.761,
+    "along": [
+     0.464,
+     0.338,
+     0.601
+    ],
+    "off_squared": [
+     0.201,
+     0.093,
+     0.34
+    ],
+    "off": 0.448,
+    "off_squared_in_spreads": [
+     0.153,
+     0.052,
+     0.267
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 0.775,
+    "along": [
+     0.941,
+     0.793,
+     1.122
+    ],
+    "off_squared": [
+     0.274,
+     0.064,
+     0.557
+    ],
+    "off": 0.523,
+    "off_squared_in_spreads": [
+     0.212,
+     0.021,
+     0.423
+    ]
+   }
+  },
+  "calls_less_what_conditions_and_gaps_predict": {
+   "interior_west": {
+    "line_squared": 6.62,
+    "along": [
+     0.411,
+     0.362,
+     0.465
+    ],
+    "off_squared": [
+     0.193,
+     0.148,
+     0.245
+    ],
+    "off": 0.439,
+    "off_squared_in_spreads": [
+     1.28,
+     0.983,
+     1.606
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 6.217,
+    "along": [
+     0.97,
+     0.877,
+     1.061
+    ],
+    "off_squared": [
+     1.119,
+     0.876,
+     1.363
+    ],
+    "off": 1.058,
+    "off_squared_in_spreads": [
+     6.96,
+     5.502,
+     8.362
+    ]
+   }
+  }
+ },
+ "the_flat_through_every_other_region": {
+  "interior_west_off_california_and_the_three_eastern_regions": [
+   0.099,
+   0.07,
+   0.124
+  ],
+  "interior_west_off_all_five_other_regions": [
+   0.099,
+   0.07,
+   0.124
+  ],
+  "northwest_coast_off_all_five_other_regions": [
+   0.726,
+   0.563,
+   0.893
+  ],
+  "california_off_all_five_other_regions": [
+   0.221,
+   0.171,
+   0.263
+  ],
+  "interior_west_off_the_line_from_the_midwest_to_california": [
+   0.144,
+   0.113,
+   0.178
+  ],
+  "interior_west_off_the_line_from_the_south_to_california": [
+   0.172,
+   0.141,
+   0.204
+  ],
+  "interior_west_off_the_line_from_the_northeast_to_california": [
+   0.115,
+   0.09,
+   0.142
+  ]
+ },
+ "parts_of_the_coast": {
+  "Oregon, 42 to 46": {
+   "recordings": 144,
+   "recordists": 79,
+   "line_squared": 9.92,
+   "along": [
+    0.942,
+    0.851,
+    1.043
+   ],
+   "off_squared": [
+    0.126,
+    0.043,
+    0.215
+   ],
+   "off": 0.355,
+   "off_squared_in_spreads": [
+    1.249,
+    0.416,
+    2.142
+   ]
+  },
+  "Washington, 46 to 49": {
+   "recordings": 308,
+   "recordists": 144,
+   "line_squared": 9.92,
+   "along": [
+    1.206,
+    1.119,
+    1.299
+   ],
+   "off_squared": [
+    1.286,
+    1.02,
+    1.579
+   ],
+   "off": 1.134,
+   "off_squared_in_spreads": [
+    12.761,
+    9.999,
+    15.614
+   ]
+  },
+  "British Columbia and Alaska, 49 and north": {
+   "recordings": 252,
+   "recordists": 102,
+   "line_squared": 9.92,
+   "along": [
+    1.01,
+    0.908,
+    1.109
+   ],
+   "off_squared": [
+    1.015,
+    0.723,
+    1.364
+   ],
+   "off": 1.007,
+   "off_squared_in_spreads": [
+    10.073,
+    6.932,
+    13.238
+   ]
+  }
+ },
+ "blend_or_mix": {
+  "mean_along_east_california_interior": [
+   0.001,
+   0.986,
+   0.407
+  ],
+  "spread_along_east_california_interior": [
+   0.255,
+   0.444,
+   0.357
+  ],
+  "spread_a_mix_of_the_two_ends_would_have": 0.597,
+  "interior_share_between_0.2_and_0.8": 0.537,
+  "a_mix_would_have": 0.227,
+  "the_easts_crowd_moved_to_the_interiors_mean_would_have": 0.741,
+  "californias_crowd_moved_there_would_have": 0.496,
+  "interior_share_below_0.2_and_above_0.8": [
+   0.318,
+   0.145
+  ],
+  "a_mix_below_and_above": [
+   0.496,
+   0.277
+  ],
+  "the_easts_crowd_moved_below_and_above": [
+   0.189,
+   0.07
+  ],
+  "californias_crowd_moved_below_and_above": [
+   0.321,
+   0.183
+  ]
+ },
+ "by_season_and_calls": {
+  "winter_dec_to_feb": {
+   "recordings_cal_int_coast_east": [
+    181,
+    142,
+    126,
+    1652
+   ],
+   "interior_west": {
+    "line_squared": 17.045,
+    "along": [
+     0.368,
+     0.312,
+     0.441
+    ],
+    "off_squared": [
+     0.09,
+     0.051,
+     0.129
+    ],
+    "off": 0.3,
+    "off_squared_in_spreads": [
+     1.54,
+     0.834,
+     2.157
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 14.902,
+    "along": [
+     1.117,
+     0.997,
+     1.254
+    ],
+    "off_squared": [
+     0.668,
+     0.362,
+     1.094
+    ],
+    "off": 0.817,
+    "off_squared_in_spreads": [
+     9.952,
+     5.091,
+     15.79
+    ]
+   }
+  },
+  "spring_mar_to_may": {
+   "recordings_cal_int_coast_east": [
+    191,
+    193,
+    197,
+    1740
+   ],
+   "interior_west": {
+    "line_squared": 12.029,
+    "along": [
+     0.433,
+     0.362,
+     0.516
+    ],
+    "off_squared": [
+     0.148,
+     0.102,
+     0.194
+    ],
+    "off": 0.385,
+    "off_squared_in_spreads": [
+     1.784,
+     1.191,
+     2.391
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 9.58,
+    "along": [
+     1.097,
+     0.964,
+     1.237
+    ],
+    "off_squared": [
+     0.675,
+     0.411,
+     0.951
+    ],
+    "off": 0.822,
+    "off_squared_in_spreads": [
+     6.463,
+     3.853,
+     8.908
+    ]
+   }
+  },
+  "summer_jun_to_aug": {
+   "recordings_cal_int_coast_east": [
+    144,
+    217,
+    241,
+    1605
+   ],
+   "interior_west": {
+    "line_squared": 7.748,
+    "along": [
+     0.476,
+     0.394,
+     0.576
+    ],
+    "off_squared": [
+     0.099,
+     0.037,
+     0.171
+    ],
+    "off": 0.315,
+    "off_squared_in_spreads": [
+     0.764,
+     0.246,
+     1.347
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 7.425,
+    "along": [
+     1.111,
+     0.982,
+     1.259
+    ],
+    "off_squared": [
+     0.888,
+     0.568,
+     1.355
+    ],
+    "off": 0.942,
+    "off_squared_in_spreads": [
+     6.594,
+     4.082,
+     9.222
+    ]
+   }
+  },
+  "autumn_sep_to_nov": {
+   "recordings_cal_int_coast_east": [
+    216,
+    139,
+    140,
+    1635
+   ],
+   "interior_west": {
+    "line_squared": 14.198,
+    "along": [
+     0.401,
+     0.33,
+     0.476
+    ],
+    "off_squared": [
+     0.11,
+     0.068,
+     0.15
+    ],
+    "off": 0.332,
+    "off_squared_in_spreads": [
+     1.556,
+     0.918,
+     2.131
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 12.508,
+    "along": [
+     1.018,
+     0.903,
+     1.159
+    ],
+    "off_squared": [
+     0.767,
+     0.446,
+     1.133
+    ],
+    "off": 0.876,
+    "off_squared_in_spreads": [
+     9.591,
+     6.044,
+     14.876
+    ]
+   }
+  },
+  "three_calls_averaged": {
+   "recordings_cal_int_coast_east": [
+    588,
+    582,
+    570,
+    4994
+   ],
+   "interior_west": {
+    "line_squared": 11.814,
+    "along": [
+     0.418,
+     0.371,
+     0.47
+    ],
+    "off_squared": [
+     0.126,
+     0.097,
+     0.159
+    ],
+    "off": 0.355,
+    "off_squared_in_spreads": [
+     1.485,
+     1.185,
+     1.85
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 10.639,
+    "along": [
+     1.093,
+     1.022,
+     1.181
+    ],
+    "off_squared": [
+     0.795,
+     0.627,
+     1.017
+    ],
+    "off": 0.892,
+    "off_squared_in_spreads": [
+     8.461,
+     6.658,
+     10.72
+    ]
+   }
+  },
+  "one_or_two_calls": {
+   "recordings_cal_int_coast_east": [
+    144,
+    109,
+    134,
+    1638
+   ],
+   "interior_west": {
+    "line_squared": 10.006,
+    "along": [
+     0.43,
+     0.342,
+     0.526
+    ],
+    "off_squared": [
+     0.074,
+     0.018,
+     0.148
+    ],
+    "off": 0.272,
+    "off_squared_in_spreads": [
+     0.739,
+     0.148,
+     1.403
+    ]
+   },
+   "northwest_coast": {
+    "line_squared": 8.917,
+    "along": [
+     0.955,
+     0.819,
+     1.11
+    ],
+    "off_squared": [
+     0.733,
+     0.465,
+     1.086
+    ],
+    "off": 0.856,
+    "off_squared_in_spreads": [
+     6.534,
+     4.098,
+     9.509
+    ]
+   }
+  },
+  "share_of_each_class_in_the_slice_cal_int_coast_east": {
+   "winter_dec_to_feb": [
+    0.247,
+    0.205,
+    0.179,
+    0.249
+   ],
+   "spring_mar_to_may": [
+    0.261,
+    0.279,
+    0.28,
+    0.262
+   ],
+   "summer_jun_to_aug": [
+    0.197,
+    0.314,
+    0.342,
+    0.242
+   ],
+   "autumn_sep_to_nov": [
+    0.295,
+    0.201,
+    0.199,
+    0.247
+   ],
+   "three_calls_averaged": [
+    0.803,
+    0.842,
+    0.81,
+    0.753
+   ],
+   "one_or_two_calls": [
+    0.197,
+    0.158,
+    0.19,
+    0.247
+   ]
+  }
+ },
+ "shares_by_dial": {
+  "six_regions_each_counting_once": [
+   0.775,
+   0.146,
+   0.058,
+   0.013,
+   0.008
+  ],
+  "california_interior_coast_and_one_east": [
+   0.752,
+   0.188,
+   0.06
+  ],
+  "the_same_with_the_coast_north_of_46_only": [
+   0.78,
+   0.175,
+   0.045
+  ]
+ }
+}

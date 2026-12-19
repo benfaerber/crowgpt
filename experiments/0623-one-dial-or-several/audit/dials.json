@@ -1,0 +1,956 @@
+{
+ "authors_code": {
+  "calls": {
+   "dials_1": [
+    0.406,
+    0.39,
+    0.422
+   ],
+   "dials_2": [
+    0.44,
+    0.423,
+    0.457
+   ],
+   "dials_3": [
+    0.492,
+    0.475,
+    0.509
+   ],
+   "dials_4": [
+    0.5,
+    0.482,
+    0.516
+   ],
+   "dials_5": [
+    0.517,
+    0.5,
+    0.533
+   ],
+   "every_direction": [
+    0.524,
+    0.506,
+    0.539
+   ],
+   "two_over_one": [
+    0.034,
+    0.02,
+    0.048
+   ],
+   "all_over_one": [
+    0.111,
+    0.093,
+    0.129
+   ]
+  },
+  "quiet_gaps": {
+   "dials_1": [
+    0.225,
+    0.212,
+    0.24
+   ],
+   "dials_2": [
+    0.247,
+    0.233,
+    0.262
+   ],
+   "dials_3": [
+    0.241,
+    0.227,
+    0.256
+   ],
+   "dials_4": [
+    0.257,
+    0.242,
+    0.273
+   ],
+   "dials_5": [
+    0.26,
+    0.245,
+    0.275
+   ],
+   "every_direction": [
+    0.264,
+    0.249,
+    0.279
+   ],
+   "two_over_one": [
+    0.022,
+    0.006,
+    0.037
+   ],
+   "all_over_one": [
+    0.034,
+    0.017,
+    0.052
+   ]
+  }
+ },
+ "mine": {
+  "first_dealing": {
+   "dials_1": [
+    0.403,
+    0.387,
+    0.42
+   ],
+   "dials_2": [
+    0.443,
+    0.425,
+    0.458
+   ],
+   "dials_3": [
+    0.483,
+    0.468,
+    0.5
+   ],
+   "dials_4": [
+    0.498,
+    0.481,
+    0.515
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "every_direction": [
+    0.519,
+    0.503,
+    0.536
+   ]
+  },
+  "five_over_one": [
+   0.106,
+   0.088,
+   0.124
+  ],
+  "two_over_one": [
+   0.039,
+   0.024,
+   0.055
+  ],
+  "three_over_two": [
+   0.041,
+   0.027,
+   0.056
+  ],
+  "five_over_three": [
+   0.026,
+   0.015,
+   0.037
+  ],
+  "every_direction_over_five": [
+   0.01,
+   0.0,
+   0.021
+  ],
+  "across_dealings_mean_low_high": {
+   "dials_1": [
+    0.401,
+    0.398,
+    0.405
+   ],
+   "dials_2": [
+    0.44,
+    0.434,
+    0.446
+   ],
+   "dials_3": [
+    0.486,
+    0.482,
+    0.494
+   ],
+   "dials_4": [
+    0.5,
+    0.497,
+    0.509
+   ],
+   "dials_5": [
+    0.511,
+    0.505,
+    0.519
+   ],
+   "every_direction": [
+    0.52,
+    0.514,
+    0.524
+   ]
+  },
+  "share_right_by_region": {
+   "dials_1": {
+    "California": 0.456,
+    "Interior West": 0.446,
+    "Pacific Northwest": 0.662,
+    "Midwest": 0.068,
+    "South": 0.491,
+    "Northeast": 0.297
+   },
+   "dials_2": {
+    "California": 0.578,
+    "Interior West": 0.509,
+    "Pacific Northwest": 0.683,
+    "Midwest": 0.297,
+    "South": 0.322,
+    "Northeast": 0.266
+   },
+   "dials_3": {
+    "California": 0.617,
+    "Interior West": 0.542,
+    "Pacific Northwest": 0.677,
+    "Midwest": 0.218,
+    "South": 0.476,
+    "Northeast": 0.369
+   },
+   "dials_5": {
+    "California": 0.622,
+    "Interior West": 0.525,
+    "Pacific Northwest": 0.67,
+    "Midwest": 0.312,
+    "South": 0.47,
+    "Northeast": 0.453
+   }
+  },
+  "told_from_the_rest": {
+   "dials_1": {
+    "California": 0.916,
+    "Interior West": 0.796,
+    "Pacific Northwest": 0.957,
+    "Midwest": 0.646,
+    "South": 0.683,
+    "Northeast": 0.695
+   },
+   "dials_2": {
+    "California": 0.936,
+    "Interior West": 0.81,
+    "Pacific Northwest": 0.96,
+    "Midwest": 0.644,
+    "South": 0.68,
+    "Northeast": 0.712
+   },
+   "dials_5": {
+    "California": 0.94,
+    "Interior West": 0.856,
+    "Pacific Northwest": 0.96,
+    "Midwest": 0.703,
+    "South": 0.793,
+    "Northeast": 0.784
+   }
+  }
+ },
+ "one_dial_other_ways": {
+  "fisher_first_dial_straight_reader": [
+   0.403,
+   0.387,
+   0.42,
+   0.398
+  ],
+  "fisher_first_dial_any_reading": [
+   0.407,
+   0.391,
+   0.424,
+   0.407
+  ],
+  "fisher_first_dial_regions_counted_by_rows": [
+   0.401,
+   0.384,
+   0.417,
+   0.398
+  ],
+  "best_single_direction_for_the_six_way_guess": [
+   0.411,
+   0.396,
+   0.427,
+   0.413
+  ],
+  "best_single_direction_any_reading": [
+   0.406,
+   0.389,
+   0.423,
+   0.408
+  ],
+  "the_pages_dial_straight_reader": [
+   0.37,
+   0.355,
+   0.386,
+   0.368
+  ],
+  "the_pages_dial_any_reading": [
+   0.363,
+   0.347,
+   0.379,
+   0.363
+  ],
+  "best_two_directions": [
+   0.475,
+   0.46,
+   0.493,
+   0.476
+  ],
+  "best_three_directions": [
+   0.506,
+   0.49,
+   0.525,
+   0.514
+  ],
+  "best_five_directions": [
+   0.519,
+   0.503,
+   0.535,
+   0.524
+  ],
+  "fisher_two_dials_any_reading": [
+   0.439,
+   0.421,
+   0.455,
+   0.43
+  ],
+  "fisher_five_dials": [
+   0.509,
+   0.493,
+   0.526,
+   0.519
+  ],
+  "five_dials_over_the_best_single_direction_any_reading": [
+   0.103,
+   0.084,
+   0.122
+  ],
+  "five_dials_over_the_best_single_direction": [
+   0.098,
+   0.079,
+   0.115
+  ],
+  "best_three_over_best_two": [
+   0.031,
+   0.017,
+   0.046
+  ],
+  "best_two_over_best_one": [
+   0.064,
+   0.048,
+   0.079
+  ],
+  "share_right_by_region_best_single_direction": {
+   "California": 0.436,
+   "Interior West": 0.48,
+   "Pacific Northwest": 0.673,
+   "Midwest": 0.07,
+   "South": 0.468,
+   "Northeast": 0.343
+  }
+ },
+ "how_built": {
+  "8_directions": {
+   "dials_1": [
+    0.35,
+    0.334,
+    0.365
+   ],
+   "dials_2": [
+    0.377,
+    0.361,
+    0.394
+   ],
+   "dials_5": [
+    0.383,
+    0.367,
+    0.4
+   ],
+   "five_over_one": [
+    0.033,
+    0.017,
+    0.05
+   ],
+   "two_over_one": [
+    0.027,
+    0.014,
+    0.042
+   ]
+  },
+  "16_directions": {
+   "dials_1": [
+    0.381,
+    0.364,
+    0.396
+   ],
+   "dials_2": [
+    0.426,
+    0.409,
+    0.443
+   ],
+   "dials_5": [
+    0.46,
+    0.444,
+    0.477
+   ],
+   "five_over_one": [
+    0.079,
+    0.062,
+    0.098
+   ],
+   "two_over_one": [
+    0.045,
+    0.03,
+    0.061
+   ]
+  },
+  "32_directions": {
+   "dials_1": [
+    0.406,
+    0.389,
+    0.421
+   ],
+   "dials_2": [
+    0.429,
+    0.412,
+    0.445
+   ],
+   "dials_5": [
+    0.488,
+    0.472,
+    0.505
+   ],
+   "five_over_one": [
+    0.082,
+    0.065,
+    0.1
+   ],
+   "two_over_one": [
+    0.023,
+    0.008,
+    0.038
+   ]
+  },
+  "64_directions": {
+   "dials_1": [
+    0.403,
+    0.387,
+    0.42
+   ],
+   "dials_2": [
+    0.443,
+    0.425,
+    0.458
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.106,
+    0.088,
+    0.124
+   ],
+   "two_over_one": [
+    0.039,
+    0.024,
+    0.055
+   ]
+  },
+  "128_directions": {
+   "dials_1": [
+    0.407,
+    0.391,
+    0.422
+   ],
+   "dials_2": [
+    0.445,
+    0.428,
+    0.462
+   ],
+   "dials_5": [
+    0.523,
+    0.506,
+    0.54
+   ],
+   "five_over_one": [
+    0.116,
+    0.097,
+    0.135
+   ],
+   "two_over_one": [
+    0.038,
+    0.024,
+    0.053
+   ]
+  },
+  "256_directions": {
+   "dials_1": [
+    0.408,
+    0.393,
+    0.423
+   ],
+   "dials_2": [
+    0.448,
+    0.433,
+    0.464
+   ],
+   "dials_5": [
+    0.528,
+    0.51,
+    0.546
+   ],
+   "five_over_one": [
+    0.12,
+    0.102,
+    0.138
+   ],
+   "two_over_one": [
+    0.04,
+    0.026,
+    0.054
+   ]
+  },
+  "ridge_0.0": {
+   "dials_1": [
+    0.403,
+    0.387,
+    0.418
+   ],
+   "dials_2": [
+    0.443,
+    0.425,
+    0.458
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.106,
+    0.089,
+    0.124
+   ],
+   "two_over_one": [
+    0.04,
+    0.025,
+    0.056
+   ]
+  },
+  "ridge_0.001": {
+   "dials_1": [
+    0.403,
+    0.387,
+    0.42
+   ],
+   "dials_2": [
+    0.443,
+    0.425,
+    0.458
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.106,
+    0.088,
+    0.124
+   ],
+   "two_over_one": [
+    0.039,
+    0.024,
+    0.055
+   ]
+  },
+  "ridge_0.1": {
+   "dials_1": [
+    0.405,
+    0.388,
+    0.422
+   ],
+   "dials_2": [
+    0.444,
+    0.427,
+    0.459
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.104,
+    0.087,
+    0.124
+   ],
+   "two_over_one": [
+    0.039,
+    0.024,
+    0.055
+   ]
+  },
+  "ridge_1.0": {
+   "dials_1": [
+    0.399,
+    0.381,
+    0.416
+   ],
+   "dials_2": [
+    0.446,
+    0.429,
+    0.461
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.11,
+    0.092,
+    0.128
+   ],
+   "two_over_one": [
+    0.047,
+    0.032,
+    0.064
+   ]
+  },
+  "regions_counted_by_rows": {
+   "dials_1": [
+    0.401,
+    0.384,
+    0.417
+   ],
+   "dials_2": [
+    0.451,
+    0.435,
+    0.467
+   ],
+   "dials_5": [
+    0.509,
+    0.493,
+    0.526
+   ],
+   "five_over_one": [
+    0.108,
+    0.09,
+    0.128
+   ],
+   "two_over_one": [
+    0.051,
+    0.034,
+    0.066
+   ]
+  }
+ },
+ "how_dealt": {
+  "people_joined_on_a_shared_spot_or_outing": {
+   "groups": 2741,
+   "from_recordists": 3061,
+   "dials_1": [
+    0.397,
+    0.381,
+    0.413
+   ],
+   "dials_2": [
+    0.44,
+    0.423,
+    0.456
+   ],
+   "dials_5": [
+    0.512,
+    0.495,
+    0.53
+   ],
+   "five_over_one": [
+    0.115,
+    0.096,
+    0.134
+   ],
+   "two_over_one": [
+    0.042,
+    0.028,
+    0.057
+   ]
+  },
+  "map_blocks_2_by_2.5_held_out_whole": {
+   "blocks": 244,
+   "dials_1": [
+    0.392,
+    0.376,
+    0.408
+   ],
+   "dials_2": [
+    0.426,
+    0.411,
+    0.442
+   ],
+   "dials_5": [
+    0.501,
+    0.484,
+    0.518
+   ],
+   "five_over_one": [
+    0.109,
+    0.091,
+    0.127
+   ],
+   "two_over_one": [
+    0.034,
+    0.019,
+    0.048
+   ]
+  },
+  "map_blocks_5_by_5_held_out_whole": {
+   "blocks": 76,
+   "dials_1": [
+    0.401,
+    0.384,
+    0.418
+   ],
+   "dials_2": [
+    0.431,
+    0.415,
+    0.447
+   ],
+   "dials_5": [
+    0.481,
+    0.465,
+    0.498
+   ],
+   "five_over_one": [
+    0.079,
+    0.06,
+    0.098
+   ],
+   "two_over_one": [
+    0.029,
+    0.016,
+    0.044
+   ]
+  },
+  "states_held_out_whole_ten_folds": {
+   "states": 62,
+   "dials_1": [
+    0.379,
+    0.363,
+    0.396
+   ],
+   "dials_2": [
+    0.397,
+    0.381,
+    0.413
+   ],
+   "dials_5": [
+    0.459,
+    0.442,
+    0.475
+   ],
+   "five_over_one": [
+    0.08,
+    0.061,
+    0.101
+   ],
+   "two_over_one": [
+    0.019,
+    0.002,
+    0.035
+   ]
+  }
+ },
+ "by_archive": {
+  "archive_A_alone": {
+   "recordings": 6442,
+   "dials_1": [
+    0.403,
+    0.384,
+    0.422
+   ],
+   "dials_2": [
+    0.435,
+    0.415,
+    0.454
+   ],
+   "dials_5": [
+    0.516,
+    0.496,
+    0.536
+   ],
+   "five_over_one": [
+    0.113,
+    0.091,
+    0.135
+   ],
+   "two_over_one": [
+    0.032,
+    0.015,
+    0.049
+   ]
+  },
+  "archive_B_alone": {
+   "recordings": 2317,
+   "dials_1": [
+    0.396,
+    0.366,
+    0.428
+   ],
+   "dials_2": [
+    0.409,
+    0.376,
+    0.441
+   ],
+   "dials_5": [
+    0.477,
+    0.444,
+    0.508
+   ],
+   "five_over_one": [
+    0.081,
+    0.046,
+    0.113
+   ],
+   "two_over_one": [
+    0.013,
+    -0.017,
+    0.04
+   ]
+  },
+  "taught_on_A_scored_on_recordists_only_in_B": {
+   "recordings": 1961,
+   "dials_1": [
+    0.402,
+    0.37,
+    0.435
+   ],
+   "dials_5": [
+    0.499,
+    0.465,
+    0.534
+   ],
+   "five_over_one": [
+    0.097,
+    0.062,
+    0.129
+   ]
+  },
+  "taught_on_B_scored_on_recordists_only_in_A": {
+   "recordings": 5966,
+   "dials_1": [
+    0.392,
+    0.373,
+    0.412
+   ],
+   "dials_5": [
+    0.495,
+    0.476,
+    0.516
+   ],
+   "five_over_one": [
+    0.103,
+    0.081,
+    0.126
+   ]
+  }
+ },
+ "labels_dealt": {
+  "dials_1": [
+   0.17,
+   0.165,
+   0.172
+  ],
+  "dials_2": [
+   0.163,
+   0.157,
+   0.169
+  ],
+  "dials_5": [
+   0.169,
+   0.163,
+   0.178
+  ],
+  "five_over_one": [
+   -0.001,
+   -0.008,
+   0.007
+  ],
+  "two_over_one": [
+   -0.007,
+   -0.013,
+   -0.002
+  ]
+ },
+ "even_regions": {
+  "recordists_per_region": 254,
+  "dials_1": [
+   0.405,
+   0.383,
+   0.424
+  ],
+  "dials_2": [
+   0.443,
+   0.432,
+   0.473
+  ],
+  "dials_5": [
+   0.511,
+   0.481,
+   0.524
+  ],
+  "five_over_one": [
+   0.105,
+   0.073,
+   0.123
+  ],
+  "two_over_one": [
+   0.038,
+   0.025,
+   0.069
+  ]
+ },
+ "east_pooled": {
+  "dials_1": [
+   0.6,
+   0.579,
+   0.623
+  ],
+  "dials_2": [
+   0.633,
+   0.613,
+   0.653
+  ],
+  "dials_3": [
+   0.671,
+   0.652,
+   0.693
+  ],
+  "every_direction": [
+   0.684,
+   0.665,
+   0.705
+  ],
+  "two_over_one": [
+   0.033,
+   0.014,
+   0.051
+  ],
+  "three_over_two": [
+   0.038,
+   0.024,
+   0.052
+  ],
+  "share_right_by_region": {
+   "dials_1": {
+    "California": 0.498,
+    "Interior West": 0.456,
+    "Pacific Northwest": 0.673,
+    "East": 0.774
+   },
+   "dials_2": {
+    "California": 0.594,
+    "Interior West": 0.497,
+    "Pacific Northwest": 0.675,
+    "East": 0.766
+   },
+   "dials_3": {
+    "California": 0.628,
+    "Interior West": 0.581,
+    "Pacific Northwest": 0.681,
+    "East": 0.796
+   }
+  }
+ }
+}
