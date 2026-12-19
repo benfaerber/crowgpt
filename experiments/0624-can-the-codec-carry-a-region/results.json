@@ -1,0 +1,415 @@
+{
+  "bouts": {
+    "all": {
+      "bouts": 66591,
+      "recordings": 17418,
+      "recordists": 5110,
+      "by_call_type": {
+        "alarm call": 31964,
+        "no label": 24897,
+        "begging": 5707,
+        "song": 2205,
+        "unknown": 1454,
+        "call": 364
+      },
+      "alarm_share_of_the_labelled": 0.767
+    },
+    "by_region": {
+      "California": {
+        "bouts": 3923,
+        "recordings": 1284,
+        "recordists": 516,
+        "by_call_type": {
+          "alarm call": 2143,
+          "no label": 1394,
+          "begging": 213,
+          "unknown": 71,
+          "song": 60,
+          "call": 42
+        },
+        "alarm_share_of_the_labelled": 0.847
+      },
+      "Interior West": {
+        "bouts": 3711,
+        "recordings": 1081,
+        "recordists": 506,
+        "by_call_type": {
+          "alarm call": 2041,
+          "no label": 1309,
+          "begging": 137,
+          "song": 124,
+          "unknown": 83,
+          "call": 17
+        },
+        "alarm_share_of_the_labelled": 0.85
+      },
+      "Pacific Northwest": {
+        "bouts": 5854,
+        "recordings": 1395,
+        "recordists": 543,
+        "by_call_type": {
+          "alarm call": 2471,
+          "no label": 1852,
+          "begging": 1021,
+          "unknown": 272,
+          "song": 190,
+          "call": 48
+        },
+        "alarm_share_of_the_labelled": 0.617
+      },
+      "Midwest": {
+        "bouts": 6456,
+        "recordings": 1920,
+        "recordists": 681,
+        "by_call_type": {
+          "alarm call": 4101,
+          "no label": 2086,
+          "begging": 124,
+          "unknown": 61,
+          "song": 42,
+          "call": 42
+        },
+        "alarm_share_of_the_labelled": 0.938
+      },
+      "South": {
+        "bouts": 12970,
+        "recordings": 4798,
+        "recordists": 1326,
+        "by_call_type": {
+          "alarm call": 7371,
+          "no label": 4925,
+          "begging": 245,
+          "song": 234,
+          "unknown": 167,
+          "call": 28
+        },
+        "alarm_share_of_the_labelled": 0.916
+      },
+      "Northeast": {
+        "bouts": 20040,
+        "recordings": 5853,
+        "recordists": 2043,
+        "by_call_type": {
+          "alarm call": 11824,
+          "no label": 7097,
+          "begging": 519,
+          "unknown": 237,
+          "song": 231,
+          "call": 132
+        },
+        "alarm_share_of_the_labelled": 0.914
+      },
+      "off the map": {
+        "bouts": 896,
+        "recordings": 47,
+        "recordists": 17,
+        "by_call_type": {
+          "alarm call": 480,
+          "no label": 207,
+          "begging": 115,
+          "unknown": 46,
+          "song": 42,
+          "call": 6
+        },
+        "alarm_share_of_the_labelled": 0.697
+      },
+      "no place given": {
+        "bouts": 268,
+        "recordings": 39,
+        "recordists": 20,
+        "by_call_type": {
+          "no label": 155,
+          "alarm call": 104,
+          "begging": 4,
+          "unknown": 4,
+          "song": 1
+        },
+        "alarm_share_of_the_labelled": 0.92
+      },
+      "not in the catalogue now": {
+        "bouts": 12473,
+        "recordings": 1001,
+        "recordists": 0,
+        "by_call_type": {
+          "no label": 5872,
+          "begging": 3329,
+          "alarm call": 1429,
+          "song": 1281,
+          "unknown": 513,
+          "call": 49
+        },
+        "alarm_share_of_the_labelled": 0.216
+      }
+    },
+    "utah": {
+      "bouts": 233,
+      "recordings": 73,
+      "recordists": 36,
+      "by_call_type": {
+        "alarm call": 123,
+        "no label": 81,
+        "begging": 19,
+        "unknown": 6,
+        "song": 4
+      },
+      "alarm_share_of_the_labelled": 0.809
+    }
+  },
+  "gate": {
+    "recordings_heard_six_ways": 4127,
+    "lost_their_calls": 0,
+    "largest_difference_from_the_stored_fingerprint": 0.0,
+    "median_cosine_with_the_stored_fingerprint": {
+      "again": 1.0,
+      "resampled": 1.0,
+      "codec": 0.972,
+      "frozen": 0.961,
+      "five": 0.966,
+      "envelope": 0.722
+    },
+    "west_or_east": {
+      "rows": 3423,
+      "rows_by_class": {
+        "West": 1423,
+        "East": 2000
+      },
+      "stored_on_every_recording": [
+        0.842,
+        0.827,
+        0.855
+      ],
+      "right": {
+        "stored": [
+          0.841,
+          0.825,
+          0.856
+        ],
+        "again": [
+          0.841,
+          0.825,
+          0.856
+        ],
+        "resampled": [
+          0.841,
+          0.824,
+          0.856
+        ],
+        "codec": [
+          0.82,
+          0.802,
+          0.836
+        ],
+        "frozen": [
+          0.806,
+          0.789,
+          0.823
+        ],
+        "five": [
+          0.805,
+          0.787,
+          0.822
+        ],
+        "envelope": [
+          0.5,
+          0.497,
+          0.503
+        ]
+      },
+      "lost_against_again": {
+        "resampled": [
+          0.0,
+          -0.003,
+          0.003
+        ],
+        "codec": [
+          0.021,
+          0.005,
+          0.037
+        ],
+        "frozen": [
+          0.035,
+          0.021,
+          0.049
+        ],
+        "five": [
+          0.036,
+          0.02,
+          0.053
+        ],
+        "envelope": [
+          0.341,
+          0.325,
+          0.357
+        ]
+      },
+      "ranked": {
+        "stored": [
+          0.935,
+          0.922,
+          0.946
+        ],
+        "again": [
+          0.935,
+          0.922,
+          0.946
+        ],
+        "resampled": [
+          0.934,
+          0.921,
+          0.946
+        ],
+        "codec": [
+          0.911,
+          0.895,
+          0.924
+        ],
+        "frozen": [
+          0.905,
+          0.889,
+          0.919
+        ],
+        "five": [
+          0.892,
+          0.875,
+          0.908
+        ],
+        "envelope": [
+          0.465,
+          0.439,
+          0.492
+        ]
+      },
+      "chance_of_West_by_true_class": {
+        "stored": {
+          "West": 0.796,
+          "East": 0.193
+        },
+        "again": {
+          "West": 0.796,
+          "East": 0.193
+        },
+        "resampled": {
+          "West": 0.799,
+          "East": 0.197
+        },
+        "codec": {
+          "West": 0.757,
+          "East": 0.223
+        },
+        "frozen": {
+          "West": 0.773,
+          "East": 0.253
+        },
+        "five": {
+          "West": 0.768,
+          "East": 0.268
+        },
+        "envelope": {
+          "West": 0.11,
+          "East": 0.124
+        }
+      }
+    },
+    "six_regions": {
+      "rows": 4127,
+      "rows_by_class": {
+        "California": 732,
+        "Interior West": 691,
+        "Pacific Northwest": 704,
+        "Midwest": 331,
+        "South": 724,
+        "Northeast": 945
+      },
+      "stored_on_every_recording": [
+        0.524,
+        0.507,
+        0.54
+      ],
+      "right": {
+        "stored": [
+          0.524,
+          0.505,
+          0.543
+        ],
+        "again": [
+          0.524,
+          0.505,
+          0.543
+        ],
+        "resampled": [
+          0.527,
+          0.508,
+          0.547
+        ],
+        "codec": [
+          0.473,
+          0.452,
+          0.493
+        ],
+        "frozen": [
+          0.46,
+          0.439,
+          0.482
+        ],
+        "five": [
+          0.457,
+          0.437,
+          0.478
+        ],
+        "envelope": [
+          0.168,
+          0.159,
+          0.179
+        ]
+      },
+      "lost_against_again": {
+        "resampled": [
+          -0.004,
+          -0.009,
+          0.001
+        ],
+        "codec": [
+          0.051,
+          0.032,
+          0.072
+        ],
+        "frozen": [
+          0.063,
+          0.043,
+          0.083
+        ],
+        "five": [
+          0.066,
+          0.045,
+          0.088
+        ],
+        "envelope": [
+          0.355,
+          0.333,
+          0.377
+        ]
+      }
+    },
+    "coast_called_western_not_planned": {
+      "recordings": 704,
+      "stored": 0.955,
+      "again": 0.955,
+      "resampled": 0.953,
+      "codec": 0.952,
+      "frozen": 0.946,
+      "five": 0.957,
+      "envelope": 0.0
+    },
+    "verdict": {
+      "the_check_works": true,
+      "again_minus_stored": 0.0,
+      "envelope": 0.5,
+      "codec": 0.82,
+      "lost_through_the_codec": [
+        0.021,
+        0.037
+      ],
+      "the_codec": "carried"
+    }
+  }
+}
