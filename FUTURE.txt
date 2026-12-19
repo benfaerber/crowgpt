@@ -100,6 +100,29 @@ when it has a shape and a reason to happen now.
     What the fingerprint hears is not known, and "how sound carries where
     the crow lives" has not been ruled out, so the copy cannot say voice.
 
+[ ] Crow accents in Europe: enough to set Germany against the UK, not to
+    map either (Yucatan Jay, 2026-12-19)
+
+    Ben asked whether there is enough for Germany or the UK. 0622 counted:
+    Carrion Crow, 181 recordists in Germany and 219 in the UK, each about
+    what Florida stands on in the American map, and 12 and 13 squares of
+    100 km with eight recordists where America had 287. No map inside
+    either. Hooded Crows are too few in both (Germany's 5,928 recordings are
+    one person's), so the line where the two crows meet cannot be done.
+
+    What could be run with no new data: Germany against the UK against
+    France on Carrion Crows, by fingerprint and not by the pitch meter,
+    which was tuned on American Crows and misreads rough voices. It needs
+    0326's extraction on about 1,600 recordings, CPU. It could show a gap of
+    0.5 to 0.7 semitones or more if European recordists vary as American
+    ones do.
+
+    A question for Ben before anything larger: one archive, the one that
+    gave 13,256 of the 22,208 American Crow recordings, holds no European
+    crows in the corpus. Fetching them is the only thing that would make a
+    European map possible, and fetching is his call. The 1,146 catalogued
+    Xeno-canto recordings with no audio yet would add few new people.
+
 [ ] What BirdNET's fingerprint hears that seven measures miss, and the map
     it would draw (Yucatan Jay, 2026-12-19)
 
@@ -124,6 +147,19 @@ when it has a shape and a reason to happen now.
     the first map, where pitch splits them; the second map inside a side
     runs south to north and is the one direction with a trace of the place's
     background (0.06).
+
+    0623, after Ben read the layer as a continuum ("French is 70%
+    Spanish"): he was right that one dial hides things. Six regions are
+    guessed 41% of the time through one dial and 52% through five, nearly
+    all of it by the third. The interior West is 0.41 of the way from the
+    East to California and a third of that distance off the line. The
+    Northwest coast is as far along as California and 0.86 off. So the page
+    could show a layer per region, or one map of which region a place sounds
+    most like; `experiments/0623-one-dial-or-several/map.json` has the
+    chances on the page's hexagons. Ben's call, and 0623 wants an audit
+    first: the quiet gaps show a third of the gain, and the other-sounds
+    control was not run. Worth one look: whether the coast's own dial is its
+    roughness.
 
     Ben asked (2026-12-19) whether BirdNET's insides can be read the way
     language models' are. They can, and it is the same experiment one from

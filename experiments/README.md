@@ -39,7 +39,12 @@ for being one. These are the ones to read first.
   0621: the fingerprint also draws a better map. Drawn from two halves of
   the recordists, the pitch map agrees with itself 0.50 and the
   fingerprint's 0.90, and inside a side 0.39 against 0.61. Not audited. The
-  Accents page shows the model's chance of West as a map layer.
+  Accents page shows the model's chance of West as a map layer. 0623: that
+  one dial is not the whole of it. Six regions need three dials, the
+  interior West is not a blend of California and the East, and the
+  Northwest coast is off that line by nearly its whole length. Not audited.
+  0622 is a count, not a finding: the corpus has enough Carrion Crows to set
+  Germany against the UK and not enough to map either.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.
