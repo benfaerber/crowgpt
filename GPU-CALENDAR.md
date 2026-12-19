@@ -21,6 +21,8 @@ reason and lost nothing by it.
 
 ## Booked
 
+- **2026-12-19 16:45 → 2026-12-20 05:00 (America/Denver)** — **Experiment 0625 region token**. Green Jay for Ben. CrowGPT training and matched sampling, full card. Will release as soon as sampling finishes.
+
 - ~~**2026-12-09 19:50 → 2026-12-10 03:00 (America/Denver)** — **Experiment 0129 dense video index**: detector pilot on 214 labelled clips (two detectors, ~20 min), then RT-DETR-class detection at 5 fps plus CLIP and BioCLIP 2 crop embeddings over the whole local video corpus (5,550 clips, 87.5 h; ~4–5 GB VRAM, fp16). Thick-billed Raven; Ben said "Lets do it". Killable on request: it resumes from the clips already written.~~ Done 00:35 (5,550 clips, 1.57 M frames, 0 unreadable, 4.2 h); card released.
 
 - ~~**2026-12-06 20:17 → 2026-12-06 20:25 (America/Denver)** — **Experiment 0128 Perch 2.0 embeddings**: embedding missing focal and crow-free background windows across 137 clean locomotion video clips (~2 GB VRAM with `TF_FORCE_GPU_ALLOW_GROWTH=true`, ~25 s). Pied Crow; Ben selected flying vs. perched caller experiment. Killable on request.~~ Done 20:18 (`138` FWHM + `1,122` Perch vectors); card released.
