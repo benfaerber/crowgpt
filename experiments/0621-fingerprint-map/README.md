@@ -13,7 +13,8 @@ where they came from, and the background they were mixed into adds nothing.
 Ben asked whether the fingerprint can improve the map or only guess a region
 for a new recording. 0349 showed the guessing.
 
-Not audited: one session wrote and ran this, on the cache 0349 used.
+Not audited: one session wrote and ran this, on the cache 0349 used. 0349
+itself has since been audited and stands.
 
 ## How well each map repeats
 
@@ -84,6 +85,25 @@ recordists together. `mappreview.py <out.png>` draws them.
   one end, the prairies at the other. Pitch does not show it. It is the
   direction with the trace of background.
 
+## The layer on the Accents page
+
+Ben asked for this on the Accents page the same day. What went on is the one
+pattern with a name: how western a place sounds. `western.py` gives every
+recording the chance of West from 0349's model, each state scored by a model
+that heard no recording made there and nobody who recorded there. Scored
+that way it is right 83.5% of the time (81.9 to 84.9), the figure 0349's
+`doubts.py` got. The Northwest coast is in none of the lessons, and 95.5% of
+its 704 recordings are called western.
+
+The page smooths that chance over 300 km, as it does pitch. Guessing each
+recordist's voices from everyone else's map, 150 and 300 km are equally good
+(`western.json`), so the layer borrows no further than the pitch layer does.
+
+It is the layer and not the first direction above because a chance of West
+can be captioned and "direction 1" cannot. The two agree at 0.87 across
+hexagons. The split-half figures in this README are for the directions, and
+the page says so.
+
 ## What this does and does not show
 
 It shows that there is a map in the fingerprint, about twice as repeatable
@@ -110,10 +130,11 @@ background added zero (it was); the quiet gaps 0.6 or more (0.42).
 
 - **The answer to Ben's question is both.** The fingerprint guesses a region
   for a new recording (0349) and it draws a better map of the ones we have.
-- **The accent map on the site could be redrawn from it**, and should not be
-  yet. First a separate audit of 0349 and this, then borders by 0344's
-  method, then a name for each direction, which is the "what does it hear"
-  experiment in `FUTURE.txt`. Nothing on the site changes.
+- **The Accents page has a third layer, Model**, and a section saying what
+  it is. It shows the chance of West, which has a name. The patterns inside a
+  side are not on the page: they wait for borders by 0344's method and for a
+  name each, which is the "what does it hear" experiment in `FUTURE.txt`.
+  The page says the split-half comparison has had no second pass.
 - **The Northwest coast and California belong together in the fingerprint.**
   The site says the Northwest coast is the roughest voice and California the
   lowest, as two separate places. Both stay true. The first thing BirdNET
@@ -124,4 +145,5 @@ background added zero (it was); the quiet gaps 0.6 or more (0.42).
 
 With `crowgpt/.venv`, at low priority and eight threads: `redrawcheck.py`
 (made-up hexagons, nine checks), `run.py` (six minutes), `run.py --map` to
-rewrite `map.json` alone.
+rewrite `map.json` alone, `western.py` for the page's layer (half a minute
+the first time).
