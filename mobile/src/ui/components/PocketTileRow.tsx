@@ -9,7 +9,9 @@ const BY_HAND =
   + "\u201cListen for crows\u201d into your tiles.";
 
 const ANSWERS: Record<PocketTileOffer, string> = {
-  added: "Added. Swipe down from the top of the screen to find it.",
+  added:
+    "Added. Swipe down twice from the top of the screen: Android puts it on the last "
+    + "page. Tap the pencil there to drag it to the front.",
   alreadyAdded: "It is already in your quick settings.",
   declined: `Not added. To add it later: ${BY_HAND}`,
   failed: `Android did not show the prompt. ${BY_HAND}`,
