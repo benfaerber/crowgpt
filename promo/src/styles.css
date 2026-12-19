@@ -4550,3 +4550,392 @@ audio.scan-media {
     animation: none;
   }
 }
+
+/* ---- Findings page ------------------------------------------------------- */
+/* The same window the Accents map sits in, holding a list this time: every
+ * finding as a row, under a heading that says how hard it has been checked.
+ * The pills over the list light up one kind of finding and dim the rest. */
+
+.finding-kinds {
+  flex-wrap: wrap;
+}
+
+.finding-window .accent-ground-head {
+  margin-bottom: 1.5rem;
+}
+
+.finding-kind-button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.finding-kind-count {
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.finding-tier + .finding-tier {
+  margin-top: 1.6rem;
+}
+
+.finding-tier-name {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+/* Three pips, filled for how many looks a finding has survived. The heading
+ * beside them says the same thing in words. */
+.finding-meter {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.finding-meter i {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--text-muted);
+}
+
+.finding-tier[data-level="3"] .finding-meter i,
+.finding-tier[data-level="2"] .finding-meter i:nth-child(-n + 2),
+.finding-tier[data-level="1"] .finding-meter i:first-child {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.finding-tier-note {
+  margin: 0.3rem 0 0;
+  max-width: 58ch;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.finding-rows {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.finding-row {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  grid-template-areas:
+    "kind name"
+    "kind line";
+  column-gap: 1.1rem;
+  row-gap: 0.15rem;
+  padding: 0.8rem 1.1rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface-1);
+  transition: border-color 0.15s ease, opacity 0.15s ease, translate 0.15s ease;
+}
+
+.finding-row:hover {
+  border-color: var(--border-strong);
+}
+
+.finding-row.is-lit {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.finding-row.is-dim {
+  opacity: 0.38;
+}
+
+.finding-kind {
+  grid-area: kind;
+  align-self: start;
+  padding-top: 0.28rem;
+  font-size: 0.7rem;
+  font-weight: 550;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.finding-row.is-lit .finding-kind {
+  color: var(--accent);
+}
+
+.finding-name {
+  grid-area: name;
+  justify-self: start;
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.finding-name:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+.finding-name:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.finding-line {
+  grid-area: line;
+  max-width: 78ch;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.finding-line strong {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.finding-window .figure-foot {
+  margin-top: 1.4rem;
+}
+
+.finding-window .figure-note {
+  max-width: 62ch;
+}
+
+.finding-card,
+#holds .subhead {
+  scroll-margin-top: 1.5rem;
+}
+
+.finding-card:target dt {
+  border-top-color: var(--accent);
+}
+
+/* No crow sits on this window's wire, so its words can run the full width;
+ * the wire still needs clear sky under them. */
+.run-window .accent-sky {
+  padding-right: 1.75rem;
+  padding-bottom: 2.2rem;
+}
+
+/* A run of caws on a wire. Every row shares one clock, so a dot further right
+ * is a caw that started later. */
+.run-tracks {
+  --run-inset: 0.7rem;
+  --run-ring: 1.05rem;
+  --run-dot: 0.62rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.run-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.75rem;
+}
+
+.run-name {
+  font-family: "Fredoka", ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--text-primary);
+}
+
+.run-note {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.run-wire,
+.run-axis {
+  position: relative;
+  margin: 0 var(--run-inset);
+}
+
+.run-wire {
+  height: 3.1rem;
+}
+
+.run-wire::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--run-inset));
+  right: calc(-1 * var(--run-inset));
+  bottom: 0.75rem;
+  border-top: 1.5px solid var(--border-strong);
+}
+
+.run-ring,
+.run-caw {
+  position: absolute;
+  bottom: 0.75rem;
+  translate: -50% 50%;
+  border-radius: 50%;
+}
+
+.run-ring {
+  width: var(--run-ring);
+  height: var(--run-ring);
+  border: 1.5px solid var(--text-muted);
+  background: var(--surface-0);
+}
+
+.run-caw {
+  width: var(--run-dot);
+  height: var(--run-dot);
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface-0);
+  transition: scale 0.12s ease;
+}
+
+/* A wider target than the dot, so pointing at one does not take aim. */
+.run-caw::before {
+  content: "";
+  position: absolute;
+  inset: -0.55rem;
+}
+
+.run-caw::after {
+  content: attr(data-tip);
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: calc(100% + 0.7rem);
+  translate: -50% 0;
+  display: none;
+  padding: 0.45rem 0.8rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.28);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.run-caw.is-far::after {
+  left: auto;
+  right: -0.6rem;
+  translate: none;
+}
+
+.run-caw:hover {
+  z-index: 3;
+  scale: 1.25;
+}
+
+.run-caw:hover::after {
+  display: block;
+  scale: 0.8;
+  transform-origin: bottom center;
+}
+
+.run-caw.is-sounding {
+  scale: 1.7;
+  box-shadow: 0 0 0 2px var(--surface-0), 0 0 0 5px color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.run-gap {
+  position: absolute;
+  bottom: 1.75rem;
+  translate: -50% 0;
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.run-play {
+  margin-left: auto;
+}
+
+.run-track.is-playing .run-play {
+  color: var(--text-primary);
+  border-color: var(--accent);
+}
+
+.run-axis {
+  height: 1.4rem;
+  margin-top: -0.6rem;
+  border-top: 1px solid var(--border);
+}
+
+.run-tick {
+  position: absolute;
+  top: 0.3rem;
+  translate: -50% 0;
+  white-space: nowrap;
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.run-tick::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -0.3rem;
+  height: 0.25rem;
+  border-left: 1px solid var(--border-strong);
+}
+
+#finding-run-audio {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .finding-row {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "kind"
+      "name"
+      "line";
+    padding: 0.75rem 0.9rem 0.8rem;
+  }
+
+  .finding-kind {
+    padding-top: 0;
+  }
+
+  .run-window .accent-sky {
+    padding-right: 1.1rem;
+    padding-bottom: 2rem;
+  }
+
+  .run-tracks {
+    --run-inset: 0.5rem;
+    --run-ring: 0.78rem;
+    --run-dot: 0.46rem;
+  }
+
+  .run-gap {
+    font-size: 0.66rem;
+  }
+
+  .run-caw::after {
+    white-space: normal;
+    width: 11rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finding-row,
+  .run-caw {
+    transition: none;
+  }
+}

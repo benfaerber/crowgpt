@@ -21,7 +21,7 @@ export interface Tag {
 }
 
 interface Figure {
-  value: number | string | string[] | Tag[];
+  value: number | string | string[] | number[] | Tag[];
   text: string;
   about: string;
   source: string;
@@ -67,4 +67,13 @@ export function names(key: string): string[] {
   const { value } = figure(key);
   if (!Array.isArray(value)) throw new Error(`figure "${key}" is not a list`);
   return value as string[];
+}
+
+/** A figure that is a run of measurements, such as the gaps through a run of caws. */
+export function numbers(key: string): number[] {
+  const { value } = figure(key);
+  if (!Array.isArray(value) || value.some((item) => typeof item !== "number")) {
+    throw new Error(`figure "${key}" is not a list of numbers`);
+  }
+  return value as number[];
 }

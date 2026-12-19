@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("the front page leads to each long read, and each page has its section", async ({ page }) => {
   await page.goto("/");
-  for (const [href, id] of [["./crows.html", "poe"], ["./app.html", "app"], ["./cawscout.html", "cawscout"], ["./cawdex.html", "cawdex"], ["./accents.html", "accents"]]) {
+  for (const [href, id] of [["./crows.html", "poe"], ["./app.html", "app"], ["./cawscout.html", "cawscout"], ["./cawdex.html", "cawdex"], ["./accents.html", "accents"], ["./findings.html", "findings"]]) {
     await expect(page.locator(`main a[href="${href}"]`).first()).toBeVisible();
     await page.goto(href.replace("./", "/"));
     await expect(page.locator(`#${id} h1`)).toBeVisible();
@@ -138,4 +138,75 @@ test("every place's clip is served and credited in the table", async ({ page, re
     const answer = await request.get(src);
     expect(answer.ok(), key).toBeTruthy();
   }
+});
+
+test("the findings page lists every finding under how hard it has been checked", async ({ page }) => {
+  await page.goto("/findings.html");
+  const tiers = page.locator("#finding-board .finding-tier");
+  await expect(tiers.getByRole("heading")).toHaveText(["Holds up", "Leads", "Hints"]);
+  await expect(tiers.nth(0).locator(".finding-row")).toHaveCount(2);
+  await expect(page.locator("#finding-board .finding-row")).toHaveCount(10);
+  await expect(page.locator("main")).not.toContainText("{{");
+  for (const link of await page.locator("#finding-board .finding-name").all()) {
+    const target = (await link.getAttribute("href"))!;
+    await expect(page.locator(target), target).toHaveCount(1);
+  }
+  await expect(page.locator('#holds a[href="./accents.html"]')).toBeVisible();
+});
+
+test("pressing a kind on the findings board lights only its findings", async ({ page }) => {
+  await page.goto("/findings.html");
+  const kinds = page.locator("#finding-kinds button");
+  await expect(kinds).toHaveCount(5);
+  const rhythm = kinds.filter({ hasText: "Rhythm" });
+  const lit = page.locator("#finding-board .finding-row.is-lit");
+  const dim = page.locator("#finding-board .finding-row.is-dim");
+
+  await rhythm.click();
+  await expect(rhythm).toHaveAttribute("aria-pressed", "true");
+  await expect(lit).toHaveCount(3);
+  await expect(dim).toHaveCount(7);
+  await expect(lit.locator(".finding-kind")).toHaveText(["Rhythm", "Rhythm", "Rhythm"]);
+
+  await kinds.filter({ hasText: "Whose voice" }).click();
+  await expect(rhythm).toHaveAttribute("aria-pressed", "false");
+  await expect(lit).toHaveCount(1);
+
+  await kinds.filter({ hasText: "Whose voice" }).click();
+  await page.mouse.move(0, 0);
+  await expect(lit).toHaveCount(0);
+  await expect(dim).toHaveCount(0);
+});
+
+test("the run of caws is drawn to one clock and the recorded run plays", async ({ page }) => {
+  await page.goto("/findings.html");
+  await page.evaluate(() => {
+    const played: string[] = [];
+    (window as unknown as { played: string[] }).played = played;
+    HTMLMediaElement.prototype.play = function () {
+      played.push(this.src);
+      this.dispatchEvent(new Event("play"));
+      return Promise.resolve();
+    };
+  });
+  const tracks = page.locator("#finding-run-tracks .run-track");
+  await expect(tracks).toHaveCount(3);
+  await expect(tracks.nth(0).locator(".run-caw")).toHaveCount(6);
+  await expect(tracks.nth(0).locator(".run-gap")).toHaveText(["469", "494", "523", "544", "560"]);
+  await expect(tracks.nth(2).locator(".run-caw")).toHaveCount(7);
+
+  const places = await tracks.nth(0).locator(".run-caw").evaluateAll((caws) => caws.map((caw) => parseFloat((caw as HTMLElement).style.left)));
+  const rings = await tracks.nth(0).locator(".run-ring").evaluateAll((all) => all.map((ring) => parseFloat((ring as HTMLElement).style.left)));
+  expect(places.slice(0, 2)).toEqual(rings.slice(0, 2));
+  for (let k = 2; k < places.length; k++) expect(places[k], `caw ${k + 1} falls behind an even pace`).toBeGreaterThan(rings[k]);
+
+  const play = tracks.nth(2).getByRole("button", { name: "Play" });
+  await play.click();
+  await expect(tracks.nth(2)).toHaveClass(/is-playing/);
+  const played = await page.evaluate(() => (window as unknown as { played: string[] }).played);
+  expect(played).toHaveLength(1);
+  expect(played[0]).toMatch(/call(-[\w-]+)?\.mp3$/);
+
+  await page.locator("#finding-run-toggle").click();
+  await expect(page.locator("#finding-run-table tbody tr")).toHaveCount(3);
 });

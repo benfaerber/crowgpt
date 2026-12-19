@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What crow recordings have shown so far</title>
+    <meta
+      name="description"
+      content="Ten things that are regular about how crows call, from accents to caws that slow down, each marked with how hard it has been checked. And what was looked for and not found."
+    />
+    <link rel="canonical" href="https://crowgpt.org/findings" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CrowGPT" />
+    <meta property="og:url" content="https://crowgpt.org/findings" />
+    <meta property="og:title" content="What crow recordings have shown so far" />
+    <meta property="og:description" content="Ten things that are regular about how crows call, from accents to caws that slow down, each marked with how hard it has been checked. And what was looked for and not found." />
+    <meta property="og:image" content="https://crowgpt.org/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An American crow standing on grass" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./src/assets/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./src/assets/icon-16.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./src/assets/icon-512.png" />
+    <link rel="apple-touch-icon" href="./src/assets/apple-touch-icon.png" />
+    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/findings-page.ts"></script>
+  </head>
+  <body>
+    <main class="credits-page subpage">
+      <nav class="nav">
+        <a class="wordmark" href="./">
+          <img
+            class="wordmark-icon"
+            src="./src/assets/icon-180.png"
+            alt=""
+            width="180"
+            height="180"
+          /><span><span class="caw">Crow</span>GPT</span>
+        </a>
+        <div class="nav-links">
+          <a href="./crows.html">The murder</a>
+          <a href="./app.html">The app</a>
+          <a href="./cawscout.html">CawScout</a>
+          <a href="./cawdex.html">CawDex</a>
+          <a href="./findings.html" aria-current="page">Findings</a>
+          <a href="./accents.html">Accents</a>
+          <a href="./crowgpt.html">Talk to it</a>
+          <a href="./scan.html">Scan a crow</a>
+          <a href="./">← Back to the project</a>
+        </div>
+      </nav>
+
+      <section class="section subpage-lead" id="findings">
+        <h1 class="credits-title">What the recordings have shown</h1>
+        <p class="section-lede">
+          I cannot tell you what any caw means yet. What I can show is a short list of
+          things that turn out to be <strong>regular</strong> about how crows call,
+          each one measured in recordings and each marked with how hard it has been
+          checked.
+        </p>
+        <p class="section-lede">
+          The first two have been checked more than once and held. The rest were
+          measured once, or rest on a handful of recordings. Read them in that order.
+        </p>
+
+        <figure class="accent-window finding-window" id="finding-board">
+          <figcaption class="accent-sky" id="finding-sky">
+            <span class="accent-wire" aria-hidden="true"></span>
+            <span class="accent-sky-title">What a caw seems to carry</span>
+            <span class="accent-sky-sub"
+              >American and Hooded Crows · archive recordings, and a few of my own</span
+            >
+          </figcaption>
+          <div class="accent-ground">
+            <div class="accent-ground-head">
+              <div class="accent-layers finding-kinds" id="finding-kinds" role="group" aria-label="Kinds of finding"></div>
+              <p class="accent-hint" id="finding-hint" hidden>Press a kind to light up its findings.</p>
+            </div>
+
+            <div class="finding-tier" data-level="3">
+              <p class="finding-tier-name" role="heading" aria-level="2">
+                <span class="finding-meter" aria-hidden="true"><i></i><i></i><i></i></span>
+                Holds up
+              </p>
+              <p class="finding-tier-note">
+                Found, then found again by another method or in recordings the first look
+                never touched.
+              </p>
+              <ul class="finding-rows">
+                <li class="finding-row" data-kind="place">
+                  <span class="finding-kind">Where it is from</span>
+                  <a class="finding-name" href="#accents">Western crows call lower</a>
+                  <span class="finding-line">
+                    About <strong>{{accent.gap}} semitones</strong> below eastern crows. Three
+                    smaller patches differ too, and the Northwest coast has the roughest
+                    voice on the map.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="rhythm">
+                  <span class="finding-kind">Rhythm</span>
+                  <a class="finding-name" href="#slowing">Caws slow down within a run</a>
+                  <span class="finding-line">
+                    A run starts fast and the gaps stretch. The last gap is the longer one
+                    in <strong>{{finding.slow.share}}</strong> of runs by one call finder
+                    and <strong>{{finding.slow.again}}</strong> by a second.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="finding-tier" data-level="2">
+              <p class="finding-tier-name" role="heading" aria-level="2">
+                <span class="finding-meter" aria-hidden="true"><i></i><i></i><i></i></span>
+                Leads
+              </p>
+              <p class="finding-tier-note">
+                Measured with controls. Not yet repeated, or repeated with a catch that
+                could explain it.
+              </p>
+              <ul class="finding-rows">
+                <li class="finding-row" data-kind="voice">
+                  <span class="finding-kind">Whose voice</span>
+                  <a class="finding-name" href="#voice">A crow has a voice of its own</a>
+                  <span class="finding-line">
+                    Two Hooded Crow partners were told apart on days the model had never
+                    heard, in
+                    <strong>{{finding.voice.right}} of {{finding.voice.of}}</strong>
+                    recordings.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <a class="finding-name" href="#rattle">The rattle is its own call</a>
+                  <span class="finding-line">
+                    A rattle finder trained on American Crows picked out Hooded Crow
+                    rattles <strong>{{finding.rattle.share}}</strong> of the time.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <a class="finding-name" href="#begging">Begging sounds like begging</a>
+                  <span class="finding-line">
+                    A begging finder trained on American Crows ranked Hooded Crow begging
+                    above foraging on
+                    <strong>{{finding.beg.dates}} of {{finding.beg.dates.of}}</strong> days.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="rhythm">
+                  <span class="finding-kind">Rhythm</span>
+                  <a class="finding-name" href="#fast-starts">Fast starts run longer</a>
+                  <span class="finding-line">
+                    Runs that open fast go on to a fourth caw
+                    <strong>{{finding.open.fast}}</strong> of the time. Runs that open slowly
+                    do <strong>{{finding.open.slow}}</strong> of the time.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <a class="finding-name" href="#crowd">One crow or several</a>
+                  <span class="finding-line">
+                    A model put the clip with several crows above the clip with one about
+                    <strong>{{finding.crowd.share}}</strong> of the time.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <a class="finding-name" href="#flight">Flying or perched</a>
+                  <span class="finding-line">
+                    A rule fixed in advance ranked a flying crow's recording above a perched
+                    crow's <strong>{{finding.flight.share}}</strong> of the time. Distance
+                    explains part of it.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="finding-tier" data-level="1">
+              <p class="finding-tier-name" role="heading" aria-level="2">
+                <span class="finding-meter" aria-hidden="true"><i></i><i></i><i></i></span>
+                Hints
+              </p>
+              <p class="finding-tier-note">
+                A handful of recordings. Worth chasing, not worth believing yet.
+              </p>
+              <ul class="finding-rows">
+                <li class="finding-row" data-kind="rhythm">
+                  <span class="finding-kind">Rhythm</span>
+                  <a class="finding-name" href="#alarm">Alarm caws come faster</a>
+                  <span class="finding-line">
+                    In two of my own recordings, alarm caws came
+                    <strong>{{finding.alarm.fast}} seconds</strong> apart and ordinary caws
+                    <strong>{{finding.alarm.slow}}</strong>.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <a class="finding-name" href="#pairs">In a pair, one bird answers fast</a>
+                  <span class="finding-line">
+                    Which Hooded Crow follows its partner quickly was guessed from other
+                    days in
+                    <strong>{{finding.pair.right}} of {{finding.pair.of}}</strong> switches.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="figure-foot">
+              <p class="figure-note">
+                A call finder is a program that marks where each caw starts and stops. A
+                run is a string of caws with no long pause. Nobody has listened through
+                these by ear, and nothing here comes from watching how another crow
+                responds.
+              </p>
+            </div>
+          </div>
+          <span class="accent-crow" id="finding-crow" aria-hidden="true"></span>
+        </figure>
+      </section>
+
+      <section class="section" id="holds">
+        <h2>The two that hold up</h2>
+
+        <h3 class="subhead" id="accents">Western crows call lower</h3>
+        <p class="section-lede">
+          Crows in California and the interior West caw about
+          <strong>{{accent.gap}} semitones lower</strong> than crows east of the Great
+          Plains, around {{accent.west.hz}}&nbsp;Hz against {{accent.east.hz}}&nbsp;Hz.
+          Florida and the far Northeast sit lower than what surrounds them, Appalachia
+          sits higher, and the Pacific Northwest coast has the roughest voice on the map,
+          {{accent.rough.coast}} decibels rougher than the East.
+        </p>
+        <p class="section-lede">
+          That is from {{accent.recordings}} recordings by {{accent.people}} people. A
+          separate pass with its own code, told to break the result, got the same gap,
+          and it turned up again in an archive the first measurement never touched. It
+          does not show that crows learn it from each other, which is why I call it an
+          accent and not a dialect.
+        </p>
+        <p class="card-actions">
+          <a class="button" href="./accents.html">The map, and how it was checked</a>
+        </p>
+
+        <h3 class="subhead" id="slowing">Caws slow down within a run</h3>
+        <p class="section-lede">
+          A run is a string of caws with no long pause, the caw-caw-caw-caw from a
+          rooftop. In recordings of American Crows a run starts fast and then the gaps
+          stretch. The last gap was longer than the one before it in
+          <strong>{{finding.slow.share}}</strong> of runs: {{finding.slow.runs}} runs
+          from {{finding.slow.people}} recordists.
+        </p>
+        <p class="section-lede">
+          A second call finder, written separately, gave
+          <strong>{{finding.slow.again}}</strong> over {{finding.slow.again.runs}} runs
+          from {{finding.slow.again.people}} recordists, and nearly the same figure in
+          each of two archives. An even pace would give half.
+        </p>
+
+        <figure class="accent-window finding-window run-window" id="finding-run">
+          <figcaption class="accent-sky">
+            <span class="accent-wire" aria-hidden="true"></span>
+            <span class="accent-sky-title">A run of caws, drawn to scale</span>
+            <span class="accent-sky-sub"
+              >A dot is where a caw starts. A ring is where it would have started had the
+              first gap held.</span
+            >
+          </figcaption>
+          <div class="accent-ground">
+            <div class="run-tracks" id="finding-run-tracks"></div>
+            <audio id="finding-run-audio" preload="metadata" src="./src/assets/calls/call.mp3"></audio>
+            <div class="figure-foot">
+              <p class="figure-note">
+                The top two rows are averages: {{finding.slow.intervals.runs}} runs of
+                exactly six caws by the first call finder, and the first six caws of
+                {{finding.slow.again.intervals.runs}} longer runs by the second. The
+                third is one recording of my own, the clip this site already plays. It
+                is here as an example to listen to, and one recording is not evidence.
+                Numbers over the wire are milliseconds between one caw starting and the
+                next.
+              </p>
+              <button class="table-toggle" type="button" aria-expanded="false" id="finding-run-toggle">
+                Show as table
+              </button>
+            </div>
+            <div class="table-wrap" id="finding-run-table" hidden></div>
+          </div>
+        </figure>
+
+        <p class="section-lede section-lede-after">
+          It is the silence that stretches, not the caw. Each step through a run adds
+          about {{finding.slow.step}}&nbsp;ms: the gap grows by
+          {{finding.slow.step.gap}}&nbsp;ms while the caw itself gets
+          {{finding.slow.step.caw}}&nbsp;ms shorter. Then it starts over. Where one run
+          followed another, the first opened {{finding.slow.reset.first}}&nbsp;ms apart
+          and ended {{finding.slow.reset.last}}&nbsp;ms apart, and the next opened at
+          {{finding.slow.reset.next}}. The next run opened faster than the last one
+          ended <strong>{{finding.slow.reset.share}}</strong> of the time.
+        </p>
+        <p class="section-lede">
+          Runs in {{finding.slow.species}} of {{finding.slow.species.of}} other crow and
+          raven species lean the same way.
+        </p>
+
+        <h3 class="subhead">What the slowing does not show</h3>
+        <ul class="honest-list">
+          <li>
+            <strong>How big it is.</strong> The first call finder says about
+            {{finding.slow.step}}&nbsp;ms a step and the second about
+            {{finding.slow.step.again}}. The direction is settled. The size is not.
+          </li>
+          <li>
+            <strong>What it is for.</strong> It could be urgency draining away, or room
+            left for an answer, or breath. Nothing here separates those.
+          </li>
+          <li>
+            <strong>That it is one bird.</strong> An archive recording rarely says how
+            many crows were calling, so some of these runs are two birds.
+          </li>
+          <li>
+            <strong>That the archives are a fair sample.</strong> People choose what to
+            record and what to upload. Unlike the accents, this has not yet had a
+            separate pass told to break it.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="leads">
+        <h2>Leads</h2>
+        <p class="section-lede">
+          Each of these was measured once with controls, or twice with a catch. Each
+          card ends with the catch.
+        </p>
+        <dl class="split">
+          <div class="split-item finding-card" id="voice">
+            <dt>
+              <span class="split-status">Whose voice · {{finding.voice.right}} of {{finding.voice.of}}</span>
+              A crow has a voice of its own
+            </dt>
+            <dd>
+              One <a href="https://xeno-canto.org/">Xeno-canto</a> recordist knows their
+              local Hooded Crows by name and notes which bird is calling. Trained on some
+              days and tested on others, a model told two partners apart in
+              {{finding.voice.right}} of {{finding.voice.of}} recordings of one bird
+              calling alone. The two are a male and a female, so part of this may be sex
+              and not the individual. Between birds of the same sex it was much weaker,
+              and telling apart crows nobody has named is still out of reach.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="rattle">
+            <dt>
+              <span class="split-status">Kind of call · {{finding.rattle.share}}</span>
+              The rattle is its own call
+            </dt>
+            <dd>
+              The rattle is a dry burst of clicks, nothing like a caw. A finder trained
+              only on American Crow rattles picked the Hooded Crow recording described as
+              holding one {{finding.rattle.share}} of the time, against recordings
+              matched on date, place, recorder and length. A short falling note came
+              straight after in {{finding.rattle.fall}} of {{finding.rattle.fall.of}}
+              rattles, and two rattles in one recording clicked at nearly the same rate
+              in {{finding.rattle.pulse}} of {{finding.rattle.pulse.of}}. Finding a call
+              is not knowing what it is for.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="begging">
+            <dt>
+              <span class="split-status">Kind of call · {{finding.beg.dates}} of {{finding.beg.dates.of}} days</span>
+              Begging sounds like begging
+            </dt>
+            <dd>
+              A begging finder trained on American Crows was pointed at one recordist's
+              Hooded Crows. On {{finding.beg.dates}} of the {{finding.beg.dates.of}} days
+              with both, it scored the begging recordings above the foraging ones. Young
+              birds do most of the begging, so part of this is the sound of a young crow,
+              and it says nothing about whether the begging worked.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="fast-starts">
+            <dt>
+              <span class="split-status">Rhythm · {{finding.open.fast}} against {{finding.open.slow}}</span>
+              Fast starts run longer
+            </dt>
+            <dd>
+              Among runs that reached three caws, those that opened under 0.4 seconds
+              apart went on to a fourth {{finding.open.fast}} of the time. Those that
+              opened 0.7 seconds apart or more did {{finding.open.slow}} of the time. It
+              looks like planning and probably is not. A crow with the same chance of
+              stopping every second would do the same, because a fast caller fits more
+              caws in before it stops.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="crowd">
+            <dt>
+              <span class="split-status">What is going on · {{finding.crowd.share}}</span>
+              One crow or several
+            </dt>
+            <dd>
+              On clips somebody labelled by hand, a model put the clip with several crows
+              above the clip with one about {{finding.crowd.share}} of the time,
+              comparing only clips of the same kind of call. It is one or more, not a
+              head count. It matters because a busier recording can otherwise pass for a
+              more urgent one.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="flight">
+            <dt>
+              <span class="split-status">What is going on · {{finding.flight.share}}</span>
+              Flying or perched
+            </dt>
+            <dd>
+              A rule was fixed in advance and then shown recordings it had never met,
+              each noted by its recordist as a crow in flight or a crow perched. It
+              ranked the flying crow's recording higher {{finding.flight.share}} of the
+              time. A separate pass reproduced that and found distance explains about a
+              third of it: a bird in the air is usually further off, and treble fades
+              with distance. The recordings differ. Whether the crow changes its voice in
+              flight is not shown.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="hints">
+        <h2>Hints</h2>
+        <dl class="split">
+          <div class="split-item finding-card" id="alarm">
+            <dt>
+              <span class="split-status">Rhythm · two recordings</span>
+              Alarm caws come faster
+            </dt>
+            <dd>
+              In one of my own recordings, which the classifier heard as alarm calls,
+              the caws came {{finding.alarm.fast}} seconds apart. In another, which it
+              heard as ordinary calls, they came {{finding.alarm.slow}} seconds apart.
+              Two recordings, at different distances, and the labels are the
+              classifier's. If fast means urgent, the slowing above could be urgency
+              draining away. Nothing here tests that yet.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="pairs">
+            <dt>
+              <span class="split-status">What is going on · {{finding.pair.right}} of {{finding.pair.of}}</span>
+              In a pair, one bird answers fast
+            </dt>
+            <dd>
+              Among the same named Hooded Crows, some pairs have a bird that tends to
+              come in quickly after its partner. Guessing which one from the pair's other
+              days was right for {{finding.pair.right}} of {{finding.pair.of}} quick
+              switches. Guessing from earlier days only, as a forecast would have to, it
+              was {{finding.pair.earlier}} of {{finding.pair.earlier.of}}. It rests on a
+              few pairs.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="not-found">
+        <h2>Looked for, and not found</h2>
+        <p class="section-lede">
+          These are the things people most want a translator to find. Each was tested
+          and did not turn up. That is not the same as showing it is not there.
+        </p>
+        <ul class="honest-list">
+          <li>
+            <strong>A call that means food.</strong> Every sign of one went away once the
+            number of crows, the distance to the microphone and the background were
+            accounted for.
+          </li>
+          <li>
+            <strong>A call that brings another crow.</strong> In videos of crows, no
+            call was reliably followed by another crow arriving.
+          </li>
+          <li>
+            <strong>A name for a predator.</strong> Owl and hawk recordings differ, but
+            the difference weakens once perched birds are compared with perched birds.
+          </li>
+          <li>
+            <strong>Other crows reacting.</strong> Crows in view did not visibly move
+            more after a call, in a test too blunt to see an ordinary reaction.
+          </li>
+          <li>
+            <strong>Other birds going quiet.</strong> Songbirds sang as much in the
+            seconds after crows called as in the seconds before.
+          </li>
+          <li>
+            <strong>Counting.</strong> Nothing shows a crow choosing how many caws to
+            give before it starts.
+          </li>
+          <li>
+            <strong>Partners matching tempo.</strong> A replying crow's pace was no closer
+            to its partner's than replies from other days were.
+          </li>
+        </ul>
+
+        <h3 class="subhead">How to read all of this</h3>
+        <p class="section-lede">
+          Nearly everything above comes from recordings other people made for other
+          reasons, read by programs. They are regularities, the things a translator
+          would have to get right before it could say anything. None of them is a
+          meaning. The next step for each is the same: a second pass told to break it,
+          and then crows I can watch while they call.
+        </p>
+      </section>
+      <section class="section section-cta subpage-next">
+        <h2>Where next</h2>
+        <div class="subpage-links">
+          <a class="button" href="./crows.html">The murder</a>
+          <a class="button" href="./app.html">The app</a>
+          <a class="button" href="./cawscout.html">CawScout</a>
+          <a class="button" href="./cawdex.html">CawDex</a>
+          <a class="button" href="./accents.html">Accents</a>
+          <a class="button" href="./crowgpt.html">Talk to it</a>
+          <a class="button" href="./scan.html">Scan a crow</a>
+        </div>
+        <p class="section-lede section-lede-after">
+          Have corvids nearby? <a href="./#request">Ask for the field app</a>, or read
+          <a href="./#collab">how to collaborate</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark">
+            <img
+              class="wordmark-icon"
+              src="./src/assets/icon-180.png"
+              alt=""
+              width="180"
+              height="180"
+            /><span><span class="caw">Crow</span>GPT</span>
+          </p>
+          <p class="footer-note">
+            One person, a murder of backyard crows, and a translator under construction.
+          </p>
+          <p class="footer-note">
+            Built by Ben Faerber.
+          </p>
+          <p class="footer-note footer-links">
+            <a class="icon-link" href="https://github.com/benfaerber/crowgpt"
+               title="Source on GitHub" aria-label="Source on GitHub"><svg class="icon-github" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <a class="icon-link" href="https://huggingface.co/faerber/crowgpt"
+               title="Weights on Hugging Face" aria-label="Weights on Hugging Face"><img class="icon-hf" src="./src/assets/hf-logo.svg" alt="" width="95" height="88" /></a>
+            <span>·</span>
+            <a href="https://github.com/benfaerber">Ben on GitHub</a>
+            <span>·</span>
+            <a href="https://benfaerber.github.io">What the Functor?</a>
+          </p>
+        </div>
+        <div>
+          <h3>Owed</h3>
+          <p class="footer-note">
+            The single biggest result here is not ours. It came from
+            <a href="https://github.com/CrowCall/crow-tools">crow-tools</a> (MIT, ©
+            OpenShot Studios / owlmaddie) and the several thousand seconds of crow
+            somebody hand-reviewed, one second at a time.
+          </p>
+        </div>
+        <div>
+          <h3>Audio</h3>
+          <p class="footer-note">
+            Recordings from <a href="https://xeno-canto.org/">Xeno-canto</a>, shared by
+            its recordists under Creative Commons licences.
+            <a href="./credits.html">All {{credits.recordings}} of them are credited by name and ID</a>, and
+            CrowGPT learned from every one.
+          </p>
+        </div>
+      </div>
+      <p class="footer-legal">Photographs of the Poe family, Salt Lake City.</p>
+    </footer>
+  </body>
+</html>

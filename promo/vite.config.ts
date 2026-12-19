@@ -110,6 +110,9 @@ export default defineConfig({
         // The first finding about crows rather than about the models: a
         // regional accent, with its map.
         accents: resolve(__dirname, "accents.html"),
+        // Everything the recordings have shown so far on one page, sorted by
+        // how hard each finding has been checked.
+        findings: resolve(__dirname, "findings.html"),
       },
     },
   },

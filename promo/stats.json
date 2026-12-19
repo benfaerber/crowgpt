@@ -723,6 +723,272 @@
       "text": "81%",
       "about": "Share of the East's calls on which the pitch meter and the spacing shown by the call's own spectrum agree within 12%",
       "source": "experiments/0345-regional-raspiness/coasthumps.json · calls, East, both archives (0.810 of 46,158 calls); checked by tools/build_accents.py"
+    },
+    "finding.slow.share": {
+      "value": 68,
+      "text": "68%",
+      "about": "Share of American Crow runs of four or more caws whose last interval is longer than the one before it, one average per recordist",
+      "source": "experiments/0141-caw-timing/results.json · test, american-crow, onset_last_longer (0.680, 95% interval 0.649 to 0.711); checked by tools/check_findings.py"
+    },
+    "finding.slow.runs": {
+      "value": 2773,
+      "text": "2,773",
+      "about": "Runs behind finding.slow.share",
+      "source": "experiments/0141-caw-timing/results.json · the same entry, rows; checked by tools/check_findings.py"
+    },
+    "finding.slow.people": {
+      "value": 519,
+      "text": "519",
+      "about": "Recordists behind finding.slow.share",
+      "source": "experiments/0141-caw-timing/results.json · the same entry, n; checked by tools/check_findings.py"
+    },
+    "finding.slow.again": {
+      "value": 64,
+      "text": "64%",
+      "about": "The same share by a second call finder written separately, on 20-second excerpts",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · last_against_previous (0.643, 0.627 to 0.659; archive A 0.646, B 0.637); checked by tools/check_findings.py"
+    },
+    "finding.slow.again.runs": {
+      "value": 8987,
+      "text": "8,987",
+      "about": "Runs behind finding.slow.again",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · last_against_previous, runs; checked by tools/check_findings.py"
+    },
+    "finding.slow.again.people": {
+      "value": 2231,
+      "text": "2,231",
+      "about": "Recordists behind finding.slow.again",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · last_against_previous, recordists; checked by tools/check_findings.py"
+    },
+    "finding.slow.intervals": {
+      "value": [
+        469,
+        494,
+        523,
+        544,
+        560
+      ],
+      "text": "469, 494, 523, 544 and 560",
+      "about": "Average milliseconds between one caw starting and the next, through runs of exactly six caws, by the first call finder",
+      "source": "experiments/0145-where-do-calls-slow/results.json · american, profiles, 6; checked by tools/check_findings.py"
+    },
+    "finding.slow.intervals.runs": {
+      "value": 375,
+      "text": "375",
+      "about": "Six-caw runs behind finding.slow.intervals",
+      "source": "experiments/0145-where-do-calls-slow/results.json · american, profiles, 6, n; checked by tools/check_findings.py"
+    },
+    "finding.slow.again.intervals": {
+      "value": [
+        491,
+        496,
+        502,
+        512,
+        526
+      ],
+      "text": "491, 496, 502, 512 and 526",
+      "about": "The first five intervals of runs of six or more caws, by the second call finder",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · first_five_intervals; checked by tools/check_findings.py"
+    },
+    "finding.slow.again.intervals.runs": {
+      "value": 4239,
+      "text": "4,239",
+      "about": "Runs behind finding.slow.again.intervals",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · first_five_intervals, runs; checked by tools/check_findings.py"
+    },
+    "finding.slow.step": {
+      "value": 23,
+      "text": "23",
+      "about": "Milliseconds added to the interval at each step through a run, by the first call finder",
+      "source": "experiments/0148-why-do-caws-slow/results.json · test, all, interval (22.6, 18.1 to 27.1); checked by tools/check_findings.py"
+    },
+    "finding.slow.step.gap": {
+      "value": 29,
+      "text": "29",
+      "about": "How much of that step is the silence after a caw growing",
+      "source": "experiments/0148-why-do-caws-slow/results.json · test, all, gap (28.6, 25.3 to 32.0); checked by tools/check_findings.py"
+    },
+    "finding.slow.step.caw": {
+      "value": 6,
+      "text": "6",
+      "about": "Milliseconds the caw itself shortens by at each step",
+      "source": "experiments/0148-why-do-caws-slow/results.json · test, all, duration (−6.0, −9.2 to −2.8); checked by tools/check_findings.py"
+    },
+    "finding.slow.step.again": {
+      "value": 9,
+      "text": "9",
+      "about": "Milliseconds added per step by the second call finder, which is why the page calls the size unsettled",
+      "source": "experiments/0347-do-caws-slow-by-a-second-detector/results.json · first_five_intervals, ms_added_per_step (8.8, 6.3 to 11.3); checked by tools/check_findings.py"
+    },
+    "finding.slow.reset.first": {
+      "value": 468,
+      "text": "468",
+      "about": "Average first interval of a run that is followed by another run in the same recording",
+      "source": "experiments/0162-tempo-reset/results.json · test, main, means (931 pairs of runs, 203 recordists); checked by tools/check_findings.py"
+    },
+    "finding.slow.reset.last": {
+      "value": 539,
+      "text": "539",
+      "about": "Average last interval of that run",
+      "source": "experiments/0162-tempo-reset/results.json · the same entry; checked by tools/check_findings.py"
+    },
+    "finding.slow.reset.next": {
+      "value": 470,
+      "text": "470",
+      "about": "Average first interval of the run after it",
+      "source": "experiments/0162-tempo-reset/results.json · the same entry; checked by tools/check_findings.py"
+    },
+    "finding.slow.reset.share": {
+      "value": 75,
+      "text": "75%",
+      "about": "Share of consecutive runs where the second opens faster than the first ended",
+      "source": "experiments/0162-tempo-reset/check.json · test, drop_rate (0.748, 0.702 to 0.792); checked by tools/check_findings.py"
+    },
+    "finding.slow.species": {
+      "value": 11,
+      "text": "11",
+      "about": "Other crow and raven species, of those with five or more recordists, whose runs also lean towards a longer last interval",
+      "source": "experiments/0171-slowing-across-species/results.json · additional_all, the entry for five or more recordists. A count of directions, not twelve separate tests; checked by tools/check_findings.py"
+    },
+    "finding.slow.species.of": {
+      "value": 12,
+      "text": "12",
+      "about": "Species that count was taken over",
+      "source": "experiments/0171-slowing-across-species/results.json · the same entry; checked by tools/check_findings.py"
+    },
+    "finding.open.fast": {
+      "value": 82,
+      "text": "82%",
+      "about": "Of runs that open with caws under 0.4 seconds apart and reach three caws, the share that go on to a fourth",
+      "source": "experiments/0149-stop-by-time-or-count/results.json · test, 3, strata, under 400 ms (1,290 runs); checked by tools/check_findings.py"
+    },
+    "finding.open.slow": {
+      "value": 48,
+      "text": "48%",
+      "about": "The same share for runs that open 0.7 seconds apart or more",
+      "source": "experiments/0149-stop-by-time-or-count/results.json · test, 3, strata, 700 ms and over (502 runs); checked by tools/check_findings.py"
+    },
+    "finding.voice.right": {
+      "value": 95,
+      "text": "95",
+      "about": "Recordings of one of two named Hooded Crow partners calling alone that a voice model assigned to the right bird, on dates it never trained on",
+      "source": "experiments/0180-unseen-named-calls/results.json · scores, spectrum, correct (48 and 47; balanced accuracy 0.819); checked by tools/check_findings.py"
+    },
+    "finding.voice.of": {
+      "value": 116,
+      "text": "116",
+      "about": "Recordings in that test",
+      "source": "experiments/0180-unseen-named-calls/results.json · test; checked by tools/check_findings.py"
+    },
+    "finding.rattle.share": {
+      "value": 95,
+      "text": "95%",
+      "about": "How often a rattle finder trained only on American Crows ranks a Hooded Crow recording described as holding a rattle above one matched on date, site, recorder and length",
+      "source": "experiments/0213-rattle-transfer/results.json · main, score (0.952, 0.889 to 0.988); checked by tools/check_findings.py"
+    },
+    "finding.rattle.fall": {
+      "value": 25,
+      "text": "25",
+      "about": "Rattles with a falling note straight after them",
+      "source": "experiments/0215-finding-the-suffix/results.json · main, after_yes (one had it before); checked by tools/check_findings.py"
+    },
+    "finding.rattle.fall.of": {
+      "value": 41,
+      "text": "41",
+      "about": "Rattles with enough sound on both sides to look",
+      "source": "experiments/0215-finding-the-suffix/results.json · main, primary, n; checked by tools/check_findings.py"
+    },
+    "finding.rattle.pulse": {
+      "value": 41,
+      "text": "41",
+      "about": "Recordings with two separate rattles whose pulse rates are within 10% of each other",
+      "source": "experiments/0249-beyond-regular-rattles/results.json · pairs, all (shuffling the pairs across recordings predicts 13.1); checked by tools/check_findings.py"
+    },
+    "finding.rattle.pulse.of": {
+      "value": 50,
+      "text": "50",
+      "about": "Recordings with two separate clear rattles",
+      "source": "experiments/0249-beyond-regular-rattles/results.json · pairs, all, n; checked by tools/check_findings.py"
+    },
+    "finding.beg.dates": {
+      "value": 9,
+      "text": "9",
+      "about": "Dates on which a begging finder trained on American Crows scored one recordist's Hooded Crow begging above their foraging",
+      "source": "experiments/0142-begging-or-foraging/results.json · request, raw (7 of 8 after matching recorder and site); checked by tools/check_findings.py"
+    },
+    "finding.beg.dates.of": {
+      "value": 10,
+      "text": "10",
+      "about": "Dates with both begging and foraging recordings",
+      "source": "experiments/0142-begging-or-foraging/results.json · request, raw, paired_dates; checked by tools/check_findings.py"
+    },
+    "finding.crowd.share": {
+      "value": 85,
+      "text": "85%",
+      "about": "How often a clip of several crows is ranked above a clip of one crow making the same kind of call, on hand-labelled American Crow clips",
+      "source": "experiments/0112-does-crowgpt-hear-what-birdnet-misses/results.json · S3_crowd_inside_type, crowgpt_b4 (0.845, 0.804 to 0.875; 2,479 clips); checked by tools/check_findings.py"
+    },
+    "finding.flight.share": {
+      "value": 72,
+      "text": "72%",
+      "about": "How often a rule fixed in advance ranks a flying crow's recording above a perched crow's, on recordings it had never met",
+      "source": "experiments/0327-fresh-witnesses/results.json · primary (0.722, 0.604 to 0.846; 121 recordists). Audited: distance explains about a third of it; checked by tools/check_findings.py"
+    },
+    "finding.pair.right": {
+      "value": 23,
+      "text": "23",
+      "about": "Quick switches between two known Hooded Crows where the order was guessed right from the pair's other dates",
+      "source": "experiments/0262-repeatable-handoffs/results.json · original, held_out, quick; checked by tools/check_findings.py"
+    },
+    "finding.pair.of": {
+      "value": 26,
+      "text": "26",
+      "about": "Quick switches in that test",
+      "source": "experiments/0262-repeatable-handoffs/results.json · the same entry; checked by tools/check_findings.py"
+    },
+    "finding.pair.earlier": {
+      "value": 17,
+      "text": "17",
+      "about": "The same guess made from earlier dates only",
+      "source": "experiments/0262-repeatable-handoffs/results.json · original, earlier, quick; checked by tools/check_findings.py"
+    },
+    "finding.pair.earlier.of": {
+      "value": 25,
+      "text": "25",
+      "about": "Quick switches in that stricter test",
+      "source": "experiments/0262-repeatable-handoffs/results.json · the same entry; checked by tools/check_findings.py"
+    },
+    "finding.clip.onsets": {
+      "value": [
+        0,
+        550,
+        1110,
+        1720,
+        2390,
+        3010,
+        3980
+      ],
+      "text": "0.55, 0.56, 0.61, 0.67, 0.62 and 0.97",
+      "about": "When each caw starts in the Salt Lake City clip this site already plays, in milliseconds from the first. The text is the gaps in seconds",
+      "source": "measured by promo/tools/check_findings.py on promo/src/assets/calls/call.mp3: 500 to 4,000 Hz, 10 ms frames, a caw is 12 dB over the quiet level for 50 ms or more; checked by tools/check_findings.py"
+    },
+    "finding.alarm.fast": {
+      "value": 0.48,
+      "text": "0.48",
+      "about": "Seconds between alarm caws in one of my own kept recordings",
+      "source": "experiments/0003-alarm-call-vs-call/README.md · capture 88, within-bout spacing. Typed by hand: one recording"
+    },
+    "finding.alarm.slow": {
+      "value": 0.77,
+      "text": "0.77",
+      "about": "Seconds between ordinary caws in another of my own kept recordings",
+      "source": "experiments/0003-alarm-call-vs-call/README.md · capture 69, within-bout spacing. Typed by hand: one recording"
+    },
+    "finding.clip.lead": {
+      "value": 190,
+      "text": "190",
+      "about": "Milliseconds into the Salt Lake City clip at which its first caw starts, so the drawn run keeps time with the sound",
+      "source": "measured by promo/tools/check_findings.py on promo/src/assets/calls/call.mp3; checked by tools/check_findings.py"
     }
   }
 }

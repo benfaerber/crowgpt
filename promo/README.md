@@ -271,6 +271,52 @@ Things the page is careful about, which an edit should keep:
 The map and its data load from `src/accents-page.ts`, a script only this page
 includes, so the other pages do not carry the coastlines.
 
+## Findings
+
+`findings.html` is everything the recordings have shown about crows on one
+page: ten findings, sorted by how hard each has been checked. **Holds up** is
+the accents and the slowing of caws within a run (found by one call finder in
+0141, 0145, 0148 and 0162, and again by a second in 0347). **Leads** were
+measured once with controls, or twice with a catch. **Hints** rest on a
+handful of recordings. Under them is what was looked for and not found, which
+the page owes its readers as much as the rest.
+
+The tier is the claim. Moving a finding up a tier needs the second look to
+have happened: a separate pass told to break it, the way the accents had.
+The slowing has a second call finder behind it and no such pass yet, and the
+page says so in "What the slowing does not show". Take that sentence out when
+the pass has been done, not before.
+
+Every number is a `finding.*` entry in `stats.json`, typed by hand, with the
+result file it came from in its `source`. `make findings` runs
+`tools/check_findings.py`, which reads each one back out of that file and
+exits 1 if a value has drifted or its printed text no longer matches its
+value. Most of the leads come from experiments 0132 to 0278, a block that is
+on this machine and was never committed, so on another machine those figures
+come back `unchecked` and nothing fails. The two alarm figures are from a
+README table (0003) and cannot be checked at all.
+
+Three things to know before changing it:
+
+- The rows of the board are **in the HTML**, numbers and all.
+  `src/finding-board.ts` only adds the pills that light up one kind of
+  finding and the crow that flies to the pressed pill. The window is the
+  Accents map's, classes and all (`accent-window`, `accent-sky`,
+  `accent-crow`), so a change to those is a change to both pages.
+- The figure of a run (`src/run-figure.ts`) draws three runs to one clock from
+  `stats.json`: the two call finders' averages, and the Salt Lake City clip
+  the site already plays, whose caw times `check_findings.py` measures itself.
+  That clip is there to be listened to and the note under it says one
+  recording is not evidence. The two averages disagree about how big the
+  slowing is, which is why both are drawn.
+- Nothing on the page comes from other studies' recordings, and nothing names
+  a source besides Xeno-canto. Results about other animals stay off it.
+
+On the front page **Findings** took the Accents link's place in the hero's
+navigation, because that row has no room for one more; Accents is linked from
+the teaser under "Where it is today" and from Findings. The other pages carry
+both.
+
 ## Scan
 
 `scan.html` takes a visitor's photo, recording or video and shows what the

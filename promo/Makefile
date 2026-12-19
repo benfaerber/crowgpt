@@ -1,4 +1,4 @@
-.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits accents traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
+.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits accents findings traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
 
 # node/npm are nvm lazy-load *zsh functions*, so they don't exist in make's
 # /bin/sh. Resolve nvm's default version and put it first on PATH, the same way
@@ -24,6 +24,7 @@ help:
 	@echo "  make stats-check  Report stale figures without writing (exit 1 if any)"
 	@echo "  make credits      Rebuild public/credits.json from the corpus"
 	@echo "  make accents      Rebuild the Accents page's map and its six example clips from experiments 0326 to 0346, and check its figures"
+	@echo "  make findings     Check the Findings page's figures against the experiments they came from (exit 1 if one drifted)"
 	@echo "  make traffic      Last week of crowgpt.org traffic from Cloudflare, humans split from bots"
 	@echo "  make video        Render the 3D film as a 540p draft into data/video (needs Blender 4.5 LTS)"
 	@echo "  make video-final  The same film at 1080p"
@@ -92,6 +93,11 @@ accents:
 	ffmpeg -loglevel error -y -i src/assets/calls/call.mp3 \
 		-af "asetrate=44100*$(ACCENT_RATIO),aresample=44100,atempo=1/$(ACCENT_RATIO)" \
 		-ac 1 -b:a 96k $(ACCENT_CLIP)
+
+# The Findings page's figures are typed into stats.json by hand. This reads each
+# one back out of the experiment it came from and fails if any has drifted.
+findings:
+	$(CROWGPT_PYTHON) tools/check_findings.py
 
 # Who visited. Needs CLOUDFLARE_API_TOKEN in fieldserver/instance/secrets.env;
 # eight days of retention on the free plan, so pull within a week of a push.
