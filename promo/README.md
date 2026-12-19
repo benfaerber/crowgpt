@@ -188,13 +188,16 @@ The map's third layer and the section under "A model hears more than I
 measure" are experiments 0349 (West or East from BirdNET's fingerprint of a
 recording's calls, audited) and 0621 (whether a map drawn from that
 fingerprint repeats better than the pitch map, not audited, and the page says
-so).
+so). The three layers that break the model's one dial down, and "The West is
+three voices, not one", are experiment 0623; its audit was started on
+2026-12-19 and the page says this part has had no second pass.
 
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
 (coastlines, one row per 105 km hexagon with its pitch, its roughness and the
 place it belongs to, each place's pitch range and where its label sits) from
 0331's cached measurements, 0344's six-piece map, 0345's roughness map and
-0621's chance of West for each recording (`western.py` there), and
+0621's chance of West for each recording (`western.py` there) and 0623's
+chance of each of six regions (`regionchances.py` there), and
 remakes the one clip the page made itself: the hero caw raised by the size of
 the gap, so a visitor can hear how small it is. The page's own figures are
 hand-typed `accent.*` entries in `stats.json`, and the exporter exits 1 if any
@@ -206,11 +209,16 @@ hexagon lights up its place, pressing a name keeps it lit, and the crow on the
 wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
 phone width, where the names stack under the map, and does not move at all
 under reduced motion). Three pills above the map switch it between pitch,
-roughness and a model's guess. A layer (`src/accent-layers.ts`) is everything that changes with
+roughness and a model's guesses. The Model pill holds four layers, chosen
+between on a second row that only shows under it: West or East, California,
+Interior West and Northwest coast (`GROUPS` in `src/accent-layers.ts`; the
+map remembers which one was last on). A layer (`src/accent-layers.ts`) is everything that changes with
 the switch: the hexagons' colours, the words for a value, the scale's labels,
 the heading, and one line under the scale saying what not to take from it.
 Every layer uses the same two colours, low, rough and western at one end, so
-the West is one colour throughout and nothing else on the page is recoloured. A layer can also doubt a place, which draws
+the West is one colour throughout and nothing else on the page is recoloured.
+The three region layers are magnitudes and not polarities, so they run in the
+West's one colour up from the neutral middle, and the scale bar follows. A layer can also doubt a place, which draws
 its hexagons striped: the pitch layer doubts the Northwest coast.
 
 Pressing a place also plays a crow recorded there (`src/accent-voices.ts`):
@@ -274,6 +282,17 @@ Things the page is careful about, which an edit should keep:
 - The "steadier map" figures are for **the fingerprint's first pattern, not
   the layer drawn**. The two agree at 0.87 and the page calls them close. Do
   not caption the patterns inside a side until they have names.
+- The three region layers are **chances from a six-region model, by models
+  that never heard the recordist**, not the state: California is its own
+  region. The line under the scale says they have not been checked a second
+  time and what a coin would give. They are weaker evidence than the West or
+  East layer, and the section says in which two ways.
+- There are **no layers for the Midwest, the South or the Northeast**. 0623
+  found them nearly one voice by distance; their maps are three shades of one
+  East. Do not add them to fill the row.
+- "Not a mixture of California and the East" is **a statement about region
+  averages in the fingerprint**, not about any crow. Do not turn it into a
+  count of dialects: six regions drawn by hand can show five dials at most.
 - The Fish Crow figure is the audited one, about half a semitone. The page
   does **not say Fish Crows measure lower**: the meter reads a third of them
   high.

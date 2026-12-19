@@ -91,8 +91,42 @@ test("the accents map shows a model's guess as a third layer", async ({ page }) 
   await expect(page.locator(".accent-tip")).toContainText("chance of West");
 
   await page.locator("#accent-map-toggle").click();
-  await expect(page.locator("#accent-map-table table").last().locator("thead th")).toHaveCount(6);
+  await expect(page.locator("#accent-map-table table").last().locator("thead th")).toHaveCount(9);
   await expect(page.locator("#model h2")).toBeVisible();
+});
+
+test("the model layer breaks the West into three regions on a second row", async ({ page }) => {
+  await page.goto("/accents.html");
+  const finer = page.locator(".accent-sublayer");
+  const title = page.locator("#accent-sky-title");
+  const coast = page.locator('.accent-place[data-place="coast"]');
+  await expect(page.locator(".accent-sublayers")).toBeHidden();
+
+  await page.locator('.accent-layer[data-layer="model"]').click();
+  await expect(finer).toHaveCount(4);
+  await expect(page.locator('.accent-sublayer[data-sublayer="west"]')).toHaveAttribute("aria-pressed", "true");
+
+  await page.locator('.accent-sublayer[data-sublayer="california"]').click();
+  await expect(title).toHaveText("Where crows sound like California to a model");
+  const california = await page.locator(".accent-hex").first().getAttribute("style");
+
+  await page.locator('.accent-sublayer[data-sublayer="coast"]').click();
+  await expect(page.locator('.accent-layer[data-layer="model"]')).toHaveAttribute("aria-pressed", "true");
+  await expect(title).toHaveText("Where crows sound like the Northwest coast to a model");
+  await expect(coast).toContainText("% Northwest coast");
+  await page.locator(".accent-hex").first().hover();
+  await expect(page.locator(".accent-tip")).toContainText("chance of the Northwest coast");
+  await page.mouse.move(0, 0);
+  await expect(page.locator(".accent-scale-bar-rising")).toBeVisible();
+  await expect(page.locator(".accent-scale-tick").last()).toContainText("50% or more");
+  await expect(page.locator("#accent-caution")).toContainText("17%");
+  expect(await page.locator(".accent-hex").first().getAttribute("style")).not.toBe(california);
+
+  await page.locator('.accent-layer[data-layer="pitch"]').click();
+  await expect(page.locator(".accent-sublayers")).toBeHidden();
+  await page.locator('.accent-layer[data-layer="model"]').click();
+  await expect(page.locator('.accent-sublayer[data-sublayer="coast"]')).toHaveAttribute("aria-pressed", "true");
+  await expect(title).toHaveText("Where crows sound like the Northwest coast to a model");
 });
 
 test("the pitch layer marks the Northwest coast as not settled, and roughness does not", async ({ page }) => {

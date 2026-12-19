@@ -34,6 +34,10 @@ export interface Place {
   rasp: number;
   /** The chance of West, from 0 to 1, a model gives this place's recordings. */
   west: number;
+  /** The chance, from 0 to 1, a six-region model gives each of three western regions. */
+  california: number;
+  interior: number;
+  coast: number;
   x: number;
   y: number;
   clip: Clip;
@@ -46,6 +50,9 @@ export interface Hexagon {
   shift: number;
   rasp: number;
   west: number;
+  california: number;
+  interior: number;
+  coast: number;
   people: number;
   place: string;
   where: string;
@@ -118,6 +125,14 @@ export function westColour(chance: number): string {
 
 export function westWords(chance: number): string {
   return `${Math.round(chance * 100)}% chance of West`;
+}
+
+/** The chance of one region at which a hexagon reaches full colour. A coin among six regions is 17%. */
+export const LIKE_FULL = 0.5;
+
+/** How much a place sounds like one western region: a magnitude, so one hue, the West's, from the neutral middle. */
+export function likeColour(chance: number): string {
+  return poled(-chance / LIKE_FULL);
 }
 
 function poled(share: number): string {

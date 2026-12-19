@@ -3963,10 +3963,58 @@ audio.scan-media {
   margin-bottom: 0.9rem;
 }
 
-/* Which measure the map shows: two of the pills the tables are opened with. */
+/* Which measure the map shows: the pills the tables are opened with, and under
+   a pill that holds several layers, a second row to choose between them. */
 .accent-layers {
   display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.accent-layer-row,
+.accent-sublayers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.4rem;
+}
+
+.accent-sublayers[hidden] {
+  display: none;
+}
+
+.accent-sublayers-asks {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-right: 0.15rem;
+}
+
+.accent-sublayer {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 0.22rem 0.7rem;
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.accent-sublayer:hover {
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+}
+
+.accent-sublayer[aria-pressed="true"] {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+}
+
+.accent-sublayer:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .accent-layer {
@@ -4032,6 +4080,12 @@ audio.scan-media {
     var(--accent-mid),
     var(--accent-high)
   );
+}
+
+/* A layer that is a magnitude and not a polarity: one hue, from the neutral
+   middle up to the West's colour. */
+.accent-scale-bar-rising {
+  background: linear-gradient(in oklab to right, var(--accent-mid), var(--accent-low));
 }
 
 .accent-scale-ticks {

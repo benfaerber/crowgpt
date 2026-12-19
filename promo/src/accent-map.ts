@@ -12,7 +12,7 @@
  * map, then the arrow keys) and in the table behind the toggle.
  */
 
-import { LAYERS, Layer } from "./accent-layers";
+import { GROUPS, LAYERS, Layer, LayerGroup } from "./accent-layers";
 import { ClipCredit, PlaceVoices } from "./accent-voices";
 import { ACCENTS, Hexagon, Place, grouped } from "./accents";
 import { el } from "./dom";
@@ -74,6 +74,9 @@ export class AccentMap {
   private readonly swatches = new Map<string, HTMLElement>();
   private readonly notes = new Map<string, HTMLElement>();
   private readonly choices = new Map<string, HTMLButtonElement>();
+  private readonly finer = new Map<string, HTMLButtonElement>();
+  private readonly remembered = new Map<string, Layer>();
+  private readonly finerRow = el("div", { className: "accent-sublayers", attrs: { role: "group" } });
   private layer: Layer = LAYERS[0];
   private readonly tip = el("div", { className: "accent-tip", attrs: { role: "status" } });
   private readonly ring = shape("polygon", { class: "accent-ring" });
@@ -108,24 +111,51 @@ export class AccentMap {
 
   private renderSwitch(): void {
     if (!this.switcher) return;
-    for (const layer of LAYERS) {
+    for (const group of GROUPS) {
       const choice = el("button", {
         className: "accent-layer",
+        text: group.label,
+        attrs: { type: "button", "aria-pressed": "false", "data-layer": group.key },
+      }) as HTMLButtonElement;
+      choice.addEventListener("click", () => this.choose(this.remembered.get(group.key) ?? group.layers[0]));
+      this.choices.set(group.key, choice);
+    }
+    const row = el("div", { className: "accent-layer-row" }, ...this.choices.values());
+    this.switcher.replaceChildren(row, this.finerRow);
+  }
+
+  /** The second row: the layers under the chosen pill, when it has more than one. */
+  private renderFiner(group: LayerGroup): void {
+    this.finer.clear();
+    this.finerRow.hidden = group.layers.length < 2;
+    if (this.finerRow.hidden) return this.finerRow.replaceChildren();
+    this.finerRow.setAttribute("aria-label", `What the ${group.label.toLowerCase()} was asked`);
+    for (const layer of group.layers) {
+      const choice = el("button", {
+        className: "accent-sublayer",
         text: layer.label,
-        attrs: { type: "button", "aria-pressed": "false", "data-layer": layer.key },
+        attrs: { type: "button", "aria-pressed": String(layer === this.layer), "data-sublayer": layer.key },
       }) as HTMLButtonElement;
       choice.addEventListener("click", () => this.choose(layer));
-      this.choices.set(layer.key, choice);
+      this.finer.set(layer.key, choice);
     }
-    this.switcher.replaceChildren(...this.choices.values());
+    this.finerRow.replaceChildren(el("span", { className: "accent-sublayers-asks", text: group.asks }), ...this.finer.values());
   }
 
   /** Repaint everything that depends on which measure the map shows. */
   private choose(layer: Layer): void {
+    const group = GROUPS.find((candidate) => candidate.key === layer.group) ?? GROUPS[0];
+    const moved = this.layer.group !== layer.group || this.finer.size === 0;
     this.layer = layer;
-    if (this.figure) this.figure.dataset.layer = layer.key;
+    this.remembered.set(group.key, layer);
+    if (this.figure) {
+      this.figure.dataset.layer = group.key;
+      this.figure.dataset.sublayer = layer.key;
+    }
     if (this.title) this.title.textContent = layer.title;
-    for (const [key, choice] of this.choices) choice.setAttribute("aria-pressed", String(key === layer.key));
+    for (const [key, choice] of this.choices) choice.setAttribute("aria-pressed", String(key === group.key));
+    if (moved) this.renderFiner(group);
+    for (const [key, choice] of this.finer) choice.setAttribute("aria-pressed", String(key === layer.key));
     this.cells.forEach((cell, index) => {
       const hexagon = this.hexagons[index];
       cell.style.color = layer.colour(hexagon);
@@ -158,7 +188,7 @@ export class AccentMap {
       el("span", { className: `accent-scale-tick ${modifier}`.trim(), text });
     const [low, middle, high] = this.layer.ticks;
     this.scale.replaceChildren(
-      el("span", { className: "accent-scale-bar" }),
+      el("span", { className: `accent-scale-bar${this.layer.rising ? " accent-scale-bar-rising" : ""}` }),
       el(
         "span",
         { className: "accent-scale-ticks" },
@@ -434,7 +464,7 @@ export class AccentMap {
       voiceHead.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const head = el("tr");
-    for (const name of ["Hexagon", "Place", ...LAYERS.map((layer) => layer.label), "Recordists"]) {
+    for (const name of ["Hexagon", "Place", ...LAYERS.map((layer) => layer.column), "Recordists"]) {
       head.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const body = el("tbody");
@@ -462,7 +492,7 @@ export class AccentMap {
         "table",
         {},
         el("caption", {
-          text: `Pitch, roughness and the model's guess on the map, ${this.hexagons.length} hexagons from west to east`,
+          text: `Pitch, roughness and the model's guesses on the map, ${this.hexagons.length} hexagons from west to east`,
         }),
         el("thead", {}, head),
         body,
