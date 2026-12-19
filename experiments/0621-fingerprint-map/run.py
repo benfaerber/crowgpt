@@ -93,12 +93,13 @@ class Study:
         within = np.linalg.svd(residual[shown], full_matrices=False)[2][:KEPT]
         layers |= {f"fingerprint_within_side_{k + 1}": residual @ axis for k, axis in enumerate(within)}
         for name, chance in self.atlas.sounds_western().items():
-            layers[f"sounds_western_{name}"] = sheet.means(chance[:, None], everyone)[0][:, 0]
+            values, having = sheet.means(chance[:, None], everyone)
+            layers[f"sounds_western_{name}"] = np.where(having >= FEWEST, values[:, 0], np.nan)
         return {
             "layers": list(layers),
             "hexagons": [
                 {"q": int(q), "r": int(r), "side": THREE[sheet.side[i]], "voices": int(count[i])}
-                | {name: round(float(values[i]), 4) for name, values in layers.items()}
+                | {name: round(float(values[i]), 4) if np.isfinite(values[i]) else None for name, values in layers.items()}
                 for i, (q, r) in enumerate(sheet.cells)
                 if shown[i]
             ],
@@ -126,6 +127,10 @@ class Verdict:
 
 def main():
     study, results = Study(Run("0621 fingerprint map", STAGES)), {}
+    if "--map" in sys.argv:
+        with study.run.stage("the map"):
+            (HERE / "map.json").write_text(json.dumps(study.chart(), indent=1) + "\n")
+        return
     results["counts"] = study.counts()
     with study.run.stage("redrawing") as stage:
         results["redrawn"] = study.redrawn(stage)

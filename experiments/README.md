@@ -34,6 +34,9 @@ for being one. These are the ones to read first.
   recording's. So place is in the calls, and most of it is not in the pitch
   and roughness we measure. A recording's background alone is worth 62%,
   which is the thing to remember before training anything on whole clips.
+  0621: the fingerprint also draws a better map. Drawn from two halves of
+  the recordists, the pitch map agrees with itself 0.50 and the
+  fingerprint's 0.90, and inside a side 0.39 against 0.61.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.
