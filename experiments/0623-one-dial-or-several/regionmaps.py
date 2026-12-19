@@ -11,15 +11,12 @@ import numpy as np  # noqa: E402
 from matplotlib.collections import LineCollection, PolyCollection  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap, Normalize  # noqa: E402
 
-from dials import HERE, Contest  # noqa: E402  isort: skip
-from fingerprints import ROOT, Heard  # noqa: E402
-from hexvoices import Recordings, region  # noqa: E402
+from regionchances import HERE, ROOT, SIX, SoundsLike  # noqa: E402  isort: skip
+from hexvoices import Recordings  # noqa: E402
 from outlines import Outlines  # noqa: E402
 from places import HEX_KM, Albers  # noqa: E402
-from regionset import Task  # noqa: E402
 from rivals import Smooth  # noqa: E402
 
-SIX = ("California", "Interior West", "Pacific Northwest", "Midwest", "South", "Northeast")
 PAGE = ROOT / "promo" / "src" / "accents.json"
 REACH_KM = 300
 FULL = 0.7
@@ -31,11 +28,8 @@ class RegionChances:
     """Every recording's chance of each region, from models that never heard its recordist, smoothed onto the page's hexagons."""
 
     def __init__(self):
-        clips, at = Heard(), Recordings()
-        if not (at.ids == np.array([r.id for r in clips.table.rows])).all():
-            raise ValueError("0331's recordings no longer line up with 0326's table")
-        task = Task.named("six_regions", SIX, [region(a, b) for a, b in zip(at.lat, at.lng)])
-        chances = Contest(clips.person, task.label, SIX).chances(clips.heard)[-1]
+        at = Recordings()
+        chances = SoundsLike().aligned(at.ids)
         page = json.loads(PAGE.read_text())["hexagons"]
         self.centres = np.array([[h["x"], -h["y"]] for h in page], float)
         voices = at.voices(chances)

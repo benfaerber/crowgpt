@@ -142,10 +142,13 @@ the bars set beforehand it is its own.
   Northwest coast as the most western place and the interior West as partly
   western. Both are something else as well. That is Ben's "French is 70%
   Spanish", and it was right.
-- **The way to break it down is a layer per region**, or one map of which
-  region a place sounds most like. Each is still a chance with a name.
-  `map.json` has them on the page's hexagons. Changing the page is Ben's
-  call.
+- **The way to break it down is a layer per region**, and at Ben's word the
+  same day the Accents page has three: California, Interior West and
+  Northwest coast, on a second row under the Model pill, beside the West or
+  East dial. `regionchances.py` keeps each recording's six chances for the
+  page's builder, and `map.json` has them by hexagon. The page says this
+  part has had no second pass; an audit of this experiment was started when
+  the layers were built.
 - **Inside the East this adds little a map can show.** The three eastern
   regions are told apart better with more dials and are still nearly one
   point.
@@ -156,4 +159,5 @@ the bars set beforehand it is its own.
 
 With `crowgpt/.venv`, at low priority and eight threads: `dialscheck.py`
 (made-up recordings, nine checks), `run.py` (a minute and a half),
-`regionmaps.py <out.png>` for the picture and `map.json`.
+`regionmaps.py <out.png>` for the picture and `map.json`. `regionchances.py`
+is imported by both the picture and `promo/tools/build_accents.py`.
