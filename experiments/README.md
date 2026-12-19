@@ -40,9 +40,11 @@ for being one. These are the ones to read first.
   the recordists, the pitch map agrees with itself 0.50 and the
   fingerprint's 0.90, and inside a side 0.39 against 0.61. Not audited. The
   Accents page shows the model's chance of West as a map layer. 0623: that
-  one dial is not the whole of it. Six regions need three dials, the
-  interior West is not a blend of California and the East, and the
-  Northwest coast is off that line by nearly its whole length. Not audited.
+  one dial is not the whole of it. Six regions need three dials and the
+  interior West is not a blend of California and the East. Audited, and
+  both stand. The Northwest coast is off that line by its whole length from
+  the Columbia north and by a third in Oregon, which was the audit's
+  finding; the page has a layer for each of the three western voices.
   0622 is a count, not a finding: the corpus has enough Carrion Crows to set
   Germany against the UK and not enough to map either.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
