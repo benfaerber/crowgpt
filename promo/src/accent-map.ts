@@ -434,7 +434,7 @@ export class AccentMap {
       voiceHead.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const head = el("tr");
-    for (const name of ["Hexagon", "Place", "Pitch", "Roughness", "Recordists"]) {
+    for (const name of ["Hexagon", "Place", ...LAYERS.map((layer) => layer.label), "Recordists"]) {
       head.append(el("th", { text: name, attrs: { scope: "col" } }));
     }
     const body = el("tbody");
@@ -445,8 +445,7 @@ export class AccentMap {
           {},
           el("th", { text: hexagon.where, attrs: { scope: "row" } }),
           el("td", { text: this.placeName(hexagon) }),
-          el("td", { text: LAYERS[0].reading(hexagon) }),
-          el("td", { text: LAYERS[1].reading(hexagon) }),
+          ...LAYERS.map((layer) => el("td", { text: layer.reading(hexagon) })),
           el("td", { text: grouped(hexagon.people) }),
         ),
       );
@@ -463,7 +462,7 @@ export class AccentMap {
         "table",
         {},
         el("caption", {
-          text: `Pitch and roughness on the map, ${this.hexagons.length} hexagons from west to east`,
+          text: `Pitch, roughness and the model's guess on the map, ${this.hexagons.length} hexagons from west to east`,
         }),
         el("thead", {}, head),
         body,

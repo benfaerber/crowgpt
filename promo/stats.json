@@ -724,6 +724,114 @@
       "about": "Share of the East's calls on which the pitch meter and the spacing shown by the call's own spectrum agree within 12%",
       "source": "experiments/0345-regional-raspiness/coasthumps.json · calls, East, both archives (0.810 of 46,158 calls); checked by tools/build_accents.py"
     },
+    "accent.model.right": {
+      "value": 84,
+      "text": "84%",
+      "about": "How often a model given BirdNET's fingerprint of a recording's clearest calls says West or East correctly, on recordists it never heard; balanced over the two sides, each recordist weighing the same",
+      "source": "experiments/0349-fingerprint-regions/results.json · guesses, west_or_east, fingerprint, one_recording (0.842, 95% interval 0.827 to 0.855); reproduced by the audit in experiments/0349-fingerprint-regions/AUDIT.md; checked by tools/build_accents.py"
+    },
+    "accent.model.measures": {
+      "value": 69,
+      "text": "69%",
+      "about": "The same guess from the seven things measured in each call (pitch, roughness and five more), on the same recordings and folds",
+      "source": "experiments/0349-fingerprint-regions/results.json · guesses, west_or_east, seven_measures, one_recording (0.692); checked by tools/build_accents.py"
+    },
+    "accent.model.leftover": {
+      "value": 81,
+      "text": "81%",
+      "about": "West or East from the fingerprint once everything a straight line can predict of it from the seven measures is taken out",
+      "source": "experiments/0349-fingerprint-regions/results.json · guesses, west_or_east, leftover_fingerprint, one_recording (0.807, 95% interval 0.791 to 0.822); the audit's forest leaves 80.3 to 82.0%; checked by tools/build_accents.py"
+    },
+    "accent.model.unseen": {
+      "value": 83.5,
+      "text": "83.5%",
+      "about": "West or East from one recording when every state or province is scored by a model that heard no recording made there and no recordist who recorded there; this is the model behind the map's third layer",
+      "source": "experiments/0621-fingerprint-map/western.json · west_or_east_from_one_recording_state_left_out (0.835, 95% interval 0.819 to 0.849), the same figure as experiments/0349-fingerprint-regions/exploratory.json · places_never_seen; checked by tools/build_accents.py"
+    },
+    "accent.model.travellers": {
+      "value": 85,
+      "text": "85",
+      "about": "Recordists with recordings on both the western and the eastern side",
+      "source": "experiments/0349-fingerprint-regions/exploratory.json · same_recordist_both_sides, fingerprint, recordists_on_both_sides; checked by tools/build_accents.py"
+    },
+    "accent.model.travellers.right": {
+      "value": 82,
+      "text": "82",
+      "about": "Of those recordists, how many have western recordings a model that never heard them scores as more western than their eastern ones",
+      "source": "experiments/0349-fingerprint-regions/exploratory.json · same_recordist_both_sides, fingerprint (0.965 of 85, 95% interval 0.918 to 1.0); the audit found 83 of the 85 are one account on both sides; checked by tools/build_accents.py"
+    },
+    "accent.model.california": {
+      "value": 92,
+      "text": "92%",
+      "about": "West or East when the West is California alone",
+      "source": "experiments/0349-fingerprint-regions/audit/line.json · which_west, California against the East, balanced (0.918); checked by tools/build_accents.py"
+    },
+    "accent.model.interior": {
+      "value": 81,
+      "text": "81%",
+      "about": "West or East when the West is the interior West alone",
+      "source": "experiments/0349-fingerprint-regions/audit/line.json · which_west, Interior West against the East, balanced (0.806); checked by tools/build_accents.py"
+    },
+    "accent.model.others": {
+      "value": 60,
+      "text": "60%",
+      "about": "West or East when the model is shown other loud sounds from the same recordings that BirdNET says are no crow (every crow species under 0.02)",
+      "source": "experiments/0349-fingerprint-regions/audit/others.json · crow_call_model_shown, no crow, these_sounds, balanced (0.600, 95% interval 0.561 to 0.638); checked by tools/build_accents.py"
+    },
+    "accent.model.others.calls": {
+      "value": 82,
+      "text": "82%",
+      "about": "West or East from the crow calls in those same recordings",
+      "source": "experiments/0349-fingerprint-regions/audit/others.json · crow_call_model_shown, no crow, the_same_recordings_crow_calls, balanced (0.822); checked by tools/build_accents.py"
+    },
+    "accent.model.others.recordings": {
+      "value": 1255,
+      "text": "1,255",
+      "about": "Recordings that hold a loud sound BirdNET says is no crow",
+      "source": "experiments/0349-fingerprint-regions/audit/others.json · crow_call_model_shown, no crow, recordings_west_east (241 western and 1,014 eastern); checked by tools/build_accents.py"
+    },
+    "accent.model.outside": {
+      "value": 87,
+      "text": "87%",
+      "about": "West or East on Xeno-canto recordists who are in neither of the two archives the model learned from",
+      "source": "experiments/0349-fingerprint-regions/results.json · xeno_canto, fingerprint, one_recording (0.867, 95% interval 0.738 to 0.969; 12 western and 34 eastern recordists); checked by tools/build_accents.py"
+    },
+    "accent.model.outside.west": {
+      "value": 12,
+      "text": "twelve",
+      "about": "Western recordists in that Xeno-canto check",
+      "source": "experiments/0349-fingerprint-regions/results.json · xeno_canto, recordists_by_class; checked by tools/build_accents.py"
+    },
+    "accent.model.coast": {
+      "value": 95,
+      "text": "95%",
+      "about": "Share of Pacific Northwest coast recordings the model calls western; the coast was in none of its lessons",
+      "source": "experiments/0621-fingerprint-map/western.json · recordings_called_western_by_side, Pacific Northwest (0.9545 of 704 recordings); checked by tools/build_accents.py"
+    },
+    "accent.map.pitch": {
+      "value": 0.5,
+      "text": "0.5",
+      "about": "How well the pitch map agrees with itself when drawn from one half of the recordists and again from the other half: correlation across hexagons, 1 a perfect match",
+      "source": "experiments/0621-fingerprint-map/results.json · redrawn, continent, pitch, agreement (0.495, 95% interval 0.407 to 0.581; 200 random halves, about 106 hexagons); checked by tools/build_accents.py"
+    },
+    "accent.map.model": {
+      "value": 0.9,
+      "text": "0.9",
+      "about": "The same for the map drawn from BirdNET's fingerprint, recording conditions and quiet background removed",
+      "source": "experiments/0621-fingerprint-map/results.json · redrawn, continent, fingerprint, agreement (0.898, 95% interval 0.823 to 0.935); checked by tools/build_accents.py"
+    },
+    "accent.map.pitch.inside": {
+      "value": 0.4,
+      "text": "0.4",
+      "about": "The pitch map's agreement with itself once each side's own average is taken off, so West against East cannot help",
+      "source": "experiments/0621-fingerprint-map/results.json · redrawn, within_a_side, pitch, agreement (0.389, 95% interval 0.280 to 0.494); checked by tools/build_accents.py"
+    },
+    "accent.map.model.inside": {
+      "value": 0.6,
+      "text": "0.6",
+      "about": "The same for the fingerprint's map",
+      "source": "experiments/0621-fingerprint-map/results.json · redrawn, within_a_side, fingerprint, agreement (0.606, 95% interval 0.541 to 0.665); checked by tools/build_accents.py"
+    },
     "finding.slow.share": {
       "value": 68,
       "text": "68%",

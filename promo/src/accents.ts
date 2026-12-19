@@ -32,6 +32,8 @@ export interface Place {
   p90: number;
   /** Decibels cleaner (above zero) or rougher (below) than the average recordist. */
   rasp: number;
+  /** The chance of West, from 0 to 1, a model gives this place's recordings. */
+  west: number;
   x: number;
   y: number;
   clip: Clip;
@@ -43,6 +45,7 @@ export interface Hexagon {
   hz: number;
   shift: number;
   rasp: number;
+  west: number;
   people: number;
   place: string;
   where: string;
@@ -75,6 +78,9 @@ const FULL = 1.2;
 /** The same for roughness, in decibels. */
 export const ROUGH_FULL = 1.5;
 
+/** How far from an even chance the model's guess is at full colour: 90% West or 90% East. */
+export const WEST_FULL = 0.4;
+
 /** Closer to the average than this, in decibels, and a place is called average. */
 const ROUGH_MARGIN = 0.25;
 
@@ -100,6 +106,18 @@ export function pitchColour(semitones: number): string {
 /** Roughness is a polarity too: rougher or cleaner than the average. */
 export function roughColour(decibels: number): string {
   return poled(decibels / ROUGH_FULL);
+}
+
+/**
+ * The model's guess is a polarity as well. West takes the pole pitch and
+ * roughness already give it, so the West is one colour on every layer.
+ */
+export function westColour(chance: number): string {
+  return poled((0.5 - chance) / WEST_FULL);
+}
+
+export function westWords(chance: number): string {
+  return `${Math.round(chance * 100)}% chance of West`;
 }
 
 function poled(share: number): string {

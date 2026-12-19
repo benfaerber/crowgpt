@@ -71,6 +71,30 @@ test("the accents map switches between pitch and roughness", async ({ page }) =>
   expect(await page.locator(".accent-hex").first().getAttribute("style")).toBe(before);
 });
 
+test("the accents map shows a model's guess as a third layer", async ({ page }) => {
+  await page.goto("/accents.html");
+  const model = page.locator('.accent-layer[data-layer="model"]');
+  const coast = page.locator('.accent-place[data-place="coast"]');
+  await expect(page.locator(".accent-layer")).toHaveCount(3);
+  const before = await page.locator(".accent-hex").first().getAttribute("style");
+
+  await model.click();
+  await expect(model).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#accent-sky-title")).toHaveText("How western crows sound to a model, place by place");
+  await expect(coast).toContainText("chance of West");
+  await expect(page.locator(".accent-scale-tick").first()).toContainText("90% West or more");
+  await expect(page.locator(".accent-scale-tick").last()).toContainText("10% West or less");
+  await expect(page.locator("#accent-caution")).toContainText("not a measurement");
+  await expect(page.locator(".accent-hex[mask]")).toHaveCount(0);
+  expect(await page.locator(".accent-hex").first().getAttribute("style")).not.toBe(before);
+  await page.locator(".accent-hex").first().hover();
+  await expect(page.locator(".accent-tip")).toContainText("chance of West");
+
+  await page.locator("#accent-map-toggle").click();
+  await expect(page.locator("#accent-map-table table").last().locator("thead th")).toHaveCount(6);
+  await expect(page.locator("#model h2")).toBeVisible();
+});
+
 test("the pitch layer marks the Northwest coast as not settled, and roughness does not", async ({ page }) => {
   await page.goto("/accents.html");
   const coast = page.locator('.accent-place[data-place="coast"]');

@@ -1,8 +1,14 @@
 /**
- * What the Accents map can show. Pitch and roughness are drawn on the same
- * hexagons with the same two colours, so a layer is everything that changes
- * between them: the colour of a hexagon, the words for its value, the scale's
- * labels, the heading over the map and what a reader should not take from it.
+ * What the Accents map can show. Pitch, roughness and a model's guess are
+ * drawn on the same hexagons with the same two colours, so a layer is
+ * everything that changes between them: the colour of a hexagon, the words
+ * for its value, the scale's labels, the heading over the map and what a
+ * reader should not take from it.
+ *
+ * The model layer is not a measurement. It is the chance of West a model
+ * gives the recordings around a hexagon from BirdNET's fingerprint of their
+ * calls (experiments 0349 and 0621), each state scored by a model that never
+ * heard it.
  *
  * A layer can doubt a place. The pitch meter and a second estimate disagree
  * on half the Pacific Northwest coast's calls (experiment 0345), so the pitch
@@ -16,10 +22,13 @@ import {
   ROUGH_FULL,
   SCALE_ENDS,
   TONE_SHORT,
+  WEST_FULL,
   pitchColour,
   roughColour,
   roughWords,
   semitonesFrom,
+  westColour,
+  westWords,
 } from "./accents";
 
 export const UNSETTLED_PITCH = "coast";
@@ -109,4 +118,38 @@ class RoughLayer implements Layer {
   }
 }
 
-export const LAYERS: Layer[] = [new PitchLayer(), new RoughLayer()];
+class ModelLayer implements Layer {
+  readonly key = "model";
+  readonly label = "Model";
+  readonly title = "How western crows sound to a model, place by place";
+  readonly subject = "how western crow calls sound to a model";
+  readonly ticks: [string, string, string] = [
+    `${Math.round((0.5 + WEST_FULL) * 100)}% West or more`,
+    "50%, could be either",
+    `${Math.round((0.5 - WEST_FULL) * 100)}% West or less`,
+  ];
+  readonly caution =
+    "A model's guess, not a measurement. Each state is coloured by a model that never heard a recording from it.";
+
+  doubts(): boolean {
+    return false;
+  }
+
+  colour(hexagon: Hexagon): string {
+    return westColour(hexagon.west);
+  }
+
+  reading(hexagon: Hexagon): string {
+    return westWords(hexagon.west);
+  }
+
+  placeColour(place: Place): string {
+    return westColour(place.west);
+  }
+
+  placeNote(place: Place): string {
+    return westWords(place.west);
+  }
+}
+
+export const LAYERS: Layer[] = [new PitchLayer(), new RoughLayer(), new ModelLayer()];

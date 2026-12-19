@@ -184,10 +184,17 @@ measures at once, and the check against an archive held out of both), 0344
 Fish Crows). All five were audited by a separate agent, and the page's figures
 follow the audits where they differ. Three of its figures are the audits' own.
 
+The map's third layer and the section under "A model hears more than I
+measure" are experiments 0349 (West or East from BirdNET's fingerprint of a
+recording's calls, audited) and 0621 (whether a map drawn from that
+fingerprint repeats better than the pitch map, not audited, and the page says
+so).
+
 `make accents` runs `tools/build_accents.py`, which writes `src/accents.json`
 (coastlines, one row per 105 km hexagon with its pitch, its roughness and the
 place it belongs to, each place's pitch range and where its label sits) from
-0331's cached measurements, 0344's six-piece map and 0345's roughness map, and
+0331's cached measurements, 0344's six-piece map, 0345's roughness map and
+0621's chance of West for each recording (`western.py` there), and
 remakes the one clip the page made itself: the hero caw raised by the size of
 the gap, so a visitor can hear how small it is. The page's own figures are
 hand-typed `accent.*` entries in `stats.json`, and the exporter exits 1 if any
@@ -198,12 +205,12 @@ ground under it, and the place names as the scan page's pills. Pointing at a
 hexagon lights up its place, pressing a name keeps it lit, and the crow on the
 wire flies to the pressed name (`src/perching-crow.ts`; it stays on the wire at
 phone width, where the names stack under the map, and does not move at all
-under reduced motion). Two pills above the map switch it between pitch and
-roughness. A layer (`src/accent-layers.ts`) is everything that changes with
+under reduced motion). Three pills above the map switch it between pitch,
+roughness and a model's guess. A layer (`src/accent-layers.ts`) is everything that changes with
 the switch: the hexagons' colours, the words for a value, the scale's labels,
 the heading, and one line under the scale saying what not to take from it.
-Both layers use the same two colours, low and rough at one end, so nothing
-else on the page is recoloured. A layer can also doubt a place, which draws
+Every layer uses the same two colours, low, rough and western at one end, so
+the West is one colour throughout and nothing else on the page is recoloured. A layer can also doubt a place, which draws
 its hexagons striped: the pitch layer doubts the Northwest coast.
 
 Pressing a place also plays a crow recorded there (`src/accent-voices.ts`):
@@ -254,6 +261,19 @@ Things the page is careful about, which an edit should keep:
 - The coast's roughness is **a step near the Columbia River, not a slope
   north**, and the page calls the Northwestern Crow a lead, looked at after
   the result. Nothing tests it.
+- The Model layer is **a guess, not a measurement**, and the line under the
+  scale says so. It is the chance of West a model gives the recordings around
+  a hexagon, each state scored by a model that heard no recording made there
+  and nobody who recorded there.
+- The page does **not say what the model hears**. It may be pitch and
+  roughness heard better than the meter hears them. It also does not say the
+  model hears only the crow: sounds that are no crow give 60%, and a caw
+  carries its own echo.
+- The West is **two things** to the model, and the page gives California and
+  the interior West their own figures instead of leaning on the 84%.
+- The "steadier map" figures are for **the fingerprint's first pattern, not
+  the layer drawn**. The two agree at 0.87 and the page calls them close. Do
+  not caption the patterns inside a side until they have names.
 - The Fish Crow figure is the audited one, about half a semitone. The page
   does **not say Fish Crows measure lower**: the meter reads a third of them
   high.

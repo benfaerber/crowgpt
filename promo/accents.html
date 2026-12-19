@@ -66,6 +66,13 @@
           crows of the Pacific Northwest coast. The map below shows both.
         </p>
         <p class="section-lede">
+          And there is more to it than those two. A model that listens to the whole
+          call tells a western crow from an eastern one
+          <strong>{{accent.model.right}} of the time</strong>, where everything I
+          measure manages {{accent.model.measures}}. Its guess is the map's third
+          layer.
+        </p>
+        <p class="section-lede">
           I am calling it an accent. A dialect would mean the crows learn it from each
           other, and nothing here can show that yet.
         </p>
@@ -93,7 +100,9 @@
                 Each hexagon is about 180 km across and shows the average around it,
                 fading out over roughly 300 km. Land left blank has fewer than
                 three recordists. No borders are drawn because none held up. Roughness
-                is in decibels against the average recordist. Point at a hexagon, or
+                is in decibels against the average recordist. The model layer is the
+                chance of West a model gives the recordings around a hexagon, and is
+                <a href="#model">explained below</a>. Point at a hexagon, or
                 tab to the map and use the arrow keys, for its figures. The crow a
                 place plays is one bird, from the
                 <a href="https://xeno-canto.org/">Xeno-canto</a> recording nearest
@@ -281,6 +290,96 @@
         </p>
       </section>
 
+      <section class="section" id="model">
+        <h2>A model hears more than I measure</h2>
+        <p class="section-lede">
+          Pitch and roughness are two numbers I chose. BirdNET, the model that names
+          birds from their sound, turns a call into 1,024 numbers of its own, a kind
+          of fingerprint. I gave a simple model the fingerprints of each recording's
+          clearest calls and asked it one question: West or East?
+        </p>
+        <p class="section-lede">
+          On recordists it had never heard, it was right
+          <strong>{{accent.model.right}}</strong> of the time. Given the seven things
+          I measure in a call instead, pitch and roughness among them, it was right
+          {{accent.model.measures}}. A coin gets 50%. With everything those seven
+          measures could explain taken out of the fingerprint, it was still right
+          {{accent.model.leftover}}.
+        </p>
+        <p class="section-lede">
+          Press <strong>Model</strong> above the map to see its guess. California and
+          the Pacific coast sound western. The East sounds eastern all the way from
+          the Great Plains to the Atlantic. The interior West sits in between: the
+          model tells California from the East {{accent.model.california}} of the
+          time, and the interior West from the East {{accent.model.interior}}. It
+          was never taught the Pacific Northwest coast, and it calls
+          {{accent.model.coast}} of that coast's recordings western.
+        </p>
+        <ol class="steps">
+          <li>
+            <h3>Not the neighbours</h3>
+            <p>
+              Every state on that layer is coloured by a model that heard no recording
+              made there and nobody who recorded there. Scored that way it is right
+              {{accent.model.unseen}} of the time.
+            </p>
+          </li>
+          <li>
+            <h3>Not the recordist</h3>
+            <p>
+              {{accent.model.travellers}} people recorded crows on both sides of the
+              continent. For {{accent.model.travellers.right}} of them, a model that
+              had never heard them scored their western recordings as more western
+              than their eastern ones.
+            </p>
+          </li>
+          <li>
+            <h3>Mostly not the place</h3>
+            <p>
+              {{accent.model.others.recordings}} recordings hold another loud sound
+              that BirdNET says is no crow. From those sounds the model is right
+              {{accent.model.others}} of the time. From the crow calls in the same
+              recordings it is right {{accent.model.others.calls}}. Same recorder,
+              same spot, same twenty seconds.
+            </p>
+          </li>
+          <li>
+            <h3>A third archive</h3>
+            <p>
+              On <a href="https://xeno-canto.org/">Xeno-canto</a> recordists, who
+              were in neither archive it learned from, it was right
+              {{accent.model.outside}} of the time. Only
+              {{accent.model.outside.west}} of them are western, so that is a small
+              check.
+            </p>
+          </li>
+        </ol>
+        <p class="section-lede section-lede-after">
+          A separate pass with its own code, told to break the
+          {{accent.model.right}}, got the same figure. It could not explain it away
+          with copied files, recorders, seasons, other species or the way the calls
+          were cut out.
+        </p>
+
+        <h3 class="subhead">A steadier map</h3>
+        <p class="section-lede">
+          A map is worth drawing if it comes out the same twice. I drew each map
+          from one half of the recordists and again from the other half. The two
+          pitch maps match about half way: {{accent.map.pitch}}, where 1 is a
+          perfect match. Two maps drawn from the fingerprint's strongest pattern,
+          which is close to the layer above, match at {{accent.map.model}}.
+        </p>
+        <p class="section-lede">
+          Take West against East out, so that only differences inside each side
+          count, and it is {{accent.map.pitch.inside}} against
+          {{accent.map.model.inside}}. So the fingerprint also holds differences
+          inside the East and inside the West, more than one of them. They are not
+          on the map. I cannot yet say what they are, and a pattern without a name
+          is not one I can caption. This comparison has not had its second pass
+          yet.
+        </p>
+      </section>
+
       <section class="section" id="overlap">
         <h2>The places overlap more than they differ</h2>
         <p class="section-lede">
@@ -440,6 +539,17 @@
             on half its calls. Until someone listens, or the meter is fixed for
             rough voices, I do not know whether it is higher than the West or the
             same.
+          </li>
+          <li>
+            <strong>What the model hears.</strong> A fingerprint is 1,024 numbers
+            with no names. It may be pitch and roughness heard better than my meter
+            hears them, or something about a caw I do not measure at all.
+          </li>
+          <li>
+            <strong>That the model hears only the crow.</strong> Sounds that are no
+            crow still give it {{accent.model.others}}, better than a coin, so
+            something of the place or the recorder gets through. And a caw carries
+            the echo of the country it was made in, which nothing here removes.
           </li>
           <li>
             <strong>Neighbourhood accents.</strong> Recordings made within 5 km of

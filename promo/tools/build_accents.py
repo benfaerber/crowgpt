@@ -14,6 +14,9 @@ Draws on three experiments and repeats none of their analysis:
   differ on it in both archives.
 - 0346 for the check that the high-pitched Appalachian piece is not Fish
   Crows.
+- 0349 and 0621 for the map's third layer: how western each place sounds to a
+  model given BirdNET's fingerprint of the calls, every state scored by a
+  model that never heard it. 0349's audit for what that model is reading.
 - accent_examples.py, beside this file, for the crow each place plays when it
   is pressed: three caws from the Xeno-canto recording nearest that place's
   own average.
@@ -44,14 +47,18 @@ PLACES = REPO / "experiments" / "0344-pitch-regions"
 GAP = REPO / "experiments" / "0326-do-neighbours-sound-alike" / "audit" / "gap.json"
 RASP = REPO / "experiments" / "0345-regional-raspiness"
 FISH = REPO / "experiments" / "0346-fish-crows-in-appalachia"
+MODEL = REPO / "experiments" / "0349-fingerprint-regions"
+REDRAWN = REPO / "experiments" / "0621-fingerprint-map"
 STATS = REPO / "promo" / "stats.json"
 OUT = REPO / "promo" / "src" / "accents.json"
 CLIPS = REPO / "promo" / "src" / "assets" / "accents"
 sys.path.insert(0, str(VOICES))
+sys.path.append(str(REDRAWN))
 
 from hexvoices import NAMES, PITCH, Albers, HexGrid, Recordings, region, side_of  # noqa: E402
 from outlines import Outlines  # noqa: E402
 from rivals import Smooth  # noqa: E402
+from western import SoundsWestern  # noqa: E402
 
 import outlines  # noqa: E402
 from accent_examples import Examples  # noqa: E402
@@ -142,6 +149,7 @@ class Places:
             Place("east", "The rest of the East", "Rest of the East", where["east"], (640, 1400)),
         ]
         self.level = float(np.nanmean(r.raw[:, PITCH]))
+        self.western = SoundsWestern().aligned(r.ids)
         self.rasp_level = float(self.per_person(np.ones(len(r.person), bool), r.calls[:, HARMONIC]).mean())
 
     def rows(self):
@@ -149,6 +157,7 @@ class Places:
         for place in self.all:
             pitch = self.per_person(place.where, self.recordings.raw[:, PITCH])
             rasp = self.per_person(place.where, self.recordings.calls[:, HARMONIC])
+            western = self.per_person(place.where, self.western)
             low, lower, upper, high = (round(hertz(v)) for v in np.percentile(pitch, [10, 25, 75, 90]))
             mean = round(hertz(pitch.mean()))
             out.append(
@@ -164,6 +173,7 @@ class Places:
                     "p75": upper,
                     "p90": high,
                     "rasp": round(float(rasp.mean() - self.rasp_level), 1),
+                    "west": round(float(western.mean()), 2),
                     "x": place.anchor[0],
                     "y": place.anchor[1],
                 }
@@ -206,13 +216,14 @@ class Hexagons:
         full = list(self.places.full.values())
         centres = np.array([[h["x"], -h["y"]] for h in full], float)
         level = Smooth(self.voices).predict(centres, REACH_KM)[:, PITCH] * self.spread
+        western = self.western(centres)
         rough = {
             (h["q"], h["r"]): h["harmonic_db"] for h in json.loads((RASP / "map.json").read_text())["hexagons"]
         }
         cells = [tuple(c) for c in self.recordings.cell]
         left, top, right, bottom = (edge + inset for edge, inset in zip(BOX, (HEX_KM, HEX_KM, -HEX_KM, -HEX_KM)))
         out = []
-        for h, semitones in zip(full, level):
+        for h, semitones, west in zip(full, level, western):
             here = [i for i, c in enumerate(cells) if c == (h["q"], h["r"])]
             states = Counter(s for s in self.recordings.state[here] if s)
             place = self.places.of_hexagon((h["q"], h["r"]))
@@ -225,12 +236,18 @@ class Hexagons:
                     "hz": round(hertz(self.middle + semitones)),
                     "shift": round(float(semitones), 2),
                     "rasp": round(rough[h["q"], h["r"]], 2),
+                    "west": round(float(west), 2),
                     "people": h["people"],
                     "place": place,
                     "where": " / ".join(s for s, _ in sorted(states.items(), key=lambda kv: (-kv[1], kv[0]))[:2]),
                 }
             )
         return out
+
+    def western(self, centres):
+        """The chance of West a model gives the recordings around each centre, smoothed as pitch is."""
+        voices = self.recordings.voices(self.places.western[:, None])
+        return np.clip(Smooth(voices).predict(centres, REACH_KM)[:, 0] * voices.spread[0], 0, 1)
 
 
 class Regions:
@@ -292,7 +309,7 @@ class Checked:
         coast = json.loads((PLACES / "handdrawn.json").read_text())["coast_against_the_west"]
         across = min(way["5 groups"][0] for way in second["across_archives"].values())
         by_key = {row["key"]: row for row in places}
-        self.expected = self._roughness() | self._fish_crows() | {
+        self.expected = self._roughness() | self._fish_crows() | self._model() | {
             "accent.gap": round(-gap["gap"], 1),
             "accent.gap.low": round(-gap["high"], 1),
             "accent.gap.high": round(-gap["low"], 1),
@@ -412,6 +429,48 @@ class Checked:
             out |= {gap: round(found["gap"], 1), f"{ends}.low": round(found["low"], 1), f"{ends}.high": round(found["high"], 1)}
         return out
 
+    @staticmethod
+    def _model():
+        """0349 with its audit, and 0621: what BirdNET's fingerprint of the calls says about place."""
+        found = json.loads((MODEL / "results.json").read_text())
+        later = json.loads((MODEL / "exploratory.json").read_text())
+        line = json.loads((MODEL / "audit" / "line.json").read_text())["which_west"]
+        others = json.loads((MODEL / "audit" / "others.json").read_text())["crow_call_model_shown"]
+        no_crow = others["no crow (every crow species under 0.02)"]
+        redrawn = json.loads((REDRAWN / "results.json").read_text())["redrawn"]
+        layer = json.loads((REDRAWN / "western.json").read_text())
+        views = found["guesses"]["west_or_east"]["views"]
+        both = later["same_recordist_both_sides"]["fingerprint"]
+
+        def percent(share):
+            return round(100 * share[0]) if isinstance(share, list) else round(100 * share)
+
+        def agreement(frame, view):
+            return round(redrawn[frame][view]["agreement"][0][0], 1)
+
+        return {
+            "accent.model.right": percent(views["fingerprint"]["one_recording"]),
+            "accent.model.measures": percent(views["seven_measures"]["one_recording"]),
+            "accent.model.leftover": percent(views["leftover_fingerprint"]["one_recording"]),
+            "accent.model.unseen": round(100 * layer["west_or_east_from_one_recording_state_left_out"][0], 1),
+            "accent.model.travellers": both["recordists_on_both_sides"],
+            "accent.model.travellers.right": round(
+                both["western_recordings_score_more_western"][0] * both["recordists_on_both_sides"]
+            ),
+            "accent.model.california": percent(line["California against the East"]["balanced"]),
+            "accent.model.interior": percent(line["Interior West against the East"]["balanced"]),
+            "accent.model.others": percent(no_crow["these_sounds"]["balanced"]),
+            "accent.model.others.calls": percent(no_crow["the_same_recordings_crow_calls"]["balanced"]),
+            "accent.model.others.recordings": sum(no_crow["these_sounds"]["recordings_west_east"]),
+            "accent.model.outside": percent(found["xeno_canto"]["views"]["fingerprint"]["one_recording"]),
+            "accent.model.outside.west": found["xeno_canto"]["recordists_by_class"][0],
+            "accent.model.coast": percent(layer["recordings_called_western_by_side"]["Pacific Northwest"][1]),
+            "accent.map.pitch": agreement("continent", "pitch"),
+            "accent.map.model": agreement("continent", "fingerprint"),
+            "accent.map.pitch.inside": agreement("within_a_side", "pitch"),
+            "accent.map.model.inside": agreement("within_a_side", "fingerprint"),
+        }
+
     def drifted(self):
         figures = json.loads(STATS.read_text())["figures"]
         return {
@@ -445,7 +504,10 @@ def main():
     print("average", data["average"], "Hz; shift from", shifts.min(), "to", shifts.max(), "semitones")
     tally = Counter(r["place"] for r in rows)
     for place in places:
-        print(f"  {place['name']}: {place['mean']} Hz, {place['people']} people, {tally[place['key']]} hexagons, {place['tone']}")
+        print(
+            f"  {place['name']}: {place['mean']} Hz, {place['people']} people, {tally[place['key']]} hexagons, "
+            f"{place['tone']}, sounds western {place['west']}"
+        )
         clip = place["clip"]
         print(f"    plays XC{clip['xc']}, {clip['by']}, {clip['where']}: {clip['hz']} Hz, {clip['seconds']} s")
     checked = Checked(hexagons, regions, places)

@@ -23,7 +23,7 @@ help:
 	@echo "  make stats        Refresh stats.json from the field server and corpus"
 	@echo "  make stats-check  Report stale figures without writing (exit 1 if any)"
 	@echo "  make credits      Rebuild public/credits.json from the corpus"
-	@echo "  make accents      Rebuild the Accents page's map and its six example clips from experiments 0326 to 0346, and check its figures"
+	@echo "  make accents      Rebuild the Accents page's map and its six example clips from experiments 0326 to 0621, and check its figures"
 	@echo "  make findings     Check the Findings page's figures against the experiments they came from (exit 1 if one drifted)"
 	@echo "  make traffic      Last week of crowgpt.org traffic from Cloudflare, humans split from bots"
 	@echo "  make video        Render the 3D film as a 540p draft into data/video (needs Blender 4.5 LTS)"
