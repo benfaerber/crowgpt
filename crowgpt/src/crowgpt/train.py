@@ -108,7 +108,7 @@ class Batcher:
 
     def __init__(self, dataset, batch_size, block_size, device, seed=0, weights=None,
                  vocabulary=None, channels=None, canonical_only=False, keep_groups=None,
-                 keep_species=None):
+                 keep_species=None, regions=None):
         """`canonical_only` drops the augmented variants, for scoring.
 
         The train/val "gap" column has never compared like with like: only the
@@ -129,10 +129,15 @@ class Batcher:
         self.rng = np.random.default_rng(seed)
         self.vocabulary = vocabulary
         self.channels = channels
-        extra_prefix = 1 if (channels and vocabulary and vocabulary.channels) else 0
+        self.regions = regions
+        if bool(channels) != bool(vocabulary and vocabulary.channels):
+            raise ValueError("channel mapping and vocabulary must agree")
+        if bool(regions) != bool(vocabulary and vocabulary.regions):
+            raise ValueError("region mapping and vocabulary must agree")
+        self.extra_prefix = int(bool(channels)) + int(bool(regions))
         self.usable = [
             i for i in range(len(dataset))
-            if dataset.records[i]["length"] + extra_prefix <= block_size + 1
+            if dataset.records[i]["length"] + self.extra_prefix <= block_size + 1
             and (not canonical_only or dataset.records[i].get("canonical", True))
             # SUBSET BY RECORDING GROUP, NEVER BY BOUT. Bouts from one recording
             # are near-duplicates — it is why the split is grouped at all — so
@@ -147,28 +152,24 @@ class Batcher:
         self.probabilities = self._weights(weights)
 
     def sequence(self, i):
-        """The stored sequence, with the channel token spliced in if there is one.
-
-        THE POINT OF DOING IT HERE IS THAT NOTHING HAS TO BE RE-ENCODED. The
-        channel is a property of the recording, and every record already carries
-        its `recording_id` — so the token can be inserted into the prefix at
-        training time and the memmap written by `TokenWriter` stays byte for
-        byte what it was. Tokenising the corpus is one to two hours of GPU;
-        this is a numpy insert.
-
-        It goes immediately before the duration bucket, because duration has to
-        stay the last prefix slot — that is the one `Sampler.tokens` lets the
-        model sample.
-        """
+        """Splice recording properties before the sampled tail, without re-encoding."""
         stored = self.dataset.sequence(i)
-        if not self.channels or not self.vocabulary or not self.vocabulary.channels:
+        if not self.extra_prefix:
             return stored
-        bucket = self.channels.assign(self.dataset.records[i]["recording_id"])
-        # The channel slot sits right after species and call type — NOT at
-        # prefix_len - 2, which stopped being its address the moment the
-        # sampled tail could be two slots long (unit bucket + duration).
-        return np.insert(stored, 1 + bool(self.vocabulary.call_types),
-                         self.vocabulary.channel_token(bucket))
+        row, vocab = self.dataset.records[i], self.vocabulary
+        extra = []
+        if self.channels:
+            extra.append(vocab.channel_token(self.channels.assign(row["recording_id"])))
+        if self.regions:
+            extra.append(vocab.region_token(self.regions.assign(row["recording_id"], row["species"])))
+        at = 1 + bool(vocab.call_types)
+        sequence = np.insert(stored, at, extra)
+        # On disk there are no channel ids between duration and units.
+        # In memory the same unit bucket is len(channels) ids higher.
+        # Region ids follow units in id space and need no such adjustment.
+        if vocab.n_unit_buckets:
+            sequence[at + len(extra)] += len(vocab.channels)
+        return sequence
 
     def _weights(self, weights):
         if not weights:
@@ -239,6 +240,7 @@ class BucketedBatcher(Batcher):
             drawn = self.rng.choice(len(self.usable), size=self.batch_size * self.window,
                                     replace=True, p=self.probabilities)
             lengths = np.array([self.dataset.records[self.usable[p]]["length"] for p in drawn])
+            lengths += self.extra_prefix
             order = np.argsort(lengths, kind="stable")
             self.queue = self.cut(drawn[order], lengths[order])
             self.rng.shuffle(self.queue)
@@ -279,6 +281,7 @@ class Trainer:
         norm="layernorm",
         mlp="gelu",
         stage_weights=None,
+        regions=None,
     ):
         self.token_dir = Path(token_dir)
         self.out_dir = Path(out_dir)
@@ -348,14 +351,15 @@ class Trainer:
         # prefix at batch time, so a channel-conditioned run reads exactly the
         # same token directory as an unconditioned one — see Batcher.sequence.
         self.channels = channels
+        self.regions = regions
         self.vocabulary = Vocabulary(manifest["n_codebooks"], manifest["species"],
                                      manifest.get("call_types", ()),
                                      channels.names if channels else (),
-                                     n_unit_buckets=manifest.get("n_unit_buckets", 0))
-        # The spliced token makes every sequence one longer than it is on disk,
-        # and the block has to clear it or Batcher drops the longest bouts
-        # without saying so.
-        longest = max(r["length"] for r in self.train_set.records) + bool(channels)
+                                     n_unit_buckets=manifest.get("n_unit_buckets", 0),
+                                     regions=regions.names if regions else ())
+        # Count both splices when sizing the block and reporting dropped bouts.
+        extra = int(bool(channels)) + int(bool(regions))
+        longest = max(r["length"] for r in self.train_set.records) + extra
         # THE 4096 CAP WAS A CONSTANT UNTIL 24 CODEBOOKS NEEDED MORE. A 3-second
         # bout is 1,803 tokens at eight and 5,404 at twenty-four, and Batcher
         # silently DROPS anything longer than the block — at 24 codebooks a 4,096
@@ -399,13 +403,13 @@ class Trainer:
         bucketing = dict(token_budget=token_budget) if bucketed else {}
         self.train_batcher = (BucketedBatcher if bucketed else Batcher)(
             self.train_set, batch_size, block_size, self.device, seed, weights,
-            vocabulary=self.vocabulary, channels=channels, keep_groups=keep_groups,
+            vocabulary=self.vocabulary, channels=channels, regions=regions, keep_groups=keep_groups,
             keep_species=keep_species, **bucketing
         )
         # Counted against what the block size alone would have kept, so a
         # deliberate `keep_groups`/`keep_species` subset is not reported as
         # sequences too long.
-        in_block = sum(1 for r in self.train_set.records if r["length"] <= block_size + 1)
+        in_block = sum(1 for r in self.train_set.records if r["length"] + extra <= block_size + 1)
         dropped = len(self.train_set) - in_block
         if dropped:
             share = dropped / max(1, len(self.train_set))
@@ -413,7 +417,7 @@ class Trainer:
                   f"{block_size}-token block and will not be trained on", flush=True)
         self.val_batcher = Batcher(
             self.val_set, batch_size, block_size, self.device, seed + 1,
-            vocabulary=self.vocabulary, channels=channels,
+            vocabulary=self.vocabulary, channels=channels, regions=regions,
             keep_species=eval_species
         )
         # A THIRD BATCHER, over the training split, used only for scoring. The
@@ -426,7 +430,7 @@ class Trainer:
         # sees.
         self.eval_train_batcher = Batcher(
             self.train_set, batch_size, block_size, self.device, seed + 2, weights,
-            vocabulary=self.vocabulary, channels=channels, canonical_only=True,
+            vocabulary=self.vocabulary, channels=channels, regions=regions, canonical_only=True,
             keep_groups=keep_groups, keep_species=keep_species
         )
 
@@ -593,15 +597,16 @@ class Trainer:
         return {"best_val": best, "history": history}
 
     def save(self, step, val):
-        # The channel names go in the MANIFEST COPY, not the token directory's
-        # manifest on disk: the token set is shared by conditioned and
-        # unconditioned runs and describes what was encoded, while the channel
-        # list describes what this checkpoint was trained with. Writing it back
-        # to the shared file would tell an unconditioned model it has channels.
+        # Only the checkpoint describes the spliced prefix. The shared token
+        # manifest still describes exactly what was encoded on disk.
         manifest = dict(self.train_set.manifest)
         if self.channels:
             manifest["channels"] = self.vocabulary.channels
+        if self.regions:
+            manifest["regions"] = self.vocabulary.regions
+        if self.channels or self.regions:
             manifest["vocab_size"] = self.vocabulary.size
+            manifest["prefix_len"] = self.vocabulary.prefix_len
         torch.save(
             {
                 "model": self.model.state_dict(),

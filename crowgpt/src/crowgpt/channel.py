@@ -122,7 +122,12 @@ class ChannelBuckets:
     def names(self):
         if self.centroids is None:
             return []
-        return [f"channel-{i:03d}" for i in range(len(self.centroids))]
+        names = [f"channel-{i:03d}" for i in range(len(self.centroids))]
+        # Old maps share channel-000 with the fallback. A newly fitted map
+        # can give missing descriptors their own prefix without a fake centre.
+        if self.fallback not in names:
+            names.append(self.fallback)
+        return names
 
     def fit(self, descriptors, n_buckets=DEFAULT_BUCKETS, seed=0):
         from sklearn.cluster import KMeans

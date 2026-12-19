@@ -43,6 +43,7 @@ import torch
 
 from crowgpt.codec import CODEBOOK_SIZE, FRAME_RATE
 from crowgpt.model import Config, CrowGPT, LegalMask
+from crowgpt.region import SPECIES as REGION_SPECIES, UNKNOWN
 from crowgpt.tokens import TokenDataset, Vocabulary, codec_from_manifest
 
 
@@ -131,7 +132,8 @@ class Sampler:
         self.vocabulary = Vocabulary(self.manifest["n_codebooks"], self.manifest["species"],
                                      self.manifest.get("call_types", ()),
                                      self.manifest.get("channels", ()),
-                                     n_unit_buckets=self.manifest.get("n_unit_buckets", 0))
+                                     n_unit_buckets=self.manifest.get("n_unit_buckets", 0),
+                                     regions=self.manifest.get("regions", ()))
         self.legal = LegalMask(self.vocabulary, self.config.block_size + 1, self.device)
         # Rebuilt from the manifest's own record of what wrote it, not from
         # bandwidth — see codec_from_manifest for the two ways that was wrong.
@@ -143,7 +145,7 @@ class Sampler:
     def species(self):
         return self.manifest["species"]
 
-    def _prefix(self, species, call_type=None, channel=None):
+    def _prefix(self, species, call_type=None, channel=None, region=None):
         """The conditioning a sequence starts from, as a `Prefix`.
 
         Returns an object rather than a list because the list's length was
@@ -168,6 +170,12 @@ class Sampler:
         if self.vocabulary.channels:
             written.append(self.vocabulary.channel_token(
                 channel or self.vocabulary.channels[0]))
+        if self.vocabulary.regions:
+            if species != REGION_SPECIES and region not in (None, UNKNOWN):
+                raise ValueError("only American Crow has named regions")
+            written.append(self.vocabulary.region_token(UNKNOWN if region is None else region))
+        elif region is not None:
+            raise ValueError("this checkpoint has no region token")
         prefix = Prefix(written, self.vocabulary.sampled_slots)
         assert prefix.stated_len == self.vocabulary.prefix_len
         return prefix
@@ -175,16 +183,16 @@ class Sampler:
     @torch.no_grad()
     def tokens(self, species, temperature=1.0, top_k=200, seed=None, max_frames=225,
                call_type=None, channel=None, min_p=None, stage_temperatures=None,
-               repeat_penalty=1.0):
+               repeat_penalty=1.0, region=None):
         """One generated sequence of codec tokens, prefix and EOS stripped.
 
         `call_type` names what to ask for. Omitted, the model is handed
-        "unknown" — the token most of its training carried — which is honest
-        rather than silently picking a type on the caller's behalf.
+        "unknown". A region-conditioned model likewise gets "unknown" if
+        region is omitted. Pass e.g. region="Interior West" for Utah.
         """
         if seed is not None:
             torch.manual_seed(seed)
-        prefix = self._prefix(species, call_type, channel)
+        prefix = self._prefix(species, call_type, channel, region)
         sequence = torch.tensor([prefix.written],
                                 device=self.device, dtype=torch.long)
         limit = min(self.config.block_size,
@@ -231,7 +239,8 @@ class Sampler:
 
     @torch.no_grad()
     def complete_fine(self, species, coarse_codes, from_stage=8, temperature=1.0,
-                      top_k=200, seed=None, call_type=None, seconds=None, channel=None):
+                      top_k=200, seed=None, call_type=None, seconds=None, channel=None,
+                      region=None):
         """Fill stages >= from_stage, given the coarse ones, in the flat stream.
 
         The extender's inference path. Walk the interleaved sequence position by
@@ -272,7 +281,7 @@ class Sampler:
         # without changing `stated_len`. Leaving it out shifted the whole
         # stream by one position against the legality mask, silently: the
         # audio still decoded, every codebook was simply off by one.
-        prefix = self._prefix(species, call_type, channel).state(
+        prefix = self._prefix(species, call_type, channel, region).state(
             self.vocabulary.duration_token(
                 seconds if seconds is not None else frames / FRAME_RATE))
         sequence = torch.tensor([prefix.written], device=self.device,
@@ -312,7 +321,8 @@ class Sampler:
 
     @torch.no_grad()
     def continue_from(self, species, prompt_codes, temperature=1.0, top_k=200, seed=None,
-                      max_frames=225, call_type=None, seconds=None, channel=None):
+                      max_frames=225, call_type=None, seconds=None, channel=None,
+                      region=None):
         """Free-run from a real bout's opening frames, and return only what follows.
 
         The species token says which bird. It does not say which microphone, and
@@ -345,7 +355,7 @@ class Sampler:
         if prompt.shape[1] < 1:
             raise ValueError("the prompt needs at least one frame")
 
-        prefix = self._prefix(species, call_type, channel)
+        prefix = self._prefix(species, call_type, channel, region)
         sequence = torch.tensor([prefix.written],
                                 device=self.device, dtype=torch.long)
         cache = self.model.empty_cache()
@@ -396,7 +406,7 @@ class Sampler:
 
     @torch.no_grad()
     def batch_tokens(self, species_list, temperature=1.0, top_k=200, seed=None,
-                     max_frames=225, call_type=None, channel=None):
+                     max_frames=225, call_type=None, channel=None, region=None):
         """Generate many bouts at once.
 
         MEASURED SLOWER THAN GENERATING ONE AT A TIME, and kept anyway because
@@ -423,7 +433,7 @@ class Sampler:
         through the model and its output is discarded, which wastes a little
         compute and is far simpler than compacting the batch mid-generation.
 
-        `call_type` is one name for the whole batch, or a list parallel to
+        `call_type` and `region` each take one name or a list parallel to
         `species_list`. It must be written into the prefix rather than left to
         the model: the legality mask would happily sample a call type at that
         position, and the tail below strips a fixed prefix, so a short prefix
@@ -434,8 +444,11 @@ class Sampler:
             torch.manual_seed(seed)
         n = len(species_list)
         wanted = call_type if isinstance(call_type, (list, tuple)) else [call_type] * n
-        prefixes = [self._prefix(s, c, channel)
-                    for s, c in zip(species_list, wanted)]
+        places = region if isinstance(region, (list, tuple)) else [region] * n
+        if len(wanted) != n or len(places) != n:
+            raise ValueError("expected one call type and region per species")
+        prefixes = [self._prefix(s, c, channel, r)
+                    for s, c, r in zip(species_list, wanted, places)]
         stated_len = prefixes[0].stated_len
         sequence = torch.tensor([p.written for p in prefixes],
                                 device=self.device, dtype=torch.long)
@@ -505,7 +518,7 @@ class Sampler:
             raise SystemExit("unigram control needs token_dir")
         dataset = TokenDataset(self.token_dir, "train")
         n_codebooks = self.vocabulary.n_codebooks
-        # Stored TokenDataset sequences do not contain spliced channel tokens,
+        # Stored TokenDataset sequences do not contain spliced channel or region tokens,
         # so slice using the disk manifest's prefix_len rather than the checkpoint's.
         stored_prefix = int(dataset.manifest.get("prefix_len", 2))
         counts = np.ones((n_codebooks, 1024))
@@ -521,15 +534,19 @@ class Sampler:
         return self._cached_marginals
 
 
-def write_samples(sampler, out_dir, per_species=8, sample_rate=24000, **kwargs):
+def write_samples(sampler, out_dir, per_species=8, sample_rate=24000,
+                  species=None, seed=0, on_progress=None, **kwargs):
     import soundfile as sf
 
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     written = []
-    for s, slug in enumerate(sampler.species):
+    slugs = [species] if species is not None else sampler.species
+    for s, slug in enumerate(slugs):
         for i in range(per_species):
-            samples = sampler.audio(slug, seed=s * 1000 + i, **kwargs)
+            samples = sampler.audio(slug, seed=seed + s * 1000 + i, **kwargs)
+            if on_progress:
+                on_progress(s * per_species + i + 1, len(slugs) * per_species)
             if samples.size == 0:
                 continue
             path = out_dir / f"{slug}-{i:02d}.wav"

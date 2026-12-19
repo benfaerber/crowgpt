@@ -1,6 +1,7 @@
 """Bouts -> token sequences, split so no bird straddles the boundary.
 
-SEQUENCE FORMAT.  [species][call type][duration bucket] codec tokens... [EOS]
+SEQUENCE FORMAT.  [species][call type]?[channel]?[region]?[units]?[duration] codec tokens... [EOS]
+Channel and region are added by the batcher, never stored in the token files.
 
 The call type comes before the duration because it is asked for and the duration
 is not: at generation the caller names a species and a call type, and the model
@@ -60,11 +61,12 @@ class Vocabulary:
     """Codec tokens, then EOS, then the conditioning prefix."""
 
     def __init__(self, n_codebooks, species, call_types=(), channels=(),
-                 n_unit_buckets=0):
+                 n_unit_buckets=0, regions=()):
         self.n_codebooks = n_codebooks
         self.species = list(species)
         self.call_types = list(call_types)
         self.channels = list(channels)
+        self.regions = list(regions)
         self.n_unit_buckets = int(n_unit_buckets)
         self.codec_size = CODEBOOK_SIZE * n_codebooks
         self.eos = self.codec_size
@@ -76,16 +78,16 @@ class Vocabulary:
         # it was, and which would have admitted a channel token where a duration
         # belongs the moment one existed.
         self.channel_base = self.duration_base + N_BUCKETS
-        # Unit buckets take the top of id space; zero of them is the old
-        # vocabulary bit-for-bit, which is what keeps every existing token
-        # set and checkpoint readable.
+        # Append new ids, even though their prefix positions precede units.
+        # Existing checkpoints keep all their offsets.
         self.unit_base = self.channel_base + len(self.channels)
-        self.size = self.unit_base + self.n_unit_buckets
+        self.region_base = self.unit_base + self.n_unit_buckets
+        self.size = self.region_base + len(self.regions)
 
     @property
     def prefix_len(self):
         return (2 + bool(self.call_types) + bool(self.channels)
-                + bool(self.n_unit_buckets))
+                + bool(self.regions) + bool(self.n_unit_buckets))
 
     @property
     def sampled_slots(self):
@@ -100,16 +102,16 @@ class Vocabulary:
     def prefix_slots(self):
         """(start, end) per prefix position, in order. The mask's only source.
 
-        DURATION IS LAST AND HAS TO STAY LAST. `Sampler.tokens` states every
-        other prefix token and lets the MODEL sample the final slot, so the
-        duration bucket comes from what the corpus taught it about that species.
-        Moving anything after it would make that token get sampled instead.
+        The caller states every slot up to the sampled tail. The model
+        samples the unit count (when present), then the duration, always last.
         """
         slots = [(self.species_base, self.species_base + len(self.species))]
         if self.call_types:
             slots.append((self.calltype_base, self.calltype_base + len(self.call_types)))
         if self.channels:
             slots.append((self.channel_base, self.channel_base + len(self.channels)))
+        if self.regions:
+            slots.append((self.region_base, self.region_base + len(self.regions)))
         if self.n_unit_buckets:
             # Sampled by the model, like duration, and immediately before it:
             # the model decides how many caws, then how long that takes.
@@ -126,6 +128,13 @@ class Vocabulary:
         if not self.channels:
             raise ValueError("this vocabulary has no channels")
         return self.channel_base + self.channels.index(name)
+
+    def region_token(self, name):
+        if not self.regions:
+            raise ValueError("this vocabulary has no regions")
+        if name not in self.regions:
+            raise ValueError(f"unknown region {name!r}, choose from {self.regions}")
+        return self.region_base + self.regions.index(name)
 
     def species_token(self, slug):
         return self.species_base + self.species.index(slug)

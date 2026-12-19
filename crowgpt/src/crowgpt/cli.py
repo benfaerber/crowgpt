@@ -254,6 +254,12 @@ def train(args):
 
         buckets = ChannelBuckets.load(args.channels)
         print(f"   channel-conditioned: {len(set(buckets.mapping.values()))} buckets")
+    places = None
+    if args.regions:
+        from crowgpt.region import Regions
+
+        places = Regions.load(args.regions)
+        print(f"   region-conditioned: {len(places.mapping)} catalogue entries")
     print(f"   {token_dir} -> {out_dir}")
     # A TRAINING RUN LAUNCHED FROM THE CLI USED TO REPORT NOWHERE BUT STDOUT.
     # `overnight.py` wraps its runs in a Run and this path did not, so a job an
@@ -277,6 +283,7 @@ def train(args):
         block_size=args.block_size,
         loss_from_stage=args.loss_from_stage,
         channels=buckets,
+        regions=places,
     )
     with run.stage("train") as stage:
         stage.update(0, args.steps)
@@ -357,14 +364,29 @@ def channels(args):
     print(f"wrote {out}")
 
 
+def regions(args):
+    from crowgpt.region import Regions
+
+    places = Regions.from_catalogue(args.database)
+    places.save(args.out)
+    print(f"wrote {len(places.mapping)} American Crow locations to {args.out}")
+
+
 def sample(args):
+    from crowgpt.progress import Run
+    from crowgpt.region import SPECIES
     from crowgpt.sample import Sampler, write_samples
 
-    sampler = Sampler(RESULTS / "model" / "model.pt", token_dir=TOKENS)
-    written = write_samples(
-        sampler, RESULTS / "samples", per_species=args.n, temperature=args.temperature
-    )
-    print(f"wrote {len(written)} samples to {RESULTS / 'samples'}")
+    species = args.species or (SPECIES if args.region is not None else None)
+    run = Run(f"SAMPLE {args.checkpoint.parent.name}", ["generate"])
+    with run.stage("generate") as stage:
+        sampler = Sampler(args.checkpoint, token_dir=TOKENS, decoder_state=args.decoder_state)
+        written = write_samples(
+            sampler, args.out, per_species=args.n, temperature=args.temperature,
+            species=species, channel=args.channel, region=args.region, seed=args.seed,
+            max_frames=args.max_frames, on_progress=stage.update,
+        )
+    print(f"wrote {len(written)} samples to {args.out}")
 
 
 def judge(args):
@@ -945,6 +967,8 @@ def main(argv=None):
                    help="score only codebooks >= this; the extender's knob (WP2)")
     p.add_argument("--channels", default=None,
                    help="channels.json from `channels`; adds the channel prefix token")
+    p.add_argument("--regions", default=None,
+                   help="regions.json from `regions`; adds the region prefix token")
     p.set_defaults(func=train)
 
     p = sub.add_parser("flow-train", help="train the rectified-flow DiT on latents")
@@ -989,8 +1013,21 @@ def main(argv=None):
     p.add_argument("--out", default=None)
     p.set_defaults(func=channels)
 
+    p = sub.add_parser("regions", help="look up American Crow regions by recording")
+    p.add_argument("--database", type=Path, default=DATA.parent / "corvid.db")
+    p.add_argument("--out", type=Path, default=DATA / "regions.json")
+    p.set_defaults(func=regions)
+
     p = sub.add_parser("sample", help="generate wavs")
     p.add_argument("-n", type=int, default=8, help="per species")
+    p.add_argument("--checkpoint", type=Path, default=RESULTS / "model" / "model.pt")
+    p.add_argument("--out", type=Path, default=RESULTS / "samples")
+    p.add_argument("--species", help="one species (defaults to american-crow with --region)")
+    p.add_argument("--region", help="region name, e.g. 'Interior West' (default unknown)")
+    p.add_argument("--channel", help="pin a microphone bucket, e.g. channel-003")
+    p.add_argument("--decoder-state", help="finetuned or a decoder checkpoint path")
+    p.add_argument("--seed", type=int, default=0, help="first seed")
+    p.add_argument("--max-frames", type=int, default=225)
     p.add_argument("--temperature", type=float, default=1.0,
                    help="re-measured on the d384-6k model; see sample.py")
     p.set_defaults(func=sample)
