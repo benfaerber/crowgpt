@@ -53,6 +53,7 @@ class Clips:
 
     def __init__(self):
         found, table = CallRecordings(), WholeMap()
+        self.table = table
         if not (np.array([r.id for r in table.rows]) == found.all.ids).all():
             raise ValueError("0326's table no longer lines up with 0331's cached recordings")
         self.person, self.state, self.archive = found.person, found.state, found.archive
@@ -111,7 +112,7 @@ class XenoClips:
 
     def __init__(self):
         outsiders, done = Outsiders(), stored(MEASURED)
-        self.person = outsiders.person
+        self.rows, self.person = outsiders.rows, outsiders.person
         self.raw = np.array([np.nanmedian(done[r.id]["measures"], 0) for r in outsiders.rows])
         name = [region(a, b) for a, b in zip(outsiders.lat, outsiders.lng)]
         self.side = np.array(["West" if n in WEST else "East" if n in EAST else n for n in name])

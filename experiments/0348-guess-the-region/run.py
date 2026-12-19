@@ -7,7 +7,7 @@ from collections import Counter
 import numpy as np
 from regionset import ARCHIVES, HERE, NAMES, ROOT, SIDES, Clips, XenoClips  # isort: skip
 
-from guessing import DRAWS, SEED, Boosted, Folds, Guesser, PerRecordist, Scored
+from guessing import DRAWS, SEED, Boosted, Folds, Guesser, Levels, Scored
 
 sys.path.insert(0, str(ROOT / "crowgpt" / "src"))
 from crowgpt.progress import Run  # noqa: E402
@@ -16,33 +16,6 @@ STAGES = ["recordings", "three tasks", "single calls", "across archives", "borro
 PITCH = NAMES.index("pitch")
 FEWEST_IN_A_STATE = 20
 EXISTS, ACROSS, WORTH_SHOWING = 0.60, 0.55, 0.75
-
-
-class Levels:
-    """The same held-out chances scored for one recording and for one recordist."""
-
-    def __init__(self, chances, truth, person, classes):
-        self.chances, self.truth, self.person, self.classes = chances, truth, person, classes
-        self.folded = PerRecordist(chances, truth, person)
-
-    def report(self):
-        one = Scored(self.truth, self.person, self.classes)
-        many = Scored(self.folded.truth, self.folded.person, self.classes)
-        out = {
-            "one_recording": one.balanced(self.chances.argmax(1)),
-            "one_recordist": many.balanced(self.folded.chances.argmax(1)),
-        }
-        if len(self.classes) == 2:
-            out["first_class_recordist_scores_higher"] = one.ranked(self.chances[:, 0])
-        return out
-
-    def by_class(self):
-        """Share of each class's recordists guessed right, one recordist one vote."""
-        guess = self.folded.chances.argmax(1)
-        return {
-            name: round(float((guess[self.folded.truth == c] == c).mean()), 3)
-            for c, name in enumerate(self.classes)
-        }
 
 
 class Study:

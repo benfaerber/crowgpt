@@ -87,6 +87,17 @@ class Scored:
 
     def balanced(self, guess, weight=None):
         """Share right in each class, averaged over classes; a recordist's rows share one vote per class."""
+        return self._with_interval(*self.balanced_values(guess, weight))
+
+    def ranked(self, score, positive=0, negative=1):
+        """Chance that a recordist of one class scores higher than a recordist of the other."""
+        return self._with_interval(*self.ranked_values(score, positive, negative))
+
+    def gain(self, first, second):
+        """One score less another, both from this object's own resamples so the pairing holds."""
+        return self._with_interval(first[0] - second[0], first[1] - second[1])
+
+    def balanced_values(self, guess, weight=None):
         weight = np.ones(len(guess)) if weight is None else weight
         right = (np.asarray(guess) == self.truth) * weight
         recall, present = [], []
@@ -101,10 +112,9 @@ class Scored:
         def value(w):
             return ((w @ recall) / np.maximum(w @ present, 1e-12)).mean(-1)
 
-        return self._with_interval(value(np.ones(len(self.people))), value(self.draws))
+        return value(np.ones(len(self.people))), value(self.draws)
 
-    def ranked(self, score, positive=0, negative=1):
-        """Chance that a recordist of one class scores higher than a recordist of the other."""
+    def ranked_values(self, score, positive=0, negative=1):
         units = []
         for c in (positive, negative):
             mine = self.truth == c
@@ -124,7 +134,8 @@ class Scored:
             wins = (mass * ~is_low * (below - ties / 2)).sum(-1)
             return wins / ((mass * is_low).sum(-1) * (mass * ~is_low).sum(-1))
 
-        return self._with_interval(value(np.ones(len(self.people))), value(self.draws))
+        with np.errstate(invalid="ignore", divide="ignore"):
+            return value(np.ones(len(self.people))), value(self.draws)
 
     @staticmethod
     def _ties(values, low_mass):
@@ -154,3 +165,30 @@ class PerRecordist:
         self.chances = np.exp(mean) / np.exp(mean).sum(1, keepdims=True)
         self.person = np.array([p for p, _ in keys])
         self.truth = np.array([t for _, t in keys])
+
+
+class Levels:
+    """The same held-out chances scored for one recording and for one recordist."""
+
+    def __init__(self, chances, truth, person, classes):
+        self.chances, self.truth, self.person, self.classes = chances, truth, person, classes
+        self.folded = PerRecordist(chances, truth, person)
+
+    def report(self):
+        one = Scored(self.truth, self.person, self.classes)
+        many = Scored(self.folded.truth, self.folded.person, self.classes)
+        out = {
+            "one_recording": one.balanced(self.chances.argmax(1)),
+            "one_recordist": many.balanced(self.folded.chances.argmax(1)),
+        }
+        if len(self.classes) == 2:
+            out["first_class_recordist_scores_higher"] = one.ranked(self.chances[:, 0])
+        return out
+
+    def by_class(self):
+        """Share of each class's recordists guessed right, one recordist one vote."""
+        guess = self.folded.chances.argmax(1)
+        return {
+            name: round(float((guess[self.folded.truth == c] == c).mean()), 3)
+            for c, name in enumerate(self.classes)
+        }
