@@ -1,0 +1,341 @@
+{
+  "split_hash": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5",
+  "canonical_train": 122932,
+  "held_out_american_crow": 4574,
+  "planted_copies": 32,
+  "codebook_0": {
+    "unique_hashes": {
+      "8": 21198281,
+      "16": 21402396,
+      "32": 19766290
+    },
+    "planted_hit_rates": {
+      "8_frames": 1.0,
+      "16_frames": 1.0,
+      "32_frames": 1.0
+    },
+    "real": {
+      "8": {
+        "eligible": 4362,
+        "hits": 1787,
+        "rate": 0.40967446125630447,
+        "index_candidate_rate": 0.4097
+      },
+      "16": {
+        "eligible": 4072,
+        "hits": 203,
+        "rate": 0.049852652259332025,
+        "index_candidate_rate": 0.0499
+      },
+      "32": {
+        "eligible": 3830,
+        "hits": 27,
+        "rate": 0.007049608355091384,
+        "index_candidate_rate": 0.007
+      }
+    },
+    "generated": {
+      "8": {
+        "eligible": 13394,
+        "hits": 2402,
+        "rate": 0.17933403016275945,
+        "index_candidate_rate": 0.1793,
+        "by_request": {
+          "California": {
+            "eligible": 1943,
+            "hits": 367,
+            "rate": 0.18888317035512095
+          },
+          "Interior West": {
+            "eligible": 1949,
+            "hits": 321,
+            "rate": 0.1646998460749102
+          },
+          "Pacific Northwest": {
+            "eligible": 1954,
+            "hits": 580,
+            "rate": 0.2968270214943705
+          },
+          "Midwest": {
+            "eligible": 1922,
+            "hits": 232,
+            "rate": 0.12070759625390219
+          },
+          "South": {
+            "eligible": 1921,
+            "hits": 239,
+            "rate": 0.12441436751691827
+          },
+          "Northeast": {
+            "eligible": 1905,
+            "hits": 261,
+            "rate": 0.13700787401574804
+          },
+          "unknown": {
+            "eligible": 1800,
+            "hits": 402,
+            "rate": 0.22333333333333333
+          }
+        }
+      },
+      "16": {
+        "eligible": 12003,
+        "hits": 70,
+        "rate": 0.00583187536449221,
+        "index_candidate_rate": 0.0058,
+        "by_request": {
+          "California": {
+            "eligible": 1729,
+            "hits": 7,
+            "rate": 0.004048582995951417
+          },
+          "Interior West": {
+            "eligible": 1755,
+            "hits": 9,
+            "rate": 0.005128205128205128
+          },
+          "Pacific Northwest": {
+            "eligible": 1758,
+            "hits": 30,
+            "rate": 0.017064846416382253
+          },
+          "Midwest": {
+            "eligible": 1744,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "South": {
+            "eligible": 1748,
+            "hits": 5,
+            "rate": 0.002860411899313501
+          },
+          "Northeast": {
+            "eligible": 1738,
+            "hits": 5,
+            "rate": 0.0028768699654775605
+          },
+          "unknown": {
+            "eligible": 1531,
+            "hits": 14,
+            "rate": 0.009144350097975179
+          }
+        }
+      },
+      "32": {
+        "eligible": 10800,
+        "hits": 1,
+        "rate": 9.259259259259259e-05,
+        "index_candidate_rate": 0.0001,
+        "by_request": {
+          "California": {
+            "eligible": 1540,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Interior West": {
+            "eligible": 1560,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Pacific Northwest": {
+            "eligible": 1566,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Midwest": {
+            "eligible": 1605,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "South": {
+            "eligible": 1607,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Northeast": {
+            "eligible": 1573,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "unknown": {
+            "eligible": 1349,
+            "hits": 1,
+            "rate": 0.0007412898443291327
+          }
+        }
+      }
+    }
+  },
+  "all_codebooks": {
+    "unique_hashes": {
+      "8": 22403221,
+      "16": 21494704,
+      "32": 19791128
+    },
+    "planted_hit_rates": {
+      "8_frames": 1.0,
+      "16_frames": 1.0,
+      "32_frames": 1.0
+    },
+    "real": {
+      "8": {
+        "eligible": 4362,
+        "hits": 18,
+        "rate": 0.0041265474552957355,
+        "index_candidate_rate": 0.0046
+      },
+      "16": {
+        "eligible": 4072,
+        "hits": 11,
+        "rate": 0.0027013752455795677,
+        "index_candidate_rate": 0.0029
+      },
+      "32": {
+        "eligible": 3830,
+        "hits": 10,
+        "rate": 0.0026109660574412533,
+        "index_candidate_rate": 0.0026
+      }
+    },
+    "generated": {
+      "8": {
+        "eligible": 13394,
+        "hits": 0,
+        "rate": 0.0,
+        "index_candidate_rate": 0.0,
+        "by_request": {
+          "California": {
+            "eligible": 1943,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Interior West": {
+            "eligible": 1949,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Pacific Northwest": {
+            "eligible": 1954,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Midwest": {
+            "eligible": 1922,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "South": {
+            "eligible": 1921,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Northeast": {
+            "eligible": 1905,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "unknown": {
+            "eligible": 1800,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "16": {
+        "eligible": 12003,
+        "hits": 0,
+        "rate": 0.0,
+        "index_candidate_rate": 0.0,
+        "by_request": {
+          "California": {
+            "eligible": 1729,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Interior West": {
+            "eligible": 1755,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Pacific Northwest": {
+            "eligible": 1758,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Midwest": {
+            "eligible": 1744,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "South": {
+            "eligible": 1748,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Northeast": {
+            "eligible": 1738,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "unknown": {
+            "eligible": 1531,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "32": {
+        "eligible": 10800,
+        "hits": 0,
+        "rate": 0.0,
+        "index_candidate_rate": 0.0,
+        "by_request": {
+          "California": {
+            "eligible": 1540,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Interior West": {
+            "eligible": 1560,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Pacific Northwest": {
+            "eligible": 1566,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Midwest": {
+            "eligible": 1605,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "South": {
+            "eligible": 1607,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "Northeast": {
+            "eligible": 1573,
+            "hits": 0,
+            "rate": 0.0
+          },
+          "unknown": {
+            "eligible": 1349,
+            "hits": 0,
+            "rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "generated": 14336,
+  "model_hash": "0adc043a5316c76941ee002208ef6e348e966e135bf188ca68440b2539781c84",
+  "supplementary_all_codebooks_16": {
+    "augmented_train": 122930,
+    "planted_hits": 8,
+    "real_hits": 1,
+    "generated_hits": 0
+  },
+  "flag": false
+}
