@@ -9,6 +9,7 @@ import pytest
 from crowgpt.judge import NgramIndex
 from crowgpt.region import REGIONS
 from draw import BATCH, batches
+from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
 from run import grid, report
 from scoring import E, W, Experiment, verdict
@@ -17,6 +18,22 @@ from hear import HOP, gap  # isort: skip (adds 0326 and its own run.py to sys.pa
 
 PINS = list("abcd")
 JUDGES = {"west_east": True, "six": True}
+
+
+def test_examples_are_the_first_eligible_matched_triples():
+    ids = np.arange(len(ARMS) * 4 * 3)
+    rows = np.rec.fromarrays([ids, np.full(ids.shape, 24000), np.ones_like(ids), ids * 0. + .5],
+                             names="id,samples,isolated,crow")
+    which = np.array([ARMS.index(a) for a in REQUESTS])
+    grid = rows.reshape(4, 3, -1)
+    grid[0, 0, which[1]]["samples"] -= 1
+    grid[0, 1, which[0]]["crow"] = np.nan
+    grid[1, 0, which[2]]["isolated"] = 0
+    ledger = {"arms": list(ARMS), "pins": PINS, "per_pin": 3}
+    pairs = list(selected(rows, ledger))
+    assert [(pin, i) for pin, i, _ in pairs] == [("a", 2), ("b", 1)]
+    assert np.array_equal(pairs[0][2]["id"], 2 * len(ARMS) + which)
+    assert np.array_equal(pairs[1][2]["id"], 4 * len(ARMS) + which)
 
 
 def test_seed_pairs_and_ids_are_complete():
