@@ -5,12 +5,16 @@ are claimed and completed the way generate_worker.py does. What matters here
 is what a stranger can and cannot make the box do.
 """
 
+import sqlite3
+
 import pytest
 
 from fieldserver.api import demo as demo_api
 from fieldserver.app import create_app
+from fieldserver.core import schema
+from fieldserver.stores import demo
 from fieldserver.stores.demo import MAX_WAITING, MENU, SHELF_DEPTH, DemoPool
-from fieldserver.stores.generations import GenerationStore
+from fieldserver.stores.generations import REGIONS, REGION_MODEL, GenerationStore
 
 
 @pytest.fixture
@@ -42,7 +46,7 @@ def finish(generations, limit=None):
 class TestShelf:
 
     def test_restock_queues_depth_per_item_at_low_priority(self, pool, generations):
-        assert pool.restock() == SHELF_DEPTH * len(MENU)
+        assert pool.restock() == SHELF_DEPTH * len(pool.menu)
         assert pool.restock() == 0
         job = generations.claim_next()
         assert job["source"] == "demo"
@@ -106,7 +110,7 @@ class TestRoutes:
         assert response.status_code == 200
         body = response.get_json()
         assert [i["key"] for i in body["items"]] == list(MENU)
-        assert body["shelf"] == {key: 0 for key in MENU}
+        assert body["shelf"] == {key: 0 for key in pool.menu}
         assert pool.restock() == 0
 
     def test_a_press_answers_from_the_shelf(self, client, pool, generations):
@@ -191,6 +195,81 @@ def _all(generations):
         return [dict(r) for r in conn.execute("SELECT * FROM generations")]
 
 
+class TestRegionalCaws:
+    @pytest.fixture
+    def checkpoint(self, monkeypatch, tmp_path):
+        path = tmp_path / "model.pt"
+        monkeypatch.setattr(demo, "REGION_CHECKPOINT", path)
+        return path
+
+    def test_legacy_installation_keeps_five_choices(self, checkpoint, db_path, generations):
+        client = create_app(db_path).test_client()
+        menu = client.get("/api/demo/menu").get_json()
+        assert len(menu["items"]) == 5 and menu["regions"] == []
+        assert set(menu["shelf"]) == set(MENU)
+        assert client.post("/api/demo/generate/caw-interior-west").status_code == 404
+        assert all(row["region"] is None for row in _all(generations))
+
+    def test_six_choices_each_get_a_distinct_shelf(self, checkpoint, db_path, generations):
+        checkpoint.touch()
+        client = create_app(db_path).test_client()
+        pool = DemoPool(generations)
+        menu = client.get("/api/demo/menu").get_json()
+        assert [item["key"] for item in menu["items"]] == list(MENU)
+        assert len(menu["regions"]) == 6
+        assert [item["region"] for item in menu["regions"]] == list(REGIONS)
+        assert len(_all(generations)) == 11 * SHELF_DEPTH
+        for key in ("caw-utah", "caw-unknown", "alarm-call-interior-west"):
+            assert client.post("/api/demo/generate/" + key).status_code == 404
+
+        # Promote a pending refill, with arbitrary form fields unable to change it.
+        response = client.post("/api/demo/generate/caw-interior-west",
+                               data={"region": "South", "call_type": "alarm call"})
+        assert response.status_code == 202
+        job = response.get_json()
+        assert job["region"] == "Interior West" and job["call_type"] is None
+        assert job["model"] == REGION_MODEL
+        assert len(_all(generations)) == 11 * SHELF_DEPTH + 1
+        finish(generations, limit=1)
+        ready = client.get(f"/api/demo/generations/{job['id']}").get_json()
+        assert ready["region"] == job["region"] and ready["state"] == "done"
+        finish(generations)
+        expected = {key: SHELF_DEPTH for key in pool.menu}
+        assert pool.shelf() == expected
+        # In reverse order so taking the oldest regional clip would fail.
+        for item in reversed(menu["regions"]):
+            response = client.post("/api/demo/generate/" + item["key"])
+            assert response.status_code == 200
+            assert response.get_json()["region"] == item["region"]
+            expected[item["key"]] -= 1
+            assert pool.shelf() == expected
+        assert "region" not in client.post("/api/demo/generate/caw").get_json()
+
+    def test_region_is_required_and_demo_only(self, generations):
+        for model, source, call_type, region in (
+            (REGION_MODEL, "chat", None, "California"),
+            (REGION_MODEL, "demo", None, None),
+            (REGION_MODEL, "demo", None, "unknown"),
+            (REGION_MODEL, "demo", "alarm call", "South"),
+            ("crowgpt2", "demo", None, "California"),
+            ("model-calltype", "demo", "call", "Northeast"),
+        ):
+            with pytest.raises(ValueError):
+                generations.request(call_type, model=model, source=source, region=region)
+        assert not _all(generations)
+
+    def test_existing_caw_survives_upgrade(self, tmp_path):
+        db = tmp_path / "old.db"
+        schema.upgrade_to(db, "0047_scan_place_names")
+        with sqlite3.connect(db) as conn:
+            conn.execute("INSERT INTO generations (model, seed, state, created_at, source, priority)"
+                         " VALUES ('crowgpt2', 42, 'queued', '2026-12-19', 'demo', 0)")
+        schema.upgrade(db)
+        pool = DemoPool(GenerationStore(db, tmp_path / "generated"))
+        job = pool.take("caw")
+        assert job["region"] is None and job["seed"] == 42 and job["priority"] == 1
+
+
 class TestUsage:
     """Every press is counted and kept, and no address is."""
 
@@ -214,7 +293,7 @@ class TestUsage:
         assert day["outcomes"] == {"shelf": SHELF_DEPTH + 1, "waited": 3 - SHELF_DEPTH}
         assert day["visitors"] == 1
         assert [press["item"] for press in body["recent"]] == ["caw"] + ["alarm-call"] * 3
-        assert body["since"] is not None and set(body["shelf"]) == set(MENU)
+        assert body["since"] is not None and set(body["shelf"]) == set(pool.menu)
 
     def test_a_press_turned_away_is_counted_and_asks_for_nothing(self, client, monkeypatch,
                                                                  db_path, operator):

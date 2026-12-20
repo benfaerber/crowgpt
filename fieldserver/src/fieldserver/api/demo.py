@@ -62,6 +62,8 @@ def describe(pool, row) -> dict:
         "model": row["model"],
         "call_type": row["call_type"],
     }
+    if row["region"] is not None:
+        body["region"] = row["region"]
     if row["state"] == "done":
         body["duration_sec"] = row["duration_sec"]
         body["clip"] = f"/api/demo/clips/{row['id']}"
@@ -127,6 +129,7 @@ def register(app, d) -> None:
             shelf_lock.release()
         return jsonify({
             "items": [item.describe() for item in MENU.values()],
+            "regions": [item.describe() for item in pool.regions.values()],
             "shelf": shelf,
             "depth": SHELF_DEPTH,
             "turnstile_site_key": turnstile.site_key if turnstile.configured else None,
@@ -141,7 +144,7 @@ def register(app, d) -> None:
 
     @app.post("/api/demo/generate/<key>")
     def demo_generate(key):
-        if key not in MENU:
+        if key not in pool.menu:
             abort(404, "not on the menu")
         request.max_content_length = 8192
         caller = request.remote_addr or "?"
@@ -208,7 +211,7 @@ def register(app, d) -> None:
         days = max(1, min(request.args.get("days", USAGE_DAYS, type=int), MAX_USAGE_DAYS))
         return jsonify({
             **usage.report(days),
-            "items": [item.describe() for item in MENU.values()],
+            "items": [item.describe() for item in pool.menu.values()],
             "shelf": pool.shelf(),
             "depth": SHELF_DEPTH,
             "presses_per_hour": PRESSES_PER_HOUR,

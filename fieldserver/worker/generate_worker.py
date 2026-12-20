@@ -9,7 +9,7 @@ length: birdnetlib permanently blinds torch to the GPU in-process, so torch
 work lives in processes that never import the analyzer. This worker imports
 crowgpt and nothing from analyzer.
 
-Three models answer, each by its own recipe. The releases (CrowGPT1, CrowGPT2)
+Each model answers by its own recipe. The releases (CrowGPT1, CrowGPT2)
 come whole from crowgpt.releases — checkpoint, decoder state and sampling in
 one piece, because dropping a leg of a release recipe produces different audio
 under the same name. model-calltype is not a release and its recipe is stated
@@ -18,7 +18,8 @@ answers the buttons, and its sampling stays at the defaults (T 1.0 / k 200 /
 225 frames = 3 s) — 0069's T 1.1 adoption was measured on longctx and does not
 transfer sight unseen. A request addressed to a release has call_type NULL by
 the store's rule; the release models' manifests carry no call types, so the
-prefix simply never writes one.
+prefix simply never writes one. The separate regional demo uses the recipe
+heard in 0626. Only its region changes between the six requests.
 
   ../crowgpt/.venv/bin/python worker/generate_worker.py
   # one pass then exit (cron / test):
@@ -42,8 +43,9 @@ sys.path.insert(0, str(FIELDSERVER / "src"))
 sys.path.insert(0, str(REPO / "crowgpt" / "src"))
 
 from crowgpt import releases  # noqa: E402 — stdlib-only until .sampler()
+from fieldserver.stores.demo import REGION_CHECKPOINT  # noqa: E402
 from fieldserver.stores.generations import (  # noqa: E402
-    CALL_TYPES, MODELS, SEED_SPAN, GenerationStore)
+    CALL_TYPES, MODELS, REGIONS, REGION_MODEL, SEED_SPAN, GenerationStore)
 
 DEFAULT_DB = FIELDSERVER / "instance" / "field.db"
 
@@ -56,19 +58,21 @@ SAMPLE_RATE = 24_000
 #: seed that produced the kept clip back to the row so it stays reproducible.
 MIN_SECONDS = 1.0
 MAX_DRAWS = 4
+REGION_CHANNEL = "channel-015"
 
 
 class Recipe:
     """One addressable model: its checkpoint, decoder and sampling, in one piece."""
 
     def __init__(self, name, checkpoint, decoder_state, species, sampling,
-                 call_types=()):
+                 call_types=(), regions=()):
         self.name = name
         self.checkpoint = checkpoint
         self.decoder_state = decoder_state
         self.species = species
         self.sampling = sampling
         self.call_types = tuple(call_types)
+        self.regions = tuple(regions)
 
     @classmethod
     def from_release(cls, name):
@@ -90,6 +94,10 @@ RECIPES = {
         call_types=CALL_TYPES),
     "crowgpt1": Recipe.from_release("crowgpt1"),
     "crowgpt2": Recipe.from_release("crowgpt2"),
+    REGION_MODEL: Recipe(
+        REGION_MODEL, REGION_CHECKPOINT, "finetuned", "american-crow",
+        {"temperature": 1.1, "top_k": 200, "max_frames": 460, "channel": REGION_CHANNEL},
+        regions=REGIONS),
     # The standing crowgpt3 candidate at its serving cell — 0075's batch-32
     # retrain, in chat for the ear test, not a release. See the 0075 README.
     "model-longctx-ct-b32": Recipe(
@@ -100,9 +108,9 @@ RECIPES = {
         call_types=CALL_TYPES),
 }
 
-if set(RECIPES) != set(MODELS):
+if set(RECIPES) != set(MODELS) | {REGION_MODEL}:
     raise RuntimeError(
-        f"the server offers {sorted(MODELS)} but this worker answers "
+        f"the server offers {sorted(set(MODELS) | {REGION_MODEL})} but this worker answers "
         f"{sorted(RECIPES)} — fix one list")
 
 #: Same trade as the transcriber's fifteen minutes: the GPU trains models most
@@ -127,7 +135,12 @@ class LazySampler:
         self._sampler = None
         self._last_used = 0.0
 
-    def audio(self, recipe, call_type, seed):
+    def audio(self, recipe, call_type, seed, region=None):
+        if recipe.regions:
+            if region not in recipe.regions or call_type is not None:
+                raise ValueError("a regional caw requires a named region and no call type")
+        elif region is not None:
+            raise ValueError(f"{recipe.name} cannot condition on a region")
         if self._name != recipe.name:
             self._drop()
             from crowgpt.sample import Sampler  # noqa: PLC0415 — torch, on demand
@@ -141,12 +154,16 @@ class LazySampler:
                 raise RuntimeError(
                     f"{recipe.name} cannot condition on: "
                     f"{', '.join(sorted(missing))}")
+            if recipe.regions and (
+                    set(recipe.regions) - set(sampler.vocabulary.regions)
+                    or recipe.sampling["channel"] not in sampler.vocabulary.channels):
+                raise RuntimeError(f"{recipe.name} lacks the required region or microphone tokens")
             self._sampler = sampler
             self._name = recipe.name
             print(f"loaded on {sampler.device} in "
                   f"{time.monotonic() - started:.1f}s", flush=True)
         try:
-            return self._sampler.audio(recipe.species, call_type=call_type,
+            return self._sampler.audio(recipe.species, call_type=call_type, region=region,
                                        seed=seed, **recipe.sampling)
         finally:
             # After the work, not before: a slow generation must not be counted
@@ -187,7 +204,7 @@ def process(job, store, sampler) -> float:
     recipe = RECIPES[job["model"]]
     seed = job["seed"]
     for draw in range(1, MAX_DRAWS + 1):
-        audio = sampler.audio(recipe, job["call_type"], seed=seed)
+        audio = sampler.audio(recipe, job["call_type"], seed=seed, region=job.get("region"))
         duration = len(audio) / SAMPLE_RATE
         if duration >= MIN_SECONDS:
             break
@@ -260,7 +277,7 @@ def main(argv=None) -> int:
             time.sleep(poll)
             continue
         print(f"request {job['id']}: {job['model']} generating "
-              f"{job['call_type'] or 'a caw'!r} (seed {job['seed']})…",
+              f"{job['call_type'] or job.get('region') or 'a caw'!r} (seed {job['seed']})…",
               flush=True)
         started = time.monotonic()
         try:

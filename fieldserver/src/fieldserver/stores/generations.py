@@ -43,6 +43,12 @@ MODELS = {
 }
 DEFAULT_MODEL = "model-calltype"
 
+# Separate from MODELS, which is the operator chat's menu. Only the fixed
+# public caw choices use this checkpoint. The worker checks these names
+# against the vocabulary without the server needing torch or the corpus.
+REGION_MODEL = "model-region-0625"
+REGIONS = ("California", "Interior West", "Pacific Northwest", "Midwest", "South", "Northeast")
+
 #: Highest seed handed out; small enough to read aloud off the dashboard.
 SEED_SPAN = 1_000_000
 
@@ -54,15 +60,20 @@ class GenerationStore(Database):
         self.clip_dir.mkdir(parents=True, exist_ok=True)
 
     def request(self, call_type, model=DEFAULT_MODEL, contributor_id=None,
-                source="chat", priority=1):
+                source="chat", priority=1, region=None):
         """Queue one exchange. Chat rows wait on somebody, so priority 1.
 
         `stores/demo.py` queues its own rows with source 'demo' through this,
         at priority 0 when nobody is waiting and 1 when a visitor is.
         """
-        if model not in MODELS:
+        if model == REGION_MODEL:
+            if source != "demo" or region not in REGIONS or call_type is not None:
+                raise ValueError("a regional caw needs a named demo region and no call type")
+        elif region is not None:
+            raise ValueError(f"{model} does not take a region")
+        elif model not in MODELS:
             raise ValueError(f"model must be one of {', '.join(MODELS)}")
-        allowed = MODELS[model]
+        allowed = MODELS.get(model, ())
         if allowed and call_type not in allowed:
             raise ValueError(
                 f"{model} takes a call_type from: {', '.join(allowed)}")
@@ -71,10 +82,10 @@ class GenerationStore(Database):
         with self._connect() as conn:
             cur = conn.execute(
                 "INSERT INTO generations (call_type, model, seed, requested_by, "
-                "state, created_at, source, priority) "
-                "VALUES (?, ?, ?, ?, 'queued', ?, ?, ?)",
+                "state, created_at, source, priority, region) "
+                "VALUES (?, ?, ?, ?, 'queued', ?, ?, ?, ?)",
                 (call_type, model, secrets.randbelow(SEED_SPAN), contributor_id,
-                 utc_now(), source, int(priority)))
+                 utc_now(), source, int(priority), region))
             return self._row(conn, cur.lastrowid)
 
     def get(self, generation_id):

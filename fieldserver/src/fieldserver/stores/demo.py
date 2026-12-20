@@ -20,20 +20,29 @@ rows; everything here filters to 'demo'.
 
 from pathlib import Path
 
+from ..core.paths import PROJECT_ROOT
 from .db_base import Database, utc_now
-from .generations import GenerationStore
+from .generations import REGIONS, REGION_MODEL, GenerationStore
 
 
 class MenuItem:
-    def __init__(self, key, label, model, call_type):
+    def __init__(self, key, label, model, call_type, region=None):
         self.key = key
         self.label = label
         self.model = model
         self.call_type = call_type
+        self.region = region
+
+    @property
+    def identity(self):
+        return self.model, self.call_type, self.region
 
     def describe(self) -> dict:
-        return {"key": self.key, "label": self.label, "model": self.model,
+        item = {"key": self.key, "label": self.label, "model": self.model,
                 "call_type": self.call_type}
+        if self.region is not None:
+            item["region"] = self.region
+        return item
 
 
 #: What the page may ask for. The conditioned model answers the four call
@@ -46,6 +55,14 @@ MENU = {item.key: item for item in (
     MenuItem("song", "Song", "model-calltype", "song"),
     MenuItem("caw", "A caw from CrowGPT2", "crowgpt2", None),
 )}
+
+# Old pages turn every member of "items" into a button. Offer these as a
+# separate selector, and only on installations with the experimental weights.
+REGION_CHECKPOINT = PROJECT_ROOT.parent / "crowgpt" / "results" / REGION_MODEL / "model.pt"
+REGION_MENU = {}
+for region in REGIONS:
+    key = "caw-" + region.lower().replace(" ", "-")
+    REGION_MENU[key] = MenuItem(key, f"{region} caw", REGION_MODEL, None, region)
 
 #: Finished clips kept waiting per item. Two is a press and a follow-up press
 #: answered at once while the refill for the first is still generating.
@@ -63,6 +80,8 @@ class DemoPool(Database):
     def __init__(self, generations: GenerationStore):
         super().__init__(generations.db_path)
         self.generations = generations
+        self.regions = REGION_MENU if REGION_CHECKPOINT.is_file() else {}
+        self.menu = {**MENU, **self.regions}
 
     # --- what the page asks ----------------------------------------------
 
@@ -75,27 +94,27 @@ class DemoPool(Database):
         queues a job behind one that would answer the same question. Only an
         item with nothing in flight queues a new job. Call `restock` after.
         """
-        item = MENU[key]
+        item = self.menu[key]
         now = utc_now()
         with self._connect() as conn:
             row = conn.execute(
                 "UPDATE generations SET served_at = ? WHERE id = ("
                 "  SELECT id FROM generations WHERE source = 'demo' "
-                "  AND served_at IS NULL AND model = ? AND call_type IS ? "
+                "  AND served_at IS NULL AND model = ? AND call_type IS ? AND region IS ? "
                 "  AND state = 'done' ORDER BY id LIMIT 1) RETURNING id",
-                (now, item.model, item.call_type)).fetchone()
+                (now, *item.identity)).fetchone()
             if row is None:
                 row = conn.execute(
                     "UPDATE generations SET served_at = ?, priority = 1 "
                     "WHERE id = ("
                     "  SELECT id FROM generations WHERE source = 'demo' "
-                    "  AND served_at IS NULL AND model = ? AND call_type IS ? "
+                    "  AND served_at IS NULL AND model = ? AND call_type IS ? AND region IS ? "
                     "  AND state IN ('queued', 'running') "
                     "  ORDER BY state = 'running' DESC, id LIMIT 1) RETURNING id",
-                    (now, item.model, item.call_type)).fetchone()
+                    (now, *item.identity)).fetchone()
             if row is not None:
                 return self._row(conn, row["id"])
-        row = self.generations.request(item.call_type, model=item.model,
+        row = self.generations.request(item.call_type, model=item.model, region=item.region,
                                        source="demo", priority=1)
         with self._connect() as conn:
             conn.execute("UPDATE generations SET served_at = ? WHERE id = ?",
@@ -135,15 +154,15 @@ class DemoPool(Database):
     def restock(self, depth: int = SHELF_DEPTH) -> int:
         """Queue refills so every item has `depth` clips waiting or on the way."""
         queued = 0
-        for item in MENU.values():
+        for item in self.menu.values():
             with self._connect() as conn:
                 have = conn.execute(
                     "SELECT COUNT(*) FROM generations WHERE source = 'demo' "
-                    "AND served_at IS NULL AND model = ? AND call_type IS ? "
+                    "AND served_at IS NULL AND model = ? AND call_type IS ? AND region IS ? "
                     "AND state IN ('queued', 'running', 'done')",
-                    (item.model, item.call_type)).fetchone()[0]
+                    item.identity).fetchone()[0]
             for _ in range(depth - have):
-                self.generations.request(item.call_type, model=item.model,
+                self.generations.request(item.call_type, model=item.model, region=item.region,
                                          source="demo", priority=0)
                 queued += 1
         return queued
@@ -152,12 +171,12 @@ class DemoPool(Database):
         """Finished, unserved clips per item — the health line of the pool."""
         with self._connect() as conn:
             counts = {}
-            for item in MENU.values():
+            for item in self.menu.values():
                 counts[item.key] = conn.execute(
                     "SELECT COUNT(*) FROM generations WHERE source = 'demo' "
                     "AND served_at IS NULL AND state = 'done' "
-                    "AND model = ? AND call_type IS ?",
-                    (item.model, item.call_type)).fetchone()[0]
+                    "AND model = ? AND call_type IS ? AND region IS ?",
+                    item.identity).fetchone()[0]
         return counts
 
     def prune(self, keep_hours: float = KEEP_SERVED_HOURS) -> int:
