@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+from dataclasses import dataclass
 from pathlib import Path
 
 from crowgpt.region import REGIONS, UNKNOWN
@@ -24,6 +25,27 @@ SEED = 625
 N_PER_PIN = 512
 N_PINS = 4
 N_CLUSTERS = 32
+
+
+@dataclass(frozen=True)
+class DrawSet:
+    """Separate fixed sizes, seed ranges, audio caches and reports for the two tests."""
+
+    kind: str
+    folder: Path
+    per_pin: int
+    first_seed: int
+
+    def ledger(self):
+        data = json.loads((self.folder / "draws.json").read_text())
+        assert data["per_pin"] == self.per_pin and data["arms"] == list(ARMS)
+        count = self.per_pin * N_PINS // data["batch"]
+        assert data["batch_seeds"] == list(range(self.first_seed, self.first_seed + count))
+        return data
+
+
+ORIGINAL = DrawSet("generated", HERE, N_PER_PIN, SEED * 10_000)
+REPLICATION = DrawSet("replication", HERE / "replication", 2048, 6_260_000)
 
 
 def digest(path):

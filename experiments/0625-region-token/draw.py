@@ -1,5 +1,6 @@
 """Matched draws. Every requested row survives to the denominator, including silence."""
 
+import argparse
 import json
 
 import numpy as np
@@ -11,21 +12,21 @@ from crowgpt.region import SPECIES
 from crowgpt.sample import Sampler
 from crowgpt.train import require_device
 from study import (
-    ARMS, CHECKPOINT, HERE, N_PER_PIN, N_PINS, SEED, SPLIT, WORK, digest, split_info, write,
+    ARMS, CHECKPOINT, HERE, N_PINS, ORIGINAL, REPLICATION, SPLIT, WORK, digest, split_info, write,
 )
 
 BATCH = 64
 SETTINGS = dict(temperature=1.1, top_k=200, max_frames=460, use_cache=True)
-OUT = WORK / "generated"
+OUT = WORK / ORIGINAL.kind
 
 
-def batches(pins):
+def batches(pins, trial=ORIGINAL):
     """Id order after sorting is microphone, paired draw, then request."""
-    assert N_PER_PIN % BATCH == 0 and len(pins) == N_PINS
+    assert trial.per_pin % BATCH == 0 and len(pins) == N_PINS
     for pin_index, pin in enumerate(pins):
-        for start in range(0, N_PER_PIN, BATCH):
-            base = pin_index * N_PER_PIN + start
-            seed = SEED * 10000 + base // BATCH
+        for start in range(0, trial.per_pin, BATCH):
+            base = pin_index * trial.per_pin + start
+            seed = trial.first_seed + base // BATCH
             for column, region in enumerate(ARMS):
                 ids = np.arange(base, base + BATCH) * len(ARMS) + column
                 yield f"{base // BATCH:04d}-{column}", pin, seed, region, ids
@@ -46,8 +47,9 @@ def render(sampler, streams, keep=None):
 
 
 @torch.inference_mode()
-def main():
-    run = Run("0625 matched region draws", ["load", "generate"])
+def main(trial=ORIGINAL):
+    title = "0625 matched region draws" if trial == ORIGINAL else "0625 replication draws"
+    run = Run(title, ["load", "generate"])
     with run.stage("load") as stage:
         train = json.loads((HERE / "training.json").read_text())
         judged = json.loads((HERE / "judge.json").read_text())
@@ -58,23 +60,29 @@ def main():
         sampler = Sampler(CHECKPOINT, device=require_device(), decoder_state="finetuned")
         assert sampler.device == "cuda" and sampler.vocabulary.regions == list(ARMS)
         assert not sampler.vocabulary.call_types
-        OUT.mkdir(parents=True, exist_ok=True)
-        jobs = list(batches(pins))
+        out = WORK / trial.kind
+        out.mkdir(parents=True, exist_ok=True)
+        jobs = list(batches(pins, trial))
         manifest = {
             "split_hash": split_hash, "model_hash": model_hash, "settings": SETTINGS,
             "decoder": "finetuned", "species": SPECIES, "batch": BATCH, "arms": list(ARMS),
-            "per_pin": N_PER_PIN, "pins": pins, "batch_seeds": sorted({s for _, _, s, _, _ in jobs}),
+            "per_pin": trial.per_pin, "pins": pins, "batch_seeds": sorted({s for _, _, s, _, _ in jobs}),
         }
-        ledger = HERE / "draws.json"
+        if trial == REPLICATION:
+            prior = ORIGINAL.ledger()
+            assert not set(prior["batch_seeds"]) & set(manifest["batch_seeds"])
+            assert all(prior[k] == v for k, v in manifest.items() if k not in ("batch_seeds", "per_pin"))
+        ledger = trial.folder / "draws.json"
         if ledger.is_file() and json.loads(ledger.read_text()) != manifest:
             raise ValueError("the draw recipe changed")
         write(ledger, manifest)
+        assert trial.ledger() == manifest
         stage.say(f"Step {train['selected_step']}, {len(pins)} pins, {len(ARMS)} requests each")
     with run.stage("generate") as stage:
         total = len(jobs) * BATCH
         stage.update(0, total)
         for i, (key, pin, seed, region, ids) in enumerate(jobs, 1):
-            path = OUT / f"{key}.npz"
+            path = out / f"{key}.npz"
             if path.exists():
                 with np.load(path) as saved:
                     assert np.array_equal(ids, saved["ids"])
@@ -96,4 +104,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--replication", action="store_true")
+    main(REPLICATION if parser.parse_args().replication else ORIGINAL)

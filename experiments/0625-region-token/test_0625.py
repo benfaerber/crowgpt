@@ -16,7 +16,7 @@ from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
 from run import grid, report
 from region_contrasts import E, W, Experiment, verdict
-from study import ARMS, N_PER_PIN, N_PINS
+from study import ARMS, N_PER_PIN, N_PINS, ORIGINAL, REPLICATION
 from hear import HOP, gap  # isort: skip (adds 0326 and its own run.py to sys.path)
 from teacher import AudioBits, summary
 
@@ -73,17 +73,20 @@ def test_examples_are_the_first_eligible_matched_triples():
     assert np.array_equal(pairs[1][2]["id"], 4 * len(ARMS) + which)
 
 
-def test_seed_pairs_and_ids_are_complete():
+@pytest.mark.parametrize("trial", [ORIGINAL, REPLICATION])
+def test_seed_pairs_and_ids_are_complete(trial):
     arms = {}
     ids = []
-    for _, pin, seed, request, rows in batches(PINS):
+    for _, pin, seed, request, rows in batches(PINS, trial):
         ids.extend(rows)
-        assert (rows // len(ARMS) // N_PER_PIN == PINS.index(pin)).all()
+        assert (rows // len(ARMS) // trial.per_pin == PINS.index(pin)).all()
         assert (rows % len(ARMS) == ARMS.index(request)).all()
         arms.setdefault((pin, seed), []).append(request)
-    assert sorted(ids) == list(range(N_PER_PIN * N_PINS * len(ARMS)))
-    assert len(arms) == N_PINS * N_PER_PIN // BATCH
+    assert sorted(ids) == list(range(trial.per_pin * N_PINS * len(ARMS)))
+    assert len(arms) == N_PINS * trial.per_pin // BATCH
     assert all(tuple(a) == ARMS for a in arms.values())
+    expected = range(6_250_000, 6_250_032) if trial == ORIGINAL else range(6_260_000, 6_260_128)
+    assert sorted({seed for _, seed in arms}) == list(expected)
 
 
 def test_five_codebooks_keep_the_original_draw_and_pair_the_comparison():
