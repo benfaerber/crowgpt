@@ -1,4 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
+import { fileURLToPath } from "node:url";
 
 const api = "https://field.crowgpt.org";
 const menu = { items: [{ key: "caw", label: "A caw", model: "crowgpt2", call_type: null }],
@@ -9,6 +10,9 @@ const regions = ["California", "Interior West", "Pacific Northwest", "Midwest", 
     model: "model-region-0625", call_type: null, label: region + " caw",
   }));
 const headers = { "Access-Control-Allow-Origin": "*" };
+// A 204 makes VoiceNote retry the URL through the audio element. Serve a
+// real, already public WAV so a completed reply exercises browser decoding.
+const generatedWav = fileURLToPath(new URL("../src/assets/crowgpt2-preview.wav", import.meta.url));
 
 async function setup(page: Page, options: { apiDown?: boolean; widgetDown?: boolean; regional?: boolean } = {}) {
   await page.route(`${api}/api/demo/menu`, route => route.fulfill({
@@ -86,7 +90,7 @@ test("a regional caw spends one check and keeps its region on the voice note", a
       ...choice, id: 8, state: "done", seed: 88, clip: "/api/demo/clips/8",
     } });
   });
-  await page.route(`${api}/api/demo/clips/8`, route => route.fulfill({ status: 204, headers }));
+  await page.route(`${api}/api/demo/clips/8`, route => route.fulfill({ path: generatedWav, headers }));
   await setup(page, { regional: true });
   const picker = page.getByRole("combobox", { name: "Caw by region" });
   const make = page.getByRole("button", { name: "Make a caw" });
@@ -122,13 +126,17 @@ test("waiting for a regional caw plays only the requested bird", async ({ page }
     route.fulfill({ headers, status: 202, json: { ...result, state: "running", ahead: 0 } }));
   await page.route(`${api}/api/demo/generations/10`, route =>
     route.fulfill({ headers, json: { ...result, state: "done", clip: "/api/demo/clips/10" } }));
-  await page.route(`${api}/api/demo/clips/10`, route => route.fulfill({ status: 204, headers }));
+  await page.route(`${api}/api/demo/clips/10`, route => route.fulfill({ path: generatedWav, headers }));
   await setup(page, { regional: true });
   await solve(page);
   await page.getByRole("button", { name: "Make a caw" }).click();
   await expect(page.locator(".chat-typing-label")).toContainText("about a minute");
   await expect(page.locator(".chat-meta")).toContainText("Interior West caw", { timeout: 10000 });
-  await expect.poll(() => sounds).toEqual([`${api}/api/demo/clips/10`]);
+  await page.waitForFunction(() => {
+    const audio = document.querySelector<HTMLAudioElement>(".voice-note audio");
+    return audio && audio.readyState >= 2 && audio.currentSrc.startsWith("blob:");
+  }, null, { timeout: 5000 });
+  expect(sounds).toEqual([`${api}/api/demo/clips/10`]);
 });
 
 test("a queued regional reply cannot silently play the wrong region", async ({ page }) => {
