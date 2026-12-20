@@ -53,6 +53,12 @@
 
       <section class="section subpage-lead" id="accents">
         <h1 class="credits-title">Western crows call lower</h1>
+        <p class="accent-jump">
+          <span>On this page:</span>
+          <a href="#accent-map-figure">American Crows (1948–2026)</a> ·
+          <a href="#europe">Europe: Carrion &amp; Hooded Crows</a> ·
+          <a href="#ravens">Common Ravens</a>
+        </p>
         <p class="section-lede">
           Crows in California and the interior West caw about
           <strong>{{accent.gap}} semitones lower</strong> than crows east of the Great
@@ -81,7 +87,7 @@
           <figcaption class="accent-sky" id="accent-sky">
             <span class="accent-wire" aria-hidden="true"></span>
             <span class="accent-sky-title" id="accent-sky-title">How high crows caw, place by place</span>
-            <span class="accent-sky-sub"
+            <span class="accent-sky-sub" id="accent-sky-sub"
               >American Crow · {{accent.recordings}} archive recordings by
               {{accent.people}} people</span
             >
@@ -91,6 +97,7 @@
               <div class="accent-layers" id="accent-layers" role="group" aria-label="What the map shows"></div>
               <p class="accent-hint">Press a place to light up its hexagons and hear a crow recorded there.</p>
             </div>
+            <div class="accent-eras" id="accent-eras" role="group" aria-label="Time period"></div>
             <div class="accent-scale" id="accent-scale"></div>
             <p class="accent-caution" id="accent-caution"></p>
             <div class="accent-map" id="accent-map"></div>
@@ -681,6 +688,123 @@
           birds with western birds. The family I record is in the lower-voiced West,
           and a rule tuned on eastern recordings would hear every one of them as low.
         </p>
+      </section>
+
+      <section class="section" id="europe">
+        <h2 class="finding-subhead">
+          <span>Europe: Carrion and Hooded Crows</span>
+          <span class="finding-exps">
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0628-carrion-and-hooded-across-the-hybrid-zone" target="_blank" rel="noopener" aria-label="Experiment 0628 on GitHub">0628</a>
+          </span>
+        </h2>
+        <p class="section-lede">
+          Across Europe, all-black Carrion Crows and grey-mantled Hooded Crows meet along a
+          narrow hybrid zone from Denmark down through the Elbe and the Alps into northern
+          Italy. Across <strong>1,000 independent recordists</strong>, their broadcast calls
+          show <strong>no sharp wall at that boundary</strong> — identical average length
+          (368.8 against 368.4&nbsp;ms), no roughness jump, and zero excess vocal distance
+          across 5,026 cross-species pairs matched 50–350&nbsp;km apart.
+        </p>
+        <p class="section-lede">
+          What did turn up, once a 2× harmonic-doubling ceiling was folded back in an
+          exploratory check, is a smooth <strong>west-to-east pitch slope inside Carrion
+          Crow</strong> (−0.94 semitones per 10° east): France and Iberia sit highest
+          (~422&nbsp;Hz), dropping toward Germany (~407&nbsp;Hz) and the UK (~401&nbsp;Hz),
+          and flattening out across Hooded Crow (~394&nbsp;Hz). Switch between
+          <strong>Pitch</strong> and <strong>Species mix</strong> below to compare the two.
+        </p>
+
+        <figure class="accent-window" id="europe-map-figure">
+          <figcaption class="accent-sky">
+            <span class="accent-wire" aria-hidden="true"></span>
+            <span class="accent-sky-title" id="europe-sky-title">European crow pitch, place by place</span>
+            <span class="accent-sky-sub" id="europe-sky-sub"
+              >Carrion &amp; Hooded Crow · 1,433 recordings by 1,000 recordists</span
+            >
+          </figcaption>
+          <div class="accent-ground">
+            <div class="accent-ground-head">
+              <div class="accent-layers" id="europe-layers" role="group" aria-label="What the Europe map shows"></div>
+              <p class="accent-hint">Press a region to light up its hexagons. Dashed line: approximate Elbe–Alpine hybrid zone.</p>
+            </div>
+            <div class="accent-scale" id="europe-scale"></div>
+            <p class="accent-caution" id="europe-caution"></p>
+            <div class="accent-map" id="europe-map"></div>
+            <div class="figure-foot">
+              <p class="figure-note">
+                Model-free acoustics only (no BirdNET species embeddings, since BirdNET is
+                trained on Carrion and Hooded Crow labels separately). Each hexagon fades
+                over 240&nbsp;km; land left blank has fewer than three recordists nearby.
+                The octave-folded pitch slope is exploratory and has not yet been
+                independently audited.
+              </p>
+              <button class="table-toggle" type="button" aria-expanded="false" id="europe-map-toggle">
+                Show as table
+              </button>
+            </div>
+            <div class="table-wrap accent-table" id="europe-map-table" hidden></div>
+          </div>
+        </figure>
+      </section>
+
+      <section class="section" id="ravens">
+        <h2 class="finding-subhead">
+          <span>Common Ravens: California clade and trans-Atlantic split</span>
+          <span class="finding-exps">
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0629-global-raven-dialects" target="_blank" rel="noopener" aria-label="Experiment 0629 on GitHub">0629</a>
+          </span>
+        </h2>
+        <p class="section-lede">
+          Common Ravens tell a different geographic story from American Crows. Across
+          <strong>1,490 independent recordists</strong> (one recording per person), Pacific
+          Northwest/Alaska ravens and Eastern North American ravens sound virtually
+          identical across 4,000&nbsp;km. Instead, the vocal boundary inside North America
+          sits right along the <strong>California and Southwest clade</strong>: California/SW
+          ravens call about <strong>1.5 semitones lower</strong> and
+          <strong>35&nbsp;ms shorter</strong> than adjacent PNW/Alaska ravens, and a model
+          on BirdNET call fingerprints separates them <strong>77%</strong> of the time
+          against <strong>63%</strong> on same-recording backgrounds (71% against 60%
+          holding out 5°×5° geographic blocks).
+        </p>
+        <p class="section-lede">
+          Across the Atlantic, North American ravens call <strong>1.9 semitones higher</strong>
+          and <strong>50&nbsp;ms longer</strong> than European ravens (226 against 176&nbsp;ms).
+          Use the <strong>Region</strong> toggle below to switch between North America and
+          Europe.
+        </p>
+
+        <figure class="accent-window" id="raven-map-figure">
+          <figcaption class="accent-sky">
+            <span class="accent-wire" aria-hidden="true"></span>
+            <span class="accent-sky-title" id="raven-sky-title">Common Raven pitch, place by place</span>
+            <span class="accent-sky-sub" id="raven-sky-sub"
+              >Common Raven · North America · 1,141 recordings by 1,141 recordists</span
+            >
+          </figcaption>
+          <div class="accent-ground">
+            <div class="accent-ground-head">
+              <div class="accent-layers" id="raven-layers" role="group" aria-label="What the Common Raven map shows"></div>
+              <p class="accent-hint">Switch between North America and Europe, or press a region to highlight it.</p>
+            </div>
+            <div class="accent-eras" id="raven-views" role="group" aria-label="Continent"></div>
+            <div class="accent-scale" id="raven-scale"></div>
+            <p class="accent-caution" id="raven-caution"></p>
+            <div class="accent-map" id="raven-map"></div>
+            <div class="figure-foot">
+              <p class="figure-note">
+                One recording per recordist, measured with a raven-tuned 110–700&nbsp;Hz
+                cepstral tracker. Restricting California/SW strictly to California west of
+                117°W (outside Chihuahuan Raven range) kept the pitch gap (−1.6&nbsp;st),
+                shorter duration (−30&nbsp;ms) and BirdNET call lead (75% against 67%
+                background). Experiment 0629 has not yet been independently audited.
+              </p>
+              <button class="table-toggle" type="button" aria-expanded="false" id="raven-map-toggle">
+                Show as table
+              </button>
+            </div>
+            <div class="table-wrap accent-table" id="raven-map-table" hidden></div>
+          </div>
+        </figure>
       </section>
       <section class="section section-cta subpage-next">
         <h2>Where next</h2>

@@ -3972,6 +3972,73 @@ audio.scan-media {
 }
 
 .accent-layer-row,
+.accent-jump {
+  margin: 0.7rem 0 1.35rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.accent-jump span {
+  margin-right: 0.35rem;
+}
+
+.accent-jump a {
+  color: var(--text-primary);
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 0.2em;
+}
+
+.accent-jump a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.accent-eras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: -0.35rem 0 1rem;
+}
+
+.accent-era-label {
+  font-size: 0.75rem;
+  font-weight: 550;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-right: 0.25rem;
+}
+
+.accent-era {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 0.22rem 0.72rem;
+  font: inherit;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.accent-era:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.accent-era[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--text-primary);
+  background: color-mix(in oklab, var(--accent) 14%, transparent);
+}
+
+.accent-era:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .accent-sublayers {
   display: flex;
   flex-wrap: wrap;
@@ -4149,6 +4216,23 @@ audio.scan-media {
 
 .accent-hex.is-dim {
   opacity: 0.2;
+}
+
+.accent-hex.is-empty {
+  fill: var(--border-strong);
+  stroke: var(--border-strong);
+  opacity: 0.12;
+}
+
+.accent-hybrid-line {
+  fill: none;
+  stroke: var(--text-primary);
+  stroke-width: 2.2;
+  stroke-dasharray: 7 5;
+  stroke-linecap: round;
+  opacity: 0.72;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
 }
 
 .accent-ring {

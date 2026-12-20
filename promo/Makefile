@@ -1,4 +1,4 @@
-.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits accents findings traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
+.PHONY: help install dev build build-public deploy deploy-dry login typecheck clean ensure-bundle stats stats-check credits accents more-maps findings traffic video video-final video-stills video-explainer video-feature video-feature-script video-owl video-owl-script
 
 # node/npm are nvm lazy-load *zsh functions*, so they don't exist in make's
 # /bin/sh. Resolve nvm's default version and put it first on PATH, the same way
@@ -93,6 +93,9 @@ accents:
 	ffmpeg -loglevel error -y -i src/assets/calls/call.mp3 \
 		-af "asetrate=44100*$(ACCENT_RATIO),aresample=44100,atempo=1/$(ACCENT_RATIO)" \
 		-ac 1 -b:a 96k $(ACCENT_CLIP)
+
+more-maps:
+	../pipelines/representation/.venv-birdnet/bin/python tools/build_more_maps.py
 
 # The Findings page's figures are typed into stats.json by hand. This reads each
 # one back out of the experiment it came from and fails if any has drifted.

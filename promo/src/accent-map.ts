@@ -17,6 +17,25 @@ import { ClipCredit, PlaceVoices } from "./accent-voices";
 import { ACCENTS, Hexagon, Place, grouped } from "./accents";
 import { el } from "./dom";
 import { Perch, PerchingCrow } from "./perching-crow";
+import timescaleDoc from "./timescale.json";
+
+interface EraCell {
+  hz: number;
+  shift: number;
+  rasp: number;
+  people: number;
+}
+
+interface EraSlice {
+  key: string;
+  label: string;
+  recordings: number;
+  people: number;
+  note: string;
+  cells: Record<string, EraCell>;
+}
+
+const ERAS: EraSlice[] = (timescaleDoc as { eras: EraSlice[] }).eras;
 
 const SVG = "http://www.w3.org/2000/svg";
 const GAP_KM = 7;
@@ -38,7 +57,9 @@ interface Targets {
   figure: Element | null;
   sky: Element | null;
   title: Element | null;
+  subtitle?: Element | null;
   layers: Element | null;
+  eras?: Element | null;
   map: Element | null;
   scale: Element | null;
   caution: Element | null;
@@ -58,7 +79,10 @@ export class AccentMap {
   private readonly figure: HTMLElement | null;
   private readonly sky: HTMLElement | null;
   private readonly title: HTMLElement | null;
+  private readonly subtitle: HTMLElement | null;
+  private readonly defaultSubtitle: string;
   private readonly switcher: HTMLElement | null;
+  private readonly eraBar: HTMLElement | null;
   private readonly map: HTMLElement | null;
   private readonly scale: HTMLElement | null;
   private readonly caution: HTMLElement | null;
@@ -74,10 +98,12 @@ export class AccentMap {
   private readonly swatches = new Map<string, HTMLElement>();
   private readonly notes = new Map<string, HTMLElement>();
   private readonly choices = new Map<string, HTMLButtonElement>();
+  private readonly eraButtons = new Map<string, HTMLButtonElement>();
   private readonly finer = new Map<string, HTMLButtonElement>();
   private readonly remembered = new Map<string, Layer>();
   private readonly finerRow = el("div", { className: "accent-sublayers", attrs: { role: "group" } });
   private layer: Layer = LAYERS[0];
+  private era: EraSlice | null = null;
   private readonly tip = el("div", { className: "accent-tip", attrs: { role: "status" } });
   private readonly ring = shape("polygon", { class: "accent-ring" });
   private active = Math.max(0, this.hexagons.findIndex((h) => h.where.startsWith(START)));
@@ -88,7 +114,10 @@ export class AccentMap {
     this.figure = targets.figure as HTMLElement | null;
     this.sky = targets.sky as HTMLElement | null;
     this.title = targets.title as HTMLElement | null;
+    this.subtitle = (targets.subtitle as HTMLElement | null) ?? null;
+    this.defaultSubtitle = this.subtitle?.textContent ?? "";
     this.switcher = targets.layers as HTMLElement | null;
+    this.eraBar = (targets.eras as HTMLElement | null) ?? null;
     this.map = targets.map as HTMLElement | null;
     this.scale = targets.scale as HTMLElement | null;
     this.caution = targets.caution as HTMLElement | null;
@@ -101,12 +130,54 @@ export class AccentMap {
   render(): void {
     if (!this.map) return;
     this.renderSwitch();
+    this.renderEras();
     this.renderMap();
     this.renderTable();
     this.wireToggle();
     this.choose(this.layer);
     this.crow?.settle(this.perch());
     if (this.figure) new ResizeObserver(() => this.crow?.settle(this.perch())).observe(this.figure);
+  }
+
+  private renderEras(): void {
+    if (!this.eraBar) return;
+    const allBtn = el("button", {
+      className: "accent-era",
+      text: "All years",
+      attrs: { type: "button", "aria-pressed": "true", "data-era": "all" },
+    }) as HTMLButtonElement;
+    allBtn.addEventListener("click", () => this.chooseEra(null));
+    this.eraButtons.set("all", allBtn);
+    for (const slice of ERAS) {
+      const btn = el("button", {
+        className: "accent-era",
+        text: slice.label,
+        attrs: { type: "button", "aria-pressed": "false", "data-era": slice.key },
+      }) as HTMLButtonElement;
+      btn.addEventListener("click", () => this.chooseEra(slice));
+      this.eraButtons.set(slice.key, btn);
+    }
+    this.eraBar.replaceChildren(
+      el("span", { className: "accent-era-label", text: "Years" }),
+      ...this.eraButtons.values(),
+    );
+  }
+
+  private chooseEra(slice: EraSlice | null): void {
+    this.era = slice;
+    if (slice && this.layer.group === "model") {
+      // Model layers are fit over all years; switch back to Pitch when picking a historical slice
+      this.layer = LAYERS[0];
+    }
+    this.choose(this.layer);
+  }
+
+  private effectiveHex(index: number): Hexagon | null {
+    const base = this.hexagons[index];
+    if (!this.era || this.layer.group === "model") return base;
+    const cell = this.era.cells[String(index)];
+    if (!cell) return null;
+    return { ...base, hz: cell.hz, shift: cell.shift, rasp: cell.rasp, people: cell.people };
   }
 
   private renderSwitch(): void {
@@ -147,22 +218,37 @@ export class AccentMap {
     const group = GROUPS.find((candidate) => candidate.key === layer.group) ?? GROUPS[0];
     const moved = this.layer.group !== layer.group || this.finer.size === 0;
     this.layer = layer;
+    if (group.key === "model") this.era = null;
     this.remembered.set(group.key, layer);
     if (this.figure) {
       this.figure.dataset.layer = group.key;
       this.figure.dataset.sublayer = layer.key;
+      this.figure.dataset.era = this.era?.key ?? "all";
     }
     if (this.title) this.title.textContent = layer.title;
+    if (this.subtitle) {
+      this.subtitle.textContent = this.era
+        ? `American Crow · ${grouped(this.era.recordings)} recordings by ${grouped(this.era.people)} people (${this.era.label})`
+        : this.defaultSubtitle;
+    }
     for (const [key, choice] of this.choices) choice.setAttribute("aria-pressed", String(key === group.key));
+    for (const [key, btn] of this.eraButtons) btn.setAttribute("aria-pressed", String(key === (this.era?.key ?? "all")));
     if (moved) this.renderFiner(group);
     for (const [key, choice] of this.finer) choice.setAttribute("aria-pressed", String(key === layer.key));
     this.cells.forEach((cell, index) => {
-      const hexagon = this.hexagons[index];
+      const hexagon = this.effectiveHex(index);
+      if (!hexagon) {
+        cell.classList.add("is-empty");
+        cell.style.color = "";
+        cell.removeAttribute("mask");
+        return;
+      }
+      cell.classList.remove("is-empty");
       cell.style.color = layer.colour(hexagon);
-      if (layer.doubts(hexagon.place)) cell.setAttribute("mask", `url(#${DOUBT})`);
+      if (layer.doubts(hexagon.place) && !this.era) cell.setAttribute("mask", `url(#${DOUBT})`);
       else cell.removeAttribute("mask");
     });
-    if (this.caution) this.caution.textContent = layer.caution;
+    if (this.caution) this.caution.textContent = this.era ? this.era.note : layer.caution;
     for (const place of ACCENTS.places) this.describe(place);
     this.map?.setAttribute(
       "aria-label",
@@ -412,22 +498,31 @@ export class AccentMap {
   }
 
   private show(index: number): void {
-    const hexagon = this.hexagons[index];
+    const base = this.hexagons[index];
+    const hexagon = this.effectiveHex(index);
     this.active = index;
-    this.ring.setAttribute("points", this.corners(hexagon, ACCENTS.size - GAP_KM));
+    this.ring.setAttribute("points", this.corners(base, ACCENTS.size - GAP_KM));
     this.ring.style.display = "block";
-    this.tip.replaceChildren(
-      el("strong", { text: hexagon.where }),
-      el("span", { className: "accent-tip-value", text: this.layer.reading(hexagon) }),
-      el("span", { text: `${this.placeName(hexagon)} · ${this.recordists(hexagon.people)}` }),
-    );
-    const x = this.across(hexagon.x);
+    if (!hexagon) {
+      this.tip.replaceChildren(
+        el("strong", { text: base.where }),
+        el("span", { className: "accent-tip-value", text: `Too few recordings in ${this.era?.label ?? "this era"}` }),
+        el("span", { text: this.placeName(base) }),
+      );
+    } else {
+      this.tip.replaceChildren(
+        el("strong", { text: hexagon.where }),
+        el("span", { className: "accent-tip-value", text: this.layer.reading(hexagon) }),
+        el("span", { text: `${this.placeName(hexagon)} · ${this.recordists(hexagon.people)}` }),
+      );
+    }
+    const x = this.across(base.x);
     const svg = this.cells[index].ownerSVGElement!;
     this.tip.style.left = `${x}%`;
-    this.tip.style.top = `${(this.down(hexagon.y - ACCENTS.size) / 100) * svg.clientHeight}px`;
+    this.tip.style.top = `${(this.down(base.y - ACCENTS.size) / 100) * svg.clientHeight}px`;
     this.tip.dataset.side = x > 70 ? "left" : x < 30 ? "right" : "middle";
     this.tip.dataset.open = "true";
-    this.light(hexagon.place);
+    this.light(base.place);
   }
 
   private hide(): void {
