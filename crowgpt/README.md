@@ -57,6 +57,44 @@ r.sampling                     # {"temperature": 1.1, "top_k": 200, "max_frames"
 `make gate` is a stop point, not a step. If it fails at every bitrate the token
 route is dead and the answer is a different codec, not more training.
 
+## Region conditioning (experimental)
+
+[Experiment 0625](../experiments/0625-region-token/) adds a region request
+to a separate checkpoint. For a caw from Utah's broader region, run this
+from `crowgpt/` with the local checkpoint and finetuned decoder installed.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m crowgpt.cli sample \
+  --checkpoint results/model-region-0625/model.pt --decoder-state finetuned \
+  --region 'Interior West' --channel channel-011 --temperature 1.1 \
+  --max-frames 460 --seed 625 -n 1 --out results/model-region-0625/samples
+```
+
+Keep the channel and seed fixed when comparing requests. The CLI records
+them in `samples.json`. The equivalent Python call returns a 24 kHz waveform.
+
+```python
+from crowgpt.sample import Sampler
+
+sampler = Sampler("results/model-region-0625/model.pt", decoder_state="finetuned")
+audio = sampler.audio("american-crow", region="Interior West", channel="channel-011",
+                      temperature=1.1, max_frames=460, seed=625)
+```
+
+The choices are `California`, `Interior West`, `Pacific Northwest`,
+`Midwest`, `South`, `Northeast` and `unknown`. A region request defaults
+to American Crow. Omitting the region gives a conditioned model the
+`unknown` token. Other species only have `unknown`. This checkpoint has
+no alarm label or Utah-specific token. CrowGPT1 and CrowGPT2 reject
+region requests and keep their original prefixes.
+
+For a new training run, `PYTHONPATH=src .venv/bin/python -m crowgpt.cli regions` builds
+`../data/crowgpt/regions.json` from the local catalogue. Pass the path
+to `train --regions`, optionally alongside `--channels`. The trainer
+inserts both fields ahead of any unit count and the duration, leaving
+the saved tokens alone. Use [0625's training script](../experiments/0625-region-token/fit.py)
+to reproduce its data exclusions and validation procedure.
+
 ## What it does
 
 **Extract** re-runs experiment 0013's burst detector and *keeps the audio* —

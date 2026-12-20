@@ -529,13 +529,19 @@ def write_samples(sampler, out_dir, per_species=8, sample_rate=24000,
     slugs = [species] if species is not None else sampler.species
     for s, slug in enumerate(slugs):
         for i in range(per_species):
-            samples = sampler.audio(slug, seed=seed + s * 1000 + i, **kwargs)
+            draw_seed = seed + s * 1000 + i
+            samples = sampler.audio(slug, seed=draw_seed, **kwargs)
             if on_progress:
                 on_progress(s * per_species + i + 1, len(slugs) * per_species)
             if samples.size == 0:
                 continue
             path = out_dir / f"{slug}-{i:02d}.wav"
             sf.write(str(path), samples, sample_rate, subtype="PCM_16")
-            written.append({"path": str(path), "species": slug, "dur_sec": round(samples.size / sample_rate, 3)})
+            info = {"path": str(path), "species": slug, "dur_sec": round(samples.size / sample_rate, 3)}
+            if kwargs.get("region") is not None:
+                info.update(seed=draw_seed, region=kwargs["region"])
+                if sampler.vocabulary.channels:
+                    info["channel"] = kwargs.get("channel") or sampler.vocabulary.channels[0]
+            written.append(info)
     (out_dir / "samples.json").write_text(json.dumps(written, indent=2))
     return written

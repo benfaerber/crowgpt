@@ -81,6 +81,47 @@ def microphones():
     return ChannelBuckets(centroids=np.zeros((3, 2)), mapping={"a": "channel-002"})
 
 
+def test_cli_trains_and_pins_both_recording_properties(tmp_path, monkeypatch):
+    from crowgpt.cli import main
+
+    monkeypatch.setenv("PROGRESS_DIR", str(tmp_path / "progress"))
+    monkeypatch.setenv("CROWGPT_ALLOW_CPU", "1")
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+    token_files(tmp_path, (), N_UNIT_BUCKETS)
+    places = Regions({"a": "Interior West"}).save(tmp_path / "regions.json")
+    mics = microphones().save(tmp_path / "channels.json")
+    model = tmp_path / "model"
+    main(["train", "--token-dir", str(tmp_path), "--out", str(model),
+          "--channels", str(mics), "--regions", str(places), "--steps", "1",
+          "--n-embd", "16", "--n-layer", "1", "--batch-size", "2"])
+
+    # Keep the actual checkpoint reader, prefix builder, writer and CLI.
+    # Avoid downloading any codec weights or relying on a random bout length.
+    def decoder(manifest, device, decoder_state):
+        assert device == "cpu" and decoder_state == "finetuned"
+        assert manifest["regions"] == list(Regions.names)
+        assert manifest["channels"] == microphones().names
+
+    def audio(self, species, **kwargs):
+        assert species == SPECIES
+        assert kwargs == dict(channel="channel-002", region="Interior West",
+                              seed=625, temperature=1.1, max_frames=460)
+        prefix = self._prefix(species, channel=kwargs["channel"], region=kwargs["region"])
+        assert len(prefix.written) == 3 and prefix.stated_len == 5
+        return np.ones(320, dtype=np.float32)
+
+    monkeypatch.setattr("crowgpt.sample.codec_from_manifest", decoder)
+    monkeypatch.setattr(Sampler, "audio", audio)
+    out = tmp_path / "clips"
+    main(["sample", "--checkpoint", str(model / "model.pt"), "--out", str(out),
+          "--channel", "channel-002", "--region", "Interior West", "--seed", "625",
+          "--decoder-state", "finetuned", "--temperature", "1.1", "--max-frames", "460",
+          "-n", "1"])
+    assert [p.name for p in out.glob("*.wav")] == ["american-crow-00.wav"]
+    entry, = json.loads((out / "samples.json").read_text())
+    assert (entry["region"], entry["channel"], entry["seed"]) == ("Interior West", "channel-002", 625)
+
+
 def test_a_distinct_channel_fallback_gets_its_own_token(tmp_path):
     buckets = microphones()
     assert len(buckets.names) == 3
