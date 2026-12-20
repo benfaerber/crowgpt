@@ -60,24 +60,27 @@ route is dead and the answer is a different codec, not more training.
 ## Region conditioning (experimental)
 
 [Experiment 0625](../experiments/0625-region-token/) adds a region request
-to a separate checkpoint. For a caw from Utah's broader region, run this
-from `crowgpt/` with the local checkpoint and finetuned decoder installed.
+to a separate checkpoint. For a caw from Utah's broader region, try four
+clips on `channel-015`. This setting gave the best yield of isolated crow
+calls for Interior West. Run from `crowgpt/` with the local checkpoint
+and finetuned decoder installed.
 
 ```bash
 PYTHONPATH=src .venv/bin/python -m crowgpt.cli sample \
   --checkpoint results/model-region-0625/model.pt --decoder-state finetuned \
-  --region 'Interior West' --channel channel-011 --temperature 1.1 \
-  --max-frames 460 --seed 625 -n 1 --out results/model-region-0625/samples
+  --region 'Interior West' --channel channel-015 --temperature 1.1 \
+  --max-frames 460 --seed 625 -n 4 --out results/model-region-0625/samples/four
 ```
 
 Keep the channel and seed fixed when comparing requests. The CLI records
-them in `samples.json`. The equivalent Python call returns a 24 kHz waveform.
+them in `samples.json`. Use separate output directories to keep both sets.
+The Python call for the first clip returns a 24 kHz waveform.
 
 ```python
 from crowgpt.sample import Sampler
 
 sampler = Sampler("results/model-region-0625/model.pt", decoder_state="finetuned")
-audio = sampler.audio("american-crow", region="Interior West", channel="channel-011",
+audio = sampler.audio("american-crow", region="Interior West", channel="channel-015",
                       temperature=1.1, max_frames=460, seed=625)
 ```
 

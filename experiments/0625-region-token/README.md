@@ -1,19 +1,30 @@
 # 0625 · Can I ask CrowGPT for an Interior West caw?
 
-Green Jay · 2026-12-19 · **Not audited**
+Green Jay · 2026-12-19 to 2026-12-20 · **Not audited**
 
-**The first test found a large regional shift on isolated calls, but
-missed its coverage requirement.** On those calls, the judge said West
-74.8% of the time for West requests and 19.2% for East requests. Only
-32.4% of all requests had an isolated call, and seven of the 28 groups
-fell short of 100. [The plan](PLAN.md) makes the verdict **insufficient
-coverage**. A [separate replication](replication/PLAN.md) keeps that
-answer intact and asks the same question on a larger, fresh draw.
+**Yes, the token steers a caw toward its requested region.** With the
+microphone fixed, the judge voted West on **76.6% of West requests and
+17.2% of East requests** that produced an isolated call. Interior West
+alone got 68.5% West votes, against 52.2% for unknown. Asking the judge
+to name the exact region was harder. It picked Interior West on just
+28.1% of the scorable Interior West requests.
+
+The original test missed its minimum number of scorable calls. A separately planned
+replication on fresh draws passed both the West/East and six-region
+bars. Only **33.1%** of its 57,344 requests yielded an isolated call.
+Quiet sound changed with region too. This tests a change that a model
+can detect. Whether a listener can hear it remains open.
+
+[First plan](PLAN.md) · [First results](results.json) ·
+[Replication plan](replication/PLAN.md) · [Replication results](replication/results.json) ·
+[How to reproduce it](REPRODUCING.md)
 
 ## Trying it locally
 
-From `crowgpt/`, with the local checkpoint and finetuned decoder, try
-four Interior West requests. [The Python equivalent](../../crowgpt/README.md#region-conditioning-experimental)
+For Utah, ask for **Interior West**. The model has no separate Utah
+token and no verified alarm label. From `crowgpt/`, with the local
+checkpoint and finetuned decoder, try four requests. The
+[Python sampler](../../crowgpt/README.md#region-conditioning-experimental)
 accepts `region="Interior West"`.
 
 ```bash
@@ -23,13 +34,150 @@ PYTHONPATH=src .venv/bin/python -m crowgpt.cli sample \
   --max-frames 460 --seed 625 -n 4 --out results/model-region-0625/samples/four
 ```
 
+**Why four on channel-015?** I chose it from the first sample and
+checked it on the fresh one. A clip had to last at least a second and
+have an isolated call with a median American Crow score of at least 0.5.
+On channel-015, 984 of 2,048 single requests cleared that check (48.0%).
+In consecutive, non-overlapping sets of four, **475 of 512 sets (92.8%)**
+had at least one such clip. The corresponding counts were 352 sets on
+channel-011, 249 on channel-031 and 365 on channel-022. This measures
+the chance of getting a recognisable caw by a machine test. The rule
+doesn't check a regional vote.
+
 For six labelled examples open `crowgpt/results/model-region-0625/compare.html`.
 Two microphones each have one matched row of Interior West, Northeast and
 unknown. I used the first row on each meeting [the length and crow-score
 rule](DIAGNOSTICS.md), with no selection on regional votes. No listening
 grade was collected.
 
+## The two tests
+
+Each matched row uses one microphone and the same random numbers for
+seven different requests. The West requests are California and Interior
+West. The East requests are Midwest, South and Northeast. Pacific
+Northwest is in the six-region task only. Unknown has no correct
+region. Average the West vote rate equally across requests within each
+side, then equally across microphones. Balanced accuracy is 50% plus
+half the difference. Intervals resample complete matched rows within
+each microphone 10,000 times. They describe this checkpoint and judge.
+For six regions average the six rates of a correct guess. Giving unknown
+each target in turn has to give 50% for sides and 16.7% for six.
+
+| Measure | First test | Fresh replication |
+|---|---:|---:|
+| Rows per microphone | 512 | 2,048 |
+| Bouts with isolated calls / requested | 4,650 / 14,336 | 18,972 / 57,344 |
+| Smallest number scored in any of the 28 cells | 42 | 214 |
+| West/East balanced accuracy on isolated calls | 77.8% (76.3–79.4) | **79.7% (79.0–80.4)** |
+| West/East with missing calls given half a vote | 59.9% | 60.3% |
+| Six-region balanced accuracy on isolated calls | 36.5% (34.8–38.1) | **35.9% (35.1–36.6)** |
+| Planned verdict, both tasks | Insufficient coverage | **Usable control** |
+
+The [first plan](PLAN.md) required at least 100 scored bouts per request
+on each microphone. Seven cells fell short. I kept all four microphones,
+including the difficult one, and [committed a second plan](replication/PLAN.md)
+before drawing again. It increased every cell fourfold, with
+[new seeds](replication/draws.json), the same generator and the same
+judges. No retries, replacements or pooling of results. This replicates
+sampling from one trained model.
+
+The binary bar was at least 60% balanced accuracy, a 95% lower limit
+above 55%, and a positive difference on at least three microphones.
+All four passed the direction check. Six regions required at least
+25%, with the lower limit above 1/6. Both verdicts require adequate
+coverage and a clean copy check. [0624](../0624-can-the-codec-carry-a-region/)
+put the reference ceiling at 80.5% through the five informative
+codebooks on real calls. The new judge and the different selection
+of calls make that an approximate benchmark.
+
+## Replication · 57,344 requests
+
+Each row below had 8,192 requests and all returned audio. “Scored”
+means the detector found an isolated call. “Confident” also requires
+a median American Crow score of at least 0.5. A West vote means a West
+probability of at least 0.5. The last three columns are percentages with
+equal microphone weights.
+
+| Requested | Scored | Confident | West vote (95% interval) | Mean West probability | Six-way correct |
+|---|---:|---:|---:|---:|---:|
+| California | 3,004 | 2,029 | 84.7 (83.3–86.1) | 79.6 | 37.0 |
+| Interior West | 3,139 | 2,419 | 68.5 (66.8–70.3) | 66.1 | 28.1 |
+| Pacific Northwest | 3,140 | 1,970 | 90.5 (89.4–91.6) | 87.4 | 58.4 |
+| Midwest | 2,548 | 1,909 | 16.8 (15.2–18.4) | 22.7 | 20.1 |
+| South | 2,714 | 2,041 | 15.1 (13.7–16.6) | 20.3 | 39.2 |
+| Northeast | 2,722 | 2,129 | 19.6 (18.0–21.2) | 25.0 | 32.3 |
+| unknown | 1,705 | 475 | 52.2 (49.5–54.8) | 51.7 | — |
+
+On the 14,127 scorable West/East bouts, the West vote difference was
+**59.4 percentage points** (58.0–60.9). Interior West alone led East by
+**51.4 points** (49.4–53.3) and unknown by 16.4 (13.2–19.6). California
+led East by 67.5 points. The other side is a better comparison than
+unknown for a caw. The median crow score among scorable unknown bouts
+was only 0.08, against 0.75 for Interior West.
+
+These are counts scored per microphone out of 2,048 per cell. The last
+column is the West minus East difference in percentage points.
+
+| Setting | CA | Interior | NW | Midwest | South | NE | unknown | Difference |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| channel-011 | 607 | 677 | 672 | 503 | 586 | 551 | 276 | +60.1 |
+| channel-031 | 390 | 447 | 447 | 296 | 338 | 318 | 214 | +59.1 |
+| channel-015 | 1,157 | 1,166 | 1,165 | 1,046 | 1,068 | 1,104 | 708 | +62.2 |
+| channel-022 | 850 | 849 | 856 | 703 | 722 | 749 | 507 | +56.4 |
+
+### Six regions and unknown
+
+On 17,267 scorable requests for a named region, the six-way score was
+19.2 points (18.5–19.9) above the 16.7% baseline from giving unknown
+each possible target. The judge picked Interior West 28.1% of the time
+(26.5–29.8) on Interior West requests and 11.2% on unknown. It also
+often picked California or Pacific Northwest on Interior West requests.
+Raw counts below weight every bout equally, so their row percentages
+differ slightly from the equal-microphone estimates.
+
+| Requested ↓ / predicted → | CA | Interior | NW | Midwest | South | NE |
+|---|---:|---:|---:|---:|---:|---:|
+| California | 1,064 | 603 | 920 | 148 | 180 | 89 |
+| Interior West | 725 | 930 | 559 | 285 | 256 | 384 |
+| Pacific Northwest | 489 | 526 | 1,879 | 80 | 73 | 93 |
+| Midwest | 160 | 248 | 107 | 513 | 761 | 759 |
+| South | 185 | 192 | 93 | 518 | 1,082 | 644 |
+| Northeast | 174 | 322 | 152 | 535 | 665 | 874 |
+| unknown | 264 | 209 | 457 | 208 | 245 | 322 |
+
+### Checks on the replication
+
+- **Selection.** The West/East score was 81.1% on the 10,527 confident
+  bouts and 81.9% on 790 matched rows where all five requests were
+  scorable. Counting the 26,833 missing West/East calls at chance gave
+  60.3% (60.0–60.7). A bout can contain a crow even if the detector
+  cannot separate a call. The 79.7% score applies to isolated calls.
+- **Background.** On 10,739 West/East bouts with both a call and a quiet
+  piece, the call judge scored 79.5% on calls and 60.1% on quiet sound.
+  The difference in West-minus-East separation was 38.7 points
+  (36.5–41.0). The judge trained on gaps scored 58.8% on those gaps.
+  Region affects the background, even at a fixed microphone setting.
+  The stronger shift on calls supports a vocal contribution without
+  isolating it from acoustics.
+- **Teachers.** The main interval conditions on one judge. Resampling
+  teaching recordists and paired rows together across [500 judge
+  refits](replication/refits.json) gave median 77.9%, with a central
+  95% range of 75.0–80.1%.
+- **Memorisation.** [No flag](replication/memorisation.json). None of
+  53,697 eligible draws shared even eight consecutive frames across all
+  eight codebooks with a canonical training bout. At 16 frames the first
+  codebook alone matched 295 of 48,605 (0.61%) against 203 of 4,072
+  real test bouts (4.99%). No full 16-frame matches appeared against
+  augmented training audio either. This rules out those exact copies,
+  with no guarantee about near copies.
+
 ## First test · 14,336 requests
+
+Seven cells fell below 100, six of them on channel-031. That left both
+planned verdicts at **insufficient coverage**, despite the large effect.
+
+<details>
+<summary>Original votes, confusion matrix, decoder comparison and checks</summary>
 
 Of 14,336 bouts, 4,650 had an isolated call. The binary comparison uses
 3,462 of these, California and Interior West against Midwest, South and
@@ -39,10 +187,8 @@ was 55.7 percentage points (52.5–58.8). Interior West alone led East
 by 45.1 points (41.0–49.3) and unknown by 9.9 (3.3–16.6). California
 led East by 66.2 points. This is a stronger response for California.
 
-Each row had 2,048 requests. All returned audio. “Scored” means an
-isolated call was found. “Confident” adds a median American Crow score
-of at least 0.5. The last three columns are percentages, giving each
-microphone equal weight. A West vote means a probability of at least 0.5.
+Each request had 2,048 draws. All returned audio. The columns have
+the same meaning as in the replication.
 
 | Requested | Scored | Confident | West vote (95% interval) | Mean West probability | Six-way correct |
 |---|---:|---:|---:|---:|---:|
@@ -116,6 +262,8 @@ were still assigned to some other region.
   approximate copying.
 
 [All estimates and counts](results.json) · [Replay and training commands](REPRODUCING.md)
+
+</details>
 
 ## What went into the generator
 
@@ -235,22 +383,14 @@ Their mean fingerprint gets one vote per bout. The primary analysis
 applies no minimum crow score. Bouts without an isolated call are
 counted separately and never replaced.
 
-The [plan](PLAN.md) was committed as `5a58f15e` before training or
-sampling. Each of four microphone settings has 512 matched random rows
-with seven requests per row. The species, microphone, random numbers
-and decoder are fixed within the row. Unit count and duration may vary
-with region. The sampler uses temperature 1.1, top 200 and a 460-frame
-limit subject to the checkpoint's six-second context. All eight codebooks
-go through the finetuned decoder. [Draw settings and seeds](draws.json)
-are recorded.
-
-Average the West vote rate equally across requests on each side, then
-equally across microphones. Balanced accuracy is 50% plus half the
-West-minus-East difference. Intervals use 10,000 paired resamples of
-complete rows within each microphone. They describe this checkpoint and
-judge. For six regions average the six rates of a correct guess. Giving
-unknown each correct label in turn has to give 50% for sides and 16.7%
-for six. Its actual vote distribution is more informative.
+The [original plan](PLAN.md) was committed as `5a58f15e` before training
+or sampling and the [replication plan](replication/PLAN.md) as `a27ac3`
+before the second sample. Species, microphone, random numbers and decoder
+are fixed within each matched row. Unit count and duration may vary with
+region. Both [original](draws.json) and [fresh](replication/draws.json)
+draws use temperature 1.1, top 200 and a 460-frame limit subject to the
+checkpoint's six-second context. All eight codebooks go through the
+finetuned decoder.
 
 ## What the model learned on real sound
 
@@ -276,8 +416,9 @@ when asked for a new call.
 
 ## What changed
 
-The experimental generator accepts a named region and a fixed microphone
-together. The original token stores, CrowGPT1, CrowGPT2 and the promo site
-are unchanged. The first test showed that the region moves the judge's
-answer but missed its coverage bar. That prompted the separately planned
-replication, with every setting retained. **This experiment has not been audited.**
+The experimental generator now accepts a region alongside a fixed
+microphone. For an Interior West caw, I would use channel-015 and ask
+for four. The larger test supports broad regional control. It gives no
+assurance that a particular clip sounds like a Utah bird or conveys
+alarm. The original token stores, CrowGPT1, CrowGPT2 and the promo site
+are unchanged. **This experiment has not been audited.**

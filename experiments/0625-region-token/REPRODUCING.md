@@ -100,7 +100,7 @@ before the GPU commands. The training and scoring programs report via
 
 The last command writes an ungraded, self-contained
 `crowgpt/results/model-region-0625/compare.html` locally. The selection
-rule is in [DIAGNOSTICS.md](DIAGNOSTICS.md). For a new single request,
+rule is in [DIAGNOSTICS.md](DIAGNOSTICS.md). For new requests,
 see [CrowGPT's CLI and Python examples](../../crowgpt/README.md#region-conditioning-experimental).
 
 ## Run the replication
