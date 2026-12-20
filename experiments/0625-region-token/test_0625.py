@@ -15,7 +15,7 @@ from draw import BATCH, batches
 from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
 from run import grid, report
-from scoring import E, W, Experiment, verdict
+from region_contrasts import E, W, Experiment, verdict
 from study import ARMS, N_PER_PIN, N_PINS
 from hear import HOP, gap  # isort: skip (adds 0326 and its own run.py to sys.path)
 from teacher import AudioBits, summary
@@ -150,6 +150,44 @@ def test_end_to_end_decisions_and_readback():
     json.dumps(answer, allow_nan=False)
     with pytest.raises(AssertionError):
         grid(table[::-1], ledger)
+
+
+def test_fingerprint_import_fit_and_vote_order(tmp_path, monkeypatch):
+    # Importing 0349 also loads 0331's scoring.py. Keep that name unambiguous.
+    import joblib
+    import run
+    import calibrate
+    import hear
+    from refits import estimates
+    from study import digest
+
+    y = np.tile(REGIONS, 25)
+    train = np.random.default_rng(13).standard_normal((len(y), 80))
+    binary = calibrate.fit(train, y, calibrate.SIDES)
+    six = calibrate.fit(train, y, REGIONS)
+    models = tmp_path / "teachers.joblib"
+    joblib.dump({"west_east": binary, "six": six, "gaps": binary}, models)
+    token = tmp_path / "split.json"
+    token.write_text("{}")
+    monkeypatch.setattr(run, "SPLIT", token)
+    monkeypatch.setattr(run, "N_PER_PIN", 4)
+    monkeypatch.setattr(calibrate, "JUDGES", models)
+    ids = np.arange(N_PINS * 4 * len(ARMS))[::-1]
+    values = train[ids]
+    data = dict(ids=ids, lengths=ids * 320, isolated=ids * 0 + 1, crow=ids * 0. + .8,
+                gap_crow=ids * 0., voice=values, gap=values)
+    monkeypatch.setattr(hear, "load", lambda kind: data)
+    judge = {"split_sha256": digest(token), "judges_sha256": digest(models)}
+    table = run.predict(judge, {"split_hash": digest(token)})
+    path = tmp_path / "decisions.csv.gz"
+    run.save_decisions(table, path)
+    assert np.array_equal(table, np.loadtxt(path, delimiter=",", skiprows=1))
+    assert np.allclose(table[:, 4], binary.chances(values)[::-1, 0])
+    assert np.array_equal(table[:, 5], six.chances(values)[::-1].argmax(1))
+    votes = run.votes(table[:, 4]).reshape(N_PINS, 4, -1)
+    weights = np.ones((N_PINS, 4))
+    ref = Experiment(PINS, 4, 16).binary(votes)
+    assert estimates(votes, weights) == pytest.approx((ref["balanced"][0], ref["interior_minus_east"][0]))
 
 
 def test_quiet_cut_avoids_burst_shoulders_and_short_gaps():

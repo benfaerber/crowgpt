@@ -8,14 +8,14 @@ import json
 import numpy as np
 
 from crowgpt.progress import Run
-from scoring import DRAWS, E, W, Experiment, verdict
+from region_contrasts import DRAWS, E, W, Experiment, verdict
 from study import ARMS, HERE, N_PER_PIN, N_PINS, SPLIT, digest, write
 
 TABLE = HERE / "decisions.csv.gz"
 COLUMNS = ("id", "samples", "isolated", "crow", "west", "six", "gap_crow", "west_gap", "gap_model")
 
 
-def predict(judge, ledger):
+def predict(judge, ledger, kind="generated"):
     import joblib
     from calibrate import JUDGES, chances
     from hear import load
@@ -23,7 +23,7 @@ def predict(judge, ledger):
     assert judge["split_sha256"] == ledger["split_hash"] == digest(SPLIT)
     assert digest(JUDGES) == judge["judges_sha256"]
     models = joblib.load(JUDGES)
-    data = load("generated")
+    data = load(kind)
     order = np.argsort(data["ids"])
     assert np.array_equal(data["ids"][order], np.arange(N_PER_PIN * N_PINS * len(ARMS)))
     six = chances(models["six"], data["voice"])
@@ -36,10 +36,10 @@ def predict(judge, ledger):
     ], axis=1)[order]
 
 
-def save_decisions(table):
+def save_decisions(table, path=TABLE):
     out = io.StringIO()
     np.savetxt(out, table, delimiter=",", fmt="%.17g", header=",".join(COLUMNS), comments="")
-    TABLE.write_bytes(gzip.compress(out.getvalue().encode(), mtime=0))
+    path.write_bytes(gzip.compress(out.getvalue().encode(), mtime=0))
 
 
 def grid(table, ledger):

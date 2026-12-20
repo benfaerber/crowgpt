@@ -18,7 +18,7 @@ from crowgpt.sliced import LegalSlices
 from crowgpt.tokens import TokenDataset
 from crowgpt.train import Batcher, require_device
 from hear import HOP, RATE, SR, CallFinder, Loudness, quiet_frames
-from scoring import DRAWS, E, W, interval
+from region_contrasts import DRAWS, E, W, interval
 from study import (
     ARMS, CHECKPOINT, HERE, MICS, PLACES, SEED, SPLIT, TOKENS, WORK, digest, split_info, write,
 )

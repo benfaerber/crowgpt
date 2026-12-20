@@ -1,4 +1,4 @@
-# Two supporting checks
+# Supporting checks
 
 2026-12-19, while the screened generator was training and before drawing
 from it. Neither changes [the bars](PLAN.md).
@@ -36,3 +36,25 @@ at least 0.5. Skip a microphone if no row qualifies. Do not consult
 regional predictions. Render the three complete bouts together at 24 kHz
 with peak levels matched. This selects recognisable examples, so count
 no listening results and use all requests in the study as planned.
+
+## How sensitive is the comparison?
+
+Added during training, still before the first draw.
+
+- **Decoder depth.** To put 0624's 80.5% reference on the same footing,
+  decode the very same generated streams a second time with just their
+  first five codebooks. Repeat detection and judging. Compare with all
+  eight on bouts with an isolated call in both versions. These are two
+  renderings of the same draws.
+- **Teachers.** The main interval conditions on one fitted judge. Resample
+  the teaching recordists 500 times with replacement, including all of each
+  person's recordings, and refit the West/East Fingerprint each time. Test
+  every refit on the reserved real check recordings first. Use all refits,
+  regardless of real score. Show the central 95% range on those real calls,
+  on the original generated sample, and with paired random rows resampled
+  within microphone as well. A range over refits measures sensitivity to
+  the teachers. It says nothing about training a second generator.
+
+The standard copy check uses canonical training streams. Also look for
+exact 16-frame matches across all eight codebooks in the *augmented*
+training streams, with eight planted copies as a positive control.
