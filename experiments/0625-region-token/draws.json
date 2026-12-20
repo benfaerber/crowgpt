@@ -1,0 +1,63 @@
+{
+  "split_hash": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5",
+  "model_hash": "0adc043a5316c76941ee002208ef6e348e966e135bf188ca68440b2539781c84",
+  "settings": {
+    "temperature": 1.1,
+    "top_k": 200,
+    "max_frames": 460,
+    "use_cache": true
+  },
+  "decoder": "finetuned",
+  "species": "american-crow",
+  "batch": 64,
+  "arms": [
+    "California",
+    "Interior West",
+    "Pacific Northwest",
+    "Midwest",
+    "South",
+    "Northeast",
+    "unknown"
+  ],
+  "per_pin": 512,
+  "pins": [
+    "channel-011",
+    "channel-031",
+    "channel-015",
+    "channel-022"
+  ],
+  "batch_seeds": [
+    6250000,
+    6250001,
+    6250002,
+    6250003,
+    6250004,
+    6250005,
+    6250006,
+    6250007,
+    6250008,
+    6250009,
+    6250010,
+    6250011,
+    6250012,
+    6250013,
+    6250014,
+    6250015,
+    6250016,
+    6250017,
+    6250018,
+    6250019,
+    6250020,
+    6250021,
+    6250022,
+    6250023,
+    6250024,
+    6250025,
+    6250026,
+    6250027,
+    6250028,
+    6250029,
+    6250030,
+    6250031
+  ]
+}
