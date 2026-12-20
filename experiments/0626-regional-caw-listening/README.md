@@ -1,32 +1,69 @@
 # 0626 · Would a regional caw sound as natural as CrowGPT2?
 
-Green Jay · 2026-12-20 · **Awaiting blind listening. Not audited.**
+Green Jay · 2026-12-20 · **Passed the planned listening check. Not audited.**
 
-Open [region-0626](http://127.0.0.1:5100/listen/?pool=10) on the local
-field dashboard. The 24 trials contain 4 minutes 34 seconds of audio
-if you play both options and the reference once. You can stop and come
-back. The server saves each submitted answer and withholds the result
-until all 24 are in.
+**Ben chose the regional model 14 times and CrowGPT2 once. Three pairs
+tied.** Pool `region-0626` asked which clip sounded more like a real
+American Crow, considering voice, timing and background. All 24 trials
+were answered before reveal. Only the 18 original comparisons counted
+toward the preference.
 
-**Which clip sounds more like a real American Crow?** You can play a real
-reference on every trial. Compare the two options for voice, timing and
-background. Pick “They are the same” if you hear no difference in how
-natural they sound. Notes on distracting sounds are helpful.
+## Blind result
+
+On the [planned scale](PLAN.md), positive grades favour the regional
+model. The mean was **+0.83** on a scale from −2 to +2. The 95% bootstrap
+interval was **+0.61 to +1.06**. This interval describes variation across
+these pairs for one listener. It says nothing about variation between
+listeners. Most wins were slight.
+
+| CrowGPT2 much better | CrowGPT2 slightly better | Tie | Regional slightly better | Regional much better |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 3 | 12 | 2 |
+
+The real recording won **three of four** controls. The fourth was a tie
+against a generated California caw. Of two repeats with sides swapped,
+one got the same grade and one switched from a slight regional preference
+to a slight CrowGPT2 preference. Those checks met the [decision rule](PLAN.md#decision-before-listening).
+The mean was positive and the regional model won more pairs. See the
+[scored totals](results.json).
+
+## Checks after reveal
+
+I matched all 66 WAVs to the saved ledgers, checked the trial order and
+recounted preferences by file identity. Both options were played in every
+trial. These [additional checks](checks.json) leave the planned score alone.
+
+- The regional model won 6 of 9 when presented first and 8 of 9 when second.
+- It won 6 of 7 when shorter and 8 of 11 when longer. Among the 12 pairs
+  within half a second of each other, it won 8, tied 3 and lost 1.
+- Substituting the later answers for both repeats gives 13 regional wins,
+  3 ties and 2 CrowGPT2 wins.
+
+Each region has just three pairs. These counts cannot rank the regions
+or show how often a listener would recognise the requested place.
+
+| Request | Regional wins | Ties | CrowGPT2 wins |
+|---|---:|---:|---:|
+| California | 1 | 1 | 1 |
+| Interior West (includes Utah) | 2 | 1 | 0 |
+| Pacific Northwest | 3 | 0 | 0 |
+| Midwest | 2 | 1 | 0 |
+| South | 3 | 0 | 0 |
+| Northeast | 3 | 0 | 0 |
 
 ## What this answers
 
 [0625](../0625-region-token/) found that changing the requested region
 changed what a classifier heard in both calls and background. The question
-here is whether a separate regional caw option would cost sound quality
-against the website's current CrowGPT2 caw. The listener never has to name
-a region. Recognising accents by ear remains an open question.
+here was whether a separate regional caw option would cost sound quality
+against the website's current CrowGPT2 caw. The comparison includes a
+different training run and the chosen microphone setting. It cannot
+isolate the effect of the region token on naturalness.
 
 The [plan](PLAN.md) was committed in `a50b61ad` before drawing. Each
 model supplied 20 fresh clips that met the site's one-second minimum.
 All six requests have equal weight in the 18 original comparisons.
-Four real-versus-generated checks and two swapped repeats count only
-toward the listening checks. The outcome is a decision for this listener
-with a small sample. A tie cannot establish that the models are equivalent.
+The listener could play a real reference on each trial.
 
 The regional checkpoint is the selected step 59,000 from 0625 with
 channel-015 fixed. CrowGPT2 uses its release recipe. Both use the
@@ -66,6 +103,7 @@ cpu=(nice -n 19 "$python_bin" -u)
 "${cpu[@]}" -m pytest -q test_0626.py
 "${cpu[@]}" run.py status
 "${cpu[@]}" run.py score
+"${cpu[@]}" check_reveal.py
 ```
 
 Before reveal the score command returns progress only. After reveal
@@ -75,7 +113,7 @@ correcting for order and reports a bootstrap interval. Each resample
 draws three pairs with replacement within each of the six regions.
 
 To build on a fresh installation with the original pool history, replace
-the status and score commands above with
+the status, score and reveal commands above with
 
 ```bash
 "${cpu[@]}" run.py draw
@@ -92,6 +130,8 @@ private ledgers are under `data/experiments/0626-regional-caw-listening/`.
 
 ## What changed
 
-There is a blind listening comparison for the proposed regional caw button.
-No quality verdict yet. The website and both releases are unchanged.
+The listening result supports offering **Caw by region** as a separate
+experimental option with channel-015 fixed. I would keep CrowGPT2 as the
+default. Utah shares Interior West, and the model makes no claim about
+alarm calls. The website and both releases are unchanged.
 **This experiment has not been audited.**

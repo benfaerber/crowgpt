@@ -187,9 +187,11 @@ when it has a shape and a reason to happen now.
     listeners hear the difference. See experiments/0625-region-token/.
     Not audited. The two releases are unchanged.
 
-    Pool region-0626 compares the proposed regional caw option with
-    CrowGPT2 for naturalness. The listener never has to identify a
-    region. See experiments/0626-regional-caw-listening/.
+    Pool region-0626 passed its blind naturalness check on 2026-12-20.
+    Ben preferred the regional caw in 14 pairs and CrowGPT2 in one,
+    with three ties. That supports an experimental regional caw option
+    on channel-015. Recognising a region by ear remains untested.
+    See experiments/0626-regional-caw-listening/. Not audited.
 
     Ben asked (2026-12-19) whether BirdNET's insides can be read the way
     language models' are. They can, and it is the same experiment one from

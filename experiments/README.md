@@ -52,9 +52,11 @@ for being one. These are the ones to read first.
   generator with a region token. With the microphone fixed, 0349's judge
   voted West on 77% of scorable West requests and 17% of East requests
   in a fresh test. Only a third of requests yielded an isolated call.
-  Backgrounds moved too. Utah shares Interior West. Neither 0624 nor
-  0625 has been audited. The [0626 blind listening pool](0626-regional-caw-listening/)
-  compares the naturalness of regional caws with CrowGPT2.
+  Backgrounds moved too. Utah shares Interior West. In the [0626 blind
+  listening pool](0626-regional-caw-listening/), Ben preferred the
+  regional caw for naturalness 14 times and CrowGPT2 once, with three
+  ties. Recognising a region by ear remains untested. Experiments
+  0624 through 0626 have not been audited.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.
