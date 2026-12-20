@@ -44,7 +44,6 @@ class ListeningService : Service() {
     override fun onTaskRemoved(rootIntent: Intent?) {
         onStopRequested?.invoke()
         running = false
-        PocketTileService.refresh()
         stopSelf()
         super.onTaskRemoved(rootIntent)
     }
@@ -207,7 +206,10 @@ class ListeningService : Service() {
         /** Whether the service is currently holding the microphone permission. */
         @Volatile
         var running = false
-            private set
+            private set(value) {
+                field = value
+                PocketTileService.refresh()
+            }
 
         /**
          * Set when a stop arrives before the service has been delivered.

@@ -14,7 +14,7 @@ import { idleConfigFrom } from "../domain/idle";
 import { planDictation, shouldReopenListening } from "../domain/dictationSession";
 import { deviceRandomBytes } from "../platform/random";
 import type { NewCapture } from "../domain/types";
-import type { AppServices } from "./AppServices";
+import type { AppServices, Settings } from "./AppServices";
 import { PRE_ROLL_SEC, type InputsChange } from "../recording/Recorder";
 import type { DictationControl, IdleControl, RecorderView } from "./recorderView";
 import { log } from "./Log";
@@ -41,7 +41,11 @@ const STUCK_PRESS_MS = 3_000;
  * touches the network, and it is what makes the rest of the app local-first
  * rather than a UI over an upload queue.
  */
-export function useRecorder(services: AppServices, onRecorded: () => void): RecorderView {
+export function useRecorder(
+  services: AppServices,
+  onRecorded: () => void,
+  onSettingsChange: (settings: Settings) => void,
+): RecorderView {
   const [recording, setRecording] = useState(false);
   const [listening, setListening] = useState(false);
   const [bufferedMs, setBufferedMs] = useState(0);
@@ -1347,7 +1351,37 @@ export function useRecorder(services: AppServices, onRecorded: () => void): Reco
     if (recordingRef.current) await performRef.current(false);
   }, []);
 
-  usePocketTile(services, { record: recordFromTile, stop: stopFromTile });
+  const openPocket = useCallback(async () => {
+    const { recorder, permissions } = services;
+    // One at a time: Android drops a permission request made during another.
+    if (!(await recorder.requestPermission())) {
+      setError("Microphone permission denied");
+      return;
+    }
+    await permissions.request("notifications");
+    const { settings } = services;
+    backgroundRef.current = true;
+    if (!settings.preRoll || !settings.backgroundListening) {
+      onSettingsChange({ ...settings, preRoll: true, backgroundListening: true });
+    }
+    // Switching the buffer on opens the microphone by itself. If it was on
+    // already, the session may have died since, and nothing else reopens it.
+    if (settings.preRoll) await openBuffer();
+  }, [onSettingsChange, openBuffer, services]);
+
+  const closePocket = useCallback(async () => {
+    if (idleArmedRef.current) await disarmIdle();
+    backgroundRef.current = false;
+    onSettingsChange({ ...services.settings, backgroundListening: false });
+    if (AppState.currentState !== "active") closeOnLeaving();
+  }, [closeOnLeaving, disarmIdle, onSettingsChange, services]);
+
+  usePocketTile(services, services.settings.quickTile, {
+    record: recordFromTile,
+    stop: stopFromTile,
+    on: openPocket,
+    off: closePocket,
+  });
 
   return {
     recording, listening, bufferedMs, level, elapsedMs, error, micNote, micLabel,

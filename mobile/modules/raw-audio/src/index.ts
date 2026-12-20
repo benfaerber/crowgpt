@@ -279,7 +279,7 @@ export type OrphanCapture = {
 };
 
 /** What a tap on the Quick Settings tile asked for. */
-export type PocketTileRequest = "record" | "stop";
+export type PocketTileRequest = "record" | "stop" | "on" | "off";
 
 /** How the user answered Android's offer to add the tile. */
 export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";
@@ -338,6 +338,7 @@ declare class RawAudioNativeModule extends NativeModule<RawAudioEvents> {
   setIdle(options: IdleOptions | null): Promise<void>;
   idleState(): IdleState | null;
   takePocketTileRequest(): PocketTileRequest | null;
+  setPocketTileMode(mode: "record" | "pocket"): void;
   offerPocketTile(): Promise<PocketTileOffer>;
 }
 
@@ -648,6 +649,11 @@ export function takePocketTileRequest(): PocketTileRequest | null {
   return RawAudioModule.takePocketTileRequest();
 }
 
+/** Whether a tile tap starts a recording or switches pocket listening. */
+export function setPocketTileMode(mode: "record" | "pocket"): void {
+  RawAudioModule.setPocketTileMode(mode);
+}
+
 /** Fires when a tile tap is waiting in `takePocketTileRequest`. */
 export function addPocketTileListener(listener: () => void): EventSubscription {
   return RawAudioModule.addListener("onPocketTile", listener);
@@ -660,6 +666,7 @@ export function offerPocketTile(): Promise<PocketTileOffer> {
 
 export default {
   takePocketTileRequest,
+  setPocketTileMode,
   addPocketTileListener,
   offerPocketTile,
   addInputsChangedListener,

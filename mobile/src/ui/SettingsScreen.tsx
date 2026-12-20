@@ -56,6 +56,13 @@ export function SettingsScreen({
     if (inputs.length > 0) setMics(services.rememberAttachedMics());
   }, [inputs, services]);
 
+  // The tile can change these while this screen is open, and the next commit
+  // writes the whole draft back.
+  const { preRoll, backgroundListening } = services.settings;
+  useEffect(() => {
+    setDraft((current) => ({ ...current, preRoll, backgroundListening }));
+  }, [preRoll, backgroundListening]);
+
   // Text fields edit the draft only. Committing on every keystroke would apply
   // a half-typed address as if it were a real server change, and changing server
   // resets every capture's sync state.
@@ -385,8 +392,6 @@ export function SettingsScreen({
           </View>
         ) : null}
 
-        {services.recorder.offerPocketTile ? <PocketTileRow recorder={services.recorder} /> : null}
-
         {/* The buffer's third member: pocket listening keeps the ring alive
             unattended, idle mode makes it press Record too. Nested under the
             same switch because it is the same microphone being held — and
@@ -443,6 +448,14 @@ export function SettingsScreen({
               session over- or under-triggered.
             </Text>
           </>
+        ) : null}
+
+        {services.recorder.offerPocketTile ? (
+          <PocketTileRow
+            recorder={services.recorder}
+            action={draft.quickTile}
+            onAction={(quickTile) => commit({ quickTile })}
+          />
         ) : null}
 
         <View style={styles.switchRow}>

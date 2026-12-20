@@ -16,19 +16,21 @@ import android.service.quicksettings.TileService
 import androidx.annotation.RequiresApi
 
 /**
- * The record button as a Quick Settings tile.
+ * The record button, or the pocket listening switch, as a Quick Settings tile.
  *
- * Starting goes through the app: Android refuses a microphone service started
- * from the background, and a tile is not among its exemptions. Stopping needs
- * no screen, so it does not open one.
+ * Opening the microphone goes through the app: Android refuses a microphone
+ * service started from the background, and a tile is not among its
+ * exemptions. Stopping a recording or listening needs no screen, so it does
+ * not open one.
  *
  * It is deliberately not an "active" tile: those keep their last drawn state, and
- * one whose process had been killed would go on claiming to record.
+ * one whose process had been killed would go on claiming to record or listen.
  */
 class PocketTileService : TileService() {
 
     override fun onStartListening() {
         visible = this
+        PocketTileState.mode = PocketTileMode.read(this)
         draw()
     }
 
@@ -37,12 +39,28 @@ class PocketTileService : TileService() {
     }
 
     override fun onClick() {
-        val request = PocketTile.tap(PocketTileState.isRecording())
-        PocketTileState.ask(request, SystemClock.elapsedRealtime())
-        when (request) {
-            PocketTile.Request.RECORD -> openApp()
-            PocketTile.Request.STOP -> PocketTileState.onRequest?.invoke()
+        val tap = PocketTile.tap(
+            PocketTileMode.read(this),
+            PocketTileState.isRecording(),
+            ListeningService.running,
+        )
+        tap.request?.let { PocketTileState.ask(it, SystemClock.elapsedRealtime()) }
+        when (tap) {
+            PocketTile.Tap.RECORD, PocketTile.Tap.TURN_ON, PocketTile.Tap.SHOW_APP -> openApp()
+            PocketTile.Tap.STOP -> PocketTileState.onRequest?.invoke()
+            PocketTile.Tap.TURN_OFF -> turnOff()
         }
+    }
+
+    /** With the app gone the request waits for its next launch, and the microphone is let go now. */
+    private fun turnOff() {
+        val deliver = PocketTileState.onRequest
+        if (deliver != null) {
+            deliver()
+            return
+        }
+        ListeningService.onStopRequested?.invoke()
+        ListeningService.stop(this)
     }
 
     /**
@@ -70,9 +88,17 @@ class PocketTileService : TileService() {
     private fun draw() {
         val tile = qsTile ?: return
         val recording = PocketTileState.isRecording()
-        tile.state = if (recording) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
+        val listening = ListeningService.running
+        val pocket = PocketTileState.mode == PocketTile.Mode.POCKET
+        tile.label = getString(label(PocketTileState.mode))
+        tile.state = if (recording || (pocket && listening)) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            tile.subtitle = if (recording) "Recording" else "Tap to record"
+            tile.subtitle = when {
+                recording -> "Recording"
+                !pocket -> "Tap to record"
+                listening -> "Listening"
+                else -> "Off"
+            }
         }
         tile.updateTile()
     }
@@ -81,6 +107,11 @@ class PocketTileService : TileService() {
         @SuppressLint("StaticFieldLeak")
         @Volatile
         private var visible: PocketTileService? = null
+
+        private fun label(mode: PocketTile.Mode): Int = when (mode) {
+            PocketTile.Mode.RECORD -> R.string.pocket_tile_label
+            PocketTile.Mode.POCKET -> R.string.pocket_tile_listen_label
+        }
 
         /** Redraw the tile if the panel happens to be open. */
         fun refresh() {
@@ -93,7 +124,7 @@ class PocketTileService : TileService() {
         fun offer(context: Context, onAnswer: (String) -> Unit) {
             context.getSystemService(StatusBarManager::class.java).requestAddTileService(
                 ComponentName(context, PocketTileService::class.java),
-                context.getString(R.string.pocket_tile_label),
+                context.getString(label(PocketTileMode.read(context))),
                 Icon.createWithResource(context, R.drawable.ic_pocket_tile),
                 context.mainExecutor,
             ) { result ->

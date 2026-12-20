@@ -1,5 +1,6 @@
 import { PermissionsAndroid, Platform } from "react-native";
 
+import type { QuickTileAction } from "../domain/settings";
 import RawAudio, {
   type AudioInput,
   type AudioInputPreference,
@@ -204,6 +205,10 @@ export class RawAudioRecorder implements Recorder {
 
   takePocketTileRequest(): PocketTileRequest | null {
     return RawAudio.takePocketTileRequest();
+  }
+
+  setPocketTileMode(mode: QuickTileAction): void {
+    RawAudio.setPocketTileMode(mode);
   }
 
   onPocketTile(listener: () => void): () => void {

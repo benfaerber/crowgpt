@@ -471,6 +471,10 @@ class RawAudioModule : Module() {
             if (PocketTileState.hasRequest) announceTileRequest()
         }
 
+        Function("setPocketTileMode") { mode: String ->
+            appContext.reactContext?.let { PocketTileMode.write(it, PocketTile.Mode.from(mode)) }
+        }
+
         Function("takePocketTileRequest") {
             PocketTileState.take(SystemClock.elapsedRealtime())?.wire
         }

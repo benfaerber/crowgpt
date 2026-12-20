@@ -8,6 +8,7 @@
  * the UI with no microphone.
  */
 
+import type { QuickTileAction } from "../domain/settings";
 import type { OrphanAudio } from "../domain/recoverCaptures";
 
 export interface RecordingSummary {
@@ -151,7 +152,7 @@ export interface IdleSessionState {
   thresholdDb: number;
 }
 
-export type PocketTileRequest = "record" | "stop";
+export type PocketTileRequest = "record" | "stop" | "on" | "off";
 
 export type PocketTileOffer = "added" | "alreadyAdded" | "declined" | "failed" | "unsupported";
 
@@ -283,6 +284,8 @@ export interface Recorder {
   onIdle?(listener: (change: IdleChange) => void): () => void;
   /** The Quick Settings tap waiting to be acted on, handed over once. */
   takePocketTileRequest?(): PocketTileRequest | null;
+  /** What a tile tap does from now on. */
+  setPocketTileMode?(mode: QuickTileAction): void;
   /** Call back when a tile tap is waiting; returns an unsubscribe. */
   onPocketTile?(listener: () => void): () => void;
   /** Show Android's dialog offering to add the tile. */

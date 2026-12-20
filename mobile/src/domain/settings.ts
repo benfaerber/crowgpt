@@ -9,6 +9,8 @@ import type { LocationPrecision } from "./location";
  */
 import type { KnownMic } from "./micPriority";
 
+export type QuickTileAction = "record" | "pocket";
+
 export interface Settings {
   fieldServerUrl: string;
   enrollToken: string;
@@ -127,6 +129,11 @@ export interface Settings {
    * otherwise.
    */
   backgroundListening: boolean;
+  /**
+   * What a tap on the Quick Settings tile does: start a recording, or switch
+   * `backgroundListening` on and off.
+   */
+  quickTile: QuickTileAction;
   /**
    * Start and stop recording from the headset play/pause button.
    *

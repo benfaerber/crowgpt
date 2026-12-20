@@ -60,6 +60,7 @@ export const defaultSettings: Settings = {
   mapHiddenSpecies: [],
   mapHiddenRegions: [],
   mapShowRail: true,
+  quickTile: "record",
   // On by default. A field recording peaks around -30 dBFS and reviewing one
   // otherwise means holding the phone against your ear at full volume; nothing
   // stored is changed, so there is no cost to being wrong about this.

@@ -1645,3 +1645,19 @@ DECIDE ON THE DECODER FINETUNE — COSTED 2026-08-07, now waiting on one listen
         first one is.
       - kept scans from before 0041 have no public id and so no desk. They
         still list on the Scans page and can be promoted.
+
+[ ] Back during a recording with the screen-off service running loses the recording
+
+    Found 2026-12-20 on the emulator, reproduced without the Quick Settings
+    tile. With "…even with the screen off" on (or a tile recording, which
+    holds the same service): press Record, press Android's Back, reopen the
+    app. The JS side starts fresh while the native recorder is still recording,
+    so the reopened app logs "startListening failed — already listening", the
+    screen says STBY, and every Record press fails with "already recording".
+    The audio keeps being written and nothing can stop or file it; it only
+    comes back as "recovered a capture the app died during" once the process
+    is killed. Without the service, Back ends the recording instead.
+    Likely fix: on mount, adopt a native recording that is already running
+    (isRecording() true) the way the session effect adopts an open listening
+    session, or have Back during a recording go home rather than finish the
+    activity.
