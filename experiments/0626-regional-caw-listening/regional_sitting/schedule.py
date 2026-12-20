@@ -4,8 +4,8 @@ from collections import Counter
 
 import numpy as np
 
-from draw import PRIMARY, RATE, REGIONS
-from references import SEED
+from .draw import PRIMARY, RATE, REGIONS
+from .references import SEED
 
 QUESTION = (
     "Which clip sounds more like a real American Crow? Listen for the voice, "

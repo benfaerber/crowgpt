@@ -9,11 +9,12 @@ from collections import Counter
 import numpy as np
 import pytest
 
-import run
-from draw import BASE, CHANNEL, PRIMARY, RATE, REGIONS, SLOTS, digest, draw, save, wav
-from references import N_REALS, choose
-from schedule import TOTAL, filename, schedule, validate
-from score import analyse, read_results
+from fieldserver.stores.listening import ListeningStore
+from regional_sitting import registration
+from regional_sitting.draw import BASE, CHANNEL, PRIMARY, RATE, REGIONS, SLOTS, digest, draw, save, wav
+from regional_sitting.references import N_REALS, choose
+from regional_sitting.schedule import TOTAL, filename, schedule, validate
+from regional_sitting.score import analyse, read_results
 
 
 @pytest.fixture
@@ -135,18 +136,18 @@ def test_failed_listening_checks_are_inconclusive(trials, kind):
 
 def test_scratch_registration_and_readback(tmp_path, monkeypatch, examples):
     """The only test database lives under pytest's temporary directory."""
-    if not run.PYTHON.is_file():
+    if not registration.PYTHON.is_file():
         pytest.skip("Needs the field server environment")
-    monkeypatch.setattr(run, "WORK", tmp_path)
-    monkeypatch.setattr(run, "CLIPS", tmp_path / "pool/clips")
-    monkeypatch.setattr(run, "PAYLOAD", tmp_path / "pool.json")
+    monkeypatch.setattr(registration, "WORK", tmp_path)
+    monkeypatch.setattr(registration, "CLIPS", tmp_path / "pool/clips")
+    monkeypatch.setattr(registration, "PAYLOAD", tmp_path / "pool.json")
     monkeypatch.setenv("PROGRESS_DIR", str(tmp_path / "progress"))
     db = tmp_path / "test.db"
     monkeypatch.setenv("FIELD_DB", str(db))
-    subprocess.run([run.PYTHON, "-c",
+    subprocess.run([registration.PYTHON, "-c",
                     "from fieldserver.core import schema, paths; schema.upgrade(paths.database_path())"],
                    check=True, capture_output=True)
-    store = run.ListeningStore(db)
+    store = ListeningStore(db)
     draws, refs = examples
     for arm, rows in draws.items():
         for i, r in enumerate(rows):
@@ -162,8 +163,8 @@ def test_scratch_registration_and_readback(tmp_path, monkeypatch, examples):
         r.update(file=path.name, sha256=digest(path))
     save(tmp_path / "references.json", {"prior_pools": [], "rows": refs})
     save(tmp_path / "draws.json", {"rows": draws, "recipe": {}})
-    run.register(db, store)
+    registration.register(db, store)
     assert read_results(store)["answered"] == 0
-    assert len(store.dose(store.pool_by_name(run.NAME)["id"])) == 24
+    assert len(store.dose(store.pool_by_name(registration.NAME)["id"])) == 24
     with pytest.raises(ValueError, match="pool list changed"):
-        run.prepare(store)
+        registration.prepare(store)

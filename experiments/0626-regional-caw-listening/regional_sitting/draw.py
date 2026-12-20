@@ -11,7 +11,7 @@ from crowgpt import releases
 from crowgpt.progress import Run
 from crowgpt.region import REGIONS, SPECIES
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 WORK = ROOT / "data/experiments" / HERE.name
 TRAIN = HERE.parent / "0625-region-token/training.json"
@@ -114,7 +114,3 @@ def main():
                 update()
             del sampler
         print("Retained", total, "fresh clips.")
-
-
-if __name__ == "__main__":
-    main()

@@ -4,9 +4,9 @@ from collections import Counter
 
 import numpy as np
 
-from draw import REGIONS
-from references import NAME, SEED
-from schedule import TOTAL, validate
+from .draw import REGIONS
+from .references import NAME, SEED
+from .schedule import TOTAL, validate
 
 
 def signed(row, arm):

@@ -12,7 +12,7 @@ from crowgpt.progress import Run
 from crowgpt.tokens import BoutStore
 from fieldserver.core.paths import database_path
 
-from draw import PRIMARY, RATE, ROOT, SPECIES, TRAIN, WORK, digest, save, wav
+from .draw import PRIMARY, RATE, ROOT, SPECIES, TRAIN, WORK, digest, save, wav
 
 NAME = "region-0626"
 SEED = 626
@@ -133,7 +133,3 @@ def main():
             raise ValueError("Repeated real recording")
         save(WORK / "references.json", {"prior_pools": pools, "rows": rows})
         print(f"{len(rows)} separate groups reserved after checking {len(pools)} pools.")
-
-
-if __name__ == "__main__":
-    main()
