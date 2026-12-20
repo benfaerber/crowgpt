@@ -46,10 +46,14 @@ for being one. These are the ones to read first.
   the Columbia north and by a third in Oregon, which was the audit's
   finding; the page has a layer for each of the three western voices.
   0622 is a count, not a finding: the corpus has enough Carrion Crows to set
-  Germany against the UK and not enough to map either. 0624: the generator
-  could be given a region. Every region has thousands of training bouts, and
-  a call through CrowGPT2's codec and back still tells West from East 82%
-  of the time against 84% untouched. Nothing trained yet; not audited.
+  Germany against the UK and not enough to map either. 0624 found that
+  calls through CrowGPT2's codec still tell West from East 82% of the
+  time against 84% untouched. [0625](0625-region-token/) trained a separate
+  generator with a region token. With the microphone fixed, 0349's judge
+  voted West on 77% of scorable West requests and 17% of East requests
+  in a fresh test. Only a third of requests yielded an isolated call.
+  Backgrounds moved too. Utah shares Interior West. Neither 0624 nor
+  0625 has been audited.
 - **What the archive cannot show.** 0320 to 0325 and 0327 to 0329: no
   reaction by listeners, no hush at a raptor, no change at an arrival, each
   with how large an effect the test could have seen. Audited.
