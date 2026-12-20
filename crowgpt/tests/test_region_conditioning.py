@@ -166,3 +166,9 @@ def test_checkpoint_has_splices_but_shared_files_do_not(tmp_path, monkeypatch):
     for flat in (single, *batch):
         assert len(flat) % 2 == 0
         assert (flat // 1024 == np.arange(len(flat)) % 2).all()
+
+    cached = sampler.batch_tokens([SPECIES, SPECIES], region=["Interior West", UNKNOWN],
+                                  use_cache=True, **args)
+    assert all(np.array_equal(a, b) for a, b in zip(batch, cached))
+    paired = sampler.batch_tokens([SPECIES], region="Interior West", use_cache=True, **args)
+    assert np.array_equal(paired[0], single)

@@ -406,39 +406,16 @@ class Sampler:
 
     @torch.no_grad()
     def batch_tokens(self, species_list, temperature=1.0, top_k=200, seed=None,
-                     max_frames=225, call_type=None, channel=None, region=None):
+                     max_frames=225, call_type=None, channel=None, region=None,
+                     use_cache=False):
         """Generate many bouts at once.
 
-        MEASURED SLOWER THAN GENERATING ONE AT A TIME, and kept anyway because
-        the reason is worth writing down. There is no KV cache: every step
-        re-runs the forward pass over the whole sequence so far, making the cost
-        of a bout quadratic in its length. Batched, every sequence runs to the
-        LONGEST one's length, so a batch of 24 does 24 x T_max^2 work against
-        the sum of T_i^2 one at a time — about twice as much here. Batching only
-        pays when steps are latency-bound, and these are compute-bound.
-
-        A KV cache now exists and `tokens()` uses it. MEASURED AT 1.7x, NOT THE
-        THOUSANDFOLD THIS USED TO CLAIM — that number was about FLOPs, and FLOPs
-        were never the constraint. At 1,800 tokens with a 22M model the GPU is
-        nowhere near saturated: the cost is ~1,800 Python iterations and kernel
-        launches per bout, which a cache does not remove. Generation here is
-        latency-bound, so eliminating redundant arithmetic buys less than it
-        looks like it should.
-        Until then, prefer `audio()` in a loop.
-
-        Every sequence in the batch sits at the same position, so they share one
-        legality mask — the thing that makes this simple rather than fiddly.
-
-        Sequences finish at different lengths. A finished one keeps being fed
-        through the model and its output is discarded, which wastes a little
-        compute and is far simpler than compacting the batch mid-generation.
+        With use_cache=True, reserve space for the longest possible bout
+        and evaluate just the newest token after the initial prefix. The
+        default retains the original full forward pass and its seeded draws.
 
         `call_type` and `region` each take one name or a list parallel to
-        `species_list`. It must be written into the prefix rather than left to
-        the model: the legality mask would happily sample a call type at that
-        position, and the tail below strips a fixed prefix, so a short prefix
-        leaves the duration token sitting in the codec stream and shifts every
-        codebook by one.
+        `species_list`. All rows share one channel and one legality mask.
         """
         if seed is not None:
             torch.manual_seed(seed)
@@ -447,6 +424,8 @@ class Sampler:
         places = region if isinstance(region, (list, tuple)) else [region] * n
         if len(wanted) != n or len(places) != n:
             raise ValueError("expected one call type and region per species")
+        if not n:
+            return []
         prefixes = [self._prefix(s, c, channel, r)
                     for s, c, r in zip(species_list, wanted, places)]
         stated_len = prefixes[0].stated_len
@@ -457,10 +436,16 @@ class Sampler:
         done = torch.zeros(n, dtype=torch.bool, device=self.device)
         length = torch.full((n,), limit, dtype=torch.long, device=self.device)
 
-        # From the built sequence, not prefix_len — same seam note as tokens().
-        for _ in range(limit - sequence.size(1)):
-            position = sequence.size(1)
-            logits, _ = self.model(sequence[:, -self.config.block_size :])
+        # Keep finished rows in place so resetting a seed pairs random
+        # draws across requests even when one row stops early.
+        cache = self.model.empty_cache(capacity=limit) if use_cache else None
+        start = sequence.size(1)
+        for position in range(start, limit):
+            if cache is None:
+                logits, _ = self.model(sequence)
+            else:
+                offset = 0 if position == start else position - 1
+                logits, _ = self.model(sequence[:, offset:], cache=cache, offset=offset)
             step = logits[:, -1, :].float()
             step = step.masked_fill(self.legal.forbidden[position], float("-inf"))
             step = step / max(temperature, 1e-5)

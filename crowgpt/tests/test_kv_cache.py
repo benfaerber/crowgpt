@@ -110,3 +110,20 @@ def test_a_cache_is_not_reused_across_sequences(model):
     assert first is not second
     assert all(a is not b for a, b in zip(first, second))
     assert all(slot == [] for slot in first)
+
+
+@pytest.mark.parametrize("chunks", [(5, 1, 1, 1, 1), (3, 2, 4)])
+def test_preallocated_batch_matches_full_forward(model, chunks):
+    """A growing view into fixed storage must never expose unwritten keys."""
+    sequence = torch.randint(0, VOCAB, (4, sum(chunks)))
+    cache = model.empty_cache(capacity=sum(chunks))
+    position = 0
+    with torch.no_grad():
+        for size in chunks:
+            end = position + size
+            step, _ = model(sequence[:, position:end], cache=cache, offset=position)
+            full, _ = model(sequence[:, :end])
+            assert torch.allclose(step, full[:, position:end], atol=1e-5)
+            position = end
+        with pytest.raises(ValueError, match="full"):
+            model(sequence[:, :1], cache=cache, offset=position)

@@ -103,6 +103,32 @@ class SwiGLU(nn.Module):
         return self.drop(self.down(F.silu(gate) * up))
 
 
+class KVBuffer:
+    """One layer's inference cache when the maximum sequence length is known.
+
+    For whole batches of six-second bouts, concatenating every layer's
+    history at every step copies several GB per token. Allocate once on
+    the first write, in the keys' own precision, and expose only the past.
+    """
+
+    def __init__(self, capacity):
+        self.capacity = capacity
+        self.used = 0
+
+    def append(self, k, v):
+        end = self.used + k.size(2)
+        if end > self.capacity:
+            raise ValueError("KV buffer is full")
+        if not self.used:
+            shape = (k.size(0), k.size(1), self.capacity, k.size(3))
+            self.keys = k.new_empty(shape)
+            self.values = v.new_empty(shape)
+        self.keys[:, :, self.used:end].copy_(k)
+        self.values[:, :, self.used:end].copy_(v)
+        self.used = end
+        return self.keys[:, :, :end], self.values[:, :, :end]
+
+
 class SelfAttention(nn.Module):
     def __init__(self, config):
         super().__init__()
@@ -115,7 +141,7 @@ class SelfAttention(nn.Module):
         self.resid_drop = nn.Dropout(config.dropout)
 
     def forward(self, x, cache=None, rope_pos=None):
-        """`cache` is a [k, v] pair of past keys and values, extended in place.
+        """`cache` is a [k, v] pair or a fixed-capacity KVBuffer for inference.
 
         WITHOUT IT, GENERATION RECOMPUTES THE WHOLE PREFIX EVERY STEP. A bout is
         ~1,800 tokens at eight codebooks, so a full pass per token does about
@@ -143,10 +169,13 @@ class SelfAttention(nn.Module):
 
         attn_mask = None
         if cache is not None:
-            if cache:
-                k = torch.cat([cache[0], k], dim=2)
-                v = torch.cat([cache[1], v], dim=2)
-            cache[:] = [k, v]
+            if isinstance(cache, KVBuffer):
+                k, v = cache.append(k, v)
+            else:
+                if cache:
+                    k = torch.cat([cache[0], k], dim=2)
+                    v = torch.cat([cache[1], v], dim=2)
+                cache[:] = [k, v]
             t_q, t_k = q.size(2), k.size(2)
             if t_q == 1:
                 causal = False
@@ -238,9 +267,9 @@ class CrowGPT(nn.Module):
     def n_params(self):
         return sum(p.numel() for p in self.parameters())
 
-    def empty_cache(self):
+    def empty_cache(self, capacity=None):
         """One [k, v] slot per block. Pass the same list back on every step."""
-        return [[] for _ in self.blocks]
+        return [[] if capacity is None else KVBuffer(capacity) for _ in self.blocks]
 
     def _frame_and_stage(self, offset, time, device):
         """Frame index for RoPE and stage id for codebook embedding."""
@@ -325,7 +354,7 @@ class LegalMask:
 
     def __init__(self, vocabulary, block_size, device="cpu"):
         mask = torch.zeros(block_size, vocabulary.size, dtype=torch.bool)
-        # The prefix is [species] [call type]? [channel]? [duration], and each
+        # The prefix ends with [units]? [duration], and each
         # slot admits only its own tokens. THE VOCABULARY OWNS THE ORDER — this
         # used to branch on `prefix_len == 3` to decide whether the middle slot
         # was a call type, which stopped being answerable the moment a second
