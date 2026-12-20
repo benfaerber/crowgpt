@@ -5,9 +5,12 @@ from types import SimpleNamespace
 
 import numpy as np
 import pytest
+import torch
 
 from crowgpt.judge import NgramIndex
+from crowgpt.model import Config, CrowGPT, LegalMask
 from crowgpt.region import REGIONS
+from crowgpt.tokens import Vocabulary
 from draw import BATCH, batches
 from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
@@ -15,9 +18,43 @@ from run import grid, report
 from scoring import E, W, Experiment, verdict
 from study import ARMS, N_PER_PIN, N_PINS
 from hear import HOP, gap  # isort: skip (adds 0326 and its own run.py to sys.path)
+from teacher import AudioBits, summary
 
 PINS = list("abcd")
 JUDGES = {"west_east": True, "six": True}
+
+
+@torch.inference_mode()
+def test_teacher_matches_full_mask_and_excludes_all_prefix_targets_and_eos():
+    vocab = Vocabulary(8, ["american-crow"], channels=["mic"], regions=ARMS, n_unit_buckets=5)
+    model = CrowGPT(Config(vocab.size, 8, block_size=64, n_layer=1, n_head=2, n_embd=16,
+                           prefix_len=vocab.prefix_len)).eval()
+    legal = LegalMask(vocab, 64)
+    sampler = SimpleNamespace(vocabulary=vocab, model=model, device="cpu", legal=legal)
+    p = [vocab.species_token("american-crow"), vocab.channel_token("mic"),
+         vocab.region_token("Northeast"), vocab.unit_token(2), vocab.duration_token(1)]
+    seq = np.array([*p, *(1024 * (i % 8) + i for i in range(40)), vocab.eos])
+    scored = AudioBits(sampler)(seq)
+    for index, name in enumerate(ARMS):
+        ids = torch.tensor(seq)[None, :]
+        ids[0, 2] = vocab.region_token(name)
+        x = ids[:, :-1]
+        logits, _ = model(x, legal=legal.for_batch(x.shape[1]))
+        bits = -logits.log_softmax(-1).gather(-1, ids[:, 1:, None])[0, :, 0] / np.log(2)
+        full = bits[len(p)-1:-1].reshape(-1, 8)[:, :5].sum(1)
+        assert np.allclose(scored[index], full.numpy(), rtol=1e-6)
+
+
+def test_teacher_cancels_fixed_label_preference_and_balances_people():
+    # Group sizes differ by region and there are many repeated bouts per person.
+    rows = [(person, label, np.arange(7, dtype=float))
+            for label in range(6) for person in range(10 + label) for _ in range(person + 1)]
+    result = summary(rows, draws=100)
+    assert np.allclose(result["same_side_vs_opposite"], 0)
+    assert np.allclose(result["true_vs_other_named"], 0)
+    for _, label, bits in rows:
+        bits[label] -= 1
+    assert np.allclose(summary(rows, draws=100)["true_vs_other_named"], 1)
 
 
 def test_examples_are_the_first_eligible_matched_triples():

@@ -22,15 +22,21 @@ LISTENER = None
 WIDTH = 1024
 
 
+def quiet_frames(y, loudness, calls):
+    """0326's floor and 100/200 ms shoulders, one flag per complete 10 ms."""
+    quiet = loudness.db[:len(y) // HOP] < loudness.floor + 6
+    for call in calls:
+        quiet[max(0, call.start - 10):call.stop + 20] = False
+    return quiet
+
+
 def gap(y, loudness, calls):
     """Longest quiet run away from any found burst, at most a 300 ms centre cut.
 
     Use 0326's floor and 100/200 ms shoulders. Short bouts seldom have
     0326's full second of gaps, so take one intact piece of at least 100 ms.
     """
-    quiet = loudness.db[:len(y) // HOP] < loudness.floor + 6
-    for call in calls:
-        quiet[max(0, call.start - 10):call.stop + 20] = False
+    quiet = quiet_frames(y, loudness, calls)
     edges = np.flatnonzero(np.diff(np.r_[0, quiet.astype(int), 0])).reshape(-1, 2)
     if not len(edges):
         return None
