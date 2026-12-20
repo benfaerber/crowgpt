@@ -1,0 +1,70 @@
+{
+  "verified_wavs": 66,
+  "both_options_played": 24,
+  "by_request": {
+    "California": {
+      "region": 1,
+      "tie": 1,
+      "crowgpt2": 1
+    },
+    "Interior West": {
+      "region": 2,
+      "tie": 1,
+      "crowgpt2": 0
+    },
+    "Midwest": {
+      "region": 2,
+      "tie": 1,
+      "crowgpt2": 0
+    },
+    "Northeast": {
+      "region": 3,
+      "tie": 0,
+      "crowgpt2": 0
+    },
+    "Pacific Northwest": {
+      "region": 3,
+      "tie": 0,
+      "crowgpt2": 0
+    },
+    "South": {
+      "region": 3,
+      "tie": 0,
+      "crowgpt2": 0
+    }
+  },
+  "regional_clip_position": {
+    "second": {
+      "region": 8,
+      "tie": 1,
+      "crowgpt2": 0
+    },
+    "first": {
+      "region": 6,
+      "tie": 2,
+      "crowgpt2": 1
+    }
+  },
+  "regional_clip_length": {
+    "longer": {
+      "region": 8,
+      "tie": 2,
+      "crowgpt2": 1
+    },
+    "within_half_second": {
+      "region": 8,
+      "tie": 3,
+      "crowgpt2": 1
+    },
+    "shorter": {
+      "region": 6,
+      "tie": 1,
+      "crowgpt2": 0
+    }
+  },
+  "using_last_answer_per_pair": {
+    "region": 13,
+    "tie": 3,
+    "crowgpt2": 2
+  }
+}

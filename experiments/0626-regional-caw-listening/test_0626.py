@@ -9,6 +9,7 @@ from collections import Counter
 import numpy as np
 import pytest
 
+import check_reveal
 from fieldserver.stores.listening import ListeningStore
 from regional_sitting import registration
 from regional_sitting.draw import BASE, CHANNEL, PRIMARY, RATE, REGIONS, SLOTS, digest, draw, save, wav
@@ -104,6 +105,7 @@ def test_grades_hidden_even_at_23():
             raise AssertionError("Partial grades must never be read")
 
     assert read_results(Incomplete())["status"] == "pending"
+    assert check_reveal.check(Incomplete())["status"] == "pending"
 
 
 def fake_answers(trials, grade=1):
@@ -165,6 +167,17 @@ def test_scratch_registration_and_readback(tmp_path, monkeypatch, examples):
     save(tmp_path / "draws.json", {"rows": draws, "recipe": {}})
     registration.register(db, store)
     assert read_results(store)["answered"] == 0
-    assert len(store.dose(store.pool_by_name(registration.NAME)["id"])) == 24
+    dose = store.dose(store.pool_by_name(registration.NAME)["id"])
+    assert len(dose) == 24
     with pytest.raises(ValueError, match="pool list changed"):
         registration.prepare(store)
+    monkeypatch.setattr(check_reveal, "WORK", tmp_path)
+    monkeypatch.setattr(check_reveal, "CLIPS", registration.CLIPS)
+    for t in dose:
+        grade = 1 if t["first_arm"] == "candidate" else -1
+        store.answer(t["id"], -grade if t["kind"] == "repeat" else grade,
+                     plays_first=1, plays_second=1)
+    checks = check_reveal.check(store)
+    assert checks["verified_wavs"] == 66 and checks["both_options_played"] == 24
+    assert all(row["region"] == 3 for row in checks["by_request"].values())
+    assert checks["using_last_answer_per_pair"] == {"region": 16, "crowgpt2": 2, "tie": 0}

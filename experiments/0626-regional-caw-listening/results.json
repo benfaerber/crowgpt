@@ -1,0 +1,33 @@
+{
+  "pool": "region-0626",
+  "originals": 18,
+  "regional_wins": 14,
+  "ties": 3,
+  "crowgpt2_wins": 1,
+  "signed_counts": {
+    "-2": 0,
+    "-1": 1,
+    "0": 3,
+    "1": 12,
+    "2": 2
+  },
+  "mean": 0.8333333333333334,
+  "interval_95": [
+    0.6111111111111112,
+    1.0555555555555556
+  ],
+  "controls": {
+    "real_wins": 3,
+    "ties": 1,
+    "generated_wins": 0
+  },
+  "repeats": {
+    "same_preference_including_ties": 1,
+    "reversals": 1,
+    "exact_grade": 1
+  },
+  "tags_on_original_pairs": {
+    "blowing-dust": 1
+  },
+  "verdict": "supports considering the experimental option"
+}
