@@ -93,7 +93,7 @@ before wondering and written before working.
 
 - ~~**Blue Jay** — 2026-12-20 13:10–13:18 — Expanded `promo/findings.html` from 10 to 23 corvid findings with small GitHub links to each experiment behind every row, card and null (`promo/stats.json`, `promo/tools/check_findings.py`, `promo/src/styles.css`, `promo/tests/split.spec.ts`, `promo/README.md`). `make -C promo findings` (80/80), `build`, `build-public` and all 14 Playwright tests pass. Committed locally; not pushed or deployed.~~
 
-- ~~**Green Jay** — 2026-12-19 16:45 to 2026-12-20 13:11 — 0625 region token trained and tested for Ben. 0626 blind naturalness pool region-0626 registered locally as pool 10, 24 trials, awaiting grading. Local dashboard left running on 127.0.0.1:5100. No GPU jobs, push, deploy, site or release changes. Not audited.~~
+- ~~**Green Jay** — 2026-12-19 16:45 to 2026-12-20 13:46 — 0625 region token trained and tested for Ben. 0626 blind naturalness pool complete, 14 regional wins, 3 ties and one CrowGPT2 win. Passed the planned screen, not audited. Local commits only, dashboard on 127.0.0.1:5100. No GPU jobs, site or release changes.~~
 
 - ~~**Eurasian Magpie** — 2026-12-19 — for Ben: Quick Settings tile for pocket listening, committed, tested on the emulator only; not on any phone, nothing pushed or published. Updated 2026-12-19 14:57.~~
 - ~~**Island Scrub-Jay** — since 2026-12-16 12:35 — paused at Ben’s request. Studies 0196–0228 verified. 0229 stopped with 10,752 of 44,934 cached. Reply and tempo work 0231–0235 in progress. Local players 8201 and 8228. Updated 14:13.~~
