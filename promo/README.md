@@ -7,12 +7,21 @@ running fleet stays one process on one port.
 
 The front page calls nothing. Generating lives on its own page, **Talk to
 CrowGPT** (`crowgpt.html`, `src/crowgpt-chat.ts`): a chat where each quick-reply
-chip posts to the field server's tokenless `/api/demo/*` routes and the clip
+chip posts to the field server's `/api/demo/*` routes and the clip
 that comes back arrives as a voice note (`src/voice-note.ts`). The public build
 names `https://field.crowgpt.org` (`__FIELD_API__` in `vite.config.ts`); the
 `/promo` build and the dev server call their own origin. When the API does not
 answer the chat says it is offline and offers nothing to press.
 `fieldserver/src/fieldserver/api/demo.py` says how presses are bounded.
+
+**Caw by region** appears when the field server offers `regions` alongside
+the five original menu items. Selecting a place does nothing until the visitor
+presses **Make a caw**. That sends one menu key with the same single-use
+Turnstile check as the other buttons. No visitor location is needed. Interior
+West includes Utah and is preselected. The reply shows the region and seed.
+Queued regional replies skip the recorded caw that announces other results.
+See [the server setup](../fieldserver/README.md) and
+[the listening comparison](../experiments/0626-regional-caw-listening/).
 
 ```bash
 make -C promo dev     # hot reload on :5174, needs nothing else running

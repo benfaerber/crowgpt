@@ -6,13 +6,13 @@
     <title>Talk to CrowGPT</title>
     <meta
       name="description"
-      content="Ask CrowGPT for an alarm call, a call, begging or song, and it answers with a brand-new one, generated on the spot by a small model trained on crow recordings."
+      content="Hear a computer-generated American Crow caw. Choose one of six regions, try a call type, or listen to CrowGPT2."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="CrowGPT" />
     <meta property="og:url" content="https://crowgpt.org/crowgpt" />
     <meta property="og:title" content="Talk to CrowGPT" />
-    <meta property="og:description" content="Ask CrowGPT for an alarm call, a call, begging or song, and it answers with a brand-new one, generated on the spot by a small model trained on crow recordings." />
+    <meta property="og:description" content="Hear a computer-generated American Crow caw. Choose one of six regions, try a call type, or listen to CrowGPT2." />
     <meta property="og:image" content="https://crowgpt.org/og-card.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -51,11 +51,7 @@
       <header class="chat-hero">
         <h1 class="credits-title">Talk to <span class="caw">Crow</span>GPT</h1>
         <p class="section-lede">
-          CrowGPT2 is an 18.7M-parameter transformer trained from scratch on crow call
-          bouts with <strong>no human labeling in the loop</strong>; the call-type buttons
-          below use a separate 18M conditioned variant pseudo-labeled by CawDex (strongest
-          on alarm and begging). Ask for a call and it makes a brand-new one. Nothing it
-          says is a recording of a bird.
+          Hear a computer-generated American Crow. <strong>Please listen indoors.</strong>
         </p>
       </header>
 
@@ -74,17 +70,8 @@
         <ol class="chat-thread" id="chat-thread" aria-live="polite">
           <li class="chat-row chat-row-bot">
             <span class="chat-avatar" aria-hidden="true"></span>
-            <div class="chat-bubble chat-bubble-bot">
-              Caw. I'm CrowGPT. My base voice (CrowGPT2) learned purely from thousands of
-              unlabeled crow recordings, and my call-type buttons use a classifier-labeled
-              variant so you can ask for specific calls.
-            </div>
-          </li>
-          <li class="chat-row chat-row-bot">
-            <span class="chat-avatar" aria-hidden="true"></span>
-            <div class="chat-bubble chat-bubble-bot">
-              Ask me for a call below and I'll make one for you on the spot, with its own
-              seed, so nobody else hears the same crow.
+            <div class="chat-bubble chat-bubble-bot" data-greeting>
+              Caw! Pick a call below or ask for my CrowGPT2 voice.
             </div>
           </li>
         </ol>
@@ -107,7 +94,22 @@
       </p>
 
       <section class="chat-notes" aria-labelledby="chat-notes-title">
-        <h2 id="chat-notes-title">How it compares</h2>
+        <h2 id="chat-notes-title">What the choices mean</h2>
+        <p class="section-lede" id="chat-region-note" hidden>
+          The experimental regional model learned from the places where people recorded
+          American Crows. A region guides the sound of a caw. It can’t guarantee a local
+          <a href="./accents.html">accent</a> or tell you what a bird means.
+        </p>
+        <p class="section-lede">
+          CrowGPT2 learned from unlabeled recordings. The four call-type buttons use
+          a separate model trained on labels guessed by CawDex. Treat “alarm call” as
+          a caw. We don’t know whether the bird was alarmed.
+        </p>
+        <p class="section-lede">
+          Each reply has a seed, the number the model starts from. You can replay your
+          caws in this tab. The server keeps the audio for a day.
+        </p>
+        <h2>How it compares</h2>
         <p class="section-lede">
           On a crow detector, an earlier 18M version of CrowGPT scored well ahead of a
           433M pretrained audio model fine-tuned on the same corpus. That detector also

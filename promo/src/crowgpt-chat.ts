@@ -5,8 +5,7 @@
  * fetched or generated, and the reply arrives as a voice note. The thread
  * lives only in this tab: the clips are the demo shelf's, not anybody's to keep.
  *
- * The server side is unchanged from when this was a row of buttons on the front
- * page: the field server keeps a shelf of clips generated ahead, so a press
+ * The field server keeps a shelf per choice, including each region, so a press
  * usually answers at once; when the shelf is bare it becomes a live job and
  * this polls. Each press spends a single-use Turnstile token. The copy a field
  * server serves at /promo presses without one when that server neither has a
@@ -15,6 +14,7 @@
  */
 
 import "./styles.css";
+import "./crowgpt-chat.css";
 
 import { CrowLoader } from "./crow-loader";
 import { DemoChallenge } from "./demo-challenge";
@@ -27,6 +27,14 @@ interface MenuItem {
   label: string;
   model: string;
   call_type: string | null;
+  region?: string;
+}
+
+interface DemoMenu {
+  items: MenuItem[];
+  regions?: (MenuItem & { region: string })[];
+  turnstile_site_key?: string | null;
+  turnstile_required?: boolean;
 }
 
 interface Generation {
@@ -35,6 +43,7 @@ interface Generation {
   seed: number;
   model: string;
   call_type: string | null;
+  region?: string;
   duration_sec?: number;
   clip?: string;
   ahead?: number;
@@ -48,6 +57,7 @@ class Refused extends Error {
 
 const POLL_MS = 3000;
 const FRESH_SECONDS = 30;
+const REGIONAL_SECONDS = 60;
 
 const ASK: Record<string, string> = {
   "alarm call": "Sound the alarm! An alarm call, please.",
@@ -66,7 +76,7 @@ const COLOUR: Record<string, string> = {
 class DemoApi {
   constructor(private readonly base: string) {}
 
-  async menu(): Promise<{ items: MenuItem[]; turnstile_site_key?: string | null; turnstile_required?: boolean }> {
+  async menu(): Promise<DemoMenu> {
     const response = await this.fetch("/api/demo/menu");
     if (!response.ok) throw new Refused(response.status);
     return response.json();
@@ -117,7 +127,7 @@ class Voice {
 class CrowChat {
   private readonly api = new DemoApi(__FIELD_API__);
   private readonly challenge = new DemoChallenge();
-  private readonly chips: HTMLButtonElement[] = [];
+  private readonly controls: (HTMLButtonElement | HTMLSelectElement)[] = [];
   private readonly notes: VoiceNote[] = [];
   private readonly voice: Voice;
   private token = "";
@@ -137,19 +147,25 @@ class CrowChat {
   }
 
   async mount(): Promise<void> {
-    let items: MenuItem[];
+    let menu: DemoMenu;
     let siteKey: string | undefined;
     try {
-      const menu = await this.api.menu();
+      menu = await this.api.menu();
       const unverifiedAllowed = __FIELD_API__ === "" && !menu.turnstile_required;
       if (!menu.turnstile_site_key && !unverifiedAllowed) return this.goOffline();
-      items = menu.items;
       siteKey = menu.turnstile_site_key ?? undefined;
     } catch {
       return this.goOffline();
     }
-    for (const item of items) this.chips.push(this.chip(item));
-    this.chipRow.replaceChildren(...this.chips);
+    const chips = menu.items.map((item) => this.chip(item));
+    this.controls.push(...chips);
+    this.chipRow.replaceChildren(...chips);
+    if (menu.regions?.length) {
+      this.chipRow.append(this.regionPicker(menu.regions));
+      need("#chat-region-note").hidden = false;
+      need("[data-greeting]").textContent =
+        "Caw! Try the Interior West, then the Northeast. Hear a difference?";
+    }
     this.verified = siteKey !== undefined;
     if (!siteKey) return this.refresh();
     this.refresh();
@@ -174,12 +190,40 @@ class CrowChat {
     return chip;
   }
 
+  private regionPicker(regions: NonNullable<DemoMenu["regions"]>): HTMLElement {
+    const select = el("select", {
+      attrs: { id: "chat-region", "aria-describedby": "chat-region-help" },
+    });
+    for (const item of regions) {
+      const option = el("option", { text: item.region, attrs: { value: item.key } });
+      option.selected = item.region === "Interior West";
+      select.append(option);
+    }
+    const make = el("button", {
+      className: "chat-chip", text: "Make a caw", attrs: { type: "submit" },
+    });
+    const form = el("form", { className: "chat-region" },
+      el("div", { className: "chat-region-heading" },
+        el("label", { text: "Caw by region", attrs: { for: select.id } }),
+        el("span", { text: "Experimental" })),
+      select, make,
+      el("p", { text: "Utah is in the Interior West. The background sound can vary by region, too.",
+        attrs: { id: "chat-region-help" } }));
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const item = regions.find((choice) => choice.key === select.value);
+      if (item) void this.ask(item);
+    });
+    this.controls.push(select, make);
+    return form;
+  }
+
   private ready(): boolean {
     return !this.offline && !this.busy && (!this.verified || this.token !== "");
   }
 
   private refresh(): void {
-    for (const chip of this.chips) chip.disabled = !this.ready();
+    for (const control of this.controls) control.disabled = !this.ready();
     if (this.offline) return;
     if (this.busy) this.hint.textContent = "CrowGPT is answering…";
     else if (this.verified && !this.token) this.hint.textContent = "One quick check that you're a human, not a crow…";
@@ -193,17 +237,22 @@ class CrowChat {
     this.token = ""; // single-use, spent even when the request fails
     this.busy = true;
     this.refresh();
-    this.mine(item.call_type ? ASK[item.call_type] ?? `${item.label}, please.` : `${item.label}, please.`);
+    const prompt = item.call_type ? ASK[item.call_type] : undefined;
+    this.mine(prompt ?? `${item.label}, please.`);
     const typing = this.typing();
     let loader: CrowLoader | null = null;
     try {
       let generation = await this.api.generate(item.key, token);
       while (generation.state === "queued" || generation.state === "running") {
-        if (!loader) loader = typing.load();
+        // The usual completion chime is itself a caw. Keep it out of a
+        // regional comparison so the only bird heard is the requested one.
+        if (!loader) loader = typing.load(!item.region);
         typing.say(generation.ahead
           ? `generating… ${generation.ahead} ahead of you`
-          : "generating a fresh one, about half a minute…");
-        loader.estimate(generation.ahead ? undefined : FRESH_SECONDS);
+          : item.region ? "generating a fresh caw, usually about a minute…"
+            : "generating a fresh one, about half a minute…");
+        const seconds = item.region ? REGIONAL_SECONDS : FRESH_SECONDS;
+        loader.estimate(generation.ahead ? undefined : seconds);
         await new Promise((resolve) => window.setTimeout(resolve, POLL_MS));
         generation = await this.api.generation(generation.id);
       }
@@ -233,13 +282,17 @@ class CrowChat {
   }
 
   private async reply(item: MenuItem, generation: Generation): Promise<void> {
+    if (generation.region !== item.region || generation.model !== item.model) {
+      this.bot("I got the wrong reply. Please try again.");
+      return;
+    }
     const row = this.botRow();
     const note = new VoiceNote(this.api.clipUrl(generation), generation.seed,
       (speaking) => this.voice.speaking(row, speaking));
     note.onPlay(() => this.notes.forEach((other) => other !== note && other.stop()));
     this.notes.push(note);
     const model = item.model === "crowgpt2" ? "CrowGPT2" : "CrowGPT";
-    const what = item.call_type ?? "caw";
+    const what = item.region ? `${item.region} caw` : item.call_type ?? "caw";
     const bubble = el("div", { className: "chat-bubble chat-bubble-bot chat-bubble-voice" },
       note.root,
       el("p", { className: "chat-meta", text: `${what} · generated by ${model} · seed ${generation.seed}` }));
@@ -269,7 +322,7 @@ class CrowChat {
     return row;
   }
 
-  private typing(): { row: HTMLElement; say: (text: string) => void; load: () => CrowLoader } {
+  private typing(): { row: HTMLElement; say: (text: string) => void; load: (announce: boolean) => CrowLoader } {
     const label = el("span", { className: "chat-typing-label", text: "cawing…" });
     const dots = el("span", { className: "chat-typing", attrs: { "aria-hidden": "true" } },
       el("span"), el("span"), el("span"));
@@ -280,8 +333,8 @@ class CrowChat {
     return {
       row,
       say: (text) => { label.textContent = text; },
-      load: () => {
-        const loader = new CrowLoader();
+      load: (announce) => {
+        const loader = new CrowLoader(announce);
         dots.remove();
         bubble.prepend(loader.root);
         loader.start();

@@ -1,0 +1,103 @@
+.chat-page .nav {
+  padding-bottom: 1.75rem;
+}
+
+.chat-hero .credits-title {
+  margin-bottom: 0.75rem;
+}
+
+.chat-page .chat-window {
+  margin-top: 1.35rem;
+}
+
+/* Leave room for the first reply without pushing the choices down the page. */
+.chat-page .chat-thread {
+  min-height: clamp(8rem, 18vh, 14rem);
+  max-height: min(48vh, 27rem);
+}
+
+.chat-notes h2:not(:first-child) {
+  margin-top: 1.75rem;
+}
+
+.chat-region {
+  flex: 1 0 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  min-width: 0;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--border-strong);
+  padding-top: 1rem;
+}
+
+.chat-region-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chat-region label {
+  font-weight: 600;
+}
+
+.chat-region-heading span {
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.chat-region select {
+  width: 100%;
+  min-width: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-0);
+  color: var(--text-primary);
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.chat-region select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.chat-region select:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.chat-region :is(select, button) {
+  min-height: 2.75rem;
+}
+
+.chat-region p {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 44rem) {
+  .chat-region {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.6rem;
+  }
+
+  .chat-region-heading {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 26rem) {
+  .chat-region {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

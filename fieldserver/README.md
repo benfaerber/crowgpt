@@ -38,14 +38,28 @@ approved access request be emailed its invite; unset, the dashboard hands you
 the link to send yourself. Strangers ask at `/preview`; operators decide on the
 dashboard's Access page.
 
-The promo page's "Ask it yourself" buttons call `/api/demo/*` with no token at
-all. What bounds that is in `api/demo.py` and `stores/demo.py`: a fixed menu,
-a shelf of clips the generate worker fills ahead of time (two per item, refilled
-on every press at low priority), thirty presses an hour per address, and at most
-eight live jobs open at once. `FIELD_DEMO_ORIGINS` (comma-separated) overrides
-the CORS list, which is crowgpt.org and the Vite dev server by default. Demo
-rows share the `generations` table with Crow Chat but neither surface shows the
-other's; served clips are kept a day, then pruned.
+The promo chat calls `/api/demo/*` without a field account. Each public press
+requires a single-use Turnstile token. The API accepts a fixed menu key, limits
+an address to thirty presses an hour and caps the demo at eight live jobs.
+The worker keeps two clips ready per choice and refills at low priority.
+`FIELD_DEMO_ORIGINS` (comma-separated) overrides the CORS list. Demo rows share
+the `generations` table with Crow Chat. Each surface sees only its own rows.
+Served demo clips stay available for a day.
+
+The experimental regional caws use the private file
+`crowgpt/results/model-region-0625/model.pt` and the same finetuned decoder as
+CrowGPT2. Install the checkpoint on the generation host separately from the
+code, outside the web root. The step 59,000 file used for 0626 has SHA-256
+`0adc043a5316c76941ee002208ef6e348e966e135bf188ca68440b2539781c84`.
+Restart the field API and generation worker together. The API checks for this
+file at startup. Without it, the five original choices still work.
+
+Fetch `/api/demo/menu` to start refills. The five `items` stay unchanged.
+With the checkpoint installed, `regions` lists six more keys, each with its
+own count in `shelf`. Check that all eleven counts reach `depth` before
+advertising the feature. The worker fixes the microphone to `channel-015`
+and accepts no call type on this model. A regular caw has a null region.
+Migration 0048 preserves clips and requests that predate the selector.
 
 The defaults are for loopback, where you already have to be on this machine.
 **The server refuses to bind anything else while either is still at its
