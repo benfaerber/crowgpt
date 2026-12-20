@@ -175,12 +175,25 @@ def test_end_to_end_decisions_and_readback():
 
 def test_fingerprint_import_fit_and_vote_order(tmp_path, monkeypatch):
     # Importing 0349 also loads 0331's scoring.py. Keep that name unambiguous.
+    from pathlib import Path
     import joblib
+    from study import ROOT, digest
+
+    # 0326 reads this local catalogue configuration at import, even when
+    # every feature is synthetic. No archive or database is needed here.
+    config = ROOT / "data" / "experiments" / "0326-do-neighbours-sound-alike" / "archives.json"
+    original = Path.read_text
+
+    def read(path, *args, **kwargs):
+        if path == config:
+            return json.dumps({"letters": {}, "details": "absent.db"})
+        return original(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", read)
     import run
     import calibrate
     import hear
     from refits import estimates
-    from study import digest
 
     y = np.tile(REGIONS, 25)
     train = np.random.default_rng(13).standard_normal((len(y), 80))

@@ -15,7 +15,6 @@ from study import HERE, SPLIT, WORK, digest
 
 sys.path.insert(0, str(HERE.parent / "0326-do-neighbours-sound-alike"))
 from calls import HOP, SR, CallFinder, Loudness  # noqa: E402
-from measure import Embedder  # noqa: E402
 
 RATE = 24_000
 LISTENER = None
@@ -52,6 +51,8 @@ class Listener:
     def __init__(self):
         if "torch" in sys.modules:
             raise RuntimeError("run BirdNET separately from torch")
+        from measure import Embedder
+
         self.embedder = Embedder()
         self.finder = CallFinder()
 

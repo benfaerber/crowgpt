@@ -23,9 +23,6 @@ from study import (
     ARMS, CHECKPOINT, HERE, MICS, PLACES, SEED, SPLIT, TOKENS, WORK, digest, split_info, write,
 )
 
-sys.path.insert(0, str(HERE.parent / "0331-regional-voices"))
-from hexvoices import Recordings  # noqa: E402
-
 FPS = RATE / CODEC_HOP
 
 
@@ -125,6 +122,9 @@ def summary(rows, draws=DRAWS):
 
 @torch.inference_mode()
 def main():
+    sys.path.insert(0, str(HERE.parent / "0331-regional-voices"))
+    from hexvoices import Recordings
+
     run = Run("0625 region prediction on real audio", ["load", "predict", "summarise"])
     with run.stage("load") as stage:
         fit = json.loads((HERE / "training.json").read_text())
