@@ -84,9 +84,11 @@ def exact_hits(index, training, sequences, n, on_match=None):
     return hits
 
 
-def per_set(index, training, sequences, arms=False):
+def per_set(index, training, sequences, arms=False, progress=None):
     """Use the project's rates, plus unrounded sample counts and byte checks."""
     rates = index.hit_rate(sequences)
+    if progress:
+        progress(1, 1 + len(NGRAM_FRAMES))
     rows = {}
     for n in NGRAM_FRAMES:
         eligible = np.array([len(s) >= n * K for s in sequences])
@@ -107,6 +109,8 @@ def per_set(index, training, sequences, arms=False):
         if arms:
             row["by_request"] = {arm: tally(slice(i, None, len(ARMS))) for i, arm in enumerate(ARMS)}
         rows[str(n)] = row
+        if progress:
+            progress(1 + len(rows), 1 + len(NGRAM_FRAMES))
     return rows
 
 
@@ -142,20 +146,50 @@ def build():
     write(CACHE / "reference.json", report)
 
 
+def check_augmented(samples, stage):
+    """Supplement the canonical comparison with the other streams the model saw."""
+    from crowgpt.tokens import TokenDataset
+
+    data = TokenDataset(TOKENS, "train")
+    keep = set(split_info()["train"])
+    prefix = data.manifest["prefix_len"]
+    aug = [data.stream[r["start"] + prefix:r["start"] + r["length"] - 1]
+           for r in data.records if not r["canonical"] and r["group_key"] in keep]
+    stage.update(1, 3)
+    index = NgramIndex(K)
+    index.tables[16] = np.unique(np.concatenate([index._hash(index._frame_ids(a), 16) for a in aug]))
+    stage.update(2, 3)
+    copies = [s for s in aug[:100] if len(s) >= 16 * K][:8]
+    real = retained("test", split_info()["test"])
+    hits = exact_hits(index, aug, samples + real + copies, 16)
+    assert len(copies) == 8 and all(i + len(samples) + len(real) in hits for i in range(len(copies)))
+    stage.update(3, 3)
+    return {"augmented_train": len(aug), "planted_hits": len(copies),
+            "real_hits": sum(len(samples) <= i < len(samples) + len(real) for i in hits),
+            "generated_hits": sum(i < len(samples) for i in hits)}
+
+
 def check():
-    run = Run("0625 memorisation check", ["load", *KINDS])
+    run = Run("0625 memorisation check", ["load", *KINDS, "augmented"])
     with run.stage("load") as stage:
         report = json.loads((CACHE / "reference.json").read_text())
         assert report["split_hash"] == digest(SPLIT)
         train = retained("train", split_info()["train"])
         samples = generated()
         report["generated"] = len(samples)
+        fit = json.loads((HERE / "training.json").read_text())
+        report["model_hash"] = json.loads((HERE / "draws.json").read_text())["model_hash"]
+        assert report["model_hash"] == fit["sha256"]
         stage.say(f"{len(samples):,} draws including unscored clips")
     for name, stages in KINDS.items():
-        with run.stage(name):
+        with run.stage(name) as stage:
             index = NgramIndex(K, stages=stages)
             index.tables = {n: np.load(CACHE / f"{name}-{n}.npy", mmap_mode="r") for n in NGRAM_FRAMES}
-            report[name]["generated"] = per_set(index, train, samples, arms=True)
+            report[name]["generated"] = per_set(index, train, samples, arms=True, progress=stage.update)
+    with run.stage("augmented") as stage:
+        other = check_augmented(samples, stage)
+        assert len(train) + other["augmented_train"] == fit["train_sequences"]
+        report["supplementary_all_codebooks_16"] = other
     coarse = report["codebook_0"]
     report["flag"] = (report["all_codebooks"]["generated"]["16"]["hits"] > 0
                       or coarse["generated"]["16"]["rate"] >= 2 * coarse["real"]["16"]["rate"] + .01)

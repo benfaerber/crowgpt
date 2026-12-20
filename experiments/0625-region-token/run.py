@@ -126,6 +126,7 @@ def main(replay):
         judge, ledger, memo = [json.loads((HERE / f"{name}.json").read_text())
                                for name in ("judge", "draws", "memorisation")]
         assert memo["split_hash"] == ledger["split_hash"] == judge["split_sha256"]
+        assert memo["model_hash"] == ledger["model_hash"]
         assert memo["generated"] == N_PER_PIN * N_PINS * len(ARMS)
         if not replay:
             save_decisions(predict(judge, ledger))
