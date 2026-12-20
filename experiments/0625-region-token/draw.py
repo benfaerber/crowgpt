@@ -31,7 +31,7 @@ def batches(pins):
                 yield f"{base // BATCH:04d}-{column}", pin, seed, region, ids
 
 
-def render(sampler, streams):
+def render(sampler, streams, keep=None):
     sounds = []
     for flat in streams:
         if not len(flat):
@@ -39,7 +39,7 @@ def render(sampler, streams):
             continue
         codes = sampler.codec.unflatten(flat)
         assert codes.size == flat.size and codes.min() >= 0 and codes.max() < 1024
-        sound = sampler.codec.decode(torch.from_numpy(codes))[0]
+        sound = sampler.codec.decode(torch.from_numpy(codes[:keep]))[0]
         assert len(sound) == codes.shape[1] * HOP and np.isfinite(sound).all()
         sounds.append(sound)
     return sounds

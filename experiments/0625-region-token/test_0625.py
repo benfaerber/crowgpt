@@ -11,7 +11,7 @@ from crowgpt.judge import NgramIndex
 from crowgpt.model import Config, CrowGPT, LegalMask
 from crowgpt.region import REGIONS
 from crowgpt.tokens import Vocabulary
-from draw import BATCH, batches
+from draw import BATCH, batches, render
 from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
 from run import grid, report
@@ -84,6 +84,27 @@ def test_seed_pairs_and_ids_are_complete():
     assert sorted(ids) == list(range(N_PER_PIN * N_PINS * len(ARMS)))
     assert len(arms) == N_PINS * N_PER_PIN // BATCH
     assert all(tuple(a) == ARMS for a in arms.values())
+
+
+def test_five_codebooks_keep_the_original_draw_and_pair_the_comparison():
+    from five import compare
+    from crowgpt.codec import HOP as CODEC_HOP
+
+    codec = SimpleNamespace(unflatten=lambda flat: flat.reshape(-1, 8).T,
+                            decode=lambda codes: np.full((1, codes.shape[1] * CODEC_HOP), len(codes)))
+    sampler = SimpleNamespace(codec=codec)
+    for keep, expected in ((None, 8), (5, 5)):
+        empty, sound = render(sampler, [np.array([]), np.arange(8 * 20)], keep)
+        assert not len(empty) and np.all(sound == expected)
+
+    values = np.zeros((4, 30, 7))
+    values[:, :, W] = 1.
+    full = dict(samples=np.ones_like(values), west=values)
+    other = dict(full, west=np.zeros_like(values), six=values, crow=np.ones_like(values))
+    other["west"][:, :4, W] = np.nan
+    result = compare(full, other, Experiment(PINS, 30, 20))
+    assert result["both_scored"] == values.size - 4 * 4 * len(W)
+    assert result["both_balanced_eight_minus_five"] == [.5, .5, .5]
 
 
 def test_unbalanced_dropouts_and_microphones_cannot_move_the_null():

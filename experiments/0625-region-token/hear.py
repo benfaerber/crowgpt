@@ -129,5 +129,5 @@ def main(kind):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("kind", choices=["real", "generated"])
+    parser.add_argument("kind", choices=["real", "generated", "five"])
     main(parser.parse_args().kind)
