@@ -80,8 +80,8 @@ def common_test(store, stage):
     seen = set()
     for row, codes in token_rows("train", split["inputs"]):
         groups.discard(row["group_key"])
-        if row["canonical"]:
-            seen.add(hashlib.sha256(codes).digest())
+        # Include augmented offsets, just as the 0625 validation correction did.
+        seen.add(hashlib.sha256(codes).digest())
     stage.update(1, 2)
     indices = store.split(seed=0)["test"]
     test = token_rows("test", split["inputs"])
