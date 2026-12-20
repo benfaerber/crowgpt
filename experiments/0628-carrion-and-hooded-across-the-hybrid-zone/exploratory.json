@@ -1,0 +1,180 @@
+{
+  "octave_doubling_diagnostic": {
+    "carrion-crow": {
+      "n_recordings": 874,
+      "share_ge_650hz": 0.3455,
+      "median_hz": 445.2
+    },
+    "hooded-crow": {
+      "n_recordings": 559,
+      "share_ge_650hz": 0.4168,
+      "median_hz": 502.8
+    }
+  },
+  "octave_folded_all_1000": {
+    "all": {
+      "n_a": 602,
+      "n_b": 398,
+      "hz_a": 411.4,
+      "hz_b": 394.3,
+      "diff_st": -0.7324,
+      "ci": [
+        -1.1675,
+        -0.3047
+      ],
+      "p": 0.0006
+    },
+    "xeno_canto": {
+      "n_a": 204,
+      "n_b": 136,
+      "hz_a": 407.0,
+      "hz_b": 390.8,
+      "diff_st": -0.7006,
+      "ci": [
+        -1.3332,
+        -0.0708
+      ],
+      "p": 0.03059
+    },
+    "other_archives": {
+      "n_a": 398,
+      "n_b": 262,
+      "hz_a": 413.6,
+      "hz_b": 396.2,
+      "diff_st": -0.7477,
+      "ci": [
+        -1.3154,
+        -0.1947
+      ],
+      "p": 0.0056
+    }
+  },
+  "unfolded_core_under_650hz": {
+    "all": {
+      "n_a": 432,
+      "n_b": 251,
+      "hz_a": 400.2,
+      "hz_b": 373.4,
+      "diff_st": -1.1988,
+      "ci": [
+        -1.7809,
+        -0.5943
+      ],
+      "p": 0.0002
+    },
+    "xeno_canto": {
+      "n_a": 166,
+      "n_b": 99,
+      "hz_a": 397.4,
+      "hz_b": 374.8,
+      "diff_st": -1.0127,
+      "ci": [
+        -1.792,
+        -0.2428
+      ],
+      "p": 0.0132
+    },
+    "other_archives": {
+      "n_a": 266,
+      "n_b": 152,
+      "hz_a": 402.0,
+      "hz_b": 372.5,
+      "diff_st": -1.3166,
+      "ci": [
+        -2.156,
+        -0.4781
+      ],
+      "p": 0.002
+    }
+  },
+  "longitude_slope_continental_folded": {
+    "carrion_crow": {
+      "n": 444,
+      "r": -0.2148,
+      "slope_per_10deg_east": -0.9425,
+      "ci": [
+        -1.3717,
+        -0.5115
+      ],
+      "p": 0.0002
+    },
+    "hooded_crow": {
+      "n": 379,
+      "r": -0.0108,
+      "slope_per_10deg_east": -0.0405,
+      "ci": [
+        -0.4676,
+        0.3998
+      ],
+      "p": 0.84663
+    }
+  },
+  "carrion_regions_folded": {
+    "uk_minus_germany": {
+      "n_a": 209,
+      "n_b": 158,
+      "hz_a": 407.4,
+      "hz_b": 401.3,
+      "diff_st": -0.2588,
+      "ci": [
+        -0.8662,
+        0.3324
+      ],
+      "p": 0.40072
+    },
+    "france_iberia_minus_germany": {
+      "n_a": 209,
+      "n_b": 235,
+      "hz_a": 407.4,
+      "hz_b": 421.9,
+      "diff_st": 0.6047,
+      "ci": [
+        0.0558,
+        1.1439
+      ],
+      "p": 0.02779
+    },
+    "uk_minus_france_iberia": {
+      "n_a": 235,
+      "n_b": 158,
+      "hz_a": 421.9,
+      "hz_b": 401.3,
+      "diff_st": -0.8635,
+      "ci": [
+        -1.4805,
+        -0.254
+      ],
+      "p": 0.0064
+    }
+  },
+  "continental_ols_folded": {
+    "intercept": {
+      "est": -1.2338,
+      "ci": [
+        -3.2814,
+        0.808
+      ]
+    },
+    "hooded_effect_st": {
+      "est": -0.2045,
+      "ci": [
+        -0.8069,
+        0.4266
+      ]
+    },
+    "per_10deg_east_st": {
+      "est": -0.3915,
+      "ci": [
+        -0.7619,
+        -0.0366
+      ]
+    },
+    "per_10deg_north_st": {
+      "est": 0.0845,
+      "ci": [
+        -0.356,
+        0.5176
+      ]
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "counts": {
+    "selected_recordings": 1950,
+    "usable_recordings": 1433,
+    "carrion_people": 602,
+    "hooded_people": 398
+  },
+  "q2a_hooded_minus_carrion": {
+    "pitch_cep_st": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 2.9538,
+      "mean_b": 3.1057,
+      "diff": 0.1519,
+      "ci": [
+        -0.7384,
+        1.0864
+      ],
+      "p": 0.73605
+    },
+    "roughness_db": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 6.3561,
+      "mean_b": 6.0389,
+      "diff": -0.3172,
+      "ci": [
+        -0.7159,
+        0.0972
+      ],
+      "p": 0.12198
+    },
+    "duration_ms": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 368.8164,
+      "mean_b": 368.4045,
+      "diff": -0.4119,
+      "ci": [
+        -18.6492,
+        18.3842
+      ],
+      "p": 0.97021
+    },
+    "fwhm_ms": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 282.5872,
+      "mean_b": 288.3417,
+      "diff": 5.7545,
+      "ci": [
+        -11.5427,
+        22.9498
+      ],
+      "p": 0.5023
+    },
+    "centroid_hz": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 1753.0225,
+      "mean_b": 1711.6974,
+      "diff": -41.3251,
+      "ci": [
+        -88.2317,
+        5.5331
+      ],
+      "p": 0.08538
+    },
+    "low_mid_ratio": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": -8.8843,
+      "mean_b": -8.8367,
+      "diff": 0.0476,
+      "ci": [
+        -0.8839,
+        0.9602
+      ],
+      "p": 0.92701
+    },
+    "pitch_cep_hz": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 570.1121,
+      "mean_b": 586.0303,
+      "diff": 15.9181,
+      "ci": [
+        -13.416,
+        45.3948
+      ],
+      "p": 0.28554
+    },
+    "snr_db": {
+      "n_a": 602,
+      "n_b": 398,
+      "mean_a": 23.9307,
+      "mean_b": 24.2793,
+      "diff": 0.3486,
+      "ci": [
+        -0.751,
+        1.4311
+      ],
+      "p": 0.54629
+    }
+  },
+  "q2a_classifier_6feat": {
+    "n_people": 1000,
+    "n_carrion": 602,
+    "n_hooded": 398,
+    "auc": 0.5313,
+    "auc_ci": [
+      0.4921,
+      0.5647
+    ],
+    "balanced_acc": 0.5295,
+    "perm_p": 0.09381
+  },
+  "q2a_classifier_snr_only": {
+    "n_people": 1000,
+    "n_carrion": 602,
+    "n_hooded": 398,
+    "auc": 0.5018,
+    "auc_ci": [
+      0.465,
+      0.5383
+    ],
+    "balanced_acc": 0.4885,
+    "perm_p": 0.45509
+  },
+  "q2a_classifier_xenocanto": {
+    "n_people": 340,
+    "n_carrion": 204,
+    "n_hooded": 136,
+    "auc": 0.4859,
+    "auc_ci": [
+      0.4239,
+      0.5477
+    ],
+    "balanced_acc": 0.5086,
+    "perm_p": 0.58804
+  },
+  "q2a_classifier_other_archives": {
+    "n_people": 660,
+    "n_carrion": 398,
+    "n_hooded": 262,
+    "auc": 0.5583,
+    "auc_ci": [
+      0.5119,
+      0.6046
+    ],
+    "balanced_acc": 0.5435,
+    "perm_p": 0.02326
+  },
+  "q2b_hybrid_step_50_350km": {
+    "dist_band_km": [
+      50.0,
+      350.0
+    ],
+    "n_continental_people": 823,
+    "n_cross_pairs": 5026,
+    "n_same_pairs": 21310,
+    "mean_geo_cross_km": 246.6,
+    "mean_geo_same_km": 225.3,
+    "acoustic_dist_cross": 1.2682,
+    "acoustic_dist_same": 1.2806,
+    "excess_cross_minus_same": -0.0124,
+    "pitch_abs_diff_cross_st": 7.6216,
+    "pitch_abs_diff_same_st": 7.4169,
+    "pitch_excess_st": 0.2047,
+    "perm_p": 0.66667
+  },
+  "q2b_hybrid_step_50_200km": {
+    "dist_band_km": [
+      50.0,
+      200.0
+    ],
+    "n_continental_people": 823,
+    "n_cross_pairs": 1283,
+    "n_same_pairs": 7930,
+    "mean_geo_cross_km": 144.3,
+    "mean_geo_same_km": 135.6,
+    "acoustic_dist_cross": 1.2682,
+    "acoustic_dist_same": 1.2751,
+    "excess_cross_minus_same": -0.007,
+    "pitch_abs_diff_cross_st": 7.5443,
+    "pitch_abs_diff_same_st": 7.3519,
+    "pitch_excess_st": 0.1924,
+    "perm_p": 0.54073
+  },
+  "q2b_transect": [
+    {
+      "bin_km": "-2000..-400",
+      "n_people": 210,
+      "n_carrion": 208,
+      "n_hooded": 2,
+      "pitch_hz_med": 482.7,
+      "pitch_st_mean": 2.963,
+      "roughness_db_mean": 6.364,
+      "duration_ms_mean": 363.9,
+      "centroid_hz_mean": 1723.5
+    },
+    {
+      "bin_km": "-400..-150",
+      "n_people": 119,
+      "n_carrion": 116,
+      "n_hooded": 3,
+      "pitch_hz_med": 461.9,
+      "pitch_st_mean": 2.944,
+      "roughness_db_mean": 6.322,
+      "duration_ms_mean": 371.4,
+      "centroid_hz_mean": 1812.8
+    },
+    {
+      "bin_km": "-150..0",
+      "n_people": 77,
+      "n_carrion": 70,
+      "n_hooded": 7,
+      "pitch_hz_med": 489.7,
+      "pitch_st_mean": 3.105,
+      "roughness_db_mean": 5.877,
+      "duration_ms_mean": 401.9,
+      "centroid_hz_mean": 1719.6
+    },
+    {
+      "bin_km": "0..150",
+      "n_people": 70,
+      "n_carrion": 30,
+      "n_hooded": 40,
+      "pitch_hz_med": 659.6,
+      "pitch_st_mean": 4.554,
+      "roughness_db_mean": 6.054,
+      "duration_ms_mean": 363.1,
+      "centroid_hz_mean": 1715.8
+    },
+    {
+      "bin_km": "150..400",
+      "n_people": 79,
+      "n_carrion": 13,
+      "n_hooded": 66,
+      "pitch_hz_med": 629.0,
+      "pitch_st_mean": 3.817,
+      "roughness_db_mean": 6.577,
+      "duration_ms_mean": 363.9,
+      "centroid_hz_mean": 1723.8
+    },
+    {
+      "bin_km": "400..3000",
+      "n_people": 268,
+      "n_carrion": 7,
+      "n_hooded": 261,
+      "pitch_hz_med": 506.5,
+      "pitch_st_mean": 2.905,
+      "roughness_db_mean": 5.839,
+      "duration_ms_mean": 366.9,
+      "centroid_hz_mean": 1716.0
+    }
+  ],
+  "q2c_within_species_accents": {
+    "carrion_uk_vs_germany": {
+      "pitch_cep_st": {
+        "n_a": 209,
+        "n_b": 158,
+        "mean_a": 3.5125,
+        "mean_b": 2.4511,
+        "diff": -1.0614,
+        "ci": [
+          -2.3927,
+          0.3294
+        ],
+        "p": 0.13357
+      },
+      "roughness_db": {
+        "n_a": 209,
+        "n_b": 158,
+        "mean_a": 6.2378,
+        "mean_b": 6.5751,
+        "diff": 0.3372,
+        "ci": [
+          -0.3206,
+          0.9946
+        ],
+        "p": 0.32114
+      },
+      "duration_ms": {
+        "n_a": 209,
+        "n_b": 158,
+        "mean_a": 375.1077,
+        "mean_b": 365.981,
+        "diff": -9.1266,
+        "ci": [
+          -39.3387,
+          22.2308
+        ],
+        "p": 0.55149
+      },
+      "centroid_hz": {
+        "n_a": 209,
+        "n_b": 158,
+        "mean_a": 1784.3625,
+        "mean_b": 1753.7558,
+        "diff": -30.6068,
+        "ci": [
+          -111.1607,
+          53.9117
+        ],
+        "p": 0.46291
+      }
+    },
+    "carrion_france_vs_germany": {
+      "pitch_cep_st": {
+        "n_a": 209,
+        "n_b": 177,
+        "mean_a": 3.5125,
+        "mean_b": 2.9819,
+        "diff": -0.5306,
+        "ci": [
+          -1.7913,
+          0.7393
+        ],
+        "p": 0.41452
+      },
+      "roughness_db": {
+        "n_a": 209,
+        "n_b": 177,
+        "mean_a": 6.2378,
+        "mean_b": 6.2546,
+        "diff": 0.0168,
+        "ci": [
+          -0.6131,
+          0.6556
+        ],
+        "p": 0.96121
+      },
+      "duration_ms": {
+        "n_a": 209,
+        "n_b": 177,
+        "mean_a": 375.1077,
+        "mean_b": 364.6893,
+        "diff": -10.4184,
+        "ci": [
+          -40.1732,
+          18.6241
+        ],
+        "p": 0.5031
+      },
+      "centroid_hz": {
+        "n_a": 209,
+        "n_b": 177,
+        "mean_a": 1784.3625,
+        "mean_b": 1724.2495,
+        "diff": -60.113,
+        "ci": [
+          -138.8289,
+          18.5098
+        ],
+        "p": 0.14017
+      }
+    },
+    "carrion_uk_vs_france": {
+      "pitch_cep_st": {
+        "n_a": 177,
+        "n_b": 158,
+        "mean_a": 2.9819,
+        "mean_b": 2.4511,
+        "diff": -0.5307,
+        "ci": [
+          -1.9464,
+          0.9297
+        ],
+        "p": 0.45931
+      },
+      "roughness_db": {
+        "n_a": 177,
+        "n_b": 158,
+        "mean_a": 6.2546,
+        "mean_b": 6.5751,
+        "diff": 0.3205,
+        "ci": [
+          -0.3304,
+          0.9785
+        ],
+        "p": 0.33853
+      },
+      "duration_ms": {
+        "n_a": 177,
+        "n_b": 158,
+        "mean_a": 364.6893,
+        "mean_b": 365.981,
+        "diff": 1.2917,
+        "ci": [
+          -29.5648,
+          32.1286
+        ],
+        "p": 0.94041
+      },
+      "centroid_hz": {
+        "n_a": 177,
+        "n_b": 158,
+        "mean_a": 1724.2495,
+        "mean_b": 1753.7558,
+        "diff": 29.5063,
+        "ci": [
+          -62.6747,
+          120.7767
+        ],
+        "p": 0.5249
+      }
+    },
+    "hooded_scandinavia_vs_central": {
+      "pitch_cep_st": {
+        "n_a": 140,
+        "n_b": 105,
+        "mean_a": 3.7972,
+        "mean_b": 3.3823,
+        "diff": -0.4149,
+        "ci": [
+          -2.188,
+          1.4019
+        ],
+        "p": 0.64087
+      },
+      "roughness_db": {
+        "n_a": 140,
+        "n_b": 105,
+        "mean_a": 6.281,
+        "mean_b": 5.9114,
+        "diff": -0.3696,
+        "ci": [
+          -1.1713,
+          0.4569
+        ],
+        "p": 0.38972
+      },
+      "duration_ms": {
+        "n_a": 140,
+        "n_b": 105,
+        "mean_a": 363.5179,
+        "mean_b": 350.8333,
+        "diff": -12.6845,
+        "ci": [
+          -47.7204,
+          21.0695
+        ],
+        "p": 0.4923
+      },
+      "centroid_hz": {
+        "n_a": 140,
+        "n_b": 105,
+        "mean_a": 1723.437,
+        "mean_b": 1703.9052,
+        "diff": -19.5318,
+        "ci": [
+          -98.9284,
+          60.9126
+        ],
+        "p": 0.64387
+      }
+    },
+    "hooded_east_vs_central": {
+      "pitch_cep_st": {
+        "n_a": 140,
+        "n_b": 208,
+        "mean_a": 3.7972,
+        "mean_b": 2.7281,
+        "diff": -1.0691,
+        "ci": [
+          -2.5984,
+          0.5198
+        ],
+        "p": 0.20196
+      },
+      "roughness_db": {
+        "n_a": 140,
+        "n_b": 208,
+        "mean_a": 6.281,
+        "mean_b": 5.8801,
+        "diff": -0.4009,
+        "ci": [
+          -1.1317,
+          0.3048
+        ],
+        "p": 0.27095
+      },
+      "duration_ms": {
+        "n_a": 140,
+        "n_b": 208,
+        "mean_a": 363.5179,
+        "mean_b": 376.1899,
+        "diff": 12.672,
+        "ci": [
+          -17.87,
+          43.6928
+        ],
+        "p": 0.43231
+      },
+      "centroid_hz": {
+        "n_a": 140,
+        "n_b": 208,
+        "mean_a": 1723.437,
+        "mean_b": 1697.8692,
+        "diff": -25.5678,
+        "ci": [
+          -100.7511,
+          48.5238
+        ],
+        "p": 0.5175
+      }
+    }
+  }
+}

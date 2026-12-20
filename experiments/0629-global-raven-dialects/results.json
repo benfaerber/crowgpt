@@ -1,0 +1,949 @@
+{
+  "counts": {
+    "selected_people": 1490,
+    "usable_people": 1490,
+    "embedded_people": 917
+  },
+  "region_summary": {
+    "Europe": {
+      "people": 349,
+      "pitch_hz_med": 473.5,
+      "pitch_st_mean": 1.146,
+      "roughness_db_mean": 6.802,
+      "duration_ms_mean": 176.1,
+      "centroid_hz_mean": 1097.5,
+      "snr_db_mean": 23.1
+    },
+    "NA_Cal_SW": {
+      "people": 333,
+      "pitch_hz_med": 524.2,
+      "pitch_st_mean": 2.04,
+      "roughness_db_mean": 7.156,
+      "duration_ms_mean": 206.3,
+      "centroid_hz_mean": 1098.1,
+      "snr_db_mean": 22.07
+    },
+    "NA_PNW_AK": {
+      "people": 324,
+      "pitch_hz_med": 564.5,
+      "pitch_st_mean": 3.524,
+      "roughness_db_mean": 6.636,
+      "duration_ms_mean": 241.0,
+      "centroid_hz_mean": 1091.7,
+      "snr_db_mean": 21.77
+    },
+    "NA_Rockies_Int": {
+      "people": 169,
+      "pitch_hz_med": 533.7,
+      "pitch_st_mean": 2.844,
+      "roughness_db_mean": 6.528,
+      "duration_ms_mean": 200.5,
+      "centroid_hz_mean": 1044.0,
+      "snr_db_mean": 22.37
+    },
+    "NA_East_NE": {
+      "people": 315,
+      "pitch_hz_med": 594.1,
+      "pitch_st_mean": 3.689,
+      "roughness_db_mean": 6.107,
+      "duration_ms_mean": 245.3,
+      "centroid_hz_mean": 1073.7,
+      "snr_db_mean": 19.68
+    }
+  },
+  "q3a_north_america_vs_europe": {
+    "contrast": "NorthAmerica minus Europe",
+    "feature_diffs": {
+      "pitch_cep_st": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 1.1463,
+        "mean_b": 3.0359,
+        "diff": 1.8896,
+        "ci": [
+          1.3304,
+          2.4619
+        ],
+        "p": 0.00025
+      },
+      "roughness_db": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 6.8023,
+        "mean_b": 6.6258,
+        "diff": -0.1765,
+        "ci": [
+          -0.6064,
+          0.2256
+        ],
+        "p": 0.41315
+      },
+      "duration_ms": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 176.1032,
+        "mean_b": 226.0824,
+        "diff": 49.9792,
+        "ci": [
+          39.3945,
+          60.4208
+        ],
+        "p": 0.00025
+      },
+      "fwhm_ms": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 118.7966,
+        "mean_b": 145.5215,
+        "diff": 26.7249,
+        "ci": [
+          19.6901,
+          33.6988
+        ],
+        "p": 0.00025
+      },
+      "centroid_hz": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 1097.4698,
+        "mean_b": 1081.5625,
+        "diff": -15.9073,
+        "ci": [
+          -66.7125,
+          32.9376
+        ],
+        "p": 0.50287
+      },
+      "low_mid_ratio": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": -3.9795,
+        "mean_b": -3.7395,
+        "diff": 0.24,
+        "ci": [
+          -1.4465,
+          1.9139
+        ],
+        "p": 0.76581
+      },
+      "pitch_cep_hz": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 487.2264,
+        "mean_b": 547.9204,
+        "diff": 60.6939,
+        "ci": [
+          46.086,
+          74.4595
+        ],
+        "p": 0.00025
+      },
+      "snr_db": {
+        "n_a": 349,
+        "n_b": 1141,
+        "mean_a": 23.1009,
+        "mean_b": 21.37,
+        "diff": -1.7309,
+        "ci": [
+          -2.6795,
+          -0.7662
+        ],
+        "p": 0.0005
+      }
+    },
+    "acoustics_6feat_by_person": {
+      "n": 1490,
+      "n_pos": 1141,
+      "n_neg": 349,
+      "n_groups": 1431,
+      "auc": 0.688,
+      "auc_ci": [
+        0.6554,
+        0.7212
+      ],
+      "balanced_acc": 0.6521,
+      "perm_p": 0.00498
+    },
+    "snr_only_by_person": {
+      "n": 1490,
+      "n_pos": 1141,
+      "n_neg": 349,
+      "n_groups": 1431,
+      "auc": 0.5515,
+      "auc_ci": [
+        0.5177,
+        0.5882
+      ],
+      "balanced_acc": 0.539,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_person": {
+      "n": 917,
+      "n_pos": 718,
+      "n_neg": 199,
+      "n_groups": 887,
+      "auc": 0.7504,
+      "auc_ci": [
+        0.7138,
+        0.7905
+      ],
+      "balanced_acc": 0.6826,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_person": {
+      "n": 917,
+      "n_pos": 718,
+      "n_neg": 199,
+      "n_groups": 887,
+      "auc": 0.7987,
+      "auc_ci": [
+        0.7638,
+        0.832
+      ],
+      "balanced_acc": 0.713,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_5deg_grid": {
+      "n": 917,
+      "n_pos": 718,
+      "n_neg": 199,
+      "n_groups": 113,
+      "auc": 0.7523,
+      "auc_ci": [
+        0.7015,
+        0.795
+      ],
+      "balanced_acc": 0.685,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_5deg_grid": {
+      "n": 917,
+      "n_pos": 718,
+      "n_neg": 199,
+      "n_groups": 113,
+      "auc": 0.7653,
+      "auc_ci": [
+        0.7235,
+        0.8013
+      ],
+      "balanced_acc": 0.6607,
+      "perm_p": 0.00498
+    }
+  },
+  "q3b_california_vs_holarctic_na": {
+    "contrast": "NA_Cal_SW minus NA_Holarctic",
+    "feature_diffs": {
+      "pitch_cep_st": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 3.4462,
+        "mean_b": 2.0404,
+        "diff": -1.4059,
+        "ci": [
+          -2.1149,
+          -0.7046
+        ],
+        "p": 0.0005
+      },
+      "roughness_db": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 6.4072,
+        "mean_b": 7.1561,
+        "diff": 0.7489,
+        "ci": [
+          0.2606,
+          1.2707
+        ],
+        "p": 0.00175
+      },
+      "duration_ms": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 234.2203,
+        "mean_b": 206.3363,
+        "diff": -27.884,
+        "ci": [
+          -40.5639,
+          -14.0649
+        ],
+        "p": 0.0005
+      },
+      "fwhm_ms": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 149.1213,
+        "mean_b": 136.7868,
+        "diff": -12.3345,
+        "ci": [
+          -21.3078,
+          -2.8646
+        ],
+        "p": 0.00875
+      },
+      "centroid_hz": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 1074.7442,
+        "mean_b": 1098.1067,
+        "diff": 23.3625,
+        "ci": [
+          -29.7495,
+          74.0387
+        ],
+        "p": 0.35316
+      },
+      "low_mid_ratio": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": -3.7049,
+        "mean_b": -3.8234,
+        "diff": -0.1185,
+        "ci": [
+          -1.7228,
+          1.4782
+        ],
+        "p": 0.87478
+      },
+      "pitch_cep_hz": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 559.5228,
+        "mean_b": 519.7678,
+        "diff": -39.755,
+        "ci": [
+          -56.1593,
+          -23.0692
+        ],
+        "p": 0.00025
+      },
+      "snr_db": {
+        "n_a": 808,
+        "n_b": 333,
+        "mean_a": 21.0803,
+        "mean_b": 22.0729,
+        "diff": 0.9926,
+        "ci": [
+          0.0648,
+          1.9021
+        ],
+        "p": 0.04199
+      }
+    },
+    "acoustics_6feat_by_person": {
+      "n": 1141,
+      "n_pos": 333,
+      "n_neg": 808,
+      "n_groups": 1089,
+      "auc": 0.6268,
+      "auc_ci": [
+        0.5886,
+        0.6632
+      ],
+      "balanced_acc": 0.6034,
+      "perm_p": 0.00498
+    },
+    "snr_only_by_person": {
+      "n": 1141,
+      "n_pos": 333,
+      "n_neg": 808,
+      "n_groups": 1089,
+      "auc": 0.5383,
+      "auc_ci": [
+        0.5023,
+        0.5758
+      ],
+      "balanced_acc": 0.5341,
+      "perm_p": 0.05473
+    },
+    "birdnet_calls_by_person": {
+      "n": 718,
+      "n_pos": 184,
+      "n_neg": 534,
+      "n_groups": 691,
+      "auc": 0.745,
+      "auc_ci": [
+        0.7019,
+        0.7829
+      ],
+      "balanced_acc": 0.6604,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_person": {
+      "n": 718,
+      "n_pos": 184,
+      "n_neg": 534,
+      "n_groups": 691,
+      "auc": 0.6786,
+      "auc_ci": [
+        0.6331,
+        0.7222
+      ],
+      "balanced_acc": 0.6198,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_5deg_grid": {
+      "n": 718,
+      "n_pos": 184,
+      "n_neg": 534,
+      "n_groups": 67,
+      "auc": 0.6989,
+      "auc_ci": [
+        0.6076,
+        0.7707
+      ],
+      "balanced_acc": 0.628,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_5deg_grid": {
+      "n": 718,
+      "n_pos": 184,
+      "n_neg": 534,
+      "n_groups": 67,
+      "auc": 0.6377,
+      "auc_ci": [
+        0.5716,
+        0.7215
+      ],
+      "balanced_acc": 0.5964,
+      "perm_p": 0.02985
+    }
+  },
+  "q3b_california_vs_pnw_ak": {
+    "contrast": "NA_Cal_SW minus NA_PNW_AK",
+    "feature_diffs": {
+      "pitch_cep_st": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 3.5238,
+        "mean_b": 2.0404,
+        "diff": -1.4834,
+        "ci": [
+          -2.3055,
+          -0.6375
+        ],
+        "p": 0.00025
+      },
+      "roughness_db": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 6.6357,
+        "mean_b": 7.1561,
+        "diff": 0.5204,
+        "ci": [
+          -0.0726,
+          1.121
+        ],
+        "p": 0.08598
+      },
+      "duration_ms": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 241.034,
+        "mean_b": 206.3363,
+        "diff": -34.6976,
+        "ci": [
+          -51.6179,
+          -17.7873
+        ],
+        "p": 0.00025
+      },
+      "fwhm_ms": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 153.7191,
+        "mean_b": 136.7868,
+        "diff": -16.9323,
+        "ci": [
+          -28.3492,
+          -5.459
+        ],
+        "p": 0.00375
+      },
+      "centroid_hz": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 1091.744,
+        "mean_b": 1098.1067,
+        "diff": 6.3626,
+        "ci": [
+          -54.3436,
+          64.7521
+        ],
+        "p": 0.83529
+      },
+      "low_mid_ratio": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": -4.614,
+        "mean_b": -3.8234,
+        "diff": 0.7906,
+        "ci": [
+          -1.02,
+          2.6434
+        ],
+        "p": 0.39465
+      },
+      "pitch_cep_hz": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 561.0177,
+        "mean_b": 519.7678,
+        "diff": -41.2499,
+        "ci": [
+          -61.0955,
+          -21.7243
+        ],
+        "p": 0.00025
+      },
+      "snr_db": {
+        "n_a": 324,
+        "n_b": 333,
+        "mean_a": 21.7678,
+        "mean_b": 22.0729,
+        "diff": 0.3051,
+        "ci": [
+          -0.8046,
+          1.4286
+        ],
+        "p": 0.5941
+      }
+    },
+    "acoustics_6feat_by_person": {
+      "n": 657,
+      "n_pos": 333,
+      "n_neg": 324,
+      "n_groups": 647,
+      "auc": 0.6231,
+      "auc_ci": [
+        0.5805,
+        0.6676
+      ],
+      "balanced_acc": 0.5905,
+      "perm_p": 0.00498
+    },
+    "snr_only_by_person": {
+      "n": 657,
+      "n_pos": 333,
+      "n_neg": 324,
+      "n_groups": 647,
+      "auc": 0.4717,
+      "auc_ci": [
+        0.4289,
+        0.5152
+      ],
+      "balanced_acc": 0.4832,
+      "perm_p": 0.68657
+    },
+    "birdnet_calls_by_person": {
+      "n": 369,
+      "n_pos": 184,
+      "n_neg": 185,
+      "n_groups": 367,
+      "auc": 0.7719,
+      "auc_ci": [
+        0.7258,
+        0.8189
+      ],
+      "balanced_acc": 0.7127,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_person": {
+      "n": 369,
+      "n_pos": 184,
+      "n_neg": 185,
+      "n_groups": 367,
+      "auc": 0.631,
+      "auc_ci": [
+        0.5797,
+        0.6883
+      ],
+      "balanced_acc": 0.6071,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_5deg_grid": {
+      "n": 369,
+      "n_pos": 184,
+      "n_neg": 185,
+      "n_groups": 31,
+      "auc": 0.7083,
+      "auc_ci": [
+        0.6408,
+        0.795
+      ],
+      "balanced_acc": 0.6749,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_5deg_grid": {
+      "n": 369,
+      "n_pos": 184,
+      "n_neg": 185,
+      "n_groups": 31,
+      "auc": 0.6004,
+      "auc_ci": [
+        0.5311,
+        0.7343
+      ],
+      "balanced_acc": 0.5772,
+      "perm_p": 0.01493
+    }
+  },
+  "q3c_na_west_vs_east": {
+    "contrast": "NA_West minus NA_East",
+    "feature_diffs": {
+      "pitch_cep_st": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 3.7522,
+        "mean_b": 2.8898,
+        "diff": -0.8624,
+        "ci": [
+          -1.5852,
+          -0.1303
+        ],
+        "p": 0.02
+      },
+      "roughness_db": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 6.1171,
+        "mean_b": 6.8584,
+        "diff": 0.7413,
+        "ci": [
+          0.2747,
+          1.1862
+        ],
+        "p": 0.0015
+      },
+      "duration_ms": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 244.951,
+        "mean_b": 220.3631,
+        "diff": -24.5879,
+        "ci": [
+          -39.3752,
+          -9.4206
+        ],
+        "p": 0.00075
+      },
+      "fwhm_ms": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 150.5719,
+        "mean_b": 143.9108,
+        "diff": -6.6611,
+        "ci": [
+          -16.5869,
+          2.9363
+        ],
+        "p": 0.18895
+      },
+      "centroid_hz": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 1076.5717,
+        "mean_b": 1087.5371,
+        "diff": 10.9654,
+        "ci": [
+          -39.8366,
+          62.5809
+        ],
+        "p": 0.69108
+      },
+      "low_mid_ratio": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": -3.5101,
+        "mean_b": -4.0705,
+        "diff": -0.5605,
+        "ci": [
+          -2.1329,
+          1.0545
+        ],
+        "p": 0.49263
+      },
+      "pitch_cep_hz": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 571.2304,
+        "mean_b": 542.4191,
+        "diff": -28.8114,
+        "ci": [
+          -45.671,
+          -11.1878
+        ],
+        "p": 0.00125
+      },
+      "snr_db": {
+        "n_a": 306,
+        "n_b": 785,
+        "mean_a": 19.6768,
+        "mean_b": 21.9922,
+        "diff": 2.3154,
+        "ci": [
+          1.4373,
+          3.1506
+        ],
+        "p": 0.00025
+      }
+    },
+    "acoustics_6feat_by_person": {
+      "n": 1091,
+      "n_pos": 785,
+      "n_neg": 306,
+      "n_groups": 1043,
+      "auc": 0.5827,
+      "auc_ci": [
+        0.5431,
+        0.6214
+      ],
+      "balanced_acc": 0.5679,
+      "perm_p": 0.00498
+    },
+    "snr_only_by_person": {
+      "n": 1091,
+      "n_pos": 785,
+      "n_neg": 306,
+      "n_groups": 1043,
+      "auc": 0.5875,
+      "auc_ci": [
+        0.551,
+        0.6249
+      ],
+      "balanced_acc": 0.5724,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_person": {
+      "n": 673,
+      "n_pos": 497,
+      "n_neg": 176,
+      "n_groups": 649,
+      "auc": 0.7423,
+      "auc_ci": [
+        0.7049,
+        0.7801
+      ],
+      "balanced_acc": 0.6818,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_person": {
+      "n": 673,
+      "n_pos": 497,
+      "n_neg": 176,
+      "n_groups": 649,
+      "auc": 0.7217,
+      "auc_ci": [
+        0.6782,
+        0.7669
+      ],
+      "balanced_acc": 0.667,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_5deg_grid": {
+      "n": 673,
+      "n_pos": 497,
+      "n_neg": 176,
+      "n_groups": 61,
+      "auc": 0.6882,
+      "auc_ci": [
+        0.6285,
+        0.7448
+      ],
+      "balanced_acc": 0.6432,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_5deg_grid": {
+      "n": 673,
+      "n_pos": 497,
+      "n_neg": 176,
+      "n_groups": 61,
+      "auc": 0.6958,
+      "auc_ci": [
+        0.6397,
+        0.7529
+      ],
+      "balanced_acc": 0.6578,
+      "perm_p": 0.00498
+    }
+  },
+  "q3c_pnw_ak_vs_east_ne": {
+    "contrast": "NA_PNW_AK minus NA_East_NE",
+    "feature_diffs": {
+      "pitch_cep_st": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 3.6893,
+        "mean_b": 3.5238,
+        "diff": -0.1656,
+        "ci": [
+          -1.0014,
+          0.6594
+        ],
+        "p": 0.69683
+      },
+      "roughness_db": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 6.1074,
+        "mean_b": 6.6357,
+        "diff": 0.5283,
+        "ci": [
+          0.0122,
+          1.0731
+        ],
+        "p": 0.04649
+      },
+      "duration_ms": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 245.3175,
+        "mean_b": 241.034,
+        "diff": -4.2835,
+        "ci": [
+          -22.5439,
+          14.5894
+        ],
+        "p": 0.65434
+      },
+      "fwhm_ms": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 151.127,
+        "mean_b": 153.7191,
+        "diff": 2.5922,
+        "ci": [
+          -9.337,
+          14.6328
+        ],
+        "p": 0.66908
+      },
+      "centroid_hz": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 1073.7456,
+        "mean_b": 1091.744,
+        "diff": 17.9984,
+        "ci": [
+          -40.8443,
+          75.705
+        ],
+        "p": 0.54136
+      },
+      "low_mid_ratio": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": -3.3875,
+        "mean_b": -4.614,
+        "diff": -1.2265,
+        "ci": [
+          -3.0262,
+          0.5981
+        ],
+        "p": 0.1977
+      },
+      "pitch_cep_hz": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 569.426,
+        "mean_b": 561.0177,
+        "diff": -8.4083,
+        "ci": [
+          -28.2351,
+          10.8965
+        ],
+        "p": 0.4059
+      },
+      "snr_db": {
+        "n_a": 315,
+        "n_b": 324,
+        "mean_a": 19.6809,
+        "mean_b": 21.7678,
+        "diff": 2.0868,
+        "ci": [
+          1.0508,
+          3.145
+        ],
+        "p": 0.0005
+      }
+    },
+    "acoustics_6feat_by_person": {
+      "n": 639,
+      "n_pos": 324,
+      "n_neg": 315,
+      "n_groups": 631,
+      "auc": 0.5218,
+      "auc_ci": [
+        0.4763,
+        0.5642
+      ],
+      "balanced_acc": 0.5073,
+      "perm_p": 0.16418
+    },
+    "snr_only_by_person": {
+      "n": 639,
+      "n_pos": 324,
+      "n_neg": 315,
+      "n_groups": 631,
+      "auc": 0.5706,
+      "auc_ci": [
+        0.5289,
+        0.6122
+      ],
+      "balanced_acc": 0.5553,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_person": {
+      "n": 365,
+      "n_pos": 185,
+      "n_neg": 180,
+      "n_groups": 362,
+      "auc": 0.6669,
+      "auc_ci": [
+        0.6015,
+        0.7205
+      ],
+      "balanced_acc": 0.6026,
+      "perm_p": 0.00498
+    },
+    "birdnet_bg_by_person": {
+      "n": 365,
+      "n_pos": 185,
+      "n_neg": 180,
+      "n_groups": 362,
+      "auc": 0.6918,
+      "auc_ci": [
+        0.6336,
+        0.7437
+      ],
+      "balanced_acc": 0.6218,
+      "perm_p": 0.00498
+    },
+    "birdnet_calls_by_5deg_grid": {
+      "n": 365,
+      "n_pos": 185,
+      "n_neg": 180,
+      "n_groups": 44,
+      "auc": 0.5763,
+      "auc_ci": [
+        0.5094,
+        0.7026
+      ],
+      "balanced_acc": 0.5622,
+      "perm_p": 0.01493
+    },
+    "birdnet_bg_by_5deg_grid": {
+      "n": 365,
+      "n_pos": 185,
+      "n_neg": 180,
+      "n_groups": 44,
+      "auc": 0.6323,
+      "auc_ci": [
+        0.5801,
+        0.6927
+      ],
+      "balanced_acc": 0.5941,
+      "perm_p": 0.00498
+    }
+  }
+}
