@@ -44,5 +44,39 @@
     "coarse_overlap": {
       "16_frames": 0.0475
     }
+  },
+  "map_check": {
+    "all": {
+      "american_crow": 66591,
+      "regions": {
+        "South": 12970,
+        "Northeast": 20040,
+        "Pacific Northwest": 5854,
+        "Midwest": 6456,
+        "California": 3923,
+        "Interior West": 3711,
+        "unknown": 13637
+      },
+      "without_american_crow_catalogue_match": 12473,
+      "utah_bouts": 233,
+      "utah_recordings": 73,
+      "utah_recordists": 36
+    },
+    "retained_training": {
+      "american_crow": 46383,
+      "regions": {
+        "Northeast": 12745,
+        "Pacific Northwest": 4098,
+        "Midwest": 4368,
+        "South": 8538,
+        "California": 3045,
+        "unknown": 11164,
+        "Interior West": 2425
+      },
+      "without_american_crow_catalogue_match": 10178,
+      "utah_bouts": 120,
+      "utah_recordings": 40,
+      "utah_recordists": 27
+    }
   }
 }

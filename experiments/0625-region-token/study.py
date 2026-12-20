@@ -9,6 +9,7 @@ from crowgpt.region import REGIONS, UNKNOWN
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 WORK = ROOT / "data" / "experiments" / HERE.name
+BOUTS = ROOT / "data" / "crowgpt" / "bouts-6s"
 TOKENS = ROOT / "data" / "crowgpt" / "tokens-6s"
 CHECKPOINT = ROOT / "crowgpt" / "results" / "model-region-0625" / "model.pt"
 DATABASE = ROOT / "data" / "corvid.db"

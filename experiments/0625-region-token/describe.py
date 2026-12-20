@@ -5,9 +5,7 @@ import numpy as np
 from crowgpt.channel import describe_corpus
 from crowgpt.progress import Run
 
-from study import DESCRIPTORS, ROOT, WORK
-
-BOUTS = ROOT / "data" / "crowgpt" / "bouts-6s"
+from study import BOUTS, DESCRIPTORS, WORK
 
 
 def main():

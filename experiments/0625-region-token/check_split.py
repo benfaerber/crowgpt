@@ -3,6 +3,7 @@
 import hashlib
 import json
 import sqlite3
+import sys
 from collections import Counter, defaultdict, deque
 from contextlib import closing
 
@@ -10,12 +11,39 @@ import numpy as np
 
 from crowgpt.judge import NgramIndex
 from crowgpt.progress import Run
-from crowgpt.region import SPECIES
-from describe import BOUTS
+from crowgpt.region import SPECIES, UNKNOWN, Regions
 from memorisation import CACHE, K, exact_hits
-from study import DATABASE, HERE, SPLIT, TOKENS, digest, records, split_info, write
+from study import BOUTS, DATABASE, HERE, PLACES, SPLIT, TOKENS, digest, records, split_info, write
 
 N = 16
+
+
+def map_check(crows, retained):
+    """Compare every American Crow assignment to 0624, including its Utah box."""
+    sys.path.insert(0, str(HERE.parent / "0349-fingerprint-regions"))
+    sys.path.insert(0, str(HERE.parent / "0624-can-the-codec-carry-a-region"))
+    from boutcount import Bouts, MAP, UTAH, region
+
+    places, original = Regions.load(PLACES), Bouts._places()
+    utah = set()
+    for ref in set(crows):
+        lat, lng, _ = original.get(ref, (None, None, None))
+        on_map = lat is not None and Bouts._inside(MAP, lat, lng)
+        assert places.assign(ref) == (region(lat, lng) if on_map else UNKNOWN)
+        if on_map and Bouts._inside(UTAH, lat, lng):
+            assert places.assign(ref) == "Interior West"
+            utah.add(ref)
+
+    def count(refs):
+        subset = [r for r in refs if r in utah]
+        return {
+            "american_crow": len(refs), "regions": dict(Counter(places.assign(r) for r in refs)),
+            "without_american_crow_catalogue_match": sum(r not in original for r in refs),
+            "utah_bouts": len(subset), "utah_recordings": len(set(subset)),
+            "utah_recordists": len({original[r][2] for r in subset if original[r][2]}),
+        }
+
+    return {"all": count(crows), "retained_training": count(retained)}
 
 
 def main():
@@ -32,12 +60,15 @@ def main():
             samples[item["recording_id"], item["group_key"]].append(item)
         train, query, which = [], [], []
         train_bouts, query_bouts = [], []
+        crows = []
         manifest = json.loads((TOKENS / "manifest.json").read_text())
         for name in ("train", "val", "test"):
             members = set(split[name])
             stream = np.memmap(TOKENS / f"{name}.u16", mode="r", dtype=np.uint16)
             for r in records(name):
                 group, ref, start = r["group_key"], r["recording_id"], r["start"]
+                if r["species"] == SPECIES:
+                    crows.append(ref)
                 bout = samples[ref, group].popleft()
                 seq = np.asarray(stream[start + manifest["prefix_len"]:start + r["length"] - 1])
                 assert (bout["n_samples"] + 319) // 320 * K == len(seq)
@@ -49,6 +80,7 @@ def main():
                     query.append(seq)
                     query_bouts.append(bout)
                     which.append(known.get(ref, name))
+        mapped = map_check(crows, [b["recording_id"] for b in train_bouts if b["species"] == SPECIES])
         stage.say(f"{len(train):,} retained, {len(query):,} judge and test")
     with run.stage("check bytes") as stage:
         index = NgramIndex(K)
@@ -96,6 +128,7 @@ def main():
         report["test_without_duplicate_groups"] = {
             "n": len(kept), "coarse_overlap": coarse.hit_rate(kept),
         }
+        report["map_check"] = mapped
         write(HERE / "split_check.json", report)
         stage.say(f"16-frame exact matches in {dict(counts)}")
         print(json.dumps(report, indent=2))
