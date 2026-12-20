@@ -725,18 +725,21 @@
           <div class="accent-ground">
             <div class="accent-ground-head">
               <div class="accent-layers" id="europe-layers" role="group" aria-label="What the Europe map shows"></div>
-              <p class="accent-hint">Press a region to light up its hexagons. Dashed line: approximate Elbe–Alpine hybrid zone.</p>
+              <p class="accent-hint">Press a region to light up its hexagons and hear a crow recorded there. Dashed line: approximate Elbe–Alpine hybrid zone.</p>
             </div>
             <div class="accent-scale" id="europe-scale"></div>
             <p class="accent-caution" id="europe-caution"></p>
             <div class="accent-map" id="europe-map"></div>
+            <p class="accent-credit" id="europe-credit" aria-live="polite"></p>
             <div class="figure-foot">
               <p class="figure-note">
                 Model-free acoustics only (no BirdNET species embeddings, since BirdNET is
                 trained on Carrion and Hooded Crow labels separately). Each hexagon fades
                 over 240&nbsp;km; land left blank has fewer than three recordists nearby.
                 The octave-folded pitch slope is exploratory and has not yet been
-                independently audited.
+                independently audited. Each region plays one bird from the
+                <a href="https://xeno-canto.org/">Xeno-canto</a> recording nearest that
+                region's average; two neighbours differ more than two regions do.
               </p>
               <button class="table-toggle" type="button" aria-expanded="false" id="europe-map-toggle">
                 Show as table
@@ -784,19 +787,23 @@
           <div class="accent-ground">
             <div class="accent-ground-head">
               <div class="accent-layers" id="raven-layers" role="group" aria-label="What the Common Raven map shows"></div>
-              <p class="accent-hint">Switch between North America and Europe, or press a region to highlight it.</p>
+              <p class="accent-hint">Switch between North America and Europe, or press a region to highlight it and hear a raven recorded there.</p>
             </div>
             <div class="accent-eras" id="raven-views" role="group" aria-label="Continent"></div>
             <div class="accent-scale" id="raven-scale"></div>
             <p class="accent-caution" id="raven-caution"></p>
             <div class="accent-map" id="raven-map"></div>
+            <p class="accent-credit" id="raven-credit" aria-live="polite"></p>
             <div class="figure-foot">
               <p class="figure-note">
                 One recording per recordist, measured with a raven-tuned 110–700&nbsp;Hz
                 cepstral tracker. Restricting California/SW strictly to California west of
                 117°W (outside Chihuahuan Raven range) kept the pitch gap (−1.6&nbsp;st),
                 shorter duration (−30&nbsp;ms) and BirdNET call lead (75% against 67%
-                background). Experiment 0629 has not yet been independently audited.
+                background). Experiment 0629 has not yet been independently audited. Each
+                region plays one bird from the
+                <a href="https://xeno-canto.org/">Xeno-canto</a> recording nearest that
+                region's average; two neighbours differ more than two regions do.
               </p>
               <button class="table-toggle" type="button" aria-expanded="false" id="raven-map-toggle">
                 Show as table

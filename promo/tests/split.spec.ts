@@ -170,8 +170,17 @@ test("the American Crow map timescale switches between historical and modern era
   await expect(fig.locator(".accent-hex.is-empty")).toHaveCount(0);
 });
 
-test("the Europe and Common Raven maps render hexagons and switch layers and continents", async ({ page }) => {
+test("the Europe and Common Raven maps render hexagons, play clips, and switch layers and continents", async ({ page, request }) => {
   await page.goto("/accents.html");
+  await page.evaluate(() => {
+    const played: string[] = [];
+    (window as unknown as { played: string[] }).played = played;
+    HTMLMediaElement.prototype.play = function () {
+      played.push(this.src);
+      return Promise.resolve();
+    };
+  });
+
   const eu = page.locator("#europe-map-figure");
   expect(await eu.locator(".accent-hex").count()).toBeGreaterThan(100);
   await expect(eu.locator(".accent-hybrid-line")).toHaveCount(1);
@@ -179,13 +188,49 @@ test("the Europe and Common Raven maps render hexagons and switch layers and con
   await expect(page.locator("#europe-sky-title")).toContainText("Carrion Crow against Hooded Crow");
   await expect(eu.locator('.accent-place[data-place="uk"]')).toContainText("% Hooded");
 
+  const euPlace = eu.locator('.accent-place[data-place="france_iberia"]');
+  await euPlace.click();
+  await expect(euPlace).toHaveClass(/is-sounding/);
+  await expect(page.locator("#europe-credit")).toContainText("The average here is");
+  await expect(page.locator("#europe-credit a[href^=\"https://xeno-canto.org/\"]")).toHaveText(/^XC\d+$/);
+  await expect(page.locator("#europe-credit a[href^=\"https://creativecommons.org/licenses/\"]")).toBeVisible();
+
   const raven = page.locator("#raven-map-figure");
   expect(await raven.locator(".accent-hex").count()).toBeGreaterThan(100);
   await raven.locator('.accent-layer[data-layer="california"]').click();
   await expect(page.locator("#raven-sky-title")).toContainText("California clade");
+
+  const cal = raven.locator('.accent-place[data-place="NA_Cal_SW"]');
+  await cal.click();
+  await expect(cal).toHaveClass(/is-sounding/);
+  await expect(euPlace).not.toHaveClass(/is-sounding/);
+  await expect(page.locator("#raven-credit")).toContainText("The average here is");
+  await expect(page.locator("#raven-credit a[href^=\"https://xeno-canto.org/\"]")).toHaveText(/^XC\d+$/);
+  await page.locator("#raven-credit").getByRole("button", { name: "Play again" }).click();
+
   await raven.locator('.accent-era[data-view="eu"]').click();
   await expect(page.locator("#raven-sky-sub")).toContainText("Europe");
   await expect(raven.locator('.accent-layer[data-layer="california"]')).toHaveCount(0);
+  await expect(page.locator("#raven-credit")).toBeHidden();
+
+  const euRaven = raven.locator('.accent-place[data-place="eu_north"]');
+  await euRaven.click();
+  await expect(euRaven).toHaveClass(/is-sounding/);
+  await expect(page.locator("#raven-credit a[href^=\"https://xeno-canto.org/\"]")).toHaveText(/^XC\d+$/);
+
+  const played = await page.evaluate(() => (window as unknown as { played: string[] }).played);
+  expect(played).toHaveLength(4);
+  for (const src of played) {
+    const answer = await request.get(src);
+    expect(answer.ok(), src).toBeTruthy();
+  }
+
+  await page.locator("#raven-map-toggle").click();
+  const ravenVoiceRows = page.locator("#raven-map-table table").first().locator("tbody tr");
+  await expect(ravenVoiceRows).toHaveCount(3);
+  for (const row of await ravenVoiceRows.all()) {
+    await expect(row.locator('a[href^="https://xeno-canto.org/"]')).toHaveCount(1);
+  }
 });
 
 test("pressing a place on the accents map plays a crow recorded there and credits it", async ({ page }) => {

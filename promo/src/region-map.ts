@@ -28,6 +28,20 @@ export interface RegionHex {
   values: Record<string, number>;
 }
 
+export interface RegionClip {
+  file: string;
+  species?: string;
+  xc: string;
+  by: string;
+  where: string;
+  licence: string;
+  licenceUrl: string;
+  hz: number;
+  ms: number;
+  calls: number;
+  seconds: number;
+}
+
 export interface RegionPlace {
   key: string;
   name: string;
@@ -36,6 +50,7 @@ export interface RegionPlace {
   x: number;
   y: number;
   values: Record<string, number>;
+  clip?: RegionClip;
 }
 
 export interface RegionView {
@@ -78,9 +93,17 @@ interface Targets {
   scale: Element | null;
   caution: Element | null;
   map: Element | null;
+  credit?: Element | null;
   table: Element | null;
   toggle: Element | null;
 }
+
+function clipHref(file: string): string {
+  const stem = file.replace(/\.mp3$/, "");
+  return new URL(`./assets/accents/${stem}.mp3`, import.meta.url).href;
+}
+
+let activeStop: (() => void) | null = null;
 
 function shape(tag: string, attrs: Record<string, string>): SVGElement {
   const node = document.createElementNS(SVG, tag);
@@ -103,11 +126,13 @@ export class RegionMap {
   private readonly scale: HTMLElement | null;
   private readonly caution: HTMLElement | null;
   private readonly map: HTMLElement | null;
+  private readonly credit: HTMLElement | null;
   private readonly table: HTMLElement | null;
   private readonly toggle: HTMLButtonElement | null;
   private readonly speciesLabel: string;
   private readonly views: RegionView[];
   private readonly layers: RegionLayer[];
+  private readonly player = new Audio();
 
   private view: RegionView;
   private layer: RegionLayer;
@@ -123,6 +148,7 @@ export class RegionMap {
   private active = 0;
   private pinned: string | null = null;
   private lit: string | null = null;
+  private sounding: string | null = null;
 
   constructor(speciesLabel: string, views: RegionView[], layers: RegionLayer[], targets: Targets) {
     this.speciesLabel = speciesLabel;
@@ -138,8 +164,12 @@ export class RegionMap {
     this.scale = targets.scale as HTMLElement | null;
     this.caution = targets.caution as HTMLElement | null;
     this.map = targets.map as HTMLElement | null;
+    this.credit = (targets.credit as HTMLElement | null) ?? null;
     this.table = targets.table as HTMLElement | null;
     this.toggle = targets.toggle as HTMLButtonElement | null;
+    this.player.preload = "none";
+    this.player.addEventListener("ended", () => this.setSounding(null));
+    this.player.addEventListener("error", () => this.setSounding(null));
   }
 
   render(): void {
@@ -171,6 +201,7 @@ export class RegionMap {
   }
 
   private selectView(view: RegionView): void {
+    this.stopClip();
     this.view = view;
     this.pinned = null;
     this.lit = null;
@@ -181,6 +212,7 @@ export class RegionMap {
     if (!avail.includes(this.layer)) this.layer = avail[0];
     this.renderLayerBar(avail);
     this.renderSvg();
+    this.renderCredit();
     this.renderTable();
     this.chooseLayer(this.layer);
   }
@@ -227,8 +259,13 @@ export class RegionMap {
     for (const place of this.view.places) {
       const col = layer.colour(place.values);
       this.swatches.get(place.key)?.style.setProperty("background", col ?? "var(--accent-mid)");
+      const noteText = layer.placeNote(place);
       const note = this.notes.get(place.key);
-      if (note) note.textContent = layer.placeNote(place);
+      if (note) note.textContent = noteText;
+      const aria = place.clip
+        ? `${place.name}, ${noteText}. Show its hexagons and play a recording from there.`
+        : `${place.name}, ${noteText}. Show its hexagons.`;
+      this.buttons.get(place.key)?.setAttribute("aria-label", aria);
     }
     this.renderScale();
     if (this.tip.dataset.open) this.show(this.active);
@@ -294,29 +331,110 @@ export class RegionMap {
   private placeButton(place: RegionPlace): HTMLButtonElement {
     const swatch = el("span", { className: "accent-place-swatch" });
     const note = el("span", { className: "accent-place-note" });
+    const children: HTMLElement[] = [
+      swatch,
+      el("span", { className: "accent-place-text" }, el("strong", { text: place.short }), note),
+    ];
+    if (place.clip) {
+      children.push(
+        el("span", { className: "accent-place-sound", attrs: { "aria-hidden": "true" } }, el("i"), el("i"), el("i")),
+      );
+    }
     const button = el(
       "button",
       {
         className: "accent-place",
         attrs: { type: "button", "aria-pressed": "false", "data-place": place.key },
       },
-      swatch,
-      el("span", { className: "accent-place-text" }, el("strong", { text: place.short }), note),
+      ...children,
     ) as HTMLButtonElement;
     this.swatches.set(place.key, swatch);
     this.notes.set(place.key, note);
     button.style.left = `${this.across(place.x)}%`;
     button.style.top = `${this.down(place.y)}%`;
-    button.addEventListener("click", () => {
-      this.pinned = this.pinned === place.key ? null : place.key;
-      this.paint();
-    });
+    button.addEventListener("click", () => this.pin(place.key));
     button.addEventListener("pointerenter", () => this.light(place.key));
     button.addEventListener("pointerleave", () => this.light(null));
     button.addEventListener("focus", () => this.light(place.key));
     button.addEventListener("blur", () => this.light(null));
     this.buttons.set(place.key, button);
     return button;
+  }
+
+  private pin(key: string): void {
+    this.pinned = this.pinned === key ? null : key;
+    this.paint();
+    this.renderCredit();
+    const place = this.pinned ? this.places.get(this.pinned) : undefined;
+    if (place?.clip) this.playClip(place);
+    else this.stopClip();
+  }
+
+  private playClip(place: RegionPlace): void {
+    if (!place.clip) return;
+    if (activeStop && activeStop !== this.stopRef) activeStop();
+    activeStop = this.stopRef;
+    this.player.src = clipHref(place.clip.file);
+    this.setSounding(place.key);
+    this.player.play().catch(() => this.setSounding(null));
+  }
+
+  private readonly stopRef = () => this.stopClip();
+
+  private stopClip(): void {
+    this.player.pause();
+    this.setSounding(null);
+    if (activeStop === this.stopRef) activeStop = null;
+  }
+
+  private setSounding(key: string | null): void {
+    if (key === this.sounding) return;
+    this.sounding = key;
+    for (const [pk, btn] of this.buttons) btn.classList.toggle("is-sounding", pk === key);
+  }
+
+  private clipSentence(place: RegionPlace): string {
+    const clip = place.clip!;
+    const count =
+      clip.calls === 1
+        ? "One call"
+        : clip.calls === 2
+          ? "Two calls"
+          : clip.calls === 3
+            ? "Three calls"
+            : `${clip.calls} calls`;
+    const sp = clip.species ? `${clip.species} — ` : "";
+    const hasMs = place.values.ms !== undefined;
+    const clipMs = hasMs ? `, ${clip.ms} ms` : "";
+    const avgMs = hasMs ? `, ${place.values.ms} ms` : "";
+    return `${sp}${count} recorded in ${clip.where}, at ${grouped(clip.hz)} Hz${clipMs}. The average here is ${grouped(place.values.hz)} Hz${avgMs}.`;
+  }
+
+  private clipLinks(clip: RegionClip): HTMLElement {
+    return el(
+      "span",
+      { className: "call-credit" },
+      document.createTextNode("Clip: "),
+      el("a", { text: `XC${clip.xc}`, attrs: { href: `https://xeno-canto.org/${clip.xc}` } }),
+      document.createTextNode(`, ${clip.by} · `),
+      el("a", { text: clip.licence, attrs: { href: clip.licenceUrl } }),
+    );
+  }
+
+  private renderCredit(): void {
+    if (!this.credit) return;
+    const place = this.pinned ? this.places.get(this.pinned) : undefined;
+    if (!place?.clip) {
+      this.credit.replaceChildren();
+      return;
+    }
+    const again = el("button", { className: "accent-again", text: "Play again", attrs: { type: "button" } });
+    again.addEventListener("click", () => this.playClip(place));
+    this.credit.replaceChildren(
+      el("span", { text: this.clipSentence(place) }),
+      this.clipLinks(place.clip),
+      again,
+    );
   }
 
   private light(key: string | null): void {
@@ -406,6 +524,36 @@ export class RegionMap {
 
   private renderTable(): void {
     if (!this.table) return;
+    const tables: HTMLElement[] = [];
+    const clipped = this.view.places.filter((p) => p.clip);
+    if (clipped.length) {
+      const voiceHead = el("tr");
+      for (const col of ["Region", "What it plays", "Recording"]) {
+        voiceHead.append(el("th", { text: col, attrs: { scope: "col" } }));
+      }
+      const voiceBody = el("tbody");
+      for (const p of clipped) {
+        voiceBody.append(
+          el(
+            "tr",
+            {},
+            el("th", { text: p.name, attrs: { scope: "row" } }),
+            el("td", { text: this.clipSentence(p) }),
+            el("td", {}, this.clipLinks(p.clip!)),
+          ),
+        );
+      }
+      tables.push(
+        el(
+          "table",
+          {},
+          el("caption", { text: `The recording each region plays (${this.view.label})` }),
+          el("thead", {}, voiceHead),
+          voiceBody,
+        ),
+      );
+    }
+
     const avail = this.availableLayers();
     const head = el("tr");
     for (const col of ["Region", ...avail.map((l) => l.label), "Recordists"]) {
@@ -423,7 +571,7 @@ export class RegionMap {
         ),
       );
     }
-    this.table.replaceChildren(
+    tables.push(
       el(
         "table",
         {},
@@ -432,6 +580,7 @@ export class RegionMap {
         body,
       ),
     );
+    this.table.replaceChildren(...tables);
   }
 
   private wireToggle(): void {

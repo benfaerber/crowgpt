@@ -96,6 +96,7 @@ accents:
 
 more-maps:
 	../pipelines/representation/.venv-birdnet/bin/python tools/build_more_maps.py
+	../pipelines/representation/.venv-birdnet/bin/python tools/build_region_clips.py
 
 # The Findings page's figures are typed into stats.json by hand. This reads each
 # one back out of the experiment it came from and fails if any has drifted.

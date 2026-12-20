@@ -83,6 +83,7 @@ new RegionMap("Carrion & Hooded Crow", [europeView], EUROPE_LAYERS, {
   scale: document.querySelector("#europe-scale"),
   caution: document.querySelector("#europe-caution"),
   map: document.querySelector("#europe-map"),
+  credit: document.querySelector("#europe-credit"),
   table: document.querySelector("#europe-map-table"),
   toggle: document.querySelector("#europe-map-toggle"),
 }).render();
@@ -147,6 +148,7 @@ new RegionMap("Common Raven", ravenData.views, RAVEN_LAYERS, {
   scale: document.querySelector("#raven-scale"),
   caution: document.querySelector("#raven-caution"),
   map: document.querySelector("#raven-map"),
+  credit: document.querySelector("#raven-credit"),
   table: document.querySelector("#raven-map-table"),
   toggle: document.querySelector("#raven-map-toggle"),
 }).render();
