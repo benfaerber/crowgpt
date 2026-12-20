@@ -1,0 +1,48 @@
+{
+  "teach": {
+    "bouts": 5267,
+    "eligible": 5063,
+    "hits": 7,
+    "whole_identical_streams": 0,
+    "whole_identical_groups": 0,
+    "matched_windows": 298,
+    "highest_matched_relative_peak": 0.000789,
+    "matched_windows_with_varying_coarse_code": 0
+  },
+  "check": {
+    "bouts": 1349,
+    "eligible": 1280,
+    "hits": 0,
+    "whole_identical_streams": 0,
+    "whole_identical_groups": 0,
+    "matched_windows": 0,
+    "highest_matched_relative_peak": 0,
+    "matched_windows_with_varying_coarse_code": 0
+  },
+  "val": {
+    "bouts": 4173,
+    "eligible": 3778,
+    "hits": 17,
+    "whole_identical_streams": 13,
+    "whole_identical_groups": 4,
+    "matched_windows": 1912,
+    "highest_matched_relative_peak": 1.0,
+    "matched_windows_with_varying_coarse_code": 1855
+  },
+  "test": {
+    "bouts": 4574,
+    "eligible": 4072,
+    "hits": 11,
+    "whole_identical_streams": 10,
+    "whole_identical_groups": 6,
+    "matched_windows": 739,
+    "highest_matched_relative_peak": 1.0,
+    "matched_windows_with_varying_coarse_code": 687
+  },
+  "test_without_duplicate_groups": {
+    "n": 4564,
+    "coarse_overlap": {
+      "16_frames": 0.0475
+    }
+  }
+}

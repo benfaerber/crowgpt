@@ -1,5 +1,6 @@
 """A fresh flat generator. Fixed screened panels select the checkpoint."""
 
+import hashlib
 import json
 import time
 from collections import defaultdict
@@ -36,6 +37,21 @@ def panel(batcher, seed, size=256):
     return chosen
 
 
+def stream_hash(dataset, i):
+    row = dataset.records[i]
+    start = row["start"]
+    return hashlib.sha256(dataset.stream[
+        start + dataset.manifest["prefix_len"]:start + row["length"] - 1
+    ]).digest()
+
+
+def duplicate_groups(train, val_set, groups):
+    """Also screen cross-posted audio filed under different recording ids."""
+    seen = {stream_hash(train.dataset, i) for i in train.usable}
+    return {r["group_key"] for i, r in enumerate(val_set.records)
+            if r["group_key"] in groups and stream_hash(val_set, i) in seen}
+
+
 @torch.no_grad()
 def score(trainer, batcher, indices, on_progress=None):
     """Loss on real non-padding tokens, including the entire spliced prefix."""
@@ -66,13 +82,16 @@ class FixedPanels(Trainer):
             TOKENS, CHECKPOINT.parent, **RECIPE, channels=ChannelBuckets.load(MICS),
             regions=Regions.load(PLACES), keep_groups=set(split["train"]),
         )
+        groups = set(split["val"])
+        self.duplicates = duplicate_groups(self.train_batcher, self.val_set, groups)
         self.val_batcher = Batcher(
             self.val_set, self.micro_batch, self.config.block_size, self.device,
             vocabulary=self.vocabulary, channels=self.channels, regions=self.regions,
-            keep_groups=set(split["val"]), keep_species={SPECIES}, canonical_only=True,
+            keep_groups=groups - self.duplicates, keep_species={SPECIES}, canonical_only=True,
         )
         self.training = panel(self.eval_train_batcher, 87)
         self.validation = panel(self.val_batcher, 86)
+        assert not self.duplicates & {self.val_set.records[i]["group_key"] for i in self.validation}
         assert self.device == "cuda"
         assert self.vocabulary.prefix_len == 5 and self.vocabulary.sampled_slots == 2
         assert self.config.n_codebooks == 8
@@ -95,6 +114,8 @@ def main():
             path = SPLIT.parent / name if name in (MICS.name, PLACES.name) else TOKENS / name
             assert digest(path) == expected, path
         trainer = FixedPanels(split)
+        run.note(f"Excluded {len(trainer.duplicates)} validation groups with duplicated streams "
+                 f"across species. Scoring {len(trainer.val_batcher.usable)} American Crow bouts.")
         stage.say(f"{len(trainer.train_batcher.usable):,} train sequences on {trainer.device}")
     with run.stage("train") as stage:
         started = time.monotonic()
@@ -117,6 +138,7 @@ def main():
             "canonical_sequences": len(trainer.eval_train_batcher.usable),
             "block_size": trainer.config.block_size, "seconds": round(seconds),
             "selected_step": state["step"], "panel_size": len(trainer.validation),
+            "duplicate_validation_groups_all_species": len(trainer.duplicates),
             "validation_bouts": len(trainer.val_batcher.usable), "full_val": full,
             "checkpoint": str(CHECKPOINT.relative_to(HERE.parents[1])),
             "sha256": digest(CHECKPOINT), "split_sha256": digest(SPLIT),
