@@ -14,7 +14,7 @@ from crowgpt.tokens import Vocabulary
 from draw import BATCH, batches, render
 from examples import REQUESTS, selected
 from memorisation import K, exact_hits, per_set
-from run import grid, report
+from run import grid, report, yield_for_four
 from region_contrasts import E, W, Experiment, verdict
 from study import ARMS, N_PER_PIN, N_PINS, ORIGINAL, REPLICATION
 from hear import HOP, gap  # isort: skip (adds 0326 and its own run.py to sys.path)
@@ -132,6 +132,19 @@ def test_pairing_is_retained_even_in_confidence_intervals():
     assert result["west"][1] < result["west"][2]
 
 
+def test_replication_yield_uses_disjoint_groups_and_only_interior_west():
+    blank = np.ones((4, 8, 7))
+    raw = {"samples": blank * 24000, "crow": blank * .5, "isolated": blank.copy()}
+    j = ARMS.index("Interior West")
+    raw["samples"][0, :4, j] = 23999
+    raw["crow"][1, :, j] = np.nan
+    raw["isolated"][2, [0, 1, 2, 4, 5, 6], j] = 0
+    raw["crow"][3, :, -1] = 0
+    result = yield_for_four(raw, {"pins": PINS})
+    assert [(v["eligible"], v["sets_with_one_or_more"]) for v in result.values()] == [
+        (4, 1), (0, 0), (2, 2), (8, 2)]
+
+
 def test_strong_control_missing_and_unknown_have_the_prespecified_meanings():
     exp = Experiment(PINS, 300, 100)
     x = np.zeros((4, 300, 7))
@@ -207,7 +220,6 @@ def test_fingerprint_import_fit_and_vote_order(tmp_path, monkeypatch):
     token = tmp_path / "split.json"
     token.write_text("{}")
     monkeypatch.setattr(run, "SPLIT", token)
-    monkeypatch.setattr(run, "N_PER_PIN", 4)
     monkeypatch.setattr(calibrate, "JUDGES", models)
     ids = np.arange(N_PINS * 4 * len(ARMS))[::-1]
     values = train[ids]
@@ -215,7 +227,7 @@ def test_fingerprint_import_fit_and_vote_order(tmp_path, monkeypatch):
                 gap_crow=ids * 0., voice=values, gap=values)
     monkeypatch.setattr(hear, "load", lambda kind: data)
     judge = {"split_sha256": digest(token), "judges_sha256": digest(models)}
-    table = run.predict(judge, {"split_hash": digest(token)})
+    table = run.predict(judge, {"split_hash": digest(token), "per_pin": 4})
     path = tmp_path / "decisions.csv.gz"
     run.save_decisions(table, path)
     assert np.array_equal(table, np.loadtxt(path, delimiter=",", skiprows=1))

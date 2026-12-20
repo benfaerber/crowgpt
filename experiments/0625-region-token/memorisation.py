@@ -9,7 +9,9 @@ import numpy as np
 from crowgpt.judge import NGRAM_FRAMES, NgramIndex
 from crowgpt.progress import Run
 from crowgpt.region import SPECIES
-from study import ARMS, HERE, N_PER_PIN, N_PINS, SPLIT, TOKENS, WORK, digest, records, split_info, write
+from study import (
+    ARMS, HERE, N_PINS, ORIGINAL, REPLICATION, SPLIT, TOKENS, WORK, digest, records, split_info, write,
+)
 
 K = 8
 KINDS = {"codebook_0": 1, "all_codebooks": K}
@@ -33,20 +35,28 @@ def retained(name, groups):
     return sequences
 
 
-def generated():
-    ledger = json.loads((HERE / "draws.json").read_text())
+def generated(trial=ORIGINAL):
+    ledger = trial.ledger()
     table = {}
     expected = digest(SPLIT)
-    for path in sorted((WORK / "generated").glob("*.npz")):
+    for path in sorted((WORK / trial.kind).glob("*.npz")):
         with np.load(path) as raw:
             assert raw["split_hash"].item() == expected and raw["model_hash"].item() == ledger["model_hash"]
-            sizes = raw["lengths"] // 320 * K
-            streams = np.split(raw["tokens"], np.cumsum(sizes)[:-1])
-            for i, flat, size in zip(raw["ids"], streams, sizes, strict=True):
+            lengths, tokens = raw["lengths"], raw["tokens"]
+            assert (lengths % 320 == 0).all() and len(lengths) == ledger["batch"]
+            sizes = lengths // 320 * K
+            assert len(tokens) == sizes.sum()
+            assert np.array_equal(tokens // 1024, np.arange(len(tokens)) % K)
+            streams = np.split(tokens, np.cumsum(sizes)[:-1])
+            pin, seed, region = raw["pin"].item(), raw["seed"].item(), raw["region"].item()
+            for pos, (i, flat, size) in enumerate(zip(raw["ids"], streams, sizes, strict=True)):
                 assert i not in table and len(flat) == size
-                assert ARMS[i % len(ARMS)] == raw["region"].item()
+                draw, arm = divmod(int(i), len(ARMS))
+                batch, index = divmod(draw, ledger["batch"])
+                assert ARMS[arm] == region and ledger["pins"][draw // trial.per_pin] == pin
+                assert ledger["batch_seeds"][batch] == seed and pos == index
                 table[i] = flat
-    assert sorted(table) == list(range(N_PINS * N_PER_PIN * len(ARMS)))
+    assert sorted(table) == list(range(N_PINS * trial.per_pin * len(ARMS)))
     return [table[i] for i in range(len(table))]
 
 
@@ -169,16 +179,17 @@ def check_augmented(samples, stage):
             "generated_hits": sum(i < len(samples) for i in hits)}
 
 
-def check():
-    run = Run("0625 memorisation check", ["load", *KINDS, "augmented"])
+def check(trial=ORIGINAL):
+    title = "0625 memorisation check" if trial == ORIGINAL else "0625 replication memorisation"
+    run = Run(title, ["load", *KINDS, "augmented"])
     with run.stage("load") as stage:
         report = json.loads((CACHE / "reference.json").read_text())
         assert report["split_hash"] == digest(SPLIT)
         train = retained("train", split_info()["train"])
-        samples = generated()
+        samples = generated(trial)
         report["generated"] = len(samples)
         fit = json.loads((HERE / "training.json").read_text())
-        report["model_hash"] = json.loads((HERE / "draws.json").read_text())["model_hash"]
+        report["model_hash"] = trial.ledger()["model_hash"]
         assert report["model_hash"] == fit["sha256"]
         stage.say(f"{len(samples):,} draws including unscored clips")
     for name, stages in KINDS.items():
@@ -193,11 +204,14 @@ def check():
     coarse = report["codebook_0"]
     report["flag"] = (report["all_codebooks"]["generated"]["16"]["hits"] > 0
                       or coarse["generated"]["16"]["rate"] >= 2 * coarse["real"]["16"]["rate"] + .01)
-    write(HERE / "memorisation.json", report)
+    write(trial.folder / "memorisation.json", report)
     print("flag", report["flag"], "coarse 16-frame hit rate", coarse["generated"]["16"]["rate"])
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--build", action="store_true", help="build training indexes and score real references")
-    build() if parser.parse_args().build else check()
+    action = parser.add_mutually_exclusive_group()
+    action.add_argument("--build", action="store_true", help="build training indexes and score real references")
+    action.add_argument("--replication", action="store_true")
+    args = parser.parse_args()
+    build() if args.build else check(REPLICATION if args.replication else ORIGINAL)

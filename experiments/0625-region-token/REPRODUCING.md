@@ -16,10 +16,11 @@ cd experiments/0625-region-token
 "${cpu[@]}" -m pytest -q test_0625.py
 "${cpu[@]}" run.py --replay
 "${cpu[@]}" five.py replay
+"${cpu[@]}" run.py --replication --replay
 ```
 
 The replays recompute the estimates and intervals and check the saved
-JSON for equality. They use the stored judge gates, copy check and two
+JSON for equality. They use the stored judge gates, copy checks and three
 compressed tables of decisions on generated audio. They do not refit
 or listen to anything.
 
@@ -29,6 +30,12 @@ The zero-based order, batch size and seeds are in [draws.json](draws.json).
 Within a batch, all requests used the same seed with the same 64 row
 positions, even after some rows ended. A seed on the single-bout CLI
 therefore makes a fresh example.
+
+The original sample had too few scorable calls in seven cells. The
+[replication](replication/PLAN.md) uses a fresh set of seeds and 2,048
+rows per microphone. For its `replication/decisions.csv.gz`, use
+`pin, row = divmod(draw, 2048)` and [its own ledger](replication/draws.json).
+These tables have overlapping row numbers and must stay separate.
 
 | Column | Meaning |
 |---|---|
@@ -95,3 +102,19 @@ The last command writes an ungraded, self-contained
 `crowgpt/results/model-region-0625/compare.html` locally. The selection
 rule is in [DIAGNOSTICS.md](DIAGNOSTICS.md). For a new single request,
 see [CrowGPT's CLI and Python examples](../../crowgpt/README.md#region-conditioning-experimental).
+
+## Run the replication
+
+Reuse the split, checkpoint, teachers, controls and overlap indices above.
+The GPU is needed only for the first command. The replication writes its
+own audio in `data/experiments/0625-region-token/replication/` and reports
+in this experiment's `replication/` subdirectory.
+
+```bash
+"${gpu[@]}" draw.py --replication
+"${cpu[@]}" hear.py replication
+"${cpu[@]}" memorisation.py --replication
+"${cpu[@]}" run.py --replication
+"${cpu[@]}" refits.py --replication
+"${cpu[@]}" run.py --replication --replay
+```

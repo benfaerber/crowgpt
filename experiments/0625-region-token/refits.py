@@ -9,7 +9,7 @@ import numpy as np
 from crowgpt.progress import Run
 from crowgpt.region import region
 from region_contrasts import IW, Experiment, west_contrast
-from study import ARMS, HERE, N_PER_PIN, SEED, SPLIT, WORK, digest, split_info, write
+from study import ARMS, HERE, ORIGINAL, REPLICATION, SEED, SPLIT, WORK, digest, split_info, write
 
 # Import 0349's classes through the same path used to calibrate the primary judge.
 from calibrate import EMBEDDED, SIDES, Recordings, Scored, fit, stored, targets
@@ -77,21 +77,22 @@ def estimates(votes, weights):
     return .5 + delta / 2, shares[IW] - east
 
 
-def score():
-    run = Run("0625 teacher sensitivity", ["load real refits", "predict"])
+def score(trial=ORIGINAL):
+    title = "0625 teacher sensitivity" if trial == ORIGINAL else "0625 replication teacher sensitivity"
+    run = Run(title, ["load real refits", "predict"])
     with run.stage("load real refits") as stage:
         check = json.loads(CHECK.read_text())
         assert digest(MODELS) == check["models_sha256"]
-        ledger = json.loads((HERE / "draws.json").read_text())
+        ledger = trial.ledger()
         assert digest(SPLIT) == check["split_sha256"] == ledger["split_hash"]
         models = joblib.load(MODELS)
         assert len(models) == N == check["refits"]
-        data = load("generated")
+        data = load(trial.kind)
         x = data["voice"][np.argsort(data["ids"])]
         ok = np.isfinite(x).all(1)
         test = x[ok]
-        a = Experiment(ledger["pins"], N_PER_PIN, draws=N)
-        votes = np.full((len(ledger["pins"]), N_PER_PIN, len(ARMS)), np.nan)
+        a = Experiment(ledger["pins"], trial.per_pin, draws=N)
+        votes = np.full((len(ledger["pins"]), trial.per_pin, len(ARMS)), np.nan)
         assert np.array_equal(np.sort(data["ids"]), np.arange(votes.size))
         stage.say(f"{len(test)} generated bouts, {N} locked refits")
     with run.stage("predict") as stage:
@@ -108,10 +109,13 @@ def score():
             balanced, interior = np.array(scores).T
             result[name] = {"balanced": spread(balanced), "interior_minus_east": spread(interior)}
             print(name, result[name])
-        write(HERE / "refits.json", result)
+        write(trial.folder / "refits.json", result)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--fit", action="store_true")
-    teach() if parser.parse_args().fit else score()
+    action = parser.add_mutually_exclusive_group()
+    action.add_argument("--fit", action="store_true")
+    action.add_argument("--replication", action="store_true")
+    args = parser.parse_args()
+    teach() if args.fit else score(REPLICATION if args.replication else ORIGINAL)

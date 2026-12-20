@@ -9,7 +9,7 @@ import numpy as np
 
 from crowgpt.progress import Run
 from region_contrasts import DRAWS, E, W, Experiment, verdict
-from study import ARMS, HERE, N_PER_PIN, N_PINS, SPLIT, digest, write
+from study import ARMS, HERE, N_PINS, ORIGINAL, REPLICATION, SPLIT, digest, write
 
 TABLE = HERE / "decisions.csv.gz"
 COLUMNS = ("id", "samples", "isolated", "crow", "west", "six", "gap_crow", "west_gap", "gap_model")
@@ -25,7 +25,7 @@ def predict(judge, ledger, kind="generated"):
     models = joblib.load(JUDGES)
     data = load(kind)
     order = np.argsort(data["ids"])
-    assert np.array_equal(data["ids"][order], np.arange(N_PER_PIN * N_PINS * len(ARMS)))
+    assert np.array_equal(data["ids"][order], np.arange(ledger["per_pin"] * N_PINS * len(ARMS)))
     six = chances(models["six"], data["voice"])
     return np.stack([
         data["ids"], data["lengths"], data["isolated"], data["crow"],
@@ -43,10 +43,10 @@ def save_decisions(table, path=TABLE):
 
 
 def grid(table, ledger):
-    pins = ledger["pins"]
-    assert ledger["arms"] == list(ARMS) and ledger["per_pin"] == N_PER_PIN and len(pins) == N_PINS
-    assert np.array_equal(table[:, 0], np.arange(N_PER_PIN * N_PINS * len(ARMS)))
-    result = {k: table[:, j].reshape(len(pins), N_PER_PIN, len(ARMS)) for j, k in enumerate(COLUMNS)}
+    pins, rows = ledger["pins"], ledger["per_pin"]
+    assert ledger["arms"] == list(ARMS) and len(pins) == N_PINS
+    assert np.array_equal(table[:, 0], np.arange(rows * N_PINS * len(ARMS)))
+    result = {k: table[:, j].reshape(len(pins), rows, len(ARMS)) for j, k in enumerate(COLUMNS)}
     assert np.array_equal(result["isolated"] > 0, np.isfinite(result["west"]))
     assert np.array_equal(result["isolated"] > 0, np.isfinite(result["six"]))
     assert np.array_equal(np.isfinite(result["west_gap"]), np.isfinite(result["gap_model"]))
@@ -79,7 +79,7 @@ def report(raw, ledger, judge, memo, progress=None, draws=DRAWS):
             progress(i, 6)
 
     call, gap, other = [votes(raw[k]) for k in ("west", "west_gap", "gap_model")]
-    plan = Experiment(ledger["pins"], N_PER_PIN, draws)
+    plan = Experiment(ledger["pins"], ledger["per_pin"], draws)
     result = {
         "requested": list(ARMS), "per_request": {name: totals(raw, j) for j, name in enumerate(ARMS)},
         "draws": call.size, "with_calls": int(np.isfinite(call).sum()),
@@ -112,7 +112,7 @@ def report(raw, ledger, judge, memo, progress=None, draws=DRAWS):
                                                  np.where(quiet, gap, np.nan)),
     }
     step(4)
-    by_batch = Experiment(ledger["pins"], N_PER_PIN, draws, block_size=ledger["batch"])
+    by_batch = Experiment(ledger["pins"], ledger["per_pin"], draws, block_size=ledger["batch"])
     result["supplementary"]["resample_whole_seed_batches"] = by_batch.binary(call)["balanced"]
     step(5)
     result["inputs"] = {"model_sha256": ledger["model_hash"], "split_sha256": ledger["split_hash"],
@@ -121,23 +121,45 @@ def report(raw, ledger, judge, memo, progress=None, draws=DRAWS):
     return result
 
 
-def main(replay):
-    with Run("0625 region results", ["score"]).stage("score") as stage:
-        judge, ledger, memo = [json.loads((HERE / f"{name}.json").read_text())
-                               for name in ("judge", "draws", "memorisation")]
+def yield_for_four(raw, ledger):
+    """Practical secondary measure for the replication, ignoring regional predictions."""
+    iw = ARMS.index("Interior West")
+    good = ((raw["samples"][:, :, iw] >= 24000) & (raw["crow"][:, :, iw] >= .5)
+            & (raw["isolated"][:, :, iw] > 0))
+    groups = good.reshape(len(good), -1, 4).any(axis=2)
+    return {pin: {"eligible": int(good[i].sum()), "draws": good.shape[1],
+                  "sets_with_one_or_more": int(groups[i].sum()), "sets": groups.shape[1]}
+            for i, pin in enumerate(ledger["pins"])}
+
+
+def main(replay, trial=ORIGINAL):
+    title = "0625 region results" if trial == ORIGINAL else "0625 replication results"
+    with Run(title, ["score"]).stage("score") as stage:
+        judge = json.loads((HERE / "judge.json").read_text())
+        ledger = trial.ledger()
+        memo = json.loads((trial.folder / "memorisation.json").read_text())
         assert memo["split_hash"] == ledger["split_hash"] == judge["split_sha256"]
         assert memo["model_hash"] == ledger["model_hash"]
-        assert memo["generated"] == N_PER_PIN * N_PINS * len(ARMS)
+        assert memo["generated"] == trial.per_pin * N_PINS * len(ARMS)
+        table = trial.folder / TABLE.name
+        path = trial.folder / "results.json"
+        if trial == REPLICATION:
+            prior = json.loads((HERE / "results.json").read_text())["inputs"]
+            assert prior["judge_sha256"] == judge["judges_sha256"]
+            assert prior["model_sha256"] == ledger["model_hash"]
+            assert prior["split_sha256"] == ledger["split_hash"]
         if not replay:
-            save_decisions(predict(judge, ledger))
-        data = grid(np.loadtxt(TABLE, delimiter=",", skiprows=1), ledger)
+            save_decisions(predict(judge, ledger, trial.kind), table)
+        data = grid(np.loadtxt(table, delimiter=",", skiprows=1), ledger)
         result = report(data, ledger, judge, memo, stage.update)
-        result["inputs"]["decisions_sha256"] = digest(TABLE)
+        if trial == REPLICATION:
+            result["interior_west_yield"] = yield_for_four(data, ledger)
+        result["inputs"]["decisions_sha256"] = digest(table)
         if replay:
-            assert result == json.loads((HERE / "results.json").read_text())
+            assert result == json.loads(path.read_text())
             print("Reproduced results.json from saved decisions")
         else:
-            write(HERE / "results.json", result)
+            write(path, result)
         print(result["verdict"])
         for name in ("calls", "six", "missing_at_chance", "confident"):
             print(name, result[name]["balanced"])
@@ -147,4 +169,6 @@ def main(replay):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--replay", action="store_true", help="check results without models or corpus")
-    main(parser.parse_args().replay)
+    parser.add_argument("--replication", action="store_true")
+    args = parser.parse_args()
+    main(args.replay, REPLICATION if args.replication else ORIGINAL)
