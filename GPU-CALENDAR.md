@@ -21,6 +21,8 @@ reason and lost nothing by it.
 
 ## Booked
 
+- **2026-12-19 20:10 → 2026-12-20 06:15 (America/Denver)** — **Experiment 0625 region token replication**. Green Jay for Ben. Fresh 57,344 matched draws to test the first run's insufficient coverage, full card. Resumable by batch. Will release as soon as the draws finish.
+
 - ~~**2026-12-19 16:45 → 2026-12-20 05:00 (America/Denver)** — **Experiment 0625 region token**. Green Jay for Ben. CrowGPT training and matched sampling, full card.~~ Released 2026-12-19 20:04 after training and 14,336 matched draws through both decoder settings.
 
 - ~~**2026-12-09 19:50 → 2026-12-10 03:00 (America/Denver)** — **Experiment 0129 dense video index**: detector pilot on 214 labelled clips (two detectors, ~20 min), then RT-DETR-class detection at 5 fps plus CLIP and BioCLIP 2 crop embeddings over the whole local video corpus (5,550 clips, 87.5 h; ~4–5 GB VRAM, fp16). Thick-billed Raven; Ben said "Lets do it". Killable on request: it resumes from the clips already written.~~ Done 00:35 (5,550 clips, 1.57 M frames, 0 unreadable, 4.2 h); card released.
