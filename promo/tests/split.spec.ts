@@ -205,11 +205,15 @@ test("the findings page lists every finding under how hard it has been checked",
   const tiers = page.locator("#finding-board .finding-tier");
   await expect(tiers.getByRole("heading")).toHaveText(["Holds up", "Leads", "Hints"]);
   await expect(tiers.nth(0).locator(".finding-row")).toHaveCount(2);
-  await expect(page.locator("#finding-board .finding-row")).toHaveCount(10);
+  await expect(page.locator("#finding-board .finding-row")).toHaveCount(23);
   await expect(page.locator("main")).not.toContainText("{{");
   for (const link of await page.locator("#finding-board .finding-name").all()) {
     const target = (await link.getAttribute("href"))!;
     await expect(page.locator(target), target).toHaveCount(1);
+  }
+  for (const row of await page.locator("#finding-board .finding-row").all()) {
+    const expLinks = row.locator('a.finding-exp[href^="https://github.com/benfaerber/crowgpt/tree/master/experiments/"]');
+    expect(await expLinks.count()).toBeGreaterThan(0);
   }
   await expect(page.locator('#holds a[href="./accents.html"]')).toBeVisible();
 });
@@ -224,13 +228,13 @@ test("pressing a kind on the findings board lights only its findings", async ({ 
 
   await rhythm.click();
   await expect(rhythm).toHaveAttribute("aria-pressed", "true");
-  await expect(lit).toHaveCount(3);
-  await expect(dim).toHaveCount(7);
-  await expect(lit.locator(".finding-kind")).toHaveText(["Rhythm", "Rhythm", "Rhythm"]);
+  await expect(lit).toHaveCount(4);
+  await expect(dim).toHaveCount(19);
+  await expect(lit.locator(".finding-kind")).toHaveText(["Rhythm", "Rhythm", "Rhythm", "Rhythm"]);
 
   await kinds.filter({ hasText: "Whose voice" }).click();
   await expect(rhythm).toHaveAttribute("aria-pressed", "false");
-  await expect(lit).toHaveCount(1);
+  await expect(lit).toHaveCount(3);
 
   await kinds.filter({ hasText: "Whose voice" }).click();
   await page.mouse.move(0, 0);

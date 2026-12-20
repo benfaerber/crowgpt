@@ -63,6 +63,16 @@ class Share(Reading):
         return f"{value}%"
 
 
+class PercentRise(Reading):
+    kind = "a ratio over 1, as a whole percent rise"
+
+    def value(self):
+        return int(100 * (self.raw() - 1.0) + 0.5)
+
+    def text(self, value):
+        return f"{value}%"
+
+
 class Milliseconds(Reading):
     kind = "milliseconds"
 
@@ -180,6 +190,53 @@ READINGS = {
     "finding.pair.earlier.of": Whole("0262-repeatable-handoffs", "original/earlier/quick/n"),
     "finding.clip.onsets": ClipOnsets(),
     "finding.clip.lead": ClipLead(),
+    "finding.slow.middle": Share("0172-rhythm-direction", "test_trim/species/american-crow/accuracy/0"),
+    "finding.slow.middle.runs": Whole("0172-rhythm-direction", "test_trim/runs"),
+    "finding.slow.captive.ms": Milliseconds("0257-first-and-last-notes", "primary/slow/mean"),
+    "finding.slow.captive.wins": Whole("0257-first-and-last-notes", "primary/slow/wins"),
+    "finding.slow.captive.birds": Whole("0257-first-and-last-notes", "primary/birds"),
+    "finding.slow.wild.ms": Milliseconds("0260-cued-and-natural-timing", "primary/slow/mean"),
+    "finding.slow.wild.runs": Whole("0260-cued-and-natural-timing", "primary/sequences"),
+    "finding.rattle.glide.hooded": Whole("0227-rattle-endings", "test/main/fall/after"),
+    "finding.rattle.glide.hooded.of": Whole("0227-rattle-endings", "test/main/pairs"),
+    "finding.rattle.glide.american": Whole("0227-rattle-endings", "archive/main/fall/after"),
+    "finding.rattle.glide.american.of": Whole("0227-rattle-endings", "archive/main/pairs"),
+    "finding.rattle.slow.start": Milliseconds("0216-fast-clock", "1/peak/primary/mean/1"),
+    "finding.rattle.slow.end": Milliseconds("0216-fast-clock", "1/peak/primary/mean/0"),
+    "finding.rattle.slow.dates": Whole("0216-fast-clock", "1/peak/primary/positive"),
+    "finding.rattle.slow.dates.of": Whole("0216-fast-clock", "1/peak/primary/days"),
+    "finding.beg.gesture": Share("0243-learn-from-gestures", "primary/display/rank"),
+    "finding.beg.bands": Share("0254-between-harmonics", "primary/strong/rank"),
+    "finding.beg.bands.wins": Whole("0254-between-harmonics", "primary/strong/win"),
+    "finding.beg.bands.of": Whole("0254-between-harmonics", "primary/strong/stats/n"),
+    "finding.contact.share": Share("0062-do-embeddings-rank-contact-calls", "auc_by_species/Hooded Crow"),
+    "finding.contact.one": Share("0062-do-embeddings-rank-contact-calls", "recordist_control/Hooded Crow/auc"),
+    "finding.perched.embed": Share(
+        "0125-perched-flying-nonpredator",
+        "primary3_three_way_archive/s1_perch_3way_and_pairs/pairwise/perched_predator_vs_non_predator_adult/crowd_residualised/auc",
+    ),
+    "finding.perched.cadence": Share(
+        "0125-perched-flying-nonpredator",
+        "primary3_three_way_archive/s4_bout_syntax_28d/pairwise/perched_predator_vs_non_predator_adult/crowd_residualised/auc",
+    ),
+    "finding.region.codec": Share("0624-can-the-codec-carry-a-region", "gate/verdict/codec"),
+    "finding.region.gen": Share("0625-region-token", "calls/balanced/0", "replication/results.json"),
+    "finding.region.west": Share("0625-region-token", "calls/west/0", "replication/results.json"),
+    "finding.region.east": Share("0625-region-token", "calls/east/0", "replication/results.json"),
+    "finding.region.draws": Whole("0625-region-token", "draws", "replication/results.json"),
+    "finding.tag.rise": PercentRise("0514-a-burst-or-a-cut", "all/ratios/full"),
+    "finding.tag.unseen": PercentRise("0514-a-burst-or-a-cut", "other/ratios/full"),
+    "finding.rook.share": Share("0340-social-timing", "primary/score/first_second"),
+    "finding.rook.neighbors": Share("0353-perch-neighbors", "mate/rank/0"),
+    "finding.jackdaw.voice": Share("0446-same-length-voices", "forward/5/results/start/score"),
+    "finding.jackdaw.food": Whole("0457-which-visit-had-food", "comparisons/all/beg_seconds/wins"),
+    "finding.jackdaw.food.of": Whole("0457-which-visit-had-food", "comparisons/all/beg_seconds/n"),
+    "finding.jay.raptor": Share("0371-seen-or-heard", "raptor/mean"),
+    "finding.magpie.threat": Share("0378-which-threat", "length/score"),
+    "finding.rank.wins": Whole("0437-three-crows", "calls/scores/primary/by_month/correct"),
+    "finding.rank.of": Whole("0437-three-crows", "calls/scores/primary/by_month/n"),
+    "finding.raven.wins": Whole("0439-raven-audience", "by_aggressor/wins"),
+    "finding.raven.of": Whole("0439-raven-audience", "by_aggressor/comparisons"),
 }
 
 

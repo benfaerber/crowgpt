@@ -324,27 +324,31 @@ includes, so the other pages do not carry the coastlines.
 
 ## Findings
 
-`findings.html` is everything the recordings have shown about crows on one
-page: ten findings, sorted by how hard each has been checked. **Holds up** is
-the accents and the slowing of caws within a run (found by one call finder in
-0141, 0145, 0148 and 0162, and again by a second in 0347). **Leads** were
-measured once with controls, or twice with a catch. **Hints** rest on a
-handful of recordings. Under them is what was looked for and not found, which
-the page owes its readers as much as the rest.
+`findings.html` is everything the recordings have shown about crows and other
+corvids on one page: 23 findings, sorted by how hard each has been checked,
+each with small GitHub links to the experiment folders behind it. **Holds up**
+is the accents and the slowing of caws within a run (found by one call finder
+in 0141, 0145, 0148, 0162 and 0172, checked on known captive and manually timed
+wild crows in 0257 and 0260, and found again by a second call finder in 0347).
+**Leads** were measured once with controls, twice with a catch, or on published
+corvid studies. **Hints** rest on a handful of recordings or pairs. Under them
+is what was looked for and not found, which the page owes its readers as much
+as the rest.
 
 The tier is the claim. Moving a finding up a tier needs the second look to
 have happened: a separate pass told to break it, the way the accents had.
-The slowing has a second call finder behind it and no such pass yet, and the
-page says so in "What the slowing does not show". Take that sentence out when
-the pass has been done, not before.
+The slowing has a second call finder and known-bird checks behind it and no
+adversarial audit pass yet, and the page says so in "What the slowing does not
+show". Take that sentence out when the pass has been done, not before.
 
 Every number is a `finding.*` entry in `stats.json`, typed by hand, with the
 result file it came from in its `source`. `make findings` runs
 `tools/check_findings.py`, which reads each one back out of that file and
 exits 1 if a value has drifted or its printed text no longer matches its
-value. Most of the leads come from experiments 0132 to 0278, a block that is
+value. Several leads come from experiments 0132 to 0278, a block that is
 on this machine and was never committed, so on another machine those figures
-come back `unchecked` and nothing fails. The two alarm figures are from a
+come back `unchecked` and nothing fails (and their GitHub links wait on those
+folders being committed and pushed). The two alarm figures are from a
 README table (0003) and cannot be checked at all.
 
 Three things to know before changing it:
@@ -360,8 +364,9 @@ Three things to know before changing it:
   That clip is there to be listened to and the note under it says one
   recording is not evidence. The two averages disagree about how big the
   slowing is, which is why both are drawn.
-- Nothing on the page comes from other studies' recordings, and nothing names
-  a source besides Xeno-canto. Results about other animals stay off it.
+- Nothing names a corpus source besides Xeno-canto, and results about
+  non-corvid animals stay off the page for now. Any finding drawn from another
+  study's published corvid records says so plainly in its card.
 
 On the front page **Findings** took the Accents link's place in the hero's
 navigation, because that row has no room for one more; Accents is linked from

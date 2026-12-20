@@ -6,14 +6,14 @@
     <title>What crow recordings have shown so far</title>
     <meta
       name="description"
-      content="Ten things that are regular about how crows call, from accents to caws that slow down, each marked with how hard it has been checked. And what was looked for and not found."
+      content="Twenty-three things that are regular about how crows and other corvids call, from accents to caws and rattles that slow down, each linked to its experiment and marked with how hard it has been checked."
     />
     <link rel="canonical" href="https://crowgpt.org/findings" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="CrowGPT" />
     <meta property="og:url" content="https://crowgpt.org/findings" />
     <meta property="og:title" content="What crow recordings have shown so far" />
-    <meta property="og:description" content="Ten things that are regular about how crows call, from accents to caws that slow down, each marked with how hard it has been checked. And what was looked for and not found." />
+    <meta property="og:description" content="Twenty-three things that are regular about how crows and other corvids call, from accents to caws and rattles that slow down, each linked to its experiment and marked with how hard it has been checked." />
     <meta property="og:image" content="https://crowgpt.org/og-card.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -54,14 +54,15 @@
       <section class="section subpage-lead" id="findings">
         <h1 class="credits-title">What the recordings have shown</h1>
         <p class="section-lede">
-          I cannot tell you what any caw means yet. What I can show is a short list of
-          things that turn out to be <strong>regular</strong> about how crows call,
-          each one measured in recordings and each marked with how hard it has been
-          checked.
+          I cannot tell you what any caw means yet. What I can show is a list of
+          things that turn out to be <strong>regular</strong> about how crows and
+          other corvids call, each one measured in recordings, linked to the
+          experiment behind it, and marked with how hard it has been checked.
         </p>
         <p class="section-lede">
           The first two have been checked more than once and held. The rest were
-          measured once, or rest on a handful of recordings. Read them in that order.
+          measured once, rest on published study recordings, or come from a handful
+          of clips. Read them in that order.
         </p>
 
         <figure class="accent-window finding-window" id="finding-board">
@@ -69,7 +70,7 @@
             <span class="accent-wire" aria-hidden="true"></span>
             <span class="accent-sky-title">What a caw seems to carry</span>
             <span class="accent-sky-sub"
-              >American and Hooded Crows · archive recordings, and a few of my own</span
+              >Crows and other corvids · archive recordings, published studies, and a few of my own</span
             >
           </figcaption>
           <div class="accent-ground">
@@ -90,7 +91,14 @@
               <ul class="finding-rows">
                 <li class="finding-row" data-kind="place">
                   <span class="finding-kind">Where it is from</span>
-                  <a class="finding-name" href="#accents">Western crows call lower</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#accents">Western crows call lower</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0326-do-neighbours-sound-alike" target="_blank" rel="noopener" aria-label="Experiment 0326 on GitHub">0326</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0331-regional-voices" target="_blank" rel="noopener" aria-label="Experiment 0331 on GitHub">0331</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0345-regional-raspiness" target="_blank" rel="noopener" aria-label="Experiment 0345 on GitHub">0345</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     About <strong>{{accent.gap}} semitones</strong> below eastern crows. Three
                     smaller patches differ too, and the Northwest coast has the roughest
@@ -99,7 +107,14 @@
                 </li>
                 <li class="finding-row" data-kind="rhythm">
                   <span class="finding-kind">Rhythm</span>
-                  <a class="finding-name" href="#slowing">Caws slow down within a run</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#slowing">Caws slow down within a run</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0141-caw-timing" target="_blank" rel="noopener" aria-label="Experiment 0141 on GitHub">0141</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0172-rhythm-direction" target="_blank" rel="noopener" aria-label="Experiment 0172 on GitHub">0172</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0347-do-caws-slow-by-a-second-detector" target="_blank" rel="noopener" aria-label="Experiment 0347 on GitHub">0347</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     A run starts fast and the gaps stretch. The last gap is the longer one
                     in <strong>{{finding.slow.share}}</strong> of runs by one call finder
@@ -115,13 +130,33 @@
                 Leads
               </p>
               <p class="finding-tier-note">
-                Measured with controls. Not yet repeated, or repeated with a catch that
-                could explain it.
+                Measured with controls. Not yet repeated, repeated with a catch that
+                could explain it, or measured on published study recordings.
               </p>
               <ul class="finding-rows">
+                <li class="finding-row" data-kind="place">
+                  <span class="finding-kind">Where it is from</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#region-gen">A region token steers generated caws</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0624-can-the-codec-carry-a-region" target="_blank" rel="noopener" aria-label="Experiment 0624 on GitHub">0624</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0625-region-token" target="_blank" rel="noopener" aria-label="Experiment 0625 on GitHub">0625</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    With the microphone fixed, a region prefix steered generated caws to
+                    <strong>{{finding.region.gen}}</strong> West-or-East accuracy across
+                    <strong>{{finding.region.draws}}</strong> fresh draws.
+                  </span>
+                </li>
                 <li class="finding-row" data-kind="voice">
                   <span class="finding-kind">Whose voice</span>
-                  <a class="finding-name" href="#voice">A crow has a voice of its own</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#voice">A crow has a voice of its own</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0180-unseen-named-calls" target="_blank" rel="noopener" aria-label="Experiment 0180 on GitHub">0180</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     Two Hooded Crow partners were told apart on days the model had never
                     heard, in
@@ -129,26 +164,132 @@
                     recordings.
                   </span>
                 </li>
-                <li class="finding-row" data-kind="call">
-                  <span class="finding-kind">Kind of call</span>
-                  <a class="finding-name" href="#rattle">The rattle is its own call</a>
+                <li class="finding-row" data-kind="voice">
+                  <span class="finding-kind">Whose voice</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#tag-burst">A low vibration spikes as a crow starts to call</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0508-a-crow-on-two-clocks" target="_blank" rel="noopener" aria-label="Experiment 0508 on GitHub">0508</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0514-a-burst-or-a-cut" target="_blank" rel="noopener" aria-label="Experiment 0514 on GitHub">0514</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
-                    A rattle finder trained on American Crows picked out Hooded Crow
-                    rattles <strong>{{finding.rattle.share}}</strong> of the time.
+                    On published backpack-tag recordings of wild Carrion Crows, 12–23&nbsp;Hz
+                    energy rose <strong>{{finding.tag.rise}}</strong> right at call onset
+                    (<strong>{{finding.tag.unseen}}</strong> on unseen tags).
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="voice">
+                  <span class="finding-kind">Whose voice</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#jackdaw-voice">75&nbsp;ms separates male jackdaws</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0446-same-length-voices" target="_blank" rel="noopener" aria-label="Experiment 0446 on GitHub">0446</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    Hearing only the first 75&nbsp;ms of length-matched calls told two male
+                    jackdaws apart <strong>{{finding.jackdaw.voice}}</strong> of the time.
                   </span>
                 </li>
                 <li class="finding-row" data-kind="call">
                   <span class="finding-kind">Kind of call</span>
-                  <a class="finding-name" href="#begging">Begging sounds like begging</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#rattle">The rattle is its own call</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0213-rattle-transfer" target="_blank" rel="noopener" aria-label="Experiment 0213 on GitHub">0213</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0227-rattle-endings" target="_blank" rel="noopener" aria-label="Experiment 0227 on GitHub">0227</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0249-beyond-regular-rattles" target="_blank" rel="noopener" aria-label="Experiment 0249 on GitHub">0249</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    A rattle finder trained on American Crows picked out Hooded Crow
+                    rattles <strong>{{finding.rattle.share}}</strong> of the time, while the
+                    falling suffix appeared only in Hooded Crows.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="rhythm">
+                  <span class="finding-kind">Rhythm</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#rattle-slow">Rattles slow down too</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0216-fast-clock" target="_blank" rel="noopener" aria-label="Experiment 0216 on GitHub">0216</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0221-what-the-model-hears" target="_blank" rel="noopener" aria-label="Experiment 0221 on GitHub">0221</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    Inside a single Hooded Crow rattle, pulse gaps stretched from
+                    <strong>{{finding.rattle.slow.start}} to {{finding.rattle.slow.end}}&nbsp;ms</strong>
+                    across <strong>{{finding.rattle.slow.dates}} of {{finding.rattle.slow.dates.of}}</strong>
+                    reserved dates.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#begging">Begging sounds like begging</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0142-begging-or-foraging" target="_blank" rel="noopener" aria-label="Experiment 0142 on GitHub">0142</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     A begging finder trained on American Crows ranked Hooded Crow begging
                     above foraging on
                     <strong>{{finding.beg.dates}} of {{finding.beg.dates.of}}</strong> days.
                   </span>
                 </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#begging-cue">Silent gestures and subharmonics find begging</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0243-learn-from-gestures" target="_blank" rel="noopener" aria-label="Experiment 0243 on GitHub">0243</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0254-between-harmonics" target="_blank" rel="noopener" aria-label="Experiment 0254 on GitHub">0254</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    A rule learned only from silent video displays ranked American Crow
+                    begging <strong>{{finding.beg.gesture}}</strong> within the same file,
+                    and energy between harmonics alone ranked it
+                    <strong>{{finding.beg.bands}}</strong>.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#contact">Contact calls stand apart from alarm</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0062-do-embeddings-rank-contact-calls" target="_blank" rel="noopener" aria-label="Experiment 0062 on GitHub">0062</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    Embeddings separated Hooded Crow contact calls from alarm calls
+                    <strong>{{finding.contact.share}}</strong> of the time, and
+                    <strong>{{finding.contact.one}}</strong> inside one recordist's files.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="call">
+                  <span class="finding-kind">Kind of call</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#magpie-threat">Magpie chatters run longer for ground predators</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0378-which-threat" target="_blank" rel="noopener" aria-label="Experiment 0378 on GitHub">0378</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    In a published wild Eurasian Magpie study, longer clear chatters
+                    favoured a ground predator over a hawk
+                    <strong>{{finding.magpie.threat}}</strong> of the time.
+                  </span>
+                </li>
                 <li class="finding-row" data-kind="rhythm">
                   <span class="finding-kind">Rhythm</span>
-                  <a class="finding-name" href="#fast-starts">Fast starts run longer</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#fast-starts">Fast starts run longer</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0149-stop-by-time-or-count" target="_blank" rel="noopener" aria-label="Experiment 0149 on GitHub">0149</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     Runs that open fast go on to a fourth caw
                     <strong>{{finding.open.fast}}</strong> of the time. Runs that open slowly
@@ -157,7 +298,12 @@
                 </li>
                 <li class="finding-row" data-kind="scene">
                   <span class="finding-kind">What is going on</span>
-                  <a class="finding-name" href="#crowd">One crow or several</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#crowd">One crow or several</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0112-does-crowgpt-hear-what-birdnet-misses" target="_blank" rel="noopener" aria-label="Experiment 0112 on GitHub">0112</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     A model put the clip with several crows above the clip with one about
                     <strong>{{finding.crowd.share}}</strong> of the time.
@@ -165,11 +311,76 @@
                 </li>
                 <li class="finding-row" data-kind="scene">
                   <span class="finding-kind">What is going on</span>
-                  <a class="finding-name" href="#flight">Flying or perched</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#flight">Flying or perched</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0327-fresh-witnesses" target="_blank" rel="noopener" aria-label="Experiment 0327 on GitHub">0327</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     A rule fixed in advance ranked a flying crow's recording above a perched
                     crow's <strong>{{finding.flight.share}}</strong> of the time. Distance
                     explains part of it.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#perched-predator">Perched-predator mobbing has its own cadence</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0125-perched-flying-nonpredator" target="_blank" rel="noopener" aria-label="Experiment 0125 on GitHub">0125</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0117-cross-corvus-predator-and-posture" target="_blank" rel="noopener" aria-label="Experiment 0117 on GitHub">0117</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    With crowd size removed, perched-predator mobbing separated from other
+                    adult calls <strong>{{finding.perched.embed}}</strong> on embeddings and
+                    <strong>{{finding.perched.cadence}}</strong> on bout cadence alone.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#rook-mates">Call timing points to a rook's mate</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0340-social-timing" target="_blank" rel="noopener" aria-label="Experiment 0340 on GitHub">0340</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0353-perch-neighbors" target="_blank" rel="noopener" aria-label="Experiment 0353 on GitHub">0353</a>
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0364-across-the-array" target="_blank" rel="noopener" aria-label="Experiment 0364 on GitHub">0364</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    In a published colony study, calling within a second ranked a rook's
+                    documented mate above same-sex rivals
+                    <strong>{{finding.rook.share}}</strong> of the time.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#jackdaw-food">Female jackdaw begging marks food visits</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0457-which-visit-had-food" target="_blank" rel="noopener" aria-label="Experiment 0457 on GitHub">0457</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    In published nestbox observations, female jackdaws begged longer on the
+                    visit with food sharing in
+                    <strong>{{finding.jackdaw.food}} of {{finding.jackdaw.food.of}}</strong>
+                    boxes.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#jay-raptor">Heard raptor responses transfer to seen raptors</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0371-seen-or-heard" target="_blank" rel="noopener" aria-label="Experiment 0371 on GitHub">0371</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    Trained on wild Steller's Jay calls to heard raptors, a rule picked out
+                    visible raptors at unseen sites
+                    <strong>{{finding.jay.raptor}}</strong> of the time.
                   </span>
                 </li>
               </ul>
@@ -181,12 +392,17 @@
                 Hints
               </p>
               <p class="finding-tier-note">
-                A handful of recordings. Worth chasing, not worth believing yet.
+                A handful of recordings or pairs. Worth chasing, not worth believing yet.
               </p>
               <ul class="finding-rows">
                 <li class="finding-row" data-kind="rhythm">
                   <span class="finding-kind">Rhythm</span>
-                  <a class="finding-name" href="#alarm">Alarm caws come faster</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#alarm">Alarm caws come faster</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0003-alarm-call-vs-call" target="_blank" rel="noopener" aria-label="Experiment 0003 on GitHub">0003</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     In two of my own recordings, alarm caws came
                     <strong>{{finding.alarm.fast}} seconds</strong> apart and ordinary caws
@@ -195,11 +411,45 @@
                 </li>
                 <li class="finding-row" data-kind="scene">
                   <span class="finding-kind">What is going on</span>
-                  <a class="finding-name" href="#pairs">In a pair, one bird answers fast</a>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#pairs">In a pair, one bird answers fast</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0262-repeatable-handoffs" target="_blank" rel="noopener" aria-label="Experiment 0262 on GitHub">0262</a>
+                    </span>
+                  </span>
                   <span class="finding-line">
                     Which Hooded Crow follows its partner quickly was guessed from other
                     days in
                     <strong>{{finding.pair.right}} of {{finding.pair.of}}</strong> switches.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#rank-absence">Subordinate crows call more when rank&nbsp;1 is away</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0437-three-crows" target="_blank" rel="noopener" aria-label="Experiment 0437 on GitHub">0437</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    In published removals of captive Large-billed Crows, subordinate calling
+                    rose more when the top bird left in
+                    <strong>{{finding.rank.wins}} of {{finding.rank.of}}</strong> paired
+                    months.
+                  </span>
+                </li>
+                <li class="finding-row" data-kind="scene">
+                  <span class="finding-kind">What is going on</span>
+                  <span class="finding-head">
+                    <a class="finding-name" href="#raven-audience">Ravens under attack call faster near kin</a>
+                    <span class="finding-exps">
+                      <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0439-raven-audience" target="_blank" rel="noopener" aria-label="Experiment 0439 on GitHub">0439</a>
+                    </span>
+                  </span>
+                  <span class="finding-line">
+                    In published Common Raven encounters, victims called faster with kin
+                    present in <strong>{{finding.raven.wins}} of {{finding.raven.of}}</strong>
+                    same-opponent comparisons.
                   </span>
                 </li>
               </ul>
@@ -208,9 +458,9 @@
             <div class="figure-foot">
               <p class="figure-note">
                 A call finder is a program that marks where each caw starts and stops. A
-                run is a string of caws with no long pause. Nobody has listened through
-                these by ear, and nothing here comes from watching how another crow
-                responds.
+                run is a string of caws with no long pause. Small numbered pills link to
+                each experiment folder on GitHub. Nothing here comes from watching how
+                a wild crow responds to synthetic audio.
               </p>
             </div>
           </div>
@@ -221,7 +471,17 @@
       <section class="section" id="holds">
         <h2>The two that hold up</h2>
 
-        <h3 class="subhead" id="accents">Western crows call lower</h3>
+        <h3 class="subhead finding-subhead" id="accents">
+          <span>Western crows call lower</span>
+          <span class="finding-exps">
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0326-do-neighbours-sound-alike" target="_blank" rel="noopener" aria-label="Experiment 0326 on GitHub">0326</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0331-regional-voices" target="_blank" rel="noopener" aria-label="Experiment 0331 on GitHub">0331</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0344-pitch-regions" target="_blank" rel="noopener" aria-label="Experiment 0344 on GitHub">0344</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0345-regional-raspiness" target="_blank" rel="noopener" aria-label="Experiment 0345 on GitHub">0345</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0349-fingerprint-regions" target="_blank" rel="noopener" aria-label="Experiment 0349 on GitHub">0349</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0623-one-dial-or-several" target="_blank" rel="noopener" aria-label="Experiment 0623 on GitHub">0623</a>
+          </span>
+        </h3>
         <p class="section-lede">
           Crows in California and the interior West caw about
           <strong>{{accent.gap}} semitones lower</strong> than crows east of the Great
@@ -241,7 +501,20 @@
           <a class="button" href="./accents.html">The map, and how it was checked</a>
         </p>
 
-        <h3 class="subhead" id="slowing">Caws slow down within a run</h3>
+        <h3 class="subhead finding-subhead" id="slowing">
+          <span>Caws slow down within a run</span>
+          <span class="finding-exps">
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0141-caw-timing" target="_blank" rel="noopener" aria-label="Experiment 0141 on GitHub">0141</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0145-where-do-calls-slow" target="_blank" rel="noopener" aria-label="Experiment 0145 on GitHub">0145</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0148-why-do-caws-slow" target="_blank" rel="noopener" aria-label="Experiment 0148 on GitHub">0148</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0162-tempo-reset" target="_blank" rel="noopener" aria-label="Experiment 0162 on GitHub">0162</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0171-slowing-across-species" target="_blank" rel="noopener" aria-label="Experiment 0171 on GitHub">0171</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0172-rhythm-direction" target="_blank" rel="noopener" aria-label="Experiment 0172 on GitHub">0172</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0257-first-and-last-notes" target="_blank" rel="noopener" aria-label="Experiment 0257 on GitHub">0257</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0260-cued-and-natural-timing" target="_blank" rel="noopener" aria-label="Experiment 0260 on GitHub">0260</a>
+            <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0347-do-caws-slow-by-a-second-detector" target="_blank" rel="noopener" aria-label="Experiment 0347 on GitHub">0347</a>
+          </span>
+        </h3>
         <p class="section-lede">
           A run is a string of caws with no long pause, the caw-caw-caw-caw from a
           rooftop. In recordings of American Crows a run starts fast and then the gaps
@@ -253,7 +526,10 @@
           A second call finder, written separately, gave
           <strong>{{finding.slow.again}}</strong> over {{finding.slow.again.runs}} runs
           from {{finding.slow.again.people}} recordists, and nearly the same figure in
-          each of two archives. An even pace would give half.
+          each of two archives. Dropping both the first and last calls, timing alone
+          still told forward from backward in
+          <strong>{{finding.slow.middle}}</strong> of {{finding.slow.middle.runs}}
+          American Crow runs. An even pace would give half.
         </p>
 
         <figure class="accent-window finding-window run-window" id="finding-run">
@@ -298,7 +574,12 @@
         </p>
         <p class="section-lede">
           Runs in {{finding.slow.species}} of {{finding.slow.species.of}} other crow and
-          raven species lean the same way.
+          raven species lean the same way. In manually timed solo runs of
+          {{finding.slow.captive.birds}} known captive Carrion and Hooded Crows, the
+          final gap averaged {{finding.slow.captive.ms}}&nbsp;ms longer
+          ({{finding.slow.captive.wins}} of {{finding.slow.captive.birds}} birds), and
+          in {{finding.slow.wild.runs}} manually timed wild runs it averaged
+          {{finding.slow.wild.ms}}&nbsp;ms longer.
         </p>
 
         <h3 class="subhead">What the slowing does not show</h3>
@@ -313,13 +594,14 @@
             left for an answer, or breath. Nothing here separates those.
           </li>
           <li>
-            <strong>That it is one bird.</strong> An archive recording rarely says how
-            many crows were calling, so some of these runs are two birds.
+            <strong>An independent audit.</strong> Known captive crows and manually
+            timed wild runs lean the same way, which eases the two-bird worry, but
+            unlike the accents neither those checks nor the archive slowing has had a
+            separate pass told to break it.
           </li>
           <li>
             <strong>That the archives are a fair sample.</strong> People choose what to
-            record and what to upload. Unlike the accents, this has not yet had a
-            separate pass told to break it.
+            record and what to upload.
           </li>
         </ul>
       </section>
@@ -327,14 +609,42 @@
       <section class="section" id="leads">
         <h2>Leads</h2>
         <p class="section-lede">
-          Each of these was measured once with controls, or twice with a catch. Each
-          card ends with the catch.
+          Each of these was measured once with controls, twice with a catch, or on
+          another study's published corvid records. Each card ends with the catch.
         </p>
         <dl class="split">
+          <div class="split-item finding-card" id="region-gen">
+            <dt>
+              <span class="split-status">Where it is from · {{finding.region.gen}}</span>
+              <span class="finding-card-head">
+                <span>A region token steers generated caws</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0624-can-the-codec-carry-a-region" target="_blank" rel="noopener" aria-label="Experiment 0624 on GitHub">0624</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0625-region-token" target="_blank" rel="noopener" aria-label="Experiment 0625 on GitHub">0625</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              Passing real American Crow calls through CrowGPT2's audio codec kept
+              {{finding.region.codec}} of West-versus-East accuracy. A generator trained
+              with a region prefix token and tested on {{finding.region.draws}} fresh
+              draws with the microphone fixed reached {{finding.region.gen}} balanced
+              accuracy on isolated caws: the independent judge voted West on
+              {{finding.region.west}} of West requests and {{finding.region.east}} of
+              East requests. Neither experiment has been audited, only a third of
+              requests yielded an isolated caw, quiet background shifted with region
+              too, and no human ear has judged it yet.
+            </dd>
+          </div>
           <div class="split-item finding-card" id="voice">
             <dt>
               <span class="split-status">Whose voice · {{finding.voice.right}} of {{finding.voice.of}}</span>
-              A crow has a voice of its own
+              <span class="finding-card-head">
+                <span>A crow has a voice of its own</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0180-unseen-named-calls" target="_blank" rel="noopener" aria-label="Experiment 0180 on GitHub">0180</a>
+                </span>
+              </span>
             </dt>
             <dd>
               One <a href="https://xeno-canto.org/">Xeno-canto</a> recordist knows their
@@ -346,26 +656,108 @@
               and telling apart crows nobody has named is still out of reach.
             </dd>
           </div>
+          <div class="split-item finding-card" id="tag-burst">
+            <dt>
+              <span class="split-status">Whose voice · +{{finding.tag.rise}} at onset</span>
+              <span class="finding-card-head">
+                <span>A low vibration spikes as a crow starts to call</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0508-a-crow-on-two-clocks" target="_blank" rel="noopener" aria-label="Experiment 0508 on GitHub">0508</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0513-two-hundred-examples" target="_blank" rel="noopener" aria-label="Experiment 0513 on GitHub">0513</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0514-a-burst-or-a-cut" target="_blank" rel="noopener" aria-label="Experiment 0514 on GitHub">0514</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In published backpack-tag recordings of wild Carrion Crows, lining up
+              sound and movement revealed a {{finding.tag.rise}} jump in 12–23&nbsp;Hz
+              energy right at estimated call onset across 200 clips, and
+              {{finding.tag.unseen}} on deployments unseen in the long recordings,
+              tracking onset rather than clip center. This comes from another study's
+              bird-borne hardware, and movement, breathing, wind or tag vibration
+              cannot be separated from the recording alone.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="jackdaw-voice">
+            <dt>
+              <span class="split-status">Whose voice · {{finding.jackdaw.voice}}</span>
+              <span class="finding-card-head">
+                <span>75&nbsp;ms separates male jackdaws</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0446-same-length-voices" target="_blank" rel="noopener" aria-label="Experiment 0446 on GitHub">0446</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In a published set of Eurasian Jackdaw contact calls, hearing only the
+              first 75&nbsp;ms of a query and two reference calls matched within
+              5&nbsp;ms in length told two males apart {{finding.jackdaw.voice}} of the
+              time, where duration alone sat near chance. This rests on six captive
+              males from one study, and recording groups are not confirmed to be
+              separate days.
+            </dd>
+          </div>
           <div class="split-item finding-card" id="rattle">
             <dt>
               <span class="split-status">Kind of call · {{finding.rattle.share}}</span>
-              The rattle is its own call
+              <span class="finding-card-head">
+                <span>The rattle is its own call</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0213-rattle-transfer" target="_blank" rel="noopener" aria-label="Experiment 0213 on GitHub">0213</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0215-finding-the-suffix" target="_blank" rel="noopener" aria-label="Experiment 0215 on GitHub">0215</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0227-rattle-endings" target="_blank" rel="noopener" aria-label="Experiment 0227 on GitHub">0227</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0249-beyond-regular-rattles" target="_blank" rel="noopener" aria-label="Experiment 0249 on GitHub">0249</a>
+                </span>
+              </span>
             </dt>
             <dd>
               The rattle is a dry burst of clicks, nothing like a caw. A finder trained
               only on American Crow rattles picked the Hooded Crow recording described as
               holding one {{finding.rattle.share}} of the time, against recordings
-              matched on date, place, recorder and length. A short falling note came
-              straight after in {{finding.rattle.fall}} of {{finding.rattle.fall.of}}
-              rattles, and two rattles in one recording clicked at nearly the same rate
-              in {{finding.rattle.pulse}} of {{finding.rattle.pulse.of}}. Finding a call
-              is not knowing what it is for.
+              matched on date, place, recorder and length. Two rattles in one recording
+              clicked at nearly the same rate in {{finding.rattle.pulse}} of
+              {{finding.rattle.pulse.of}}. A short falling glide came straight after in
+              {{finding.rattle.fall}} of {{finding.rattle.fall.of}} Hooded Crow rattles
+              ({{finding.rattle.glide.hooded}} of {{finding.rattle.glide.hooded.of}} by
+              a template-free pitch tracker), against {{finding.rattle.glide.american}}
+              of {{finding.rattle.glide.american.of}} clear American Crow archive
+              rattles — a species difference in rattle endings. Finding a call is not
+              knowing what it is for.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="rattle-slow">
+            <dt>
+              <span class="split-status">Rhythm · {{finding.rattle.slow.start}} → {{finding.rattle.slow.end}}&nbsp;ms</span>
+              <span class="finding-card-head">
+                <span>Rattles slow down too</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0216-fast-clock" target="_blank" rel="noopener" aria-label="Experiment 0216 on GitHub">0216</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0217-after-the-coo" target="_blank" rel="noopener" aria-label="Experiment 0217 on GitHub">0217</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0221-what-the-model-hears" target="_blank" rel="noopener" aria-label="Experiment 0221 on GitHub">0221</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              Inside single Hooded Crow rattles of ten or more pulses, with the edge
+              gaps dropped, the spacing between clicks stretched from
+              {{finding.rattle.slow.start}} to {{finding.rattle.slow.end}}&nbsp;ms on
+              {{finding.rattle.slow.dates}} of {{finding.rattle.slow.dates.of}} reserved
+              dates — the same slowing pattern as a run of caws, ten times faster.
+              Reversing the audio reversed the drift, and matched constant-rate pulses
+              gave zero. All 32 reserved dates also favoured natural spacing over
+              irregular edits. This comes from a narrow set of clean Hooded Crow trains
+              from a few birds, and has not yet been tested on American Crow rattles.
             </dd>
           </div>
           <div class="split-item finding-card" id="begging">
             <dt>
               <span class="split-status">Kind of call · {{finding.beg.dates}} of {{finding.beg.dates.of}} days</span>
-              Begging sounds like begging
+              <span class="finding-card-head">
+                <span>Begging sounds like begging</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0142-begging-or-foraging" target="_blank" rel="noopener" aria-label="Experiment 0142 on GitHub">0142</a>
+                </span>
+              </span>
             </dt>
             <dd>
               A begging finder trained on American Crows was pointed at one recordist's
@@ -375,10 +767,76 @@
               and it says nothing about whether the begging worked.
             </dd>
           </div>
+          <div class="split-item finding-card" id="begging-cue">
+            <dt>
+              <span class="split-status">Kind of call · {{finding.beg.gesture}} / {{finding.beg.bands}}</span>
+              <span class="finding-card-head">
+                <span>Silent gestures and subharmonics find begging</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0243-learn-from-gestures" target="_blank" rel="noopener" aria-label="Experiment 0243 on GitHub">0243</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0254-between-harmonics" target="_blank" rel="noopener" aria-label="Experiment 0254 on GitHub">0254</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0255-visible-call-change" target="_blank" rel="noopener" aria-label="Experiment 0255 on GitHub">0255</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              A single direction learned purely from silent video marks of wing-flutter
+              and gaping displays — with no human sound labels at all — ranked
+              hand-labelled American Crow begging above other calls in the same
+              recording {{finding.beg.gesture}} of the time. Separately, a plain
+              acoustic measure of energy between the main harmonics (half-multiples of
+              pitch, no machine learning) ranked begging {{finding.beg.bands}} within
+              the same file across {{finding.beg.bands.wins}} of {{finding.beg.bands.of}}
+              recordists. Training the gesture rule only on loudness-matched pairs lost
+              its skill, and human labels can themselves respond to the same rough sound.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="contact">
+            <dt>
+              <span class="split-status">Kind of call · {{finding.contact.share}}</span>
+              <span class="finding-card-head">
+                <span>Contact calls stand apart from alarm</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0062-do-embeddings-rank-contact-calls" target="_blank" rel="noopener" aria-label="Experiment 0062 on GitHub">0062</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In recording-grouped tests on Xeno-canto Hooded Crows, BirdNET embeddings
+              ranked contact calls above alarm calls {{finding.contact.share}} of the
+              time, rising to {{finding.contact.one}} inside a single recordist's own
+              recordings so microphone differences cannot explain it. Every Hooded Crow
+              contact recording came from that one recordist, begging and song were not
+              in the test, and it has not yet been verified on American Crows.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="magpie-threat">
+            <dt>
+              <span class="split-status">Kind of call · {{finding.magpie.threat}}</span>
+              <span class="finding-card-head">
+                <span>Magpie chatters run longer for ground predators</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0378-which-threat" target="_blank" rel="noopener" aria-label="Experiment 0378 on GitHub">0378</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In a published field study of wild Eurasian Magpies shown predator models,
+              longer clear chatters favoured a ground predator over a sparrowhawk
+              {{finding.magpie.threat}} of the time across 46 trials with a measurable
+              call. Call count alone reached almost the same figure on those trials, so
+              whether duration adds anything beyond count remains unresolved.
+            </dd>
+          </div>
           <div class="split-item finding-card" id="fast-starts">
             <dt>
               <span class="split-status">Rhythm · {{finding.open.fast}} against {{finding.open.slow}}</span>
-              Fast starts run longer
+              <span class="finding-card-head">
+                <span>Fast starts run longer</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0149-stop-by-time-or-count" target="_blank" rel="noopener" aria-label="Experiment 0149 on GitHub">0149</a>
+                </span>
+              </span>
             </dt>
             <dd>
               Among runs that reached three caws, those that opened under 0.4 seconds
@@ -392,7 +850,12 @@
           <div class="split-item finding-card" id="crowd">
             <dt>
               <span class="split-status">What is going on · {{finding.crowd.share}}</span>
-              One crow or several
+              <span class="finding-card-head">
+                <span>One crow or several</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0112-does-crowgpt-hear-what-birdnet-misses" target="_blank" rel="noopener" aria-label="Experiment 0112 on GitHub">0112</a>
+                </span>
+              </span>
             </dt>
             <dd>
               On clips somebody labelled by hand, a model put the clip with several crows
@@ -405,7 +868,12 @@
           <div class="split-item finding-card" id="flight">
             <dt>
               <span class="split-status">What is going on · {{finding.flight.share}}</span>
-              Flying or perched
+              <span class="finding-card-head">
+                <span>Flying or perched</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0327-fresh-witnesses" target="_blank" rel="noopener" aria-label="Experiment 0327 on GitHub">0327</a>
+                </span>
+              </span>
             </dt>
             <dd>
               A rule was fixed in advance and then shown recordings it had never met,
@@ -417,6 +885,87 @@
               flight is not shown.
             </dd>
           </div>
+          <div class="split-item finding-card" id="perched-predator">
+            <dt>
+              <span class="split-status">What is going on · {{finding.perched.embed}} / {{finding.perched.cadence}}</span>
+              <span class="finding-card-head">
+                <span>Perched-predator mobbing has its own cadence</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0125-perched-flying-nonpredator" target="_blank" rel="noopener" aria-label="Experiment 0125 on GitHub">0125</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0117-cross-corvus-predator-and-posture" target="_blank" rel="noopener" aria-label="Experiment 0117 on GitHub">0117</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0123-fixed-cam-posture-and-transitions" target="_blank" rel="noopener" aria-label="Experiment 0123 on GitHub">0123</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              Even after regressing out crowd size, archive recordings of crows mobbing
+              a perched predator separated from adult non-predator calls
+              {{finding.perched.embed}} of the time on embeddings and
+              {{finding.perched.cadence}} on channel-blind bout cadence alone, without
+              any spectral envelope. In handheld videos, however, crow-free background
+              alone carried a strong posture leak, and fixed-camera transitions still
+              rest on only five clips.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="rook-mates">
+            <dt>
+              <span class="split-status">What is going on · {{finding.rook.share}}</span>
+              <span class="finding-card-head">
+                <span>Call timing points to a rook's mate</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0340-social-timing" target="_blank" rel="noopener" aria-label="Experiment 0340 on GitHub">0340</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0353-perch-neighbors" target="_blank" rel="noopener" aria-label="Experiment 0353 on GitHub">0353</a>
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0364-across-the-array" target="_blank" rel="noopener" aria-label="Experiment 0364 on GitHub">0364</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              Across 10,621 named calls from 22 captive rooks in a published study,
+              calling within one second ranked a bird's documented mate above same-sex
+              rivals {{finding.rook.share}} of the time, and ahead of non-mate perch
+              neighbours {{finding.rook.neighbors}} of the time. A follow-up using
+              microphone arrival times showed that physically sitting near each other
+              explains part of the excess, and caller identity had to be known in
+              advance.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="jackdaw-food">
+            <dt>
+              <span class="split-status">What is going on · {{finding.jackdaw.food}} of {{finding.jackdaw.food.of}} boxes</span>
+              <span class="finding-card-head">
+                <span>Female jackdaw begging marks food visits</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0457-which-visit-had-food" target="_blank" rel="noopener" aria-label="Experiment 0457 on GitHub">0457</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In published wild Eurasian Jackdaw nestbox records, a female spent more
+              seconds begging on the visit where her partner shared food than on the
+              paired visit without food in {{finding.jackdaw.food}} of
+              {{finding.jackdaw.food.of}} boxes, with the last box tied. Observers could
+              see the feeding and the tables do not order calls before or after the
+              transfer, so this shows association rather than cause.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="jay-raptor">
+            <dt>
+              <span class="split-status">What is going on · {{finding.jay.raptor}}</span>
+              <span class="finding-card-head">
+                <span>Heard raptor responses transfer to seen raptors</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0371-seen-or-heard" target="_blank" rel="noopener" aria-label="Experiment 0371 on GitHub">0371</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              Using published wild Steller's Jay call counts, a rule trained on how
+              flocks answered heard raptor playbacks ranked responses to visible raptor
+              models above a comparison bird {{finding.jay.raptor}} of the time across
+              eight unseen sites. The same rule failed to tell individual raptor species
+              apart, and uses flock-level totals rather than raw audio.
+            </dd>
+          </div>
         </dl>
       </section>
 
@@ -426,7 +975,12 @@
           <div class="split-item finding-card" id="alarm">
             <dt>
               <span class="split-status">Rhythm · two recordings</span>
-              Alarm caws come faster
+              <span class="finding-card-head">
+                <span>Alarm caws come faster</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0003-alarm-call-vs-call" target="_blank" rel="noopener" aria-label="Experiment 0003 on GitHub">0003</a>
+                </span>
+              </span>
             </dt>
             <dd>
               In one of my own recordings, which the classifier heard as alarm calls,
@@ -440,7 +994,12 @@
           <div class="split-item finding-card" id="pairs">
             <dt>
               <span class="split-status">What is going on · {{finding.pair.right}} of {{finding.pair.of}}</span>
-              In a pair, one bird answers fast
+              <span class="finding-card-head">
+                <span>In a pair, one bird answers fast</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0262-repeatable-handoffs" target="_blank" rel="noopener" aria-label="Experiment 0262 on GitHub">0262</a>
+                </span>
+              </span>
             </dt>
             <dd>
               Among the same named Hooded Crows, some pairs have a bird that tends to
@@ -449,6 +1008,43 @@
               switches. Guessing from earlier days only, as a forecast would have to, it
               was {{finding.pair.earlier}} of {{finding.pair.earlier.of}}. It rests on a
               few pairs.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="rank-absence">
+            <dt>
+              <span class="split-status">What is going on · {{finding.rank.wins}} of {{finding.rank.of}} paired months</span>
+              <span class="finding-card-head">
+                <span>Subordinate crows call more when rank&nbsp;1 is away</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0437-three-crows" target="_blank" rel="noopener" aria-label="Experiment 0437 on GitHub">0437</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In published removal trials of two captive Large-billed Crow flocks, the
+              three birds left in both conditions called more when the top-ranked bird
+              was removed than when rank&nbsp;3 was removed in {{finding.rank.wins}} of
+              {{finding.rank.of}} paired months. That rests on two captive flocks and
+              six contributing birds, and says nothing about what the calls mean.
+            </dd>
+          </div>
+          <div class="split-item finding-card" id="raven-audience">
+            <dt>
+              <span class="split-status">What is going on · {{finding.raven.wins}} of {{finding.raven.of}} comparisons</span>
+              <span class="finding-card-head">
+                <span>Ravens under attack call faster near kin</span>
+                <span class="finding-exps">
+                  <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0439-raven-audience" target="_blank" rel="noopener" aria-label="Experiment 0439 on GitHub">0439</a>
+                </span>
+              </span>
+            </dt>
+            <dd>
+              In published Common Raven conflict records, a victim's defensive call rate
+              was faster when its own kin were present and the aggressor's partner was
+              absent in all {{finding.raven.wins}} of {{finding.raven.of}} comparisons
+              of the same two opponents. Only six eligible pairs contributed, the
+              dataset gives rates without raw audio, and rate alone cannot separate call
+              count from encounter duration.
             </dd>
           </div>
         </dl>
@@ -465,40 +1061,63 @@
             <strong>A call that means food.</strong> Every sign of one went away once the
             number of crows, the distance to the microphone and the background were
             accounted for.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0127-food-here-call" target="_blank" rel="noopener" aria-label="Experiment 0127 on GitHub">0127</a>
+            </span>
           </li>
           <li>
             <strong>A call that brings another crow.</strong> In videos of crows, no
             call was reliably followed by another crow arriving.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0126-video-summon-call" target="_blank" rel="noopener" aria-label="Experiment 0126 on GitHub">0126</a>
+            </span>
           </li>
           <li>
             <strong>A name for a predator.</strong> Owl and hawk recordings differ, but
             the difference weakens once perched birds are compared with perched birds.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0104-does-owl-vs-hawk-survive-perched" target="_blank" rel="noopener" aria-label="Experiment 0104 on GitHub">0104</a>
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0122-confirmatory-posture-and-transitions" target="_blank" rel="noopener" aria-label="Experiment 0122 on GitHub">0122</a>
+            </span>
           </li>
           <li>
             <strong>Other crows reacting.</strong> Crows in view did not visibly move
             more after a call, in a test too blunt to see an ordinary reaction.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0320-do-listeners-react" target="_blank" rel="noopener" aria-label="Experiment 0320 on GitHub">0320</a>
+            </span>
           </li>
           <li>
             <strong>Other birds going quiet.</strong> Songbirds sang as much in the
             seconds after crows called as in the seconds before.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0322-do-other-birds-go-quiet" target="_blank" rel="noopener" aria-label="Experiment 0322 on GitHub">0322</a>
+            </span>
           </li>
           <li>
             <strong>Counting.</strong> Nothing shows a crow choosing how many caws to
             give before it starts.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0149-stop-by-time-or-count" target="_blank" rel="noopener" aria-label="Experiment 0149 on GitHub">0149</a>
+            </span>
           </li>
           <li>
             <strong>Partners matching tempo.</strong> A replying crow's pace was no closer
             to its partner's than replies from other days were.
+            <span class="finding-exps">
+              <a class="finding-exp" href="https://github.com/benfaerber/crowgpt/tree/master/experiments/0159-matching-the-partner" target="_blank" rel="noopener" aria-label="Experiment 0159 on GitHub">0159</a>
+            </span>
           </li>
         </ul>
 
         <h3 class="subhead">How to read all of this</h3>
         <p class="section-lede">
           Nearly everything above comes from recordings other people made for other
-          reasons, read by programs. They are regularities, the things a translator
-          would have to get right before it could say anything. None of them is a
-          meaning. The next step for each is the same: a second pass told to break it,
-          and then crows I can watch while they call.
+          reasons, or published corvid studies re-checked by program. They are
+          regularities, the things a translator would have to get right before it
+          could say anything. None of them is a meaning. The next step for each is
+          the same: a second pass told to break it, and then crows I can watch while
+          they call.
         </p>
       </section>
       <section class="section section-cta subpage-next">

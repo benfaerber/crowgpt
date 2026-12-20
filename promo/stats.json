@@ -1259,6 +1259,252 @@
       "text": "190",
       "about": "Milliseconds into the Salt Lake City clip at which its first caw starts, so the drawn run keeps time with the sound",
       "source": "measured by promo/tools/check_findings.py on promo/src/assets/calls/call.mp3; checked by tools/check_findings.py"
+    },
+    "finding.slow.middle": {
+      "value": 70,
+      "text": "70%",
+      "about": "How often timing alone tells forward from backward in American Crow runs after dropping both the first and last calls",
+      "source": "experiments/0172-rhythm-direction/results.json · test_trim, species, american-crow, accuracy (0.699, 0.657 to 0.742); checked by tools/check_findings.py"
+    },
+    "finding.slow.middle.runs": {
+      "value": 1055,
+      "text": "1,055",
+      "about": "American Crow test runs of six or more calls in that edge-dropped timing check",
+      "source": "experiments/0172-rhythm-direction/results.json · test_trim, runs; checked by tools/check_findings.py"
+    },
+    "finding.slow.captive.ms": {
+      "value": 29,
+      "text": "29",
+      "about": "Average milliseconds by which the final interval exceeded the opening interval in manually timed solo runs of known captive crows",
+      "source": "experiments/0257-first-and-last-notes/results.json · primary, slow, mean (+28.8 ms, 2,269 runs); checked by tools/check_findings.py"
+    },
+    "finding.slow.captive.wins": {
+      "value": 24,
+      "text": "24",
+      "about": "Known captive crows whose average interval change was positive",
+      "source": "experiments/0257-first-and-last-notes/results.json · primary, slow, wins; checked by tools/check_findings.py"
+    },
+    "finding.slow.captive.birds": {
+      "value": 30,
+      "text": "30",
+      "about": "Known captive crows in that check",
+      "source": "experiments/0257-first-and-last-notes/results.json · primary, birds; checked by tools/check_findings.py"
+    },
+    "finding.slow.wild.ms": {
+      "value": 51,
+      "text": "51",
+      "about": "Average milliseconds by which the final interval exceeded the opening interval in manually timed wild crow runs",
+      "source": "experiments/0260-cued-and-natural-timing/results.json · primary, slow, mean (+50.6 ms); checked by tools/check_findings.py"
+    },
+    "finding.slow.wild.runs": {
+      "value": 588,
+      "text": "588",
+      "about": "Manually timed wild crow runs in that check",
+      "source": "experiments/0260-cued-and-natural-timing/results.json · primary, sequences; checked by tools/check_findings.py"
+    },
+    "finding.rattle.glide.hooded": {
+      "value": 26,
+      "text": "26",
+      "about": "Reserved Hooded Crow rattles followed by a falling pitch glide with no template search",
+      "source": "experiments/0227-rattle-endings/results.json · test, main, fall, after (1 before); checked by tools/check_findings.py"
+    },
+    "finding.rattle.glide.hooded.of": {
+      "value": 41,
+      "text": "41",
+      "about": "Reserved Hooded Crow rattles in that template-free pitch check",
+      "source": "experiments/0227-rattle-endings/results.json · test, main, pairs; checked by tools/check_findings.py"
+    },
+    "finding.rattle.glide.american": {
+      "value": 0,
+      "text": "0",
+      "about": "Clear American Crow archive rattles followed by the same falling pitch glide",
+      "source": "experiments/0227-rattle-endings/results.json · archive, main, fall, after (2 of 42 in hand-labelled clips); checked by tools/check_findings.py"
+    },
+    "finding.rattle.glide.american.of": {
+      "value": 55,
+      "text": "55",
+      "about": "Clear American Crow archive rattles checked for that falling glide",
+      "source": "experiments/0227-rattle-endings/results.json · archive, main, pairs; checked by tools/check_findings.py"
+    },
+    "finding.rattle.slow.start": {
+      "value": 64,
+      "text": "64",
+      "about": "Average early interior pulse spacing inside a single Hooded Crow rattle, in milliseconds",
+      "source": "experiments/0216-fast-clock/results.json · 1, peak, primary, mean[1] (63.98 ms); checked by tools/check_findings.py"
+    },
+    "finding.rattle.slow.end": {
+      "value": 67,
+      "text": "67",
+      "about": "Average late interior pulse spacing inside a single Hooded Crow rattle, in milliseconds",
+      "source": "experiments/0216-fast-clock/results.json · 1, peak, primary, mean[0] (67.15 ms); checked by tools/check_findings.py"
+    },
+    "finding.rattle.slow.dates": {
+      "value": 24,
+      "text": "24",
+      "about": "Reserved dates on which Hooded Crow rattle pulses slowed inside the burst",
+      "source": "experiments/0216-fast-clock/results.json · 1, peak, primary, positive; checked by tools/check_findings.py"
+    },
+    "finding.rattle.slow.dates.of": {
+      "value": 30,
+      "text": "30",
+      "about": "Reserved dates in that interior rattle-slowing test",
+      "source": "experiments/0216-fast-clock/results.json · 1, peak, primary, days; checked by tools/check_findings.py"
+    },
+    "finding.beg.gesture": {
+      "value": 81,
+      "text": "81%",
+      "about": "Within-file ranking of human-labelled American Crow begging calls using a direction learned solely from silent video begging displays",
+      "source": "experiments/0243-learn-from-gestures/results.json · primary, display, rank (0.809, 15 recordists); checked by tools/check_findings.py"
+    },
+    "finding.beg.bands": {
+      "value": 70,
+      "text": "70%",
+      "about": "Within-file ranking of human-labelled American Crow begging calls using an explicit four-band measure of energy between main harmonics",
+      "source": "experiments/0254-between-harmonics/results.json · primary, strong, rank (0.701); checked by tools/check_findings.py"
+    },
+    "finding.beg.bands.wins": {
+      "value": 11,
+      "text": "11",
+      "about": "Recordists whose files favoured the between-harmonics begging measure",
+      "source": "experiments/0254-between-harmonics/results.json · primary, strong, win; checked by tools/check_findings.py"
+    },
+    "finding.beg.bands.of": {
+      "value": 15,
+      "text": "15",
+      "about": "Recordists with mixed begging and other calls in that check",
+      "source": "experiments/0254-between-harmonics/results.json · primary, strong, stats, n; checked by tools/check_findings.py"
+    },
+    "finding.contact.share": {
+      "value": 97,
+      "text": "97%",
+      "about": "Recording-grouped AUC separating Hooded Crow contact calls from alarm calls in BirdNET embeddings",
+      "source": "experiments/0062-do-embeddings-rank-contact-calls/results.json · auc_by_species, Hooded Crow (0.970); checked by tools/check_findings.py"
+    },
+    "finding.contact.one": {
+      "value": 98,
+      "text": "98%",
+      "about": "The same Hooded Crow contact-versus-alarm separation inside one recordist's recordings alone",
+      "source": "experiments/0062-do-embeddings-rank-contact-calls/results.json · recordist_control, Hooded Crow, auc (0.983); checked by tools/check_findings.py"
+    },
+    "finding.perched.embed": {
+      "value": 82,
+      "text": "82%",
+      "about": "Crowd-controlled AUC separating perched-predator mobbing from ordinary adult calls in Perch embeddings",
+      "source": "experiments/0125-perched-flying-nonpredator/results.json · primary3_three_way_archive, s1_perch_3way_and_pairs, perched_predator_vs_non_predator_adult, crowd_residualised, auc (0.816); checked by tools/check_findings.py"
+    },
+    "finding.perched.cadence": {
+      "value": 83,
+      "text": "83%",
+      "about": "Crowd-controlled AUC for the same perched-predator separation using bout cadence and timing features alone, with no spectral envelope",
+      "source": "experiments/0125-perched-flying-nonpredator/results.json · primary3_three_way_archive, s4_bout_syntax_28d, perched_predator_vs_non_predator_adult, crowd_residualised, auc (0.828); checked by tools/check_findings.py"
+    },
+    "finding.region.codec": {
+      "value": 82,
+      "text": "82%",
+      "about": "West-versus-East accuracy after real American Crow calls pass through CrowGPT2's audio codec",
+      "source": "experiments/0624-can-the-codec-carry-a-region/results.json · gate, verdict, codec (0.820 against 0.841 untouched); checked by tools/check_findings.py"
+    },
+    "finding.region.gen": {
+      "value": 80,
+      "text": "80%",
+      "about": "West-versus-East balanced accuracy on isolated caws generated with a region prefix token and microphone fixed",
+      "source": "experiments/0625-region-token/replication/results.json · calls, balanced[0] (0.797); checked by tools/check_findings.py"
+    },
+    "finding.region.west": {
+      "value": 77,
+      "text": "77%",
+      "about": "Share of scorable West requests that the independent regional judge voted West",
+      "source": "experiments/0625-region-token/replication/results.json · calls, west[0] (0.766); checked by tools/check_findings.py"
+    },
+    "finding.region.east": {
+      "value": 17,
+      "text": "17%",
+      "about": "Share of scorable East requests that the independent regional judge voted West",
+      "source": "experiments/0625-region-token/replication/results.json · calls, east[0] (0.172); checked by tools/check_findings.py"
+    },
+    "finding.region.draws": {
+      "value": 57344,
+      "text": "57,344",
+      "about": "Fresh matched generation requests in the region-token replication",
+      "source": "experiments/0625-region-token/replication/results.json · draws; checked by tools/check_findings.py"
+    },
+    "finding.tag.rise": {
+      "value": 41,
+      "text": "41%",
+      "about": "Average rise in 12–23 Hz energy at call onset over flanking audio across 200 published bird-borne wild Carrion Crow clips",
+      "source": "experiments/0514-a-burst-or-a-cut/results.json · all, ratios, full (1.412x); checked by tools/check_findings.py"
+    },
+    "finding.tag.unseen": {
+      "value": 45,
+      "text": "45%",
+      "about": "The same 12–23 Hz onset rise restricted to deployments never seen in the long recordings",
+      "source": "experiments/0514-a-burst-or-a-cut/results.json · other, ratios, full (1.453x); checked by tools/check_findings.py"
+    },
+    "finding.rook.share": {
+      "value": 97,
+      "text": "97%",
+      "about": "How often calling within one second ranked a captive rook's documented mate above same-sex rivals in a published colony dataset",
+      "source": "experiments/0340-social-timing/results.json · primary, score, first_second (0.974); checked by tools/check_findings.py"
+    },
+    "finding.rook.neighbors": {
+      "value": 92,
+      "text": "92%",
+      "about": "How often that one-second timing score beat non-mate perch neighbours in Colony A",
+      "source": "experiments/0353-perch-neighbors/results.json · mate, rank[0] (0.923); checked by tools/check_findings.py"
+    },
+    "finding.jackdaw.voice": {
+      "value": 73,
+      "text": "73%",
+      "about": "Two-way male jackdaw voice accuracy from only the first 75 ms of length-matched calls in a published dataset",
+      "source": "experiments/0446-same-length-voices/results.json · forward, 5, results, start, score (0.732); checked by tools/check_findings.py"
+    },
+    "finding.jackdaw.food": {
+      "value": 17,
+      "text": "17",
+      "about": "Wild jackdaw nest boxes where the female spent more seconds begging on the visit with food sharing",
+      "source": "experiments/0457-which-visit-had-food/results.json · comparisons, all, beg_seconds, wins; checked by tools/check_findings.py"
+    },
+    "finding.jackdaw.food.of": {
+      "value": 18,
+      "text": "18",
+      "about": "Wild jackdaw nest boxes with a paired food and no-food visit in that published dataset",
+      "source": "experiments/0457-which-visit-had-food/results.json · comparisons, all, beg_seconds, n; checked by tools/check_findings.py"
+    },
+    "finding.jay.raptor": {
+      "value": 89,
+      "text": "89%",
+      "about": "How often a rule trained on wild Steller's Jay responses to heard raptors ranked responses to seen raptors above a comparison bird at unseen sites",
+      "source": "experiments/0371-seen-or-heard/results.json · raptor, mean (0.885); checked by tools/check_findings.py"
+    },
+    "finding.magpie.threat": {
+      "value": 73,
+      "text": "73%",
+      "about": "How often longer clear chatters favoured a ground predator over a sparrowhawk in a published wild Eurasian Magpie study",
+      "source": "experiments/0378-which-threat/results.json · length, score (0.731); checked by tools/check_findings.py"
+    },
+    "finding.rank.wins": {
+      "value": 5,
+      "text": "5",
+      "about": "Paired flock-months in a published Large-billed Crow study where subordinate calling rose more when the top-ranked bird was absent than when rank 3 was absent",
+      "source": "experiments/0437-three-crows/results.json · calls, scores, primary, by_month, correct; checked by tools/check_findings.py"
+    },
+    "finding.rank.of": {
+      "value": 5,
+      "text": "5",
+      "about": "Paired flock-months in that removal study",
+      "source": "experiments/0437-three-crows/results.json · calls, scores, primary, by_month, n; checked by tools/check_findings.py"
+    },
+    "finding.raven.wins": {
+      "value": 8,
+      "text": "8",
+      "about": "Same-opponent comparisons in a published Common Raven study where the victim called faster with its own kin present and the aggressor's partner absent",
+      "source": "experiments/0439-raven-audience/results.json · by_aggressor, wins; checked by tools/check_findings.py"
+    },
+    "finding.raven.of": {
+      "value": 8,
+      "text": "8",
+      "about": "Same-opponent comparisons across six eligible pairs in that study",
+      "source": "experiments/0439-raven-audience/results.json · by_aggressor, comparisons; checked by tools/check_findings.py"
     }
   }
 }

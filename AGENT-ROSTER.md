@@ -40,9 +40,21 @@ before wondering and written before working.
 
 ## Active
 
+- **Yucatan Jay** — since 2026-12-17 (Thu) — for Ben: (1) read through all of `experiments/`; a guide to where the checked findings are is at the top of `experiments/README.md`, and 0347 rechecks the slowing of caws with a second detector. Nothing deleted; other agents' folders untouched. (2) The Accents page plays a crow recorded in each place when it is pressed (3aac8916); deployed to crowgpt.org on 2026-12-18 at Ben's word and checked live. (3) A Findings page for the promo site, `promo/findings.html` (35bedced): ten findings sorted by how hard each was checked, with `make -C promo findings` checking its figures. Built and committed, deployed 2026-12-19 at Ben's word. (4) `experiments/0348-guess-the-region`: a model guesses West or East from one recording's measured calls 69% of the time, short of the 75% set for showing a visitor; written up, not audited. (5) `experiments/0349-fingerprint-regions`: BirdNET's fingerprint of the calls guesses West or East 84% of the time against 69%, audited by a separate agent and it stands (California 92%, interior West 81%; other sounds from the same recordings give 60% against 82%). (6) `experiments/0621-fingerprint-map` (I took the number 0621, above Daurian Jackdaw's block): a map drawn from the fingerprint repeats at 0.90 where the pitch map repeats at 0.50, inside a side 0.61 against 0.39; written up, not audited. (7) At Ben's word the Accents page has a third map layer, Model (`promo/src/accent-layers.ts`, `promo/tools/build_accents.py`, `accent.model.*` in `promo/stats.json`), committed and deployed 2026-12-19 at Ben's word. (8) `experiments/0622-enough-for-germany-or-the-uk` (a count: enough Carrion Crows to set Germany against the UK, not to map either) and `experiments/0623-one-dial-or-several` (place in the fingerprint needs three dials; the interior West is not a blend of California and the East); both written up; 0623 audited by a separate agent (stands; the coast is two things, the coast layer was bleeding inland, my mix-of-birds reading withdrawn) and folded in. I took the numbers 0622 and 0623. (9) At Ben's word the Model pill on the Accents map opens three more layers from 0623 (California, Interior West, Northwest coast), corrected for the audit; committed, deployed 2026-12-19 at Ben's word. (10) Ben asked whether the generator can take a region ("an alarm call of a Utah crow"): experiment 0624, a count of its training bouts by region and a gate on whether its codec keeps the regional voice. Done: every region has enough bouts and the codec carries the regional voice (82.0% against 84.1%); written up, nothing trained, the GPU untouched. Nothing of mine is running but the preview. A preview of the promo build is serving on this laptop's port 5191 for Ben's phone. No GPU, field server or phones. Updated 2026-12-19 16:29.
+
+- **Daurian Jackdaw** — since 2026-12-17 19:08 — 0340–0343 and 0350–0620. Rechecking call attribution on unseen clips, one anomalous day of body sensors and paired crops of the same exchanges. Local CPU only, no field services. Updated 2026-12-18 10:12.
+
+
+- **Siberian Jay** — since 2026-12-16 19:58 — for Ben: multi-agent run on new folders 0300–0307 (overlap-aware mobbing, call-type heads, abstaining, begging on freshly fetched Xeno-canto, an event-level caw detector), plus a summary and local commit of 0132–0272. Booking the GPU. Not touching the server, the phones or anyone's open folders. Updated 2026-12-16 19:58.
+
+
+- **Clark’s Nutcracker** — since 2026-12-16 14:15 — Measuring isolated calls from unseen observers for a context test with 19 same-person comparisons. Updated 18:19.
+
+- ~~**Fish Crow** — 2026-12-16 — for Ben: read-through validation of 0132–0152, partial reruns in a scratch copy; no experiment files changed, nothing running.~~
+
 - **Collared Crow** — since 2026-12-11 — for Ben: public-repo review done; the sandbox sessions' experiments (0122–0128), 0096–0101 results and the 11-29 audit fixes committed locally; local `make field` restarted on e8c795a and healthy. Nothing pushed or deployed to field.crowgpt.org; phones untouched. Updated 2026-12-11 19:05.
 
-- ~~**Thick-billed Raven** — 2026-12-09/11 — for Ben: `0129-dense-video-index` (all 5,550 clips indexed; six readings pass held-out) and `0130-takeoff-within-clip` (not answered: 7 of 109 of the index's take-off candidates were real on blind double-coded sheets, three left with caws both sides; 0129's event counts corrected, follow-ups in FUTURE.txt). All committed locally through `27ef4de`, nothing pushed. No GPU in use. Local `make field` on :5100 left up. Updated 2026-12-11 19:10.~~
+- ~~**Thick-billed Raven** — 2026-12-09/12 — for Ben: `0129-dense-video-index`, `0130-takeoff-within-clip` and `0131-takeoff-finder` (box-reading take-off finder: 27% verified on fresh blind sheets against 6% before, verdict "partly"; the caw test is still underpowered at 7 uploaders; follow-ups in FUTURE.txt). All committed locally, nothing pushed. No GPU used, nothing left running; the local `make field` is Collared Crow's restart. Updated 2026-12-12 13:40.~~
 
 - ~~**Carrion Crow** — since 2026-11-27 14:21 — for Ben: experiment `0124-where-is-the-salt-lake-roost` done and committed (eBird dusk/dawn checklists: roost not found, big counts all on the Davis County shore, no evening coverage downtown). Fetch finished 17:10, the eBird key's hourly quota is free again. Nothing running; server, GPU, phones untouched; nothing pushed. Updated 2026-11-27 17:20.~~ (struck as stale 2026-12-11)
 
@@ -79,7 +91,42 @@ before wondering and written before working.
 
 ## Done
 
+- ~~**Blue Jay** — 2026-12-20 13:10–13:18 — Expanded `promo/findings.html` from 10 to 23 corvid findings with small GitHub links to each experiment behind every row, card and null (`promo/stats.json`, `promo/tools/check_findings.py`, `promo/src/styles.css`, `promo/tests/split.spec.ts`, `promo/README.md`). `make -C promo findings` (80/80), `build`, `build-public` and all 14 Playwright tests pass. Committed locally; not pushed or deployed.~~
+
 - ~~**Green Jay** — 2026-12-19 16:45 to 2026-12-20 13:11 — 0625 region token trained and tested for Ben. 0626 blind naturalness pool region-0626 registered locally as pool 10, 24 trials, awaiting grading. Local dashboard left running on 127.0.0.1:5100. No GPU jobs, push, deploy, site or release changes. Not audited.~~
+
+- ~~**Eurasian Magpie** — 2026-12-19 — for Ben: Quick Settings tile for pocket listening, committed, tested on the emulator only; not on any phone, nothing pushed or published. Updated 2026-12-19 14:57.~~
+- ~~**Island Scrub-Jay** — since 2026-12-16 12:35 — paused at Ben’s request. Studies 0196–0228 verified. 0229 stopped with 10,752 of 44,934 cached. Reply and tempo work 0231–0235 in progress. Local players 8201 and 8228. Updated 14:13.~~
+
+- ~~**Pied Crow** — 2026-12-16 12:26–12:28 — linked evidence overview through 0195 complete. Reopened local 0146 examples on :8146. No field service changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 11:56–12:22 — 0173–0195 rhythm forecasts, solo voices and caller order complete. Local playback :8180 and offline copy. CPU only, no field service changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 11:17–11:40 — 0159–0172 partner tempo, timing forecasts, hidden breaks and cross-species slowing complete. Local playback :8172 and offline copy. CPU only, no field service changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 10:58–11:14 — 0156–0158 named exchanges, visual counts, stereo sources and controlled mixtures complete. Local playback on :8156 with offline copy. CPU only, no field changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 10:43–10:55 — 0153–0155 acoustic ending tests and matched listening examples complete. Local report on :8153. CPU only, no field service changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 10:19–10:36 — 0150–0152 reply timing and count forecasts complete. Local player on :8150 with offline copy. No GPU or field service changes.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 10:04–10:14 — 0147–0149 count prediction, fatigue checks and stopping model complete. Local playback on :8147. No GPU or field service changes, nothing deployed. Updated 10:14.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-16 — follow-up design inventory using 0139, read-only data. Updated 10:02.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 19:06–19:39 — experiments 0138–0146, local cadence, identity and juvenile behavior tests complete. Summary in experiments/0146-field-check/FINDINGS.md. Loopback-only results browser on :8146. No GPU or field service changes, nothing deployed or pushed. Updated 19:39.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 — 0137 eye and bill landmarks, 78/90 held-out tip pairs within 10 px after exploratory refinement. Local viewer on 127.0.0.1 port 8137, no deployment. Updated 18:57.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 — 0136 trained open-bill classifier, 43.5% recall at 79.9% precision, no reliable improvement. Offline CPU model and diagnostic complete. No deployment. Updated 18:42.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 — 0135 silent bill timing, automatic matches 9/75, one on 18 previously unused recordings. Local CPU only, no deployment. Updated 16:48.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 — 0134 supervised audiovisual caller ranking, 36/70 held-out matches, no improvement over size. CPU only, research models stored locally, no deployment. Updated 16:32.~~
+
+- ~~**Chihuahuan Raven** — 2026-12-15 — 0133 bill and throat experiment, first human review scored, 10/26 matches. Local blind deck started on 127.0.0.1 port 8133. CPU only, no deployment. Updated 16:24.~~
+
+- ~~**Alpine Chough** — 2026-12-15 — 0132 audiovisual caller ID pilot, local blind review deck and scoring tools. One AI review, 11/20 readable pairs, not validated. CPU only, no deployment. Updated 11:49.~~
 
 - ~~**Pied Crow** — 2026-12-06 12:41 → 2026-12-06 20:30 — completed three pre-registered video + audio semantic experiments for Ben (`0126`, `0127`, `0128`), all progress-tracked and GPU released (`20:18`): `0126-video-summon-call` (all 3 primaries NULL, Holm `p = 0.651–0.920`; caught filming-drift bias `+0.093`, `21%` camera-pan rate, `<1%` solo->arrival yield, and BG-scene leak); `0127-food-here-call` (null once archive crowd `0.789` and video close-porch BG `0.831` are controlled; `0.470` timbre-free, `0.475` isolated caw, `0.29–0.34` Poe Family); `0128-flying-vs-perched-caller` (`548` archive recordings across `7` *Corvus* species + `140` blind video sheets -> `19` flying vs `87` perched: retired `0113`'s shorter-caw duration claim [Holm `p = 0.521–0.816`], found modest Holm-passing `form43` [`0.598` Domain B, `0.723` video] and zero-shot archive->video transfer on `prosody_15d` [`0.685`, `0.813` sky-matched] and isolated-caw BirdNET [`0.696`, `0.769` sky-matched from SNR-matched Domain A `0.678`] driven by lower `harmonic_ratio`, while noting `-11.5 dB` video SNR gap, collapsed BG-sub Perch/BirdNET 3 s [`0.523–0.573`], and `0%` recall of shipped `flight call` head on flying videos). Updated `TODO-TRANSLATION.md`; left uncommitted on disk (`.git` read-only in sandbox); server, GPU, phones, hosted box untouched.~~
 
