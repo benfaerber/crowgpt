@@ -420,5 +420,8 @@ The experimental generator now accepts a region alongside a fixed
 microphone. For an Interior West caw, I would use channel-015 and ask
 for four. The larger test supports broad regional control. It gives no
 assurance that a particular clip sounds like a Utah bird or conveys
-alarm. The original token stores, CrowGPT1, CrowGPT2 and the promo site
-are unchanged. **This experiment has not been audited.**
+alarm. The original token stores, CrowGPT1 and CrowGPT2 are unchanged.
+After the [0626 blind listening pool](../0626-regional-caw-listening/),
+the separate checkpoint went live as the experimental
+[Caw by region](https://crowgpt.org/crowgpt) option.
+**This experiment has not been audited.**

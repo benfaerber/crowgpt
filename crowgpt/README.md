@@ -35,10 +35,10 @@ make demo       # results/demo.html
 
 ## Releases
 
-Two models have actually shipped — they are the ones on the promo site — and
-everything else under `results/model-*` is an experiment. A release is a full
-recipe, not a checkpoint; each lives in `results/releases/<name>.json` with its
-provenance, loaded by `crowgpt.releases`:
+CrowGPT1 and CrowGPT2 are the two named releases. The chat also offers
+experimental models for call type and region. Each release stores its
+recipe and provenance in `results/releases/<name>.json`. Load it with
+`crowgpt.releases`.
 
 ```python
 from crowgpt import releases
@@ -58,6 +58,11 @@ r.sampling                     # {"temperature": 1.1, "top_k": 200, "max_frames"
 route is dead and the answer is a different codec, not more training.
 
 ## Region conditioning (experimental)
+
+[Caw by region](https://crowgpt.org/crowgpt) serves the six named
+regions as a separate option. The worker uses the settings from the
+[0626 blind comparison](../experiments/0626-regional-caw-listening/).
+It keeps the first draw lasting at least a second in up to four attempts.
 
 [Experiment 0625](../experiments/0625-region-token/) adds a region request
 to a separate checkpoint. For a caw from Utah's broader region, try four

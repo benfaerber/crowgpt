@@ -60,6 +60,29 @@ against the website's current CrowGPT2 caw. The comparison includes a
 different training run and the chosen microphone setting. It cannot
 isolate the effect of the region token on naturalness.
 
+### Was CrowGPT2 mixing too many accents?
+
+Both models learned from crows across the continent. The interesting
+difference is whether the model gets a clue about which patterns go
+together. In [0625's prediction check](../0625-region-token/teacher.json)
+the right region made isolated real calls easier to predict in **all six
+regions**. Across 755 bouts the advantage over the other five labels
+averaged 3.80 bits per second. It was 2.32 for Interior West. That check
+held the microphone, unit count, duration and preceding audio fixed.
+Quiet frames were also easier to predict, so background sound could
+explain part of the gain on whole recordings.
+
+The pool compares complete recipes. [0097](../0097-is-it-the-size-or-the-steps/)
+found that a longer training schedule alone improved prediction in a
+CrowGPT2-sized model. To isolate what people hear, train a control on
+0625's exact split and schedule, replacing every region with the same
+constant token. Keep the microphone, decoder, generation settings and
+duration rule fixed and compare fresh pairs in a blind listening pool.
+Asking this checkpoint for `unknown` would give it a label learned from
+a particular mix of recordings.
+
+## How we made the pairs
+
 The [plan](PLAN.md) was committed in `a50b61ad` before drawing. Each
 model supplied 20 fresh clips that met the site's one-second minimum.
 All six requests have equal weight in the 18 original comparisons.
@@ -130,8 +153,18 @@ private ledgers are under `data/experiments/0626-regional-caw-listening/`.
 
 ## What changed
 
-The listening result supports offering **Caw by region** as a separate
-experimental option with channel-015 fixed. I would keep CrowGPT2 as the
-default. Utah shares Interior West, and the model makes no claim about
-alarm calls. The website and both releases are unchanged.
+After the listening result Ben asked to ship the separate experimental
+option. **[Caw by region](https://crowgpt.org/crowgpt)** went live on
+2026-12-20. It uses step 59,000 with channel-015 fixed, as heard here.
+The six choices each keep two generated clips ready. The picker starts
+on Interior West for Utah. The five existing buttons still use their
+original recipes. Neither named release changed.
+
+The hosted worker filled all twelve slots with distinct 24 kHz mono
+WAVs. The public page showed all six options and requested human
+verification in an automated browser. I checked actual playback of all
+six regional choices, CrowGPT2 and the call button in a local browser
+using the real worker's output. These were delivery checks. Only the
+pool contributed listening grades.
+
 **This experiment has not been audited.**

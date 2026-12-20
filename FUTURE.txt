@@ -174,11 +174,11 @@ when it has a shape and a reason to happen now.
     ran from Puget Sound north. Nobody has tested either against that
     range, and nobody has listened for what any of the three voices is.
 
-  - A region token for the generator ("make an alarm call of a Utah crow",
-    Ben, 2026-12-19). Built and tested in 0625 after the codec check in
-    0624. The separate model-region-0625 takes region="Interior West" for
-    Utah. Try four caws on channel-015. The head calls 77% of its labelled
-    bouts alarms, so this model makes no claim about the call's purpose.
+  - Did mixing accents without a region label hurt CrowGPT2's naturalness?
+    Ben, 2026-12-20. The regional caw option shipped on crowgpt.org/crowgpt
+    that day after 0624–0626. It uses model-region-0625 with channel-015
+    fixed. Utah shares Interior West. The head calls 77% of its labelled
+    bouts alarms, so this is a caw with no claim about its purpose.
 
     The first test missed its coverage bar. On fresh draws with the same
     microphone settings, West/East balanced accuracy was 79.7% on isolated
@@ -189,9 +189,13 @@ when it has a shape and a reason to happen now.
 
     Pool region-0626 passed its blind naturalness check on 2026-12-20.
     Ben preferred the regional caw in 14 pairs and CrowGPT2 in one,
-    with three ties. That supports an experimental regional caw option
-    on channel-015. Recognising a region by ear remains untested.
-    See experiments/0626-regional-caw-listening/. Not audited.
+    with three ties. The right region helped predict isolated real calls
+    in all six regions. The models also differed in microphone conditioning,
+    training schedule and data split. To isolate region, rerun 0625 on the same
+    data with a constant token in the region slot. Keep the microphone,
+    training and serving settings fixed and compare fresh draws in a
+    blind listening pool. Recognising a region by ear is a separate open
+    question. See experiments/0626-regional-caw-listening/. Not audited.
 
     Ben asked (2026-12-19) whether BirdNET's insides can be read the way
     language models' are. They can, and it is the same experiment one from
