@@ -45,7 +45,8 @@ sys.path.insert(0, str(REPO / "crowgpt" / "src"))
 from crowgpt import releases  # noqa: E402 — stdlib-only until .sampler()
 from fieldserver.stores.demo import REGION_CHECKPOINT  # noqa: E402
 from fieldserver.stores.generations import (  # noqa: E402
-    CALL_TYPES, MODELS, REGIONS, REGION_MODEL, SEED_SPAN, GenerationStore)
+    CALL_TYPES, JOINT_CHECKPOINT, JOINT_MODEL, JOINT_TYPES, MODELS, REGIONS,
+    REGION_MODEL, SEED_SPAN, GenerationStore)
 
 DEFAULT_DB = FIELDSERVER / "instance" / "field.db"
 
@@ -98,6 +99,10 @@ RECIPES = {
         REGION_MODEL, REGION_CHECKPOINT, "finetuned", "american-crow",
         {"temperature": 1.1, "top_k": 200, "max_frames": 460, "channel": REGION_CHANNEL},
         regions=REGIONS),
+    JOINT_MODEL: Recipe(
+        JOINT_MODEL, JOINT_CHECKPOINT, "finetuned", "american-crow",
+        {"temperature": 1.1, "top_k": 200, "max_frames": 460, "channel": REGION_CHANNEL},
+        call_types=JOINT_TYPES, regions=REGIONS),
     # The standing crowgpt3 candidate at its serving cell — 0075's batch-32
     # retrain, in chat for the ear test, not a release. See the 0075 README.
     "model-longctx-ct-b32": Recipe(
@@ -108,9 +113,10 @@ RECIPES = {
         call_types=CALL_TYPES),
 }
 
-if set(RECIPES) != set(MODELS) | {REGION_MODEL}:
+EXPECTED_MODELS = set(MODELS) | {REGION_MODEL, JOINT_MODEL}
+if set(RECIPES) != EXPECTED_MODELS:
     raise RuntimeError(
-        f"the server offers {sorted(set(MODELS) | {REGION_MODEL})} but this worker answers "
+        f"the server offers {sorted(EXPECTED_MODELS)} but this worker answers "
         f"{sorted(RECIPES)} — fix one list")
 
 #: Same trade as the transcriber's fifteen minutes: the GPU trains models most
@@ -137,10 +143,12 @@ class LazySampler:
 
     def audio(self, recipe, call_type, seed, region=None):
         if recipe.regions:
-            if region not in recipe.regions or call_type is not None:
-                raise ValueError("a regional caw requires a named region and no call type")
+            if region not in recipe.regions:
+                raise ValueError(f"{recipe.name} requires a named region")
         elif region is not None:
             raise ValueError(f"{recipe.name} cannot condition on a region")
+        if call_type not in (recipe.call_types or (None,)):
+            raise ValueError(f"{recipe.name} cannot take call type {call_type!r}")
         if self._name != recipe.name:
             self._drop()
             from crowgpt.sample import Sampler  # noqa: PLC0415 — torch, on demand

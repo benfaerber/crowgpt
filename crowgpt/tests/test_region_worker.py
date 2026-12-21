@@ -51,6 +51,29 @@ def test_regional_serving_and_retries(worker, monkeypatch, tmp_path):
                                    temperature=1.1, top_k=200, max_frames=460, seed=seed)
 
 
+def test_joint_sampler_preserves_both_controls(worker, monkeypatch):
+    fake = Mock()
+    fake.return_value.device = "cpu"
+    fake.return_value.vocabulary = SimpleNamespace(
+        channels=["channel-015"], regions=region.REGIONS, call_types=worker.JOINT_TYPES)
+    monkeypatch.setattr(sample, "Sampler", fake)
+    recipe = worker.RECIPES[worker.JOINT_MODEL]
+    lazy = worker.LazySampler()
+    for call, place in ((None, "California"), ("call", "California"),
+                        ("alarm call", "Utah"), ("alarm call", None)):
+        with pytest.raises(ValueError):
+            lazy.audio(recipe, call, seed=101, region=place)
+    fake.assert_not_called()
+    for call in worker.JOINT_TYPES:
+        lazy.audio(recipe, call, seed=102, region="California")
+        fake.return_value.audio.assert_called_with(
+            "american-crow", call_type=call, region="California", channel="channel-015",
+            seed=102, temperature=1.1, top_k=200, max_frames=460)
+    fake.assert_called_once_with(worker.JOINT_CHECKPOINT, decoder_state="finetuned")
+    with pytest.raises(ValueError):
+        lazy.audio(worker.RECIPES[worker.REGION_MODEL], "alarm call", seed=102, region="California")
+
+
 def test_no_silent_fallback_to_an_unconditioned_caw(worker, monkeypatch):
     sampler = worker.LazySampler()
     regional = worker.RECIPES[worker.REGION_MODEL]

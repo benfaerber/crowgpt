@@ -7,6 +7,7 @@ generate_worker.py does, and the audio route serving what the worker wrote.
 
 import pytest
 
+from fieldserver.stores import generations
 from fieldserver.stores.generations import MODELS, GenerationStore
 
 
@@ -16,6 +17,19 @@ def store(db_path, tmp_path):
 
 
 class TestStore:
+    def test_joint_requests_stay_out_of_the_public_demo(self, store, tmp_path, monkeypatch):
+        path = tmp_path / "joint.pt"
+        path.touch()
+        monkeypatch.setattr(generations, "JOINT_CHECKPOINT", path)
+        with pytest.raises(ValueError):
+            store.request("alarm call", model=generations.JOINT_MODEL, region="California",
+                          source="demo")
+        with pytest.raises(ValueError):
+            store.request("alarm call", model=generations.REGION_MODEL, region="California",
+                          source="demo")
+        with pytest.raises(ValueError):
+            store.request("alarm call", region="California")
+
     def test_request_queues_with_a_seed(self, store):
         row = store.request("alarm call", contributor_id=None)
         assert row["state"] == "queued"
@@ -139,7 +153,8 @@ class TestApi:
         assert client.post("/api/generations", json={"call_type": "song"},
                            headers=contributor.headers).status_code == 403
 
-    def test_create_and_list(self, client, operator):
+    def test_create_and_list(self, client, operator, tmp_path, monkeypatch):
+        monkeypatch.setattr(generations, "JOINT_CHECKPOINT", tmp_path / "absent.pt")
         created = client.post("/api/generations", json={"call_type": "alarm call"},
                               headers=operator.headers)
         assert created.status_code == 201
@@ -152,6 +167,35 @@ class TestApi:
             {"name": name, "call_types": list(call_types)}
             for name, call_types in MODELS.items()]
         assert [g["id"] for g in body["generations"]] == [created.get_json()["id"]]
+
+    def test_local_joint_model(self, client, operator, tmp_path, monkeypatch):
+        path = tmp_path / "joint.pt"
+        monkeypatch.setattr(generations, "JOINT_CHECKPOINT", path)
+        url = "/api/generations"
+        body = dict(model=generations.JOINT_MODEL, region="California", call_type="alarm call")
+
+        def submit(payload):
+            return client.post(url, json=payload, headers=operator.headers)
+
+        assert submit(body).status_code == 400
+        path.touch()
+        models = client.get(url, headers=operator.headers).get_json()["models"]
+        assert models[-1] == {"name": generations.JOINT_MODEL,
+                              "regions": list(generations.REGIONS),
+                              "call_types": list(generations.JOINT_TYPES)}
+        assert all("regions" not in m for m in models[:-1])
+        for invalid in ({"region": "Utah"}, {"region": None}, {"region": ["South"]},
+                        {"call_type": "call"}, {"call_type": None}, {"call_type": 7},
+                        {"model": "crowgpt2"}, {"model": generations.REGION_MODEL},
+                        {"model": "model-calltype"}):
+            assert submit({**body, **invalid}).status_code == 400
+        created = submit(body)
+        assert created.status_code == 201
+        saved, = client.get(url, headers=operator.headers).get_json()["generations"]
+        assert saved["source"] == "chat" and saved["state"] == "queued"
+        assert all(saved[key] == val for key, val in body.items())
+        for call in ("flight call", "rattle"):
+            assert submit({**body, "call_type": call, "region": "Interior West"}).status_code == 201
 
     def test_create_without_a_model_is_the_calltype_default(self, client, operator):
         created = client.post("/api/generations", json={"call_type": "song"},

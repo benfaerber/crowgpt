@@ -15,7 +15,7 @@ knows nor cares.
 from flask import abort, jsonify, request, send_from_directory
 
 from ..stores.contributors import FLEET_ROLES
-from ..stores.generations import DEFAULT_MODEL, MODELS
+from ..stores.generations import DEFAULT_MODEL, JOINT_MODEL, REGIONS, chat_models
 
 
 def register(app, d) -> None:
@@ -34,26 +34,38 @@ def register(app, d) -> None:
 
     def list_generations():
         current_operator()
+        models = []
+        for name, call_types in chat_models().items():
+            item = {"name": name, "call_types": list(call_types)}
+            if name == JOINT_MODEL:
+                item["regions"] = list(REGIONS)
+            models.append(item)
         return jsonify({
-            "models": [{"name": name, "call_types": list(call_types)}
-                       for name, call_types in MODELS.items()],
+            "models": models,
             "generations": generations.recent(),
         })
 
     def create_generation():
         operator = current_operator()
-        body = request.get_json(silent=True) or {}
-        model = (body.get("model") or DEFAULT_MODEL).strip()
-        if model not in MODELS:
-            abort(400, f"model must be one of: {', '.join(MODELS)}")
-        allowed = MODELS[model]
-        call_type = (body.get("call_type") or "").strip() or None
-        if allowed and call_type not in allowed:
-            abort(400, f"{model} takes a call_type from: {', '.join(allowed)}")
-        if not allowed and call_type is not None:
-            abort(400, f"{model} does not take a call_type")
-        row = generations.request(call_type, model=model,
-                                  contributor_id=operator["id"])
+        body = request.get_json(silent=True)
+        if not isinstance(body, dict):
+            abort(400, "expected a generation request")
+
+        def optional_name(key):
+            value = body.get(key)
+            if value is not None and not isinstance(value, str):
+                abort(400, f"{key} must be a string")
+            return (value or "").strip() or None
+
+        model = optional_name("model") or DEFAULT_MODEL
+        if model not in chat_models():
+            abort(400, f"model must be one of: {', '.join(chat_models())}")
+        try:
+            row = generations.request(optional_name("call_type"), model=model,
+                                      region=optional_name("region"),
+                                      contributor_id=operator["id"])
+        except ValueError as exc:
+            abort(400, str(exc))
         return jsonify(row), 201
 
     def forget_generations():

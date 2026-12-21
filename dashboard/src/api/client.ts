@@ -631,11 +631,9 @@ export function useGenerations(signedIn: boolean) {
 export function requestGeneration(
   model: string,
   callType?: string,
+  region?: string,
 ): Promise<Generation> {
-  return post<Generation>(
-    "/api/generations",
-    callType ? { model, call_type: callType } : { model },
-  );
+  return post<Generation>("/api/generations", { model, call_type: callType, region });
 }
 
 /** Forget the whole conversation — rows and clips both, like clearLogs. */

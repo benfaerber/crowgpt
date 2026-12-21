@@ -14,6 +14,7 @@ seeded-audio confusion manufactured in-house.
 import secrets
 from pathlib import Path
 
+from ..core.paths import PROJECT_ROOT
 from .db_base import Database, utc_now
 
 # Restated rather than imported from another queue, as dictations records: two
@@ -49,6 +50,19 @@ DEFAULT_MODEL = "model-calltype"
 REGION_MODEL = "model-region-0625"
 REGIONS = ("California", "Interior West", "Pacific Northwest", "Midwest", "South", "Northeast")
 
+# Operator experiment. Omit the option on installations without these weights.
+# Its "rattle" and "flight call" labels differ from the old four buttons.
+JOINT_MODEL = "model-calltype-region-0630"
+JOINT_TYPES = ("alarm call", "begging", "rattle", "song", "flight call")
+JOINT_CHECKPOINT = PROJECT_ROOT.parent / "crowgpt" / "results" / JOINT_MODEL / "model.pt"
+
+
+def chat_models():
+    if JOINT_CHECKPOINT.is_file():
+        return {**MODELS, JOINT_MODEL: JOINT_TYPES}
+    return MODELS
+
+
 #: Highest seed handed out; small enough to read aloud off the dashboard.
 SEED_SPAN = 1_000_000
 
@@ -69,11 +83,16 @@ class GenerationStore(Database):
         if model == REGION_MODEL:
             if source != "demo" or region not in REGIONS or call_type is not None:
                 raise ValueError("a regional caw needs a named demo region and no call type")
+        elif model == JOINT_MODEL:
+            if source != "chat" or model not in chat_models():
+                raise ValueError("the joint model is unavailable here")
+            if region not in REGIONS:
+                raise ValueError("the joint model requires a named region")
         elif region is not None:
             raise ValueError(f"{model} does not take a region")
         elif model not in MODELS:
             raise ValueError(f"model must be one of {', '.join(MODELS)}")
-        allowed = MODELS.get(model, ())
+        allowed = JOINT_TYPES if model == JOINT_MODEL else MODELS.get(model, ())
         if allowed and call_type not in allowed:
             raise ValueError(
                 f"{model} takes a call_type from: {', '.join(allowed)}")

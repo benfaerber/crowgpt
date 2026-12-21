@@ -686,6 +686,7 @@ export interface CorpusPage {
 export interface Generation {
   id: number;
   call_type: string | null;
+  region?: string | null;
   model: string;
   seed: number;
   state: "queued" | "running" | "done" | "failed";
@@ -699,6 +700,7 @@ export interface Generation {
 export interface ChatModel {
   name: string;
   call_types: string[];
+  regions?: string[];
 }
 
 export interface GenerationFeed {

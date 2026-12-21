@@ -31,11 +31,24 @@ const REQUEST_LINE: Record<string, string> = {
 
 const CAW_LINE = "A caw, please — your choice.";
 
+function regionalCall(type: string) {
+  if (type === "alarm call") return "caw";
+  if (type === "begging") return "begging call";
+  return type;
+}
+
+function requestLine({ call_type: call, region }: Generation) {
+  if (!call) return CAW_LINE;
+  if (region) return `A ${regionalCall(call)} from ${region}, please.`;
+  return REQUEST_LINE[call] ?? call;
+}
+
 const MODEL_LABEL: Record<string, string> = {
   crowgpt1: "CrowGPT1",
   crowgpt2: "CrowGPT2",
   "model-longctx-ct": "CrowGPT3 candidate (old)",
   "model-longctx-ct-b32": "CrowGPT3 candidate",
+  "model-calltype-region-0630": "Call type + region (experimental)",
 };
 
 function modelLabel(name: string): string {
@@ -73,9 +86,7 @@ function Exchange({ generation }: { generation: Generation }) {
   return (
     <li className="chat-exchange">
       <div className="chat-bubble chat-ask">
-        {generation.call_type
-          ? REQUEST_LINE[generation.call_type] ?? generation.call_type
-          : CAW_LINE}
+        {requestLine(generation)}
       </div>
       <span className="chat-meta chat-ask-meta">
         to {modelLabel(generation.model)}
@@ -85,7 +96,9 @@ function Exchange({ generation }: { generation: Generation }) {
           <>
             <GeneratedAudio generation={generation} />
             <span className="chat-meta">
-              {generation.call_type ?? "caw"} · {generation.duration_sec?.toFixed(1)}s ·
+              {generation.region
+                ? `${generation.region} · ${regionalCall(generation.call_type ?? "caw")}`
+                : generation.call_type ?? "caw"} · {generation.duration_sec?.toFixed(1)}s ·
               seed {generation.seed} · {modelLabel(generation.model)}
             </span>
           </>
@@ -109,12 +122,14 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
   const [sending, setSending] = useState(false);
   const [failure, setFailure] = useState<string>();
   const [modelName, setModelName] = useState("model-calltype");
+  const [place, setPlace] = useState("");
   const endRef = useRef<HTMLDivElement>(null);
 
   const generations = feed.data?.generations ?? [];
   const models = feed.data?.models ?? [];
   const model: ChatModel | undefined =
     models.find((m) => m.name === modelName) ?? models[0];
+  const region = model?.regions?.includes(place) ? place : model?.regions?.[0];
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -125,7 +140,7 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
     setSending(true);
     setFailure(undefined);
     try {
-      await requestGeneration(model.name, callType);
+      await requestGeneration(model.name, callType, region);
       await queryClient.invalidateQueries({ queryKey: ["generations"] });
     } catch (e) {
       setFailure(e instanceof Error ? e.message : String(e));
@@ -158,10 +173,8 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
         </button>
       </div>
       <p className="note">
-        Ask for a call and CrowGPT answers with one, generated on the spot.
-        model-calltype is the checkpoint that takes call-type requests; the
-        releases answer a bare caw their own way. Synthetic audio; nothing here
-        is, or ever becomes, a capture.
+        Pick a model, then ask for a call. CrowGPT generates a fresh synthetic clip
+        and saves it only in this conversation.
       </p>
       {generations.length === 0 && !feed.isPending ? (
         <p className="chat-empty">Nothing asked yet. The buttons below start the conversation.</p>
@@ -174,7 +187,7 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
       )}
       <div ref={endRef} />
       {failure ? <p className="chat-error">Could not ask — {failure}</p> : null}
-      <div className="chat-models" role="radiogroup" aria-label="model">
+      <div className="chat-models" role="group" aria-label="Model">
         {models.map((m) => (
           <button
             key={m.name}
@@ -186,7 +199,25 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
           </button>
         ))}
       </div>
-      <div className="chat-buttons">
+      {region && (
+        <div className="chat-region">
+          <label>
+            Region
+            <select value={region} onChange={(e) => setPlace(e.target.value)}>
+              {model?.regions?.map((name) => (
+                <option key={name} value={name}>
+                  {name === "Interior West" ? "Interior West (includes Utah)" : name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <span className="chat-meta">
+            Pick a call type below. The “alarm call” label covers many caws.
+            It doesn’t tell us whether a bird was alarmed.
+          </span>
+        </div>
+      )}
+      <div className="chat-buttons" role="group" aria-label="Call type">
         {model && model.call_types.length === 0 ? (
           <button disabled={sending} onClick={() => void ask()}>
             caw
@@ -194,7 +225,7 @@ export function CrowChatPage({ signedIn }: { signedIn: boolean }) {
         ) : (
           (model?.call_types ?? []).map((t) => (
             <button key={t} disabled={sending} onClick={() => void ask(t)}>
-              {t}
+              {region ? regionalCall(t) : t}
             </button>
           ))
         )}
