@@ -1,4 +1,4 @@
-"""The region experiment's split and microphone map, with 0074's call labels."""
+"""Keep 0625's split and microphone map. Relabel a copy of 0074's streams."""
 
 import json
 import sys
@@ -36,6 +36,11 @@ def checked_split():
     return split
 
 
-def token_hashes():
-    return {p.name: digest(p) for p in sorted(TOKENS.iterdir())
+def token_hashes(folder=TOKENS):
+    return {p.name: digest(p) for p in sorted(folder.iterdir())
             if p.suffix in (".json", ".jsonl", ".u16")}
+
+
+def human_type(label):
+    """0121 renamed the old 'call' class. Never shift ids in an old checkpoint."""
+    return "rattle" if label == "call" else label
