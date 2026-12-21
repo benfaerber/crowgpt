@@ -70,6 +70,7 @@ the GPU in the calendar before training or sampling.
 "${cpu[@]}" overlap.py
 "${cpu[@]}" run.py
 "${cpu[@]}" run.py --replay
+"${cpu[@]}" examples.py
 ```
 
 Use separate processes for torch and BirdNET. The CawDex pass pools
@@ -93,3 +94,24 @@ partial run with the same ledger. `hear_joint.py --partial` can cache
 features for completed batches. Its normal run verifies completeness
 and each source hash. The final scorer requires all rows and the
 memorisation result.
+
+Two descriptive checks in the report leave the planned verdict alone.
+`supplementary_joint_votes` counts California and caw votes on the
+same request, counting missing isolation as failure. The
+`supplementary_first_long` rows group successive draws into fours and
+keep the first clip of at least one second in each group. This mimics
+the worker's retry rule. There is no selection by judge score. The
+labelled examples use the first common row of six clips meeting the
+same duration minimum. They collect no grades.
+
+For a real operator request, run this separately from the repository
+root with the thread limits above. It uses Flask's test client, a
+temporary database and the real worker and CLI on CPU. It verifies
+the served WAV against a CLI draw with the same final seed and saves a
+diagnostic clip beside the model. Repeating this smoke test gives a
+fresh seed and rewrites `request.json`.
+
+```bash
+nice -n 19 env CUDA_VISIBLE_DEVICES='' PYTHONPATH=crowgpt/src:fieldserver/src \
+  fieldserver/.venv/bin/python -u experiments/0630-call-type-and-region/check_request.py
+```

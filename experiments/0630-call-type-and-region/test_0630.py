@@ -104,6 +104,18 @@ def test_lost_rows_count_against_coverage_even_if_judged_well():
     json.dumps(results, allow_nan=False)
 
 
+def test_worker_keeps_first_long_even_if_later_choices_would_score_better():
+    raw = artificial(8)
+    raw["samples"][[0, 1, 4, 5, 6, 7], 0, 0] = 12000
+    raw["six"][2, 0, 0] = 3
+    delivered = analysis.first_long(raw, 0, 0)
+    assert delivered["groups"] == 2 and delivered["served"] == 1
+    assert delivered["type_hits"] == 1 and delivered["both_hits"] == 0
+    assert analysis.first_long(raw, 4, 0)["type_hits"] is None
+    assert analysis.first_long(raw, 0, -1)["served"] == 2
+    assert analysis.first_long(raw, 0, len(PLACES_ALL) - 1)["region_hits"] is None
+
+
 def test_exact_copy_or_high_coarse_rate_flags_model():
     clean = {"all_codebooks": {"generated": {"16": {"hits": 0}}},
              "supplementary_all_codebooks_16": {"generated_hits": 0},

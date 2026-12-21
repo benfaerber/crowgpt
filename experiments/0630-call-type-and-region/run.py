@@ -115,6 +115,27 @@ def both(raw, weights):
     }
 
 
+def first_long(raw, t, r):
+    """Descriptive proxy for the chat worker, independent of all judge scores."""
+    long = (raw["samples"][:, t, r] >= 24000).reshape(-1, 4)
+    served = long.any(1)
+    rows = (np.arange(len(long)) * 4 + long.argmax(1))[served]
+
+    def selected(key):
+        return raw[key][rows, t, r]
+
+    place = selected("six") == r if 0 <= r < len(PLACES_ALL) - 1 else None
+    call = selected("human_vote") == t if 0 <= t < 4 else None
+    return {
+        "groups": len(long), "served": len(rows),
+        "isolated": int((selected("isolated") > 0).sum()),
+        "confident": int((selected("crow") >= .5).sum()),
+        "type_hits": int(call.sum()) if call is not None else None,
+        "region_hits": int(place.sum()) if place is not None else None,
+        "both_hits": int((call & place).sum()) if call is not None and place is not None else None,
+    }
+
+
 def verdict(result, judges, flag):
     def clears(est, bar, lower):
         return bool(est and est[0] >= bar and est[1] > lower)
@@ -157,6 +178,9 @@ def report(raw, judges, memo, progress=None, draws=DRAWS):
         progress(len(TYPES) + 1, len(TYPES) + 2)
     result["teacher_agreement"] = by_region(raw["teacher_vote"], len(TYPES), 5, weights)
     result["supplementary_joint_votes"] = both(raw, weights)
+    result["supplementary_first_long"] = {
+        t: {p: first_long(raw, i, j) for j, p in enumerate(PLACES_ALL)}
+        for i, t in enumerate(TYPES)}
     result.update(verdict(result, judges, memo["flag"]))
     if progress:
         progress(len(TYPES) + 2, len(TYPES) + 2)

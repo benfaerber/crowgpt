@@ -103,6 +103,28 @@ inserts both fields ahead of any unit count and the duration, leaving
 the saved tokens alone. Use [0625's training script](../experiments/0625-region-token/fit.py)
 to reproduce its data exclusions and validation procedure.
 
+## Call type and region together (experimental)
+
+With [0630's field checkpoint](../experiments/0630-call-type-and-region/)
+installed, operator **Crow Chat** offers **Call type + region**. Select
+**California** and press **Caw**. In the CLI this is the CawDex class
+`alarm call`, a broad label for caws. It cannot confirm an alarm.
+The public regional picker still uses the separate 0625 model.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m crowgpt.cli sample \
+  --checkpoint results/model-calltype-region-0630-field/model.pt \
+  --decoder-state finetuned --channel channel-015 --temperature 1.1 \
+  --max-frames 460 --region California --call-type 'alarm call' \
+  --seed 630 -n 4 --out results/model-calltype-region-0630-field/samples/california
+```
+
+This checkpoint accepts `alarm call`, `begging`, `rattle`, `song`,
+`flight call` and `unknown`. Omitted type and region controls each get
+their own `unknown` token. Keep the microphone and seed fixed to compare
+requests. Call type names come from the checkpoint. The earlier type
+model still accepts `call` and has no region token.
+
 ## What it does
 
 **Extract** re-runs experiment 0013's burst detector and *keeps the audio* —
