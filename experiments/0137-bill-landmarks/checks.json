@@ -1,0 +1,75 @@
+{
+  "0136": {
+    "clips": 58,
+    "with_openings": 26,
+    "events": 48,
+    "hits": 8,
+    "earlier": 0,
+    "later": 2,
+    "expected": 2.8095238095238093,
+    "p": 0.00173,
+    "passes_timing_test": true,
+    "closest_median_absolute_ms": [
+      130.4000000000005,
+      127.67499999999984
+    ],
+    "closest_median_signed_ms": [
+      -35.425000000000296,
+      10.575000000000387
+    ]
+  },
+  "first": {
+    "clips": 58,
+    "with_openings": 43,
+    "events": 77,
+    "hits": 5,
+    "earlier": 3,
+    "later": 9,
+    "expected": 5.571428571428571,
+    "p": 0.70305,
+    "passes_timing_test": false,
+    "closest_median_absolute_ms": [
+      260.2500000000002,
+      294.8499999999997
+    ],
+    "closest_median_signed_ms": [
+      -70.25,
+      -59.349999999999
+    ]
+  },
+  "refined": {
+    "clips": 58,
+    "with_openings": 46,
+    "events": 109,
+    "hits": 13,
+    "earlier": 3,
+    "later": 8,
+    "expected": 7.142857142857143,
+    "p": 0.01258,
+    "passes_timing_test": true,
+    "closest_median_absolute_ms": [
+      159.99999999999955,
+      174.97499999999837
+    ],
+    "closest_median_signed_ms": [
+      -20.349999999999966,
+      -22.22499999999991
+    ]
+  },
+  "gap": {
+    "clips": 58,
+    "mean_error_reduction": 2.9177494049072266,
+    "interval": [
+      1.4893616408109664,
+      4.945934510231018
+    ]
+  },
+  "angle": {
+    "clips": 39,
+    "mean_error_reduction": 10.802348136901855,
+    "interval": [
+      6.052485847473145,
+      15.745781230926514
+    ]
+  }
+}

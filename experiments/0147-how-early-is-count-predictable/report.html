@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CrowGPT · The first two caws</title>
+<style>
+:root{color-scheme:light dark;--paper:#f7f5ee;--ink:#162e2c;--sub:#50635e;--fine:#cdd7cf;--a:#006d60;--b:#ab5128;--pale:#e3ece6;--card:#fffefa}
+@media(prefers-color-scheme:dark){:root{--paper:#141d1b;--ink:#ebf4ef;--sub:#b0c2ba;--fine:#3d524c;--a:#70d3ba;--b:#fba67c;--pale:#253a32;--card:#1c2925}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:940px;padding:24px clamp(16px,4vw,40px) 56px;margin:auto}
+nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}nav{justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--fine)}
+nav b,.tag{color:var(--a);font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}
+a{color:var(--sub)}nav a{font-size:14px}h1,h2{font:normal clamp(36px,5.5vw,55px)/1.08 Georgia,serif;letter-spacing:-.032em;margin:20px 0 14px}
+h2{font-size:clamp(27px,4vw,36px);margin:10px 0}h3{font-size:17px;margin:0}
+p{max-width:78ch;margin:10px 0 16px}.lead{font-size:18px;color:var(--sub)}.note,small{font-size:13px;color:var(--sub);line-height:1.5}section{padding:26px 0 12px;border-top:1px solid var(--fine)}header{padding:10px 0 16px}
+button,select{cursor:pointer;background:var(--card);color:var(--ink);padding:8px 12px;border-radius:7px;border:1px solid var(--fine);font:inherit;font-size:14px;max-width:100%;min-height:42px}
+button:hover{border-color:var(--a)}button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+figure{margin:16px 0;background:var(--card);border-radius:12px;padding:20px;border:1px solid var(--fine)}
+.chart{display:grid;grid-template-columns:105px minmax(80px,1fr) 49px;gap:14px 12px;align-items:center;margin:20px 0}
+.chart span,.chart b,.nums{font-variant-numeric:tabular-nums}.chart span{font-size:14px}
+.track{background:var(--pale);height:14px;position:relative}.track i{position:absolute;top:-4px;height:22px;width:3px;background:var(--b)}
+.track div{background:var(--a);height:100%}.teal{color:var(--a)}.rust{color:var(--b)}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.columns figure{margin:8px 0}
+svg{display:block;width:100%;height:90px;color:var(--a);background:var(--pale);border-radius:5px;margin-top:14px}
+audio{display:block;width:100%;height:44px;margin:14px 0}label{font-size:14px}#sel{max-width:100%}
+#title{margin:20px 0 12px}.controls{margin-bottom:10px}table{width:100%;border-collapse:collapse}
+th,td{font-size:15px;text-align:left;vertical-align:top;padding:10px 6px;border-bottom:1px solid var(--fine)}
+summary{cursor:pointer;font-weight:600;color:var(--a)}
+@media(max-width:610px){.columns{grid-template-columns:1fr;gap:0}figure{padding:12px}.chart{grid-template-columns:90px minmax(70px,1fr) 41px;gap:12px 7px}.chart b,.chart span,th,td{font-size:13px}button{padding:8px 10px}}
+</style></head><body>
+<main><nav><b>CrowGPT / Field notes</b><div class="row"><a href="#pace">Pace</a><a href="#birds">Recordings</a><a href="#energy">Fatigue</a></div></nav>
+<header><h1>What can two caws tell us?</h1>
+<p class="lead">A fourth caw was more likely after a faster start. The first 100 milliseconds alone gave no reliable clue to the final count.</p>
+<small>16 December 2026 · Existing recordings · Experiments 0147–0149</small></header>
+<section id="pace"><div class="tag">01 / American Crow</div><h2>Does another caw follow?</h2>
+<p>Measure the time from the start of the first caw to the start of the second. Compare sequences that have already reached the same minimum count.</p>
+<div id="targets" class="row"><button aria-pressed="true">Fourth caw</button><button aria-pressed="false">Fifth caw</button></div>
+<figure><h3 id="question"></h3><div class="chart" id="bars"></div>
+<small><b class="teal">Bar</b> · Observed rate on held-out recordists &nbsp; <b class="rust">Tick</b> · Simple stopping model</small></figure>
+<p id="detail" aria-live="polite"></p>
+<details><summary>How the comparison works</summary>
+<p>The model assumes a chance of stopping per second at the current count. It uses the first interval to estimate the wait before another call. The bird never needs to choose a total count in this model. It captures much of the fourth-caw result but predicts too much dependence on opening pace for the fifth.</p>
+<p>These are retrospective comparisons. We already know each sequence reached at least three or four calls. We weight each recordist equally within the full comparison, then calculate rates in each speed range using those weights. Counts come from an automatic detector.</p>
+<div id="stats"></div></details></section>
+<section id="birds"><div class="tag">02 / Named Hooded Crows</div><h2>One bird, two different counts</h2>
+<p>In these comparisons the faster start went with the longer sequence 72% of the time, giving each of eight birds equal weight. The archive contains 62 matched groups and 140 overlapping pairs. Two birds account for 49 groups.</p>
+<p class="note">Each pair shares the observer's bird name, date, site and recorder model. Other birds may be audible. Every available comparison appears here, including ties and exceptions.</p>
+<div class="row controls"><label for="bird">Bird</label><select id="bird"></select><label for="direction">Show</label><select id="direction"><option value="all">Every pair</option><option value="faster">Longer starts faster</option><option value="slower">Longer starts slower</option><option value="tied">Equal start</option></select></div>
+<div class="row"><select aria-label="Recording pair" id="sel"></select><button id="prev" aria-label="Previous pair">←</button><button id="next" aria-label="Next pair">→</button></div>
+<p id="title" aria-live="polite"></p>
+<div class="row" id="modes"><button>100 ms</button><button>First caw</button><button>First two</button><button>Whole sequence</button></div>
+<div class="columns" id="clips"></div>
+<p class="note">The marks indicate detected onsets. Both plots use the same time scale. Audio has short fades, silence at the edges and a separate volume adjustment per recording. The classifiers used the original measurements.</p></section>
+<section id="energy"><div class="tag">03 / American Crow</div>
+<h2>The gaps grow as the calls get shorter</h2>
+<p>Across 2,773 runs of four or more calls, the average change per step broke down this way.</p>
+<table><thead><tr><th>What changed</th><th>Average step</th><th>95% interval</th></tr></thead><tbody>
+<tr><td>Caw duration</td><td>−6 ms</td><td>−9 to −3 ms</td></tr>
+<tr><td>Gap after caw</td><td>+29 ms</td><td>+25 to +32 ms</td></tr>
+<tr><td><b>Start to next start</b></td><td><b>+23 ms</b></td><td>+18 to +27 ms</td></tr></tbody></table>
+<p>Even in 1,364 sequences with stable or rising recorded level, the interval grew by about 23 ms per step. A steady fade cannot explain the pattern on its own. The microphone cannot measure breathing, and a quiet period may include a change of caller.</p></section>
+<footer class="note">Local research copy. Trimmed and resampled Xeno-canto recordings are credited with source IDs and license codes. The labels are observer attributions. No new audio was collected.</footer>
+</main>
+<script>
+const D=/*payload*/null, el=id=>document.getElementById(id);
+function make(tag,txt){const e=document.createElement(tag);e.textContent=txt;return e}
+function buttons(name,idx,select){
+ const all=Array.from(el(name).children);
+ all.forEach((b,i)=>{b.onclick=()=>{all.forEach(a=>a.setAttribute('aria-pressed',String(a===b)));select(i)}});
+ all[idx].click();
+}
+const percent=n=>(n*100).toFixed(1)+'%';
+buttons('targets',0,i=>{
+ const stats=Object.values(D.rates[3+i]);el('bars').replaceChildren();
+ el('question').textContent=i?'Of 2,773 runs reaching four, how many reached five?':'Of 4,253 runs reaching three, how many reached four?';
+ const table=document.createElement('table');
+ table.innerHTML='<thead><tr><th>Start</th><th>Runs</th><th>95% interval</th><th>Model</th></tr></thead>';
+ stats.forEach((s,k)=>{
+ const range=['Under 400','400–499','500–599','600–699','700+'][k]+' ms';
+ const t=document.createElement('div');t.className='track';
+ const bar=document.createElement('div');bar.style.width=percent(s.mean);
+ const tick=document.createElement('i');tick.style.left=percent(s.clock);t.append(bar,tick);
+ el('bars').append(make('span',range),t,make('b',percent(s.mean)));
+ const tr=table.insertRow();[range,s.n,percent(s.lo)+'–'+percent(s.hi),percent(s.clock)].forEach(v=>tr.insertCell().textContent=v);
+ });
+ el('stats').replaceChildren(table);
+ el('detail').textContent=i?'The early pace relationship is much weaker here. The data do not establish a special boundary at four.':'Among runs reaching three, 82% of the fastest group continued to a fourth call, compared with 48% of the slowest group.';
+});
+const options=el('sel'),bird=el('bird'),dir=el('direction');
+let mode=3,subset=[];
+function relation(p){const gap=D.clips[p.a].pace-D.clips[p.b].pace;return gap>0?'faster':gap<0?'slower':'tied'}
+function show(){
+ document.querySelectorAll('audio').forEach(x=>x.pause());
+ const pair=subset[options.selectedIndex],holder=el('clips');holder.replaceChildren();
+ if(!pair){el('title').textContent='No pairs for this combination.';return}
+ const clips=[D.clips[pair.a],D.clips[pair.b]];
+ const scaling=Math.max(...clips.map(c=>c.end.at(-1)));
+ el('title').textContent=pair.bird+' · '+pair.date+' · '+({faster:'The longer sequence starts faster.',slower:'The longer sequence starts slower.',tied:'The first intervals are equal.'})[relation(pair)];
+ for(const c of clips){
+ const fig=document.createElement('figure');fig.append(make('h3',c.count+' caws · '+c.pace+' ms first interval'));
+ const width=c.end.at(-1),limit=[100,c.end[0],c.end[1],width][mode];
+ const line=c.wave.map((v,i)=>'M'+i*width/400+' '+(100-v)+'v'+2*v).join(' ');
+ const marks=c.onsets.map(t=>'<path d="M'+t+' 0v200" stroke="var(--ink)" stroke-width="6"/>').join('');
+ const image=document.createElement('div');
+ image.innerHTML='<svg aria-hidden="true" viewBox="0 0 '+scaling+' 200" preserveAspectRatio="none"><path d="'+line+'" stroke="currentColor" stroke-width="'+width/400+'"/>'+marks+'<rect x="'+limit+'" width="'+(scaling-limit)+'" height="200" fill="var(--pale)" opacity=".82"/></svg>';
+ const player=document.createElement('audio');player.controls=true;player.preload='metadata';player.src=c.ref+'-'+['early','first','two','all'][mode]+'.wav';
+ player.setAttribute('aria-label',pair.bird+' '+c.count+' caw recording');
+ player.onplay=()=>document.querySelectorAll('audio').forEach(a=>{if(a!==player)a.pause()});
+ fig.append(image,player,make('small','XC'+c.ref+' · '+c.by+' · CC '+c.license.replace('/',' ').toUpperCase()));holder.append(fig)
+ }
+}
+function filter(){
+ subset=D.pairs.filter(p=>(!bird.value||bird.value===p.bird)&&(dir.value==='all'||relation(p)===dir.value));
+ options.replaceChildren();subset.forEach((p,i)=>options.add(new Option((i+1)+' / '+subset.length+' · '+p.bird+' · '+p.date+' · '+D.clips[p.a].count+' vs '+D.clips[p.b].count,i)));
+ el('prev').disabled=el('next').disabled=!subset.length;show()
+}
+bird.add(new Option('All birds',''));[...new Set(D.pairs.map(p=>p.bird))].forEach(v=>bird.add(new Option(v,v)));
+bird.onchange=dir.onchange=filter;options.onchange=show;
+for(const [key,n] of [['prev',-1],['next',1]])el(key).onclick=()=>{options.selectedIndex=(options.selectedIndex+n+subset.length)%subset.length;show()};
+buttons('modes',3,i=>{mode=i;show()});filter();
+</script></body></html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill landmarks · CrowGPT 0137</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1520;color:#ebf1fa;font:16px/1.45 system-ui;margin:0}
+main{max-width:925px;margin:auto;padding:24px}h1{font-size:clamp(25px,4vw,35px);letter-spacing:-.04em;margin:14px 0 3px}
+p,small,footer{color:#a9bdcf}p{margin:0 0 20px}header,.bar,nav,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#80dcc8;font-weight:600}nav{margin:12px 0}.bar{margin:8px 0 14px}.legend{justify-content:start;font-size:14px;gap:18px;margin-top:9px}
+button,select{border:1px solid #39546b;background:#17293b;border-radius:8px;color:inherit;padding:7px 12px;font:inherit;cursor:pointer}
+button:hover,button:focus{background:#244358}button:disabled{opacity:.45}input{accent-color:#5cdfc9;cursor:pointer}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+figure{margin:0;background:#142333;border-radius:12px;overflow:hidden}
+canvas{display:block;width:100%;height:auto}figcaption{padding:9px 13px;display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}
+output{font-variant-numeric:tabular-nums;color:#8fe3d4}#play{min-width:78px;background:#88e2cf;color:#122435;font-weight:600}
+.timeline{margin-top:15px;display:grid;grid-template-columns:114px auto;gap:5px 12px;align-items:center;font-size:14px;color:#bdd1e3}
+.timeline input{margin:0;width:100%}.track{height:14px;position:relative;display:flex;gap:1px;background:#192a3a}.track i{flex:1}.track ins{position:absolute;background:#fff;width:2px;top:-2px;bottom:-2px}
+footer{margin-top:17px;font-size:14px}#clock{font-variant-numeric:tabular-nums;font-size:14px}
+@media(max-width:620px){main{padding:14px}.panel{gap:6px}figcaption{padding:6px;font-size:13px}nav{gap:5px}.legend{gap:8px}button,select{padding:6px 9px;font-size:14px}}
+</style>
+<main>
+<header><span>CrowGPT &nbsp; / &nbsp; 0137 &nbsp; / &nbsp; Held-out video</span><small id="progress"></small></header>
+<h1>Tracking the bill</h1>
+<p>Compare the full bird model with a second pass that takes a closer look at the tips.</p>
+<nav><div><button id="prev">← Previous</button> <select id="clip" aria-label="Clip"></select> <button id="next">Next →</button></div>
+<div><label><input type="checkbox" checked id="points"> Predictions</label> &nbsp; <label><input type="checkbox" id="marks"> Reference points</label></div></nav>
+<div class="panel">
+<figure><canvas id="base" width="672" height="672"></canvas><figcaption>Full bird <output id="baseGap"></output></figcaption></figure>
+<figure><canvas id="zoom" width="672" height="672"></canvas><figcaption>With close-up pass <output id="zoomGap"></output></figcaption></figure>
+</div>
+<div class="legend"><span style="color:#8ae4ff">● Eye</span><span style="color:#ffcd55">● Upper tip</span><span style="color:#ff82ad">● Lower tip</span><span style="color:#66f3c1">● Mouth corner</span><span>○ Reference</span></div>
+<div class="timeline">
+<span id="clock"></span><input type="range" aria-label="Frame" min="0" max="50" value="0" id="seek">
+<span>Full bird</span><div class="track" id="tb"></div>
+<span>Close-up</span><div class="track" id="tz"></div>
+<span>Silent review</span><div class="track" id="tr"></div>
+<span>Audio call</span><div class="track" id="ta"></div></div>
+<div class="bar"><div><button id="play">Pause</button> <select aria-label="Speed" id="speed"><option value=".25">¼ speed</option><option value=".5" selected>½ speed</option><option value="1">Normal</option></select></div><div><button id="marked">Jump to reference points</button></div></div>
+<footer>Colored bars show predicted openings, earlier AI review marks and the detected sound interval. Reference circles appear only on annotated frames. The gap is in pixels on a 224 px crop. Points can drift when the bill is hidden. The video is silent. Use Space to pause and ← or → to step a frame.</footer>
+</main>
+<script>
+const rows=/*RECORDS*/[];
+const $=id=>document.getElementById(id);
+const colors=['#8ae4ff','#ffcd55','#ff82ad','#66f3c1'];
+let active=0,k=0,photo=null,playing=true,last=0;
+rows.forEach((r,i)=>$('clip').add(new Option(r.tag,i)));
+function track(id,data,color){
+ const box=$(id);box.replaceChildren();
+ for(const v of data){let cell=document.createElement('i');if(v)cell.style.background=color;box.append(cell)}
+ box.append(document.createElement('ins'))
+}
+function render(){
+ if(!photo)return;
+ const r=rows[active];
+ for(const id of ['base','zoom']){
+  const ctx=$(id).getContext('2d'),p=r[id].xy[k];
+  ctx.setTransform(3,0,0,3,0,0);
+  ctx.drawImage(photo,0,k*224,224,224,0,0,224,224);
+  if($('points').checked){
+   ctx.lineWidth=.85;ctx.strokeStyle='#ffffffb0';ctx.beginPath();ctx.moveTo(...p[1]);ctx.lineTo(...p[3]);ctx.lineTo(...p[2]);ctx.stroke();
+   p.forEach((q,j)=>{ctx.beginPath();ctx.arc(...q,2.1,0,Math.PI*2);ctx.fillStyle=colors[j];ctx.strokeStyle='#081622';ctx.fill();ctx.stroke()})
+  }
+  if($('marks').checked&&r.labels[k])r.labels[k].forEach(q=>{if(q){ctx.beginPath();ctx.arc(...q,3.7,0,Math.PI*2);ctx.strokeStyle='#000';ctx.lineWidth=1.8;ctx.stroke();ctx.strokeStyle='white';ctx.lineWidth=1;ctx.stroke()}});
+  $(id+'Gap').textContent=r[id].gap[k].toFixed(1)+' px'
+ }
+ document.querySelectorAll('ins').forEach(el=>el.style.left=(k+.5)*100/51+'%');
+ $('clock').textContent=(k*40)+' ms · '+k;
+ $('seek').value=k
+}
+function go(i){
+ active=i;k=0;photo=null;const r=rows[i];$('clip').value=i;
+ $('progress').textContent='Clip '+(i+1)+' of '+rows.length;
+ $('prev').disabled=i===0;$('next').disabled=i===rows.length-1;
+ track('tb',r.base.open,'#88b6db');track('tz',r.zoom.open,'#4dcab3');
+ track('tr',r.reference,'#b6a3ef');track('ta',r.reference.map((_,t)=>t>=r.audio[0]&&t<=r.audio[1]),'#ecb14f');
+ const img=new Image();img.onload=()=>{if(i===active){photo=img;render()}};img.onerror=()=>{$('progress').textContent='Image unavailable'};img.src=r.tag+'.jpg'
+}
+function play(v){playing=v;$('play').textContent=v?'Pause':'Play'}
+function step(n){play(false);k=Math.max(0,Math.min(50,n));render()}
+$('prev').onclick=()=>go(active-1);$('next').onclick=()=>go(active+1);
+$('clip').onchange=e=>go(+e.target.value);$('play').onclick=()=>play(!playing);
+$('seek').oninput=e=>step(+e.target.value);$('points').onchange=$('marks').onchange=render;
+$('marked').onclick=()=>{const ks=Object.keys(rows[active].labels).map(Number);$('marks').checked=true;step(ks.find(t=>t>k)??ks[0])};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key===' ')play(!playing);else if(e.key==='ArrowLeft')step(k-1);else if(e.key==='ArrowRight')step(k+1);else return;e.preventDefault()});
+function tick(now){if(playing&&photo&&now-last>=40/Number($('speed').value)){k=(k+1)%51;render();last=now} requestAnimationFrame(tick)}
+const start=rows.findIndex(r=>r.tag==='S155');go(start<0?0:start);requestAnimationFrame(tick)
+</script></html>

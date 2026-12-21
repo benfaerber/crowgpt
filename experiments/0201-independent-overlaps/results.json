@@ -1,0 +1,454 @@
+{
+  "real": {
+    "W": 32,
+    "C": 19,
+    "S": 16,
+    "U": 4
+  },
+  "solo": {
+    "S": 14,
+    "W": 2
+  },
+  "mix": {
+    "C": 32,
+    "W": 8
+  },
+  "clear": {
+    "solos": 16,
+    "false": 0,
+    "continuing": {
+      "n": 20,
+      "seen": 13,
+      "valid": 13,
+      "correct": 13,
+      "analyzed": 13,
+      "analyzed_correct": 13
+    },
+    "ending": {
+      "n": 20,
+      "seen": 19,
+      "valid": 19,
+      "correct": 19,
+      "analyzed": 18,
+      "analyzed_correct": 18
+    }
+  },
+  "all": {
+    "solos": 16,
+    "false": 2,
+    "continuing": {
+      "n": 20,
+      "seen": 20,
+      "valid": 17,
+      "correct": 17,
+      "analyzed": 20,
+      "analyzed_correct": 17
+    },
+    "ending": {
+      "n": 20,
+      "seen": 20,
+      "valid": 19,
+      "correct": 19,
+      "analyzed": 19,
+      "analyzed_correct": 18
+    }
+  },
+  "natural": {
+    "clear10": {
+      "n": 5,
+      "next_a": 4,
+      "within100": 3,
+      "residual_ms": [
+        0,
+        -10,
+        20,
+        180
+      ],
+      "two_refs": 5,
+      "continued_two_refs": 4,
+      "solo_bounds": [
+        0.8468972763499201,
+        0.9152166399594244
+      ]
+    },
+    "all10": {
+      "n": 19,
+      "next_a": 13,
+      "within100": 10,
+      "residual_ms": [
+        480,
+        0,
+        -20,
+        -10,
+        -30,
+        20,
+        120,
+        180,
+        30,
+        70,
+        90,
+        10,
+        50
+      ],
+      "two_refs": 17,
+      "continued_two_refs": 11,
+      "solo_bounds": [
+        0.7985164763647336,
+        0.9002620601596326
+      ]
+    },
+    "cases": [
+      {
+        "name": "003",
+        "quality": "W",
+        "k": 2,
+        "pace": 43,
+        "elapsed": 29,
+        "next_a": 91,
+        "residual": 480,
+        "reference": [
+          0.6666666666666666,
+          0.8333333333333333
+        ],
+        "members": 1
+      },
+      {
+        "name": "008",
+        "quality": "C",
+        "k": 2,
+        "pace": 75,
+        "elapsed": 32,
+        "next_a": 75,
+        "residual": 0,
+        "reference": [
+          0.8630921052631579,
+          0.9412719298245613
+        ],
+        "members": 2
+      },
+      {
+        "name": "018",
+        "quality": "W",
+        "k": 3,
+        "pace": 108,
+        "elapsed": 28,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          0.32142857142857145,
+          1.0
+        ],
+        "members": 2
+      },
+      {
+        "name": "020",
+        "quality": "W",
+        "k": 2,
+        "pace": 94,
+        "elapsed": 43,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          1.0,
+          1.0
+        ],
+        "members": 2
+      },
+      {
+        "name": "027",
+        "quality": "C",
+        "k": 2,
+        "pace": 89,
+        "elapsed": 56,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          0.7377112135176651,
+          0.8594470046082949
+        ],
+        "members": 2
+      },
+      {
+        "name": "050",
+        "quality": "W",
+        "k": 2,
+        "pace": 94,
+        "elapsed": 23,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          0.6868386243386243,
+          0.7986111111111112
+        ],
+        "members": 2
+      },
+      {
+        "name": "068",
+        "quality": "W",
+        "k": 2,
+        "pace": 64,
+        "elapsed": 24,
+        "next_a": 62,
+        "residual": -20,
+        "reference": [
+          0.8861427193828351,
+          0.9346640951462553
+        ],
+        "members": 2
+      },
+      {
+        "name": "073",
+        "quality": "C",
+        "k": 2,
+        "pace": 68,
+        "elapsed": 37,
+        "next_a": 67,
+        "residual": -10,
+        "reference": [
+          0.8679365079365079,
+          0.9375132275132274
+        ],
+        "members": 2
+      },
+      {
+        "name": "075",
+        "quality": "W",
+        "k": 3,
+        "pace": 49,
+        "elapsed": 23,
+        "next_a": 46,
+        "residual": -30,
+        "reference": [
+          0.9473684210526315,
+          1.0
+        ],
+        "members": 1
+      },
+      {
+        "name": "077",
+        "quality": "C",
+        "k": 2,
+        "pace": 70,
+        "elapsed": 55,
+        "next_a": 72,
+        "residual": 20,
+        "reference": [
+          0.8657465550322694,
+          0.937851037851038
+        ],
+        "members": 2
+      },
+      {
+        "name": "081",
+        "quality": "W",
+        "k": 2,
+        "pace": 99,
+        "elapsed": 81,
+        "next_a": 111,
+        "residual": 120,
+        "reference": [
+          0.9545454545454546,
+          1.0
+        ],
+        "members": 2
+      },
+      {
+        "name": "090",
+        "quality": "C",
+        "k": 2,
+        "pace": 92,
+        "elapsed": 48,
+        "next_a": 110,
+        "residual": 180,
+        "reference": [
+          0.9,
+          0.9
+        ],
+        "members": 2
+      },
+      {
+        "name": "094",
+        "quality": "W",
+        "k": 2,
+        "pace": 64,
+        "elapsed": 48,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          0.8852205882352941,
+          0.9341176470588235
+        ],
+        "members": 2
+      },
+      {
+        "name": "096",
+        "quality": "W",
+        "k": 4,
+        "pace": 107,
+        "elapsed": 31,
+        "next_a": null,
+        "residual": null,
+        "reference": [
+          0.75,
+          0.75
+        ],
+        "members": 2
+      },
+      {
+        "name": "098",
+        "quality": "W",
+        "k": 3,
+        "pace": 68,
+        "elapsed": 18,
+        "next_a": 71,
+        "residual": 30,
+        "reference": [
+          0.6369937188650638,
+          0.7805068226120857
+        ],
+        "members": 2
+      },
+      {
+        "name": "100",
+        "quality": "W",
+        "k": 3,
+        "pace": 74,
+        "elapsed": 21,
+        "next_a": 81,
+        "residual": 70,
+        "reference": [
+          0.6243475921442023,
+          0.773612792574657
+        ],
+        "members": 2
+      },
+      {
+        "name": "108",
+        "quality": "W",
+        "k": 4,
+        "pace": 80,
+        "elapsed": 26,
+        "next_a": 89,
+        "residual": 90,
+        "reference": [
+          0.7727272727272727,
+          0.8181818181818181
+        ],
+        "members": 2
+      },
+      {
+        "name": "110",
+        "quality": "W",
+        "k": 2,
+        "pace": 70,
+        "elapsed": 53,
+        "next_a": 71,
+        "residual": 10,
+        "reference": [
+          0.8675037202380953,
+          0.9386775362318842
+        ],
+        "members": 2
+      },
+      {
+        "name": "111",
+        "quality": "W",
+        "k": 2,
+        "pace": 100,
+        "elapsed": 32,
+        "next_a": 105,
+        "residual": 50,
+        "reference": [
+          0.9545454545454546,
+          1.0
+        ],
+        "members": 2
+      }
+    ],
+    "clear6": {
+      "n": 5,
+      "next_a": 4,
+      "within100": 3,
+      "residual_ms": [
+        0,
+        -10,
+        20,
+        180
+      ],
+      "two_refs": 5,
+      "continued_two_refs": 4,
+      "solo_bounds": [
+        0.8468972763499201,
+        0.9152166399594244
+      ]
+    },
+    "all6": {
+      "n": 19,
+      "next_a": 13,
+      "within100": 10,
+      "residual_ms": [
+        480,
+        0,
+        -20,
+        -10,
+        -30,
+        20,
+        120,
+        180,
+        30,
+        70,
+        90,
+        10,
+        50
+      ],
+      "two_refs": 17,
+      "continued_two_refs": 11,
+      "solo_bounds": [
+        0.7985164763647336,
+        0.9002620601596326
+      ]
+    },
+    "clear15": {
+      "n": 5,
+      "next_a": 4,
+      "within100": 3,
+      "residual_ms": [
+        0,
+        -10,
+        20,
+        180
+      ],
+      "two_refs": 5,
+      "continued_two_refs": 4,
+      "solo_bounds": [
+        0.8468972763499201,
+        0.9152166399594244
+      ]
+    },
+    "all15": {
+      "n": 18,
+      "next_a": 12,
+      "within100": 10,
+      "residual_ms": [
+        0,
+        -20,
+        -10,
+        -30,
+        20,
+        120,
+        180,
+        30,
+        70,
+        90,
+        10,
+        50
+      ],
+      "two_refs": 17,
+      "continued_two_refs": 11,
+      "solo_bounds": [
+        0.7985164763647336,
+        0.9002620601596326
+      ]
+    }
+  }
+}

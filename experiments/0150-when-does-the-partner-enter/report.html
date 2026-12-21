@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Can a crow hear the end coming? · CrowGPT</title>
+<style>
+:root{--paper:#f5f4ed;--ink:#162f31;--sub:#4c6665;--fine:#ced9d2;--a:#00695e;--b:#a63f19;--card:#fffefa;--pale:#e5efeb;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--paper:#121e20;--ink:#eff8f5;--sub:#adc6c2;--fine:#395254;--a:#81e4cf;--b:#ffab83;--card:#1d3032;--pale:#284241;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+main{width:min(960px,100%);margin:auto;padding:24px clamp(16px,4vw,42px) 66px}
+nav,.row{display:flex;flex-wrap:wrap;gap:9px;align-items:center}nav{justify-content:space-between;border-bottom:1px solid var(--fine);padding-bottom:14px}
+.tag{letter-spacing:.12em;font-size:12px;font-weight:750;text-transform:uppercase;color:var(--a)}
+h1,h2{font:normal clamp(35px,5.2vw,54px)/1.07 Georgia,serif;letter-spacing:-.035em;margin:22px 0 14px}
+h2{font-size:clamp(25px,4vw,35px);margin:8px 0 14px}p{margin:10px 0 15px;max-width:77ch}small,.note,nav{font-size:13px;color:var(--sub)}
+.lead{font-size:18px;color:var(--sub)}a{color:var(--a)}figure{margin:22px 0;padding:20px;border:1px solid var(--fine);border-radius:13px;background:var(--card)}
+button,select{cursor:pointer;color:inherit;background:var(--card);border:1px solid var(--fine);border-radius:7px;padding:8px 12px;font:inherit;font-size:14px;max-width:100%}
+button:hover,select:hover{border-color:var(--a)}button[aria-pressed=true],#jump{background:var(--ink);color:var(--card)}
+audio{width:100%;height:44px;display:block;margin:14px 0}summary{cursor:pointer;color:var(--a)}
+#panel{position:relative;margin:12px 0 6px;cursor:crosshair;overflow:hidden;border-radius:6px;background:var(--pale)}
+#spec{width:100%;height:135px;display:block}#marks{height:69px;position:relative}
+.pin{position:absolute;top:6px;height:27px;border-left:2px solid var(--a);color:var(--a);font-weight:650;font-size:12px;padding-left:3px}
+.pin.reply{top:38px;color:var(--b);border-color:var(--b);white-space:nowrap}.pin.beat{border-left:2px dashed var(--sub);color:var(--sub)}
+#cursor{height:100%;position:absolute;top:0;border-left:2px solid #ffc246;pointer-events:none}
+.a{color:var(--a)}.b{color:var(--b)}#headline{font:normal clamp(22px,3vw,29px)/1.15 Georgia,serif;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:20px 0}.grid div{background:var(--pale);padding:16px;border-radius:10px}
+strong{display:block;font:normal 35px Georgia,serif;color:var(--a);margin-bottom:8px}
+section{margin:32px 0}#desc{font-style:italic}#source{overflow-wrap:anywhere}
+@media(max-width:600px){figure{padding:12px}.grid{grid-template-columns:1fr}#spec{height:104px}button,select{padding:8px}#sel{width:100%}.pin{font-size:10px;padding-left:1px}}
+</style></head><body><main>
+<nav><b class="tag">CrowGPT / Field notes</b><div class="row"><a href="#listen">Listen</a><a href="#clock">Forecasts</a><a href="#limits">Limits</a><a id="save" href="crow-timing.html" download>Save offline</a></div></nav>
+<h1>Can a crow hear the end coming?</h1>
+<p class="lead">In one exchange, Necklace starts calling roughly a quarter of a second before Half Dome’s fifth caw. In three others, the second bird comes in during the pause where another caw could still fit.</p>
+<small>16 December 2026 · Experiments 0150–0152 · Local audio</small>
+<figure id="listen">
+<div class="row"><select id="sel" aria-label="Choose an exchange"></select><button id="prev" aria-label="Previous exchange">←</button><button id="next" aria-label="Next exchange">→</button><small id="pos"></small></div>
+<h2 id="headline" aria-live="polite"></h2>
+<p id="context"></p>
+<div id="panel"><div id="marks"></div><img alt="Stereo spectrogram aligned to the call markers above" id="spec"><div id="cursor"></div></div>
+<div class="row note"><b class="a">Numbered · first bird</b><b class="b">B · reply starts</b><span>Dashed · one more beat</span></div>
+<audio id="audio" controls preload="auto"></audio>
+<div class="row"><button id="jump">Play the handoff</button><button id="start">From start</button><button id="slow" aria-pressed="false">Half speed</button></div>
+<p class="note">Try headphones for faint replies. Click the plot to seek. Brightness shows energy. Orange and blue show left and right channel emphasis. The dashed mark repeats the last interval once beyond A’s final onset.</p>
+<details><summary>Observer’s description and source</summary><p id="desc"></p><div class="note" id="source"></div></details>
+</figure>
+<section><div class="tag">01 / The handoff</div>
+<h2>One early entry, three quick replies</h2>
+<p>These 18 recordings have at least three opening caws and a clear change of sound. The first count agrees with the observer’s call label. In 17 the second bird starts after the first finishes. In three of those 17 it starts about 140–190 milliseconds later, ahead of the projected next beat. The other 14 start later.</p>
+<p>Faster openings went with shorter waits in 16 of 41 comparisons between sequences of the same length on different dates. The comparisons share recordings. The sample is too small to establish a consistent relationship.</p>
+<p><b>What we can hear in example 12</b></p>
+<p>Half Dome’s first four caws are about 700 milliseconds apart. Necklace comes in around 2.85 seconds. The rhythm projects his fifth at 3.04 seconds and it starts around 3.09. She could be joining the rhythm, interrupting, or responding to a shared event.</p></section>
+<section id="clock"><div class="tag">02 / What the rhythm tells us</div><h2>Timing is easier than counting</h2>
+<p>We used 236 solo recordings of the two named birds. For each forecast, the comparison data came from that bird on other dates. Only the first two onsets were available to the forecast.</p>
+<div class="grid"><div><strong>189 / 194</strong>When a third caw occurred, repeating the interval predicted its start within 100 ms. Using the bird’s usual interval worked 151 times.</div>
+<div><strong>105 / 236</strong>The model predicted the exact total of two to five caws. Always picking that bird’s most common total got 96 right.</div></div>
+<p>The timing test assumes a third caw occurs. The count model also has to predict whether calling continues. In the overlapping example, even after four onsets the model gave a fifth caw only a 24% chance.</p>
+<p>Across 4,253 American Crow sequences that reached a third pulse, repeating the first interval landed within 100 ms about 60% of the time, versus 45% using the training median. Each recordist had equal weight.</p></section>
+<section id="limits"><div class="tag">03 / Limits</div><h2>What would count as anticipation?</h2>
+<p>A stronger test would compare the same listener hearing otherwise matched sequences that differ in opening rhythm. We would look for its reply to shift before the ending gives the answer away.</p>
+<p>One observer described all 64 candidate exchanges. We marked anonymous spectrograms before checking the labels. Faint or overlapping voices are particularly easy to miss. The 18 examples are a selected set. A separate stereo search missed many known overlaps in test mixes.</p>
+<p class="note">Names and call descriptions come from the observer. Boundaries are approximate arrival times at the microphone. The audio excerpts retain their original timing and stereo balance, with peak normalization, resampling and a short end fade. One exchange starts with a Carrion Crow.</p></section></main>
+<script>
+const data=/*data*/[],get=id=>document.getElementById(id),audio=get('audio'),sel=get('sel');
+const assets=/*assets*/null;
+if(assets)get('save').remove();
+function src(name){return assets?assets[name]:name}
+let i=0,speed=1,version=0,localURL=null;
+async function loadClip(key){
+ const ticket=++version;
+ audio.pause(); audio.removeAttribute('src'); audio.load();
+ if(localURL){URL.revokeObjectURL(localURL);localURL=null}
+ get('jump').disabled=get('start').disabled=true;
+ try{
+  const res=await fetch(src(key+'.wav'));
+  if(!res.ok)throw Error('audio');
+  const blob=await res.blob();
+  if(ticket!==version)return;
+  localURL=URL.createObjectURL(blob);
+  audio.onloadedmetadata=()=>{if(ticket===version)get('jump').disabled=get('start').disabled=false};
+  audio.src=localURL;
+ }catch{if(ticket===version)get('pos').textContent='Audio unavailable'}
+}
+const fmt=t=>(t/100).toFixed(2)+' s';
+data.forEach((r,k)=>sel.add(new Option('Clip '+r.key+'  ·  '+r.a.length+' caws  ·  '+r.date,k)));
+function pin(t,txt,cls=''){
+ const p=document.createElement('span');p.className='pin '+cls;p.textContent=txt;p.style.left=t*100/data[i].duration+'%';get('marks').append(p);
+}
+function render(k){
+ i=(k+data.length)%data.length;sel.value=i;const r=data[i],gap=r.b-r.end;
+ get('pos').textContent=(i+1)+' of '+data.length;
+ get('headline').textContent=gap<0?'Necklace enters before the fifth caw':'The reply begins about '+fmt(gap)+' after the last caw ends';
+ get('context').textContent=gap<0?'Listen for the lower call on the right at 2.85 s. Half Dome’s fifth caw follows about 240 ms later, while Necklace is still calling.':'The reply starts at '+fmt(r.b)+', about '+fmt(Math.abs(r.b-r.next))+(r.b<r.next?' before':' after')+' the projected next beat.';
+ get('marks').replaceChildren();r.a.forEach((t,j)=>pin(t,j+1));pin(r.b,'B','reply');pin(r.next,'?','beat');
+ get('spec').src=src(r.key+'.png');loadClip(r.key);audio.defaultPlaybackRate=speed;audio.playbackRate=speed;
+ get('cursor').style.left='0%';get('desc').textContent=r.desc;
+ const a=document.createElement('a');a.href='https://xeno-canto.org/'+r.ref;a.textContent='Xeno-canto '+r.ref;
+ const l=document.createElement('a');l.href=r.license;l.textContent=r.license.replace('https://creativecommons.org/licenses/','CC ');
+ get('source').replaceChildren(a,' · '+r.by+' · ',l);
+}
+function play(t){if(get('jump').disabled)return;audio.currentTime=t;audio.playbackRate=speed;audio.play().catch(err=>{if(err.name!=='AbortError')get('pos').textContent='Use audio controls to play'});}
+get('panel').onclick=e=>{const box=get('panel').getBoundingClientRect();play((e.clientX-box.left)/box.width*data[i].duration/100)};
+function move(){get('cursor').style.left=audio.currentTime*10000/data[i].duration+'%';if(!audio.paused)requestAnimationFrame(move)}
+audio.onplay=move;audio.onseeked=()=>{if(audio.paused)move()};
+sel.onchange=()=>render(Number(sel.value));get('next').onclick=()=>render(i+1);get('prev').onclick=()=>render(i-1);
+get('jump').onclick=()=>play(Math.max(0,data[i].b/100-1.25));get('start').onclick=()=>play(0);
+get('slow').onclick=()=>{speed=speed===1?.5:1;audio.defaultPlaybackRate=speed;audio.playbackRate=speed;get('slow').setAttribute('aria-pressed',String(speed===.5))};
+render(0);
+</script></body></html>

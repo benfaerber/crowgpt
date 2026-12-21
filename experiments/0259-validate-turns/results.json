@@ -1,0 +1,820 @@
+{
+  "development": {
+    "audit": {
+      "files": 23,
+      "days": 20,
+      "pairs": 6,
+      "switches": 100,
+      "overlap": 0,
+      "safe": 100,
+      "near_zero": 4,
+      "cumulative": {
+        "0.1": 6,
+        "0.3": 13,
+        "0.5": 17,
+        "1": 20,
+        "2": 25,
+        "5": 39,
+        "10": 52,
+        "30": 73,
+        "60": 82
+      }
+    },
+    "primary": {
+      "input_switches": 82,
+      "pair_days": 8,
+      "retained_pair_days": 5,
+      "retained_switches": 61,
+      "retained_quick": 11,
+      "pairs": 1,
+      "dates": 5,
+      "passes": false,
+      "statistic": 0.10606500488541579,
+      "agree": 10,
+      "opposite": 0,
+      "comparisons": 10,
+      "positive_pairs": 1,
+      "p": 0.0625,
+      "flips": 32,
+      "exact": true,
+      "at_least": 2,
+      "detail": [
+        {
+          "days": 5,
+          "switches": 61,
+          "score": 0.10606500488541579,
+          "abs_difference": 0.3506716562615203,
+          "agree": 10,
+          "opposite": 0,
+          "comparisons": 10
+        }
+      ]
+    },
+    "diagnostics": {
+      "complete_files": {
+        "input_switches": 17,
+        "pair_days": 3,
+        "retained_pair_days": 0,
+        "retained_switches": 0,
+        "retained_quick": 0,
+        "pairs": 0,
+        "dates": 0,
+        "passes": null
+      },
+      "minimum_two_dates": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 7,
+        "retained_switches": 72,
+        "retained_quick": 12,
+        "pairs": 2,
+        "dates": 7,
+        "passes": null,
+        "statistic": 0.05314607516029598,
+        "agree": 11,
+        "opposite": 0,
+        "comparisons": 11,
+        "positive_pairs": 2,
+        "leave_pair_out": [
+          0.00022714543517617092,
+          0.10606500488541579
+        ],
+        "leave_bird_out": [
+          0.00022714543517617157,
+          0.10606500488541579
+        ]
+      },
+      "minimum_five_dates": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.10606500488541579,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "two_birds": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.10606500488541579,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "no_abutting": {
+        "input_switches": 78,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 58,
+        "retained_quick": 8,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.0728210299773154,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "over_100ms": {
+        "input_switches": 76,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 57,
+        "retained_quick": 7,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.06335486842826454,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "ten_seconds": {
+        "input_switches": 52,
+        "pair_days": 6,
+        "retained_pair_days": 4,
+        "retained_switches": 33,
+        "retained_quick": 10,
+        "pairs": 1,
+        "dates": 4,
+        "passes": null,
+        "statistic": 0.45000014660668114,
+        "agree": 6,
+        "opposite": 0,
+        "comparisons": 6,
+        "positive_pairs": 1
+      },
+      "thirty_seconds": {
+        "input_switches": 73,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 56,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.12691596350102136,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "only_multi": {
+        "input_switches": 9,
+        "pair_days": 2,
+        "retained_pair_days": 0,
+        "retained_switches": 0,
+        "retained_quick": 0,
+        "pairs": 0,
+        "dates": 0,
+        "passes": null
+      },
+      "matched_length_width": {
+        "input_switches": 82,
+        "pair_days": 0,
+        "retained_pair_days": 0,
+        "retained_switches": 0,
+        "retained_quick": 0,
+        "pairs": 0,
+        "dates": 0,
+        "passes": null
+      },
+      "short": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.15561327561327562,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "second": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.14187830687830688,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "log_speed": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.8627152467099295,
+        "agree": 6,
+        "opposite": 4,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "active": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.03253535353535354,
+        "agree": 3,
+        "opposite": 3,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "decay_3": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.052367843100694124,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "rates": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.13874799842312974,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      },
+      "adjusted": {
+        "input_switches": 82,
+        "pair_days": 8,
+        "retained_pair_days": 5,
+        "retained_switches": 61,
+        "retained_quick": 11,
+        "pairs": 1,
+        "dates": 5,
+        "passes": null,
+        "statistic": 0.08009409567145204,
+        "agree": 10,
+        "opposite": 0,
+        "comparisons": 10,
+        "positive_pairs": 1
+      }
+    }
+  },
+  "test": {
+    "audit": {
+      "files": 153,
+      "days": 84,
+      "pairs": 32,
+      "switches": 687,
+      "overlap": 1,
+      "safe": 685,
+      "near_zero": 2,
+      "cumulative": {
+        "0.1": 4,
+        "0.3": 10,
+        "0.5": 18,
+        "1": 34,
+        "2": 52,
+        "5": 112,
+        "10": 183,
+        "30": 392,
+        "60": 509
+      }
+    },
+    "primary": {
+      "input_switches": 509,
+      "pair_days": 106,
+      "retained_pair_days": 93,
+      "retained_switches": 385,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 47,
+      "passes": true,
+      "statistic": 0.00797580429924271,
+      "agree": 264,
+      "opposite": 251,
+      "comparisons": 629,
+      "positive_pairs": 6,
+      "leave_pair_out": [
+        0.0024541757398898537,
+        0.009116520924890409
+      ],
+      "leave_bird_out": [
+        0.0011995027368030696,
+        0.012601835626328804
+      ],
+      "p": 0.0041949790251048745,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 838,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 11,
+          "switches": 36,
+          "score": -2.7605858197188056e-07,
+          "abs_difference": 0.013732822256099937,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 55
+        },
+        {
+          "days": 10,
+          "switches": 29,
+          "score": 0.011157466199692719,
+          "abs_difference": 0.12540982393365874,
+          "agree": 16,
+          "opposite": 20,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 77,
+          "score": 0.000772992584610436,
+          "abs_difference": 0.06894365759089607,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 30,
+          "score": 0.046627204214712704,
+          "abs_difference": 0.23520415553978333,
+          "agree": 11,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "diagnostics": {
+      "complete_files": {
+        "input_switches": 321,
+        "pair_days": 71,
+        "retained_pair_days": 61,
+        "retained_switches": 227,
+        "retained_quick": 5,
+        "pairs": 7,
+        "dates": 38,
+        "passes": null,
+        "statistic": 0.009992326704565239,
+        "agree": 134,
+        "opposite": 143,
+        "comparisons": 340,
+        "positive_pairs": 4,
+        "leave_pair_out": [
+          0.0053223709719822515,
+          0.012050028717808824
+        ],
+        "leave_bird_out": [
+          0.0009407980557291172,
+          0.014344131212323166
+        ]
+      },
+      "minimum_two_dates": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 99,
+        "retained_switches": 399,
+        "retained_quick": 9,
+        "pairs": 11,
+        "dates": 50,
+        "passes": null,
+        "statistic": 0.00759167592442407,
+        "agree": 265,
+        "opposite": 253,
+        "comparisons": 632,
+        "positive_pairs": 7,
+        "leave_pair_out": [
+          0.0036881230953952062,
+          0.008917484550537123
+        ],
+        "leave_bird_out": [
+          0.0032124393073423036,
+          0.010338897363295886
+        ]
+      },
+      "minimum_five_dates": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 89,
+        "retained_switches": 371,
+        "retained_quick": 9,
+        "pairs": 7,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.009115203001682195,
+        "agree": 262,
+        "opposite": 249,
+        "comparisons": 623,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.0028632027995104427,
+          0.010635938848677758
+        ],
+        "leave_bird_out": [
+          0.001499375075462255,
+          0.012601835626328804
+        ]
+      },
+      "two_birds": {
+        "input_switches": 217,
+        "pair_days": 46,
+        "retained_pair_days": 40,
+        "retained_switches": 147,
+        "retained_quick": 0,
+        "pairs": 4,
+        "dates": 33,
+        "passes": null,
+        "statistic": 0.008052204267234492,
+        "agree": 107,
+        "opposite": 103,
+        "comparisons": 247,
+        "positive_pairs": 3,
+        "leave_pair_out": [
+          0.004629042779062127,
+          0.01073934304974305
+        ],
+        "leave_bird_out": [
+          0.001319687157614457,
+          0.010739343049743048
+        ]
+      },
+      "no_abutting": {
+        "input_switches": 507,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 380,
+        "retained_quick": 7,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.004450896121338754,
+        "agree": 263,
+        "opposite": 251,
+        "comparisons": 629,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.002325127918527466,
+          0.0051053587336623305
+        ],
+        "leave_bird_out": [
+          0.0010188357868957261,
+          0.007142649491589816
+        ]
+      },
+      "over_100ms": {
+        "input_switches": 505,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 378,
+        "retained_quick": 5,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.002573954272236668,
+        "agree": 261,
+        "opposite": 252,
+        "comparisons": 629,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.0013477382826000892,
+          0.002951851143457164
+        ],
+        "leave_bird_out": [
+          0.001030639454619622,
+          0.00412773886530258
+        ]
+      },
+      "ten_seconds": {
+        "input_switches": 183,
+        "pair_days": 25,
+        "retained_pair_days": 18,
+        "retained_switches": 70,
+        "retained_quick": 4,
+        "pairs": 5,
+        "dates": 13,
+        "passes": null,
+        "statistic": 0.014478639937897147,
+        "agree": 11,
+        "opposite": 16,
+        "comparisons": 27,
+        "positive_pairs": 3,
+        "leave_pair_out": [
+          0.0006620467831485663,
+          0.024780649976373637
+        ],
+        "leave_bird_out": [
+          0.0006620467831485663,
+          0.03230774373951149
+        ]
+      },
+      "thirty_seconds": {
+        "input_switches": 392,
+        "pair_days": 73,
+        "retained_pair_days": 63,
+        "retained_switches": 267,
+        "retained_quick": 8,
+        "pairs": 7,
+        "dates": 36,
+        "passes": null,
+        "statistic": 0.0105718180059065,
+        "agree": 138,
+        "opposite": 157,
+        "comparisons": 295,
+        "positive_pairs": 4,
+        "leave_pair_out": [
+          0.005776432007978276,
+          0.012694499827393861
+        ],
+        "leave_bird_out": [
+          0.0032158291460207458,
+          0.015011662210229888
+        ]
+      },
+      "only_multi": {
+        "input_switches": 347,
+        "pair_days": 72,
+        "retained_pair_days": 68,
+        "retained_switches": 259,
+        "retained_quick": 5,
+        "pairs": 7,
+        "dates": 40,
+        "passes": null,
+        "statistic": 0.0049230501096725185,
+        "agree": 143,
+        "opposite": 140,
+        "comparisons": 352,
+        "positive_pairs": 4,
+        "leave_pair_out": [
+          0.002442288271996966,
+          0.00592923687217967
+        ],
+        "leave_bird_out": [
+          -0.00038571002765112417,
+          0.0070454076239081275
+        ]
+      },
+      "matched_length_width": {
+        "input_switches": 509,
+        "pair_days": 17,
+        "retained_pair_days": 7,
+        "retained_switches": 71,
+        "retained_quick": 2,
+        "pairs": 2,
+        "dates": 7,
+        "passes": null,
+        "statistic": -0.01299911962514087,
+        "agree": 3,
+        "opposite": 6,
+        "comparisons": 9,
+        "positive_pairs": 1,
+        "leave_pair_out": [
+          -0.02610698603125908,
+          0.00010874678097734167
+        ],
+        "leave_bird_out": [
+          -0.02610698603125908,
+          0.00010874678097734133
+        ]
+      },
+      "short": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.003777135854341736,
+        "agree": 5,
+        "opposite": 0,
+        "comparisons": 629,
+        "positive_pairs": 3,
+        "leave_pair_out": [
+          0.000348472722422302,
+          0.0043167266906762695
+        ],
+        "leave_bird_out": [
+          0.00021008403361344536,
+          0.005555555555555555
+        ]
+      },
+      "second": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.01865380663134819,
+        "agree": 22,
+        "opposite": 3,
+        "comparisons": 629,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.009413874245350314,
+          0.02131863615011222
+        ],
+        "leave_bird_out": [
+          0.0030405350546015507,
+          0.02927536231884058
+        ]
+      },
+      "log_speed": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.20420179614453984,
+        "agree": 333,
+        "opposite": 296,
+        "comparisons": 629,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.01306616133521264,
+          0.2757230047410579
+        ],
+        "leave_bird_out": [
+          -0.03911533713466364,
+          0.36124743188560643
+        ]
+      },
+      "active": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.04156065904093108,
+        "agree": 289,
+        "opposite": 256,
+        "comparisons": 629,
+        "positive_pairs": 6,
+        "leave_pair_out": [
+          0.026013100571950186,
+          0.0538511711178009
+        ],
+        "leave_bird_out": [
+          0.019794058956048043,
+          0.05947009748123788
+        ]
+      },
+      "decay_3": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.006694774487838305,
+        "agree": 318,
+        "opposite": 311,
+        "comparisons": 629,
+        "positive_pairs": 5,
+        "leave_pair_out": [
+          0.0004200622867747833,
+          0.008650865555032632
+        ],
+        "leave_bird_out": [
+          0.0004160764294910691,
+          0.011533302190713458
+        ]
+      },
+      "rates": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.007697340640919731,
+        "agree": 345,
+        "opposite": 284,
+        "comparisons": 629,
+        "positive_pairs": 7,
+        "leave_pair_out": [
+          0.0023384500992367874,
+          0.008879731510510323
+        ],
+        "leave_bird_out": [
+          0.001313149043440494,
+          0.011957600977121393
+        ]
+      },
+      "adjusted": {
+        "input_switches": 509,
+        "pair_days": 106,
+        "retained_pair_days": 93,
+        "retained_switches": 385,
+        "retained_quick": 9,
+        "pairs": 8,
+        "dates": 47,
+        "passes": null,
+        "statistic": 0.007931528654621036,
+        "agree": 325,
+        "opposite": 304,
+        "comparisons": 629,
+        "positive_pairs": 8,
+        "leave_pair_out": [
+          0.0024584058333666403,
+          0.00902179837368969
+        ],
+        "leave_bird_out": [
+          0.0017362789380375534,
+          0.011668966215697001
+        ]
+      }
+    }
+  }
+}

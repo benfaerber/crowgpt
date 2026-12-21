@@ -1,0 +1,2291 @@
+{
+  "verification": {
+    "enumerated": 8,
+    "p": 0.5,
+    "average_files": true
+  },
+  "original": {
+    "statistic": {
+      "input_switches": 509,
+      "pair_days": 106,
+      "retained_pair_days": 93,
+      "retained_switches": 385,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 47,
+      "passes": true,
+      "statistic": 0.00797580429924271,
+      "agree": 264,
+      "opposite": 251,
+      "comparisons": 629,
+      "positive_pairs": 6,
+      "leave_pair_out": [
+        0.0024541757398898537,
+        0.009116520924890409
+      ],
+      "leave_bird_out": [
+        0.0011995027368030696,
+        0.012601835626328804
+      ],
+      "p": 0.0041949790251048745,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 838,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 11,
+          "switches": 36,
+          "score": -2.7605858197188056e-07,
+          "abs_difference": 0.013732822256099937,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 55
+        },
+        {
+          "days": 10,
+          "switches": 29,
+          "score": 0.011157466199692719,
+          "abs_difference": 0.12540982393365874,
+          "agree": 16,
+          "opposite": 20,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 77,
+          "score": 0.000772992584610436,
+          "abs_difference": 0.06894365759089607,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 30,
+          "score": 0.046627204214712704,
+          "abs_difference": 0.23520415553978333,
+          "agree": 11,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 385,
+        "correct": 188,
+        "wrong": 197,
+        "ties": 0,
+        "fraction": 0.4883116883116883,
+        "pairs": 8,
+        "days": 47,
+        "pair_mean": 0.48979270211604864,
+        "day_mean": 0.4983314557782643
+      },
+      "quick": {
+        "n": 26,
+        "correct": 23,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8846153846153846,
+        "pairs": 6,
+        "days": 14,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.9166666666666666
+      },
+      "-1": {
+        "switches": 197,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 188,
+        "quick": 23
+      },
+      "by_pair": [
+        {
+          "n": 7,
+          "correct": 5,
+          "wrong": 2,
+          "ties": 0,
+          "fraction": 0.7142857142857143,
+          "pairs": 1,
+          "days": 5,
+          "pair_mean": 0.7142857142857143,
+          "day_mean": 0.7
+        },
+        {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 4,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        },
+        {
+          "n": 5,
+          "correct": 4,
+          "wrong": 1,
+          "ties": 0,
+          "fraction": 0.8,
+          "pairs": 1,
+          "days": 2,
+          "pair_mean": 0.8,
+          "day_mean": 0.875
+        },
+        {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 4,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        },
+        {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 4,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        },
+        {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 1,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        }
+      ],
+      "comparators": {
+        "activity": {
+          "n": 26,
+          "correct": 18,
+          "wrong": 8,
+          "ties": 0,
+          "fraction": 0.6923076923076923,
+          "pairs": 6,
+          "days": 14,
+          "pair_mean": 0.6392857142857142,
+          "day_mean": 0.6904761904761905
+        },
+        "now": {
+          "n": 26,
+          "correct": 14,
+          "wrong": 9,
+          "ties": 3,
+          "fraction": 0.5961538461538461,
+          "pairs": 6,
+          "days": 14,
+          "pair_mean": 0.4988095238095238,
+          "day_mean": 0.6369047619047619
+        },
+        "elsewhere": {
+          "n": 22,
+          "correct": 5,
+          "wrong": 17,
+          "ties": 0,
+          "fraction": 0.2272727272727273,
+          "pairs": 5,
+          "days": 11,
+          "pair_mean": 0.15428571428571428,
+          "day_mean": 0.2424242424242424
+        },
+        "other": {
+          "n": 26,
+          "correct": 5,
+          "wrong": 21,
+          "ties": 0,
+          "fraction": 0.1923076923076923,
+          "pairs": 6,
+          "days": 14,
+          "pair_mean": 0.12857142857142856,
+          "day_mean": 0.19047619047619047
+        }
+      },
+      "strong": {
+        "n": 24,
+        "correct": 21,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.875,
+        "pairs": 5,
+        "days": 14,
+        "pair_mean": 0.8928571428571429,
+        "day_mean": 0.9142857142857144
+      },
+      "also_elsewhere": {
+        "n": 22,
+        "correct": 19,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8636363636363636,
+        "pairs": 5,
+        "days": 11,
+        "pair_mean": 0.9028571428571428,
+        "day_mean": 0.8484848484848484
+      },
+      "ranges": {
+        "-1_0.3": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 5,
+          "days": 7,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        },
+        "0.3_1": {
+          "n": 17,
+          "correct": 14,
+          "wrong": 3,
+          "ties": 0,
+          "fraction": 0.8235294117647058,
+          "pairs": 6,
+          "days": 11,
+          "pair_mean": 0.8777777777777778,
+          "day_mean": 0.890909090909091
+        },
+        "1_3": {
+          "n": 21,
+          "correct": 9,
+          "wrong": 12,
+          "ties": 0,
+          "fraction": 0.4285714285714286,
+          "pairs": 6,
+          "days": 13,
+          "pair_mean": 0.2638888888888889,
+          "day_mean": 0.4188034188034188
+        },
+        "3_10": {
+          "n": 92,
+          "correct": 46,
+          "wrong": 46,
+          "ties": 0,
+          "fraction": 0.5,
+          "pairs": 8,
+          "days": 33,
+          "pair_mean": 0.44671052631578945,
+          "day_mean": 0.46904337492572784
+        },
+        "10_60": {
+          "n": 246,
+          "correct": 110,
+          "wrong": 136,
+          "ties": 0,
+          "fraction": 0.44715447154471544,
+          "pairs": 8,
+          "days": 47,
+          "pair_mean": 0.4508513192447099,
+          "day_mean": 0.46998173221577483
+        }
+      },
+      "leave_pair_range": [
+        0.8571428571428572,
+        0.9473684210526316
+      ]
+    },
+    "earlier": {
+      "all": {
+        "n": 363,
+        "correct": 170,
+        "wrong": 185,
+        "ties": 8,
+        "fraction": 0.4793388429752066,
+        "pairs": 8,
+        "days": 44,
+        "pair_mean": 0.48047371287696367,
+        "day_mean": 0.47308864182641414
+      },
+      "quick": {
+        "n": 25,
+        "correct": 17,
+        "wrong": 8,
+        "ties": 0,
+        "fraction": 0.6799999999999999,
+        "pairs": 6,
+        "days": 14,
+        "pair_mean": 0.7452380952380953,
+        "day_mean": 0.7071428571428572
+      },
+      "-1": {
+        "switches": 185,
+        "quick": 8
+      },
+      "0": {
+        "switches": 8,
+        "quick": 0
+      },
+      "1": {
+        "switches": 170,
+        "quick": 17
+      },
+      "by_pair": [
+        {
+          "n": 7,
+          "correct": 4,
+          "wrong": 3,
+          "ties": 0,
+          "fraction": 0.5714285714285714,
+          "pairs": 1,
+          "days": 5,
+          "pair_mean": 0.5714285714285714,
+          "day_mean": 0.5
+        },
+        {
+          "n": 5,
+          "correct": 2,
+          "wrong": 3,
+          "ties": 0,
+          "fraction": 0.4,
+          "pairs": 1,
+          "days": 2,
+          "pair_mean": 0.4,
+          "day_mean": 0.625
+        },
+        {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 3,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        },
+        {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1,
+          "ties": 0,
+          "fraction": 0.75,
+          "pairs": 1,
+          "days": 4,
+          "pair_mean": 0.75,
+          "day_mean": 0.75
+        },
+        {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1,
+          "ties": 0,
+          "fraction": 0.75,
+          "pairs": 1,
+          "days": 4,
+          "pair_mean": 0.75,
+          "day_mean": 0.75
+        },
+        {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "ties": 0,
+          "fraction": 1.0,
+          "pairs": 1,
+          "days": 1,
+          "pair_mean": 1.0,
+          "day_mean": 1.0
+        }
+      ],
+      "comparators": {
+        "activity": {
+          "n": 25,
+          "correct": 16,
+          "wrong": 9,
+          "ties": 0,
+          "fraction": 0.64,
+          "pairs": 6,
+          "days": 14,
+          "pair_mean": 0.5607142857142857,
+          "day_mean": 0.7880952380952381
+        },
+        "now": {
+          "n": 25,
+          "correct": 14,
+          "wrong": 8,
+          "ties": 3,
+          "fraction": 0.62,
+          "pairs": 6,
+          "days": 14,
+          "pair_mean": 0.5321428571428571,
+          "day_mean": 0.644047619047619
+        },
+        "elsewhere": {
+          "n": 20,
+          "correct": 8,
+          "wrong": 12,
+          "ties": 0,
+          "fraction": 0.4,
+          "pairs": 4,
+          "days": 11,
+          "pair_mean": 0.32857142857142857,
+          "day_mean": 0.3409090909090909
+        },
+        "other": {
+          "n": 22,
+          "correct": 9,
+          "wrong": 13,
+          "ties": 0,
+          "fraction": 0.40909090909090906,
+          "pairs": 6,
+          "days": 12,
+          "pair_mean": 0.38571428571428573,
+          "day_mean": 0.31666666666666665
+        }
+      },
+      "strong": {
+        "n": 16,
+        "correct": 13,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8125,
+        "pairs": 4,
+        "days": 12,
+        "pair_mean": 0.8541666666666666,
+        "day_mean": 0.7916666666666666
+      },
+      "also_elsewhere": {
+        "n": 20,
+        "correct": 13,
+        "wrong": 7,
+        "ties": 0,
+        "fraction": 0.65,
+        "pairs": 4,
+        "days": 11,
+        "pair_mean": 0.6803571428571429,
+        "day_mean": 0.6590909090909091
+      },
+      "ranges": {
+        "-1_0.3": {
+          "n": 9,
+          "correct": 7,
+          "wrong": 2,
+          "ties": 0,
+          "fraction": 0.7777777777777778,
+          "pairs": 5,
+          "days": 7,
+          "pair_mean": 0.8,
+          "day_mean": 0.7857142857142857
+        },
+        "0.3_1": {
+          "n": 16,
+          "correct": 10,
+          "wrong": 6,
+          "ties": 0,
+          "fraction": 0.625,
+          "pairs": 6,
+          "days": 11,
+          "pair_mean": 0.7111111111111111,
+          "day_mean": 0.6818181818181818
+        },
+        "1_3": {
+          "n": 21,
+          "correct": 10,
+          "wrong": 9,
+          "ties": 2,
+          "fraction": 0.5238095238095238,
+          "pairs": 6,
+          "days": 13,
+          "pair_mean": 0.5347222222222222,
+          "day_mean": 0.5042735042735043
+        },
+        "3_10": {
+          "n": 89,
+          "correct": 40,
+          "wrong": 48,
+          "ties": 1,
+          "fraction": 0.4550561797752809,
+          "pairs": 8,
+          "days": 31,
+          "pair_mean": 0.40477732126759586,
+          "day_mean": 0.36779464473961626
+        },
+        "10_60": {
+          "n": 228,
+          "correct": 103,
+          "wrong": 120,
+          "ties": 5,
+          "fraction": 0.46271929824561403,
+          "pairs": 8,
+          "days": 44,
+          "pair_mean": 0.4584222157697768,
+          "day_mean": 0.47807867637413093
+        }
+      },
+      "leave_pair_range": [
+        0.6190476190476191,
+        0.75
+      ]
+    },
+    "two_earlier": {
+      "all": {
+        "n": 300,
+        "correct": 143,
+        "wrong": 157,
+        "ties": 0,
+        "fraction": 0.4766666666666667,
+        "pairs": 8,
+        "days": 40,
+        "pair_mean": 0.48141302061032054,
+        "day_mean": 0.4723663836163836
+      },
+      "quick": {
+        "n": 17,
+        "correct": 13,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.7647058823529411,
+        "pairs": 5,
+        "days": 13,
+        "pair_mean": 0.8333333333333333,
+        "day_mean": 0.7692307692307693
+      },
+      "-1": {
+        "switches": 157,
+        "quick": 4
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 143,
+        "quick": 13
+      }
+    },
+    "month_apart": {
+      "all": {
+        "n": 385,
+        "correct": 190,
+        "wrong": 195,
+        "ties": 0,
+        "fraction": 0.4935064935064935,
+        "pairs": 8,
+        "days": 47,
+        "pair_mean": 0.4953482576716042,
+        "day_mean": 0.5013295215422875
+      },
+      "quick": {
+        "n": 26,
+        "correct": 23,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8846153846153846,
+        "pairs": 6,
+        "days": 14,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.9166666666666666
+      },
+      "-1": {
+        "switches": 195,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 190,
+        "quick": 23
+      }
+    }
+  },
+  "stress": {
+    "date": [
+      0.004773141264245311,
+      0.010507243847572251
+    ],
+    "bird": [
+      0.0011995027368030696,
+      0.012601835626328804
+    ],
+    "pair": [
+      0.0024541757398898545,
+      0.009116520924890412
+    ]
+  },
+  "shuffle": {
+    "observed": 0.007975804299242715,
+    "mean": 1.5210883667022395e-05,
+    "interval": [
+      -0.004404987396812089,
+      0.007223729559020673
+    ],
+    "draws": 100000,
+    "hits": 2058,
+    "p": 0.02058979410205898
+  },
+  "clean": {
+    "statistic": {
+      "input_switches": 474,
+      "pair_days": 100,
+      "retained_pair_days": 89,
+      "retained_switches": 372,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 44,
+      "passes": true,
+      "statistic": 0.006638753581218487,
+      "agree": 252,
+      "opposite": 235,
+      "comparisons": 595,
+      "positive_pairs": 7,
+      "leave_pair_out": [
+        0.0009261177764335991,
+        0.007588462961434154
+      ],
+      "leave_bird_out": [
+        0.001080468508811477,
+        0.010462554477490043
+      ],
+      "p": 0.009819950900245499,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 1963,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 10,
+          "switches": 31,
+          "score": 0.00035229438706124006,
+          "abs_difference": 0.02224090111503415,
+          "agree": 9,
+          "opposite": 12,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 77,
+          "score": 0.000772992584610436,
+          "abs_difference": 0.06894365759089607,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 30,
+          "score": 0.046627204214712704,
+          "abs_difference": 0.23520415553978333,
+          "agree": 11,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 7,
+          "switches": 21,
+          "score": 0.00010849000985571298,
+          "abs_difference": 0.07831464595183403,
+          "agree": 7,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 372,
+        "correct": 181,
+        "wrong": 191,
+        "ties": 0,
+        "fraction": 0.48655913978494625,
+        "pairs": 8,
+        "days": 44,
+        "pair_mean": 0.4869555550213932,
+        "day_mean": 0.4926249997774061
+      },
+      "quick": {
+        "n": 24,
+        "correct": 21,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.875,
+        "pairs": 6,
+        "days": 13,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.9102564102564101
+      },
+      "-1": {
+        "switches": 191,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 181,
+        "quick": 21
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 350,
+        "correct": 164,
+        "wrong": 178,
+        "ties": 8,
+        "fraction": 0.48,
+        "pairs": 8,
+        "days": 42,
+        "pair_mean": 0.48229044834307994,
+        "day_mean": 0.4738995365045785
+      },
+      "quick": {
+        "n": 23,
+        "correct": 15,
+        "wrong": 8,
+        "ties": 0,
+        "fraction": 0.6521739130434783,
+        "pairs": 6,
+        "days": 13,
+        "pair_mean": 0.7035714285714286,
+        "day_mean": 0.7358974358974358
+      },
+      "-1": {
+        "switches": 178,
+        "quick": 8
+      },
+      "0": {
+        "switches": 8,
+        "quick": 0
+      },
+      "1": {
+        "switches": 164,
+        "quick": 15
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 285,
+        "correct": 136,
+        "wrong": 149,
+        "ties": 0,
+        "fraction": 0.47719298245614034,
+        "pairs": 8,
+        "days": 38,
+        "pair_mean": 0.48259118152986075,
+        "day_mean": 0.4732081643846349
+      },
+      "quick": {
+        "n": 14,
+        "correct": 11,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.7857142857142857,
+        "pairs": 5,
+        "days": 11,
+        "pair_mean": 0.8833333333333332,
+        "day_mean": 0.8181818181818182
+      },
+      "-1": {
+        "switches": 149,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 136,
+        "quick": 11
+      }
+    },
+    "month_apart": null
+  },
+  "embedded": {
+    "statistic": {
+      "input_switches": 509,
+      "pair_days": 106,
+      "retained_pair_days": 93,
+      "retained_switches": 385,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 48,
+      "passes": true,
+      "statistic": 0.00797580429924271,
+      "agree": 264,
+      "opposite": 251,
+      "comparisons": 629,
+      "positive_pairs": 6,
+      "leave_pair_out": [
+        0.0024541757398898537,
+        0.009116520924890409
+      ],
+      "leave_bird_out": [
+        0.0011995027368030696,
+        0.012601835626328804
+      ],
+      "p": 0.0028749856250718745,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 574,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 11,
+          "switches": 36,
+          "score": -2.7605858197188056e-07,
+          "abs_difference": 0.013732822256099937,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 55
+        },
+        {
+          "days": 10,
+          "switches": 29,
+          "score": 0.011157466199692719,
+          "abs_difference": 0.12540982393365874,
+          "agree": 16,
+          "opposite": 20,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 77,
+          "score": 0.000772992584610436,
+          "abs_difference": 0.06894365759089607,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 30,
+          "score": 0.046627204214712704,
+          "abs_difference": 0.23520415553978333,
+          "agree": 11,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 385,
+        "correct": 188,
+        "wrong": 197,
+        "ties": 0,
+        "fraction": 0.4883116883116883,
+        "pairs": 8,
+        "days": 48,
+        "pair_mean": 0.48979270211604864,
+        "day_mean": 0.49532291646262233
+      },
+      "quick": {
+        "n": 26,
+        "correct": 23,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8846153846153846,
+        "pairs": 6,
+        "days": 15,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.9222222222222222
+      },
+      "-1": {
+        "switches": 197,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 188,
+        "quick": 23
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 363,
+        "correct": 171,
+        "wrong": 184,
+        "ties": 8,
+        "fraction": 0.4820936639118457,
+        "pairs": 8,
+        "days": 46,
+        "pair_mean": 0.48510334250659326,
+        "day_mean": 0.4783430550693977
+      },
+      "quick": {
+        "n": 25,
+        "correct": 17,
+        "wrong": 8,
+        "ties": 0,
+        "fraction": 0.6799999999999999,
+        "pairs": 6,
+        "days": 15,
+        "pair_mean": 0.7452380952380953,
+        "day_mean": 0.7711111111111111
+      },
+      "-1": {
+        "switches": 184,
+        "quick": 8
+      },
+      "0": {
+        "switches": 8,
+        "quick": 0
+      },
+      "1": {
+        "switches": 171,
+        "quick": 17
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 298,
+        "correct": 143,
+        "wrong": 155,
+        "ties": 0,
+        "fraction": 0.47986577181208057,
+        "pairs": 8,
+        "days": 42,
+        "pair_mean": 0.4861956293059727,
+        "day_mean": 0.47814072015752695
+      },
+      "quick": {
+        "n": 16,
+        "correct": 13,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8125,
+        "pairs": 5,
+        "days": 13,
+        "pair_mean": 0.8833333333333332,
+        "day_mean": 0.8461538461538461
+      },
+      "-1": {
+        "switches": 155,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 143,
+        "quick": 13
+      }
+    },
+    "month_apart": null
+  },
+  "month": {
+    "statistic": {
+      "input_switches": 509,
+      "pair_days": 59,
+      "retained_pair_days": 46,
+      "retained_switches": 385,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 14,
+      "passes": true,
+      "statistic": 0.008723963439228372,
+      "agree": 55,
+      "opposite": 50,
+      "comparisons": 130,
+      "positive_pairs": 5,
+      "leave_pair_out": [
+        0.002901413167599102,
+        0.010079297242216038
+      ],
+      "leave_bird_out": [
+        0.0011936138248896866,
+        0.01407600890951843
+      ],
+      "p": 0.012939453125,
+      "flips": 16384,
+      "exact": true,
+      "at_least": 212,
+      "detail": [
+        {
+          "days": 10,
+          "switches": 78,
+          "score": 0.0061940161153926174,
+          "abs_difference": 0.10566633574819659,
+          "agree": 18,
+          "opposite": 12,
+          "comparisons": 45
+        },
+        {
+          "days": 7,
+          "switches": 29,
+          "score": 0.015105196230430572,
+          "abs_difference": 0.13907477965919396,
+          "agree": 7,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 7,
+          "switches": 61,
+          "score": -0.0007633731816852939,
+          "abs_difference": 0.02999638291078774,
+          "agree": 11,
+          "opposite": 10,
+          "comparisons": 21
+        },
+        {
+          "days": 7,
+          "switches": 60,
+          "score": -2.316414627044549e-05,
+          "abs_difference": 0.002789409047863675,
+          "agree": 9,
+          "opposite": 12,
+          "comparisons": 21
+        },
+        {
+          "days": 5,
+          "switches": 77,
+          "score": 0.00017502275759155513,
+          "abs_difference": 0.04693309955129713,
+          "agree": 4,
+          "opposite": 6,
+          "comparisons": 10
+        },
+        {
+          "days": 4,
+          "switches": 36,
+          "score": -0.00037781899259385,
+          "abs_difference": 0.009893856416688612,
+          "agree": 1,
+          "opposite": 2,
+          "comparisons": 6
+        },
+        {
+          "days": 3,
+          "switches": 14,
+          "score": 1.3390328555842134e-08,
+          "abs_difference": 0.09393172690889816,
+          "agree": 2,
+          "opposite": 0,
+          "comparisons": 3
+        },
+        {
+          "days": 3,
+          "switches": 30,
+          "score": 0.04948181534063326,
+          "abs_difference": 0.22714434148497872,
+          "agree": 3,
+          "opposite": 0,
+          "comparisons": 3
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 385,
+        "correct": 194,
+        "wrong": 191,
+        "ties": 0,
+        "fraction": 0.5038961038961038,
+        "pairs": 8,
+        "days": 14,
+        "pair_mean": 0.5036815910049375,
+        "day_mean": 0.524641470553966
+      },
+      "quick": {
+        "n": 26,
+        "correct": 23,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8846153846153846,
+        "pairs": 6,
+        "days": 6,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.8650793650793651
+      },
+      "-1": {
+        "switches": 191,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 194,
+        "quick": 23
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 331,
+        "correct": 160,
+        "wrong": 166,
+        "ties": 5,
+        "fraction": 0.4909365558912387,
+        "pairs": 8,
+        "days": 13,
+        "pair_mean": 0.49426909779690315,
+        "day_mean": 0.4878291075222021
+      },
+      "quick": {
+        "n": 24,
+        "correct": 17,
+        "wrong": 7,
+        "ties": 0,
+        "fraction": 0.7083333333333334,
+        "pairs": 6,
+        "days": 6,
+        "pair_mean": 0.7869047619047619,
+        "day_mean": 0.7055555555555556
+      },
+      "-1": {
+        "switches": 166,
+        "quick": 7
+      },
+      "0": {
+        "switches": 5,
+        "quick": 0
+      },
+      "1": {
+        "switches": 160,
+        "quick": 17
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 251,
+        "correct": 123,
+        "wrong": 128,
+        "ties": 0,
+        "fraction": 0.4900398406374502,
+        "pairs": 8,
+        "days": 12,
+        "pair_mean": 0.5038537851037851,
+        "day_mean": 0.48616551583303497
+      },
+      "quick": {
+        "n": 15,
+        "correct": 12,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8,
+        "pairs": 5,
+        "days": 4,
+        "pair_mean": 0.8833333333333332,
+        "day_mean": 0.75
+      },
+      "-1": {
+        "switches": 128,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 123,
+        "quick": 12
+      }
+    },
+    "month_apart": null
+  },
+  "strict": {
+    "statistic": {
+      "input_switches": 321,
+      "pair_days": 71,
+      "retained_pair_days": 61,
+      "retained_switches": 227,
+      "retained_quick": 5,
+      "pairs": 7,
+      "dates": 38,
+      "passes": true,
+      "statistic": 0.009992326704565239,
+      "agree": 134,
+      "opposite": 143,
+      "comparisons": 340,
+      "positive_pairs": 4,
+      "leave_pair_out": [
+        0.0053223709719822515,
+        0.012050028717808824
+      ],
+      "leave_bird_out": [
+        0.0009407980557291172,
+        0.014344131212323166
+      ],
+      "p": 0.03607481962590187,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 7214,
+      "detail": [
+        {
+          "days": 21,
+          "switches": 68,
+          "score": 0.006629582212360797,
+          "abs_difference": 0.09701250166449615,
+          "agree": 80,
+          "opposite": 81,
+          "comparisons": 210
+        },
+        {
+          "days": 11,
+          "switches": 40,
+          "score": 0.000579516245237109,
+          "abs_difference": 0.053452632917718616,
+          "agree": 26,
+          "opposite": 26,
+          "comparisons": 55
+        },
+        {
+          "days": 8,
+          "switches": 40,
+          "score": -2.9249040388529388e-05,
+          "abs_difference": 0.00027703649034236527,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 17,
+          "score": 0.02759151736373995,
+          "abs_difference": 0.19538271709920524,
+          "agree": 6,
+          "opposite": 9,
+          "comparisons": 21
+        },
+        {
+          "days": 5,
+          "switches": 31,
+          "score": -0.0023538853748962638,
+          "abs_difference": 0.09089140679052235,
+          "agree": 4,
+          "opposite": 6,
+          "comparisons": 10
+        },
+        {
+          "days": 5,
+          "switches": 16,
+          "score": -0.00048325557415953473,
+          "abs_difference": 0.0007232527789802573,
+          "agree": 3,
+          "opposite": 3,
+          "comparisons": 10
+        },
+        {
+          "days": 4,
+          "switches": 15,
+          "score": 0.038012061100063166,
+          "abs_difference": 0.23971965545782514,
+          "agree": 3,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 227,
+        "correct": 108,
+        "wrong": 119,
+        "ties": 0,
+        "fraction": 0.47577092511013214,
+        "pairs": 7,
+        "days": 38,
+        "pair_mean": 0.48127428390711124,
+        "day_mean": 0.4762338538654328
+      },
+      "quick": {
+        "n": 14,
+        "correct": 12,
+        "wrong": 2,
+        "ties": 0,
+        "fraction": 0.8571428571428572,
+        "pairs": 5,
+        "days": 11,
+        "pair_mean": 0.75,
+        "day_mean": 0.9090909090909091
+      },
+      "-1": {
+        "switches": 119,
+        "quick": 2
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 108,
+        "quick": 12
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 201,
+        "correct": 94,
+        "wrong": 104,
+        "ties": 3,
+        "fraction": 0.47512437810945274,
+        "pairs": 7,
+        "days": 34,
+        "pair_mean": 0.47263177435591225,
+        "day_mean": 0.4683724771960066
+      },
+      "quick": {
+        "n": 14,
+        "correct": 8,
+        "wrong": 6,
+        "ties": 0,
+        "fraction": 0.5714285714285714,
+        "pairs": 5,
+        "days": 11,
+        "pair_mean": 0.4833333333333333,
+        "day_mean": 0.6363636363636364
+      },
+      "-1": {
+        "switches": 104,
+        "quick": 6
+      },
+      "0": {
+        "switches": 3,
+        "quick": 0
+      },
+      "1": {
+        "switches": 94,
+        "quick": 8
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 183,
+        "correct": 88,
+        "wrong": 95,
+        "ties": 0,
+        "fraction": 0.4808743169398907,
+        "pairs": 7,
+        "days": 31,
+        "pair_mean": 0.4775110109211492,
+        "day_mean": 0.4728504470439954
+      },
+      "quick": {
+        "n": 12,
+        "correct": 8,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.6666666666666666,
+        "pairs": 5,
+        "days": 10,
+        "pair_mean": 0.5833333333333333,
+        "day_mean": 0.7
+      },
+      "-1": {
+        "switches": 95,
+        "quick": 4
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 88,
+        "quick": 8
+      }
+    },
+    "month_apart": null
+  },
+  "minimum_gap": {
+    "statistic": {
+      "input_switches": 505,
+      "pair_days": 106,
+      "retained_pair_days": 93,
+      "retained_switches": 378,
+      "retained_quick": 5,
+      "pairs": 8,
+      "dates": 47,
+      "passes": true,
+      "statistic": 0.002573954272236668,
+      "agree": 261,
+      "opposite": 252,
+      "comparisons": 629,
+      "positive_pairs": 5,
+      "leave_pair_out": [
+        0.0013477382826000892,
+        0.002951851143457164
+      ],
+      "leave_bird_out": [
+        0.001030639454619622,
+        0.00412773886530258
+      ],
+      "p": 0.028374858125709373,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 5674,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 11,
+          "switches": 36,
+          "score": -2.7605858197188056e-07,
+          "abs_difference": 0.013732822256099937,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 55
+        },
+        {
+          "days": 10,
+          "switches": 29,
+          "score": 0.011157466199692719,
+          "abs_difference": 0.12540982393365874,
+          "agree": 16,
+          "opposite": 20,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 72,
+          "score": -7.132382630680284e-05,
+          "abs_difference": 4.077896083138927e-05,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 28,
+          "score": 0.0042567204095816,
+          "abs_difference": 0.097716169593746,
+          "agree": 8,
+          "opposite": 9,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 378,
+        "correct": 186,
+        "wrong": 192,
+        "ties": 0,
+        "fraction": 0.4920634920634921,
+        "pairs": 8,
+        "days": 47,
+        "pair_mean": 0.48961232693567347,
+        "day_mean": 0.4950229261090221
+      },
+      "quick": {
+        "n": 22,
+        "correct": 18,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.8181818181818181,
+        "pairs": 6,
+        "days": 13,
+        "pair_mean": 0.8412698412698413,
+        "day_mean": 0.8923076923076922
+      },
+      "-1": {
+        "switches": 192,
+        "quick": 4
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 186,
+        "quick": 18
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 356,
+        "correct": 166,
+        "wrong": 182,
+        "ties": 8,
+        "fraction": 0.47752808988764045,
+        "pairs": 8,
+        "days": 44,
+        "pair_mean": 0.47619432479322776,
+        "day_mean": 0.46663432378673025
+      },
+      "quick": {
+        "n": 21,
+        "correct": 14,
+        "wrong": 7,
+        "ties": 0,
+        "fraction": 0.6666666666666666,
+        "pairs": 6,
+        "days": 13,
+        "pair_mean": 0.7341269841269842,
+        "day_mean": 0.6538461538461539
+      },
+      "-1": {
+        "switches": 182,
+        "quick": 7
+      },
+      "0": {
+        "switches": 8,
+        "quick": 0
+      },
+      "1": {
+        "switches": 166,
+        "quick": 14
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 294,
+        "correct": 139,
+        "wrong": 155,
+        "ties": 0,
+        "fraction": 0.47278911564625853,
+        "pairs": 8,
+        "days": 40,
+        "pair_mean": 0.47428542598272594,
+        "day_mean": 0.46479693917193926
+      },
+      "quick": {
+        "n": 14,
+        "correct": 10,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.7142857142857143,
+        "pairs": 3,
+        "days": 11,
+        "pair_mean": 0.7222222222222222,
+        "day_mean": 0.7272727272727273
+      },
+      "-1": {
+        "switches": 155,
+        "quick": 4
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 139,
+        "quick": 10
+      }
+    },
+    "month_apart": null
+  },
+  "only_multi": {
+    "statistic": {
+      "input_switches": 347,
+      "pair_days": 72,
+      "retained_pair_days": 68,
+      "retained_switches": 259,
+      "retained_quick": 5,
+      "pairs": 7,
+      "dates": 40,
+      "passes": false,
+      "statistic": 0.0049230501096725185,
+      "agree": 143,
+      "opposite": 140,
+      "comparisons": 352,
+      "positive_pairs": 4,
+      "leave_pair_out": [
+        0.002442288271996966,
+        0.00592923687217967
+      ],
+      "leave_bird_out": [
+        -0.00038571002765112417,
+        0.0070454076239081275
+      ],
+      "p": 0.09655451722741386,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 19310,
+      "detail": [
+        {
+          "days": 17,
+          "switches": 57,
+          "score": -0.00015266393595360708,
+          "abs_difference": 0.03013550253121314,
+          "agree": 47,
+          "opposite": 38,
+          "comparisons": 136
+        },
+        {
+          "days": 13,
+          "switches": 44,
+          "score": 0.0003483831135373884,
+          "abs_difference": 0.03768183826373147,
+          "agree": 37,
+          "opposite": 38,
+          "comparisons": 78
+        },
+        {
+          "days": 12,
+          "switches": 50,
+          "score": 1.1885081848269792e-06,
+          "abs_difference": 0.0030560214422951596,
+          "agree": 34,
+          "opposite": 32,
+          "comparisons": 66
+        },
+        {
+          "days": 7,
+          "switches": 20,
+          "score": 0.01980762113572583,
+          "abs_difference": 0.16209982128774642,
+          "agree": 6,
+          "opposite": 9,
+          "comparisons": 21
+        },
+        {
+          "days": 7,
+          "switches": 27,
+          "score": -0.00027729421746532876,
+          "abs_difference": 0.01083474474338281,
+          "agree": 7,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 6,
+          "switches": 22,
+          "score": 0.015848186629048914,
+          "abs_difference": 0.161474994798026,
+          "agree": 6,
+          "opposite": 6,
+          "comparisons": 15
+        },
+        {
+          "days": 6,
+          "switches": 39,
+          "score": -0.0011140704653703878,
+          "abs_difference": 0.07824685156765923,
+          "agree": 6,
+          "opposite": 9,
+          "comparisons": 15
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 259,
+        "correct": 125,
+        "wrong": 134,
+        "ties": 0,
+        "fraction": 0.4826254826254826,
+        "pairs": 7,
+        "days": 40,
+        "pair_mean": 0.48417872575767307,
+        "day_mean": 0.49492277459382716
+      },
+      "quick": {
+        "n": 10,
+        "correct": 7,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.7,
+        "pairs": 5,
+        "days": 8,
+        "pair_mean": 0.5333333333333333,
+        "day_mean": 0.75
+      },
+      "-1": {
+        "switches": 134,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 125,
+        "quick": 7
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 236,
+        "correct": 113,
+        "wrong": 120,
+        "ties": 3,
+        "fraction": 0.4851694915254237,
+        "pairs": 7,
+        "days": 36,
+        "pair_mean": 0.48710811988844027,
+        "day_mean": 0.4799089164285243
+      },
+      "quick": {
+        "n": 10,
+        "correct": 6,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.6,
+        "pairs": 5,
+        "days": 8,
+        "pair_mean": 0.4666666666666666,
+        "day_mean": 0.625
+      },
+      "-1": {
+        "switches": 120,
+        "quick": 4
+      },
+      "0": {
+        "switches": 3,
+        "quick": 0
+      },
+      "1": {
+        "switches": 113,
+        "quick": 6
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 211,
+        "correct": 104,
+        "wrong": 107,
+        "ties": 0,
+        "fraction": 0.4928909952606635,
+        "pairs": 7,
+        "days": 35,
+        "pair_mean": 0.5041402193115265,
+        "day_mean": 0.4845224756569294
+      },
+      "quick": {
+        "n": 9,
+        "correct": 6,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.6666666666666666,
+        "pairs": 5,
+        "days": 7,
+        "pair_mean": 0.5333333333333333,
+        "day_mean": 0.7142857142857143
+      },
+      "-1": {
+        "switches": 107,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 104,
+        "quick": 6
+      }
+    },
+    "month_apart": null
+  },
+  "no_warnings": {
+    "statistic": {
+      "input_switches": 500,
+      "pair_days": 104,
+      "retained_pair_days": 92,
+      "retained_switches": 379,
+      "retained_quick": 9,
+      "pairs": 8,
+      "dates": 47,
+      "passes": true,
+      "statistic": 0.007960347578423767,
+      "agree": 261,
+      "opposite": 247,
+      "comparisons": 619,
+      "positive_pairs": 6,
+      "leave_pair_out": [
+        0.0024365109160967755,
+        0.009115244350360523
+      ],
+      "leave_bird_out": [
+        0.001174771983492758,
+        0.012577104873018491
+      ],
+      "p": 0.004354978225108874,
+      "flips": 200000,
+      "exact": false,
+      "at_least": 870,
+      "detail": [
+        {
+          "days": 24,
+          "switches": 78,
+          "score": 0.005233995856111739,
+          "abs_difference": 0.08595374051337325,
+          "agree": 105,
+          "opposite": 100,
+          "comparisons": 276
+        },
+        {
+          "days": 16,
+          "switches": 61,
+          "score": 2.425029552091546e-05,
+          "abs_difference": 0.04842916520361182,
+          "agree": 64,
+          "opposite": 53,
+          "comparisons": 120
+        },
+        {
+          "days": 13,
+          "switches": 60,
+          "score": -9.212080291182727e-06,
+          "abs_difference": 0.0017715376753337194,
+          "agree": 42,
+          "opposite": 36,
+          "comparisons": 78
+        },
+        {
+          "days": 10,
+          "switches": 29,
+          "score": 0.011157466199692719,
+          "abs_difference": 0.12540982393365874,
+          "agree": 16,
+          "opposite": 20,
+          "comparisons": 45
+        },
+        {
+          "days": 10,
+          "switches": 30,
+          "score": -0.00012392982513353019,
+          "abs_difference": 0.006356386429911845,
+          "agree": 9,
+          "opposite": 12,
+          "comparisons": 45
+        },
+        {
+          "days": 8,
+          "switches": 77,
+          "score": 0.000772992584610436,
+          "abs_difference": 0.06894365759089607,
+          "agree": 12,
+          "opposite": 16,
+          "comparisons": 28
+        },
+        {
+          "days": 7,
+          "switches": 30,
+          "score": 0.046627204214712704,
+          "abs_difference": 0.23520415553978333,
+          "agree": 11,
+          "opposite": 8,
+          "comparisons": 21
+        },
+        {
+          "days": 4,
+          "switches": 14,
+          "score": 1.338216632869995e-08,
+          "abs_difference": 0.07044883077715594,
+          "agree": 2,
+          "opposite": 2,
+          "comparisons": 6
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 379,
+        "correct": 185,
+        "wrong": 194,
+        "ties": 0,
+        "fraction": 0.48812664907651715,
+        "pairs": 8,
+        "days": 47,
+        "pair_mean": 0.48979270211604864,
+        "day_mean": 0.5003570306761798
+      },
+      "quick": {
+        "n": 26,
+        "correct": 23,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8846153846153846,
+        "pairs": 6,
+        "days": 14,
+        "pair_mean": 0.919047619047619,
+        "day_mean": 0.9166666666666666
+      },
+      "-1": {
+        "switches": 194,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 185,
+        "quick": 23
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 357,
+        "correct": 167,
+        "wrong": 182,
+        "ties": 8,
+        "fraction": 0.4789915966386555,
+        "pairs": 8,
+        "days": 44,
+        "pair_mean": 0.4808676204399889,
+        "day_mean": 0.47277298526075745
+      },
+      "quick": {
+        "n": 25,
+        "correct": 17,
+        "wrong": 8,
+        "ties": 0,
+        "fraction": 0.6799999999999999,
+        "pairs": 6,
+        "days": 14,
+        "pair_mean": 0.7452380952380953,
+        "day_mean": 0.7071428571428572
+      },
+      "-1": {
+        "switches": 182,
+        "quick": 8
+      },
+      "0": {
+        "switches": 8,
+        "quick": 0
+      },
+      "1": {
+        "switches": 167,
+        "quick": 17
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 294,
+        "correct": 140,
+        "wrong": 154,
+        "ties": 0,
+        "fraction": 0.47619047619047616,
+        "pairs": 8,
+        "days": 40,
+        "pair_mean": 0.4819752395008753,
+        "day_mean": 0.4720191613941614
+      },
+      "quick": {
+        "n": 17,
+        "correct": 13,
+        "wrong": 4,
+        "ties": 0,
+        "fraction": 0.7647058823529411,
+        "pairs": 5,
+        "days": 13,
+        "pair_mean": 0.8333333333333333,
+        "day_mean": 0.7692307692307693
+      },
+      "-1": {
+        "switches": 154,
+        "quick": 4
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 140,
+        "quick": 13
+      }
+    },
+    "month_apart": null
+  },
+  "small_population": {
+    "statistic": {
+      "input_switches": 82,
+      "pair_days": 8,
+      "retained_pair_days": 5,
+      "retained_switches": 61,
+      "retained_quick": 11,
+      "pairs": 1,
+      "dates": 5,
+      "passes": false,
+      "statistic": 0.10606500488541579,
+      "agree": 10,
+      "opposite": 0,
+      "comparisons": 10,
+      "positive_pairs": 1,
+      "p": 0.0625,
+      "flips": 32,
+      "exact": true,
+      "at_least": 2,
+      "detail": [
+        {
+          "days": 5,
+          "switches": 61,
+          "score": 0.10606500488541579,
+          "abs_difference": 0.3506716562615203,
+          "agree": 10,
+          "opposite": 0,
+          "comparisons": 10
+        }
+      ]
+    },
+    "held_out": {
+      "all": {
+        "n": 61,
+        "correct": 33,
+        "wrong": 28,
+        "ties": 0,
+        "fraction": 0.5409836065573771,
+        "pairs": 1,
+        "days": 5,
+        "pair_mean": 0.5409836065573771,
+        "day_mean": 0.535465178096757
+      },
+      "quick": {
+        "n": 16,
+        "correct": 13,
+        "wrong": 3,
+        "ties": 0,
+        "fraction": 0.8125,
+        "pairs": 1,
+        "days": 5,
+        "pair_mean": 0.8125,
+        "day_mean": 0.9028571428571428
+      },
+      "-1": {
+        "switches": 28,
+        "quick": 3
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 33,
+        "quick": 13
+      }
+    },
+    "earlier": {
+      "all": {
+        "n": 41,
+        "correct": 22,
+        "wrong": 19,
+        "ties": 0,
+        "fraction": 0.5365853658536586,
+        "pairs": 1,
+        "days": 4,
+        "pair_mean": 0.5365853658536586,
+        "day_mean": 0.5318314726209463
+      },
+      "quick": {
+        "n": 11,
+        "correct": 9,
+        "wrong": 2,
+        "ties": 0,
+        "fraction": 0.8181818181818181,
+        "pairs": 1,
+        "days": 4,
+        "pair_mean": 0.8181818181818181,
+        "day_mean": 0.9285714285714286
+      },
+      "-1": {
+        "switches": 19,
+        "quick": 2
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 22,
+        "quick": 9
+      }
+    },
+    "two_earlier": {
+      "all": {
+        "n": 39,
+        "correct": 21,
+        "wrong": 18,
+        "ties": 0,
+        "fraction": 0.5384615384615384,
+        "pairs": 1,
+        "days": 3,
+        "pair_mean": 0.5384615384615384,
+        "day_mean": 0.5424419634945951
+      },
+      "quick": {
+        "n": 10,
+        "correct": 8,
+        "wrong": 2,
+        "ties": 0,
+        "fraction": 0.8,
+        "pairs": 1,
+        "days": 3,
+        "pair_mean": 0.8,
+        "day_mean": 0.9047619047619048
+      },
+      "-1": {
+        "switches": 18,
+        "quick": 2
+      },
+      "0": {
+        "switches": 0,
+        "quick": 0
+      },
+      "1": {
+        "switches": 21,
+        "quick": 8
+      }
+    },
+    "month_apart": null
+  },
+  "direction_estimate": {
+    "n": 26,
+    "correct": 23,
+    "wrong": 3,
+    "ties": 0,
+    "fraction": 0.8846153846153846,
+    "pairs": 6,
+    "days": 14,
+    "pair_mean": 0.919047619047619,
+    "day_mean": 0.9166666666666666
+  }
+}

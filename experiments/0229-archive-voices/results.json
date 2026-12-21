@@ -1,0 +1,168 @@
+{
+  "files": 44934,
+  "windows": 461619,
+  "end_max_error": 4.166666667160257e-05,
+  "reviewed_excluded": 151,
+  "short": 2779,
+  "auc": {
+    "y": 0.975,
+    "target": 0.9801136363636364,
+    "score": 0.98125,
+    "duration": 0.28551136363636365
+  },
+  "by_grade": {
+    "R": {
+      "n": 55,
+      "contributors": 52,
+      "positive": 55,
+      "positive_on": 55,
+      "centered_positive": 55,
+      "peak_covers_center": 23,
+      "peak_covers_first_last": 14,
+      "with_other_windows": 53,
+      "hits_with_alternative": 21,
+      "expected_hits_uniform": 6.454511234715526,
+      "median": 9.996754895971328
+    },
+    "P": {
+      "n": 31,
+      "contributors": 29,
+      "positive": 28,
+      "positive_on": 23,
+      "centered_positive": 23,
+      "peak_covers_center": 9,
+      "peak_covers_first_last": 7,
+      "with_other_windows": 31,
+      "hits_with_alternative": 9,
+      "expected_hits_uniform": 2.959531016490398,
+      "median": 6.60602688490431
+    },
+    "X": {
+      "n": 32,
+      "contributors": 27,
+      "positive": 15,
+      "positive_on": 2,
+      "centered_positive": 1,
+      "peak_covers_center": 0,
+      "peak_covers_first_last": 0,
+      "with_other_windows": 32,
+      "hits_with_alternative": 0,
+      "expected_hits_uniform": 2.0722912021653537,
+      "median": -0.8963646052565544
+    }
+  },
+  "fresh": {
+    "files": 44783,
+    "0": {
+      "files": 5568,
+      "contributors": 2319,
+      "unseen": 4615,
+      "without_pulse_candidate": 5094,
+      "species": {
+        "american-crow": 2032,
+        "common-raven": 1299,
+        "carrion-crow": 377,
+        "hooded-crow": 363,
+        "eurasian-jackdaw": 311,
+        "rook": 172,
+        "blue-jay": 141,
+        "eurasian-jay": 104,
+        "large-billed-crow": 101,
+        "torresian-crow": 82
+      }
+    },
+    "2": {
+      "files": 2286,
+      "contributors": 1192,
+      "unseen": 1880,
+      "without_pulse_candidate": 1933,
+      "species": {
+        "american-crow": 888,
+        "common-raven": 491,
+        "carrion-crow": 155,
+        "hooded-crow": 134,
+        "blue-jay": 93,
+        "eurasian-jackdaw": 71,
+        "rook": 51,
+        "eurasian-jay": 48,
+        "large-billed-crow": 45,
+        "torresian-crow": 44
+      }
+    },
+    "4": {
+      "files": 1062,
+      "contributors": 682,
+      "unseen": 872,
+      "without_pulse_candidate": 807,
+      "species": {
+        "american-crow": 510,
+        "common-raven": 200,
+        "carrion-crow": 65,
+        "hooded-crow": 59,
+        "blue-jay": 45,
+        "large-billed-crow": 21,
+        "torresian-crow": 21,
+        "eurasian-jay": 19,
+        "rook": 16,
+        "eurasian-jackdaw": 13
+      }
+    },
+    "6": {
+      "files": 523,
+      "contributors": 393,
+      "unseen": 410,
+      "without_pulse_candidate": 340,
+      "species": {
+        "american-crow": 311,
+        "common-raven": 80,
+        "carrion-crow": 33,
+        "blue-jay": 22,
+        "hooded-crow": 21,
+        "large-billed-crow": 12,
+        "torresian-crow": 7,
+        "pied-crow": 6,
+        "eurasian-jay": 6,
+        "rook": 3
+      }
+    }
+  },
+  "fresh_american": {
+    "files": 21783,
+    "0": {
+      "files": 2032,
+      "contributors": 1150,
+      "unseen": 1342,
+      "without_pulse_candidate": 1778,
+      "species": {
+        "american-crow": 2032
+      }
+    },
+    "2": {
+      "files": 888,
+      "contributors": 607,
+      "unseen": 603,
+      "without_pulse_candidate": 672,
+      "species": {
+        "american-crow": 888
+      }
+    },
+    "4": {
+      "files": 510,
+      "contributors": 390,
+      "unseen": 364,
+      "without_pulse_candidate": 340,
+      "species": {
+        "american-crow": 510
+      }
+    },
+    "6": {
+      "files": 311,
+      "contributors": 252,
+      "unseen": 215,
+      "without_pulse_candidate": 177,
+      "species": {
+        "american-crow": 311
+      }
+    }
+  }
+}

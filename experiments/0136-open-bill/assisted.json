@@ -1,0 +1,24 @@
+{
+  "readable": 58,
+  "no_visible_gap": 15,
+  "false_alert_clips": 3,
+  "frames": {
+    "matches": 377,
+    "predicted": 459,
+    "reference": 802,
+    "precision": 0.8213507625272332,
+    "recall": 0.470074812967581,
+    "f1": 0.5979381443298969
+  },
+  "events": {
+    "matches": 25,
+    "predicted": 47,
+    "reference": 66,
+    "precision": 0.5319148936170213,
+    "recall": 0.3787878787878788,
+    "f1": 0.4424778761061947
+  },
+  "recovered_clips": 2,
+  "lost_clips": 0,
+  "no_overlap": 18
+}

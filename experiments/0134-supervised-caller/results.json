@@ -1,0 +1,160 @@
+{
+  "cards": {
+    "raw": {
+      "A": 37,
+      "Neither": 33,
+      "B": 35,
+      "Unclear": 12,
+      "Both": 2
+    },
+    "retained": {
+      "A": 37,
+      "Neither": 33,
+      "B": 33,
+      "Unclear": 11,
+      "Both": 2
+    },
+    "cluster_sizes": [
+      2,
+      3
+    ]
+  },
+  "head_location": {
+    "n": 144,
+    "median_px": 10.682273031508156,
+    "within_32px": 112
+  },
+  "cross_validation": {
+    "ranking": {
+      "n": 70,
+      "combined": {
+        "correct": 36,
+        "ties": 0
+      },
+      "video": {
+        "correct": 30,
+        "ties": 0
+      },
+      "shifted": {
+        "correct": 42,
+        "ties": 0
+      },
+      "shifted_audio": {
+        "correct": 30,
+        "ties": 0
+      },
+      "size": {
+        "correct": 38,
+        "ties": 0
+      }
+    },
+    "single_choice": {
+      "n": 116,
+      "named": 70,
+      "auc": 0.651552795031056,
+      "correct": 69
+    },
+    "test": {
+      "draws": 9999,
+      "p": 0.4686,
+      "passes": false
+    },
+    "by_deck": {
+      "0132": {
+        "n": 45,
+        "combined": {
+          "correct": 20,
+          "ties": 0
+        },
+        "video": {
+          "correct": 15,
+          "ties": 0
+        },
+        "shifted": {
+          "correct": 28,
+          "ties": 0
+        },
+        "shifted_audio": {
+          "correct": 16,
+          "ties": 0
+        },
+        "size": {
+          "correct": 26,
+          "ties": 0
+        }
+      },
+      "0133": {
+        "n": 25,
+        "combined": {
+          "correct": 16,
+          "ties": 0
+        },
+        "video": {
+          "correct": 15,
+          "ties": 0
+        },
+        "shifted": {
+          "correct": 14,
+          "ties": 0
+        },
+        "shifted_audio": {
+          "correct": 14,
+          "ties": 0
+        },
+        "size": {
+          "correct": 12,
+          "ties": 0
+        }
+      }
+    },
+    "paired_differences": {
+      "video": {
+        "only_combined": 12,
+        "only_control": 6
+      },
+      "shifted": {
+        "only_combined": 7,
+        "only_control": 13
+      },
+      "shifted_audio": {
+        "only_combined": 17,
+        "only_control": 11
+      },
+      "size": {
+        "only_combined": 19,
+        "only_control": 21
+      }
+    }
+  },
+  "transfer": {
+    "ranking": {
+      "n": 25,
+      "combined": {
+        "correct": 10,
+        "ties": 0
+      },
+      "video": {
+        "correct": 10,
+        "ties": 0
+      },
+      "shifted": {
+        "correct": 15,
+        "ties": 0
+      },
+      "shifted_audio": {
+        "correct": 12,
+        "ties": 0
+      },
+      "size": {
+        "correct": 12,
+        "ties": 0
+      }
+    },
+    "single_choice": {
+      "n": 44,
+      "named": 25,
+      "auc": 0.7073684210526316,
+      "correct": 25
+    }
+  }
+}

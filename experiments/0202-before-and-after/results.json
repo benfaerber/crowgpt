@@ -1,0 +1,340 @@
+{
+  "clear": {
+    "entries": {
+      "opportunities": 62,
+      "entries": 5,
+      "continuations": 4,
+      "matched": 5,
+      "within": 0,
+      "cases": [
+        {
+          "name": "008",
+          "side": 0,
+          "k": 2,
+          "e": 32,
+          "next_a": true,
+          "controls": 19,
+          "within_file": false,
+          "residual_ms": 0,
+          "reference": 0.7894736842105263,
+          "reference_residual_ms": 8.666666666666666
+        },
+        {
+          "name": "027",
+          "side": 0,
+          "k": 2,
+          "e": 56,
+          "next_a": false,
+          "controls": 4,
+          "within_file": false,
+          "reference": 0.75,
+          "reference_residual_ms": 23.333333333333332
+        },
+        {
+          "name": "073",
+          "side": 0,
+          "k": 2,
+          "e": 37,
+          "next_a": true,
+          "controls": 14,
+          "within_file": false,
+          "residual_ms": -10,
+          "reference": 0.8571428571428571,
+          "reference_residual_ms": 7.5
+        },
+        {
+          "name": "077",
+          "side": 0,
+          "k": 2,
+          "e": 55,
+          "next_a": true,
+          "controls": 14,
+          "within_file": false,
+          "residual_ms": 20,
+          "reference": 0.8571428571428571,
+          "reference_residual_ms": 10.833333333333334
+        },
+        {
+          "name": "090",
+          "side": 0,
+          "k": 2,
+          "e": 48,
+          "next_a": true,
+          "controls": 1,
+          "within_file": false,
+          "residual_ms": 180,
+          "reference": 1.0,
+          "reference_residual_ms": 60.0
+        }
+      ],
+      "test_rate": 0.8,
+      "reference_rate": 0.8507518796992481
+    },
+    "time": {
+      "eligible": 55,
+      "overlapped": 18,
+      "raw_ms": -1.1711711711711708,
+      "shifted_ms": [
+        -23.73723672161172,
+        5.571428571428573,
+        39.44272445820433
+      ],
+      "tail": 0.6316841579210395
+    },
+    "count": {
+      "complete": 14,
+      "comparable": 12,
+      "matched": [
+        0.3333333333333333,
+        0.27232142857142855
+      ]
+    }
+  },
+  "all": {
+    "entries": {
+      "opportunities": 122,
+      "entries": 19,
+      "continuations": 13,
+      "matched": 17,
+      "within": 2,
+      "cases": [
+        {
+          "name": "003",
+          "side": 0,
+          "k": 2,
+          "e": 29,
+          "next_a": true,
+          "controls": 1,
+          "within_file": true,
+          "residual_ms": 480,
+          "reference": 0.0
+        },
+        {
+          "name": "008",
+          "side": 0,
+          "k": 2,
+          "e": 32,
+          "next_a": true,
+          "controls": 32,
+          "within_file": false,
+          "residual_ms": 0,
+          "reference": 0.8125,
+          "reference_residual_ms": 14.23076923076923
+        },
+        {
+          "name": "018",
+          "side": 0,
+          "k": 3,
+          "e": 28,
+          "next_a": false,
+          "controls": 0,
+          "within_file": false
+        },
+        {
+          "name": "020",
+          "side": 0,
+          "k": 2,
+          "e": 43,
+          "next_a": false,
+          "controls": 0,
+          "within_file": false
+        },
+        {
+          "name": "027",
+          "side": 0,
+          "k": 2,
+          "e": 56,
+          "next_a": false,
+          "controls": 5,
+          "within_file": false,
+          "reference": 0.6,
+          "reference_residual_ms": 23.333333333333332
+        },
+        {
+          "name": "050",
+          "side": 0,
+          "k": 2,
+          "e": 23,
+          "next_a": false,
+          "controls": 4,
+          "within_file": false,
+          "reference": 0.25,
+          "reference_residual_ms": 60.0
+        },
+        {
+          "name": "068",
+          "side": 0,
+          "k": 2,
+          "e": 24,
+          "next_a": true,
+          "controls": 30,
+          "within_file": false,
+          "residual_ms": -20,
+          "reference": 0.8666666666666667,
+          "reference_residual_ms": 11.923076923076923
+        },
+        {
+          "name": "073",
+          "side": 0,
+          "k": 2,
+          "e": 37,
+          "next_a": true,
+          "controls": 25,
+          "within_file": false,
+          "residual_ms": -10,
+          "reference": 0.84,
+          "reference_residual_ms": 16.666666666666668
+        },
+        {
+          "name": "075",
+          "side": 0,
+          "k": 3,
+          "e": 23,
+          "next_a": true,
+          "controls": 2,
+          "within_file": false,
+          "residual_ms": -30,
+          "reference": 0.5,
+          "reference_residual_ms": 60.0
+        },
+        {
+          "name": "077",
+          "side": 0,
+          "k": 2,
+          "e": 55,
+          "next_a": true,
+          "controls": 23,
+          "within_file": false,
+          "residual_ms": 20,
+          "reference": 0.9130434782608695,
+          "reference_residual_ms": 11.428571428571429
+        },
+        {
+          "name": "081",
+          "side": 0,
+          "k": 2,
+          "e": 81,
+          "next_a": true,
+          "controls": 1,
+          "within_file": false,
+          "residual_ms": 120,
+          "reference": 1.0,
+          "reference_residual_ms": 30.0
+        },
+        {
+          "name": "090",
+          "side": 0,
+          "k": 2,
+          "e": 48,
+          "next_a": true,
+          "controls": 6,
+          "within_file": false,
+          "residual_ms": 180,
+          "reference": 0.8333333333333334,
+          "reference_residual_ms": 52.0
+        },
+        {
+          "name": "094",
+          "side": 0,
+          "k": 2,
+          "e": 48,
+          "next_a": false,
+          "controls": 25,
+          "within_file": false,
+          "reference": 0.88,
+          "reference_residual_ms": 14.090909090909092
+        },
+        {
+          "name": "096",
+          "side": 0,
+          "k": 4,
+          "e": 31,
+          "next_a": false,
+          "controls": 3,
+          "within_file": false,
+          "reference": 0.0
+        },
+        {
+          "name": "098",
+          "side": 0,
+          "k": 3,
+          "e": 18,
+          "next_a": true,
+          "controls": 18,
+          "within_file": false,
+          "residual_ms": 30,
+          "reference": 0.4444444444444444,
+          "reference_residual_ms": 30.0
+        },
+        {
+          "name": "100",
+          "side": 0,
+          "k": 3,
+          "e": 21,
+          "next_a": true,
+          "controls": 17,
+          "within_file": false,
+          "residual_ms": 70,
+          "reference": 0.4117647058823529,
+          "reference_residual_ms": 24.285714285714285
+        },
+        {
+          "name": "108",
+          "side": 0,
+          "k": 4,
+          "e": 26,
+          "next_a": true,
+          "controls": 1,
+          "within_file": true,
+          "residual_ms": 90,
+          "reference": 0.0
+        },
+        {
+          "name": "110",
+          "side": 0,
+          "k": 2,
+          "e": 53,
+          "next_a": true,
+          "controls": 26,
+          "within_file": false,
+          "residual_ms": 10,
+          "reference": 0.8846153846153846,
+          "reference_residual_ms": 10.869565217391305
+        },
+        {
+          "name": "111",
+          "side": 0,
+          "k": 2,
+          "e": 32,
+          "next_a": true,
+          "controls": 2,
+          "within_file": false,
+          "residual_ms": 50,
+          "reference": 1.0,
+          "reference_residual_ms": 75.0
+        }
+      ],
+      "test_rate": 0.7647058823529411,
+      "reference_rate": 0.6021392948942972
+    },
+    "time": {
+      "eligible": 126,
+      "overlapped": 51,
+      "raw_ms": -2.956862745098043,
+      "shifted_ms": [
+        -21.857027258266655,
+        -2.300443458980041,
+        21.086753200568985
+      ],
+      "tail": 0.526736631684158
+    },
+    "count": {
+      "complete": 41,
+      "comparable": 39,
+      "matched": [
+        0.2564102564102564,
+        0.21065416065416065
+      ]
+    }
+  }
+}

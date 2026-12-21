@@ -1,0 +1,158 @@
+{
+  "adaptive": {
+    "n": 13,
+    "dates": 12,
+    "train": 215,
+    "female_first": 5,
+    "scores": {
+      "spectrum": {
+        "ranked": 13,
+        "both": 10,
+        "first": 5,
+        "second": 8,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "lags": {
+        "ranked": 12,
+        "both": 8,
+        "first": 4,
+        "second": 8,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "pitch": {
+        "ranked": 6,
+        "both": 5,
+        "first": 2,
+        "second": 4,
+        "close": [
+          1,
+          5
+        ]
+      },
+      "fundamental": {
+        "ranked": 8,
+        "both": 5,
+        "first": 4,
+        "second": 4,
+        "close": [
+          2,
+          5
+        ]
+      },
+      "old": {
+        "ranked": 12,
+        "both": 10,
+        "first": 4,
+        "second": 8,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "duration": {
+        "ranked": 8,
+        "both": 0,
+        "first": 2,
+        "second": 6,
+        "close": [
+          3,
+          5
+        ]
+      },
+      "level": {
+        "ranked": 10,
+        "both": null,
+        "first": 4,
+        "second": 6,
+        "close": [
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "fixed": {
+    "n": 13,
+    "dates": 12,
+    "train": 215,
+    "female_first": 5,
+    "scores": {
+      "spectrum": {
+        "ranked": 13,
+        "both": 9,
+        "first": 5,
+        "second": 8,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "lags": {
+        "ranked": 11,
+        "both": 6,
+        "first": 4,
+        "second": 7,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "pitch": {
+        "ranked": 3,
+        "both": 1,
+        "first": 1,
+        "second": 2,
+        "close": [
+          0,
+          5
+        ]
+      },
+      "fundamental": {
+        "ranked": 4,
+        "both": 2,
+        "first": 3,
+        "second": 1,
+        "close": [
+          1,
+          5
+        ]
+      },
+      "old": {
+        "ranked": 12,
+        "both": 9,
+        "first": 4,
+        "second": 8,
+        "close": [
+          5,
+          5
+        ]
+      },
+      "duration": {
+        "ranked": 0,
+        "both": 0,
+        "first": 0,
+        "second": 0,
+        "close": [
+          0,
+          5
+        ]
+      },
+      "level": {
+        "ranked": 10,
+        "both": null,
+        "first": 4,
+        "second": 6,
+        "close": [
+          4,
+          5
+        ]
+      }
+    }
+  }
+}

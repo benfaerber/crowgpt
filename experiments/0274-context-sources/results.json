@@ -1,0 +1,157 @@
+{
+  "extra_annotations": {
+    "checked_files": 6,
+    "rows": 478,
+    "subsets": {
+      "ambient_weak": {
+        "total": 62298,
+        "input": {
+          "rows": 250,
+          "files": 159
+        },
+        "valid": {
+          "rows": 242,
+          "files": 151
+        },
+        "types": {
+          "unassigned": {
+            "rows": 198,
+            "files": 145
+          },
+          "flight call": {
+            "rows": 36,
+            "files": 6
+          },
+          "song": {
+            "rows": 6,
+            "files": 5
+          },
+          "drumming": {
+            "rows": 1,
+            "files": 1
+          },
+          "contact call": {
+            "rows": 1,
+            "files": 1
+          }
+        }
+      },
+      "focal_strong": {
+        "total": 15495,
+        "input": {
+          "rows": 215,
+          "files": 89,
+          "contributors": 70,
+          "local_files": 38
+        },
+        "valid": {
+          "rows": 213,
+          "files": 89,
+          "contributors": 70,
+          "local_files": 38
+        },
+        "types": {
+          "contact call": {
+            "rows": 171,
+            "files": 81,
+            "contributors": 66,
+            "local_files": 33
+          },
+          "bill snapping (series)": {
+            "rows": 7,
+            "files": 1,
+            "contributors": 1,
+            "local_files": 1
+          },
+          "flight call": {
+            "rows": 11,
+            "files": 7,
+            "contributors": 7,
+            "local_files": 4
+          },
+          "begging call": {
+            "rows": 12,
+            "files": 1,
+            "contributors": 1,
+            "local_files": 1
+          },
+          "call": {
+            "rows": 11,
+            "files": 4,
+            "contributors": 4,
+            "local_files": 4
+          },
+          "attack call": {
+            "rows": 1,
+            "files": 1,
+            "contributors": 1,
+            "local_files": 0
+          }
+        }
+      },
+      "ambient_strong": {
+        "total": 15064,
+        "input": {
+          "rows": 13,
+          "files": 4
+        },
+        "valid": {
+          "rows": 13,
+          "files": 4
+        },
+        "types": {
+          "contact call": {
+            "rows": 13,
+            "files": 4
+          }
+        }
+      }
+    }
+  },
+  "linked": {
+    "strict": {
+      "recordings": 224,
+      "contributors": 81,
+      "alarm": {
+        "recordings": 11,
+        "recordists": 7,
+        "max_by_person": 4,
+        "marked_seen": 10
+      },
+      "flight": {
+        "recordings": 49,
+        "recordists": 20,
+        "max_by_person": 25,
+        "marked_seen": 32
+      },
+      "begging": {
+        "recordings": 1,
+        "recordists": 1,
+        "max_by_person": 1,
+        "marked_seen": 1
+      }
+    },
+    "usable": {
+      "recordings": 318,
+      "contributors": 91,
+      "alarm": {
+        "recordings": 19,
+        "recordists": 10,
+        "max_by_person": 8,
+        "marked_seen": 17
+      },
+      "flight": {
+        "recordings": 69,
+        "recordists": 25,
+        "max_by_person": 38,
+        "marked_seen": 47
+      },
+      "begging": {
+        "recordings": 2,
+        "recordists": 1,
+        "max_by_person": 2,
+        "marked_seen": 1
+      }
+    }
+  }
+}

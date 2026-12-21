@@ -1,0 +1,378 @@
+{
+  "input": {
+    "files": 548,
+    "calls": 1730,
+    "blocks": 276,
+    "sequences": 552,
+    "originals": 318,
+    "recordists": 91
+  },
+  "primary": {
+    "end": {
+      "candidates": 133,
+      "covered": 125,
+      "contributors": 46,
+      "originals": 91,
+      "additional_export": 0,
+      "6": {
+        "activity": {
+          "positive": 2,
+          "fraction": 0.03260869565217391,
+          "interval": [
+            0.0,
+            0.08695652173913043
+          ]
+        },
+        "similar": {
+          "positive": 1,
+          "fraction": 0.021739130434782608,
+          "interval": [
+            0.0,
+            0.06521739130434782
+          ]
+        }
+      },
+      "10": {
+        "activity": {
+          "positive": 6,
+          "fraction": 0.04407349896480331,
+          "interval": [
+            0.00672748447204969,
+            0.09992365424430631
+          ]
+        },
+        "similar": {
+          "positive": 2,
+          "fraction": 0.02608695652173913,
+          "interval": [
+            0.0,
+            0.07391304347826087
+          ]
+        }
+      },
+      "14": {
+        "activity": {
+          "positive": 16,
+          "fraction": 0.13711180124223601,
+          "interval": [
+            0.06387034161490683,
+            0.22075698757763965
+          ]
+        },
+        "similar": {
+          "positive": 2,
+          "fraction": 0.02608695652173913,
+          "interval": [
+            0.0,
+            0.07391304347826087
+          ]
+        }
+      }
+    },
+    "continues": {
+      "candidates": 118,
+      "covered": 118,
+      "contributors": 49,
+      "originals": 90,
+      "additional_export": 0,
+      "6": {
+        "activity": {
+          "positive": 114,
+          "fraction": 0.982105885832594,
+          "interval": [
+            0.9548950014788523,
+            1.0
+          ]
+        },
+        "similar": {
+          "positive": 113,
+          "fraction": 0.9770038450162674,
+          "interval": [
+            0.9489056492162082,
+            0.9991126885536824
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 114,
+          "fraction": 0.982105885832594,
+          "interval": [
+            0.9548950014788523,
+            1.0
+          ]
+        },
+        "fourth_similar": {
+          "positive": 113,
+          "fraction": 0.9770038450162674,
+          "interval": [
+            0.9489056492162082,
+            0.9991126885536824
+          ]
+        }
+      },
+      "10": {
+        "activity": {
+          "positive": 117,
+          "fraction": 0.9931972789115646,
+          "interval": [
+            0.9795918367346939,
+            1.0
+          ]
+        },
+        "similar": {
+          "positive": 116,
+          "fraction": 0.988095238095238,
+          "interval": [
+            0.9693877551020408,
+            1.0
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 117,
+          "fraction": 0.9931972789115646,
+          "interval": [
+            0.9795918367346939,
+            1.0
+          ]
+        },
+        "fourth_similar": {
+          "positive": 116,
+          "fraction": 0.988095238095238,
+          "interval": [
+            0.9693877551020408,
+            1.0
+          ]
+        }
+      },
+      "14": {
+        "activity": {
+          "positive": 117,
+          "fraction": 0.9931972789115646,
+          "interval": [
+            0.9795918367346939,
+            1.0
+          ]
+        },
+        "similar": {
+          "positive": 116,
+          "fraction": 0.988095238095238,
+          "interval": [
+            0.9693877551020408,
+            1.0
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 117,
+          "fraction": 0.9931972789115646,
+          "interval": [
+            0.9795918367346939,
+            1.0
+          ]
+        },
+        "fourth_similar": {
+          "positive": 116,
+          "fraction": 0.988095238095238,
+          "interval": [
+            0.9693877551020408,
+            1.0
+          ]
+        }
+      }
+    },
+    "paired": {
+      "activity": {
+        "originals": 23,
+        "contributors": 18,
+        "difference": 0.9953703703703702
+      },
+      "similar": {
+        "originals": 23,
+        "contributors": 18,
+        "difference": 0.9814814814814814
+      }
+    }
+  },
+  "expanded": {
+    "end": {
+      "candidates": 173,
+      "covered": 164,
+      "contributors": 52,
+      "originals": 119,
+      "additional_export": 0,
+      "6": {
+        "activity": {
+          "positive": 2,
+          "fraction": 0.028846153846153848,
+          "interval": [
+            0.0,
+            0.07692307692307693
+          ]
+        },
+        "similar": {
+          "positive": 1,
+          "fraction": 0.019230769230769232,
+          "interval": [
+            0.0,
+            0.057692307692307696
+          ]
+        }
+      },
+      "10": {
+        "activity": {
+          "positive": 7,
+          "fraction": 0.04151757795050478,
+          "interval": [
+            0.007989368355222013,
+            0.09021348443223436
+          ]
+        },
+        "similar": {
+          "positive": 2,
+          "fraction": 0.023076923076923075,
+          "interval": [
+            0.0,
+            0.06538461538461539
+          ]
+        }
+      },
+      "14": {
+        "activity": {
+          "positive": 22,
+          "fraction": 0.15590547663718396,
+          "interval": [
+            0.08218752791923524,
+            0.23942307692307688
+          ]
+        },
+        "similar": {
+          "positive": 3,
+          "fraction": 0.032692307692307694,
+          "interval": [
+            0.0,
+            0.08076923076923077
+          ]
+        }
+      }
+    },
+    "continues": {
+      "candidates": 174,
+      "covered": 173,
+      "contributors": 57,
+      "originals": 134,
+      "additional_export": 0,
+      "6": {
+        "activity": {
+          "positive": 168,
+          "fraction": 0.9831640504770699,
+          "interval": [
+            0.9590643274853801,
+            0.9995383194829178
+          ]
+        },
+        "similar": {
+          "positive": 166,
+          "fraction": 0.9797783933518006,
+          "interval": [
+            0.9554632194521391,
+            0.9973222530009234
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 168,
+          "fraction": 0.9831640504770699,
+          "interval": [
+            0.9590643274853801,
+            0.9995383194829178
+          ]
+        },
+        "fourth_similar": {
+          "positive": 166,
+          "fraction": 0.9797783933518006,
+          "interval": [
+            0.9554632194521391,
+            0.9973222530009234
+          ]
+        }
+      },
+      "10": {
+        "activity": {
+          "positive": 172,
+          "fraction": 0.9941520467836257,
+          "interval": [
+            0.9824561403508771,
+            1.0
+          ]
+        },
+        "similar": {
+          "positive": 170,
+          "fraction": 0.9907663896583564,
+          "interval": [
+            0.9761465066174206,
+            1.0
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 172,
+          "fraction": 0.9941520467836257,
+          "interval": [
+            0.9824561403508771,
+            1.0
+          ]
+        },
+        "fourth_similar": {
+          "positive": 170,
+          "fraction": 0.9907663896583564,
+          "interval": [
+            0.9761465066174206,
+            1.0
+          ]
+        }
+      },
+      "14": {
+        "activity": {
+          "positive": 172,
+          "fraction": 0.9941520467836257,
+          "interval": [
+            0.9824561403508771,
+            1.0
+          ]
+        },
+        "similar": {
+          "positive": 170,
+          "fraction": 0.9907663896583564,
+          "interval": [
+            0.9761465066174206,
+            1.0
+          ]
+        },
+        "fourth_overlap": {
+          "positive": 172,
+          "fraction": 0.9941520467836257,
+          "interval": [
+            0.9824561403508771,
+            1.0
+          ]
+        },
+        "fourth_similar": {
+          "positive": 170,
+          "fraction": 0.9907663896583564,
+          "interval": [
+            0.9761465066174206,
+            1.0
+          ]
+        }
+      }
+    },
+    "paired": {
+      "activity": {
+        "originals": 31,
+        "contributors": 21,
+        "difference": 0.9960317460317459
+      },
+      "similar": {
+        "originals": 31,
+        "contributors": 21,
+        "difference": 0.984126984126984
+      }
+    }
+  }
+}

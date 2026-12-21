@@ -1,0 +1,433 @@
+{
+  "coverage": {
+    "listed": 354,
+    "local": 353,
+    "clock": 343,
+    "contributors": 106,
+    "groups": {
+      "all": {
+        "files": 796,
+        "calls": 2269,
+        "blocks": 337,
+        "sequences": 800,
+        "originals": 282,
+        "recordists": 90
+      },
+      "no_clock_candidate": {
+        "files": 219,
+        "calls": 627,
+        "blocks": 105,
+        "sequences": 220,
+        "originals": 0,
+        "recordists": 0
+      },
+      "unique": {
+        "files": 577,
+        "calls": 1642,
+        "blocks": 273,
+        "sequences": 580,
+        "originals": 282,
+        "recordists": 90
+      },
+      "ambiguous": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "dev": {
+        "files": 135,
+        "calls": 408,
+        "blocks": 70,
+        "sequences": 135,
+        "originals": 72,
+        "recordists": 22
+      },
+      "validation": {
+        "files": 442,
+        "calls": 1234,
+        "blocks": 204,
+        "sequences": 445,
+        "originals": 210,
+        "recordists": 68
+      }
+    }
+  },
+  "development": {
+    "all": {
+      "files": 135,
+      "calls": 408,
+      "blocks": 70,
+      "sequences": 135,
+      "originals": 72,
+      "recordists": 22
+    },
+    "multiple": {
+      "files": 123,
+      "calls": 396,
+      "blocks": 65,
+      "sequences": 123,
+      "originals": 67,
+      "recordists": 20
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 0,
+    "subsequent_edges": 546,
+    "unmeasurable": 0,
+    "contrasts": {
+      "next_db": {
+        "mean": 17.871900669519533,
+        "interval": [
+          15.268709256049837,
+          20.329775842416456
+        ],
+        "recordists": 20,
+        "positive": 20,
+        "files": 123
+      },
+      "shift_db": {
+        "mean": -4.1641499887767175,
+        "interval": [
+          -5.768924747665653,
+          -2.6634205348469404
+        ],
+        "recordists": 20,
+        "positive": 1,
+        "files": 123
+      },
+      "zero_db": {
+        "mean": 0.0023330562851448635,
+        "interval": [
+          -2.172287834175622,
+          2.465264447577949
+        ],
+        "recordists": 20,
+        "positive": 9,
+        "files": 123
+      },
+      "on_db": {
+        "mean": 20.746868327587805,
+        "interval": [
+          17.506225743605594,
+          23.756186068487658
+        ],
+        "recordists": 20,
+        "positive": 20,
+        "files": 123
+      },
+      "off_db": {
+        "mean": 14.996933011451265,
+        "interval": [
+          12.874261243970492,
+          17.13362615765531
+        ],
+        "recordists": 20,
+        "positive": 20,
+        "files": 123
+      },
+      "all_db": {
+        "mean": 19.224380939971574,
+        "interval": [
+          17.17051640217297,
+          21.375862518253733
+        ],
+        "recordists": 20,
+        "positive": 20,
+        "files": 123
+      }
+    },
+    "primary": {
+      "mean": 22.03605065829625,
+      "interval": [
+        18.941967029581082,
+        24.941229804033938
+      ],
+      "recordists": 20,
+      "positive": 20,
+      "files": 123
+    },
+    "wrong_recordings": {
+      "mean": 0.14847651237804665,
+      "interval": [
+        -0.10449352689095028,
+        0.41355470521005
+      ],
+      "recordists": 20,
+      "positive": 10,
+      "files": 123
+    },
+    "over_wrong": {
+      "mean": 17.723424157141487,
+      "interval": [
+        15.169633249703033,
+        20.141770626712486
+      ],
+      "recordists": 20,
+      "positive": 20,
+      "files": 123
+    },
+    "wrong_searches": 2243,
+    "wrong_pass": 60,
+    "conservative": {
+      "files": 105,
+      "calls": 334,
+      "blocks": 59,
+      "sequences": 105,
+      "originals": 61,
+      "recordists": 19
+    }
+  },
+  "validation": {
+    "all": {
+      "files": 442,
+      "calls": 1234,
+      "blocks": 204,
+      "sequences": 445,
+      "originals": 210,
+      "recordists": 68
+    },
+    "multiple": {
+      "files": 362,
+      "calls": 1154,
+      "blocks": 186,
+      "sequences": 365,
+      "originals": 191,
+      "recordists": 66
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 2,
+    "subsequent_edges": 1584,
+    "unmeasurable": 0,
+    "contrasts": {
+      "next_db": {
+        "mean": 18.216795472805877,
+        "interval": [
+          16.592610744918844,
+          19.916281207870004
+        ],
+        "recordists": 66,
+        "positive": 65,
+        "files": 362
+      },
+      "shift_db": {
+        "mean": -4.310480110785356,
+        "interval": [
+          -5.201912760021867,
+          -3.4523303179266365
+        ],
+        "recordists": 66,
+        "positive": 3,
+        "files": 362
+      },
+      "zero_db": {
+        "mean": 0.2330168156042138,
+        "interval": [
+          -1.3884122905618728,
+          1.9792076602881103
+        ],
+        "recordists": 66,
+        "positive": 27,
+        "files": 362
+      },
+      "on_db": {
+        "mean": 21.490466001041828,
+        "interval": [
+          19.529439537534778,
+          23.473901466774997
+        ],
+        "recordists": 66,
+        "positive": 66,
+        "files": 362
+      },
+      "off_db": {
+        "mean": 14.943124944569925,
+        "interval": [
+          13.49296801266618,
+          16.51436050999254
+        ],
+        "recordists": 66,
+        "positive": 65,
+        "files": 362
+      },
+      "all_db": {
+        "mean": 20.03913027776782,
+        "interval": [
+          18.5584550891781,
+          21.594624504305564
+        ],
+        "recordists": 66,
+        "positive": 66,
+        "files": 362
+      }
+    },
+    "primary": {
+      "mean": 22.527275583591233,
+      "interval": [
+        20.621798612260516,
+        24.54756276558715
+      ],
+      "recordists": 66,
+      "positive": 66,
+      "files": 362
+    },
+    "wrong_recordings": {
+      "mean": 0.28360390397566393,
+      "interval": [
+        0.0651450010702435,
+        0.5384488392252261
+      ],
+      "recordists": 66,
+      "positive": 38,
+      "files": 362
+    },
+    "over_wrong": {
+      "mean": 17.933191568830214,
+      "interval": [
+        16.290244621643723,
+        19.63667476854979
+      ],
+      "recordists": 66,
+      "positive": 65,
+      "files": 362
+    },
+    "wrong_searches": 7047,
+    "wrong_pass": 269,
+    "conservative": {
+      "files": 321,
+      "calls": 998,
+      "blocks": 172,
+      "sequences": 324,
+      "originals": 177,
+      "recordists": 62
+    }
+  },
+  "total": {
+    "all": {
+      "files": 577,
+      "calls": 1642,
+      "blocks": 273,
+      "sequences": 580,
+      "originals": 282,
+      "recordists": 90
+    },
+    "multiple": {
+      "files": 485,
+      "calls": 1550,
+      "blocks": 250,
+      "sequences": 488,
+      "originals": 258,
+      "recordists": 86
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 2,
+    "subsequent_edges": 2130,
+    "unmeasurable": 0,
+    "contrasts": {
+      "next_db": {
+        "mean": 18.136587379018355,
+        "interval": [
+          16.738488216427953,
+          19.554715120976034
+        ],
+        "recordists": 86,
+        "positive": 85,
+        "files": 485
+      },
+      "shift_db": {
+        "mean": -4.276449849853115,
+        "interval": [
+          -5.048092820499344,
+          -3.5369547416947213
+        ],
+        "recordists": 86,
+        "positive": 4,
+        "files": 485
+      },
+      "zero_db": {
+        "mean": 0.17936942971605815,
+        "interval": [
+          -1.18120256772571,
+          1.625601444113341
+        ],
+        "recordists": 86,
+        "positive": 36,
+        "files": 485
+      },
+      "on_db": {
+        "mean": 21.31753630954089,
+        "interval": [
+          19.63857560670779,
+          22.985362941994712
+        ],
+        "recordists": 86,
+        "positive": 86,
+        "files": 485
+      },
+      "off_db": {
+        "mean": 14.955638448495815,
+        "interval": [
+          13.729333438217306,
+          16.250672501800352
+        ],
+        "recordists": 86,
+        "positive": 85,
+        "files": 485
+      },
+      "all_db": {
+        "mean": 19.84965368758265,
+        "interval": [
+          18.606197661902552,
+          21.126840407326853
+        ],
+        "recordists": 86,
+        "positive": 86,
+        "files": 485
+      }
+    },
+    "primary": {
+      "mean": 22.41303722887147,
+      "interval": [
+        20.76152286175998,
+        24.08283358142126
+      ],
+      "recordists": 86,
+      "positive": 86,
+      "files": 485
+    },
+    "wrong_recordings": {
+      "mean": 0.2521789291855204,
+      "interval": [
+        0.07370690963205581,
+        0.4586904934241437
+      ],
+      "recordists": 86,
+      "positive": 48,
+      "files": 485
+    },
+    "over_wrong": {
+      "mean": 17.884408449832836,
+      "interval": [
+        16.479886717746986,
+        19.307431086792278
+      ],
+      "recordists": 86,
+      "positive": 85,
+      "files": 485
+    },
+    "wrong_searches": 9290,
+    "wrong_pass": 329,
+    "conservative": {
+      "files": 426,
+      "calls": 1332,
+      "blocks": 230,
+      "sequences": 429,
+      "originals": 238,
+      "recordists": 81
+    }
+  }
+}

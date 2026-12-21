@@ -1,0 +1,500 @@
+{
+  "main": {
+    "n": 291,
+    "end": 155,
+    "originals": 187,
+    "recordists": 72,
+    "rate": 0.5005395299145299,
+    "pace": {
+      "bits": 0.9826090465324735,
+      "accuracy": 0.5802690018315018,
+      "auc": 0.603284878594898,
+      "forecast": 0.4980933298751617,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6909090909090909
+      }
+    },
+    "time": {
+      "bits": 0.9910917835584494,
+      "accuracy": 0.600744301994302,
+      "auc": 0.6165413412977873,
+      "forecast": 0.49961700204739967,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6751262626262625
+      }
+    },
+    "level": {
+      "bits": 1.0259966097917739,
+      "accuracy": 0.5608760683760683,
+      "auc": 0.5567429460216836,
+      "forecast": 0.4944261297836108,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.559469696969697
+      }
+    },
+    "spectrum": {
+      "bits": 0.993243739835974,
+      "accuracy": 0.5917821954280287,
+      "auc": 0.5993438991525082,
+      "forecast": 0.5023839233793445,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6738636363636364
+      }
+    },
+    "combined": {
+      "bits": 1.025739325037531,
+      "accuracy": 0.5897198480531813,
+      "auc": 0.5502106221049406,
+      "forecast": 0.4972555152069972,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6867424242424243
+      }
+    },
+    "gain": -0.03464754147908166
+  },
+  "intervals": {
+    "bootstrap": [
+      -0.06890979403780627,
+      -0.004344572293019756
+    ],
+    "jackknife": [
+      -0.09660863168874759,
+      0.027313548730584267
+    ],
+    "delete_range": [
+      -0.04375369029670357,
+      -0.019567084278231457
+    ],
+    "positive": 33
+  },
+  "agree": {
+    "n": 277,
+    "end": 147,
+    "originals": 180,
+    "recordists": 72,
+    "rate": 0.49418343048277247,
+    "pace": {
+      "bits": 0.9891497574770349,
+      "accuracy": 0.5763861437052226,
+      "auc": 0.5944481479536813,
+      "forecast": 0.4973689641025734,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6814814814814815
+      }
+    },
+    "time": {
+      "bits": 0.9960965696536198,
+      "accuracy": 0.5981959554821396,
+      "auc": 0.6099213258330424,
+      "forecast": 0.49866943375624073,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.658994708994709
+      }
+    },
+    "level": {
+      "bits": 1.0305466055920771,
+      "accuracy": 0.5561650047889082,
+      "auc": 0.5487866587135172,
+      "forecast": 0.4945713401510744,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.5457671957671958
+      }
+    },
+    "spectrum": {
+      "bits": 0.9973322607516955,
+      "accuracy": 0.592311452558163,
+      "auc": 0.5945208439303107,
+      "forecast": 0.5005066886592547,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6563492063492063
+      }
+    },
+    "combined": {
+      "bits": 1.029843276138637,
+      "accuracy": 0.5829965512476477,
+      "auc": 0.5442758092010058,
+      "forecast": 0.49649840476729856,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6738095238095239
+      }
+    },
+    "gain": -0.033746706485016945
+  },
+  "agree_refit": {
+    "n": 277,
+    "end": 147,
+    "originals": 180,
+    "recordists": 72,
+    "rate": 0.49418343048277247,
+    "pace": {
+      "bits": 0.992147470994415,
+      "accuracy": 0.5764775179742284,
+      "auc": 0.5911964401393551,
+      "forecast": 0.49129819627585675,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6814814814814815
+      }
+    },
+    "time": {
+      "bits": 0.9961844405224772,
+      "accuracy": 0.6124503414470518,
+      "auc": 0.6087738137333704,
+      "forecast": 0.4927977622407489,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6537037037037037
+      }
+    },
+    "level": {
+      "bits": 1.040016683914143,
+      "accuracy": 0.5326513595647366,
+      "auc": 0.5335667894938856,
+      "forecast": 0.48650968025261954,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.5521164021164021
+      }
+    },
+    "spectrum": {
+      "bits": 1.0029537885780804,
+      "accuracy": 0.6148781280853648,
+      "auc": 0.5873747562162787,
+      "forecast": 0.4965718032930658,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.7174603174603176
+      }
+    },
+    "combined": {
+      "bits": 1.048718786864289,
+      "accuracy": 0.5676253686615528,
+      "auc": 0.5152910625187826,
+      "forecast": 0.49025854654872864,
+      "paired": {
+        "pairs": 80,
+        "originals": 24,
+        "recordists": 21,
+        "fraction": 0.6325396825396825
+      }
+    },
+    "gain": -0.05253434634181132
+  },
+  "conservative": {
+    "n": 264,
+    "end": 143,
+    "originals": 175,
+    "recordists": 69,
+    "rate": 0.5103991258339085,
+    "pace": {
+      "bits": 0.9871467189353331,
+      "accuracy": 0.572131354957442,
+      "auc": 0.5902402183195696,
+      "forecast": 0.5012658595232662,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.6611111111111111
+      }
+    },
+    "time": {
+      "bits": 0.9950156788712888,
+      "accuracy": 0.5850023004370831,
+      "auc": 0.6037692698994777,
+      "forecast": 0.5057814153612902,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.645029239766082
+      }
+    },
+    "level": {
+      "bits": 1.0314720773059196,
+      "accuracy": 0.5582942259029215,
+      "auc": 0.5438620694602114,
+      "forecast": 0.49890199503404586,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.508187134502924
+      }
+    },
+    "spectrum": {
+      "bits": 0.994423208959257,
+      "accuracy": 0.5956004140786749,
+      "auc": 0.5913872720259329,
+      "forecast": 0.5096794805275916,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.637719298245614
+      }
+    },
+    "combined": {
+      "bits": 1.0268593229394578,
+      "accuracy": 0.5888371290545203,
+      "auc": 0.5438293643133857,
+      "forecast": 0.5029150486930251,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.651169590643275
+      }
+    },
+    "gain": -0.03184364406816917
+  },
+  "conservative_refit": {
+    "n": 264,
+    "end": 143,
+    "originals": 175,
+    "recordists": 69,
+    "rate": 0.5103991258339085,
+    "pace": {
+      "bits": 0.987403764678668,
+      "accuracy": 0.5483218311479181,
+      "auc": 0.5708106451286284,
+      "forecast": 0.5075138057435702,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.6084795321637427
+      }
+    },
+    "time": {
+      "bits": 0.9933767314113713,
+      "accuracy": 0.5909374281113412,
+      "auc": 0.5942882957005883,
+      "forecast": 0.5093807799262555,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.5719298245614035
+      }
+    },
+    "level": {
+      "bits": 1.0290714931741287,
+      "accuracy": 0.5507027835288705,
+      "auc": 0.5459483299781186,
+      "forecast": 0.5035262130773206,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.5622807017543859
+      }
+    },
+    "spectrum": {
+      "bits": 0.9943111166384919,
+      "accuracy": 0.5928007821486083,
+      "auc": 0.5865305978080892,
+      "forecast": 0.5111325548314022,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.6789473684210526
+      }
+    },
+    "combined": {
+      "bits": 1.025311691304022,
+      "accuracy": 0.5619105129974695,
+      "auc": 0.5437294648788004,
+      "forecast": 0.5051965506530337,
+      "paired": {
+        "pairs": 77,
+        "originals": 24,
+        "recordists": 19,
+        "fraction": 0.6526315789473683
+      }
+    },
+    "gain": -0.03193495989265082
+  },
+  "equal_examples": {
+    "n": 291,
+    "end": 155,
+    "originals": 187,
+    "recordists": 72,
+    "rate": 0.5326460481099657,
+    "pace": {
+      "bits": 0.964428264043341,
+      "accuracy": 0.5945017182130585,
+      "auc": 0.6332068311195445,
+      "forecast": 0.5443489458533287,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6909090909090909
+      }
+    },
+    "time": {
+      "bits": 0.96567681046244,
+      "accuracy": 0.604810996563574,
+      "auc": 0.6339658444022769,
+      "forecast": 0.5481082246562989,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.657070707070707
+      }
+    },
+    "level": {
+      "bits": 0.9727546226690023,
+      "accuracy": 0.5945017182130585,
+      "auc": 0.625806451612903,
+      "forecast": 0.5473823100951595,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6065656565656566
+      }
+    },
+    "spectrum": {
+      "bits": 0.9645570772560572,
+      "accuracy": 0.597938144329897,
+      "auc": 0.6368595825426944,
+      "forecast": 0.549105818115226,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6789141414141414
+      }
+    },
+    "combined": {
+      "bits": 0.9662525920382481,
+      "accuracy": 0.604810996563574,
+      "auc": 0.6335863377609108,
+      "forecast": 0.5482047715893227,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.7843434343434343
+      }
+    },
+    "gain": -0.0005757815758081755
+  },
+  "coverage": {
+    "clock_candidates": 308,
+    "erased_and_checked": 291,
+    "max_late_ms": 10.000000000000009,
+    "max_early_ms": 1270.0
+  },
+  "passes": false,
+  "retrospective": {
+    "n": 291,
+    "end": 155,
+    "originals": 187,
+    "recordists": 72,
+    "rate": 0.5005395299145299,
+    "pace": {
+      "bits": 0.9826090465324735,
+      "accuracy": 0.5802690018315018,
+      "auc": 0.603284878594898,
+      "forecast": 0.4980933298751617,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6909090909090909
+      }
+    },
+    "time": {
+      "bits": 0.9910917835584494,
+      "accuracy": 0.600744301994302,
+      "auc": 0.6165413412977873,
+      "forecast": 0.49961700204739967,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6751262626262625
+      }
+    },
+    "level": {
+      "bits": 1.0283864902961521,
+      "accuracy": 0.5585392077058743,
+      "auc": 0.557317975728811,
+      "forecast": 0.49484615763459017,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.5676767676767677
+      }
+    },
+    "spectrum": {
+      "bits": 0.9950245096477075,
+      "accuracy": 0.607370989350156,
+      "auc": 0.6000527014806208,
+      "forecast": 0.5033084899307299,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.7174242424242424
+      }
+    },
+    "combined": {
+      "bits": 1.033603051565627,
+      "accuracy": 0.570829772079772,
+      "auc": 0.5458202480011578,
+      "forecast": 0.49832695809814154,
+      "paired": {
+        "pairs": 90,
+        "originals": 27,
+        "recordists": 22,
+        "fraction": 0.6955808080808081
+      }
+    },
+    "gain": -0.04251126800717739
+  }
+}

@@ -1,0 +1,727 @@
+{
+  "inventory": {
+    "nearby_catalog_entries": 943,
+    "earlier": {
+      "files": 577,
+      "calls": 1642,
+      "blocks": 273,
+      "sequences": 580,
+      "originals": 282,
+      "recordists": 90
+    },
+    "earlier_competitor": {
+      "files": 56,
+      "calls": 145,
+      "blocks": 27,
+      "sequences": 56,
+      "originals": 27,
+      "recordists": 13
+    },
+    "earlier_conservative_competitor": {
+      "files": 23,
+      "calls": 61,
+      "blocks": 14,
+      "sequences": 23,
+      "originals": 14,
+      "recordists": 9
+    },
+    "extra": {
+      "files": 219,
+      "calls": 627,
+      "blocks": 105,
+      "sequences": 220,
+      "originals": 115,
+      "recordists": 35
+    },
+    "none": {
+      "files": 4,
+      "calls": 25,
+      "blocks": 4,
+      "sequences": 4,
+      "originals": 0,
+      "recordists": 0
+    },
+    "ambiguous": {
+      "files": 15,
+      "calls": 35,
+      "blocks": 10,
+      "sequences": 15,
+      "originals": 0,
+      "recordists": 0
+    },
+    "unavailable": {
+      "files": 0,
+      "calls": 0,
+      "blocks": 0,
+      "sequences": 0,
+      "originals": 0,
+      "recordists": 0
+    },
+    "added": {
+      "files": 200,
+      "calls": 567,
+      "blocks": 96,
+      "sequences": 201,
+      "originals": 115,
+      "recordists": 35
+    },
+    "inferred_midnight": {
+      "files": 34,
+      "calls": 97,
+      "blocks": 17,
+      "sequences": 35,
+      "originals": 17,
+      "recordists": 10
+    }
+  },
+  "extra": {
+    "all": {
+      "files": 200,
+      "calls": 567,
+      "blocks": 96,
+      "sequences": 201,
+      "originals": 115,
+      "recordists": 35
+    },
+    "multiple": {
+      "files": 169,
+      "calls": 536,
+      "blocks": 86,
+      "sequences": 170,
+      "originals": 105,
+      "recordists": 35
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 0,
+    "subsequent_edges": 734,
+    "unmeasurable": 2,
+    "contrasts": {
+      "next_db": {
+        "mean": 18.084481744858767,
+        "interval": [
+          15.61224721526049,
+          20.526327585239873
+        ],
+        "recordists": 35,
+        "positive": 34,
+        "files": 169
+      },
+      "shift_db": {
+        "mean": -4.224263899658568,
+        "interval": [
+          -5.457330785732212,
+          -3.0513077706005993
+        ],
+        "recordists": 35,
+        "positive": 3,
+        "files": 169
+      },
+      "zero_db": {
+        "mean": 1.0857908355992063,
+        "interval": [
+          -1.12667841864726,
+          3.3753250560516754
+        ],
+        "recordists": 35,
+        "positive": 18,
+        "files": 169
+      },
+      "on_db": {
+        "mean": 20.761361227086905,
+        "interval": [
+          17.78955501394656,
+          23.660035672964888
+        ],
+        "recordists": 35,
+        "positive": 34,
+        "files": 169
+      },
+      "off_db": {
+        "mean": 15.407602262630624,
+        "interval": [
+          13.2706780428009,
+          17.55635947784356
+        ],
+        "recordists": 35,
+        "positive": 34,
+        "files": 169
+      },
+      "all_db": {
+        "mean": 20.324261669986345,
+        "interval": [
+          18.408145275880376,
+          22.282278467941502
+        ],
+        "recordists": 35,
+        "positive": 35,
+        "files": 169
+      }
+    },
+    "primary": {
+      "mean": 22.30874564451733,
+      "interval": [
+        19.187442964192783,
+        25.38080347058329
+      ],
+      "recordists": 35,
+      "positive": 35,
+      "files": 169
+    },
+    "wrong_recordings": {
+      "mean": 0.2488883342695862,
+      "interval": [
+        -0.07452694208206705,
+        0.5643763202896406
+      ],
+      "recordists": 35,
+      "positive": 24,
+      "files": 169
+    },
+    "over_wrong": {
+      "mean": 17.835593410589183,
+      "interval": [
+        15.323682865020599,
+        20.297816167233474
+      ],
+      "recordists": 35,
+      "positive": 34,
+      "files": 169
+    },
+    "wrong_searches": 3375,
+    "wrong_pass": 147,
+    "conservative": {
+      "files": 148,
+      "calls": 466,
+      "blocks": 78,
+      "sequences": 149,
+      "originals": 94,
+      "recordists": 32
+    }
+  },
+  "listed_fallback": {
+    "all": {
+      "files": 29,
+      "calls": 84,
+      "blocks": 13,
+      "sequences": 30,
+      "originals": 13,
+      "recordists": 8
+    },
+    "multiple": {
+      "files": 25,
+      "calls": 80,
+      "blocks": 12,
+      "sequences": 26,
+      "originals": 12,
+      "recordists": 8
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 0,
+    "subsequent_edges": 110,
+    "unmeasurable": 0,
+    "contrasts": {
+      "next_db": {
+        "mean": 18.791204669468364,
+        "interval": [
+          14.681272046450477,
+          22.844772755614354
+        ],
+        "recordists": 8,
+        "positive": 8,
+        "files": 25
+      },
+      "shift_db": {
+        "mean": -4.042391131708457,
+        "interval": [
+          -6.288924821553367,
+          -2.0736789575657735
+        ],
+        "recordists": 8,
+        "positive": 0,
+        "files": 25
+      },
+      "zero_db": {
+        "mean": -4.61430674765077,
+        "interval": [
+          -9.838688419760976,
+          0.09215496692779902
+        ],
+        "recordists": 8,
+        "positive": 3,
+        "files": 25
+      },
+      "on_db": {
+        "mean": 20.745886833434472,
+        "interval": [
+          15.955024236829972,
+          25.229278765415106
+        ],
+        "recordists": 8,
+        "positive": 8,
+        "files": 25
+      },
+      "off_db": {
+        "mean": 16.836522505502252,
+        "interval": [
+          12.805881395076579,
+          21.242265419366753
+        ],
+        "recordists": 8,
+        "positive": 8,
+        "files": 25
+      },
+      "all_db": {
+        "mean": 20.83284093405837,
+        "interval": [
+          18.016138922726658,
+          23.790318522892424
+        ],
+        "recordists": 8,
+        "positive": 8,
+        "files": 25
+      }
+    },
+    "primary": {
+      "mean": 22.83359580117682,
+      "interval": [
+        17.795128187202923,
+        27.802565794976104
+      ],
+      "recordists": 8,
+      "positive": 8,
+      "files": 25
+    },
+    "wrong_recordings": {
+      "mean": 0.3620350019129071,
+      "interval": [
+        -0.5326351862813954,
+        1.21192710529653
+      ],
+      "recordists": 8,
+      "positive": 6,
+      "files": 25
+    },
+    "over_wrong": {
+      "mean": 18.429169667555453,
+      "interval": [
+        14.01214387199766,
+        23.193220891402405
+      ],
+      "recordists": 8,
+      "positive": 8,
+      "files": 25
+    },
+    "wrong_searches": 497,
+    "wrong_pass": 21,
+    "conservative": {
+      "files": 24,
+      "calls": 78,
+      "blocks": 12,
+      "sequences": 25,
+      "originals": 12,
+      "recordists": 8
+    }
+  },
+  "unlisted": {
+    "all": {
+      "files": 171,
+      "calls": 483,
+      "blocks": 83,
+      "sequences": 171,
+      "originals": 102,
+      "recordists": 30
+    },
+    "multiple": {
+      "files": 144,
+      "calls": 456,
+      "blocks": 74,
+      "sequences": 144,
+      "originals": 93,
+      "recordists": 30
+    },
+    "no_first": 0,
+    "no_full": 0,
+    "length_difference_over_half_second": 0,
+    "subsequent_edges": 624,
+    "unmeasurable": 2,
+    "contrasts": {
+      "next_db": {
+        "mean": 18.13413669803663,
+        "interval": [
+          15.365426802463041,
+          20.78648607203751
+        ],
+        "recordists": 30,
+        "positive": 29,
+        "files": 144
+      },
+      "shift_db": {
+        "mean": -4.537546442475675,
+        "interval": [
+          -5.928032256227941,
+          -3.238968433057713
+        ],
+        "recordists": 30,
+        "positive": 3,
+        "files": 144
+      },
+      "zero_db": {
+        "mean": 2.2013219342412964,
+        "interval": [
+          0.2577803940637542,
+          4.430355207885761
+        ],
+        "recordists": 30,
+        "positive": 17,
+        "files": 144
+      },
+      "on_db": {
+        "mean": 21.125799306935733,
+        "interval": [
+          17.778023459933618,
+          24.29076806369136
+        ],
+        "recordists": 30,
+        "positive": 29,
+        "files": 144
+      },
+      "off_db": {
+        "mean": 15.142474089137528,
+        "interval": [
+          12.84904692831979,
+          17.407068583492055
+        ],
+        "recordists": 30,
+        "positive": 29,
+        "files": 144
+      },
+      "all_db": {
+        "mean": 20.384591183724687,
+        "interval": [
+          18.206842784293702,
+          22.52870396582528
+        ],
+        "recordists": 30,
+        "positive": 30,
+        "files": 144
+      }
+    },
+    "primary": {
+      "mean": 22.6716831405123,
+      "interval": [
+        19.169784733870895,
+        26.0782198608365
+      ],
+      "recordists": 30,
+      "positive": 30,
+      "files": 144
+    },
+    "wrong_recordings": {
+      "mean": 0.26258114527995974,
+      "interval": [
+        -0.04550748406345073,
+        0.5759079759487793
+      ],
+      "recordists": 30,
+      "positive": 20,
+      "files": 144
+    },
+    "over_wrong": {
+      "mean": 17.871555552756675,
+      "interval": [
+        15.123580966004619,
+        20.468342495068022
+      ],
+      "recordists": 30,
+      "positive": 29,
+      "files": 144
+    },
+    "wrong_searches": 2878,
+    "wrong_pass": 126,
+    "conservative": {
+      "files": 124,
+      "calls": 388,
+      "blocks": 66,
+      "sequences": 124,
+      "originals": 82,
+      "recordists": 27
+    }
+  },
+  "decoder_errors": 0,
+  "audit": {
+    "initial": {
+      "all": {
+        "files": 577,
+        "calls": 1642,
+        "blocks": 273,
+        "sequences": 580,
+        "originals": 282,
+        "recordists": 90
+      },
+      "conservative": {
+        "files": 426,
+        "calls": 1332,
+        "blocks": 230,
+        "sequences": 429,
+        "originals": 238,
+        "recordists": 81
+      },
+      "competing": {
+        "files": 23,
+        "calls": 61,
+        "blocks": 14,
+        "sequences": 23,
+        "originals": 14,
+        "recordists": 9
+      },
+      "collisions": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "duplicate": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "decoder_flag": {
+        "files": 3,
+        "calls": 7,
+        "blocks": 2,
+        "sequences": 3,
+        "originals": 2,
+        "recordists": 1
+      },
+      "strict": {
+        "files": 400,
+        "calls": 1264,
+        "blocks": 217,
+        "sequences": 403,
+        "originals": 224,
+        "recordists": 81
+      },
+      "usable": {
+        "files": 400,
+        "calls": 1264,
+        "blocks": 217,
+        "sequences": 403,
+        "originals": 224,
+        "recordists": 81
+      }
+    },
+    "listed_fallback": {
+      "all": {
+        "files": 29,
+        "calls": 84,
+        "blocks": 13,
+        "sequences": 30,
+        "originals": 13,
+        "recordists": 8
+      },
+      "conservative": {
+        "files": 24,
+        "calls": 78,
+        "blocks": 12,
+        "sequences": 25,
+        "originals": 12,
+        "recordists": 8
+      },
+      "competing": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "collisions": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "duplicate": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "decoder_flag": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "strict": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "usable": {
+        "files": 24,
+        "calls": 78,
+        "blocks": 12,
+        "sequences": 25,
+        "originals": 12,
+        "recordists": 8
+      }
+    },
+    "unlisted": {
+      "all": {
+        "files": 171,
+        "calls": 483,
+        "blocks": 83,
+        "sequences": 171,
+        "originals": 102,
+        "recordists": 30
+      },
+      "conservative": {
+        "files": 124,
+        "calls": 388,
+        "blocks": 66,
+        "sequences": 124,
+        "originals": 82,
+        "recordists": 27
+      },
+      "competing": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "collisions": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "duplicate": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "decoder_flag": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "strict": {
+        "files": 0,
+        "calls": 0,
+        "blocks": 0,
+        "sequences": 0,
+        "originals": 0,
+        "recordists": 0
+      },
+      "usable": {
+        "files": 124,
+        "calls": 388,
+        "blocks": 66,
+        "sequences": 124,
+        "originals": 82,
+        "recordists": 27
+      }
+    }
+  },
+  "combined": {
+    "all": {
+      "files": 777,
+      "calls": 2209,
+      "blocks": 329,
+      "sequences": 781,
+      "originals": 397,
+      "recordists": 102
+    },
+    "conservative": {
+      "files": 574,
+      "calls": 1798,
+      "blocks": 284,
+      "sequences": 578,
+      "originals": 332,
+      "recordists": 91
+    },
+    "competing": {
+      "files": 23,
+      "calls": 61,
+      "blocks": 14,
+      "sequences": 23,
+      "originals": 14,
+      "recordists": 9
+    },
+    "collisions": {
+      "files": 0,
+      "calls": 0,
+      "blocks": 0,
+      "sequences": 0,
+      "originals": 0,
+      "recordists": 0
+    },
+    "duplicate": {
+      "files": 0,
+      "calls": 0,
+      "blocks": 0,
+      "sequences": 0,
+      "originals": 0,
+      "recordists": 0
+    },
+    "decoder_flag": {
+      "files": 3,
+      "calls": 7,
+      "blocks": 2,
+      "sequences": 3,
+      "originals": 2,
+      "recordists": 1
+    },
+    "strict": {
+      "files": 400,
+      "calls": 1264,
+      "blocks": 217,
+      "sequences": 403,
+      "originals": 224,
+      "recordists": 81
+    },
+    "usable": {
+      "files": 548,
+      "calls": 1730,
+      "blocks": 276,
+      "sequences": 552,
+      "originals": 318,
+      "recordists": 91
+    }
+  },
+  "listed_including_midnight": {
+    "files": 424,
+    "calls": 1342,
+    "blocks": 229,
+    "sequences": 428,
+    "originals": 236,
+    "recordists": 86
+  }
+}

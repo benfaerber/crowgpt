@@ -1,0 +1,230 @@
+{
+  "files": 118,
+  "contributors": 59,
+  "eligible": 706,
+  "central": 0.5006077334689233,
+  "loose": {
+    "all": 708,
+    "recall": 0.8282100544348383,
+    "precision": 0.8815610088616224,
+    "exact": 218,
+    "both": 539,
+    "paired": 477,
+    "phase_coverage": [
+      80,
+      79,
+      79,
+      77,
+      82,
+      80
+    ],
+    "input_found": 0.5002361200890613,
+    "found": 0.47136328614316036,
+    "exact_coverage": [
+      34,
+      40,
+      36,
+      35,
+      37,
+      36
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 85,
+      "false": 421,
+      "correct": 990
+    }
+  },
+  "band": {
+    "all": 708,
+    "recall": 0.6821966058277298,
+    "precision": 0.764304932735426,
+    "exact": 50,
+    "both": 447,
+    "paired": 375,
+    "phase_coverage": [
+      70,
+      66,
+      49,
+      53,
+      61,
+      76
+    ],
+    "input_found": 0.43417084851401205,
+    "found": 0.18214213934213938,
+    "exact_coverage": [
+      19,
+      9,
+      3,
+      4,
+      5,
+      10
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 139,
+      "false": 674,
+      "correct": 954
+    }
+  },
+  "bin": {
+    "all": 708,
+    "recall": 0.7100544348382966,
+    "precision": 0.7894268422926308,
+    "exact": 77,
+    "both": 459,
+    "paired": 381,
+    "phase_coverage": [
+      72,
+      63,
+      49,
+      55,
+      66,
+      76
+    ],
+    "input_found": 0.44774598019980605,
+    "found": 0.22597247459452185,
+    "exact_coverage": [
+      23,
+      12,
+      7,
+      11,
+      9,
+      15
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 130,
+      "false": 643,
+      "correct": 956
+    }
+  },
+  "clean": {
+    "all": 708,
+    "recall": 0.7982708933717579,
+    "precision": 0.8409512565356722,
+    "exact": 182,
+    "both": 540,
+    "paired": 454,
+    "phase_coverage": [
+      76,
+      78,
+      70,
+      75,
+      80,
+      75
+    ],
+    "input_found": 0.5066130827720232,
+    "found": 0.42542521110803044,
+    "exact_coverage": [
+      36,
+      33,
+      29,
+      24,
+      30,
+      30
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 112,
+      "false": 621,
+      "correct": 962
+    }
+  },
+  "contrast": {
+    "all": 708,
+    "recall": 0.824687800192123,
+    "precision": 0.8705425046476255,
+    "exact": 187,
+    "both": 557,
+    "paired": 450,
+    "phase_coverage": [
+      64,
+      77,
+      84,
+      80,
+      81,
+      64
+    ],
+    "input_found": 0.5572287895227761,
+    "found": 0.6629823633156967,
+    "exact_coverage": [
+      19,
+      29,
+      38,
+      41,
+      38,
+      22
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 99,
+      "false": 518,
+      "correct": 975
+    }
+  },
+  "strong": {
+    "all": 708,
+    "recall": 0.8259686199167467,
+    "precision": 0.8651685393258427,
+    "exact": 231,
+    "both": 565,
+    "paired": 480,
+    "phase_coverage": [
+      80,
+      78,
+      85,
+      82,
+      79,
+      76
+    ],
+    "input_found": 0.5214494301994302,
+    "found": 0.5137277421652422,
+    "exact_coverage": [
+      38,
+      38,
+      40,
+      34,
+      41,
+      40
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 107,
+      "false": 592,
+      "correct": 973
+    }
+  },
+  "hybrid": {
+    "all": 708,
+    "recall": 0.8290105667627281,
+    "precision": 0.8797145769622834,
+    "exact": 235,
+    "both": 544,
+    "paired": 479,
+    "phase_coverage": [
+      78,
+      81,
+      81,
+      78,
+      81,
+      80
+    ],
+    "input_found": 0.5061974752351321,
+    "found": 0.47057794907481754,
+    "exact_coverage": [
+      40,
+      41,
+      40,
+      32,
+      42,
+      40
+    ],
+    "alone": {
+      "trials": 236,
+      "three": 95,
+      "false": 528,
+      "correct": 978
+    }
+  }
+}

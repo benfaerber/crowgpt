@@ -1,0 +1,223 @@
+{
+  "train": 178,
+  "filtered_pair": {
+    "n": 23,
+    "found": 23,
+    "near": {
+      "timbre": 12.0,
+      "level": 13.0,
+      "gap": 11.0,
+      "change": 16.0,
+      "voice": 13.0,
+      "optimal": 19.0,
+      "chance": 3.059920634920635
+    },
+    "wide": {
+      "timbre": 12.0,
+      "level": 13.0,
+      "gap": 11.0,
+      "change": 16.0,
+      "voice": 13.0,
+      "optimal": 19.0,
+      "chance": 3.059920634920635
+    }
+  },
+  "filtered_additional": {
+    "n": 33,
+    "found": 31,
+    "near": {
+      "timbre": 17.0,
+      "level": 17.0,
+      "gap": 14.0,
+      "change": 17.0,
+      "voice": 13.0,
+      "optimal": 21.0,
+      "chance": 5.436147186147186
+    },
+    "wide": {
+      "timbre": 17.0,
+      "level": 18.0,
+      "gap": 15.0,
+      "change": 17.0,
+      "voice": 14.0,
+      "optimal": 21.0,
+      "chance": 5.686147186147186
+    }
+  },
+  "filtered_after": {
+    "n": 51,
+    "found": 49,
+    "near": {
+      "timbre": 29.0,
+      "level": 30.0,
+      "gap": 25.0,
+      "change": 32.0,
+      "voice": 26.0,
+      "optimal": 38.0,
+      "chance": 8.019877344877344
+    },
+    "wide": {
+      "timbre": 29.0,
+      "level": 31.0,
+      "gap": 26.0,
+      "change": 32.0,
+      "voice": 27.0,
+      "optimal": 38.0,
+      "chance": 8.269877344877345
+    }
+  },
+  "filtered_overlap": {
+    "n": 5,
+    "found": 5,
+    "near": {
+      "timbre": 0.0,
+      "level": 0.0,
+      "gap": 0.0,
+      "change": 1.0,
+      "voice": 0.0,
+      "optimal": 2.0,
+      "chance": 0.47619047619047616
+    },
+    "wide": {
+      "timbre": 0.0,
+      "level": 0.0,
+      "gap": 0.0,
+      "change": 1.0,
+      "voice": 0.0,
+      "optimal": 2.0,
+      "chance": 0.47619047619047616
+    }
+  },
+  "filtered_all": {
+    "n": 56,
+    "found": 54,
+    "near": {
+      "timbre": 29.0,
+      "level": 30.0,
+      "gap": 25.0,
+      "change": 33.0,
+      "voice": 26.0,
+      "optimal": 40.0,
+      "chance": 8.49606782106782
+    },
+    "wide": {
+      "timbre": 29.0,
+      "level": 31.0,
+      "gap": 26.0,
+      "change": 33.0,
+      "voice": 27.0,
+      "optimal": 40.0,
+      "chance": 8.746067821067818
+    }
+  },
+  "local_pair": {
+    "n": 23,
+    "found": 23,
+    "near": {
+      "timbre": 9.0,
+      "level": 11.0,
+      "gap": 9.0,
+      "change": 13.0,
+      "voice": 11.0,
+      "optimal": 21.0,
+      "chance": 2.9604367854367855
+    },
+    "wide": {
+      "timbre": 9.0,
+      "level": 11.0,
+      "gap": 9.0,
+      "change": 13.0,
+      "voice": 11.0,
+      "optimal": 21.0,
+      "chance": 2.9604367854367855
+    }
+  },
+  "local_additional": {
+    "n": 33,
+    "found": 33,
+    "near": {
+      "timbre": 20.0,
+      "level": 20.0,
+      "gap": 14.0,
+      "change": 21.0,
+      "voice": 13.0,
+      "optimal": 26.0,
+      "chance": 5.649877899877899
+    },
+    "wide": {
+      "timbre": 22.0,
+      "level": 23.0,
+      "gap": 15.0,
+      "change": 22.0,
+      "voice": 14.0,
+      "optimal": 28.0,
+      "chance": 6.0998778998778995
+    }
+  },
+  "local_after": {
+    "n": 51,
+    "found": 51,
+    "near": {
+      "timbre": 29.0,
+      "level": 31.0,
+      "gap": 23.0,
+      "change": 33.0,
+      "voice": 24.0,
+      "optimal": 45.0,
+      "chance": 8.13412420912421
+    },
+    "wide": {
+      "timbre": 31.0,
+      "level": 34.0,
+      "gap": 24.0,
+      "change": 34.0,
+      "voice": 25.0,
+      "optimal": 47.0,
+      "chance": 8.584124209124209
+    }
+  },
+  "local_overlap": {
+    "n": 5,
+    "found": 5,
+    "near": {
+      "timbre": 0.0,
+      "level": 0.0,
+      "gap": 0.0,
+      "change": 1.0,
+      "voice": 0.0,
+      "optimal": 2.0,
+      "chance": 0.47619047619047616
+    },
+    "wide": {
+      "timbre": 0.0,
+      "level": 0.0,
+      "gap": 0.0,
+      "change": 1.0,
+      "voice": 0.0,
+      "optimal": 2.0,
+      "chance": 0.47619047619047616
+    }
+  },
+  "local_all": {
+    "n": 56,
+    "found": 56,
+    "near": {
+      "timbre": 29.0,
+      "level": 31.0,
+      "gap": 23.0,
+      "change": 34.0,
+      "voice": 24.0,
+      "optimal": 47.0,
+      "chance": 8.610314685314684
+    },
+    "wide": {
+      "timbre": 31.0,
+      "level": 34.0,
+      "gap": 24.0,
+      "change": 35.0,
+      "voice": 25.0,
+      "optimal": 49.0,
+      "chance": 9.060314685314683
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "captures": 29,
+  "marked": 2,
+  "positive_ranks": [
+    {
+      "rank": 1,
+      "windows": 22,
+      "overlap": 9,
+      "first_hit": 1
+    },
+    {
+      "rank": 4,
+      "windows": 39,
+      "overlap": 14,
+      "first_hit": 1
+    }
+  ],
+  "mean_ranks": [
+    1,
+    2
+  ],
+  "sequences": 4,
+  "slower": 3,
+  "ties": 0,
+  "calls": 87,
+  "files": 7,
+  "base_auc": 0.5991596638655462,
+  "full_auc": 0.6369747899159663
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>CrowGPT · The sound of a gesture</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142b31;--grey:#466165;--paper:#f4f4ee;--teal:#006c65;--line:#cbd7d1;--pale:#d8ece6;--night:#0f1b2a}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}
+main,header,footer{width:min(1140px,92%);margin:auto}
+header,nav,.together,.badge,.plotrow,.switches,.titlebar{display:flex;align-items:center;flex-wrap:wrap}
+header,.titlebar,.together{justify-content:space-between;gap:1rem}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+nav,.badge,.switches{gap:14px}
+.badge{font-size:18px;font-weight:780;letter-spacing:-.5px}
+nav{font-size:14px}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.04em}
+h1{font-size:clamp(38px,5.4vw,72px)}h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.5px}p{max-width:75ch}
+.hero{padding:36px 0 26px}.hero p{margin-top:14px;font-size:clamp(17px,2vw,21px);color:var(--grey);max-width:85ch}
+.eyebrow{font:600 12px/1.3 ui-monospace,monospace;text-transform:uppercase;color:var(--teal);letter-spacing:1.7px;margin-bottom:12px}
+button,select{cursor:pointer;font:inherit;border-radius:8px;color:inherit;background:white;border:1px solid var(--line);padding:9px 14px}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #cb6612;outline-offset:4px}
+button[aria-pressed=true],.filled{background:var(--ink);color:white;border-color:var(--ink)}
+#choices{display:flex;flex-wrap:wrap;gap:6px}
+#choices button{padding:9px 14px;font-size:14px;font-weight:600}
+.explain{min-height:62px;font-size:15px;color:var(--grey);margin:8px 0 10px;max-width:88ch}
+#workspace{border-top:1px solid var(--line);padding-top:22px}
+#title{margin:19px 0 0}.switches{font-size:14px;margin:10px 0}
+.switches label{display:flex;align-items:center;gap:7px;cursor:pointer}
+input{accent-color:var(--teal)}input[type=checkbox]{width:18px;height:18px}
+select{padding:6px 9px;font-size:14px}
+.columns,.twocol{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{border:1px solid var(--line);background:white;border-radius:14px;overflow:hidden;min-width:0}
+.titlebar{padding:13px 17px;gap:6px}
+.titlebar span{font-weight:730}
+.small,.caption,small{font-size:13px;color:var(--grey);line-height:1.5}
+video{width:100%;aspect-ratio:16/9;display:block;object-fit:contain;background:var(--night)}
+.scene{position:relative;background:var(--night)}
+.scene button{position:absolute;bottom:10px;left:12px;background:#fffffff0;font-size:14px;font-weight:700;border:0}
+.audio .scene{padding:20px;background:#e5ede8;display:flex;align-items:center}
+.audio .scene button{position:static}
+.spectrogram{position:relative;width:100%;background:var(--night);cursor:crosshair;aspect-ratio:3.55;overflow:hidden}
+.spectrogram img,.spectrogram canvas{position:absolute;inset:0;width:100%;height:100%}
+.track{position:absolute;inset:0;pointer-events:none}
+.focus{position:absolute;border:solid #ffcf71;border-width:0 1px 3px;height:100%;box-shadow:0 0 0 1000px #111c2d38}
+.cursor{position:absolute;top:0;height:100%;width:2px;background:white;box-shadow:0 0 3px #0009;display:none}
+.marks{position:absolute;left:5px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:space-around}
+.marks span{font:10px ui-monospace,monospace;color:#f0f6f7;background:#0b142686;padding:1px}
+.foot{padding:12px 17px;display:flex;justify-content:space-between;align-items:baseline;gap:5px;flex-wrap:wrap}
+.foot b{font-size:23px;letter-spacing:-.05em}.foot span{font-size:13px;color:var(--grey)}
+.key{font-size:14px;margin-top:13px;color:var(--grey)}
+.key b{color:var(--ink)}.key .dot{color:#bd395b;margin:0 4px}
+.note{font-size:14px;color:var(--grey);max-width:none}
+details{margin:20px 0 8px}summary{cursor:pointer;font-weight:650;color:var(--teal);width:fit-content}details p{font-size:15px;margin-top:12px}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+#results .twocol{grid-template-columns:1fr 1.2fr;gap:36px}
+.copy p+p{margin-top:14px}
+#forest{background:white;border:1px solid var(--line);border-radius:14px;padding:17px 20px;align-self:center}
+.plotrow{display:grid;grid-template-columns:42% 1fr 41px;gap:10px;align-items:center;font-size:13px;line-height:1.2}
+.plotrow+.plotrow{margin-top:9px}
+.trackline{background:#eef3f1;height:22px;position:relative;border-radius:3px}
+.trackline::before{content:'';height:100%;width:1px;position:absolute;left:27.2727%;background:#425a5a80}
+.segment,.point{position:absolute;background:var(--teal);top:50%;height:3px;transform:translateY(-50%)}
+.point{width:11px;height:11px;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px white}
+.plotrow output{font-weight:650;text-align:right}
+#forest .caption{margin-top:14px}
+.panel{padding:20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.panel p{font-size:15px;margin-top:12px}
+.data{font:normal 40px Georgia,serif;letter-spacing:-1.4px;color:var(--teal);margin-top:15px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:15px;text-align:right}
+th,td{padding:8px 4px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}th{font-weight:600}
+footer{padding:30px 0 60px;color:var(--grey);font-size:14px}
+@media(max-width:760px){
+ .hero{padding:22px 0}.columns,.twocol,#results .twocol{grid-template-columns:1fr;gap:16px}.switches{gap:7px}
+ .together{gap:3px}.explain{min-height:0}.titlebar,.foot{padding:10px 13px}
+ .plotrow{grid-template-columns:42% 1fr 34px;font-size:12px;gap:6px}.badge{font-size:17px}
+ nav{gap:10px;font-size:13px}#forest{padding:16px 12px}
+ #choices button{font-size:13px;padding:7px 10px}.panel{padding:15px}
+}
+</style></head>
+<body>
+<header>
+ <div class="badge"><svg width="42" height="23" viewBox="0 0 42 23" fill="none" stroke="#006c65" stroke-linecap="round" stroke-width="2.8" aria-hidden="true"><path d="M2 11v1m5-6v11m5-14v17m5-12v7m5-4v1m5-7v13m5-16v19m5-12v5m4-3v1"/></svg>CrowGPT</div>
+ <nav><a href="#workspace">Examples</a><a href="#results">Evidence</a><a href="#time">Call timing</a></nav>
+</header>
+<main>
+<div class="hero">
+ <div class="eyebrow">Local research notebook · 01</div>
+ <h1>The sound of a gesture</h1>
+ <p>When a crow flutters its wings and opens its bill toward another bird, extra bands sometimes appear in the sound. In equally loud moments from the same video, this clue picked the display <b id="headline"></b> of the time.</p>
+</div>
+<section id="workspace">
+ <div id="choices" aria-label="Select a labeled example"></div>
+ <div class="together">
+  <h3 id="title" aria-live="polite"></h3>
+  <div class="switches"><label><input type="checkbox" id="bands" checked>Mark midpoints</label>
+  <select id="rate" aria-label="Playback speed"><option value="1">Normal speed</option><option value="0.5">Half speed</option></select></div>
+ </div>
+ <p id="summary" class="explain"></p>
+ <div class="columns" id="examples"></div>
+ <div class="key"><b>The gold bracket</b> marks the 450 milliseconds being scored. Brighter colors show stronger sound. <b class="dot">●</b> Pink dots show expected midpoints when the overall pattern qualifies.</div>
+ <details><summary>How to read the examples</summary>
+ <p>Play either side or click its frequency plot to listen from a particular time. Each excerpt is 1.65 seconds long, with time running left to right. The bottom is low pitch, the top high. The audio and the color scale use common settings within each pair. Playback gain varies between pairs.</p>
+ <p>Look for parallel bright stripes. In a 32-millisecond frame, the program fits five regularly spaced frequencies. It checks for extra energy halfway between adjacent frequencies. It compares both sets of bands to nearby frequencies and counts the frames where both contrasts exceed 3 dB. The score gives more weight to louder frames. The dots show the estimated positions, so an individual dot can land on a weak band.</p>
+ <p>The examples were selected to illustrate successes and mistakes. They contribute no new test. A posture can last longer than an individual sound, the video marks have limited time resolution and another bird may be calling. The audio-only pair comes from a separate set of observer labels.</p>
+ </details>
+</section>
+<section id="results">
+ <div class="eyebrow">01 / Visual evidence</div>
+ <div class="twocol">
+  <div class="copy"><h2>How useful is that clue?</h2>
+    <p id="population"></p><p id="check"></p><p id="learning"></p>
+  </div>
+  <div id="forest"><div id="bars"></div><div class="caption">Each dot is the average chance of ranking the labeled moment above a comparison. The line is a 95% bootstrap interval over contributors. The vertical marker is 50%. The first row uses human audio labels. All other rows use video.</div></div>
+ </div>
+ <details><summary>How the comparisons were made</summary>
+  <p>One AI reviewer examined video frames with the sound muted, marking directed fluttering and gaping as well as quieter postures in the same shot. The comparison required both periods in the same clip. A behavior mark cannot establish hunger, the identity of the caller or whether food was transferred.</p>
+  <p>Scores were computed on overlapping 450 ms windows. The primary analysis pairs every display window with each comparison window within 1 dB. It averages over pairs, then clips, then uploaders. Distinct windows are chosen by the largest set of non-overlapping one-to-one matches with the smallest total loudness difference. For the timing check the same marks are shifted by at least two seconds and the analysis is repeated.</p>
+  <p>The learned score uses a classifier trained on other recordings with human audio labels. Those labels may depend on the sounds a person expects to hear. The video collections were used in earlier experiments. The frequency rule was fixed before applying it to the video labels.</p>
+ </details>
+</section>
+<section id="time">
+ <div class="eyebrow">02 / Call timing</div>
+ <h2>What happens between calls?</h2>
+ <div class="twocol">
+  <div class="panel"><h3>The last two starts are farther apart</h3>
+   <table><thead><tr><th>Sequences</th><th>First pair</th><th>Last pair</th><th>Change</th></tr></thead><tbody id="timings"></tbody></table>
+   <p id="gaps"></p><p id="forecast"></p>
+  </div>
+  <div class="panel"><h3>Quick switches have a direction</h3>
+   <div class="data" id="hits"></div><p id="retro"></p><p id="forward"></p>
+  </div>
+ </div>
+</section>
+<section><div class="eyebrow">03 / Interpretation</div><h2>What remains unknown</h2>
+ <p>We can measure a recurring sound associated with a visible display. We cannot tell whether a second bird heard a particular sound, which response it caused or what either bird meant. A stronger test needs simultaneous evidence of caller, recipient and behavior. The short clips here are selected examples from an archive.</p>
+</section>
+</main>
+<footer>Built from local CrowGPT experiments 0236–0264. All media and figures are embedded. No connection, grading or uploads are needed.</footer>
+<script id="data" type="application/json">__CROW_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {examples,results:R}=JSON.parse($("data").textContent);
+const percent=(x,n=0)=>(100*x).toFixed(n)+"%";
+const fmt=x=>Number(x.toFixed(2));
+const labels=["Ledge","Ledge · miss","Pavement","Railing · miss","Same juvenile"];
+let cards=[];
+function make(tag,cls,text){
+ const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;
+}
+function draw(card){
+ const c=card.overlay,ctx=c.getContext("2d"),r=card.row,z=card.example;
+ ctx.clearRect(0,0,c.width,c.height);if(!$("bands").checked)return;
+ ctx.fillStyle="#ff809a";ctx.strokeStyle="#381932";ctx.lineWidth=1;
+ r.mask.forEach((m,i)=>{
+  if(!m||i%2)return;
+  for(let k=1.5;k<=4.5;k++){
+   let x=(z.lead+r.frame+r.hop*i)*c.width/z.duration;
+   let y=c.height*(1-k*r.hz[i]/4500);
+   ctx.beginPath();ctx.arc(x,y,3.6,0,2*Math.PI);ctx.fill();ctx.stroke();
+  }
+ });
+}
+function build(z,r,n){
+ const container=make("article","card"+(z.video?"":" audio"));
+ const head=make("div","titlebar");
+ head.append(make("span","",z.video?(n?"Comparison":"Directed display"):(n?"Ordinary call":"Begging label")),make("small","",r.db.toFixed(1)+" dB"));
+ const scene=make("div","scene");
+ const media=make(z.video?"video":"audio");media.src=r.media;media.preload="auto";media.playsInline=true;media.volume=.55;
+ const button=make("button","","▶  Play sound");button.type="button";
+ const plot=make("div","spectrogram"),img=make("img");img.src=r.spectrogram;img.alt="Frequency plot from 0 to 4.5 kHz";
+ const marks=make("div","marks");for(const k of ["4 kHz","3","2","1","0"])marks.append(make("span","",k));
+ const focus=make("div","focus"),cursor=make("div","cursor"),canvas=make("canvas");
+ canvas.width=1320;canvas.height=450;focus.style.left=percent(z.lead/z.duration,3);focus.style.width=percent(z.window/z.duration,3);
+ plot.append(img,focus,canvas,marks,cursor);
+ const foot=make("div","foot");
+ const count=make("div","");count.append(make("b","",percent(r.score)),make("span","","   band score"));
+ foot.append(count,make("span","","0.60 – 1.05 s measured"));
+ const card={overlay:canvas,row:r,example:z,media};cards.push(card);
+ function tick(){
+  cursor.style.left=percent(Math.min(.999,media.currentTime/z.duration),2);
+  if(!media.paused)requestAnimationFrame(tick);
+ }
+ async function play(offset){
+  for(const c of cards)if(c.media!==media)c.media.pause();
+  if(offset!==undefined)media.currentTime=offset;
+  media.playbackRate=Number($("rate").value);
+  try{await media.play()}catch(e){if(e.name!=="AbortError")button.textContent="Playback unavailable"}
+ }
+ let first=true;
+ function toggle(){
+  if(media.paused)play(first||media.ended?0:media.currentTime);else media.pause();
+ }
+ media.addEventListener("loadedmetadata",()=>{if(first&&media.paused)media.currentTime=z.lead+.215});
+ media.addEventListener("play",()=>{first=false;button.textContent="Ⅱ  Pause";cursor.style.display="block";requestAnimationFrame(tick)});
+ media.addEventListener("pause",()=>{button.textContent="▶  Resume"});
+ media.addEventListener("ended",()=>{cursor.style.display="none";button.textContent="↻  Replay";first=true});
+ media.addEventListener("error",()=>button.textContent="Playback unavailable");
+ button.onclick=toggle;media.onclick=toggle;
+ plot.onclick=e=>{let box=plot.getBoundingClientRect();play(z.duration*(e.clientX-box.left)/box.width)};
+ scene.append(media,button);container.append(head,scene,plot,foot);draw(card);return container;
+}
+function show(k){
+ for(const card of cards)card.media.pause();
+ cards=[];let z=examples[k];
+ $("examples").replaceChildren(...z.rows.map((r,n)=>build(z,r,n)));
+ $("title").textContent=z.title;$("summary").textContent=z.summary;
+ [...$("choices").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===k)));
+}
+labels.forEach((t,i)=>{let b=make("button","",t);b.onclick=()=>show(i);$("choices").append(b)});
+$("bands").onchange=()=>cards.forEach(draw);
+$("rate").onchange=()=>cards.forEach(c=>c.media.playbackRate=Number($("rate").value));
+show(0);
+$("headline").textContent=percent(R.rank[1].value);
+$("population").textContent="Across "+R.videos+" videos from "+R.groups+" uploaders, the band score picked the display "+percent(R.rank[1].value)+" of the time. The two video sets gave "+percent(R.sets[0])+" and "+percent(R.sets[1])+". The separate audio comparison covered "+R.audio_files+" recordings with both labels.";
+$("check").textContent="Choosing "+R.n+" pairs without reusing any audio gave "+percent(R.rank[2].value)+". Its uncertainty includes chance. Moving the visual labels away from the sound erased the advantage.";
+$("learning").textContent="The existing learned score did slightly better. Combining it with the bands changed the result by only "+(R.delta.mean*100).toFixed(1)+" percentage points, too small to establish a practical gain.";
+for(const r of R.rank){
+ let row=make("div","plotrow"),axis=make("div","trackline"),line=make("div","segment"),point=make("div","point");
+ row.title=percent(r.value,1)+" with interval "+percent(r.low,1)+" to "+percent(r.high,1);
+ axis.setAttribute("role","img");axis.setAttribute("aria-label",row.title);
+ let x=v=>percent((v-.35)/.55,3);
+ line.style.left=x(r.low);line.style.width=percent((r.high-r.low)/.55,3);
+ point.style.left=x(r.value);axis.append(line,point);
+ row.append(make("span","",r.title),axis,make("output","",percent(r.value)));$("bars").append(row);
+}
+R.timing.forEach((t,i)=>{
+ let row=make("tr");let vals=[t.n.toLocaleString("en-US")+(i?" wild":" captive"),Math.round(t.start)+" ms",Math.round(t.end)+" ms","+"+Math.round(t.end-t.start)+" ms"];
+ vals.forEach(v=>row.append(make("td","",v)));$("timings").append(row);
+});
+$("gaps").textContent="Most of the extra time came from the gap between sounds. The estimated change in start spacing was 29 ms in 30 known birds (95% interval −1 to 56 ms) and 51 ms in 311 wild recording groups (39 to 62 ms).";
+$("forecast").textContent="At the third onset, elapsed time predicted whether it would be the last call "+percent(R.forecast[0],1)+" of the time in the wild test. Adding slowdown gave "+percent(R.forecast[1],1)+". The extra gain was uncertain.";
+let [a,b]=R.fast;
+$("hits").textContent=a.correct+" of "+a.n;
+$("retro").textContent="Given a known pair and a switch within one second, data from that pair’s other dates recovered this many orders. Only "+a.pairs+" pairs on "+a.days+" days supplied these examples.";
+$("forward").textContent="Using earlier days alone gave "+b.correct+" of "+b.n+", versus "+R.baseline.correct+" of "+R.baseline.n+" for choosing the more active bird. The recordings can omit overlapping calls. A change of caller could have many causes.";
+</script>
+</body></html>

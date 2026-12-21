@@ -1,0 +1,189 @@
+{
+  "screened": 226,
+  "prior_unused": 55,
+  "unused_uploaders": 3,
+  "all": {
+    "visual": {
+      "clips": 75,
+      "with_openings": 43,
+      "events": 66,
+      "hits": 11,
+      "earlier": 0,
+      "later": 1,
+      "expected": 4.190476190476191,
+      "p": 0.00095,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        130.3000000000003,
+        145.54999999999927
+      ],
+      "closest_median_signed_ms": [
+        -105.19999999999982,
+        20.149999999999636
+      ]
+    },
+    "automatic": {
+      "clips": 75,
+      "with_openings": 36,
+      "events": 58,
+      "hits": 9,
+      "earlier": 0,
+      "later": 0,
+      "expected": 3.7619047619047614,
+      "p": 0.00472,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        130.3000000000003,
+        162.82499999999862
+      ],
+      "closest_median_signed_ms": [
+        24.52499999999941,
+        -17.0499999999995
+      ]
+    },
+    "agreement": {
+      "readable": 58,
+      "no_visible_gap": 15,
+      "false_alert_clips": 3,
+      "frames": {
+        "matches": 345,
+        "predicted": 429,
+        "reference": 802,
+        "precision": 0.8041958041958042,
+        "recall": 0.43017456359102246,
+        "f1": 0.5605199025182778
+      },
+      "events": {
+        "matches": 22,
+        "predicted": 50,
+        "reference": 66,
+        "precision": 0.44,
+        "recall": 0.3333333333333333,
+        "f1": 0.3793103448275862
+      }
+    }
+  },
+  "unused_recordings": {
+    "visual": {
+      "clips": 18,
+      "with_openings": 7,
+      "events": 11,
+      "hits": 2,
+      "earlier": 0,
+      "later": 0,
+      "expected": 0.47619047619047616,
+      "p": 0.05634,
+      "passes_timing_test": false,
+      "closest_median_absolute_ms": [
+        234.45000000000027,
+        45.299999999999955
+      ],
+      "closest_median_signed_ms": [
+        -65.15000000000032,
+        5.549999999999727
+      ]
+    },
+    "automatic": {
+      "clips": 18,
+      "with_openings": 6,
+      "events": 9,
+      "hits": 1,
+      "earlier": 0,
+      "later": 0,
+      "expected": 0.2857142857142857,
+      "p": 0.26886,
+      "passes_timing_test": false,
+      "closest_median_absolute_ms": [
+        542.5499999999998,
+        257.44999999999885
+      ],
+      "closest_median_signed_ms": [
+        -297.89999999999986,
+        -129.75000000000006
+      ]
+    },
+    "agreement": {
+      "readable": 11,
+      "no_visible_gap": 4,
+      "false_alert_clips": 0,
+      "frames": {
+        "matches": 53,
+        "predicted": 70,
+        "reference": 182,
+        "precision": 0.7571428571428571,
+        "recall": 0.29120879120879123,
+        "f1": 0.42063492063492064
+      },
+      "events": {
+        "matches": 1,
+        "predicted": 5,
+        "reference": 11,
+        "precision": 0.2,
+        "recall": 0.09090909090909091,
+        "f1": 0.125
+      }
+    }
+  },
+  "earlier_solo": {
+    "visual": {
+      "clips": 57,
+      "with_openings": 36,
+      "events": 55,
+      "hits": 9,
+      "earlier": 0,
+      "later": 1,
+      "expected": 3.7142857142857144,
+      "p": 0.00467,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        117.70000000000039,
+        177.5999999999998
+      ],
+      "closest_median_signed_ms": [
+        -107.70000000000039,
+        25.175000000000296
+      ]
+    },
+    "automatic": {
+      "clips": 57,
+      "with_openings": 30,
+      "events": 49,
+      "hits": 8,
+      "earlier": 0,
+      "later": 0,
+      "expected": 3.476190476190476,
+      "p": 0.00967,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        125.35000000000161,
+        145.45000000000005
+      ],
+      "closest_median_signed_ms": [
+        37.22499999999994,
+        -7.074999999999704
+      ]
+    },
+    "agreement": {
+      "readable": 47,
+      "no_visible_gap": 11,
+      "false_alert_clips": 3,
+      "frames": {
+        "matches": 292,
+        "predicted": 359,
+        "reference": 620,
+        "precision": 0.8133704735376045,
+        "recall": 0.47096774193548385,
+        "f1": 0.5965270684371808
+      },
+      "events": {
+        "matches": 21,
+        "predicted": 45,
+        "reference": 55,
+        "precision": 0.4666666666666667,
+        "recall": 0.38181818181818183,
+        "f1": 0.42
+      }
+    }
+  },
+  "meets_usefulness_bar": false
+}

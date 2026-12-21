@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hear the rattle · CrowGPT</title>
+<style>
+:root{--ink:#142c31;--green:#116556;--paper:#f5f4ec;--line:#d6dcd2;--soft:#e6eee5;--muted:#516663;--white:#fffef9;--amber:#fbbd68;--rose:#ff93ae;--aqua:#79e8ca}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button,select{background:none;border:0;display:inline-flex;justify-content:center;align-items:center;font-size:14px;font-weight:600;min-height:40px;border-radius:8px;padding:8px 13px}button:hover,select:hover{background:#e9ede4}button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #c75a16;outline-offset:3px}
+a{color:var(--green);text-underline-offset:3px}
+[hidden]{display:none!important}
+.shell{max-width:1210px;margin:auto;padding:0 36px 54px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:21px 0 19px;border-bottom:1px solid var(--line);gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:760;font-size:18px;letter-spacing:-.55px}
+.brand svg{height:30px;width:37px;stroke:var(--green);stroke-width:3;stroke-linecap:round}
+.micro,.stamp,#counter{font-size:11px;letter-spacing:1.25px;text-transform:uppercase;font-weight:720}
+.stamp{padding-left:15px;border-left:1px solid #b6c2ba;color:var(--muted);font-weight:600}
+nav{display:flex;gap:6px}nav a{font-weight:640;font-size:14px;padding:9px 14px;color:var(--muted);text-decoration:none;border-radius:22px}nav a.sel{color:var(--white);background:var(--ink)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 278px;gap:42px;margin-top:34px}
+article,aside{min-width:0}
+.bar,.row,.controls,.legend,.crumb{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{margin:0 0 20px}
+.crumb{justify-content:flex-start;color:var(--green);flex-wrap:wrap;gap:6px 12px}
+#context{font-size:13px;color:var(--muted);font-weight:550}
+#counter{border:1px solid #b4c9bd;padding:4px 9px;border-radius:5px;background:var(--soft)}
+.navbtns{display:flex;gap:7px}
+.navbtns button{border:1px solid #cbd4ca;padding:0;width:38px;min-height:36px;font-size:20px}
+h1,h2,h3,p{margin:0}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(36px,4.35vw,60px);letter-spacing:-2.3px;line-height:1.04;text-wrap:balance}
+.lead{font-size:16px;line-height:1.58;color:#395451;margin:14px 0 23px;max-width:745px}
+.deck{background:var(--white);border-radius:15px;border:1px solid var(--line);overflow:hidden;box-shadow:0px 3px 6px #0a291509}
+.scope{background:#0b1922;color:#edf5f3;padding:15px 18px 12px;position:relative}
+.legend{justify-content:flex-start;min-height:20px;gap:8px 18px;font-size:12px;flex-wrap:wrap;color:#e4efef}
+.key{display:flex;align-items:center;gap:7px}
+.key:before{content:"";width:9px;height:9px;display:block;background:var(--aqua);border-radius:3px}
+.key.tone:before{background:var(--amber)}.key.tap:before{background:var(--rose)}
+#clock{margin-left:auto;font-family:ui-monospace,monospace;font-size:12px;font-variant-numeric:tabular-nums;color:#c8d6d6}
+#plot{position:relative;width:calc(100% - 38px);aspect-ratio:3.62;min-height:183px;margin:28px 2px 25px 36px;border-top:1px solid #3e5961;border-bottom:1px solid #3e5961;cursor:crosshair}
+#spec,#marks,#pins,#seek{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#spec{object-fit:fill}#marks,#pins{overflow:visible;pointer-events:none}
+#seek{opacity:0;cursor:crosshair;z-index:3;appearance:none;-webkit-appearance:none}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:1px;height:100%}#seek::-moz-range-thumb{width:1px;border:0}
+#plot:focus-within{outline:2px solid var(--amber);outline-offset:2px}
+#needle{position:absolute;top:-12px;bottom:0;left:0;width:2px;background:white;pointer-events:none;box-shadow:0 0 5px #10212c}
+#needle:before{content:"";display:block;width:8px;height:8px;background:white;transform:translate(-3px,-1px) rotate(45deg);border-radius:1px}
+.tick{font:11px ui-monospace,monospace;color:#afc3c7;position:absolute;white-space:nowrap}
+.freq{left:-39px;width:33px;text-align:right;transform:translateY(-50%)}
+.time{bottom:-23px;transform:translateX(-50%)}
+.dot{position:absolute;top:-8px;width:4px;height:8px;transform:translateX(-50%);border-radius:1px;background:var(--aqua)}
+.controls{padding:16px 17px;gap:10px;flex-wrap:wrap}
+.modes,.speeds,.plays{display:flex;gap:3px;align-items:center}
+.plays{gap:12px;flex-wrap:wrap}
+#play{background:var(--green);color:white;min-width:98px;gap:8px;border-radius:30px;padding:11px 16px}
+#play:hover{background:#074a40}
+#play svg{height:16px;width:16px;fill:currentColor}
+.speeds{border-radius:8px;box-shadow:inset 0 0 0 1px var(--line);padding:3px}
+.speeds button{font-size:14px;padding:4px 10px;min-height:31px;border-radius:6px}
+.speeds .on{background:var(--ink);color:white}.modes .on{background:var(--soft);color:var(--green)}
+.modes button{padding:8px 10px;font-size:13px;white-space:nowrap}
+#hint{font-size:12px;padding:0 18px 14px;color:var(--muted)}
+.readout{display:grid;grid-template-columns:1.25fr 1fr 1fr;margin:20px 0 12px;gap:15px}
+.metric{border-right:1px solid #cdd7cd}
+.metric:last-child{border:none}
+.metric b{font-family:Georgia,serif;font-weight:400;display:block;font-variant-numeric:tabular-nums;font-size:clamp(20px,2.2vw,30px);letter-spacing:-.85px;margin:5px 0}
+.micro{color:var(--muted);font-size:10.5px;letter-spacing:1.15px}
+.sub{font-size:12px;color:var(--muted)}
+#credit{padding:15px 0;border-top:1px solid var(--line);font-size:12px;margin-top:21px;color:#526963;line-height:1.65}
+aside{padding-top:11px}
+aside h2{font-size:12px;color:var(--muted);letter-spacing:1.2px;font-weight:720;text-transform:uppercase;margin:0 0 13px 13px}
+#list{display:flex;flex-direction:column;gap:4px}
+#list a{display:flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none;padding:12px 12px;border:1px solid transparent;border-radius:9px;line-height:1.4}
+#list a:hover{border-color:#c2cec3}#list a[aria-current]{background:#dfebe0;border-color:#cadccf}
+#list a[aria-current] b{color:#0b5849}
+#list b{font-size:14px;font-weight:660;display:block;margin-bottom:3px}
+#list small{font-size:12px;color:var(--muted);display:block}
+.num{font-size:12px;font-family:ui-monospace,monospace;color:#607a6f}
+.margin{padding:22px 13px 0;margin-top:22px;border-top:1px solid var(--line)}
+.margin h3{font-size:18px;font-family:Georgia,serif;font-weight:500;margin-bottom:6px}
+.margin p,.more p{font-size:14px;color:#455e59;line-height:1.6}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:30px;border-top:1px solid var(--line);padding:26px 0 0;margin-top:18px}
+.more h2{font-size:20px;font-family:Georgia,serif;font-weight:500;margin-bottom:8px}
+#pick{display:none;min-width:0;max-width:100%;border:1px solid #bdcbbf;height:40px;padding:6px;font-size:14px}
+#switches{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+#switches button{font-weight:630;border:1px solid #c3d2c8;background:var(--white)}
+#switches .on{background:var(--green);color:white;border-color:var(--green)}
+@media(max-width:1060px){main{gap:23px;grid-template-columns:minmax(0,1fr) 230px}.shell{padding:0 25px 42px}.modes button{font-size:12px;padding:7px}.controls{padding:12px}.plays{gap:6px}.metric b{font-size:23px}}
+@media(max-width:940px){main{display:block;margin-top:22px}aside{display:none}#pick{display:flex;margin:0 0 21px;width:100%}h1{font-size:46px}.metric b{font-size:27px}.modes button{font-size:14px}.controls{padding:15px}.plays{gap:10px}.stamp{font-size:10px}}
+@media(max-width:680px){.top{padding:14px 0 12px}.shell{padding:0 16px 34px}nav{width:100%}nav a{flex:1;text-align:center;font-size:13px;padding:9px 5px}.brand{font-size:17px}.stamp{font-size:10px}.navbtns{gap:5px}.navbtns button{width:33px;min-height:34px}.bar{margin-bottom:12px}.lead{font-size:15px;margin:12px 0 18px}h1{font-size:38px;letter-spacing:-1.45px}.controls{gap:9px;padding:12px}.plays{display:contents}.modes{order:3;width:100%;gap:1px;justify-content:space-around}.modes button{font-size:12px;padding:5px 6px;min-height:36px}.scope{padding:13px 10px 10px}#plot{width:calc(100% - 31px);min-height:180px;margin:23px 1px 24px 30px}.tick{font-size:10px}.legend{gap:6px 12px;font-size:11px}.key{gap:5px}#clock{font-size:11px}.readout{gap:9px;grid-template-columns:1.18fr 1fr .9fr}.metric b{font-size:19px;letter-spacing:-.5px}.metric{padding-right:5px}.micro{font-size:9px;letter-spacing:.8px}.sub{font-size:11px}#hint{padding:0 13px 12px}.more{grid-template-columns:1fr;gap:15px}.crumb{gap:5px 8px}#counter{font-size:10px;padding:4px 7px}#context{font-size:12px}#switches button{padding:5px 9px;font-size:12px}}
+@media(max-width:395px){.shell{padding:0 11px 32px}#play{min-width:88px}.legend{gap:5px 9px}#clock{font-size:10px}.readout{grid-template-columns:1fr}.metric{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;border:0;border-bottom:1px solid var(--line);gap:0px 7px;padding-bottom:5px}.metric b{font-size:22px}.metric .sub{width:100%}.micro{font-size:10px}.modes button{padding:6px 4px}#context{font-size:11px}#switches button{padding:5px 7px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+<div class="brand"><svg viewBox="0 0 38 30" aria-hidden="true"><path d="M3 14v2M9 8v14M15 3v24M21 6v18M27 9v12M33 13v4"/></svg>CrowGPT<span class="stamp">Listening notes &nbsp; / &nbsp; 02</span></div>
+<nav aria-label="Listening mode"><a href="#sequence" id="field">Field recordings</a><a href="#timing" id="experiment">Timing experiment</a></nav>
+</header>
+<main>
+<article>
+<select id="pick" aria-label="Select an example"></select>
+<div class="bar"><div class="crumb"><span id="counter"></span><span id="context"></span></div><div class="navbtns">
+<button id="prev" aria-label="Previous example" title="Previous example">←</button><button id="next" aria-label="Next example" title="Next example">→</button></div></div>
+<h1 id="title" aria-live="polite"></h1>
+<p class="lead" id="note"></p>
+<div id="switches" hidden aria-label="Choose pulse spacing"><button data-track="original">Original spacing</button><button data-track="even">Even</button><button data-track="uneven">Uneven</button></div>
+<section class="deck" aria-label="Audio player">
+<div class="scope">
+<div class="legend"><span id="pulseKey" class="key"></span><span class="key tone" id="toneKey">Glide</span><span class="key tap" id="clickKey">Click</span><span id="clock"></span></div>
+<div id="plot">
+<img id="spec" draggable="false" alt="Frequency over time. Pulses appear as vertical bands.">
+<svg id="marks" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div id="pins" aria-hidden="true"></div>
+<div id="needle" aria-hidden="true"></div>
+<input type="range" min="0" step="1" value="0" id="seek" aria-label="Playback position in milliseconds">
+</div></div>
+<div class="controls">
+<div class="plays">
+<button type="button" id="play"><svg viewBox="0 0 18 18" aria-hidden="true"><path id="symbol" d="M3 1L17 9L3 17Z"/></svg><span id="playText">Play</span></button>
+<div class="modes" role="group" aria-label="Play selected sound">
+<button data-audio="full">Full clip</button><button data-audio="ending">Ending</button><button data-audio="low">Low band</button><button data-audio="beats">Beat guide</button>
+</div></div>
+<div class="speeds" role="group" aria-label="Play speed"><button data-speed="1">1×</button><button data-speed="0.5">½×</button><button data-speed="0.25">¼×</button></div>
+</div>
+<p id="hint" role="status"></p>
+</section>
+<div class="readout" id="metrics"></div>
+<div id="credit"></div>
+</article>
+<aside>
+<h2>In this collection</h2><div id="list"></div>
+<div class="margin"><h3 id="sideTitle"></h3><p id="sideNote"></p></div>
+</aside>
+</main>
+<section class="more" id="reading">
+<div id="labFindings" hidden><h2>What the classifier heard</h2><p>On each of 32 reserved dates the natural spacing scored higher than the average of 12 uneven edits. Even spacing also worked. This measures the classifier’s response. No birds heard these edits as part of the study.</p></div>
+<div id="fieldFindings"><h2>What the recordings show</h2>
+<p>A search that followed pitch in either direction found a falling tone after 26 of 41 Hooded Crow rattles on reserved dates, and before just one. The same search found two after and one before in 42 American Crow examples. Bird, site and recording conditions vary together.</p></div>
+<div><h2>Reading the marks</h2>
+<p>Time runs left to right. The frequency scale expands the low notes. Marks follow the original audio, even during filtering or slow playback. Early and late gaps average three intervals near each end, omitting the outermost gaps. Click timing starts from the final pulse.</p></div>
+</section>
+</div>
+<audio id="audio" preload="auto"></audio>
+<script id="items" type="application/json">__AUDIO__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const all=sel=>Array.from(document.querySelectorAll(sel));
+const {natural,lab}=JSON.parse($('items').textContent);
+const audio=$('audio');
+const indexOf=slug=>natural.findIndex(row=>row.slug===slug);
+const pad=i=>String(i).padStart(2,'0');
+const set=(id,s)=>{$(id).textContent=s};
+const active=(e,ok)=>{e.classList.toggle('on',ok);e.setAttribute('aria-pressed',String(ok))};
+const labNames={original:'Original spacing',even:'Even spacing',uneven:'Uneven spacing'};
+let subject,mode='full',speed=0.5,isLab=false,loaded='',frame=0,origin=0,pending=0;
+for(const [i,row] of natural.entries()){
+ const el=document.createElement('a');el.href='#'+row.slug;
+ el.innerHTML='<span class="num">'+pad(i+1)+'</span><span><b></b><small></small></span>';
+ el.querySelector('b').textContent=row.title;
+ el.querySelector('small').textContent=row.bird+' · '+row.pulses.length+' pulses';
+ $('list').append(el);
+ $('pick').add(new Option(pad(i+1)+'  '+row.title,row.slug));
+}
+$('pick').add(new Option('09  Timing experiment','timing'));
+$('pick').onchange=()=>{location.hash=$('pick').value};
+function ind(delta){
+ const slots=[...natural.map(r=>r.slug),'timing'];
+ const idx=isLab?natural.length:indexOf(subject.slug);
+ location.hash=slots[(idx+delta+slots.length)%slots.length];
+}
+$('prev').onclick=()=>ind(-1);
+$('next').onclick=()=>ind(1);
+function draw(){
+ const item=subject;
+ $('spec').src='data:image/jpeg;base64,'+item.spec;
+ const fx=ms=>100*ms/item.duration;
+ const fy=hz=>100*Math.log(6500/hz)/Math.log(6500/250);
+ const pins=$('pins'),marks=$('marks');pins.replaceChildren();
+ function label(cls,x,y,t){
+   const el=document.createElement('span');el.className=cls;
+   if(x!=null)el.style.left=x+'%';
+   if(y!=null)el.style.top=y+'%';
+   el.textContent=t;pins.append(el);
+ }
+ let s='';
+ for(const [hz,name] of [[5000,'5k'],[2000,'2k'],[1000,'1k'],[500,'500'],[280,'Hz']]){
+   label('tick freq',null,fy(hz),name);
+   if(hz>280)s+='<path stroke="#dbffff" opacity=".12" stroke-width="1" vector-effect="non-scaling-stroke" d="M0 '+fy(hz)*2.4+'h1000"/>';
+ }
+ const dt=isLab?200:item.duration>1450?500:250;
+ for(let j=0;j<item.duration-dt*.23;j+=dt)label('tick time',fx(j),null,j===0?'0':Number((j/1000).toFixed(2))+'s');
+ for(const u of item.pulses)label('dot',fx(u),null,'');
+ const last=item.pulses.at(-1);
+ if(item.line?.length){
+   s+='<polyline points="'+item.line.map(([ms,hz])=>fx(ms)*10+','+fy(hz)*2.4).join(' ')+'" fill="none" stroke="#ffba55" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" vector-effect="non-scaling-stroke"/>';
+ }
+ if(item.click){
+   const x=fx(last+item.click)*10;
+   s+='<path d="M'+x+' 0V166" stroke="#ff93ae" stroke-dasharray="5 3" stroke-width="2.2" vector-effect="non-scaling-stroke"/>';
+ }
+ marks.innerHTML=s;
+ $('seek').max=item.duration;
+ set('pulseKey',item.pulses.length+' pulses');$('toneKey').hidden=!item.drop;$('clickKey').hidden=!item.click;
+}
+function describe(){
+ const s=subject;
+ set('counter',isLab?'Lab · 01':pad(indexOf(s.slug)+1)+' / '+pad(natural.length));
+ set('context',s.bird+(s.bird===s.name?'':' · '+s.name));
+ set('title',isLab?'Move the pulses':s.title);
+ set('note',isLab?'The same eight pulses from the first recording play in the same order. Only the gaps change. Switch between versions to hear what the model responds to.':s.note);
+ $('switches').hidden=!isLab;
+ $('labFindings').hidden=!isLab;$('fieldFindings').hidden=isLab;
+ all('[data-track]').forEach(b=>active(b,b.dataset.track===s.slug));
+ all('[data-audio]').forEach(b=>{b.hidden=isLab&&['low','ending'].includes(b.dataset.audio)});
+ $('pick').value=isLab?'timing':s.slug;
+ $('field').classList.toggle('sel',!isLab);$('experiment').classList.toggle('sel',isLab);
+ all('#list a').forEach(a=>{if(a.hash==='#'+s.slug)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const metrics=$('metrics');metrics.replaceChildren();
+ function metric(key,value,desc){
+    const el=document.createElement('div');el.className='metric';
+    el.innerHTML='<div class="micro"></div><b></b><div class="sub"></div>';
+    el.firstChild.textContent=key;el.children[1].textContent=value;el.lastChild.textContent=desc;metrics.append(el);
+ }
+ if(isLab){
+   const gaps=s.pulses.slice(1).map((t,i)=>t-s.pulses[i]);
+   const span=s.pulses.at(-1)-s.pulses[0];
+   metric('Pulse spacing',Math.round(Math.min(...gaps))+'–'+Math.round(Math.max(...gaps))+' ms','Smallest to largest gap');
+   metric('Total span',Math.round(span)+' ms','First to last pulse');
+   const key={original:'observed',uneven:'jitter',even:'even'}[s.slug];
+   metric('Model score',lab.scores[key].toFixed(2),s.slug==='uneven'?'Mean of 12 edits':'Higher favors a rattle');
+   if(s.slug==='even')metrics.firstChild.children[1].textContent=(span/7).toFixed(1)+' ms';
+   set('sideTitle','What the model heard');set('sideNote','Across 32 reserved dates, natural timing scored higher on every date than the average of 12 uneven edits. Even timing also worked. This tests the classifier. We have no bird responses to the edits.');
+ }else{
+   metric('Pulse gaps',s.earlier.toFixed(1)+' → '+s.later.toFixed(1)+' ms','Early to late');
+   metric('Falling tone',s.drop?s.drop[0]+' → '+s.drop[1]+' Hz':'Unmarked',s.drop?'Start to finish':'No clear track');
+   metric('Click',s.click?'+'+s.click+' ms':'Unmarked',s.click?'After last pulse':'No clear click');
+   set('sideTitle','Try this');set('sideNote','Start at half speed. The green marks show each detected pulse. Use the Ending button to replay the last two pulses and what comes next.');
+ }
+ const credit=$('credit');credit.replaceChildren();
+ const add=(text,href)=>{const a=document.createElement('a');a.textContent=text;a.href=href;a.target='_blank';a.rel='noreferrer';credit.append(a)};
+ credit.append(s.credit+' · '+s.date+' · ');add('Xeno-canto '+s.ref,'https://xeno-canto.org/'+s.ref);
+ credit.append(' · ');add('CC BY-NC-SA 4.0',s.license);
+ credit.append(document.createElement('br'),isLab?'Eight tapered 42 ms slices, retimed and level matched. The uneven version is the first of twelve edits. Scores are classifier outputs, not probabilities.':'Level-matched mono excerpt. The beat guide is synthetic. The falling track search here extends to 300 ms for display. The study used 180 ms.');
+}
+function setSpeed(v){
+ speed=v;audio.preservesPitch=false;audio.playbackRate=v;
+ all('[data-speed]').forEach(b=>active(b,Number(b.dataset.speed)===v));
+ const text=mode==='low'?'Only 265–920 Hz, amplified for listening.':mode==='beats'?'Synthetic ticks at the measured peaks.':mode==='ending'?'Replay starts just before the last two pulses.':isLab?labNames[subject.slug]+'.':'Full recording excerpt.';
+ set('hint',text+(v<1?' Slow playback lowers pitch.':' Click the plot to seek.'));
+}
+function cursor(){
+ const t=Math.max(0,Math.min(subject.duration,audio.currentTime*1000));
+ $('needle').style.left=(100*t/subject.duration)+'%';
+ $('seek').value=t;$('seek').setAttribute('aria-valuetext',Math.round(t)+' milliseconds');
+ set('clock',(t/1000).toFixed(2)+' / '+(subject.duration/1000).toFixed(2)+' s');
+}
+function animate(){
+ cancelAnimationFrame(frame);
+ cursor();
+ if(!audio.paused&&!audio.ended)frame=requestAnimationFrame(animate);
+}
+function playback(){
+ const playing=!audio.paused&&!audio.ended;
+ set('playText',playing?'Pause':audio.ended?'Replay':'Play');
+ $('symbol').setAttribute('d',playing?'M3 2H7V16H3ZM11 2H15V16H11Z':'M3 1L17 9L3 17Z');
+ animate();
+}
+function play(){
+ const id=++pending;
+ if(audio.ended||audio.currentTime*1000>subject.duration-1)audio.currentTime=origin;
+ setSpeed(speed);
+ audio.play().catch(e=>{if(id===pending&&e.name!=='AbortError')set('hint','Audio could not start. Try the Play button again.')});
+}
+function selectMode(key,autoplay){
+ ++pending;audio.pause();mode=key;
+ origin=key==='ending'?Math.max(0,subject.pulses.at(-2)-34)/1000:0;
+ const sound=key==='ending'?'full':key;
+ const id=subject.slug+'/'+sound;
+ if(id!==loaded){
+  loaded=id;
+  audio.src='data:audio/wav;base64,'+subject.sounds[sound];
+  audio.load();
+ }
+ audio.currentTime=origin;
+ setSpeed(speed);
+ all('[data-audio]').forEach(b=>active(b,b.dataset.audio===mode));
+ playback();
+ if(autoplay)play();
+}
+function show(item,autoplay=false){
+ subject=item;describe();draw();selectMode('full',autoplay);
+}
+function route(){
+ let k=location.hash.substring(1);
+ isLab=k==='timing'||k==='even'||k==='uneven';
+ show(isLab?lab.tracks.find(t=>t.slug===k)||lab.tracks[0]:natural[indexOf(k)]||natural[0]);
+}
+$('play').onclick=()=>audio.paused?play():audio.pause();
+$('seek').oninput=e=>{audio.currentTime=Number(e.target.value)/1000;cursor()};
+all('[data-audio]').forEach(b=>b.onclick=()=>selectMode(b.dataset.audio,true));
+all('[data-speed]').forEach(b=>b.onclick=()=>setSpeed(Number(b.dataset.speed)));
+all('[data-track]').forEach(b=>b.onclick=()=>{
+ const key=b.dataset.track;
+ history.replaceState(null,'','#'+(key==='original'?'timing':key));
+ show(lab.tracks.find(t=>t.slug===key),true);
+});
+audio.onplay=audio.onpause=audio.onended=audio.onseeked=audio.onloadedmetadata=playback;
+document.addEventListener('keydown',e=>{
+ if(e.target!==document.body||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();$('play').click()}
+ if(e.key==='ArrowLeft')ind(-1);
+ if(e.key==='ArrowRight')ind(1);
+});
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

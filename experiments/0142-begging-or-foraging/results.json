@@ -1,0 +1,379 @@
+{
+  "candidates": 155,
+  "n": 152,
+  "trained": {
+    "raptor_mobbing": 253,
+    "begging": 66,
+    "roost_gathering": 49,
+    "food_foraging": 36,
+    "flight_contact": 19
+  },
+  "groups": {
+    "beg": 101,
+    "forage": 45,
+    "fed": 16,
+    "refused": 3,
+    "qt": 44
+  },
+  "request": {
+    "raw": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 9,
+      "paired_ties": 0,
+      "paired_p": 0.021484375,
+      "auc": 0.8432432432432433,
+      "lo": 0.67307554152113,
+      "hi": 0.9475437445065612,
+      "p": 0.0006499675016249188
+    },
+    "loud": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 8,
+      "paired_ties": 0,
+      "paired_p": 0.109375,
+      "auc": 0.8945945945945946,
+      "lo": 0.79194784473315,
+      "hi": 0.9638056805611798,
+      "p": 4.999750012499375e-05
+    },
+    "quiet": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 4,
+      "paired_ties": 0,
+      "paired_p": 0.75390625,
+      "auc": 0.5918918918918918,
+      "lo": 0.3545029164183492,
+      "hi": 0.8083466792494833,
+      "p": 0.39308034598270086
+    },
+    "level": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 6,
+      "paired_ties": 0,
+      "paired_p": 0.75390625,
+      "auc": 0.6216216216216216,
+      "lo": 0.4087326879247618,
+      "hi": 0.7995238058873453,
+      "p": 0.25288735563221837
+    },
+    "contrast": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 7,
+      "paired_ties": 0,
+      "paired_p": 0.34375,
+      "auc": 0.46216216216216216,
+      "lo": 0.2547821866906895,
+      "hi": 0.672899827141925,
+      "p": 0.7267636618169091
+    },
+    "duration": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 6,
+      "paired_ties": 0,
+      "paired_p": 0.75390625,
+      "auc": 0.7216216216216216,
+      "lo": 0.5604020085152204,
+      "hi": 0.8546354631833989,
+      "p": 0.03184840757962102
+    },
+    "day": {
+      "positive_dates": 37,
+      "negative_dates": 10,
+      "paired_dates": 10,
+      "paired_wins": 0,
+      "paired_ties": 10,
+      "auc": 0.28783783783783784,
+      "lo": 0.13164948083323944,
+      "hi": 0.48322245657779184,
+      "p": 0.04119794010299485
+    }
+  },
+  "delivery": {
+    "raw": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.88,
+      "lo": 0.7162029055551317,
+      "hi": 0.9757824580291519,
+      "p": 0.00034998250087495624
+    },
+    "loud": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.805,
+      "lo": 0.5967290514238728,
+      "hi": 0.9446915578627284,
+      "p": 0.005799710014499275
+    },
+    "quiet": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.56,
+      "lo": 0.35615634788810113,
+      "hi": 0.7502820468134473,
+      "p": 0.6226188690565472
+    },
+    "level": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.635,
+      "lo": 0.4189363567264724,
+      "hi": 0.829828353523111,
+      "p": 0.24843757812109393
+    },
+    "contrast": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.38,
+      "lo": 0.1947452428985408,
+      "hi": 0.5917666482475427,
+      "p": 0.3069846507674616
+    },
+    "duration": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.61,
+      "lo": 0.36328479504592226,
+      "hi": 0.8208626492060402,
+      "p": 0.35003249837508127
+    },
+    "day": {
+      "positive_dates": 10,
+      "negative_dates": 20,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0,
+      "auc": 0.19,
+      "lo": 0.06382913354703997,
+      "hi": 0.36818630348406156,
+      "p": 0.0047997600119994
+    }
+  },
+  "refusal": {
+    "raw": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "loud": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "quiet": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "level": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "contrast": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "duration": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    },
+    "day": {
+      "positive_dates": 6,
+      "negative_dates": 3,
+      "paired_dates": 0,
+      "paired_wins": 0,
+      "paired_ties": 0
+    }
+  },
+  "same_youngster": {
+    "raw": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 6,
+      "paired_ties": 0,
+      "paired_p": 0.03125
+    },
+    "loud": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 5,
+      "paired_ties": 0,
+      "paired_p": 0.21875
+    },
+    "quiet": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 2,
+      "paired_ties": 0,
+      "paired_p": 0.6875
+    },
+    "level": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 4,
+      "paired_ties": 0,
+      "paired_p": 0.6875
+    },
+    "contrast": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 4,
+      "paired_ties": 0,
+      "paired_p": 0.6875
+    },
+    "duration": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 4,
+      "paired_ties": 0,
+      "paired_p": 0.6875
+    },
+    "day": {
+      "positive_dates": 6,
+      "negative_dates": 2,
+      "paired_dates": 6,
+      "paired_wins": 0,
+      "paired_ties": 6
+    }
+  },
+  "juvenile_only": {
+    "raw": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 7,
+      "paired_ties": 0,
+      "paired_p": 0.0703125,
+      "auc": 0.8174603174603174,
+      "lo": 0.6327300409510228,
+      "hi": 0.9421496680339617,
+      "p": 0.003949802509874506
+    },
+    "loud": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 8,
+      "paired_ties": 0,
+      "paired_p": 0.0078125,
+      "auc": 0.8928571428571429,
+      "lo": 0.7719261314587893,
+      "hi": 0.9669744773494456,
+      "p": 0.00014999250037498125
+    },
+    "quiet": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 2,
+      "paired_ties": 0,
+      "paired_p": 0.2890625,
+      "auc": 0.5396825396825397,
+      "lo": 0.30886731954775165,
+      "hi": 0.7662546770914332,
+      "p": 0.7382630868456577
+    },
+    "level": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 5,
+      "paired_ties": 0,
+      "paired_p": 0.7265625,
+      "auc": 0.746031746031746,
+      "lo": 0.5600730325509065,
+      "hi": 0.8888479528549327,
+      "p": 0.027148642567871608
+    },
+    "contrast": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 6,
+      "paired_ties": 0,
+      "paired_p": 0.2890625,
+      "auc": 0.6031746031746031,
+      "lo": 0.40110148360773795,
+      "hi": 0.7860610073835629,
+      "p": 0.37168141592920356
+    },
+    "duration": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 4,
+      "paired_ties": 0,
+      "paired_p": 1.0,
+      "auc": 0.6587301587301587,
+      "lo": 0.45571631515230265,
+      "hi": 0.8261767102703506,
+      "p": 0.16349182540872956
+    },
+    "day": {
+      "positive_dates": 28,
+      "negative_dates": 9,
+      "paired_dates": 8,
+      "paired_wins": 0,
+      "paired_ties": 8,
+      "auc": 0.3968253968253968,
+      "lo": 0.2005950615241468,
+      "hi": 0.6208930847620879,
+      "p": 0.3662816859157042
+    }
+  },
+  "holm": {
+    "delivery": 0.0006999650017499125,
+    "request": 0.0006999650017499125
+  }
+}

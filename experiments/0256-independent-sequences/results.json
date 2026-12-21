@@ -1,0 +1,276 @@
+{
+  "sha256": {
+    "sequences.csv": "1767a98b5dbe672ed7f73edb37bab6a03e868929706b59e472b140ebd1a84807",
+    "demographics.csv": "106ac824f754b22c039ebae76db1af35341de20207e2376928e7384683f3b17c"
+  },
+  "all": {
+    "raw": {
+      "bird": 33,
+      "date": 192,
+      "file": 417,
+      "group": 21,
+      "calls": 13308
+    },
+    "incomplete": 447,
+    "warnings": 130,
+    "duplicate_times": 1,
+    "species": {
+      "carrion": 29,
+      "hooded": 2,
+      "hybrid": 2
+    },
+    "without_bird": {
+      "unique": 3737,
+      "multiple_birds": 892,
+      "count_agrees": 2845,
+      "multinote": 3038
+    },
+    "with_bird": {
+      "unique": 4908,
+      "multiple_birds": 0,
+      "count_agrees": 4907,
+      "multinote": 3723
+    },
+    "multi_bird_files": 245,
+    "multiple_values_per_file": {
+      "date": 8,
+      "population": 0,
+      "size": 35,
+      "group": 55
+    },
+    "issues": {
+      "incomplete": 213,
+      "warning": 46,
+      "duration": 23,
+      "ambiguous": 8,
+      "count": 1,
+      "pause": 1,
+      "overlap": 3
+    },
+    "retained": {
+      "bird": 33,
+      "date": 191,
+      "file": 414,
+      "group": 21,
+      "calls": 12775,
+      "sequences": 4654,
+      "multis": 3586,
+      "three_plus": 2269,
+      "seconds": 6244.119822
+    },
+    "shared_strict": {
+      "bird": 27,
+      "date": 87,
+      "file": 127,
+      "group": 12,
+      "calls": 4668,
+      "sequences": 1621,
+      "multis": 1288,
+      "three_plus": 841,
+      "seconds": 2272.5518680000046,
+      "multi_bird_dates": 87
+    },
+    "shared_clean_sequences": {
+      "bird": 29,
+      "date": 104,
+      "file": 179,
+      "group": 13,
+      "calls": 6922,
+      "sequences": 2528,
+      "multis": 1873,
+      "three_plus": 1204,
+      "seconds": 3360.761463999995,
+      "multi_bird_dates": 104
+    },
+    "shared_any_group": {
+      "bird": 30,
+      "date": 110,
+      "file": 160,
+      "group": 18,
+      "calls": 5507,
+      "sequences": 1977,
+      "multis": 1512,
+      "three_plus": 980,
+      "seconds": 2745.6297320000026,
+      "multi_bird_dates": 110
+    }
+  },
+  "spain": {
+    "raw": {
+      "bird": 18,
+      "date": 100,
+      "file": 247,
+      "group": 9,
+      "calls": 8600
+    },
+    "incomplete": 288,
+    "warnings": 123,
+    "duplicate_times": 1,
+    "species": {
+      "carrion": 18
+    },
+    "without_bird": {
+      "unique": 2261,
+      "multiple_birds": 612,
+      "count_agrees": 1649,
+      "multinote": 1871
+    },
+    "with_bird": {
+      "unique": 3044,
+      "multiple_birds": 0,
+      "count_agrees": 3043,
+      "multinote": 2352
+    },
+    "multi_bird_files": 174,
+    "multiple_values_per_file": {
+      "date": 6,
+      "population": 0,
+      "size": 9,
+      "group": 8
+    },
+    "issues": {
+      "incomplete": 116,
+      "warning": 39,
+      "count": 1,
+      "pause": 1,
+      "ambiguous": 6,
+      "overlap": 3
+    },
+    "retained": {
+      "bird": 18,
+      "date": 99,
+      "file": 244,
+      "group": 9,
+      "calls": 8266,
+      "sequences": 2918,
+      "multis": 2258,
+      "three_plus": 1427,
+      "seconds": 3912.637773000016
+    },
+    "shared_strict": {
+      "bird": 18,
+      "date": 73,
+      "file": 113,
+      "group": 7,
+      "calls": 4247,
+      "sequences": 1462,
+      "multis": 1159,
+      "three_plus": 760,
+      "seconds": 2038.406303000005,
+      "multi_bird_dates": 73
+    },
+    "shared_clean_sequences": {
+      "bird": 18,
+      "date": 84,
+      "file": 155,
+      "group": 7,
+      "calls": 6113,
+      "sequences": 2183,
+      "multis": 1643,
+      "three_plus": 1066,
+      "seconds": 2910.7415510000005,
+      "multi_bird_dates": 84
+    },
+    "shared_any_group": {
+      "bird": 18,
+      "date": 75,
+      "file": 118,
+      "group": 9,
+      "calls": 4533,
+      "sequences": 1569,
+      "multis": 1236,
+      "three_plus": 806,
+      "seconds": 2153.216534000007,
+      "multi_bird_dates": 75
+    }
+  },
+  "austria": {
+    "raw": {
+      "bird": 15,
+      "date": 92,
+      "file": 170,
+      "group": 12,
+      "calls": 4708
+    },
+    "incomplete": 159,
+    "warnings": 7,
+    "duplicate_times": 0,
+    "species": {
+      "carrion": 11,
+      "hooded": 2,
+      "hybrid": 2
+    },
+    "without_bird": {
+      "unique": 1476,
+      "multiple_birds": 280,
+      "count_agrees": 1196,
+      "multinote": 1167
+    },
+    "with_bird": {
+      "unique": 1864,
+      "multiple_birds": 0,
+      "count_agrees": 1864,
+      "multinote": 1371
+    },
+    "multi_bird_files": 71,
+    "multiple_values_per_file": {
+      "date": 2,
+      "population": 0,
+      "size": 26,
+      "group": 47
+    },
+    "issues": {
+      "incomplete": 97,
+      "duration": 23,
+      "warning": 7,
+      "ambiguous": 2
+    },
+    "retained": {
+      "bird": 15,
+      "date": 92,
+      "file": 170,
+      "group": 12,
+      "calls": 4509,
+      "sequences": 1736,
+      "multis": 1328,
+      "three_plus": 842,
+      "seconds": 2331.482048999999
+    },
+    "shared_strict": {
+      "bird": 9,
+      "date": 14,
+      "file": 14,
+      "group": 5,
+      "calls": 421,
+      "sequences": 159,
+      "multis": 129,
+      "three_plus": 81,
+      "seconds": 234.14556499999958,
+      "multi_bird_dates": 14
+    },
+    "shared_clean_sequences": {
+      "bird": 11,
+      "date": 20,
+      "file": 24,
+      "group": 6,
+      "calls": 809,
+      "sequences": 345,
+      "multis": 230,
+      "three_plus": 138,
+      "seconds": 450.01991299999884,
+      "multi_bird_dates": 20
+    },
+    "shared_any_group": {
+      "bird": 12,
+      "date": 35,
+      "file": 42,
+      "group": 9,
+      "calls": 974,
+      "sequences": 408,
+      "multis": 276,
+      "three_plus": 174,
+      "seconds": 592.4131979999968,
+      "multi_bird_dates": 35
+    }
+  }
+}

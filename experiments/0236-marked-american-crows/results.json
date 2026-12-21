@@ -1,0 +1,902 @@
+{
+  "catalog": 604,
+  "excluded": {
+    "row_count": 34,
+    "sex_or_stage": 72,
+    "identity": 27
+  },
+  "strict": {
+    "files": 471,
+    "days": 23,
+    "birds": 41,
+    "territories": 10,
+    "sites": 15,
+    "calls": 1662
+  },
+  "mix": {
+    "juvenile": {
+      "beg": 225,
+      "call": 20,
+      "subsong": 5,
+      "miscellaneous": 44
+    },
+    "adult": {
+      "call": 175,
+      "rattle": 1,
+      "growl": 1
+    }
+  },
+  "multi_date": 30,
+  "matched_days": 6,
+  "dates_with_multiple_birds": 30,
+  "adult_call": {
+    "main": {
+      "files": 175,
+      "days": 20,
+      "birds": 16,
+      "territories": 7,
+      "sites": 14,
+      "calls": 773,
+      "old": {
+        "hits": 156,
+        "exact": 0.8914285714285715,
+        "mae": 0.3485714285714286,
+        "bias": 0.24571428571428572,
+        "territory_exact": 0.8888674388674388,
+        "territory_mae": 0.48835263835263837,
+        "missed": 9,
+        "excess": 52
+      },
+      "constant": {
+        "hits": 35,
+        "exact": 0.2,
+        "mae": 2.0514285714285716,
+        "bias": -0.84,
+        "territory_exact": 0.28054093054093054,
+        "territory_mae": 1.904884754884755,
+        "missed": 253,
+        "excess": 106
+      },
+      "duration_est": {
+        "hits": 42,
+        "exact": 0.24,
+        "mae": 1.6628571428571428,
+        "bias": -0.1657142857142857,
+        "territory_exact": 0.37570882570882574,
+        "territory_mae": 1.447139347139347,
+        "missed": 160,
+        "excess": 131
+      },
+      "peaks": {
+        "hits": 156,
+        "exact": 0.8914285714285715,
+        "mae": 0.36,
+        "bias": 0.22285714285714286,
+        "territory_exact": 0.8940622440622441,
+        "territory_mae": 0.4942143442143442,
+        "missed": 12,
+        "excess": 51
+      }
+    },
+    "purge": {
+      "files": 175,
+      "days": 20,
+      "birds": 16,
+      "territories": 7,
+      "sites": 14,
+      "calls": 773,
+      "old": {
+        "hits": 156,
+        "exact": 0.8914285714285715,
+        "mae": 0.3485714285714286,
+        "bias": 0.24571428571428572,
+        "territory_exact": 0.8888674388674388,
+        "territory_mae": 0.48835263835263837,
+        "missed": 9,
+        "excess": 52
+      },
+      "constant": {
+        "hits": 35,
+        "exact": 0.2,
+        "mae": 2.0514285714285716,
+        "bias": -0.84,
+        "territory_exact": 0.28054093054093054,
+        "territory_mae": 1.904884754884755,
+        "missed": 253,
+        "excess": 106
+      },
+      "duration_est": {
+        "hits": 38,
+        "exact": 0.21714285714285714,
+        "mae": 1.7142857142857142,
+        "bias": -0.18285714285714286,
+        "territory_exact": 0.3655883155883156,
+        "territory_mae": 1.4752642252642254,
+        "missed": 166,
+        "excess": 134
+      },
+      "peaks": {
+        "hits": 155,
+        "exact": 0.8857142857142857,
+        "mae": 0.3657142857142857,
+        "bias": 0.22857142857142856,
+        "territory_exact": 0.8845384345384346,
+        "territory_mae": 0.5037381537381538,
+        "missed": 12,
+        "excess": 52
+      }
+    },
+    "without_series": {
+      "files": 168,
+      "days": 19,
+      "birds": 16,
+      "territories": 7,
+      "sites": 14,
+      "calls": 766,
+      "old": {
+        "hits": 156,
+        "exact": 0.9285714285714286,
+        "mae": 0.08928571428571429,
+        "bias": -0.017857142857142856,
+        "territory_exact": 0.9388674388674388,
+        "territory_mae": 0.06692406692406692,
+        "missed": 9,
+        "excess": 6
+      },
+      "constant": {
+        "hits": 43,
+        "exact": 0.25595238095238093,
+        "mae": 1.7738095238095237,
+        "bias": -0.5595238095238095,
+        "territory_exact": 0.32098494598494604,
+        "territory_mae": 1.8443313443313445,
+        "missed": 196,
+        "excess": 102
+      },
+      "duration_est": {
+        "hits": 43,
+        "exact": 0.25595238095238093,
+        "mae": 1.3869047619047619,
+        "bias": 0.02976190476190476,
+        "territory_exact": 0.32345657345657347,
+        "territory_mae": 1.2484789984789988,
+        "missed": 114,
+        "excess": 119
+      },
+      "peaks": {
+        "hits": 156,
+        "exact": 0.9285714285714286,
+        "mae": 0.08333333333333333,
+        "bias": -0.023809523809523808,
+        "territory_exact": 0.9523955773955775,
+        "territory_mae": 0.05146542646542646,
+        "missed": 9,
+        "excess": 5
+      }
+    },
+    "good": {
+      "files": 107,
+      "days": 15,
+      "birds": 14,
+      "territories": 7,
+      "sites": 13,
+      "calls": 513,
+      "old": {
+        "hits": 99,
+        "exact": 0.9252336448598131,
+        "mae": 0.2336448598130841,
+        "bias": 0.1588785046728972,
+        "territory_exact": 0.94377990430622,
+        "territory_mae": 0.3597915242652085,
+        "missed": 4,
+        "excess": 21
+      },
+      "constant": {
+        "hits": 21,
+        "exact": 0.19626168224299065,
+        "mae": 2.1121495327102804,
+        "bias": -1.308411214953271,
+        "territory_exact": 0.29806144148249414,
+        "territory_mae": 1.9432482721956406,
+        "missed": 183,
+        "excess": 43
+      },
+      "duration_est": {
+        "hits": 26,
+        "exact": 0.24299065420560748,
+        "mae": 1.6542056074766356,
+        "bias": -0.7383177570093458,
+        "territory_exact": 0.38525860104807474,
+        "territory_mae": 1.3851826536037062,
+        "missed": 128,
+        "excess": 49
+      },
+      "peaks": {
+        "hits": 100,
+        "exact": 0.9345794392523364,
+        "mae": 0.22429906542056074,
+        "bias": 0.16822429906542055,
+        "territory_exact": 0.9463773069036227,
+        "territory_mae": 0.3571941216678059,
+        "missed": 3,
+        "excess": 21
+      }
+    },
+    "multiple": {
+      "files": 158,
+      "days": 19,
+      "birds": 16,
+      "territories": 7,
+      "sites": 14,
+      "calls": 756,
+      "old": {
+        "hits": 146,
+        "exact": 0.9240506329113924,
+        "mae": 0.0949367088607595,
+        "bias": -0.0189873417721519,
+        "territory_exact": 0.937455579246624,
+        "territory_mae": 0.0689410092395167,
+        "missed": 9,
+        "excess": 6
+      },
+      "constant": {
+        "hits": 35,
+        "exact": 0.22151898734177214,
+        "mae": 1.9936708860759493,
+        "bias": -1.2088607594936709,
+        "territory_exact": 0.31030427738420036,
+        "territory_mae": 1.8808629662746177,
+        "missed": 253,
+        "excess": 62
+      },
+      "duration_est": {
+        "hits": 41,
+        "exact": 0.25949367088607594,
+        "mae": 1.5126582278481013,
+        "bias": -0.5126582278481012,
+        "territory_exact": 0.42564863852779117,
+        "territory_mae": 1.1712411445078754,
+        "missed": 160,
+        "excess": 79
+      },
+      "peaks": {
+        "hits": 146,
+        "exact": 0.9240506329113924,
+        "mae": 0.10759493670886076,
+        "bias": -0.04430379746835443,
+        "territory_exact": 0.9507044271728914,
+        "territory_mae": 0.06738484994382923,
+        "missed": 12,
+        "excess": 5
+      }
+    },
+    "single": {
+      "files": 17,
+      "days": 5,
+      "birds": 6,
+      "territories": 4,
+      "sites": 4,
+      "calls": 17,
+      "old": {
+        "hits": 10,
+        "exact": 0.5882352941176471,
+        "mae": 2.7058823529411766,
+        "bias": 2.7058823529411766,
+        "territory_exact": 0.75,
+        "territory_mae": 1.6428571428571428,
+        "missed": 0,
+        "excess": 46
+      },
+      "constant": {
+        "hits": 0,
+        "exact": 0.0,
+        "mae": 2.588235294117647,
+        "bias": 2.588235294117647,
+        "territory_exact": 0.0,
+        "territory_mae": 2.75,
+        "missed": 0,
+        "excess": 44
+      },
+      "duration_est": {
+        "hits": 1,
+        "exact": 0.058823529411764705,
+        "mae": 3.0588235294117645,
+        "bias": 3.0588235294117645,
+        "territory_exact": 0.03571428571428571,
+        "territory_mae": 2.517857142857143,
+        "missed": 0,
+        "excess": 52
+      },
+      "peaks": {
+        "hits": 10,
+        "exact": 0.5882352941176471,
+        "mae": 2.7058823529411766,
+        "bias": 2.7058823529411766,
+        "territory_exact": 0.75,
+        "territory_mae": 1.6428571428571428,
+        "missed": 0,
+        "excess": 46
+      }
+    }
+  },
+  "juvenile_beg": {
+    "main": {
+      "files": 225,
+      "days": 16,
+      "birds": 24,
+      "territories": 10,
+      "sites": 11,
+      "calls": 741,
+      "old": {
+        "hits": 182,
+        "exact": 0.8088888888888889,
+        "mae": 0.56,
+        "bias": -0.29333333333333333,
+        "territory_exact": 0.5731969309462915,
+        "territory_mae": 1.9051315308732188,
+        "missed": 96,
+        "excess": 30
+      },
+      "constant": {
+        "hits": 144,
+        "exact": 0.64,
+        "mae": 2.2933333333333334,
+        "bias": -2.2933333333333334,
+        "territory_exact": 0.5298565948118378,
+        "territory_mae": 3.643814578005115,
+        "missed": 516,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 149,
+        "exact": 0.6622222222222223,
+        "mae": 1.0977777777777777,
+        "bias": 0.13777777777777778,
+        "territory_exact": 0.5638976982097187,
+        "territory_mae": 1.5546154548776032,
+        "missed": 108,
+        "excess": 139
+      },
+      "peaks": {
+        "hits": 187,
+        "exact": 0.8311111111111111,
+        "mae": 0.38222222222222224,
+        "bias": -0.13333333333333333,
+        "territory_exact": 0.5849950675922543,
+        "territory_mae": 1.3552376689806356,
+        "missed": 58,
+        "excess": 28
+      }
+    },
+    "purge": {
+      "files": 225,
+      "days": 16,
+      "birds": 24,
+      "territories": 10,
+      "sites": 11,
+      "calls": 741,
+      "old": {
+        "hits": 182,
+        "exact": 0.8088888888888889,
+        "mae": 0.56,
+        "bias": -0.29333333333333333,
+        "territory_exact": 0.5731969309462915,
+        "territory_mae": 1.9051315308732188,
+        "missed": 96,
+        "excess": 30
+      },
+      "constant": {
+        "hits": 144,
+        "exact": 0.64,
+        "mae": 2.2933333333333334,
+        "bias": -2.2933333333333334,
+        "territory_exact": 0.5298565948118378,
+        "territory_mae": 3.643814578005115,
+        "missed": 516,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 149,
+        "exact": 0.6622222222222223,
+        "mae": 1.1866666666666668,
+        "bias": 0.3511111111111111,
+        "territory_exact": 0.5865498721227621,
+        "territory_mae": 1.6211682499086593,
+        "missed": 94,
+        "excess": 173
+      },
+      "peaks": {
+        "hits": 181,
+        "exact": 0.8044444444444444,
+        "mae": 0.4177777777777778,
+        "bias": -0.11555555555555555,
+        "territory_exact": 0.56270935330654,
+        "territory_mae": 1.38152338326635,
+        "missed": 60,
+        "excess": 34
+      }
+    },
+    "without_series": {
+      "files": 225,
+      "days": 16,
+      "birds": 24,
+      "territories": 10,
+      "sites": 11,
+      "calls": 741,
+      "old": {
+        "hits": 182,
+        "exact": 0.8088888888888889,
+        "mae": 0.56,
+        "bias": -0.29333333333333333,
+        "territory_exact": 0.5731969309462915,
+        "territory_mae": 1.9051315308732188,
+        "missed": 96,
+        "excess": 30
+      },
+      "constant": {
+        "hits": 144,
+        "exact": 0.64,
+        "mae": 2.2933333333333334,
+        "bias": -2.2933333333333334,
+        "territory_exact": 0.5298565948118378,
+        "territory_mae": 3.643814578005115,
+        "missed": 516,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 149,
+        "exact": 0.6622222222222223,
+        "mae": 1.1866666666666668,
+        "bias": 0.3511111111111111,
+        "territory_exact": 0.5865498721227621,
+        "territory_mae": 1.6211682499086593,
+        "missed": 94,
+        "excess": 173
+      },
+      "peaks": {
+        "hits": 181,
+        "exact": 0.8044444444444444,
+        "mae": 0.4177777777777778,
+        "bias": -0.11555555555555555,
+        "territory_exact": 0.56270935330654,
+        "territory_mae": 1.38152338326635,
+        "missed": 60,
+        "excess": 34
+      }
+    },
+    "good": {
+      "files": 14,
+      "days": 5,
+      "birds": 7,
+      "territories": 4,
+      "sites": 4,
+      "calls": 135,
+      "old": {
+        "hits": 13,
+        "exact": 0.9285714285714286,
+        "mae": 0.07142857142857142,
+        "bias": 0.07142857142857142,
+        "territory_exact": 0.9166666666666666,
+        "territory_mae": 0.08333333333333333,
+        "missed": 0,
+        "excess": 1
+      },
+      "constant": {
+        "hits": 7,
+        "exact": 0.5,
+        "mae": 8.642857142857142,
+        "bias": -8.642857142857142,
+        "territory_exact": 0.5178571428571428,
+        "territory_mae": 9.125,
+        "missed": 121,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 9,
+        "exact": 0.6428571428571429,
+        "mae": 4.928571428571429,
+        "bias": -1.0714285714285714,
+        "territory_exact": 0.7261904761904762,
+        "territory_mae": 4.464285714285714,
+        "missed": 42,
+        "excess": 27
+      },
+      "peaks": {
+        "hits": 11,
+        "exact": 0.7857142857142857,
+        "mae": 0.42857142857142855,
+        "bias": -0.2857142857142857,
+        "territory_exact": 0.7976190476190477,
+        "territory_mae": 0.4523809523809524,
+        "missed": 5,
+        "excess": 1
+      }
+    },
+    "multiple": {
+      "files": 81,
+      "days": 12,
+      "birds": 21,
+      "territories": 9,
+      "sites": 9,
+      "calls": 597,
+      "old": {
+        "hits": 53,
+        "exact": 0.654320987654321,
+        "mae": 1.345679012345679,
+        "bias": -0.8271604938271605,
+        "territory_exact": 0.5719373219373219,
+        "territory_mae": 2.271082621082621,
+        "missed": 88,
+        "excess": 21
+      },
+      "constant": {
+        "hits": 0,
+        "exact": 0.0,
+        "mae": 6.37037037037037,
+        "bias": -6.37037037037037,
+        "territory_exact": 0.0,
+        "territory_mae": 6.072720797720797,
+        "missed": 516,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 21,
+        "exact": 0.25925925925925924,
+        "mae": 2.8271604938271606,
+        "bias": 0.16049382716049382,
+        "territory_exact": 0.21267806267806266,
+        "territory_mae": 2.888888888888889,
+        "missed": 108,
+        "excess": 121
+      },
+      "peaks": {
+        "hits": 52,
+        "exact": 0.6419753086419753,
+        "mae": 0.9382716049382716,
+        "bias": -0.4691358024691358,
+        "territory_exact": 0.5843304843304843,
+        "territory_mae": 1.588105413105413,
+        "missed": 57,
+        "excess": 19
+      }
+    },
+    "single": {
+      "files": 144,
+      "days": 13,
+      "birds": 19,
+      "territories": 8,
+      "sites": 10,
+      "calls": 144,
+      "old": {
+        "hits": 129,
+        "exact": 0.8958333333333334,
+        "mae": 0.11805555555555555,
+        "bias": 0.006944444444444444,
+        "territory_exact": 0.8034774436090226,
+        "territory_mae": 0.20338345864661653,
+        "missed": 8,
+        "excess": 9
+      },
+      "constant": {
+        "hits": 144,
+        "exact": 1.0,
+        "mae": 0.0,
+        "bias": 0.0,
+        "territory_exact": 1.0,
+        "territory_mae": 0.0,
+        "missed": 0,
+        "excess": 0
+      },
+      "duration_est": {
+        "hits": 128,
+        "exact": 0.8888888888888888,
+        "mae": 0.125,
+        "bias": 0.125,
+        "territory_exact": 0.899747949419002,
+        "territory_mae": 0.12168062200956936,
+        "missed": 0,
+        "excess": 18
+      },
+      "peaks": {
+        "hits": 135,
+        "exact": 0.9375,
+        "mae": 0.06944444444444445,
+        "bias": 0.05555555555555555,
+        "territory_exact": 0.8331553315105946,
+        "territory_mae": 0.1704160970608339,
+        "missed": 1,
+        "excess": 9
+      }
+    }
+  },
+  "juvenile_call": {
+    "main": {
+      "files": 20,
+      "days": 6,
+      "birds": 6,
+      "territories": 5,
+      "sites": 5,
+      "calls": 43,
+      "old": {
+        "hits": 18,
+        "exact": 0.9,
+        "mae": 0.1,
+        "bias": 0.0,
+        "territory_exact": 0.9418181818181818,
+        "territory_mae": 0.05818181818181818,
+        "missed": 1,
+        "excess": 1
+      },
+      "constant": {
+        "hits": 2,
+        "exact": 0.1,
+        "mae": 1.4,
+        "bias": 0.4,
+        "territory_exact": 0.05818181818181818,
+        "territory_mae": 1.3709090909090909,
+        "missed": 10,
+        "excess": 18
+      },
+      "duration_est": {
+        "hits": 6,
+        "exact": 0.3,
+        "mae": 0.95,
+        "bias": 0.15,
+        "territory_exact": 0.23454545454545456,
+        "territory_mae": 1.2636363636363637,
+        "missed": 8,
+        "excess": 11
+      },
+      "peaks": {
+        "hits": 16,
+        "exact": 0.8,
+        "mae": 0.2,
+        "bias": 0.0,
+        "territory_exact": 0.7018181818181819,
+        "territory_mae": 0.2981818181818182,
+        "missed": 2,
+        "excess": 2
+      }
+    },
+    "purge": {
+      "files": 20,
+      "days": 6,
+      "birds": 6,
+      "territories": 5,
+      "sites": 5,
+      "calls": 43,
+      "old": {
+        "hits": 18,
+        "exact": 0.9,
+        "mae": 0.1,
+        "bias": 0.0,
+        "territory_exact": 0.9418181818181818,
+        "territory_mae": 0.05818181818181818,
+        "missed": 1,
+        "excess": 1
+      },
+      "constant": {
+        "hits": 2,
+        "exact": 0.1,
+        "mae": 1.4,
+        "bias": 0.4,
+        "territory_exact": 0.05818181818181818,
+        "territory_mae": 1.3709090909090909,
+        "missed": 10,
+        "excess": 18
+      },
+      "duration_est": {
+        "hits": 6,
+        "exact": 0.3,
+        "mae": 0.95,
+        "bias": 0.15,
+        "territory_exact": 0.23454545454545456,
+        "territory_mae": 1.2636363636363637,
+        "missed": 8,
+        "excess": 11
+      },
+      "peaks": {
+        "hits": 16,
+        "exact": 0.8,
+        "mae": 0.2,
+        "bias": 0.0,
+        "territory_exact": 0.7018181818181819,
+        "territory_mae": 0.2981818181818182,
+        "missed": 2,
+        "excess": 2
+      }
+    },
+    "without_series": {
+      "files": 20,
+      "days": 6,
+      "birds": 6,
+      "territories": 5,
+      "sites": 5,
+      "calls": 43,
+      "old": {
+        "hits": 18,
+        "exact": 0.9,
+        "mae": 0.1,
+        "bias": 0.0,
+        "territory_exact": 0.9418181818181818,
+        "territory_mae": 0.05818181818181818,
+        "missed": 1,
+        "excess": 1
+      },
+      "constant": {
+        "hits": 2,
+        "exact": 0.1,
+        "mae": 1.4,
+        "bias": 0.4,
+        "territory_exact": 0.05818181818181818,
+        "territory_mae": 1.3709090909090909,
+        "missed": 10,
+        "excess": 18
+      },
+      "duration_est": {
+        "hits": 6,
+        "exact": 0.3,
+        "mae": 0.95,
+        "bias": 0.15,
+        "territory_exact": 0.23454545454545456,
+        "territory_mae": 1.2636363636363637,
+        "missed": 8,
+        "excess": 11
+      },
+      "peaks": {
+        "hits": 16,
+        "exact": 0.8,
+        "mae": 0.2,
+        "bias": 0.0,
+        "territory_exact": 0.7018181818181819,
+        "territory_mae": 0.2981818181818182,
+        "missed": 2,
+        "excess": 2
+      }
+    },
+    "good": {
+      "files": 4,
+      "days": 3,
+      "birds": 3,
+      "territories": 3,
+      "sites": 3,
+      "calls": 10,
+      "old": {
+        "hits": 4,
+        "exact": 1.0,
+        "mae": 0.0,
+        "bias": 0.0,
+        "territory_exact": 1.0,
+        "territory_mae": 0.0,
+        "missed": 0,
+        "excess": 0
+      },
+      "constant": {
+        "hits": 0,
+        "exact": 0.0,
+        "mae": 1.5,
+        "bias": 0.0,
+        "territory_exact": 0.0,
+        "territory_mae": 1.5,
+        "missed": 3,
+        "excess": 3
+      },
+      "duration_est": {
+        "hits": 0,
+        "exact": 0.0,
+        "mae": 1.25,
+        "bias": -0.25,
+        "territory_exact": 0.0,
+        "territory_mae": 1.3333333333333333,
+        "missed": 3,
+        "excess": 2
+      },
+      "peaks": {
+        "hits": 3,
+        "exact": 0.75,
+        "mae": 0.25,
+        "bias": 0.25,
+        "territory_exact": 0.6666666666666666,
+        "territory_mae": 0.3333333333333333,
+        "missed": 0,
+        "excess": 1
+      }
+    },
+    "multiple": {
+      "files": 12,
+      "days": 5,
+      "birds": 5,
+      "territories": 4,
+      "sites": 4,
+      "calls": 35,
+      "old": {
+        "hits": 10,
+        "exact": 0.8333333333333334,
+        "mae": 0.16666666666666666,
+        "bias": 0.0,
+        "territory_exact": 0.8875,
+        "territory_mae": 0.1125,
+        "missed": 1,
+        "excess": 1
+      },
+      "constant": {
+        "hits": 2,
+        "exact": 0.16666666666666666,
+        "mae": 1.1666666666666667,
+        "bias": -0.5,
+        "territory_exact": 0.1125,
+        "territory_mae": 1.325,
+        "missed": 10,
+        "excess": 4
+      },
+      "duration_est": {
+        "hits": 4,
+        "exact": 0.3333333333333333,
+        "mae": 0.9166666666666666,
+        "bias": -0.4166666666666667,
+        "territory_exact": 0.2875,
+        "territory_mae": 1.0875,
+        "missed": 8,
+        "excess": 3
+      },
+      "peaks": {
+        "hits": 8,
+        "exact": 0.6666666666666666,
+        "mae": 0.3333333333333333,
+        "bias": 0.0,
+        "territory_exact": 0.575,
+        "territory_mae": 0.425,
+        "missed": 2,
+        "excess": 2
+      }
+    },
+    "single": {
+      "files": 8,
+      "days": 3,
+      "birds": 3,
+      "territories": 3,
+      "sites": 3,
+      "calls": 8,
+      "old": {
+        "hits": 8,
+        "exact": 1.0,
+        "mae": 0.0,
+        "bias": 0.0,
+        "territory_exact": 1.0,
+        "territory_mae": 0.0,
+        "missed": 0,
+        "excess": 0
+      },
+      "constant": {
+        "hits": 0,
+        "exact": 0.0,
+        "mae": 1.75,
+        "bias": 1.75,
+        "territory_exact": 0.0,
+        "territory_mae": 1.3333333333333333,
+        "missed": 0,
+        "excess": 14
+      },
+      "duration_est": {
+        "hits": 2,
+        "exact": 0.25,
+        "mae": 1.0,
+        "bias": 1.0,
+        "territory_exact": 0.3888888888888889,
+        "territory_mae": 1.0,
+        "missed": 0,
+        "excess": 8
+      },
+      "peaks": {
+        "hits": 8,
+        "exact": 1.0,
+        "mae": 0.0,
+        "bias": 0.0,
+        "territory_exact": 1.0,
+        "territory_mae": 0.0,
+        "missed": 0,
+        "excess": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrowGPT · Who is varying?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f2d;background:#f5f3eb;font:17px/1.52 system-ui,sans-serif}
+main,header{max-width:900px;padding:0 24px;margin:auto}header,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-block:22px;border-bottom:1px solid #c5cfc9}a{color:inherit;text-underline-offset:3px}
+.tag,header,big{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(39px,6.1vw,66px);margin:36px 0 12px}h2{font-size:clamp(30px,4.6vw,43px);margin:8px 0 16px}h3{font-size:27px;margin:0}
+p{max-width:76ch;margin:12px 0 18px}.lead{font-size:20px;margin-bottom:30px}
+section{border-top:1px solid #c5cfc9;padding:30px 0}.tag{color:#236657}
+.card{background:#103d38;color:#f9f8ee;border-radius:16px;padding:24px;margin:18px 0}.soft{color:#c5ddd6}
+button,select{font:inherit;font-size:15px;padding:10px 14px;border:1px solid #779e95;border-radius:8px;cursor:pointer;color:inherit;background:transparent}
+select{background:#103d38;max-width:100%}button:hover,select:hover{border-color:#fff}button[aria-pressed=true]{background:#ffce81;color:#143e3b;border-color:#ffce81;font-weight:650}
+button:focus-visible,select:focus-visible{outline:3px solid #f48550;outline-offset:3px}
+.controls{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0}.controls button{flex:1;min-width:65px}
+audio{width:100%;display:block;height:42px;margin:0 auto 13px}
+.wave{width:100%;display:block;margin:12px 0;height:95px}
+small,.small{font-size:14px;line-height:1.5}small{display:block}
+strong{color:#1a6551}.card strong,.score{color:#ffce81}.score{font-variant-numeric:tabular-nums;font-size:21px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}.pair>*{min-width:0}img{width:100%;display:block;margin-top:12px;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.grid div{border-top:2px solid #367365;padding:10px 6px}.grid strong{font:36px Georgia;display:block}
+#credits{overflow-wrap:anywhere}.fine{color:#4f625b;margin-bottom:40px}footer{padding-bottom:36px}
+@media(max-width:610px){body{font-size:16px}main,header{padding-inline:16px}.card{padding:16px;margin-inline:-4px}.lead{font-size:17px}.pair{grid-template-columns:1fr}.wave{height:72px}button{padding:10px 7px}.grid{gap:6px}.grid strong{font-size:25px}.grid small{font-size:13px}header{font-size:10px}}
+</style>
+<header><span>CrowGPT &nbsp; / &nbsp; 0156–0158</span><a href="index.html" download="crowgpt-company.html">Save offline ↓</a></header>
+<main><h1>One crow, or two voices?</h1>
+<p class="lead">A sequence can sound more varied when two birds contribute. We found little evidence that an individual crow changes its calls just because another bird is there.</p>
+<section><div class="tag">01 &nbsp; / &nbsp; Controlled mix</div>
+<h2>Keep the first bird fixed</h2>
+<p>Play the original, then turn up a second recording. The amber bands mark the same 120 milliseconds in each of three calls. A higher score means their loudness rises and falls less consistently.</p>
+<div class="card">
+<div class="line"><h3 id="duo"></h3><select aria-label="Recording pair" id="example"></select></div>
+<div id="gain" class="controls"></div>
+<div class="line"><span id="added"></span><span class="score" aria-live="polite" id="score"></span></div>
+<div id="mix"></div><small class="soft" id="credits"></small>
+</div>
+<p>In <strong>196 of 288 mixes</strong>, adding a second recording at equal peak level raised the score. Try pair 2 to hear an example going the other way. Each pair combines two different recording dates.</p>
+<div class="grid"><div><strong>0.449</strong><small>Original mean</small></div><div><strong>0.563</strong><small>Second at half peak</small></div><div><strong>0.695</strong><small>Equal peaks</small></div></div>
+<p><b>Finding the calls matters.</b> These averages use fixed starts. When the pulse detector found all three starts within 100 ms in both versions, only 94 pairs remained. Their means were 0.649 and 0.623. This test shows how a mix can affect the score. It cannot tell us how much of the pattern in the wild it explains.</p></section>
+<section><div class="tag">02 &nbsp; / &nbsp; Two named Hooded Crows</div>
+<h2>One reply changes the average</h2>
+<p>We compared 25 sequences during exchanges with recordings of the same bird giving the same number of calls. Only 8 scored above their solo reference. The average difference was +0.024, with a 95% interval from −0.060 to +0.155.</p>
+<div class="card"><div class="line"><h3>Natural exchanges</h3><select id="exchange" aria-label="Natural exchange"></select></div>
+<p class="small" id="voices"></p><div id="call"></div><small id="source" class="soft"></small></div>
+<p>The first three marks follow the opener and the last three follow the responder. Across ten replies the average difference from solo was +0.116. Leaving out recording 37 reduced it to −0.003. We kept it in the main estimate. One observer identified these birds by name.</p></section>
+<section><div class="tag">03 &nbsp; / &nbsp; The view from the camera</div>
+<h2>When another bird comes into view</h2>
+<p>Across 3,910 sequences, the score was similar with one bird or several visible. Within 66 clips with a change in the tracked count, the score rose by 0.117 on average after giving each uploader equal weight.</p>
+<div class="card"><div class="line"><h3>Same clip, two moments</h3><select id="scene" aria-label="Video example"></select></div>
+<div class="pair" id="frames"></div>
+<small class="soft">Three stills per moment, in time order. Audio levels adjusted separately for playback. The caller could be off camera.</small></div>
+<p>Muted frame review supported a clear change with stable framing in 20 clips. Only 12 also showed repeated call-like patterns in both spectrograms. Of their 11 uploaders, six showed an increase. The average difference was +0.009 (−0.106 to +0.123). These follow-up screens involve judgment.</p></section>
+<section><div class="tag">04 &nbsp; / &nbsp; Stereo &amp; pauses</div>
+<h2>Where the sound comes from matters</h2>
+<p>Within 61 stereo recordings, the average score rose from <strong>0.527 to 0.755</strong> when the dominant sound switched between two spatial sources. Each of 39 recordists counted equally. A second source nearby in time without a switch gave no clear increase. Movement, reflections or noise could also cause a switch. Tighter timing and level matching made the result uncertain.</p>
+<p>In 12,573 American Crow detections with strong species evidence and low scores for other activity, the earlier pause pattern was weak. From the most typical latest call to the most unusual, pause rates were <strong>34.0%, 31.5%, 30.0% and 32.6%</strong>. Here a pause means no new detected onset within 1.3 seconds.</p></section>
+<footer class="fine small">Local research preview · Existing recordings only. Examples illustrate the measurements. No grading is required. Intervals describe variation across dates or contributors. The score averages six differences in relative loudness over three calls, in units scaled on earlier recordings. The pause comparison uses only the latest call’s difference from the other two. The acoustic screens can use later sound and are for analysis only.</footer></main>
+<script>
+const data=/*data*/{}, $=id=>document.getElementById(id), fmt=n=>n.toFixed(3);
+function choice(id,labels,render){
+ const sel=$(id);labels.forEach((s,i)=>sel.add(new Option(s,i)));
+ sel.onchange=()=>render(+sel.value);render(0)
+}
+function credit(c){return 'Xeno-canto <a href="https://xeno-canto.org/'+c.ref+'">XC'+c.ref+'</a> · <a href="'+c.license+'">license</a>'}
+function play(box,c){
+ box.querySelectorAll('audio').forEach(a=>a.pause());
+ const bars=c.wave.map((v,i)=>'M'+(2*i)+' '+(50-v)+'v'+(2*v)).join('');
+ box.innerHTML='<svg class="wave" aria-label="Waveform with highlighted analysis windows" role="img" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="'+bars+'" stroke="#9bdbcb" stroke-width="1.9"/>'+
+ c.onsets.map(t=>'<rect x="'+(1000*t/c.ticks)+'" y="0" width="'+(12000/c.ticks)+'" height="100" fill="#ffce81" fill-opacity=".38" stroke="#ffce81" />').join('')+
+ '<path stroke="white" stroke-width="3" d="M1 0v100"/></svg><audio controls preload="metadata"></audio>';
+ const a=box.querySelector('audio'),line=box.querySelector('path:last-child');
+ a.src='data:audio/wav;base64,'+c.src;
+ function draw(){line.setAttribute('transform','translate('+(1000*a.currentTime/(a.duration||1))+' 0)')}
+ a.ontimeupdate=draw;
+ a.onplay=()=>{document.querySelectorAll('audio').forEach(q=>{if(q!==a)q.pause()});
+ function step(){draw();if(!a.paused && a.isConnected)requestAnimationFrame(step)}step()}
+}
+let pair=0;
+function gain(j){
+ const r=data.mixes[pair], c=r.clips[j],old=$('mix').querySelector('audio'),restart=old&&!old.paused;
+ $('added').textContent=j?r.credits[1].bird+' added':r.credits[0].bird+' alone';
+ $('score').textContent='Score '+fmt(c.score);
+ [...$('gain').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===j));
+ play($('mix'),c);
+ if(restart)$('mix').querySelector('audio').play().catch(()=>{})
+}
+['Original','¼ peak','½ peak','Equal'].forEach((s,j)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>gain(j);$('gain').append(b)});
+choice('example',data.mixes.map((r,i)=>'Pair '+(i+1)+' of 5'),i=>{
+ pair=i;const r=data.mixes[i];$('duo').textContent=r.credits.map(c=>c.bird).join(' + ');
+ $('credits').textContent=r.credits[0].by+' · excerpts, normalized and mixed · ';
+ $('credits').insertAdjacentHTML('beforeend',r.credits.map(credit).join(' / '));gain(0)
+});
+choice('exchange',data.named.map(r=>'Recording '+r.key),i=>{
+ const r=data.named[i];$('voices').textContent=r.names.map((s,i)=>s+'  '+fmt(r.scores[i])).join('   →   ');
+ play($('call'),r.clip);$('source').textContent=r.credit.by+' · excerpt · ';$('source').insertAdjacentHTML('beforeend',credit(r.credit))
+});
+choice('scene',data.views.map(r=>'Clip '+r.key),i=>{
+ const root=$('frames');root.querySelectorAll('audio').forEach(a=>a.pause());root.replaceChildren();
+ data.views[i].clips.forEach(c=>{const el=document.createElement('div');
+ el.innerHTML='<div class="line">'+(c.many?'Several birds':'One bird')+' <strong>'+fmt(c.score)+'</strong></div><img alt="Three frames from this interval" src="data:image/jpeg;base64,'+c.image+'"><div></div>';
+ root.append(el);play(el.lastElementChild,c)})
+});
+</script></html>

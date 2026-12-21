@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which way is time? · CrowGPT</title>
+<style>
+:root{--ink:#142c39;--blue:#18567a;--paper:#f5f6ef;--teal:#047563;--lime:#cdea86;--muted:#51616b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header,main{max-width:960px;margin:auto;padding:0 25px}header,.line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}header{padding-block:22px;border-bottom:1px solid #b4c1c1}
+a{color:inherit}h1,h2,h3{font:normal 46px/1.07 Georgia,serif;letter-spacing:-.035em;margin:12px 0}h1{font-size:clamp(42px,7vw,76px);max-width:870px;margin-top:36px}h2{font-size:clamp(32px,5vw,45px)}h3{font-size:30px}
+.label,header{font:700 12px/1.5 monospace;letter-spacing:.12em;text-transform:uppercase}.label{color:var(--teal)}.lead{font-size:21px;max-width:735px}
+p{max-width:78ch;margin:10px 0 20px}section{padding:28px 0 22px;border-bottom:1px solid #b4c1c1}
+figure{margin:20px 0;padding:24px;border-radius:16px;background:var(--ink);color:#f7f8eb}
+button,select{background:var(--ink);color:inherit;border:1px solid #7b97a2;font:500 15px system-ui;padding:11px 14px;border-radius:8px;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:white}button[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+button:focus-visible,select:focus-visible{outline:3px solid #ffa666;outline-offset:3px}
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.wave{width:100%;height:115px;display:block;margin:17px 0 10px}
+audio{display:block;width:100%;height:42px;margin:16px auto}.numbers{color:var(--lime);font:600 20px/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
+small,.note{font-size:14px;line-height:1.5;display:block;color:var(--muted)}figure small{color:#ccdbdf}.fine{padding:24px 0 44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.grid>div{border-top:2px solid var(--teal);padding:8px 0}.grid b{font:normal 38px Georgia;color:var(--teal)}
+#plot{margin:16px 0 8px;display:grid;gap:3px}.row{display:grid;grid-template-columns:185px 1fr 60px 78px;align-items:center;font-variant-numeric:tabular-nums;gap:10px;font-size:14px;line-height:1.25;min-height:29px}
+.row>:nth-child(n+3){text-align:right}.track{height:28px;position:relative;background:linear-gradient(90deg,#dae1dd55 50%,transparent 50%);border-left:1px solid #bdc8c4;border-right:1px solid #bdc8c4}
+.track:before{content:"";position:absolute;left:50%;height:100%;border-left:1px dashed #78918e}
+.ci{position:absolute;top:13px;height:3px;background:#7eaaaa}.dot{width:11px;height:11px;position:absolute;top:9px;border-radius:50%;background:var(--teal);transform:translateX(-50%)}
+.row:hover{background:#e3ebe6}.row.mark{font-weight:700}.row.mark .dot{background:var(--blue)}.axis{display:flex;justify-content:space-between}.axis,.key{font-size:12px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #cfdbd5}td:last-child,th:last-child{text-align:right}
+@media(max-width:620px){header,main{padding-inline:15px}header{font-size:10px}body{font-size:16px}.lead{font-size:18px}figure{padding:16px;margin-inline:-3px}.grid{gap:8px}.grid b{font-size:26px}.grid small,.row{font-size:12px}.row{grid-template-columns:95px 1fr 37px 47px;gap:5px}.numbers{font-size:16px}button{font-size:13px;padding:10px}.wave{height:86px}.key,.axis{font-size:10px}td,th{font-size:14px}.buttons{gap:5px}}
+</style>
+<header><span>CrowGPT &nbsp; / &nbsp; 0159–0172</span><a href="index.html" download="crow-rhythm.html">Save offline ↓</a></header>
+<main><h1>Which way does the rhythm run?</h1>
+<p class="lead">Across 19 species, the gaps between call starts usually grew longer. Even after removing the first and last calls, the rhythm often told us which way time ran.</p>
+<section><div class="label">01 &nbsp; Listen to the middle</div>
+<h2>Take the voice away</h2>
+<p>Play the recording, then switch to evenly pitched clicks. Each click marks one of the inner call starts. Reverse the timing to hear the same intervals in the opposite order.</p>
+<figure id="demo"></figure>
+<p>Our rule picks the direction with the longer final interval. It gets half credit for a tie. We selected these examples to illustrate changes you can hear. The last one goes the other way.</p>
+<div class="grid"><div><b>69.9%</b><small>American Crow<br>1,055 sequences</small></div><div><b>67.0%</b><small>Common Raven<br>369 sequences</small></div><div><b>63.1%</b><small>11 species weighted equally<br>2,745 sequences</small></div></div>
+<p class="note">All three results exclude the first and last calls. American Crow here uses test recordists. The pooled result includes the development sample and other recordings. With a different pulse detector the American Crow result was 63.2%.</p></section>
+<section><div class="label">02 &nbsp; Compare species</div><h2>How common is slowing?</h2>
+<p>Using the full sequences of four or more calls, 18 of 19 species leaned toward slowing. Across 8,661 sequences the average was <b>69.0%</b> when each species counted equally. The 95% interval was 64.2–73.4%.</p>
+<div class="note">Dots show the weighted share with a longer last interval. Lines show 95% intervals from resampling recordists. The dashed line marks an even split. Tap a row for counts and bounds.</div>
+<div id="plot"></div><div class="note" id="detail" aria-live="polite"></div>
+<p class="note">A species needed at least five recordists. Each recording block contributes equally within recordist and each recordist equally within species. One observer can appear in several species. Narrow intervals for small groups can be misleading when most observations agree.</p>
+<p>Removing American Crows and Common Ravens left 17 species. The result was 68.3%. Keeping just one sequence per recordist per species in that group gave <b>66.8%</b> across 390 sequences (60.3–73.1%).</p>
+<p>In the 12 additional species that passed this threshold, the score was 67.0%. The mean increase of 69 ms included 48 ms of extra quiet between sounds. In the American Crow test sample, the pauses grew while the calls themselves shortened slightly.</p>
+</section>
+<section><div class="label">03 &nbsp; Across the pause</div><h2>The next sequence often starts faster</h2>
+<p>In 931 American Crow pairs the average interval went from 468 to 539 ms, then returned to 470 ms. Listen for the change across the break. These two examples were chosen to make it easy to hear.</p>
+<figure id="reset"></figure>
+<p>We also hid the gap and compared the two surrounding intervals with a pair from inside a longer sequence in the same file. Picking the larger speedup found the real break 70.8% of the time. On fresh recordings the estimate was 60.9% with a wide 45.7–75.0% interval. Hiding the nearest calls as well brought the fresh result back to chance.</p></section>
+<section><div class="label">04 &nbsp; Checks and limits</div><h2>What we can predict</h2>
+<table><thead><tr><th>Forecast of the second call</th><th>Mean error</th></tr></thead><tbody>
+<tr><td>Repeat the previous final interval</td><td>127 ms</td></tr>
+<tr><td>Repeat the previous opening interval</td><td>90 ms</td></tr>
+<tr><td>Use first-call duration and previous timing</td><td>59 ms</td></tr>
+</tbody></table>
+<p>The table uses selected sequences with a known second call. A simulated live detector needed to warn at least 100 ms ahead. Waiting for a 10 dB fade hit the target in 32.9% of all starts versus 32.1% with a fixed timer. That difference was uncertain.</p>
+<p>In 24 observer-described exchanges the first intervals differed by 140 ms on average, almost identical to 139 ms after matching with replies from other days. These recordings give us little reason to conclude partners copy one another’s pace.</p></section>
+<div class="note fine">Local research playback · No grades collected. Detected events can include other birds and noise. A run of sounds may contain multiple callers. The analysis measures timing in selected recordings and cannot establish what a crow intends or understands. Clips are normalized Xeno-canto excerpts. Clicks reproduce onset timing only.</div>
+</main>
+<script>
+const data=/*payload*/{}, el=id=>document.getElementById(id);
+const label=s=>s.replaceAll('-',' ').replace(/\b\w/g,c=>c.toUpperCase()).replace('Large Billed','Large-billed').replace('White Necked','White-necked').replace('Brown Necked','Brown-necked').replace('Slender Billed','Slender-billed');
+const pct=n=>(n*100).toFixed(1)+'%';
+const plot=el('plot');
+plot.innerHTML='<div class="row key"><span>Species</span><div class="axis"><span>0%</span><span>50%</span><span>100%</span></div><span>Slower</span><span>Runs</span></div>';
+Object.entries(data.table).sort((a,b)=>b[1].people-a[1].people).forEach(([s,r],idx)=>{
+ const [p,l,h]=r.accuracy,row=document.createElement('div');row.className='row';row.tabIndex=0;row.setAttribute('role','button');
+ row.innerHTML='<span>'+label(s)+'</span><div class="track"><div class="ci" style="left:'+pct(l)+';width:'+pct(h-l)+'"></div><div class="dot" style="left:'+pct(p)+'"></div></div><span>'+Math.round(p*100)+'%</span><span>'+r.runs.toLocaleString('en-US')+'</span>';
+ row.onclick=()=>{plot.querySelectorAll('.mark').forEach(x=>x.classList.remove('mark'));row.classList.add('mark');el('detail').textContent=label(s)+' · '+r.people+' recordists · '+pct(p)+' slower · 95% interval '+pct(l)+' to '+pct(h)};
+ row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();row.click()}};
+ plot.append(row);if(idx===0)row.click()
+});
+function player(root,list,reset){
+ root.innerHTML='<div class="line"><h3></h3><select aria-label="'+(reset?'Restart recording':'Species example')+'"></select></div><div class="buttons"></div><div class="numbers"></div><div class="visual"></div><small class="caption"></small><audio controls preload="metadata"></audio><small class="credit"></small>';
+ const find=q=>root.querySelector(q),a=find('audio'),menu=find('select');
+ list.forEach((r,i)=>menu.add(new Option((i+1)+' · '+label(r.name)+(i===8?' (faster)':''),i)));
+ const buttons=reset?['Recording','Clicks only']:['Recording','Inner clicks','Reversed clicks'];
+ buttons.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>render(i,true);find('.buttons').append(b)});
+ function render(mode,play){
+  a.pause();const r=list[+menu.value], raw=mode===0;
+  find('h3').textContent=label(r.name);
+  const credit=find('.credit');credit.textContent=r.by+' · ';
+  credit.insertAdjacentHTML('beforeend','<a href="https://xeno-canto.org/'+r.ref+'">XC'+r.ref+'</a> · <a href="'+r.lic+'">license</a>');
+  [...find('.buttons').children].forEach((b,i)=>b.setAttribute('aria-pressed',mode===i));
+  const times=r.onsets.flat(),inner=reset?times:times.slice(1,-1),ints=inner.slice(1).map((v,i)=>v-inner[i]);
+  if(mode===2)ints.reverse();
+  const shown=raw?times:[240];if(!raw)ints.forEach(v=>shown.push(shown.at(-1)+v));
+  const n=raw?r.ms:shown.at(-1)+460;
+  let bars=raw?'<path stroke="#80baca" stroke-width="1.6" d="'+r.wave.map((v,i)=>'M'+(i*2)+' '+(50-v)+'v'+2*v).join('')+'"/>':'';
+  shown.forEach((v,i)=>{const muted=!reset&&raw&&(i===0||i===times.length-1);bars+='<rect x="'+(v*1440/n)+'" width="'+(raw?6:13)+'" y="3" height="94" rx="3" fill="'+(muted?'#8a98a4':'#cdea86')+'"/>'});
+  find('.visual').innerHTML='<svg role="img" aria-label="Timing of detected calls" class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none">'+bars+'<rect class="cursor" x="0" y="0" width="5" height="100" fill="white"/></svg>';
+  find('.numbers').textContent=reset?ints[0]+' → '+ints[r.onsets[0].length-2]+' ms   /   restart at '+ints[r.onsets[0].length]+' ms':ints.join(' · ')+' ms';
+  find('.caption').textContent=reset?'Call starts in both sequences. The pause is preserved.':(raw?'Green marks are the retained calls. Gray marks are excluded.':mode===1?'The inner call starts in their recorded order.':'Same inner intervals, played in reverse order.');
+  a.src='data:audio/wav;base64,'+r[['src','forward','reverse'][mode]];
+  if(play)a.play().catch(()=>{})
+ }
+ function draw(){find('.cursor').setAttribute('x',1440*a.currentTime/(a.duration||1))}
+ a.ontimeupdate=draw;a.onplay=()=>{document.querySelectorAll('audio').forEach(t=>{if(t!==a)t.pause()});function tick(){draw();if(!a.paused)requestAnimationFrame(tick)}tick()};
+ menu.onchange=()=>render(0,false);render(0,false)
+}
+player(el('demo'),data.clips,false);player(el('reset'),data.pairs,true);
+</script></html>

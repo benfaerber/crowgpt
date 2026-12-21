@@ -1,0 +1,57 @@
+{
+  "cards": 46,
+  "responses": [
+    {
+      "Unclear": 9,
+      "A": 13,
+      "B": 13,
+      "Neither": 11
+    }
+  ],
+  "named": 26,
+  "methods": {
+    "combined": {
+      "correct": 10,
+      "abstained": 6
+    },
+    "gape": {
+      "correct": 10,
+      "abstained": 10
+    },
+    "throat": {
+      "correct": 9,
+      "abstained": 8
+    },
+    "size": {
+      "correct": 13,
+      "abstained": 0
+    },
+    "shifted": {
+      "correct": 10,
+      "abstained": 5
+    }
+  },
+  "combined_vs_chance": {
+    "wins": 10,
+    "losses": 16,
+    "tied": 0,
+    "rate": 0.38461538461538464,
+    "ci95": [
+      0.2022602436550194,
+      0.5942924647014073
+    ],
+    "p": 0.32693958282470703
+  },
+  "common_n": 1,
+  "common": {
+    "0132": {
+      "correct": 0,
+      "abstained": 0
+    },
+    "combined": {
+      "correct": 0,
+      "abstained": 0
+    }
+  },
+  "passes_if_independent": false
+}

@@ -1,0 +1,1588 @@
+{
+  "last10": {
+    "clear": {
+      "n": 6,
+      "further_a": 1,
+      "within100": 1,
+      "near_b": 0
+    },
+    "all": {
+      "n": 10,
+      "further_a": 3,
+      "within100": 2,
+      "near_b": 0
+    },
+    "cases": [
+      {
+        "name": "06",
+        "k": 4,
+        "pace": 78.0,
+        "elapsed": 68,
+        "quality": "weak",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 50,
+          "n": 61,
+          "continue_bounds": [
+            0.29333333333333333,
+            0.45333333333333337
+          ],
+          "on_time_min": 0.29333333333333333
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 23,
+          "continue_bounds": [
+            0.2894736842105263,
+            0.34210526315789475
+          ],
+          "on_time_min": 0.2894736842105263
+        },
+        "earlier_horizon": {
+          "dates": 50,
+          "n": 61,
+          "continue_bounds": [
+            0.29333333333333333,
+            0.43333333333333335
+          ],
+          "on_time_min": 0.29333333333333333
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 169,
+          "continue_bounds": [
+            0.3305084745762712,
+            0.5261299435028248
+          ],
+          "on_time_min": 0.3008474576271186
+        }
+      },
+      {
+        "name": "12",
+        "k": 4,
+        "pace": 71.0,
+        "elapsed": 52,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": 76,
+        "residual": 5.0,
+        "follow_full": true,
+        "same": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3624031007751938,
+            0.6124031007751938
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 27,
+          "continue_bounds": [
+            0.45614035087719296,
+            0.6666666666666666
+          ],
+          "on_time_min": 0.45614035087719296
+        },
+        "earlier_horizon": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3391472868217054,
+            0.437984496124031
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 179,
+          "continue_bounds": [
+            0.3467514124293785,
+            0.5522598870056497
+          ],
+          "on_time_min": 0.33403954802259883
+        }
+      },
+      {
+        "name": "14",
+        "k": 3,
+        "pace": 89.0,
+        "elapsed": 54,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 67,
+          "n": 80,
+          "continue_bounds": [
+            0.43781094527363185,
+            0.5895522388059702
+          ],
+          "on_time_min": 0.34825870646766166
+        }
+      },
+      {
+        "name": "26",
+        "k": 2,
+        "pace": 55.0,
+        "elapsed": 40,
+        "quality": "weak",
+        "bird": "L.C.",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.8181818181818182
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "same_device_site": {
+          "dates": 4,
+          "n": 5,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 1.0
+        },
+        "earlier_horizon": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.7272727272727273
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "all_birds": {
+          "dates": 60,
+          "n": 68,
+          "continue_bounds": [
+            0.875,
+            0.925
+          ],
+          "on_time_min": 0.31666666666666665
+        }
+      },
+      {
+        "name": "29",
+        "k": 3,
+        "pace": 70.0,
+        "elapsed": 49,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.8350877192982455
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 6,
+          "continue_bounds": [
+            0.8333333333333334,
+            1.0
+          ],
+          "on_time_min": 0.8333333333333334
+        },
+        "earlier_horizon": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.745906432748538
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "all_birds": {
+          "dates": 152,
+          "n": 277,
+          "continue_bounds": [
+            0.6492438482570061,
+            0.792036910457963
+          ],
+          "on_time_min": 0.6431633059922532
+        }
+      },
+      {
+        "name": "30",
+        "k": 2,
+        "pace": 110.0,
+        "elapsed": 86,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 17,
+          "n": 17,
+          "continue_bounds": [
+            0.5294117647058824,
+            0.5882352941176471
+          ],
+          "on_time_min": 0.47058823529411764
+        }
+      },
+      {
+        "name": "43",
+        "k": 2,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "B.C.",
+        "next_a": 71,
+        "residual": 4.0,
+        "follow_full": true,
+        "same": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "same_device_site": {
+          "dates": 11,
+          "n": 11,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9090909090909091
+        },
+        "earlier_horizon": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            0.9285714285714286,
+            0.9285714285714286
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "all_birds": {
+          "dates": 164,
+          "n": 320,
+          "continue_bounds": [
+            0.8761178861788618,
+            0.9303861788617886
+          ],
+          "on_time_min": 0.8357261640798226
+        }
+      },
+      {
+        "name": "45",
+        "k": 4,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "Half Dome",
+        "next_a": 81,
+        "residual": 14.0,
+        "follow_full": true,
+        "same": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.6071428571428571
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 26,
+          "continue_bounds": [
+            0.46491228070175433,
+            0.6842105263157894
+          ],
+          "on_time_min": 0.4473684210526316
+        },
+        "earlier_horizon": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.44047619047619047
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 172,
+          "continue_bounds": [
+            0.34392655367231634,
+            0.557909604519774
+          ],
+          "on_time_min": 0.3163841807909604
+        }
+      },
+      {
+        "name": "55",
+        "k": 2,
+        "pace": 88.0,
+        "elapsed": 75,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.8214285714285714,
+            0.9285714285714285
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 9,
+          "continue_bounds": [
+            0.9166666666666666,
+            1.0
+          ],
+          "on_time_min": 0.9166666666666666
+        },
+        "earlier_horizon": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.7678571428571429,
+            0.8571428571428572
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "all_birds": {
+          "dates": 88,
+          "n": 118,
+          "continue_bounds": [
+            0.7670454545454546,
+            0.8901515151515151
+          ],
+          "on_time_min": 0.5738636363636364
+        }
+      },
+      {
+        "name": "61",
+        "k": 4,
+        "pace": 77.0,
+        "elapsed": 38,
+        "quality": "clear",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.5196969696969698
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "same_device_site": {
+          "dates": 5,
+          "n": 6,
+          "continue_bounds": [
+            0.3,
+            0.7
+          ],
+          "on_time_min": 0.3
+        },
+        "earlier_horizon": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.4878787878787879
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "all_birds": {
+          "dates": 121,
+          "n": 185,
+          "continue_bounds": [
+            0.331267217630854,
+            0.5509641873278237
+          ],
+          "on_time_min": 0.3023415977961432
+        }
+      }
+    ]
+  },
+  "last6": {
+    "clear": {
+      "n": 6,
+      "further_a": 1,
+      "within100": 1,
+      "near_b": 0
+    },
+    "all": {
+      "n": 10,
+      "further_a": 3,
+      "within100": 2,
+      "near_b": 0
+    },
+    "cases": [
+      {
+        "name": "06",
+        "k": 4,
+        "pace": 78.0,
+        "elapsed": 68,
+        "quality": "weak",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 50,
+          "n": 61,
+          "continue_bounds": [
+            0.29333333333333333,
+            0.45333333333333337
+          ],
+          "on_time_min": 0.29333333333333333
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 23,
+          "continue_bounds": [
+            0.2894736842105263,
+            0.34210526315789475
+          ],
+          "on_time_min": 0.2894736842105263
+        },
+        "earlier_horizon": {
+          "dates": 50,
+          "n": 61,
+          "continue_bounds": [
+            0.29333333333333333,
+            0.43333333333333335
+          ],
+          "on_time_min": 0.29333333333333333
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 169,
+          "continue_bounds": [
+            0.3305084745762712,
+            0.5261299435028248
+          ],
+          "on_time_min": 0.3008474576271186
+        }
+      },
+      {
+        "name": "12",
+        "k": 4,
+        "pace": 71.0,
+        "elapsed": 52,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": 76,
+        "residual": 5.0,
+        "follow_full": true,
+        "same": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3624031007751938,
+            0.6124031007751938
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 27,
+          "continue_bounds": [
+            0.45614035087719296,
+            0.6666666666666666
+          ],
+          "on_time_min": 0.45614035087719296
+        },
+        "earlier_horizon": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3391472868217054,
+            0.437984496124031
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 179,
+          "continue_bounds": [
+            0.3467514124293785,
+            0.5522598870056497
+          ],
+          "on_time_min": 0.33403954802259883
+        }
+      },
+      {
+        "name": "14",
+        "k": 3,
+        "pace": 89.0,
+        "elapsed": 54,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 67,
+          "n": 80,
+          "continue_bounds": [
+            0.43781094527363185,
+            0.5895522388059702
+          ],
+          "on_time_min": 0.34825870646766166
+        }
+      },
+      {
+        "name": "26",
+        "k": 2,
+        "pace": 55.0,
+        "elapsed": 40,
+        "quality": "weak",
+        "bird": "L.C.",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.8181818181818182
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "same_device_site": {
+          "dates": 4,
+          "n": 5,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 1.0
+        },
+        "earlier_horizon": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.7272727272727273
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "all_birds": {
+          "dates": 60,
+          "n": 68,
+          "continue_bounds": [
+            0.875,
+            0.925
+          ],
+          "on_time_min": 0.31666666666666665
+        }
+      },
+      {
+        "name": "29",
+        "k": 3,
+        "pace": 70.0,
+        "elapsed": 49,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.8350877192982455
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 6,
+          "continue_bounds": [
+            0.8333333333333334,
+            1.0
+          ],
+          "on_time_min": 0.8333333333333334
+        },
+        "earlier_horizon": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.745906432748538
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "all_birds": {
+          "dates": 152,
+          "n": 277,
+          "continue_bounds": [
+            0.6492438482570061,
+            0.792036910457963
+          ],
+          "on_time_min": 0.6431633059922532
+        }
+      },
+      {
+        "name": "30",
+        "k": 2,
+        "pace": 110.0,
+        "elapsed": 86,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 17,
+          "n": 17,
+          "continue_bounds": [
+            0.5294117647058824,
+            0.5882352941176471
+          ],
+          "on_time_min": 0.47058823529411764
+        }
+      },
+      {
+        "name": "43",
+        "k": 2,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "B.C.",
+        "next_a": 71,
+        "residual": 4.0,
+        "follow_full": true,
+        "same": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "same_device_site": {
+          "dates": 11,
+          "n": 11,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9090909090909091
+        },
+        "earlier_horizon": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            0.9285714285714286,
+            0.9285714285714286
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "all_birds": {
+          "dates": 164,
+          "n": 320,
+          "continue_bounds": [
+            0.8761178861788618,
+            0.9303861788617886
+          ],
+          "on_time_min": 0.8357261640798226
+        }
+      },
+      {
+        "name": "45",
+        "k": 4,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "Half Dome",
+        "next_a": 81,
+        "residual": 14.0,
+        "follow_full": true,
+        "same": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.6071428571428571
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 26,
+          "continue_bounds": [
+            0.46491228070175433,
+            0.6842105263157894
+          ],
+          "on_time_min": 0.4473684210526316
+        },
+        "earlier_horizon": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.44047619047619047
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 172,
+          "continue_bounds": [
+            0.34392655367231634,
+            0.557909604519774
+          ],
+          "on_time_min": 0.3163841807909604
+        }
+      },
+      {
+        "name": "55",
+        "k": 2,
+        "pace": 88.0,
+        "elapsed": 75,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.8214285714285714,
+            0.9285714285714285
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 9,
+          "continue_bounds": [
+            0.9166666666666666,
+            1.0
+          ],
+          "on_time_min": 0.9166666666666666
+        },
+        "earlier_horizon": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.7678571428571429,
+            0.8571428571428572
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "all_birds": {
+          "dates": 88,
+          "n": 118,
+          "continue_bounds": [
+            0.7670454545454546,
+            0.8901515151515151
+          ],
+          "on_time_min": 0.5738636363636364
+        }
+      },
+      {
+        "name": "61",
+        "k": 4,
+        "pace": 77.0,
+        "elapsed": 38,
+        "quality": "clear",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.5196969696969698
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "same_device_site": {
+          "dates": 5,
+          "n": 6,
+          "continue_bounds": [
+            0.3,
+            0.7
+          ],
+          "on_time_min": 0.3
+        },
+        "earlier_horizon": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.4878787878787879
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "all_birds": {
+          "dates": 121,
+          "n": 185,
+          "continue_bounds": [
+            0.331267217630854,
+            0.5509641873278237
+          ],
+          "on_time_min": 0.3023415977961432
+        }
+      }
+    ]
+  },
+  "last15": {
+    "clear": {
+      "n": 5,
+      "further_a": 1,
+      "within100": 1,
+      "near_b": 0
+    },
+    "all": {
+      "n": 8,
+      "further_a": 3,
+      "within100": 2,
+      "near_b": 0
+    },
+    "cases": [
+      {
+        "name": "12",
+        "k": 4,
+        "pace": 71.0,
+        "elapsed": 52,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": 76,
+        "residual": 5.0,
+        "follow_full": true,
+        "same": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3624031007751938,
+            0.6124031007751938
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 27,
+          "continue_bounds": [
+            0.45614035087719296,
+            0.6666666666666666
+          ],
+          "on_time_min": 0.45614035087719296
+        },
+        "earlier_horizon": {
+          "dates": 43,
+          "n": 59,
+          "continue_bounds": [
+            0.3391472868217054,
+            0.437984496124031
+          ],
+          "on_time_min": 0.3391472868217054
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 179,
+          "continue_bounds": [
+            0.3467514124293785,
+            0.5522598870056497
+          ],
+          "on_time_min": 0.33403954802259883
+        }
+      },
+      {
+        "name": "14",
+        "k": 3,
+        "pace": 89.0,
+        "elapsed": 54,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 67,
+          "n": 80,
+          "continue_bounds": [
+            0.43781094527363185,
+            0.5895522388059702
+          ],
+          "on_time_min": 0.34825870646766166
+        }
+      },
+      {
+        "name": "26",
+        "k": 2,
+        "pace": 55.0,
+        "elapsed": 40,
+        "quality": "weak",
+        "bird": "L.C.",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.8181818181818182
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "same_device_site": {
+          "dates": 4,
+          "n": 5,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 1.0
+        },
+        "earlier_horizon": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.7272727272727273
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "all_birds": {
+          "dates": 60,
+          "n": 68,
+          "continue_bounds": [
+            0.875,
+            0.925
+          ],
+          "on_time_min": 0.31666666666666665
+        }
+      },
+      {
+        "name": "29",
+        "k": 3,
+        "pace": 70.0,
+        "elapsed": 49,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.8350877192982455
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 6,
+          "continue_bounds": [
+            0.8333333333333334,
+            1.0
+          ],
+          "on_time_min": 0.8333333333333334
+        },
+        "earlier_horizon": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.745906432748538
+          ],
+          "on_time_min": 0.7078947368421051
+        },
+        "all_birds": {
+          "dates": 152,
+          "n": 277,
+          "continue_bounds": [
+            0.6492438482570061,
+            0.792036910457963
+          ],
+          "on_time_min": 0.6431633059922532
+        }
+      },
+      {
+        "name": "30",
+        "k": 2,
+        "pace": 110.0,
+        "elapsed": 86,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 17,
+          "n": 17,
+          "continue_bounds": [
+            0.5294117647058824,
+            0.5882352941176471
+          ],
+          "on_time_min": 0.47058823529411764
+        }
+      },
+      {
+        "name": "43",
+        "k": 2,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "B.C.",
+        "next_a": 71,
+        "residual": 4.0,
+        "follow_full": true,
+        "same": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "same_device_site": {
+          "dates": 11,
+          "n": 11,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9090909090909091
+        },
+        "earlier_horizon": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            0.9285714285714286,
+            0.9285714285714286
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "all_birds": {
+          "dates": 164,
+          "n": 320,
+          "continue_bounds": [
+            0.8761178861788618,
+            0.9303861788617886
+          ],
+          "on_time_min": 0.8357261640798226
+        }
+      },
+      {
+        "name": "45",
+        "k": 4,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "Half Dome",
+        "next_a": 81,
+        "residual": 14.0,
+        "follow_full": true,
+        "same": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.6071428571428571
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 26,
+          "continue_bounds": [
+            0.46491228070175433,
+            0.6842105263157894
+          ],
+          "on_time_min": 0.4473684210526316
+        },
+        "earlier_horizon": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.44047619047619047
+          ],
+          "on_time_min": 0.31746031746031744
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 172,
+          "continue_bounds": [
+            0.34392655367231634,
+            0.557909604519774
+          ],
+          "on_time_min": 0.3163841807909604
+        }
+      },
+      {
+        "name": "61",
+        "k": 4,
+        "pace": 77.0,
+        "elapsed": 38,
+        "quality": "clear",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.5196969696969698
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "same_device_site": {
+          "dates": 5,
+          "n": 6,
+          "continue_bounds": [
+            0.3,
+            0.7
+          ],
+          "on_time_min": 0.3
+        },
+        "earlier_horizon": {
+          "dates": 55,
+          "n": 72,
+          "continue_bounds": [
+            0.2833333333333333,
+            0.4878787878787879
+          ],
+          "on_time_min": 0.2833333333333333
+        },
+        "all_birds": {
+          "dates": 121,
+          "n": 185,
+          "continue_bounds": [
+            0.331267217630854,
+            0.5509641873278237
+          ],
+          "on_time_min": 0.3023415977961432
+        }
+      }
+    ]
+  },
+  "mean10": {
+    "clear": {
+      "n": 6,
+      "further_a": 1,
+      "within100": 1,
+      "near_b": 0
+    },
+    "all": {
+      "n": 9,
+      "further_a": 3,
+      "within100": 2,
+      "near_b": 0
+    },
+    "cases": [
+      {
+        "name": "12",
+        "k": 4,
+        "pace": 70.33333333333333,
+        "elapsed": 52,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": 76,
+        "residual": 5.666666666666671,
+        "follow_full": true,
+        "same": {
+          "dates": 43,
+          "n": 58,
+          "continue_bounds": [
+            0.36627906976744184,
+            0.6124031007751938
+          ],
+          "on_time_min": 0.33527131782945735
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 27,
+          "continue_bounds": [
+            0.45614035087719296,
+            0.6666666666666666
+          ],
+          "on_time_min": 0.4385964912280702
+        },
+        "earlier_horizon": {
+          "dates": 43,
+          "n": 58,
+          "continue_bounds": [
+            0.3430232558139535,
+            0.44573643410852715
+          ],
+          "on_time_min": 0.33527131782945735
+        },
+        "all_birds": {
+          "dates": 118,
+          "n": 177,
+          "continue_bounds": [
+            0.3516949152542373,
+            0.556497175141243
+          ],
+          "on_time_min": 0.336864406779661
+        }
+      },
+      {
+        "name": "14",
+        "k": 3,
+        "pace": 89.0,
+        "elapsed": 54,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 67,
+          "n": 80,
+          "continue_bounds": [
+            0.43781094527363185,
+            0.5895522388059702
+          ],
+          "on_time_min": 0.34825870646766166
+        }
+      },
+      {
+        "name": "26",
+        "k": 2,
+        "pace": 55.0,
+        "elapsed": 40,
+        "quality": "weak",
+        "bird": "L.C.",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.8181818181818182
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "same_device_site": {
+          "dates": 4,
+          "n": 5,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 1.0
+        },
+        "earlier_horizon": {
+          "dates": 11,
+          "n": 12,
+          "continue_bounds": [
+            0.7272727272727273,
+            0.7272727272727273
+          ],
+          "on_time_min": 0.6363636363636364
+        },
+        "all_birds": {
+          "dates": 60,
+          "n": 68,
+          "continue_bounds": [
+            0.875,
+            0.925
+          ],
+          "on_time_min": 0.31666666666666665
+        }
+      },
+      {
+        "name": "29",
+        "k": 3,
+        "pace": 67.5,
+        "elapsed": 49,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.8350877192982455
+          ],
+          "on_time_min": 0.6640350877192982
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 6,
+          "continue_bounds": [
+            0.8333333333333334,
+            1.0
+          ],
+          "on_time_min": 0.8333333333333334
+        },
+        "earlier_horizon": {
+          "dates": 57,
+          "n": 82,
+          "continue_bounds": [
+            0.7108187134502923,
+            0.745906432748538
+          ],
+          "on_time_min": 0.6640350877192982
+        },
+        "all_birds": {
+          "dates": 151,
+          "n": 272,
+          "continue_bounds": [
+            0.6559918006937874,
+            0.8015767896562598
+          ],
+          "on_time_min": 0.6381110059918006
+        }
+      },
+      {
+        "name": "30",
+        "k": 2,
+        "pace": 110.0,
+        "elapsed": 86,
+        "quality": "clear",
+        "bird": null,
+        "next_a": null,
+        "follow_full": true,
+        "same": null,
+        "same_device_site": null,
+        "earlier_horizon": null,
+        "all_birds": {
+          "dates": 17,
+          "n": 17,
+          "continue_bounds": [
+            0.5294117647058824,
+            0.5882352941176471
+          ],
+          "on_time_min": 0.47058823529411764
+        }
+      },
+      {
+        "name": "43",
+        "k": 2,
+        "pace": 67.0,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "B.C.",
+        "next_a": 71,
+        "residual": 4.0,
+        "follow_full": true,
+        "same": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "same_device_site": {
+          "dates": 11,
+          "n": 11,
+          "continue_bounds": [
+            1.0,
+            1.0
+          ],
+          "on_time_min": 0.9090909090909091
+        },
+        "earlier_horizon": {
+          "dates": 14,
+          "n": 14,
+          "continue_bounds": [
+            0.9285714285714286,
+            0.9285714285714286
+          ],
+          "on_time_min": 0.9285714285714286
+        },
+        "all_birds": {
+          "dates": 164,
+          "n": 320,
+          "continue_bounds": [
+            0.8761178861788618,
+            0.9303861788617886
+          ],
+          "on_time_min": 0.8357261640798226
+        }
+      },
+      {
+        "name": "45",
+        "k": 4,
+        "pace": 66.66666666666667,
+        "elapsed": 34,
+        "quality": "weak",
+        "bird": "Half Dome",
+        "next_a": 81,
+        "residual": 14.333333333333329,
+        "follow_full": true,
+        "same": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.6071428571428571
+          ],
+          "on_time_min": 0.2936507936507936
+        },
+        "same_device_site": {
+          "dates": 19,
+          "n": 26,
+          "continue_bounds": [
+            0.46491228070175433,
+            0.6842105263157894
+          ],
+          "on_time_min": 0.39473684210526316
+        },
+        "earlier_horizon": {
+          "dates": 42,
+          "n": 55,
+          "continue_bounds": [
+            0.3492063492063492,
+            0.44047619047619047
+          ],
+          "on_time_min": 0.2936507936507936
+        },
+        "all_birds": {
+          "dates": 114,
+          "n": 164,
+          "continue_bounds": [
+            0.3369883040935672,
+            0.5562865497076023
+          ],
+          "on_time_min": 0.28216374269005845
+        }
+      },
+      {
+        "name": "55",
+        "k": 2,
+        "pace": 88.0,
+        "elapsed": 75,
+        "quality": "clear",
+        "bird": "Half Dome",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.8214285714285714,
+            0.9285714285714285
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "same_device_site": {
+          "dates": 6,
+          "n": 9,
+          "continue_bounds": [
+            0.9166666666666666,
+            1.0
+          ],
+          "on_time_min": 0.9166666666666666
+        },
+        "earlier_horizon": {
+          "dates": 28,
+          "n": 35,
+          "continue_bounds": [
+            0.7678571428571429,
+            0.8571428571428572
+          ],
+          "on_time_min": 0.6607142857142857
+        },
+        "all_birds": {
+          "dates": 88,
+          "n": 118,
+          "continue_bounds": [
+            0.7670454545454546,
+            0.8901515151515151
+          ],
+          "on_time_min": 0.5738636363636364
+        }
+      },
+      {
+        "name": "61",
+        "k": 4,
+        "pace": 74.33333333333333,
+        "elapsed": 38,
+        "quality": "clear",
+        "bird": "Necklace",
+        "next_a": null,
+        "follow_full": true,
+        "same": {
+          "dates": 56,
+          "n": 73,
+          "continue_bounds": [
+            0.2782738095238095,
+            0.5104166666666666
+          ],
+          "on_time_min": 0.2782738095238095
+        },
+        "same_device_site": {
+          "dates": 5,
+          "n": 6,
+          "continue_bounds": [
+            0.3,
+            0.7
+          ],
+          "on_time_min": 0.3
+        },
+        "earlier_horizon": {
+          "dates": 56,
+          "n": 73,
+          "continue_bounds": [
+            0.2782738095238095,
+            0.45238095238095233
+          ],
+          "on_time_min": 0.2782738095238095
+        },
+        "all_birds": {
+          "dates": 120,
+          "n": 182,
+          "continue_bounds": [
+            0.34930555555555554,
+            0.5472222222222222
+          ],
+          "on_time_min": 0.3326388888888889
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "training": {
+    "events": 553,
+    "clips": 124,
+    "uploaders": 98
+  },
+  "timing_test": {
+    "events": 546,
+    "clips": 108,
+    "uploaders": 97
+  },
+  "timing": {
+    "win_rate": 0.6900087065641947,
+    "ci95": [
+      0.6366292029932873,
+      0.7409801748531661
+    ]
+  },
+  "area_timing": {
+    "win_rate": 0.566189768107597,
+    "ci95": [
+      0.5082252843342898,
+      0.6222114964256035
+    ]
+  },
+  "pairs": {
+    "events": 316,
+    "clips": 89,
+    "uploaders": 73
+  },
+  "primary": {
+    "events": 73,
+    "clips": 73,
+    "uploaders": 73
+  }
+}

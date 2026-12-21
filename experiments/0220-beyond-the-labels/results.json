@@ -1,0 +1,2281 @@
+{
+  "total": 44934,
+  "seconds": 1318690.6260000065,
+  "primary": {
+    "n": 121,
+    "contributors": 101,
+    "slowing": {
+      "n": 121,
+      "days": 101,
+      "positive": 77,
+      "ties": 5,
+      "mean": [
+        66.67161716171617,
+        64.26677667766778
+      ],
+      "difference": [
+        2.4048404840484046,
+        1.8206213060281229,
+        2.9878272998063777
+      ],
+      "median": 2.0,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      52.42857142857143,
+      62.5,
+      80.36363636363636
+    ],
+    "calls": [
+      11.0,
+      18.0,
+      31.0
+    ],
+    "score": {
+      "n": 116,
+      "days": 97,
+      "positive": 40,
+      "ties": 0,
+      "mean": [
+        3.4860240757027072,
+        4.231015586017848
+      ],
+      "difference": [
+        -0.7449915103151422,
+        -1.3247453728785898,
+        -0.25781431111038966
+      ],
+      "median": -0.49726888955432,
+      "tail": 0.99706,
+      "method": "Monte Carlo"
+    },
+    "tone": {
+      "n": 116,
+      "days": 97,
+      "positive": 1,
+      "ties": 93,
+      "mean": [
+        0.013745704467353952,
+        0.041237113402061855
+      ],
+      "difference": [
+        -0.027491408934707903,
+        -0.07005917183633709,
+        -0.0015517923041356398
+      ],
+      "median": 0.0,
+      "tail": 0.9375,
+      "method": "exact"
+    },
+    "after_count": 2,
+    "before_count": 4,
+    "click": {
+      "n": 115,
+      "days": 96,
+      "positive": 4,
+      "ties": 78,
+      "mean": [
+        0.06423611111111112,
+        0.140625
+      ],
+      "difference": [
+        -0.0763888888888889,
+        -0.15417210120082842,
+        -0.0030966354215705154
+      ],
+      "median": 0.0,
+      "tail": 0.97686767578125,
+      "method": "exact"
+    }
+  },
+  "species_files": {
+    "american-crow": 21867,
+    "palawan-crow": 24,
+    "small-crow": 26,
+    "eurasian-jackdaw": 2585,
+    "house-crow": 226,
+    "new-caledonian-crow": 12,
+    "banggai-crow": 3,
+    "slender-billed-crow": 92,
+    "violet-crow": 5,
+    "piping-crow": 24,
+    "flores-crow": 18,
+    "mariana-crow": 3,
+    "long-billed-crow": 21,
+    "white-billed-crow": 17,
+    "bougainville-crow": 14,
+    "brown-headed-crow": 9,
+    "grey-crow": 25,
+    "cape-crow": 40,
+    "rook": 1378,
+    "tamaulipas-crow": 8,
+    "sinaloa-crow": 39,
+    "fish-crow": 107,
+    "hispaniolan-palm-crow": 22,
+    "cuban-palm-crow": 27,
+    "jamaican-crow": 8,
+    "cuban-crow": 36,
+    "white-necked-crow": 23,
+    "carrion-crow": 2554,
+    "hooded-crow": 2592,
+    "collared-crow": 14,
+    "large-billed-crow": 499,
+    "eastern-jungle-crow": 21,
+    "torresian-crow": 483,
+    "bismarck-crow": 12,
+    "little-crow": 13,
+    "forest-raven": 104,
+    "little-raven": 95,
+    "australian-raven": 138,
+    "pied-crow": 171,
+    "brown-necked-raven": 72,
+    "somali-crow": 3,
+    "common-raven": 9945,
+    "chihuahuan-raven": 55,
+    "fan-tailed-raven": 48,
+    "white-necked-raven": 47,
+    "thick-billed-raven": 8,
+    "eurasian-jay": 484,
+    "iberian-magpie": 25,
+    "black-headed-jay": 2,
+    "eurasian-magpie": 274,
+    "azure-winged-magpie": 44,
+    "stellers-jay": 46,
+    "transvolcanic-jay": 21,
+    "hendersons-ground-jay": 5,
+    "blue-jay": 182,
+    "siberian-jay": 16,
+    "northwestern-crow": 6,
+    "eastern-crow": 5,
+    "western-crow": 2,
+    "florida-crow": 1,
+    "icelandic-raven": 2,
+    "north-eurasian-raven": 8,
+    "northern-common-raven": 11,
+    "north-african-raven": 2,
+    "southwestern-common-raven": 5,
+    "western-carrion-crow": 5,
+    "eastern-carrion-crow": 10,
+    "western-hooded-crow": 43,
+    "east-mediterranean-hooded-crow": 1,
+    "mexican-jay": 7,
+    "unicolored-jay": 1,
+    "california-scrub-jay": 6,
+    "woodhouse-s-scrub-jay": 9,
+    "black-throated-magpie-jay": 4,
+    "white-throated-magpie-jay": 11,
+    "indochinese-green-magpie": 1,
+    "bushy-crested-jay": 2,
+    "san-blas-jay": 7,
+    "yucatan-jay": 1,
+    "violaceous-jay": 6,
+    "azure-jay": 9,
+    "purplish-jay": 11,
+    "curl-crested-jay": 8,
+    "tufted-jay": 1,
+    "black-chested-jay": 7,
+    "white-tailed-jay": 7,
+    "plush-crested-jay": 18,
+    "white-naped-jay": 6,
+    "green-jay": 6,
+    "inca-jay": 6,
+    "lidth-s-jay": 1,
+    "pinyon-jay": 2,
+    "canada-jay": 4,
+    "maghreb-magpie": 2,
+    "asir-magpie": 4,
+    "black-rumped-magpie": 2,
+    "oriental-magpie": 8,
+    "black-billed-magpie": 5,
+    "yellow-billed-magpie": 1,
+    "bornean-black-magpie": 2,
+    "pleske-s-ground-jay": 4,
+    "brown-jay": 17,
+    "yellow-billed-blue-magpie": 3,
+    "red-billed-blue-magpie": 9,
+    "stresemann-s-bushcrow": 3
+  },
+  "species": {
+    "american-crow": {
+      "n": 73,
+      "contributors": 64,
+      "slowing": {
+        "n": 73,
+        "days": 64,
+        "positive": 49,
+        "ties": 2,
+        "mean": [
+          68.14583333333333,
+          65.76562499999997
+        ],
+        "difference": [
+          2.380208333333333,
+          1.7154400493430082,
+          3.0091290757250024
+        ],
+        "median": 2.4999999999999964,
+        "tail": 5e-06,
+        "method": "Monte Carlo"
+      },
+      "rate_ms": [
+        52.595488721804514,
+        66.0,
+        80.37272727272727
+      ],
+      "calls": [
+        11.0,
+        17.0,
+        27.0
+      ],
+      "score": {
+        "n": 68,
+        "days": 60,
+        "positive": 27,
+        "ties": 0,
+        "mean": [
+          3.058078260866205,
+          3.3996389948117893
+        ],
+        "difference": [
+          -0.34156073394558367,
+          -0.8004842259591146,
+          0.13404667374368193
+        ],
+        "median": -0.2841887926799973,
+        "tail": 0.92281,
+        "method": "Monte Carlo"
+      },
+      "tone": {
+        "n": 68,
+        "days": 60,
+        "positive": 0,
+        "ties": 59,
+        "mean": [
+          0.0,
+          0.016666666666666666
+        ],
+        "difference": [
+          -0.016666666666666666,
+          -0.05986817836706534,
+          -0.0004245431674680869
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 1,
+      "click": {
+        "n": 67,
+        "days": 59,
+        "positive": 2,
+        "ties": 49,
+        "mean": [
+          0.03954802259887006,
+          0.10875706214689267
+        ],
+        "difference": [
+          -0.0692090395480226,
+          -0.16602665206032757,
+          0.01566997602000113
+        ],
+        "median": 0.0,
+        "tail": 0.9443359375,
+        "method": "exact"
+      }
+    },
+    "australian-raven": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          57.333333333333336,
+          58.666666666666664
+        ],
+        "difference": [
+          -1.3333333333333286,
+          -1.3333333333333288,
+          -1.3333333333333284
+        ],
+        "median": -1.3333333333333286,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "rate_ms": [
+        59.23076923076923,
+        59.23076923076923,
+        59.23076923076923
+      ],
+      "calls": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          3.2912096594186364,
+          4.950467462897192
+        ],
+        "difference": [
+          -1.659257803478556,
+          -1.6592578034785561,
+          -1.6592578034785557
+        ],
+        "median": -1.659257803478556,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "blue-jay": {
+      "n": 2,
+      "contributors": 2,
+      "slowing": {
+        "n": 2,
+        "days": 2,
+        "positive": 1,
+        "ties": 1,
+        "mean": [
+          66.0,
+          65.33333333333334
+        ],
+        "difference": [
+          0.6666666666666643,
+          0.03168717951679681,
+          1.2985357618342603
+        ],
+        "median": 0.6666666666666643,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        54.95336134453781,
+        65.35504201680672,
+        75.75672268907563
+      ],
+      "calls": [
+        19.1,
+        23.5,
+        27.9
+      ],
+      "score": {
+        "n": 2,
+        "days": 2,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          10.96002315839624,
+          10.111106651651085
+        ],
+        "difference": [
+          0.8489165067451556,
+          -0.26982804940126953,
+          1.9731681119374351
+        ],
+        "median": 0.8489165067451556,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 2,
+        "days": 2,
+        "positive": 0,
+        "ties": 2,
+        "mean": [
+          0.5,
+          0.5
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 1,
+      "before_count": 1,
+      "click": {
+        "n": 2,
+        "days": 2,
+        "positive": 0,
+        "ties": 2,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "cape-crow": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          59.333333333333336,
+          56.0
+        ],
+        "difference": [
+          3.3333333333333357,
+          3.3333333333333353,
+          3.333333333333336
+        ],
+        "median": 3.3333333333333357,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        58.0,
+        58.0,
+        58.0
+      ],
+      "calls": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          3.7156843711164225,
+          4.968135817507187
+        ],
+        "difference": [
+          -1.2524514463907641,
+          -1.2524514463907641,
+          -1.2524514463907641
+        ],
+        "median": -1.2524514463907641,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "carrion-crow": {
+      "n": 11,
+      "contributors": 10,
+      "slowing": {
+        "n": 11,
+        "days": 10,
+        "positive": 6,
+        "ties": 0,
+        "mean": [
+          58.63333333333334,
+          56.70000000000001
+        ],
+        "difference": [
+          1.933333333333335,
+          -0.5342575294636336,
+          4.389250452052668
+        ],
+        "median": 1.6666666666666679,
+        "tail": 0.1103515625,
+        "method": "exact"
+      },
+      "rate_ms": [
+        52.57142857142857,
+        56.785714285714285,
+        69.52380952380952
+      ],
+      "calls": [
+        12.0,
+        22.0,
+        30.0
+      ],
+      "score": {
+        "n": 11,
+        "days": 10,
+        "positive": 3,
+        "ties": 0,
+        "mean": [
+          5.163228616658436,
+          7.723962530151982
+        ],
+        "difference": [
+          -2.5607339134935465,
+          -5.614881264608199,
+          -0.2915758708693596
+        ],
+        "median": -1.7028327645246817,
+        "tail": 0.94921875,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 11,
+        "days": 10,
+        "positive": 0,
+        "ties": 8,
+        "mean": [
+          0.0,
+          0.2
+        ],
+        "difference": [
+          -0.2,
+          -0.48045439738672696,
+          -0.025950761372127585
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 2,
+      "click": {
+        "n": 11,
+        "days": 10,
+        "positive": 0,
+        "ties": 9,
+        "mean": [
+          0.0,
+          0.05
+        ],
+        "difference": [
+          -0.05,
+          -0.16833064055551136,
+          -0.0015154093147670313
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "chihuahuan-raven": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          62.666666666666664,
+          61.333333333333336
+        ],
+        "difference": [
+          1.3333333333333286,
+          1.3333333333333284,
+          1.3333333333333288
+        ],
+        "median": 1.3333333333333286,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        63.5,
+        63.5,
+        63.5
+      ],
+      "calls": [
+        13.0,
+        13.0,
+        13.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          6.033805073580655,
+          3.00154781268983
+        ],
+        "difference": [
+          3.0322572608908254,
+          3.032257260890825,
+          3.032257260890826
+        ],
+        "median": 3.0322572608908254,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "common-raven": {
+      "n": 9,
+      "contributors": 8,
+      "slowing": {
+        "n": 9,
+        "days": 8,
+        "positive": 5,
+        "ties": 2,
+        "mean": [
+          66.70833333333334,
+          65.83333333333333
+        ],
+        "difference": [
+          0.8750000000000009,
+          -0.8070827866940381,
+          2.2554460903724554
+        ],
+        "median": 0.8333333333333357,
+        "tail": 0.1875,
+        "method": "exact"
+      },
+      "rate_ms": [
+        51.32,
+        66.66666666666667,
+        73.80155844155844
+      ],
+      "calls": [
+        10.0,
+        13.0,
+        28.0
+      ],
+      "score": {
+        "n": 9,
+        "days": 8,
+        "positive": 5,
+        "ties": 0,
+        "mean": [
+          5.097267255027024,
+          6.059957995427834
+        ],
+        "difference": [
+          -0.9626907404008103,
+          -4.2704244972536545,
+          1.377824312764915
+        ],
+        "median": 1.1360461849587695,
+        "tail": 0.69921875,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 9,
+        "days": 8,
+        "positive": 1,
+        "ties": 7,
+        "mean": [
+          0.125,
+          0.0
+        ],
+        "difference": [
+          0.125,
+          0.003592017137897488,
+          0.415529703368278
+        ],
+        "median": 0.0,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "after_count": 1,
+      "before_count": 0,
+      "click": {
+        "n": 9,
+        "days": 8,
+        "positive": 1,
+        "ties": 5,
+        "mean": [
+          0.125,
+          0.25
+        ],
+        "difference": [
+          -0.125,
+          -0.526006270995717,
+          0.27692455245664827
+        ],
+        "median": 0.0,
+        "tail": 0.875,
+        "method": "exact"
+      }
+    },
+    "hendersons-ground-jay": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          69.33333333333333,
+          58.666666666666664
+        ],
+        "difference": [
+          10.666666666666664,
+          10.666666666666664,
+          10.666666666666666
+        ],
+        "median": 10.666666666666664,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        64.1,
+        64.1,
+        64.1
+      ],
+      "calls": [
+        21.0,
+        21.0,
+        21.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          5.9757698990448285,
+          5.209111789713081
+        ],
+        "difference": [
+          0.7666581093317477,
+          0.7666581093317476,
+          0.7666581093317478
+        ],
+        "median": 0.7666581093317477,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "hooded-crow": {
+      "n": 11,
+      "contributors": 10,
+      "slowing": {
+        "n": 11,
+        "days": 10,
+        "positive": 10,
+        "ties": 0,
+        "mean": [
+          62.866666666666674,
+          58.466666666666676
+        ],
+        "difference": [
+          4.4,
+          2.8445949493811225,
+          6.484664189828661
+        ],
+        "median": 3.3333333333333357,
+        "tail": 0.0009765625,
+        "method": "exact"
+      },
+      "rate_ms": [
+        53.08695652173913,
+        59.77777777777778,
+        62.5
+      ],
+      "calls": [
+        17.0,
+        21.0,
+        39.0
+      ],
+      "score": {
+        "n": 11,
+        "days": 10,
+        "positive": 4,
+        "ties": 0,
+        "mean": [
+          4.679385306125546,
+          4.782558938361731
+        ],
+        "difference": [
+          -0.10317363223618478,
+          -0.8640988414849622,
+          0.683564357231954
+        ],
+        "median": -0.36664952142015306,
+        "tail": 0.59375,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 11,
+        "days": 10,
+        "positive": 0,
+        "ties": 10,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 11,
+        "days": 10,
+        "positive": 1,
+        "ties": 7,
+        "mean": [
+          0.25,
+          0.35
+        ],
+        "difference": [
+          -0.1,
+          -0.4346154562687178,
+          0.22329180500300835
+        ],
+        "median": 0.0,
+        "tail": 0.875,
+        "method": "exact"
+      }
+    },
+    "house-crow": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          56.0,
+          55.333333333333336
+        ],
+        "difference": [
+          0.6666666666666643,
+          0.6666666666666642,
+          0.6666666666666644
+        ],
+        "median": 0.6666666666666643,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        56.19230769230769,
+        56.19230769230769,
+        56.19230769230769
+      ],
+      "calls": [
+        53.0,
+        53.0,
+        53.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          -1.2056624430480314,
+          -0.40928412932321606
+        ],
+        "difference": [
+          -0.7963783137248153,
+          -0.7963783137248154,
+          -0.7963783137248152
+        ],
+        "median": -0.7963783137248153,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "large-billed-crow": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          82.66666666666667,
+          81.33333333333333
+        ],
+        "difference": [
+          1.3333333333333428,
+          1.3333333333333426,
+          1.333333333333343
+        ],
+        "median": 1.3333333333333428,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        82.14285714285714,
+        82.14285714285714,
+        82.14285714285714
+      ],
+      "calls": [
+        15.0,
+        15.0,
+        15.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          8.247811921684645,
+          -0.22576393161425512
+        ],
+        "difference": [
+          8.4735758532989,
+          8.4735758532989,
+          8.4735758532989
+        ],
+        "median": 8.4735758532989,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "little-raven": {
+      "n": 2,
+      "contributors": 2,
+      "slowing": {
+        "n": 2,
+        "days": 2,
+        "positive": 2,
+        "ties": 0,
+        "mean": [
+          79.33333333333333,
+          74.66666666666666
+        ],
+        "difference": [
+          4.666666666666664,
+          3.3967076923669226,
+          5.930404857001863
+        ],
+        "median": 4.666666666666664,
+        "tail": 0.25,
+        "method": "exact"
+      },
+      "rate_ms": [
+        77.72307692307692,
+        77.84615384615384,
+        77.96923076923078
+      ],
+      "calls": [
+        16.7,
+        27.5,
+        38.3
+      ],
+      "score": {
+        "n": 2,
+        "days": 2,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          4.9355501549912875,
+          5.816706834306311
+        ],
+        "difference": [
+          -0.8811566793150234,
+          -2.797395177914547,
+          1.0445145529119975
+        ],
+        "median": -0.8811566793150234,
+        "tail": 0.75,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 2,
+        "days": 2,
+        "positive": 0,
+        "ties": 2,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 2,
+        "days": 2,
+        "positive": 0,
+        "ties": 2,
+        "mean": [
+          0.5,
+          0.5
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "pied-crow": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          61.333333333333336,
+          57.333333333333336
+        ],
+        "difference": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "median": 4.0,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "rate_ms": [
+        60.375,
+        60.375,
+        60.375
+      ],
+      "calls": [
+        17.0,
+        17.0,
+        17.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          1.7384156340970203,
+          2.0797714699313037
+        ],
+        "difference": [
+          -0.3413558358342834,
+          -0.34135583583428347,
+          -0.34135583583428336
+        ],
+        "median": -0.3413558358342834,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "sinaloa-crow": {
+      "n": 1,
+      "contributors": 1,
+      "slowing": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          57.333333333333336,
+          58.666666666666664
+        ],
+        "difference": [
+          -1.3333333333333286,
+          -1.3333333333333288,
+          -1.3333333333333284
+        ],
+        "median": -1.3333333333333286,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "rate_ms": [
+        58.90909090909091,
+        58.90909090909091,
+        58.90909090909091
+      ],
+      "calls": [
+        12.0,
+        12.0,
+        12.0
+      ],
+      "score": {
+        "n": 1,
+        "days": 1,
+        "positive": 1,
+        "ties": 0,
+        "mean": [
+          0.40086921055504676,
+          -0.1512365484439577
+        ],
+        "difference": [
+          0.5521057589990045,
+          0.5521057589990045,
+          0.5521057589990045
+        ],
+        "median": 0.5521057589990045,
+        "tail": 0.5,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 1,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "stellers-jay": {
+      "n": 2,
+      "contributors": 1,
+      "slowing": {
+        "n": 2,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          54.66666666666667,
+          55.333333333333336
+        ],
+        "difference": [
+          -0.6666666666666643,
+          -0.6666666666666644,
+          -0.6666666666666642
+        ],
+        "median": -0.6666666666666643,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "rate_ms": [
+        52.946666666666665,
+        53.266666666666666,
+        53.586666666666666
+      ],
+      "calls": [
+        14.8,
+        22.0,
+        29.2
+      ],
+      "score": {
+        "n": 2,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          4.457826427620295,
+          4.5463857899825575
+        ],
+        "difference": [
+          -0.08855936236226292,
+          -0.08855936236226293,
+          -0.0885593623622629
+        ],
+        "median": -0.08855936236226292,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 2,
+        "days": 1,
+        "positive": 0,
+        "ties": 1,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 2,
+        "days": 1,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          0.0,
+          1.0
+        ],
+        "difference": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "median": -1.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    },
+    "torresian-crow": {
+      "n": 3,
+      "contributors": 3,
+      "slowing": {
+        "n": 3,
+        "days": 3,
+        "positive": 2,
+        "ties": 0,
+        "mean": [
+          79.1111111111111,
+          75.55555555555556
+        ],
+        "difference": [
+          3.55555555555555,
+          0.3324723047935864,
+          5.694095988448185
+        ],
+        "median": 5.333333333333329,
+        "tail": 0.25,
+        "method": "exact"
+      },
+      "rate_ms": [
+        68.87491638795987,
+        82.46153846153847,
+        82.8923076923077
+      ],
+      "calls": [
+        13.6,
+        24.0,
+        26.4
+      ],
+      "score": {
+        "n": 3,
+        "days": 3,
+        "positive": 0,
+        "ties": 0,
+        "mean": [
+          0.07755091516989608,
+          5.108166664156922
+        ],
+        "difference": [
+          -5.030615748987025,
+          -5.742205013943026,
+          -4.072193058724054
+        ],
+        "median": -5.4016429843826685,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "tone": {
+        "n": 3,
+        "days": 3,
+        "positive": 0,
+        "ties": 3,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      },
+      "after_count": 0,
+      "before_count": 0,
+      "click": {
+        "n": 3,
+        "days": 3,
+        "positive": 0,
+        "ties": 3,
+        "mean": [
+          0.0,
+          0.0
+        ],
+        "difference": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "tail": 1.0,
+        "method": "exact"
+      }
+    }
+  },
+  "all_half0": {
+    "n": 63,
+    "contributors": 56,
+    "slowing": {
+      "n": 63,
+      "days": 56,
+      "positive": 41,
+      "ties": 2,
+      "mean": [
+        66.92857142857142,
+        64.67460317460316
+      ],
+      "difference": [
+        2.253968253968254,
+        1.4234051321466743,
+        3.1038319561416494
+      ],
+      "median": 1.777777777777775,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      53.33180076628352,
+      62.108108108108105,
+      79.56363636363636
+    ],
+    "calls": [
+      11.0,
+      15.0,
+      29.800000000000004
+    ]
+  },
+  "all_half1": {
+    "n": 58,
+    "contributors": 45,
+    "slowing": {
+      "n": 58,
+      "days": 45,
+      "positive": 36,
+      "ties": 3,
+      "mean": [
+        66.35185185185186,
+        63.75925925925927
+      ],
+      "difference": [
+        2.5925925925925926,
+        1.856446046688454,
+        3.358858115950649
+      ],
+      "median": 2.6666666666666714,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      51.809,
+      63.8,
+      82.4
+    ],
+    "calls": [
+      11.0,
+      19.0,
+      39.60000000000001
+    ]
+  },
+  "all_new": {
+    "n": 83,
+    "contributors": 71,
+    "slowing": {
+      "n": 83,
+      "days": 71,
+      "positive": 55,
+      "ties": 3,
+      "mean": [
+        66.30281690140845,
+        63.81142410015646
+      ],
+      "difference": [
+        2.4913928012519557,
+        1.7489852626749336,
+        3.225995451345542
+      ],
+      "median": 2.0,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      52.457142857142856,
+      62.0,
+      81.515
+    ],
+    "calls": [
+      11.0,
+      18.0,
+      30.0
+    ]
+  },
+  "all_detected": {
+    "n": 24,
+    "contributors": 24,
+    "slowing": {
+      "n": 24,
+      "days": 24,
+      "positive": 19,
+      "ties": 3,
+      "mean": [
+        65.16666666666667,
+        62.055555555555564
+      ],
+      "difference": [
+        3.1111111111111103,
+        2.1195822543259837,
+        4.0543185877331185
+      ],
+      "median": 3.3333333333333357,
+      "tail": 2e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      51.515,
+      60.485380116959064,
+      77.21384615384615
+    ],
+    "calls": [
+      11.3,
+      14.5,
+      23.4
+    ]
+  },
+  "all_confident": {
+    "n": 17,
+    "contributors": 17,
+    "slowing": {
+      "n": 17,
+      "days": 17,
+      "positive": 13,
+      "ties": 3,
+      "mean": [
+        65.21568627450979,
+        61.96078431372548
+      ],
+      "difference": [
+        3.254901960784313,
+        2.0945912952376915,
+        4.339388318928987
+      ],
+      "median": 4.0,
+      "tail": 0.00018310546875,
+      "method": "exact"
+    },
+    "rate_ms": [
+      51.388888888888886,
+      60.44444444444444,
+      78.54666666666667
+    ],
+    "calls": [
+      11.0,
+      13.0,
+      22.8
+    ]
+  },
+  "all_near66": {
+    "n": 52,
+    "contributors": 44,
+    "slowing": {
+      "n": 52,
+      "days": 44,
+      "positive": 34,
+      "ties": 2,
+      "mean": [
+        64.8611111111111,
+        62.33333333333334
+      ],
+      "difference": [
+        2.5277777777777777,
+        1.5559476711136446,
+        3.5453524991957956
+      ],
+      "median": 2.0000000000000036,
+      "tail": 1.5e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      58.77466063348416,
+      63.04545454545455,
+      69.96190476190476
+    ],
+    "calls": [
+      10.100000000000001,
+      17.0,
+      25.799999999999997
+    ]
+  },
+  "american_half0": {
+    "n": 39,
+    "contributors": 36,
+    "slowing": {
+      "n": 39,
+      "days": 36,
+      "positive": 27,
+      "ties": 0,
+      "mean": [
+        68.33333333333333,
+        65.77777777777777
+      ],
+      "difference": [
+        2.555555555555555,
+        1.5868325442610016,
+        3.520058574947133
+      ],
+      "median": 2.3333333333333357,
+      "tail": 2e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      55.99393939393939,
+      64.0,
+      80.07272727272728
+    ],
+    "calls": [
+      11.8,
+      15.0,
+      27.400000000000006
+    ]
+  },
+  "american_half1": {
+    "n": 34,
+    "contributors": 28,
+    "slowing": {
+      "n": 34,
+      "days": 28,
+      "positive": 22,
+      "ties": 2,
+      "mean": [
+        67.9047619047619,
+        65.75000000000001
+      ],
+      "difference": [
+        2.1547619047619055,
+        1.3224656964193022,
+        2.932715580914236
+      ],
+      "median": 2.4999999999999964,
+      "tail": 1.5e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      51.32055555555556,
+      66.76415094339623,
+      82.64
+    ],
+    "calls": [
+      11.0,
+      19.0,
+      26.099999999999998
+    ]
+  },
+  "american_new": {
+    "n": 42,
+    "contributors": 38,
+    "slowing": {
+      "n": 42,
+      "days": 38,
+      "positive": 30,
+      "ties": 1,
+      "mean": [
+        68.52631578947368,
+        66.17543859649123
+      ],
+      "difference": [
+        2.350877192982456,
+        1.4471319063490964,
+        3.2629958014214298
+      ],
+      "median": 2.0,
+      "tail": 1e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      51.63785714285714,
+      66.83333333333334,
+      81.6575
+    ],
+    "calls": [
+      11.0,
+      16.0,
+      26.699999999999996
+    ]
+  },
+  "american_detected": {
+    "n": 20,
+    "contributors": 20,
+    "slowing": {
+      "n": 20,
+      "days": 20,
+      "positive": 17,
+      "ties": 2,
+      "mean": [
+        66.63333333333334,
+        63.16666666666667
+      ],
+      "difference": [
+        3.466666666666666,
+        2.445600107040851,
+        4.4129174543557905
+      ],
+      "median": 4.0,
+      "tail": 1.1444091796875e-05,
+      "method": "exact"
+    },
+    "rate_ms": [
+      51.51722222222222,
+      62.526315789473685,
+      77.98666666666666
+    ],
+    "calls": [
+      11.0,
+      14.5,
+      20.200000000000003
+    ]
+  },
+  "american_confident": {
+    "n": 14,
+    "contributors": 14,
+    "slowing": {
+      "n": 14,
+      "days": 14,
+      "positive": 12,
+      "ties": 2,
+      "mean": [
+        66.66666666666667,
+        63.04761904761905
+      ],
+      "difference": [
+        3.6190476190476177,
+        2.5041365310006722,
+        4.640749204307381
+      ],
+      "median": 4.0,
+      "tail": 0.000244140625,
+      "method": "exact"
+    },
+    "rate_ms": [
+      51.32055555555556,
+      64.55555555555556,
+      79.10666666666667
+    ],
+    "calls": [
+      11.0,
+      13.5,
+      21.1
+    ]
+  },
+  "american_near66": {
+    "n": 30,
+    "contributors": 27,
+    "slowing": {
+      "n": 30,
+      "days": 27,
+      "positive": 22,
+      "ties": 0,
+      "mean": [
+        65.35390946502059,
+        63.08230452674897
+      ],
+      "difference": [
+        2.2716049382716044,
+        1.3898831380999135,
+        3.128135110900362
+      ],
+      "median": 2.0,
+      "tail": 6e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      58.56691729323308,
+      64.26315789473685,
+      70.25058823529412
+    ],
+    "calls": [
+      10.9,
+      16.0,
+      24.50000000000002
+    ]
+  },
+  "other_half0": {
+    "n": 24,
+    "contributors": 20,
+    "slowing": {
+      "n": 24,
+      "days": 20,
+      "positive": 14,
+      "ties": 2,
+      "mean": [
+        64.4,
+        62.688888888888904
+      ],
+      "difference": [
+        1.7111111111111121,
+        0.21915985006387545,
+        3.275410622672864
+      ],
+      "median": 1.3333333333333321,
+      "tail": 0.025730133056640625,
+      "method": "exact"
+    },
+    "rate_ms": [
+      52.51372549019608,
+      61.1875,
+      78.15769230769232
+    ],
+    "calls": [
+      10.3,
+      17.5,
+      30.0
+    ]
+  },
+  "other_half1": {
+    "n": 24,
+    "contributors": 17,
+    "slowing": {
+      "n": 24,
+      "days": 17,
+      "positive": 14,
+      "ties": 1,
+      "mean": [
+        63.794117647058826,
+        60.48039215686275
+      ],
+      "difference": [
+        3.313725490196077,
+        1.9277733342358496,
+        4.770465446099791
+      ],
+      "median": 3.3333333333333286,
+      "tail": 0.0002593994140625,
+      "method": "exact"
+    },
+    "rate_ms": [
+      52.66,
+      59.80555555555556,
+      80.89999999999999
+    ],
+    "calls": [
+      12.0,
+      21.0,
+      40.4
+    ]
+  },
+  "other_new": {
+    "n": 41,
+    "contributors": 33,
+    "slowing": {
+      "n": 41,
+      "days": 33,
+      "positive": 25,
+      "ties": 2,
+      "mean": [
+        63.74242424242424,
+        61.08922558922559
+      ],
+      "difference": [
+        2.6531986531986527,
+        1.461934082255048,
+        3.873381088263785
+      ],
+      "median": 2.000000000000007,
+      "tail": 9e-05,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      52.86666666666667,
+      59.833333333333336,
+      78.35714285714286
+    ],
+    "calls": [
+      12.0,
+      20.0,
+      32.0
+    ]
+  },
+  "other_detected": {
+    "n": 4,
+    "contributors": 4,
+    "slowing": {
+      "n": 4,
+      "days": 4,
+      "positive": 2,
+      "ties": 1,
+      "mean": [
+        57.83333333333333,
+        56.5
+      ],
+      "difference": [
+        1.3333333333333321,
+        -0.5574466924478646,
+        4.219375908245059
+      ],
+      "median": 0.33333333333333215,
+      "tail": 0.375,
+      "method": "exact"
+    },
+    "rate_ms": [
+      52.90769230769231,
+      57.5506993006993,
+      63.507509881422926
+    ],
+    "calls": [
+      12.3,
+      18.5,
+      44.300000000000004
+    ]
+  },
+  "other_confident": {
+    "n": 3,
+    "contributors": 3,
+    "slowing": {
+      "n": 3,
+      "days": 3,
+      "positive": 1,
+      "ties": 1,
+      "mean": [
+        58.444444444444436,
+        56.888888888888886
+      ],
+      "difference": [
+        1.5555555555555547,
+        -0.8663471866297756,
+        4.945324051697357
+      ],
+      "median": 0.0,
+      "tail": 0.5,
+      "method": "exact"
+    },
+    "rate_ms": [
+      52.981818181818184,
+      58.90909090909091,
+      64.16442687747036
+    ],
+    "calls": [
+      12.2,
+      13.0,
+      21.8
+    ]
+  },
+  "other_near66": {
+    "n": 22,
+    "contributors": 17,
+    "slowing": {
+      "n": 22,
+      "days": 17,
+      "positive": 12,
+      "ties": 2,
+      "mean": [
+        64.07843137254903,
+        61.143790849673195
+      ],
+      "difference": [
+        2.9346405228758172,
+        0.9852901244349116,
+        5.120778357229682
+      ],
+      "median": 2.000000000000007,
+      "tail": 0.009063720703125,
+      "method": "exact"
+    },
+    "rate_ms": [
+      58.94125874125874,
+      62.28448275862069,
+      68.712
+    ],
+    "calls": [
+      10.2,
+      17.5,
+      25.800000000000004
+    ]
+  },
+  "narrow": {
+    "n": 24,
+    "contributors": 20,
+    "slowing": {
+      "n": 24,
+      "days": 20,
+      "positive": 16,
+      "ties": 1,
+      "mean": [
+        64.6,
+        60.54999999999999
+      ],
+      "difference": [
+        4.049999999999999,
+        2.200540376076336,
+        5.734594962895066
+      ],
+      "median": 4.666666666666664,
+      "tail": 0.00032,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      53.26086956521739,
+      60.46783625730994,
+      78.66666666666666
+    ],
+    "calls": [
+      13.3,
+      20.5,
+      36.3
+    ]
+  },
+  "wide": {
+    "n": 299,
+    "contributors": 222,
+    "slowing": {
+      "n": 299,
+      "days": 222,
+      "positive": 164,
+      "ties": 11,
+      "mean": [
+        67.25090805090805,
+        64.92925782925782
+      ],
+      "difference": [
+        2.321650221650222,
+        1.7726930913979944,
+        2.8456497762099695
+      ],
+      "median": 2.3333333333333393,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      52.83450980392157,
+      64.48275862068965,
+      80.62564102564103
+    ],
+    "calls": [
+      11.0,
+      16.0,
+      30.0
+    ]
+  },
+  "weak": {
+    "n": 662,
+    "contributors": 454,
+    "slowing": {
+      "n": 662,
+      "days": 454,
+      "positive": 323,
+      "ties": 24,
+      "mean": [
+        66.86849951321321,
+        64.99974315943474
+      ],
+      "difference": [
+        1.8687563537783802,
+        1.4972994449372863,
+        2.2390928114331117
+      ],
+      "median": 2.0,
+      "tail": 5e-06,
+      "method": "Monte Carlo"
+    },
+    "rate_ms": [
+      53.120000000000005,
+      64.86111111111111,
+      80.66666666666667
+    ],
+    "calls": [
+      10.0,
+      15.0,
+      29.0
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which bird called? · CrowGPT 0132</title>
+<style>
+*{box-sizing:border-box}body{background:#101924;color:#e8eff6;font:16px/1.42 system-ui;margin:0}
+main{max-width:830px;padding:20px;margin:auto}header,nav,.bar,section{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{color:#94d4d0;font-weight:650}h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.04em;margin:16px 0 5px}p{color:#beccda;margin:6px 0 15px}
+figure{margin:0;position:relative}canvas{width:100%;display:block;border-radius:10px}figure b{position:absolute;top:8px;padding:2px 10px;background:#101924db;border-radius:5px}
+figure b:first-of-type{left:2%}figure b:last-of-type{left:52%}#cue{font-weight:650;color:#bec9d6}#cue.active{color:#ffbc48}
+input{width:100%;accent-color:#ffbc48;margin:10px 0}button,select{background:#213247;color:inherit;border:1px solid #405169;font:inherit;border-radius:8px;padding:7px 13px;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button:hover,button[aria-pressed=true]{background:#90dcd4;color:#0e1d28}
+section{margin:20px 0;gap:6px}section button{flex:auto}nav{margin-top:16px}small,footer{font-size:14px;color:#98aabb}
+footer{margin-top:16px}#state{color:#ffcf86}strong{color:white}
+</style>
+<main>
+<header><span>CrowGPT &nbsp; / &nbsp; 0132 &nbsp; / &nbsp; Blind review</span><span id="progress"></span></header>
+<h1>Which bird appears to be calling?</h1>
+<p>Watch for a bill opening or throat movement during the amber interval. Choose A or B only if one bird clearly calls. Use <strong>Unclear</strong> for poor visibility and <strong>Invalid</strong> for bad tracks or duplicate footage.</p>
+<div class="bar"><span id="tag"></span><span id="cue"></span><span id="clock"></span></div>
+<figure><canvas width="448" height="224"></canvas><b>A</b><b>B</b></figure>
+<input type="range" aria-label="Frame" min="0" max="40" value="0">
+<div class="bar"><div><button id="play">Pause</button> <select aria-label="Speed"><option value=".25">¼ speed</option><option value=".5" selected>½ speed</option><option value="1">Normal</option></select></div>
+<small>Muted loop · 40 ms per frame</small></div>
+<section></section>
+<nav><button id="prev">Previous</button><button id="next">Next</button><button id="todo">First ungraded</button><button id="save">Export answers</button></nav>
+<footer>Use A, B or keys 3–6 in button order. Space pauses. Arrow keys step through frames. Export a separate file for each reviewer. <span id="state"></span></footer>
+</main>
+<script>
+const deck=/*DATA*/null;
+const el=s=>document.querySelector(s), ctx=el('canvas').getContext('2d');
+const reviewer=location.hash==='#second'?'second':'first';
+window.addEventListener('hashchange',()=>location.reload());
+const storage='crow0132-'+deck.version+'-'+reviewer, options=['A','B','Both','Neither','Unclear','Invalid'];
+el('header span').textContent+=' · '+(reviewer==='first'?'Reviewer 1':'Reviewer 2');
+let answers={},i=0,k=0,playing=true,photo=null,tick=0;
+try{answers=JSON.parse(localStorage.getItem(storage)||'{}')}catch{el('#state').textContent='Storage unavailable. Export before closing.'}
+function saveLocal(){try{localStorage.setItem(storage,JSON.stringify(answers))}catch{el('#state').textContent='Export before closing.'}}
+function status(){
+ const r=deck.rows[i], n=Object.keys(answers).length;
+ el('#progress').textContent=n+' / '+deck.rows.length+' graded';
+ el('#tag').textContent=r.tag+' · '+(i<deck.primary?'Primary '+(i+1)+' / '+deck.primary:'Additional pairs');
+ el('#prev').disabled=i===0;el('#next').disabled=i===deck.rows.length-1;
+ [...el('section').children].forEach((b,j)=>b.setAttribute('aria-pressed',answers[r.tag]===options[j]));
+}
+function draw(){
+ if(!photo)return;
+ ctx.drawImage(photo,0,k*224,448,224,0,0,448,224);
+ const t=(k-20)/25, active=Math.abs(t)<=deck.rows[i].half;
+ el('#cue').textContent=active?'● Call window':t<0?'Before':'After';
+ el('#cue').classList.toggle('active',active);el('#clock').textContent=Math.round(1000*t)+' ms';el('input').value=k;
+}
+function go(j){
+ i=Math.max(0,Math.min(deck.rows.length-1,j));status();k=0;photo=null;ctx.clearRect(0,0,448,224);
+ const img=new Image(), tag=deck.rows[i].tag;
+ [...el('section').children].forEach(b=>b.disabled=true);
+ img.onload=()=>{if(deck.rows[i].tag===tag){photo=img;draw();[...el('section').children].forEach(b=>b.disabled=false)}};
+ img.onerror=()=>el('#state').textContent='Missing image '+tag;
+ img.src=tag+'.jpg';
+}
+function vote(j){
+ if(!photo)return;
+ answers[deck.rows[i].tag]=options[j];saveLocal();status();
+ if(i+1<deck.rows.length&&i+1!==deck.primary)go(i+1);
+ else if(i+1===deck.primary)el('#state').textContent='Primary set reached. Check for skipped answers, then export.';
+}
+options.forEach((v,j)=>{const b=document.createElement('button');b.textContent=v;b.onclick=()=>vote(j);el('section').append(b)});
+function play(p){playing=p;el('#play').textContent=p?'Pause':'Play'}
+el('#play').onclick=()=>play(!playing);
+el('#prev').onclick=()=>go(i-1);el('#next').onclick=()=>go(i+1);
+el('#todo').onclick=()=>{const j=deck.rows.findIndex(r=>!answers[r.tag]);if(j>=0)go(j)};
+el('input').oninput=e=>{play(false);k=Number(e.target.value);draw()};
+el('#save').onclick=()=>{
+ const a=document.createElement('a');a.download='0132-'+reviewer+'.json';
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({version:deck.version,slot:reviewer,answers},null,2)],{type:'application/json'}));
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+document.onkeydown=e=>{
+ if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;
+ const j='ab3456'.indexOf(e.key.toLowerCase());
+ if(j>=0)vote(j);
+ else if(e.key===' ')play(!playing);
+ else if(['ArrowLeft','ArrowRight'].includes(e.key)){play(false);k=Math.min(40,Math.max(0,k+(e.key==='ArrowLeft'?-1:1)));draw()}
+ else return;
+ e.preventDefault()
+};
+function loop(now){if(photo&&playing&&now-tick>=40/Number(el('select').value)){tick=now;k=(k+1)%41;draw()}requestAnimationFrame(loop)}
+go(0);requestAnimationFrame(loop)
+</script></html>

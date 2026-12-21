@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>CrowGPT · Evidence from the archive</title>
+<style>
+:root {color-scheme:light dark;--paper:#f6f5ee;--ink:#182e2c;--sub:#4f625f;--line:#cdd5ce;--teal:#006f61;--warm:#9e4826;--card:#fffef9;--wash:#e5ede7}
+@media(prefers-color-scheme:dark){:root{--paper:#141c1a;--ink:#ebf4ef;--sub:#b0c2ba;--line:#3e534b;--teal:#73d7ba;--warm:#ffab82;--card:#1d2925;--wash:#253932}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:950px;padding:24px clamp(16px,4vw,44px) 60px;margin:auto}
+nav,.row,.split{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line)}
+nav b,.tag{letter-spacing:.11em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--teal)}
+nav a{color:var(--sub);font-size:14px}nav a:hover{color:var(--ink)}
+h1,h2{font:normal clamp(32px,5.5vw,53px)/1.08 Georgia,serif;letter-spacing:-.032em;margin:.45em 0}
+h2{font-size:clamp(27px,4vw,37px)}h3{font-size:17px;margin:0}header{padding:18px 0}
+p{max-width:75ch;margin:10px 0 16px}header p{font-size:18px;color:var(--sub)}
+section{padding:28px 0;border-top:1px solid var(--line)}
+small,.note,figcaption{color:var(--sub);font-size:13px;line-height:1.5}
+button,select{font:inherit;font-size:14px;min-height:42px;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:650}
+button:hover{border-color:var(--teal)}
+figure{margin:16px 0;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.split figure{margin:0;min-width:0}
+audio{width:100%;height:40px;display:block;margin:12px 0}
+.wave{height:82px;position:relative;margin:12px 0;background:var(--wash);border-radius:4px;overflow:hidden}
+svg{display:block;width:100%;height:100%;color:var(--teal)}
+.cursor{position:absolute;top:0;bottom:0;background:var(--warm);width:2px}
+.numbers{font-variant-numeric:tabular-nums;font-weight:650;color:var(--teal)}
+.report{margin:12px 0;font-size:15px}
+.bars{display:grid;grid-template-columns:minmax(130px,1fr) 2fr 55px;gap:8px 14px;align-items:center;font-size:14px;margin:20px 0}
+.track{background:var(--wash);height:12px;position:relative}
+.track div{height:100%;background:var(--teal)}
+.track:after{content:"";height:18px;top:-3px;left:50%;background:var(--ink);width:1px;position:absolute}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0}
+td,th{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{padding-left:0}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+details{padding:12px 0}
+.warn{color:var(--warm)}footer{color:var(--sub);font-size:13px}
+@media(max-width:600px){.split{grid-template-columns:1fr}.row{gap:7px}figure{padding:13px}button{padding:7px 10px}td,th{font-size:14px}.bars{grid-template-columns:108px 1fr 48px;gap:9px}}
+</style></head>
+<body><main>
+<nav><b>CrowGPT / Field notes</b><div class="row"><a href="#pace">Timing</a><a href="#food">Begging</a><a href="#names">Caller ID</a><a href="#local">Phone</a></div></nav>
+<header><h1>What can we hear in a caw?</h1>
+<p>American Crows tend to slow down as a sequence unfolds. A separate signal helps find young birds begging. Both clues have limits that matter for a translator.</p>
+<small>15 December 2026 · Existing recordings only · Experiments 0138–0146</small></header>
+<section id="pace"><div class="tag">01 &nbsp; / &nbsp; American Crow</div>
+<h2>The rhythm gradually slows</h2>
+<p>In 2,773 held-out sequences of at least four calls, the last interval was longer than the preceding one <b>68% of the time</b>. Each of 519 recordists has equal weight. Ties count half. The 95% interval is 65–71%.</p>
+<div class="bars" aria-label="Share with a longer final interval. Reference line at 50 percent.">
+<span>Archive test</span><div class="track"><div style="width:68%"></div></div><b>68.0%</b>
+<span>Recovered audio</span><div class="track"><div style="width:67.97%"></div></div><b>68.0%</b>
+<span>Video soundtracks</span><div class="track"><div style="width:69.5%"></div></div><b>69.5%</b>
+</div>
+<p class="note">The line marks 50%. Recovered audio covers 313 sequences from 166 recordists. The video check covers mixed corvids from 144 uploaders. The groups can overlap in birds or observers.</p>
+<div id="paceButtons" class="row"></div><div id="paceClip"></div>
+<details><summary>Can we hear the end coming?</summary>
+<p>For runs of five or more, the last interval grew by 14 ms on average. Earlier steps grew by 16 ms. There was no detectable extra slowdown at the end.</p>
+<p>A separate classifier could pick the last sound from the last two 57.9% of the time. With just a 122 ms sound patch it scored 55.3%. It could have picked up fading or movement.</p>
+<p>Forecasting 160 ms into a pulse, adding the latest interval raised AUC from 0.621 to 0.637 for predicting no new pulse within 1.3 seconds of onset. Changing the definition to a pause relative to the current pace erased the benefit. This is weak evidence for anticipating quiet and leaves turn-taking unresolved.</p>
+</details></section>
+<section id="food"><div class="tag">02 &nbsp; / &nbsp; Hooded Crow</div>
+<h2>Begging or finding food?</h2>
+<p>A model trained on American Crow recordings scored begging higher than foraging on <b>7 of 8 days</b> matched by date, location and recorder model. With so few days, the two-sided sign test gives p = 0.070.</p>
+<div class="row"><label for="day">Compare a day</label><select id="day"></select></div>
+<div id="compare" aria-live="polite"></div>
+<div class="split" id="clips"></div>
+<p class="note">Scores are average model outputs for the full recordings in each group. Higher means more like the training examples of begging. These scores are not probabilities. Each excerpt comes from the recording closest to the group mean, centered near a loud passage.</p>
+<details><summary>What held up across birds?</summary>
+<p>On 10 dates with both descriptions, before matching site and equipment, the ranking was correct on nine. Five tightly matched dates mentioned the same youngster, Q.T., in both groups. All five ranked correctly. Other birds could be audible.</p>
+<p>Across 37 dates with only begging and 10 with only foraging, the score ranked a random begging date higher 84% of the time. Season is a confound. On 10 dates with observed feeding compared with 20 foraging dates, that number was 88%. Earlier dates alone ranked nearly as well. Only three recordings explicitly described refusal.</p>
+<p>When tested on juvenile-tagged recordings from other observers, the mean AUC across four other species was 0.598 (95% interval 0.467–0.716). A narrower juvenile-only comparison performed better. General transfer is still uncertain.</p>
+</details></section>
+<section id="names"><div class="tag">03 &nbsp; / &nbsp; Named Hooded Crows</div>
+<h2>What the four labels capture</h2>
+<p>One observer used four recurring call labels. Counting alone recovered 90 of 96 labels on 12 other birds recorded on separate dates. Listen to four examples from the same bird, Necklace.</p>
+<div id="countButtons" class="row"></div><div id="countClip"></div>
+<p>The near-perfect match could reflect how the observer assigned the names. Evidence that the crows use the counts to communicate these meanings would require independent behavior.</p>
+<table><thead><tr><th>Question</th><th>Result</th></tr></thead><tbody>
+<tr><td>Which of two known birds called alone?</td><td>72.5% balanced accuracy in 2026. The pair are opposite sexes.</td></tr>
+<tr><td>Which of two same-sex recordings matches a third?</td><td>62.4% over 74 queries from eight birds, matched on label, site and equipment. Quiet audio reached 55%.</td></tr>
+<tr><td>Who called first in an exchange?</td><td>16 of 25 correct, with both callers correctly identified in eight. The order result is inconclusive.</td></tr>
+</tbody></table></section>
+<section id="local"><div class="tag">04 &nbsp; / &nbsp; Local field check</div>
+<h2>Where to listen next</h2>
+<p>Among 29 retained phone recordings, the highest-scoring three seconds in both labeled recordings overlapped marked begging. Two other peaks are candidates for review. A high score alone cannot establish what happened.</p>
+<table><thead><tr><th>Capture</th><th>Peak</th><th>Existing labels</th></tr></thead><tbody>
+<tr><td>104</td><td>21–24 s</td><td>Overlaps begging</td></tr>
+<tr><td>105</td><td>12–15 s</td><td>Unmarked here</td></tr>
+<tr><td>153</td><td>39–42 s</td><td>Unmarked here</td></tr>
+<tr><td>116</td><td>51–54 s</td><td>Overlaps begging</td></tr>
+</tbody></table></section>
+<footer>Local research copy. Excerpts from Xeno-canto are trimmed, resampled and level-adjusted. The source ID, recordist and Creative Commons license are shown with each. Examples illustrate results and were selected after analysis. No field audio is embedded.</footer>
+</main>
+<script>
+const D=/*DATA*/null;
+const el=id=>document.getElementById(id);
+function node(tag,cls,txt){
+ const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x;
+}
+function figure(clip,heading){
+ const root=node('figure');root.append(node('h3','',heading));
+ const wave=node('div','wave');
+ const ink=clip.wave.map((v,i)=>'M'+i+' '+(100-v)+'v'+(v*2)).join(' ');
+ const marks=(clip.ticks||[]).map(t=>'<path d="M'+(300*t/clip.seconds)+' 0v200" stroke="var(--ink)" stroke-width=".65"/>').join('');
+ wave.innerHTML='<svg viewBox="0 0 300 200" aria-hidden="true" preserveAspectRatio="none"><path d="'+ink+'" stroke="currentColor" stroke-width=".82"/>'+marks+'</svg>';
+ const cursor=node('div','cursor');wave.append(cursor);root.append(wave);
+ const player=node('audio');player.src=clip.file;player.controls=true;player.preload='metadata';
+ player.setAttribute('aria-label',heading);
+ player.addEventListener('play',()=>{document.querySelectorAll('audio').forEach(a=>{if(a!==player)a.pause()})});
+ player.addEventListener('timeupdate',()=>{cursor.style.left=100*player.currentTime/clip.seconds+'%'});
+ root.append(player,node('figcaption','', 'XC'+clip.xc+' · '+clip.by+' · CC '+clip.license.toUpperCase().replace('/',' ')+' · from '+clip.start.toFixed(1)+' s'));
+ return root;
+}
+function choose(prefix,clips,label,heading){
+ const buttons=el(prefix+'Buttons'),holder=el(prefix+'Clip');
+ clips.forEach((clip,i)=>{
+ const delta=clip.ticks.slice(1).map((t,k)=>Math.round((t-clip.ticks[k])*1000));
+ const b=node('button','',label(clip,i,delta));
+ b.onclick=()=>{
+ Array.from(buttons.children).forEach(v=>v.setAttribute('aria-pressed',String(v===b)));
+ holder.replaceChildren(figure(clip,heading(clip,delta)));
+ };buttons.append(b);if(!i)b.click();
+ });
+}
+choose('pace',D.timing,(c,i,d)=>'Example '+(i+1),(c,d)=>'Onset intervals · '+d.join(' → ')+' ms');
+choose('count',D.counts,c=>c.ticks.length+' calls',c=>'Observer label · '+c.kind);
+const menu=el('day');
+D.pairs.forEach((p,i)=>menu.add(new Option(p.date+(p.beg.score<p.forage.score?' · reversed':''),i)));
+menu.onchange=()=>{
+ const p=D.pairs[Number(menu.value)],win=p.beg.score>p.forage.score;
+ el('compare').replaceChildren(node('p','report '+(win?'numbers':'warn'),(win?'Begging scored higher.':'Foraging scored higher.')+(p.named?' Both groups mention Q.T.':'')));
+ el('clips').replaceChildren(...['beg','forage'].map((k,i)=>{
+ const c=p[k];const v=figure(c,(i?'Foraging':'Begging')+' · '+c.score.toFixed(2));
+ v.append(node('small','',c.n+' recording'+(c.n===1?'':'s')+' in this group'));return v;
+ }));
+};menu.onchange();
+</script></body></html>

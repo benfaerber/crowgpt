@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who called first? · CrowGPT</title>
+<style>
+:root{--ink:#18362e;--green:#16644f;--muted:#51665d;--line:#d3dbd2;--paper:#f4f5ed;--gold:#f0c877;--coral:#f59f82}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:970px;margin:auto;padding:36px 26px 58px}header, .row,.player,.pair,.controls{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid var(--line)}small,.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em;line-height:1.06;margin:.5em 0 .26em}
+h1{font-size:clamp(44px,7vw,78px)}h2{font-size:34px}p{margin:.5em 0 1em;max-width:75ch}.intro{font-size:19px;max-width:64ch;color:var(--muted)}
+.panel{background:var(--ink);color:white;padding:24px;border-radius:18px;margin:26px 0}button,select{font:inherit;border:1px solid #75998b;color:inherit;background:transparent;border-radius:8px;cursor:pointer;padding:10px 14px;font-size:14px}
+select{background:white;color:var(--ink);flex:auto;max-width:100%;font-weight:600}button:hover,button[aria-pressed=true]{background:#386052}.player button{padding:9px 15px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e6a840;outline-offset:3px}
+#outcome{font-size:14px;font-weight:bold;color:var(--gold)}.pair{margin:15px 0 0;align-items:start}.pair>div{flex:1;min-width:155px}.big{font-family:Georgia,serif;font-size:clamp(21px,3vw,30px);display:block}
+canvas{width:100%;height:110px;display:block;margin-top:12px;cursor:pointer}.muted{color:var(--muted);font-size:14px}.panel .muted{color:#c2d7cf}
+audio{width:100%;height:40px;margin:13px 0 6px}.controls{justify-content:flex-start;gap:7px;margin:5px 0 14px}.controls button:first-child{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:700}button:disabled{opacity:.45;cursor:default}
+a{color:inherit;text-underline-offset:3px}#source{font-size:13px;margin-top:12px}#explain{border-top:1px solid #426358;padding-top:12px;margin-bottom:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}article{padding-top:6px;border-top:1px solid var(--line);margin-top:18px}
+.bar{height:9px;background:#dce2da;border-radius:4px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--green)}.bar.alt i{background:#869b91}
+footer{border-top:1px solid var(--line);padding-top:16px;margin:24px 0}.dot{color:var(--gold)}#order{color:#c7ecd9}
+@media(max-width:640px){main{padding:18px 14px}.grid{grid-template-columns:1fr;gap:2px}.panel{padding:16px 13px}.row{gap:4px}.player{gap:5px}.player button{padding:9px}select{max-width:calc(100% - 86px);padding:10px 5px}.controls button{padding:9px 10px}.big{font-size:22px}h2{font-size:30px}.pair{gap:8px}.intro{font-size:17px}.eyebrow,small{font-size:11px}}
+</style>
+<main><header><b>CrowGPT &nbsp; / &nbsp; Field notes</b><small>0173 – 0195</small></header>
+<h1>Who called first?</h1>
+<p class="intro">A model that learned from solo calls got the order right in <strong>24 of 28</strong> recorded exchanges between Necklace and Half Dome. It reversed three and missed one. Listen to all 28 below.</p>
+<section class="panel" aria-label="Exchange player">
+<div class="player"><button id="previous" aria-label="Previous exchange">←</button><select id="pick" aria-label="Choose a recording"></select><button id="next" aria-label="Next exchange">→</button></div>
+<div class="pair" aria-live="polite"><div><small>Observer’s order</small><span class="big" id="truth"></span></div><div><small>Predicted order</small><span class="big" id="order"></span></div></div>
+<div class="row"><span id="outcome"></span><span class="muted" id="date"></span></div>
+<canvas id="wave" aria-label="Recording waveform with detected events and annotated reply"></canvas>
+<div class="row muted"><span><span class="dot">▰</span> Scored windows &nbsp; · &nbsp; Detected peaks</span><span id="mark"></span></div>
+<audio id="sound" controls preload="metadata"></audio>
+<div class="controls"><button id="full">Play full clip</button><button id="first">First window</button><button id="last">Last window</button><button id="reply">Marked reply</button></div>
+<div id="calls"></div><div class="muted" id="before"></div><p id="explain" class="muted"></p>
+<div id="source"></div></section>
+<p class="muted">Try 08 for a clean exchange, 12 for an overlapping reply the model reversed, 19 for a correct ranking with two identical name guesses, and 11 for a missed recording. The marked reply is an earlier visual estimate. It never enters this model. The two windows are the first and last accepted peaks, which may miss the actual handoff.</p>
+<div class="grid">
+<article><h2>Recognizing a solo</h2>
+<p>The model distinguished two named hooded crows in <strong>95 of 116</strong> extra recordings. It trained on 148 clips after excluding every test date.</p>
+<div class="row"><b>Half Dome</b><span>48 / 57</span></div><div class="bar"><i style="width:84.21%"></i></div>
+<div class="row"><b>Necklace</b><span>47 / 59</span></div><div class="bar"><i style="width:79.66%"></i></div>
+<p class="muted">Balanced accuracy was 82%, with a 95% interval of 76–88% across 77 dates. Quiet audio gave 52%. Training on sex labels from other birds gave 73%. Sex and identity overlap in this pair.</p></article>
+<article><h2>Ranking two voices</h2>
+<p>If we assume both birds are present, we can give Necklace the window with the higher score. Naming each window separately is harder.</p>
+<div class="row"><b>Correct order</b><span>24 / 27 scored</span></div><div class="bar"><i style="width:88.89%"></i></div>
+<div class="row"><b>Both names right</b><span>16 / 27 scored</span></div><div class="bar alt"><i style="width:59.26%"></i></div>
+<p class="muted">The detector found two windows in 27 of 28 files. It predicted a switch in 6 of 35 scorable solos from the same dates. We developed this method on familiar examples.</p></article>
+</div>
+<article><h2>Seven orders corrected</h2>
+<p>The earlier detector favored loud sounds and sometimes missed a quieter partner. The new one looks for peaks above local background and filters them using examples of calls and quiet audio. On the same 25 clips it got <b>23 orders right, up from 16</b>. It kept all 16 earlier successes. Choose any clip marked “Corrected” to compare.</p>
+<p>There is a cost. False switches rose from 3 of 36 solos to 6 of 35 scorable solos. A model trained entirely on other birds still got 21 of 27 orders right. The difference between male and female voices could explain much of this result.</p></article>
+<article><h2>What changes when a second crow enters?</h2>
+<p>Across 50 eligible exchanges, the spectrum changed more at the marked reply than between the preceding two calls in all 50. In 49, the change exceeded a simulated repeat adjusted for level and local noise. Visible changes helped guide the original marks, so we also tested automatic timing.</p>
+<p>A search for the largest jump in sound found 29 of 56 replies within 150 milliseconds. The largest jump in loudness found 30. Comparing the average sounds on both sides of a possible boundary found 33. These results leave plenty of room for errors when the two birds overlap.</p></article>
+<article><h2>Can we predict the next beat?</h2>
+<p>Given that another call was coming, a timing model trained on American Crows reduced average absolute error from <b>164 to 143 ms</b> across 17 other species. It had little success predicting how many calls remained. A shared internal clock remains an open question.</p></article>
+<footer class="muted">The caller tests come from one observer’s Xeno-canto recordings. Names and ordering rely on the observer’s descriptions. Audio is converted to mono, 16 kHz. The waveform compresses amplitude for visibility. Playback runs locally and saves no grades.</footer></main>
+<script>
+const tracks=__TRACKS__;
+const $=id=>document.getElementById(id),pick=$('pick'),audio=$('sound'),canvas=$('wave'),ctx=canvas.getContext('2d');
+const names=f=>f?'Necklace → Half Dome':'Half Dome → Necklace';
+const outcome=t=>!t.s.length?'No decision':(t.s[0]>t.s[1])===t.female?'Correct order':'Reversed';
+for(const t of tracks)pick.add(new Option(t.name+' · '+(t.earlier!==null&&t.earlier!==t.female&&outcome(t)==='Correct order'?'Corrected':outcome(t)),t.name));
+let current,stop=Infinity,frame;
+function draw(){
+ const t=current,w=canvas.width=Math.round(canvas.clientWidth*2),h=canvas.height=220,x=u=>w*u*10/t.ms;
+ ctx.fillStyle='#345b4d';for(let i=0;i<t.wave.length;i++)ctx.fillRect(w*i/t.wave.length,110-t.wave[i],Math.ceil(w/t.wave.length),2*t.wave[i]);
+ ctx.fillStyle='#a5cbb8';for(let i=0;i<t.wave.length;i++)ctx.fillRect(w*i/t.wave.length,110-.81*t.wave[i],Math.ceil(w/t.wave.length),1.62*t.wave[i]);
+ for(let u of t.starts){ctx.fillStyle='#b3dfca';ctx.fillRect(x(u),3,4,12)}
+ if(t.s.length)for(let u of [t.starts[0],t.starts.at(-1)]){ctx.fillStyle='#f0c87766';ctx.fillRect(x(u),0,Math.max(x(25),4),h);ctx.fillStyle='#f0c877';ctx.fillRect(x(u),0,3,h)}
+ if(t.marks.length){ctx.fillStyle='#f59f82';ctx.fillRect(x(t.marks[1]),0,4,h)}
+ ctx.fillStyle='#fff';ctx.fillRect(audio.currentTime*1000/t.ms*w,0,3,h)
+}
+function show(name){
+ audio.pause();stop=Infinity;pick.value=name;const t=current=tracks.find(v=>v.name===name);
+ audio.src='data:audio/wav;base64,'+t.wav;
+ $('truth').textContent=names(t.female);$('order').textContent=t.s.length?names(t.s[0]>t.s[1]):'One event only';
+ $('outcome').textContent=outcome(t);$('date').textContent=t.date+'  ·  '+(t.ms/1000).toFixed(2)+' s';
+ $('mark').textContent=t.marks.length?'┃ Marked reply at '+(t.marks[1]/100).toFixed(2)+' s':'No reliable reply mark';$('mark').style.color='#f59f82';
+ $('reply').disabled=!t.marks.length;$('first').disabled=$('last').disabled=!t.s.length;
+ $('calls').textContent=t.s.length?'Separate guesses  ·  '+t.s.map((s,i)=>(s>0?'Necklace':'Half Dome')+' ('+(s>=0?'+':'')+s.toFixed(2)+')').join('  →  '):'The detector needs two events to make a comparison.';
+ $('before').textContent='Earlier method  ·  '+(t.earlier===null?'No decision':names(t.earlier));
+ $('explain').textContent=t.s.length?'Positive scores favor Necklace and negative scores favor Half Dome. Ranking assigns one name to each window, even if both scores have the same sign. Each window button plays 250 ms with a little surrounding audio.':'Listen to the full clip to hear what the detector missed.';
+ const src=$('source');src.textContent=t.author+'  ·  ';for(const [label,url] of [['XC'+t.ref,'https://xeno-canto.org/'+t.ref],['Audio license',t.license]]){let a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=label;src.append(a,'  ')}
+ draw();
+}
+function play(u,end){stop=end;audio.currentTime=Math.max(0,u);audio.play().catch(()=>{});tick()}
+function tick(){cancelAnimationFrame(frame);draw();if(audio.paused)return;if(audio.currentTime>=stop){audio.pause();stop=Infinity;return}frame=requestAnimationFrame(tick)}
+audio.onplay=tick;audio.onseeked=draw;audio.onpause=()=>{stop=Infinity};window.onresize=draw;
+canvas.onclick=e=>play(e.offsetX/canvas.clientWidth*current.ms/1000,Infinity);
+pick.onchange=()=>show(pick.value);$('previous').onclick=()=>show(tracks[(pick.selectedIndex+tracks.length-1)%tracks.length].name);$('next').onclick=()=>show(tracks[(pick.selectedIndex+1)%tracks.length].name);
+$('full').onclick=()=>play(0,Infinity);$('first').onclick=()=>play(current.starts[0]/100-.09,current.starts[0]/100+.41);
+$('last').onclick=()=>play(current.starts.at(-1)/100-.09,current.starts.at(-1)/100+.41);
+$('reply').onclick=()=>play(current.marks[1]/100-.2,current.marks[1]/100+1.35);show('08');
+</script></html>

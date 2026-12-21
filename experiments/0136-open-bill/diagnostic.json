@@ -1,0 +1,34 @@
+{
+  "positive_clips": 43,
+  "no_overlap": 20,
+  "missed_frames_in_these_clips": 363,
+  "missed": {
+    "frames": 453,
+    "outside": 106,
+    "weak": 164,
+    "either": 194
+  },
+  "found": {
+    "frames": 349,
+    "outside": 0,
+    "weak": 1,
+    "either": 1
+  },
+  "placement": {
+    "off_bill": {
+      "n": 9,
+      "found_here": 0,
+      "missed_all": 9
+    },
+    "ambiguous": {
+      "n": 7,
+      "found_here": 2,
+      "missed_all": 3
+    },
+    "near_bill": {
+      "n": 27,
+      "found_here": 16,
+      "missed_all": 8
+    }
+  }
+}

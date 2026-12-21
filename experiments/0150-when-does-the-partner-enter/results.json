@@ -1,0 +1,173 @@
+{
+  "recordings": 64,
+  "recordists": 1,
+  "quality": {
+    "clear": 31,
+    "unresolved": 8,
+    "weak": 25
+  },
+  "known_clear": 30,
+  "matched": {
+    "n": 28,
+    "dates": 21,
+    "counts": {
+      "1": 1,
+      "2": 9,
+      "3": 7,
+      "4": 7,
+      "5": 4
+    },
+    "timing": {
+      "after": 27,
+      "before": 1
+    },
+    "eligible": 18,
+    "eligible_timing": {
+      "after": 17,
+      "before": 1
+    },
+    "median_gap_ms": 3915.0,
+    "within_count": {
+      "pairs": 41,
+      "clusters": 15,
+      "faster_shorter_wait": 0.3902439024390244,
+      "interval": [
+        0.0,
+        0.7143390191897647
+      ]
+    }
+  },
+  "including_weak": {
+    "n": 51,
+    "dates": 38,
+    "counts": {
+      "1": 1,
+      "2": 20,
+      "3": 11,
+      "4": 13,
+      "5": 6
+    },
+    "timing": {
+      "after": 47,
+      "before": 3,
+      "boundary": 1
+    },
+    "eligible": 29,
+    "eligible_timing": {
+      "after": 27,
+      "before": 2
+    },
+    "median_gap_ms": 2080.0,
+    "within_count": {
+      "pairs": 126,
+      "clusters": 23,
+      "faster_shorter_wait": 0.47619047619047616,
+      "interval": [
+        0.28123094512195124,
+        0.6517873677248677
+      ]
+    }
+  },
+  "pair": {
+    "selected": 28,
+    "n": 16,
+    "dates": 14,
+    "counts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 6,
+      "5": 4
+    },
+    "timing": {
+      "after": 15,
+      "before": 1
+    },
+    "eligible": 13,
+    "eligible_timing": {
+      "after": 12,
+      "before": 1
+    },
+    "median_gap_ms": 5420.0,
+    "within_count": {
+      "pairs": 22,
+      "clusters": 11,
+      "faster_shorter_wait": 0.3181818181818182,
+      "interval": [
+        0.0,
+        0.7148571428571397
+      ]
+    }
+  },
+  "additional": {
+    "selected": 36,
+    "n": 12,
+    "dates": 10,
+    "counts": {
+      "2": 7,
+      "3": 4,
+      "4": 1
+    },
+    "timing": {
+      "after": 12
+    },
+    "eligible": 5,
+    "eligible_timing": {
+      "after": 5
+    },
+    "median_gap_ms": 2080.0,
+    "within_count": {
+      "pairs": 5,
+      "clusters": 5,
+      "faster_shorter_wait": 0.4,
+      "interval": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "without_mixed_species": {
+    "n": 27,
+    "dates": 20,
+    "counts": {
+      "1": 1,
+      "2": 9,
+      "3": 7,
+      "4": 6,
+      "5": 4
+    },
+    "timing": {
+      "after": 26,
+      "before": 1
+    },
+    "eligible": 17,
+    "eligible_timing": {
+      "after": 16,
+      "before": 1
+    },
+    "median_gap_ms": 5350.0,
+    "within_count": {
+      "pairs": 35,
+      "clusters": 14,
+      "faster_shorter_wait": 0.37142857142857144,
+      "interval": [
+        0.0,
+        0.7200555555555547
+      ]
+    }
+  },
+  "pace_sensitivity": {
+    "0": {
+      "pairs": 41,
+      "same_direction": 16
+    },
+    "3": {
+      "pairs": 31,
+      "same_direction": 14
+    },
+    "6": {
+      "pairs": 23,
+      "same_direction": 10
+    }
+  }
+}

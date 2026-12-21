@@ -1,0 +1,113 @@
+{
+  "train": 104,
+  "solos": 116,
+  "marked": 56,
+  "gate_voice": {
+    "calibration": 104,
+    "solo_scored": 103,
+    "marked_scored": 53,
+    "auc": 0.7252924876847291,
+    "0.8": {
+      "cut": 3.8415804862976075,
+      "false": 46,
+      "alarm": 47,
+      "near": 27,
+      "pair": 14
+    },
+    "0.9": {
+      "cut": 4.855853509902955,
+      "false": 39,
+      "alarm": 46,
+      "near": 31,
+      "pair": 15
+    },
+    "0.95": {
+      "cut": 6.443043255805965,
+      "false": 32,
+      "alarm": 43,
+      "near": 31,
+      "pair": 14
+    }
+  },
+  "gate_level": {
+    "calibration": 104,
+    "solo_scored": 103,
+    "marked_scored": 53,
+    "auc": 0.7345289408866995,
+    "0.8": {
+      "cut": 1.861954812205336,
+      "false": 40,
+      "alarm": 45,
+      "near": 29,
+      "pair": 12
+    },
+    "0.9": {
+      "cut": 2.311533837091882,
+      "false": 38,
+      "alarm": 44,
+      "near": 30,
+      "pair": 12
+    },
+    "0.95": {
+      "cut": 4.5958702401835225,
+      "false": 33,
+      "alarm": 41,
+      "near": 29,
+      "pair": 13
+    }
+  },
+  "local_voice": {
+    "calibration": 104,
+    "solo_scored": 106,
+    "marked_scored": 56,
+    "auc": 0.6151477832512315,
+    "0.8": {
+      "cut": 5.095432662963869,
+      "false": 58,
+      "alarm": 52,
+      "near": 28,
+      "pair": 12
+    },
+    "0.9": {
+      "cut": 11.51746301651001,
+      "false": 48,
+      "alarm": 22,
+      "near": 9,
+      "pair": 1
+    },
+    "0.95": {
+      "cut": 13.13861722946167,
+      "false": 36,
+      "alarm": 13,
+      "near": 4,
+      "pair": 0
+    }
+  },
+  "local_level": {
+    "calibration": 104,
+    "solo_scored": 106,
+    "marked_scored": 56,
+    "auc": 0.6756465517241379,
+    "0.8": {
+      "cut": 2.706873549902349,
+      "false": 59,
+      "alarm": 51,
+      "near": 27,
+      "pair": 10
+    },
+    "0.9": {
+      "cut": 23.072728612661177,
+      "false": 40,
+      "alarm": 29,
+      "near": 16,
+      "pair": 3
+    },
+    "0.95": {
+      "cut": 36.34907446660203,
+      "false": 6,
+      "alarm": 5,
+      "near": 2,
+      "pair": 0
+    }
+  }
+}

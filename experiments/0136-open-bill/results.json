@@ -1,0 +1,276 @@
+{
+  "clips": 58,
+  "frames": 2958,
+  "open_frames": 802,
+  "folds": [
+    {
+      "cutoff": 0.49,
+      "fallback": false,
+      "inner_precision": 0.8,
+      "inner_recall": 0.4698205546492659,
+      "test_clips": 12
+    },
+    {
+      "cutoff": 0.56,
+      "fallback": false,
+      "inner_precision": 0.8006993006993007,
+      "inner_recall": 0.36757624398073835,
+      "test_clips": 12
+    },
+    {
+      "cutoff": 0.56,
+      "fallback": false,
+      "inner_precision": 0.8,
+      "inner_recall": 0.3715170278637771,
+      "test_clips": 12
+    },
+    {
+      "cutoff": 0.54,
+      "fallback": false,
+      "inner_precision": 0.8047619047619048,
+      "inner_recall": 0.48633093525179855,
+      "test_clips": 11
+    },
+    {
+      "cutoff": 0.59,
+      "fallback": false,
+      "inner_precision": 0.8031746031746032,
+      "inner_recall": 0.4009508716323296,
+      "test_clips": 11
+    }
+  ],
+  "held_out": {
+    "classifier": {
+      "readable": 58,
+      "no_visible_gap": 15,
+      "false_alert_clips": 2,
+      "frames": {
+        "matches": 349,
+        "predicted": 437,
+        "reference": 802,
+        "precision": 0.7986270022883295,
+        "recall": 0.43516209476309226,
+        "f1": 0.5633575464083939
+      },
+      "events": {
+        "matches": 22,
+        "predicted": 48,
+        "reference": 66,
+        "precision": 0.4583333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.38596491228070173
+      },
+      "average_precision": 0.6800240190573338
+    },
+    "control": {
+      "readable": 58,
+      "no_visible_gap": 15,
+      "false_alert_clips": 6,
+      "frames": {
+        "matches": 342,
+        "predicted": 450,
+        "reference": 802,
+        "precision": 0.76,
+        "recall": 0.42643391521197005,
+        "f1": 0.5463258785942492
+      },
+      "events": {
+        "matches": 20,
+        "predicted": 62,
+        "reference": 66,
+        "precision": 0.3225806451612903,
+        "recall": 0.30303030303030304,
+        "f1": 0.3125
+      },
+      "average_precision": 0.5156851743543989
+    },
+    "published": {
+      "readable": 58,
+      "no_visible_gap": 15,
+      "false_alert_clips": 3,
+      "frames": {
+        "matches": 345,
+        "predicted": 429,
+        "reference": 802,
+        "precision": 0.8041958041958042,
+        "recall": 0.43017456359102246,
+        "f1": 0.5605199025182778
+      },
+      "events": {
+        "matches": 22,
+        "predicted": 50,
+        "reference": 66,
+        "precision": 0.44,
+        "recall": 0.3333333333333333,
+        "f1": 0.3793103448275862
+      },
+      "average_precision": 0.5425641189721542
+    }
+  },
+  "paired_control": {
+    "recall_delta": 0.008728179551122194,
+    "recall_delta_ci95": [
+      -0.04364830712451861,
+      0.06164429468581291
+    ],
+    "precision_delta_ci95": [
+      -0.01886361427742365,
+      0.10730786744103366
+    ],
+    "added_open": 49,
+    "lost_open": 42
+  },
+  "paired_published": {
+    "recall_delta": 0.004987531172069825,
+    "recall_delta_ci95": [
+      -0.05238204456094364,
+      0.06455867502063155
+    ],
+    "precision_delta_ci95": [
+      -0.09772213223533877,
+      0.08224312927341898
+    ],
+    "added_open": 52,
+    "lost_open": 48
+  },
+  "transfer": {
+    "control": {
+      "readable": 11,
+      "no_visible_gap": 4,
+      "false_alert_clips": 1,
+      "frames": {
+        "matches": 52,
+        "predicted": 81,
+        "reference": 182,
+        "precision": 0.6419753086419753,
+        "recall": 0.2857142857142857,
+        "f1": 0.39543726235741444
+      },
+      "events": {
+        "matches": 0,
+        "predicted": 9,
+        "reference": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "average_precision": 0.431718116540559
+    },
+    "published": {
+      "readable": 11,
+      "no_visible_gap": 4,
+      "false_alert_clips": 0,
+      "frames": {
+        "matches": 53,
+        "predicted": 70,
+        "reference": 182,
+        "precision": 0.7571428571428571,
+        "recall": 0.29120879120879123,
+        "f1": 0.42063492063492064
+      },
+      "events": {
+        "matches": 1,
+        "predicted": 5,
+        "reference": 11,
+        "precision": 0.2,
+        "recall": 0.09090909090909091,
+        "f1": 0.125
+      },
+      "average_precision": 0.4421326040381518
+    },
+    "calibration": {
+      "cutoff": 0.48,
+      "fallback": false,
+      "inner_precision": 0.8035264483627204,
+      "inner_recall": 0.5145161290322581
+    },
+    "classifier": {
+      "readable": 11,
+      "no_visible_gap": 4,
+      "false_alert_clips": 1,
+      "frames": {
+        "matches": 52,
+        "predicted": 76,
+        "reference": 182,
+        "precision": 0.6842105263157895,
+        "recall": 0.2857142857142857,
+        "f1": 0.40310077519379844
+      },
+      "events": {
+        "matches": 2,
+        "predicted": 6,
+        "reference": 11,
+        "precision": 0.3333333333333333,
+        "recall": 0.18181818181818182,
+        "f1": 0.23529411764705882
+      },
+      "average_precision": 0.5763074715585288
+    }
+  },
+  "passes": false,
+  "final_calibration": {
+    "cutoff": 0.59,
+    "fallback": false,
+    "inner_precision": 0.8145363408521303,
+    "inner_recall": 0.40523690773067333
+  },
+  "audio_check": {
+    "classifier": {
+      "clips": 75,
+      "with_openings": 27,
+      "events": 49,
+      "hits": 8,
+      "earlier": 1,
+      "later": 2,
+      "expected": 2.9523809523809526,
+      "p": 0.00305,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        130.50000000000068,
+        149.8000000000004
+      ],
+      "closest_median_signed_ms": [
+        -45.30000000000132,
+        0.6000000000005912
+      ]
+    },
+    "control": {
+      "clips": 75,
+      "with_openings": 37,
+      "events": 68,
+      "hits": 7,
+      "earlier": 1,
+      "later": 0,
+      "expected": 3.6666666666666665,
+      "p": 0.04938,
+      "passes_timing_test": false,
+      "closest_median_absolute_ms": [
+        170.50000000000068,
+        189.49999999999932
+      ],
+      "closest_median_signed_ms": [
+        -25.250000000000114,
+        -14.75
+      ]
+    },
+    "published": {
+      "clips": 75,
+      "with_openings": 36,
+      "events": 58,
+      "hits": 9,
+      "earlier": 0,
+      "later": 0,
+      "expected": 3.7619047619047614,
+      "p": 0.00472,
+      "passes_timing_test": true,
+      "closest_median_absolute_ms": [
+        130.3000000000003,
+        162.82499999999862
+      ],
+      "closest_median_signed_ms": [
+        24.52499999999941,
+        -17.0499999999995
+      ]
+    }
+  }
+}

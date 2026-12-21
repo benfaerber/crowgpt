@@ -1,0 +1,1166 @@
+{
+  "status": {
+    "agreement": 216,
+    "ambiguous": 6,
+    "disagreement": 25
+  },
+  "coverage": {
+    "bf": {
+      "files": 58,
+      "dates": 40,
+      "birds": 17,
+      "groups": 8,
+      "sequences": 702,
+      "calls": 2082,
+      "joint_dates": 15
+    },
+    "af": {
+      "files": 35,
+      "dates": 29,
+      "birds": 16,
+      "groups": 9,
+      "sequences": 416,
+      "calls": 1160,
+      "joint_dates": 6
+    },
+    "sc": {
+      "files": 36,
+      "dates": 22,
+      "birds": 15,
+      "groups": 7,
+      "sequences": 406,
+      "calls": 1302,
+      "joint_dates": 8
+    },
+    "pf": {
+      "files": 13,
+      "dates": 8,
+      "birds": 13,
+      "groups": 5,
+      "sequences": 125,
+      "calls": 252,
+      "joint_dates": 3
+    },
+    "plasticcrow": {
+      "files": 11,
+      "dates": 4,
+      "birds": 8,
+      "groups": 5,
+      "sequences": 128,
+      "calls": 351,
+      "joint_dates": 4
+    },
+    "familiarfred": {
+      "files": 10,
+      "dates": 5,
+      "birds": 9,
+      "groups": 3,
+      "sequences": 149,
+      "calls": 457,
+      "joint_dates": 3
+    },
+    "predator": {
+      "files": 2,
+      "dates": 2,
+      "birds": 4,
+      "groups": 2,
+      "sequences": 21,
+      "calls": 67,
+      "joint_dates": 0
+    },
+    "dove": {
+      "files": 2,
+      "dates": 1,
+      "birds": 5,
+      "groups": 2,
+      "sequences": 35,
+      "calls": 117,
+      "joint_dates": 1
+    }
+  },
+  "same_day": {
+    "clean": {
+      "pairs": 1,
+      "birds": 1,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 0.0,
+      "second_later": 0
+    },
+    "day": {
+      "pairs": 5,
+      "birds": 4,
+      "groups": 3,
+      "first_days": 4,
+      "second_days": 4,
+      "mean_days_between": 0.0,
+      "second_later": 0,
+      "n": {
+        "pairs": 5,
+        "birds": 4,
+        "mean": 0.04166666666666674,
+        "positive": 2,
+        "by_first_day": -0.29166666666666663,
+        "by_second_day": -0.29166666666666663
+      },
+      "call_ms": {
+        "pairs": 5,
+        "birds": 4,
+        "mean": -116.36606398810636,
+        "positive": 2,
+        "by_first_day": -119.77662053572658,
+        "by_second_day": -119.77662053572658
+      },
+      "ioi_ms": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": -120.63321296297472,
+        "positive": 1,
+        "by_first_day": -120.63321296297472,
+        "by_second_day": -120.63321296297472
+      },
+      "gap_ms": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": 20.176074074094213,
+        "positive": 1,
+        "by_first_day": 20.176074074094213,
+        "by_second_day": 20.176074074094213
+      },
+      "change_ms": {
+        "pairs": 1,
+        "birds": 1,
+        "mean": -89.91899999999563,
+        "positive": 0,
+        "by_first_day": -89.91899999999563,
+        "by_second_day": -89.91899999999563
+      },
+      "multiple": {
+        "pairs": 5,
+        "birds": 4,
+        "mean": 0.08333333333333331,
+        "positive": 2,
+        "by_first_day": -0.10416666666666669,
+        "by_second_day": -0.10416666666666669
+      },
+      "other_callers": {
+        "pairs": 5,
+        "birds": 4,
+        "mean": 0.375,
+        "positive": 2,
+        "by_first_day": 0.25,
+        "by_second_day": 0.25
+      }
+    },
+    "embedded": {
+      "pairs": 1,
+      "birds": 1,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 0.0,
+      "second_later": 0
+    }
+  },
+  "near_dates": {
+    "bf_af": {
+      "pairs": 40,
+      "birds": 13,
+      "groups": 7,
+      "first_days": 22,
+      "second_days": 21,
+      "mean_days_between": 3.3,
+      "second_later": 24,
+      "n": {
+        "pairs": 40,
+        "birds": 13,
+        "mean": -0.18747907274349584,
+        "positive": 6,
+        "by_first_day": -0.1954297091797092,
+        "by_second_day": -0.32932685039827897
+      },
+      "call_ms": {
+        "pairs": 40,
+        "birds": 13,
+        "mean": 29.056767301973693,
+        "positive": 8,
+        "by_first_day": 14.395171819025904,
+        "by_second_day": 19.186130666252666
+      },
+      "ioi_ms": {
+        "pairs": 35,
+        "birds": 12,
+        "mean": -18.68521247695645,
+        "positive": 3,
+        "by_first_day": -14.896073842116696,
+        "by_second_day": 3.738172106902195
+      },
+      "gap_ms": {
+        "pairs": 35,
+        "birds": 12,
+        "mean": -1.822578889612667,
+        "positive": 3,
+        "by_first_day": 0.6055558336044582,
+        "by_second_day": -0.822001722579855
+      },
+      "change_ms": {
+        "pairs": 22,
+        "birds": 8,
+        "mean": 14.368041543417394,
+        "positive": 6,
+        "by_first_day": 26.45897903121556,
+        "by_second_day": 17.95013877288701
+      },
+      "multiple": {
+        "pairs": 40,
+        "birds": 13,
+        "mean": -0.09122776353482324,
+        "positive": 2,
+        "by_first_day": -0.14462071189044873,
+        "by_second_day": -0.1255724361269474
+      },
+      "other_callers": {
+        "pairs": 40,
+        "birds": 13,
+        "mean": 0.2512820512820513,
+        "positive": 7,
+        "by_first_day": 0.2378787878787879,
+        "by_second_day": 0.04444444444444445
+      }
+    },
+    "bf_sc": {
+      "pairs": 18,
+      "birds": 9,
+      "groups": 4,
+      "first_days": 11,
+      "second_days": 9,
+      "mean_days_between": 3.5555555555555554,
+      "second_later": 7,
+      "n": {
+        "pairs": 18,
+        "birds": 9,
+        "mean": 0.030548772215438932,
+        "positive": 4,
+        "by_first_day": 0.21079337329337333,
+        "by_second_day": 0.15820218875774436
+      },
+      "call_ms": {
+        "pairs": 18,
+        "birds": 9,
+        "mean": -58.848542275441545,
+        "positive": 3,
+        "by_first_day": -36.337149299290836,
+        "by_second_day": -50.928916411634006
+      },
+      "ioi_ms": {
+        "pairs": 17,
+        "birds": 9,
+        "mean": -105.3820442273743,
+        "positive": 3,
+        "by_first_day": -69.03421443070263,
+        "by_second_day": -72.39289306723565
+      },
+      "gap_ms": {
+        "pairs": 17,
+        "birds": 9,
+        "mean": -32.52390393094818,
+        "positive": 4,
+        "by_first_day": -8.344496586283075,
+        "by_second_day": -9.026719188564112
+      },
+      "change_ms": {
+        "pairs": 12,
+        "birds": 7,
+        "mean": 1.92097880689073,
+        "positive": 4,
+        "by_first_day": 22.413340659334438,
+        "by_second_day": 19.1368832417536
+      },
+      "multiple": {
+        "pairs": 18,
+        "birds": 9,
+        "mean": -0.06911375661375661,
+        "positive": 1,
+        "by_first_day": -0.10968614718614718,
+        "by_second_day": -0.09007936507936508
+      },
+      "other_callers": {
+        "pairs": 18,
+        "birds": 9,
+        "mean": -0.5277777777777778,
+        "positive": 1,
+        "by_first_day": -0.38636363636363635,
+        "by_second_day": -0.8518518518518517
+      }
+    },
+    "bf_pf": {
+      "pairs": 17,
+      "birds": 12,
+      "groups": 5,
+      "first_days": 8,
+      "second_days": 5,
+      "mean_days_between": 5.9411764705882355,
+      "second_later": 15,
+      "n": {
+        "pairs": 17,
+        "birds": 12,
+        "mean": -0.17430555555555557,
+        "positive": 2,
+        "by_first_day": -0.2970486111111111,
+        "by_second_day": -0.3300238095238095
+      },
+      "call_ms": {
+        "pairs": 17,
+        "birds": 12,
+        "mean": -10.892490965459592,
+        "positive": 4,
+        "by_first_day": -7.1750688266627485,
+        "by_second_day": -10.615593347409135
+      },
+      "ioi_ms": {
+        "pairs": 13,
+        "birds": 10,
+        "mean": -12.87699973413218,
+        "positive": 7,
+        "by_first_day": 50.839060228173636,
+        "by_second_day": 49.444922884917375
+      },
+      "gap_ms": {
+        "pairs": 13,
+        "birds": 10,
+        "mean": 21.002113371031687,
+        "positive": 5,
+        "by_first_day": 69.55761437004273,
+        "by_second_day": 69.43759834127255
+      },
+      "change_ms": {
+        "pairs": 8,
+        "birds": 7,
+        "mean": -43.20486020406697,
+        "positive": 3,
+        "by_first_day": -27.149353061216157,
+        "by_second_day": -23.7764126190415
+      },
+      "multiple": {
+        "pairs": 17,
+        "birds": 12,
+        "mean": -0.030902777777777782,
+        "positive": 2,
+        "by_first_day": -0.03637152777777779,
+        "by_second_day": -0.047559523809523815
+      },
+      "other_callers": {
+        "pairs": 17,
+        "birds": 12,
+        "mean": 0.16666666666666666,
+        "positive": 4,
+        "by_first_day": 0.29166666666666663,
+        "by_second_day": 0.5171428571428571
+      }
+    },
+    "bf_plasticcrow": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "bf_familiarfred": {
+      "pairs": 15,
+      "birds": 8,
+      "groups": 3,
+      "first_days": 5,
+      "second_days": 4,
+      "mean_days_between": 3.2,
+      "second_later": 12,
+      "n": {
+        "pairs": 15,
+        "birds": 8,
+        "mean": -0.07261434837092731,
+        "positive": 4,
+        "by_first_day": -0.14572556390977448,
+        "by_second_day": -0.14450215817321077
+      },
+      "call_ms": {
+        "pairs": 15,
+        "birds": 8,
+        "mean": 31.298182703710673,
+        "positive": 4,
+        "by_first_day": 31.10776358742381,
+        "by_second_day": 13.245824442633587
+      },
+      "ioi_ms": {
+        "pairs": 14,
+        "birds": 8,
+        "mean": -78.55617990251376,
+        "positive": 3,
+        "by_first_day": -97.65757191550645,
+        "by_second_day": -86.73820142921272
+      },
+      "gap_ms": {
+        "pairs": 14,
+        "birds": 8,
+        "mean": -79.53844476384353,
+        "positive": 2,
+        "by_first_day": -89.55036786134195,
+        "by_second_day": -83.11448138658811
+      },
+      "change_ms": {
+        "pairs": 10,
+        "birds": 6,
+        "mean": -43.483209793339576,
+        "positive": 1,
+        "by_first_day": -44.95008984724273,
+        "by_second_day": -52.95622566636008
+      },
+      "multiple": {
+        "pairs": 15,
+        "birds": 8,
+        "mean": 0.023918650793650794,
+        "positive": 2,
+        "by_first_day": -0.05954761904761905,
+        "by_second_day": -0.043480158730158716
+      },
+      "other_callers": {
+        "pairs": 15,
+        "birds": 8,
+        "mean": 0.0625,
+        "positive": 1,
+        "by_first_day": 0.2533333333333333,
+        "by_second_day": -0.16666666666666663
+      }
+    },
+    "bf_predator": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "bf_dove": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "af_sc": {
+      "pairs": 10,
+      "birds": 6,
+      "groups": 4,
+      "first_days": 6,
+      "second_days": 8,
+      "mean_days_between": 2.4,
+      "second_later": 1,
+      "n": {
+        "pairs": 10,
+        "birds": 6,
+        "mean": 1.4700651200651202,
+        "positive": 3,
+        "by_first_day": 1.8146418396418396,
+        "by_second_day": 2.8651480463980468
+      },
+      "call_ms": {
+        "pairs": 10,
+        "birds": 6,
+        "mean": -89.761496896374,
+        "positive": 1,
+        "by_first_day": -115.02767456041103,
+        "by_second_day": -130.3972647913669
+      },
+      "ioi_ms": {
+        "pairs": 9,
+        "birds": 6,
+        "mean": -230.37333347896643,
+        "positive": 1,
+        "by_first_day": -265.66111620063464,
+        "by_second_day": -255.8846458157314
+      },
+      "gap_ms": {
+        "pairs": 9,
+        "birds": 6,
+        "mean": -132.47769601660238,
+        "positive": 2,
+        "by_first_day": -147.38987588108935,
+        "by_second_day": -124.31206372207303
+      },
+      "change_ms": {
+        "pairs": 7,
+        "birds": 4,
+        "mean": -48.26325757574413,
+        "positive": 1,
+        "by_first_day": -36.764772727255995,
+        "by_second_day": -23.352588383822322
+      },
+      "multiple": {
+        "pairs": 10,
+        "birds": 6,
+        "mean": 0.18611111111111112,
+        "positive": 3,
+        "by_first_day": 0.18379629629629632,
+        "by_second_day": 0.184375
+      },
+      "other_callers": {
+        "pairs": 10,
+        "birds": 6,
+        "mean": -1.6666666666666667,
+        "positive": 0,
+        "by_first_day": -1.75,
+        "by_second_day": -2.0
+      }
+    },
+    "af_pf": {
+      "pairs": 13,
+      "birds": 8,
+      "groups": 5,
+      "first_days": 7,
+      "second_days": 7,
+      "mean_days_between": 6.076923076923077,
+      "second_later": 12,
+      "n": {
+        "pairs": 13,
+        "birds": 8,
+        "mean": -0.8939407814407814,
+        "positive": 2,
+        "by_first_day": 0.17688383045525904,
+        "by_second_day": -0.05700331414617121
+      },
+      "call_ms": {
+        "pairs": 13,
+        "birds": 8,
+        "mean": 97.34476898103847,
+        "positive": 5,
+        "by_first_day": 58.56950004408018,
+        "by_second_day": 49.27793189569346
+      },
+      "ioi_ms": {
+        "pairs": 12,
+        "birds": 7,
+        "mean": 70.16996882230444,
+        "positive": 4,
+        "by_first_day": 15.181409781082916,
+        "by_second_day": 32.753939096381195
+      },
+      "gap_ms": {
+        "pairs": 12,
+        "birds": 7,
+        "mean": 2.3461265189889917,
+        "positive": 3,
+        "by_first_day": -35.80132184283538,
+        "by_second_day": 1.2134083456920857
+      },
+      "change_ms": {
+        "pairs": 7,
+        "birds": 5,
+        "mean": -69.62688725069287,
+        "positive": 1,
+        "by_first_day": -39.217049738829836,
+        "by_second_day": -39.217049738829836
+      },
+      "multiple": {
+        "pairs": 13,
+        "birds": 8,
+        "mean": -0.11011904761904762,
+        "positive": 3,
+        "by_first_day": -0.022959183673469385,
+        "by_second_day": -0.05272108843537415
+      },
+      "other_callers": {
+        "pairs": 13,
+        "birds": 8,
+        "mean": 0.6666666666666666,
+        "positive": 4,
+        "by_first_day": 0.4642857142857143,
+        "by_second_day": 0.39285714285714285
+      }
+    },
+    "af_plasticcrow": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "af_familiarfred": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "af_predator": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "af_dove": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "sc_pf": {
+      "pairs": 1,
+      "birds": 1,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 3.0,
+      "second_later": 0
+    },
+    "sc_plasticcrow": {
+      "pairs": 13,
+      "birds": 6,
+      "groups": 3,
+      "first_days": 3,
+      "second_days": 3,
+      "mean_days_between": 3.4615384615384617,
+      "second_later": 1,
+      "n": {
+        "pairs": 13,
+        "birds": 6,
+        "mean": -0.3176446238946239,
+        "positive": 3,
+        "by_first_day": -0.4967879342879344,
+        "by_second_day": -0.2675484237984238
+      },
+      "call_ms": {
+        "pairs": 13,
+        "birds": 6,
+        "mean": 17.368703087039993,
+        "positive": 4,
+        "by_first_day": 46.71900304942147,
+        "by_second_day": 50.12901874360443
+      },
+      "ioi_ms": {
+        "pairs": 12,
+        "birds": 6,
+        "mean": 47.24446899551189,
+        "positive": 4,
+        "by_first_day": 31.348955427288843,
+        "by_second_day": -6.387446889530111
+      },
+      "gap_ms": {
+        "pairs": 12,
+        "birds": 6,
+        "mean": 24.275228976270128,
+        "positive": 5,
+        "by_first_day": -2.847615039281795,
+        "by_second_day": -33.868218895304146
+      },
+      "change_ms": {
+        "pairs": 7,
+        "birds": 5,
+        "mean": -8.030000000012514,
+        "positive": 2,
+        "by_first_day": 1.2888888888762342,
+        "by_second_day": -45.233571428582444
+      },
+      "multiple": {
+        "pairs": 13,
+        "birds": 6,
+        "mean": 0.06871253746253747,
+        "positive": 3,
+        "by_first_day": 0.07203490953490953,
+        "by_second_day": 0.13000402375402373
+      },
+      "other_callers": {
+        "pairs": 13,
+        "birds": 6,
+        "mean": -0.25,
+        "positive": 0,
+        "by_first_day": -0.1388888888888889,
+        "by_second_day": -0.3055555555555556
+      }
+    },
+    "sc_familiarfred": {
+      "pairs": 3,
+      "birds": 3,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 1.0,
+      "second_later": 0,
+      "n": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": 0.25925925925925924,
+        "positive": 2,
+        "by_first_day": 0.25925925925925924,
+        "by_second_day": 0.25925925925925924
+      },
+      "call_ms": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": -83.40489417985064,
+        "positive": 0,
+        "by_first_day": -83.40489417985064,
+        "by_second_day": -83.40489417985064
+      },
+      "ioi_ms": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": -274.20370370374206,
+        "positive": 0,
+        "by_first_day": -274.20370370374206,
+        "by_second_day": -274.20370370374206
+      },
+      "gap_ms": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": -126.23456790128422,
+        "positive": 0,
+        "by_first_day": -126.23456790128422,
+        "by_second_day": -126.23456790128422
+      },
+      "change_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 106.67500000018558,
+        "positive": 2,
+        "by_first_day": 106.67500000018558,
+        "by_second_day": 106.67500000018558
+      },
+      "multiple": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": -0.16666666666666666,
+        "positive": 0,
+        "by_first_day": -0.16666666666666666,
+        "by_second_day": -0.16666666666666666
+      },
+      "other_callers": {
+        "pairs": 3,
+        "birds": 3,
+        "mean": 0.0,
+        "positive": 0,
+        "by_first_day": 0.0,
+        "by_second_day": 0.0
+      }
+    },
+    "sc_predator": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "sc_dove": {
+      "pairs": 2,
+      "birds": 2,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 10.0,
+      "second_later": 2,
+      "n": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -0.14835164835164827,
+        "positive": 0,
+        "by_first_day": -0.14835164835164827,
+        "by_second_day": -0.14835164835164827
+      },
+      "call_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -138.34120879121764,
+        "positive": 0,
+        "by_first_day": -138.34120879121764,
+        "by_second_day": -138.34120879121764
+      },
+      "ioi_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -90.59615384614318,
+        "positive": 1,
+        "by_first_day": -90.59615384614318,
+        "by_second_day": -90.59615384614318
+      },
+      "gap_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 46.25000000001711,
+        "positive": 1,
+        "by_first_day": 46.25000000001711,
+        "by_second_day": 46.25000000001711
+      },
+      "change_ms": {
+        "pairs": 1,
+        "birds": 1,
+        "mean": -30.958333333332092,
+        "positive": 0,
+        "by_first_day": -30.958333333332092,
+        "by_second_day": -30.958333333332092
+      },
+      "multiple": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 0.07142857142857145,
+        "positive": 1,
+        "by_first_day": 0.07142857142857145,
+        "by_second_day": 0.07142857142857145
+      },
+      "other_callers": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 1.0,
+        "positive": 2,
+        "by_first_day": 1.0,
+        "by_second_day": 1.0
+      }
+    },
+    "pf_plasticcrow": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "pf_familiarfred": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "pf_predator": {
+      "pairs": 2,
+      "birds": 2,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 11.0,
+      "second_later": 2,
+      "n": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 1.125,
+        "positive": 2,
+        "by_first_day": 1.125,
+        "by_second_day": 1.125
+      },
+      "call_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 82.96232222222997,
+        "positive": 2,
+        "by_first_day": 82.96232222222997,
+        "by_second_day": 82.96232222222997
+      },
+      "ioi_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 19.90222402597567,
+        "positive": 1,
+        "by_first_day": 19.90222402597567,
+        "by_second_day": 19.90222402597567
+      },
+      "gap_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -58.330790259744376,
+        "positive": 1,
+        "by_first_day": -58.330790259744376,
+        "by_second_day": -58.330790259744376
+      },
+      "change_ms": {
+        "pairs": 1,
+        "birds": 1,
+        "mean": -34.49425000000383,
+        "positive": 0,
+        "by_first_day": -34.49425000000383,
+        "by_second_day": -34.49425000000383
+      },
+      "multiple": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -0.041666666666666685,
+        "positive": 0,
+        "by_first_day": -0.041666666666666685,
+        "by_second_day": -0.041666666666666685
+      },
+      "other_callers": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 0.0,
+        "positive": 0,
+        "by_first_day": 0.0,
+        "by_second_day": 0.0
+      }
+    },
+    "pf_dove": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "plasticcrow_familiarfred": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "plasticcrow_predator": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "plasticcrow_dove": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "familiarfred_predator": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "familiarfred_dove": {
+      "pairs": 0,
+      "birds": 0,
+      "groups": 0,
+      "first_days": 0,
+      "second_days": 0,
+      "mean_days_between": null,
+      "second_later": 0
+    },
+    "predator_dove": {
+      "pairs": 2,
+      "birds": 2,
+      "groups": 1,
+      "first_days": 1,
+      "second_days": 1,
+      "mean_days_between": 4.0,
+      "second_later": 2,
+      "n": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 0.5,
+        "positive": 1,
+        "by_first_day": 0.5,
+        "by_second_day": 0.5
+      },
+      "call_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -4.00313293650899,
+        "positive": 1,
+        "by_first_day": -4.00313293650899,
+        "by_second_day": -4.00313293650899
+      },
+      "ioi_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 45.050049783550406,
+        "positive": 1,
+        "by_first_day": 45.050049783550406,
+        "by_second_day": 45.050049783550406
+      },
+      "gap_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 32.835704545453275,
+        "positive": 1,
+        "by_first_day": 32.835704545453275,
+        "by_second_day": 32.835704545453275
+      },
+      "change_ms": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": -3.874999999999851,
+        "positive": 1,
+        "by_first_day": -3.874999999999851,
+        "by_second_day": -3.874999999999851
+      },
+      "multiple": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 0.041666666666666685,
+        "positive": 1,
+        "by_first_day": 0.041666666666666685,
+        "by_second_day": 0.041666666666666685
+      },
+      "other_callers": {
+        "pairs": 2,
+        "birds": 2,
+        "mean": 0.0,
+        "positive": 0,
+        "by_first_day": 0.0,
+        "by_second_day": 0.0
+      }
+    }
+  },
+  "bf_af_week": {
+    "pairs": 37,
+    "birds": 13,
+    "groups": 7,
+    "first_days": 21,
+    "second_days": 20,
+    "mean_days_between": 2.2432432432432434,
+    "second_later": 23,
+    "n": {
+      "pairs": 37,
+      "birds": 13,
+      "mean": -0.31788391096083407,
+      "positive": 5,
+      "by_first_day": -0.03956203849060992,
+      "by_second_day": -0.15216224053724053
+    },
+    "call_ms": {
+      "pairs": 37,
+      "birds": 13,
+      "mean": 38.134645440222144,
+      "positive": 9,
+      "by_first_day": -3.6419535340094495,
+      "by_second_day": -6.607102430235194
+    },
+    "ioi_ms": {
+      "pairs": 32,
+      "birds": 11,
+      "mean": 16.80526298493825,
+      "positive": 3,
+      "by_first_day": -54.80673029712115,
+      "by_second_day": -41.101366633986494
+    },
+    "gap_ms": {
+      "pairs": 32,
+      "birds": 11,
+      "mean": 15.61539939152427,
+      "positive": 3,
+      "by_first_day": -18.23229896400347,
+      "by_second_day": -17.22535620355453
+    },
+    "change_ms": {
+      "pairs": 21,
+      "birds": 8,
+      "mean": 11.74924730640898,
+      "positive": 5,
+      "by_first_day": 21.913526910476786,
+      "by_second_day": 18.101584946191267
+    },
+    "multiple": {
+      "pairs": 37,
+      "birds": 13,
+      "mean": -0.14942033955697923,
+      "positive": 1,
+      "by_first_day": -0.15517332326542851,
+      "by_second_day": -0.13819191006362058
+    },
+    "other_callers": {
+      "pairs": 37,
+      "birds": 13,
+      "mean": 0.31355311355311355,
+      "positive": 8,
+      "by_first_day": 0.32063492063492066,
+      "by_second_day": 0.06333333333333332
+    }
+  },
+  "bf_af_month": {
+    "pairs": 41,
+    "birds": 13,
+    "groups": 7,
+    "first_days": 23,
+    "second_days": 21,
+    "mean_days_between": 3.902439024390244,
+    "second_later": 25,
+    "n": {
+      "pairs": 41,
+      "birds": 13,
+      "mean": -0.16966140696909932,
+      "positive": 6,
+      "by_first_day": -0.2229257578170622,
+      "by_second_day": -0.3158958369672655
+    },
+    "call_ms": {
+      "pairs": 41,
+      "birds": 13,
+      "mean": 28.132487194045343,
+      "positive": 8,
+      "by_first_day": 18.466605929919005,
+      "by_second_day": 25.891561182750873
+    },
+    "ioi_ms": {
+      "pairs": 36,
+      "birds": 12,
+      "mean": -21.893933679989175,
+      "positive": 3,
+      "by_first_day": -10.778670200756842,
+      "by_second_day": 13.053576902723524
+    },
+    "gap_ms": {
+      "pairs": 36,
+      "birds": 12,
+      "mean": -4.129046504264522,
+      "positive": 3,
+      "by_first_day": -0.27357995992019823,
+      "by_second_day": 1.2030924064390223
+    },
+    "change_ms": {
+      "pairs": 23,
+      "birds": 8,
+      "mean": 12.42515978116854,
+      "positive": 5,
+      "by_first_day": 19.484492282664796,
+      "by_second_day": 11.543207681106464
+    },
+    "multiple": {
+      "pairs": 41,
+      "birds": 13,
+      "mean": -0.08978046488674019,
+      "positive": 2,
+      "by_first_day": -0.14868482172543956,
+      "by_second_day": -0.12515472518292065
+    },
+    "other_callers": {
+      "pairs": 41,
+      "birds": 13,
+      "mean": 0.2512820512820513,
+      "positive": 7,
+      "by_first_day": 0.19855072463768114,
+      "by_second_day": 0.012698412698412695
+    }
+  }
+}

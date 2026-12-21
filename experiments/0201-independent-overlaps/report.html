@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When two crows call · CrowGPT</title>
+<style>
+:root{--paper:#f4f2eb;--ink:#162522;--light:#fffefa;--muted:#52605c;--line:#d6d8ce;--teal:#006d5b;--rust:#a83c19;--first:#83e1c0;--second:#ffac76}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+main{width:min(100% - 44px,1020px);margin:auto;padding-bottom:48px}
+header{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid #c6ccc0}
+header strong{font-size:19px;display:flex;align-items:center;gap:10px;letter-spacing:-.9px}
+header svg{width:32px;height:32px}
+.small,small,.eyebrow,figcaption,.unit{font:600 11px/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.1px}
+header .small{color:var(--muted)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;letter-spacing:-.04em;margin:0;line-height:1.1}
+h1{font-size:clamp(37px,6vw,63px);margin-top:23px}
+.lede{font-size:17px;color:var(--muted);margin:10px 0 22px;max-width:740px}
+.chooser,nav,.buttons,.modes,.source,.legend,.footer,.links,details summary,.queue{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chooser{border-bottom:1px solid var(--line);padding:13px 19px;background:#f9f9f4}
+button,select{border:1px solid #bbc7c2;background:var(--light);border-radius:8px;cursor:pointer;color:var(--ink);font:600 14px/1.3 system-ui,sans-serif;min-height:41px;padding:7px 14px}
+button:hover,select:hover{background:#e9eee5}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #459cdf;outline-offset:3px}
+select{min-width:0;max-width:100%}
+#pick{flex:1;max-width:410px}
+#counter{margin-left:auto;font:600 13px ui-monospace,monospace;color:var(--muted)}
+#previous,#next{font-size:19px;padding:0 11px}
+.box{background:var(--light);border-radius:15px;overflow:hidden;border:1px solid #cdd2c8;box-shadow:0 6px 22px #0a1b1106}
+.content{padding:20px}
+.eyebrow{color:var(--teal);font-weight:bold}
+h2{font-size:clamp(29px,4.1vw,40px);margin:6px 0 8px}
+#description{margin:0 0 17px;font-size:16px;min-height:47px;max-width:834px}
+.screen{position:relative;background:#10221f;border-radius:10px;padding:14px 15px 8px 37px;color:#fff}
+.screen figcaption{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-left:-23px;color:#cadbd3;margin-bottom:12px;letter-spacing:.6px;font-size:10px}
+#time{font:500 12px ui-monospace,monospace;letter-spacing:0}
+#chart{position:relative;isolation:isolate}
+#spec{display:block;width:100%;height:clamp(108px,14vw,152px);border-radius:4px;opacity:.96;object-fit:fill}
+#grid,#seek,.cursor,#expected{position:absolute;z-index:2;inset:0}
+#seek{display:block;appearance:none;width:100%;height:100%;margin:0;opacity:0;cursor:crosshair;z-index:6}
+#chart:focus-within{outline:2px solid #91dbc4;outline-offset:2px}
+#grid{background-size:var(--interval) 100%;background-image:linear-gradient(90deg,#fff3 1px,transparent 1px);pointer-events:none}
+.lane{height:26px;position:relative;margin:7px 0;background:linear-gradient(transparent 48%,#cbeae030 48%,#cbeae030 52%,transparent 52%)}
+.lane b{position:absolute;left:-22px;top:2px;font:700 15px/22px ui-monospace,monospace}
+.lane span{position:absolute;top:2px;transform:translateX(-50%);height:22px;width:9px;border-radius:4px;background:currentColor}
+#laneA{color:var(--first)}#laneB{color:var(--second);margin-bottom:0}
+.cursor,#expected{right:auto;width:2px;background:white;box-shadow:0 0 6px #0008;z-index:4}
+#expected{width:0;background:transparent;border-left:2px dashed #ffed9b;z-index:3}
+[hidden]{display:none!important}
+#ticks{height:19px;position:relative;font:11px ui-monospace,monospace;color:#c6d9d3}
+#ticks span{position:absolute;transform:translateX(-35%)}
+.legend{gap:16px;font-size:13px;color:var(--muted);margin-top:8px}
+.legend strong{font-size:14px}
+.one{color:var(--teal)}.two{color:var(--rust)}
+#forecastText:before{content:'';display:inline-block;height:13px;margin-right:7px;border-left:2px dashed #a17700;vertical-align:-2px}
+.buttons{gap:9px;margin-top:16px}
+#play{background:var(--teal);min-width:116px;color:white;border-color:var(--teal)}
+#play:hover{background:#004a40}
+#play,#replay,#speed{min-height:45px}
+#speed{margin-left:auto}
+.modes{gap:4px}
+.modes button{font-weight:500;font-size:13px;padding:6px 11px;min-height:38px}
+.modes button[aria-pressed=true]{background:#e2eee6;color:#053c33;border-color:#65a595;font-weight:650}
+#modeNote{color:var(--muted);font-size:13px;margin:10px 0 0}
+.source{border-top:1px solid var(--line);padding:14px 20px;background:#fafaf5;color:var(--muted);font-size:13px}
+.source a,.links a,a{color:var(--teal);text-underline-offset:3px}
+.source a:first-of-type{margin-left:auto}
+#error{color:var(--rust);font-weight:600}
+.links{margin:16px 0 30px;gap:8px 17px;font-size:14px}
+.links span{font-weight:700}
+.findings{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:18px 0}
+h3{font-size:30px;margin-bottom:10px}
+.findings article{border-top:2px solid #acb5a9;padding-top:18px}
+.findings article:first-child{border-color:var(--teal)}
+.findings p{font-size:15px;margin:8px 0 14px}
+.stats{display:grid;grid-template-columns:115px auto 46px;align-items:center;gap:10px;font-size:14px;margin:6px 0}
+.stats i{background:#e0e3d9;border-radius:3px;overflow:hidden}
+.stats b{display:block;width:var(--w);height:13px;background:var(--teal)}
+.stats.earlier b{background:#929d91}
+.stats strong{text-align:right}
+details{padding:14px 0;border-top:1px solid #c6ccc0;font-size:14px}
+summary{cursor:pointer;font-weight:650;justify-content:space-between}
+summary:after{content:'+';font-size:18px}details[open] summary:after{content:'−'}
+details p{max-width:800px}
+.footer{font-size:12px;color:var(--muted);padding-top:16px;border-top:1px solid #c6ccc0}
+@media(max-width:680px){
+main{width:calc(100% - 22px)}
+header{padding:13px 3px}header .small{font-size:9px}
+.lede{font-size:15px;margin:8px 3px 17px}
+h1{margin:20px 3px 0;font-size:clamp(32px,9vw,44px)}
+.content{padding:14px 12px}.eyebrow{font-size:10px}
+.chooser{padding:10px;gap:6px}
+#pick{max-width:100%;font-size:14px;width:100%;padding-left:6px}#counter{display:none}
+#description{font-size:15px;min-height:0}
+.screen{padding:11px 11px 5px 28px}
+.screen figcaption{font-size:9px;margin-left:-17px;gap:12px}
+#time{white-space:nowrap;font-size:10px}
+.lane span{width:6px}.lane b{left:-18px}
+.legend{gap:4px 11px;font-size:12px}
+.buttons{gap:6px}
+#play{min-width:95px;flex:1}#speed{margin:0}
+#play,#speed,#replay{padding:7px 11px}
+.modes{order:4;flex-basis:100%;margin-top:4px}
+.modes button{flex:1;padding:7px 5px;white-space:nowrap}
+.source{padding:11px 12px;gap:5px 11px;font-size:12px}
+.source span{width:100%}.source a:first-of-type{margin:0}
+.findings{grid-template-columns:1fr;gap:12px;margin:0 4px}.links{margin-left:4px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#142824"/><path d="M7 31c3-5 4-18 11-21 5-2 9 0 11 4l7 5-10-.3c-2 5-3 9-3 12z" fill="#f4f2eb"/><circle cx="23" cy="14" r="1.5" fill="#142824"/></svg>CrowGPT</strong><span class="small">Field notes &nbsp; / &nbsp; 16 Dec 2026</span></header>
+<h1>When two crows call</h1>
+<p class="lede">Can the first crow keep its rhythm when another joins in? Listen for the next beat, then see what happens when the microphone picks up both sounds at once.</p>
+<section class="box" aria-label="Listening examples">
+<div class="chooser">
+<select id="pick" aria-label="Choose an example"></select><span id="counter"></span>
+<button id="previous" aria-label="Previous example">←</button><button id="next" aria-label="Next example">→</button>
+</div>
+<div class="content">
+<div class="eyebrow" id="category"></div>
+<h2 id="title" aria-live="polite"></h2><p id="description"></p>
+<div class="screen">
+<figcaption><span id="annotation"></span><span id="time"></span></figcaption>
+<div id="chart">
+<img alt="Spectrogram of the excerpt with higher frequencies at the top" id="spec">
+<div id="grid"></div>
+<div class="lane" id="laneA"><b>A</b></div><div class="lane" id="laneB"><b>B</b></div>
+<div id="expected"></div><div class="cursor" id="cursor"></div>
+<input id="seek" type="range" aria-label="Seek in recording" min="0" max="1000" step="1" value="0">
+</div>
+<div id="ticks"></div>
+</div>
+<div class="legend"><strong class="one" id="keyA">A · opener</strong><strong class="two" id="keyB">B · second sound</strong><span id="forecastText">Expected A start</span></div>
+<audio id="audio" preload="auto"></audio>
+<div class="buttons">
+<button id="play">▶ &nbsp; Play</button><button id="replay">Replay</button>
+<div class="modes" role="group" aria-label="Choose sound">
+<button id="full" aria-pressed="true">Recording</button><button id="beats" aria-pressed="false">Timing tones</button>
+<button id="a" aria-pressed="false">A alone</button><button id="b" aria-pressed="false">B alone</button>
+</div>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value=".75">0.75×</option><option value=".5">0.5×</option></select>
+</div>
+<p id="modeNote"></p><p id="error" role="alert" hidden></p>
+</div>
+<div class="source"><span id="credit"></span><a id="origin" target="_blank" rel="noopener"></a><a id="license" target="_blank" rel="noopener">Audio license ↗</a></div>
+</section>
+<nav class="links" aria-label="Highlights"><span>Jump to</span><a href="#005">Interleaved calls</a><a href="#early">Hidden call</a><a href="#late">Same call uncovered</a><a href="#miss">Missed by both</a><a href="#double">Counted twice</a></nav>
+<section class="findings">
+<article>
+<h3>Can we hear both?</h3>
+<p>For starts within 100 ms of each other, the new method recovered many more calls. Each bar shows the share found within 100 ms of the known start.</p>
+<div class="stats earlier"><span>Old detector</span><i><b id="oldBar"></b></i><strong id="oldText"></strong></div>
+<div class="stats"><span>New detector</span><i><b id="newBar"></b></i><strong id="newText"></strong></div>
+<p>We moved two separate runs from the same recording over one another. The test covered 684 mixes from 114 files by 42 recordists. The new method had examples from elsewhere in each file.</p>
+</article>
+<article>
+<h3>Does the first crow stop?</h3>
+<p>Four of five clearly marked early entries in the new duet set were followed by another call from A. In the earlier exchange set, just one of six was. The sets were selected differently.</p>
+<p>Across the larger stereo test, continuation was 58% after an early entry and 54% without one yet. The estimated difference could plausibly range from 6 points lower to 15 higher. We still can’t say whether one bird makes another stop.</p>
+</article>
+</section>
+<details><summary>How to read the two rows</summary>
+<p>The spectrogram shows time from left to right and frequency from bottom to top. Its colors encode the relative energy in the two stereo channels. The colored rows underneath mark the starts attributed to each sound. A dashed line repeats the last A interval heard before B entered.</p>
+<p>The first eight examples are natural recordings. The two rows are visual readings by one AI assistant, with uncertain identities. In the earlier examples only B’s first start is shown. The next three are constructed from separate excerpts, so the rows show the original input timing. The last example shows a detector error.</p>
+<p>Timing tones are synthetic markers. A has a lower pitch and B a higher one. They do not imitate crow calls. The spectrogram always shows the complete mix. The views of A and B alone are available only for controlled mixtures.</p>
+</details>
+<details><summary>How the comparison works</summary>
+<p>For an early entry, the first sound must have started at least twice. The second must enter at least 100 ms after the latest A start and at least 100 ms before A’s predicted next beat. We checked for another A start within 1.2 seconds of that latest A.</p>
+<p>The larger test learned two stereo positions in one half of a file and measured calls in the other. It matched 141 entries within recordings from 34 held-out recordists, using similar pace, level and run position. Each contributor counts equally. An acoustic position may include echoes or a moving bird. These examples can’t establish the meaning of a call.</p>
+</details>
+<div class="footer">Local research guide &nbsp; · &nbsp; Experiments 0196–0212 &nbsp; · &nbsp; Audio excerpts trimmed and level adjusted. Controlled mixes and synthetic timing tones are labeled.</div>
+</main>
+<script>
+'use strict';
+const {tracks,metrics}=__PAYLOAD__;
+const $=id=>document.getElementById(id);
+const audio=$('audio'),pick=$('pick'),speed=$('speed');
+let index=0,current,mode='full',frame=0;
+const modes=['full','beats','a','b'];
+function draw(){
+ const s=audio.currentTime||0,len=current.duration/100;
+ const ratio=Math.min(1,s/len);
+ $('time').textContent=s.toFixed(2)+' / '+len.toFixed(2)+' s';
+ $('cursor').style.left=ratio*100+'%';
+ $('seek').value=Math.round(1000*ratio);
+ if(!audio.paused&&!audio.ended) frame=requestAnimationFrame(draw);
+}
+function explain(){
+ const mix=!!current.audio.a;
+ const notes={full:mix?'This mix combines separate excerpts. Switch to A or B alone to hear the inputs.':current.slug==='double'?'One waveform was placed at a fixed position. Both rows are detector output.':'The marks are visual estimates. Tap the spectrogram to jump to a call.',beats:'Synthetic tones mark the starts. A is lower and B is higher. The image shows the original mix.',a:'Only input A is audible. The picture and both rows still show the complete mix.',b:'Only input B is audible. The picture and both rows still show the complete mix.'};
+ $('modeNote').textContent=notes[mode];
+}
+function start(){audio.play().catch(e=>{if(e.name==='AbortError')return; $('error').hidden=false;$('error').textContent='Playback failed. Try opening this page in a browser.'})}
+function loadMode(name,auto=false){
+ if(!current.audio[name])return;
+ mode=name;
+ audio.pause();audio.src='data:audio/wav;base64,'+current.audio[mode];audio.load();audio.playbackRate=+speed.value;
+ for(const key of modes){$(key).hidden=!current.audio[key];$(key).setAttribute('aria-pressed',String(key===mode))}
+ $('full').textContent=current.audio.a?'Full mix':current.slug==='double'?'Control':'Recording';
+ $('error').hidden=true;explain();draw();
+ if(auto)start();
+}
+function load(n){
+ index=(n+tracks.length)%tracks.length;current=tracks[index];pick.value=current.slug;
+ $('counter').textContent=String(index+1).padStart(2,'0')+' / '+tracks.length;
+ $('category').textContent=current.kind+'   ·   '+current.group;
+ $('title').textContent=current.title;$('description').textContent=current.info;$('annotation').textContent=current.label;
+ $('spec').src='data:image/png;base64,'+current.spec;
+ for(const k of ['a','b']){
+   const row=$('lane'+k.toUpperCase());row.querySelectorAll('span').forEach(x=>x.remove());
+   for(const t of current[k]){const s=document.createElement('span');s.style.left=t/current.duration*100+'%';row.append(s)}
+   row.setAttribute('aria-label',k.toUpperCase()+' starts in milliseconds '+current[k].map(t=>t*10).join(', '));
+ }
+ const fake=current.slug==='double';
+ $('keyA').textContent=fake?'A · detector 1':'A · opener';$('keyB').textContent=fake?'B · detector 2':'B · second sound';
+ $('expected').hidden=$('forecastText').hidden=current.forecast===null;
+ if(current.forecast!==null){$('expected').style.left=current.forecast/current.duration*100+'%';$('forecastText').textContent='Forecast '+(current.forecast/100).toFixed(2)+' s'}
+ $('ticks').replaceChildren();$('grid').style.setProperty('--interval',10000/current.duration+'%');
+ for(let j=0;j<current.duration-10;j+=100){const s=document.createElement('span');s.style.left=j/current.duration*100+'%';s.textContent=j/100+'s';$('ticks').append(s)}
+ $('credit').textContent=current.author+'  ·  '+current.date;
+ $('origin').href='https://xeno-canto.org/'+current.ref;$('origin').textContent='XC'+current.ref+' ↗';$('license').href=current.license;
+ loadMode('full');
+}
+function show(){const n=tracks.findIndex(t=>t.slug===location.hash.slice(1));load(n<0?0:n)}
+function go(n){location.hash=tracks[(n+tracks.length)%tracks.length].slug}
+for(const [i,t] of tracks.entries()){pick.add(new Option((i+1)+'. '+t.title,t.slug))}
+for(const k of modes)$(k).onclick=()=>loadMode(k,true);
+$('previous').onclick=()=>go(index-1);$('next').onclick=()=>go(index+1);pick.onchange=()=>{location.hash=pick.value};
+$('seek').oninput=()=>{if(audio.readyState){audio.currentTime=+$('seek').value*current.duration/100000;cancelAnimationFrame(frame);draw()}};
+$('play').onclick=()=>{if(audio.paused)start();else audio.pause()};
+$('replay').onclick=()=>{audio.currentTime=0;start()};
+speed.onchange=()=>{audio.playbackRate=+speed.value};
+audio.onloadedmetadata=()=>{audio.playbackRate=+speed.value};
+audio.onplay=()=>{cancelAnimationFrame(frame);$('play').textContent='Ⅱ  Pause';draw()};
+audio.onpause=audio.onended=()=>{cancelAnimationFrame(frame);$('play').textContent='▶  Play';draw()};
+for(const [name,n] of [['old',metrics.blind],['new',metrics.outside]]){
+ $(name+'Bar').style.setProperty('--w',n+'%');$(name+'Text').textContent=n+'%';
+}
+window.addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>

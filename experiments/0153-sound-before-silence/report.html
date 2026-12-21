@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Is there a last-caw sound? · CrowGPT</title>
+<style>
+:root{--paper:#f6f4ed;--ink:#172e31;--soft:#516967;--rule:#cad6cf;--card:#fffefa;--a:#00695d;--b:#a03f20;--fill:#e8f0ec;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--paper:#131f20;--ink:#eef6f2;--soft:#b3c6bf;--rule:#415658;--card:#1d3031;--a:#71e4cb;--b:#ffad88;--fill:#294242;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+main{margin:auto;width:min(100%,1010px);padding:22px clamp(15px,4vw,45px) 48px}
+nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.tag{color:var(--a);font-weight:750;letter-spacing:.12em;font-size:12px;text-transform:uppercase}
+a{color:var(--a)}nav a,small,.note{font-size:13px;color:var(--soft)}
+h1,h2,h3{font:normal clamp(36px,5vw,55px)/1.09 Georgia,serif;letter-spacing:-.03em;margin:24px 0 14px}
+h2{font-size:clamp(26px,4vw,35px);margin:9px 0 12px}h3{font-size:25px;margin:0}
+p{max-width:78ch;margin:8px 0 16px}.lead{font-size:18px;color:var(--soft)}
+section{margin:26px 0 34px}button,select{background:var(--card);border:1px solid var(--rule);padding:8px 11px;max-width:100%;border-radius:7px;cursor:pointer;color:inherit;font:14px system-ui}
+button:hover,select:hover{border-color:var(--a)}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+figure{margin:0;padding:17px;border-radius:12px;border:1px solid var(--rule);background:var(--card)}
+figure small{display:block;font-variant-numeric:tabular-nums;margin:6px 0 12px}
+audio{width:100%;display:block;height:42px;margin-top:10px}
+#listen{border-top:1px solid var(--rule);padding-top:18px}#modes{margin:13px 0}#source{margin:14px 0}
+canvas{width:100%;height:90px;display:block;border-radius:5px;background:var(--fill)}
+.a{color:var(--a)}.b{color:var(--b)}
+.stats{padding:16px 18px;background:var(--fill);border-radius:11px}.big{font:36px Georgia,serif;color:var(--a)}
+#speed{margin-left:auto}summary{cursor:pointer;color:var(--a)}.key{color:var(--soft);font-size:14px;margin:12px 0}
+@media(max-width:640px){.columns{grid-template-columns:1fr;gap:10px}figure{padding:13px}#speed{margin-left:0}canvas{height:70px}audio{height:37px}button,select{padding:8px}}
+</style></head><body><main>
+<nav><span class="tag">CrowGPT / Field notes</span><div class="row"><a href="#findings">Results</a><a href="index.html" download="crow-endings.html" id="save">Save offline</a></div></nav>
+<header><h1>Is there a last-caw sound?</h1>
+<p class="lead">Two sequences can start at almost the same pace and end differently. Across these recordings, changes in tone gave us no reliable warning that the end was one caw away.</p>
+<small>16 December 2026 · Experiments 0153–0155 · American Crow and Hooded Crow</small></header>
+<section id="listen">
+<div class="row"><select id="target" aria-label="Which ending"><option value="1">One caw ahead</option><option value="0">Ending now</option></select>
+<button id="prev" aria-label="Previous recording">←</button><span id="count"></span><button id="next" aria-label="Next recording">→</button><button aria-pressed="false" id="speed">Half speed</button></div>
+<h2 id="question"></h2><p id="how"></p>
+<div id="modes" class="row"><button>120 ms into caw 3</button><button>Through caw 3</button><button>Hear what follows</button></div>
+<div class="columns" id="panels"></div>
+<p class="key"><b class="a">Teal</b> shows the first three caws. <b class="b">Orange</b> shows what followed. Each pair shares a recording, volume adjustment and time scale.</p>
+<p class="note" id="source"></p>
+<details><summary>How the examples were chosen</summary>
+<p>Every corresponding onset interval differs by at most 50 ms. Both sequences have regular intervals, similar spectra between neighboring notes, a strong species detection and at least 1.7 seconds of quiet on either side. These ten examples use ten different recordists, chosen by a fixed ordering independent of predictions. A shared file can contain several birds.</p>
+<p>The short view plays the first two notes and cuts the third after 120 milliseconds. The early model took only the first 120 milliseconds of each. Context plays up to six notes. Labels give the full detected counts. The excerpts have edge fades and 100 milliseconds of padding on each side.</p></details></section>
+<section id="findings"><div class="tag">01 / Matched by rhythm</div><h2>Which sequence ends sooner?</h2>
+<p>We compared sequences at the same call number in the same recording, allowing at most 50 milliseconds of difference in each interval. We used the sound up through the current caw to rank which sequence would end sooner. Chance is 50%.</p>
+<div class="columns"><div class="stats"><div class="big">50.8%</div><b>One caw ahead</b><br>751 comparisons across 116 recordists. The 95% interval was 43.8–57.9%.</div>
+<div class="stats"><div class="big">54.1%</div><b>Ending now</b><br>1,130 comparisons across 146 recordists. The 95% interval was 47.7–60.5%.</div></div>
+<p class="note">The estimates give equal weight to recordists after averaging within files and call positions. Comparisons can share calls. The model uses rhythm, duration, loudness and frequency content. The matched analysis was exploratory.</p></section>
+<section><div class="tag">02 / A clue worth checking</div><h2>A steady pattern before a pause</h2>
+<p>In a separate analysis of 46,483 sound pulses, the shape of the first 120 milliseconds of loudness helped slightly. A pause was more common when the shape resembled the two preceding pulses. Variation across the entire group could explain much of that pattern.</p>
+<p>With the stricter sequence selection this pattern weakened. A detector can also pick up other birds, movement or background noise. A pause here means no new pulse detected within 1.3 seconds of the current onset.</p></section>
+<section><div class="tag">03 / The named pair</div><h2>Back to Half Dome and Necklace</h2>
+<p>We tested predictions on dates left out of training. Across 528 decisions, rhythm, bird and position got 376 right. Including the first 120 ms of sound got 375 right. In the exchange where Necklace joined before the fifth caw, the sound model still favored stopping after the fourth.</p>
+<p class="note">These tests measure what a model can infer from recordings. A listener could use other cues, including the caller’s movements or a shared event. Nothing here establishes what either bird expected.</p></section>
+</main><script>
+const clips=/*clips*/[],el=id=>document.getElementById(id);
+let page=0,mode=1,speed=1,active=[];
+const modes=['early','whole','context'];
+if(location.protocol==='file:')el('save').remove();
+function draw(can,c,range,limit,at){
+ const ctx=can.getContext('2d'),style=getComputedStyle(document.body),x=t=>can.width*t/range;
+ ctx.clearRect(0,0,can.width,can.height);
+ c.wave.forEach((v,i)=>{
+ const ms=i*c.end.at(-1)/c.wave.length;if(ms>=limit)return;
+ ctx.fillStyle=style.getPropertyValue(ms<c.end[2]?'--a':'--b');ctx.fillRect(x(ms),90-v,Math.max(1,x(c.end.at(-1)/480)+.6),2*v);
+ });
+ if(at>0){ctx.fillStyle=style.getPropertyValue('--ink');ctx.fillRect(x(at),0,3,180)}
+}
+function panel(c,range){
+ const fig=document.createElement('figure'),label=document.createElement('h3'),note=document.createElement('small'),can=document.createElement('canvas'),a=document.createElement('audio');
+ label.textContent=c.n+' caws in total';note.textContent='Start intervals of '+c.start[1]+' and '+(c.start[2]-c.start[1])+' ms';
+ can.width=960;can.height=180;can.setAttribute('aria-label','Amplitude over time');
+ const limit=[c.start[2]+120,c.end[2],c.end.at(-1)][mode];draw(can,c,range,limit,0);
+ a.controls=true;a.preload='metadata';a.src='data:audio/wav;base64,'+c.files[modes[mode]];a.defaultPlaybackRate=speed;a.playbackRate=speed;
+ a.onplay=()=>active.forEach(o=>{if(o!==a)o.pause()});
+ a.ontimeupdate=()=>draw(can,c,range,limit,a.ended?0:Math.min(limit,a.currentTime*1000-100));
+ active.push(a);fig.append(label,note,can,a);return fig;
+}
+function render(){
+ active.forEach(a=>a.pause());active=[];
+ const lead=Number(el('target').value),list=clips.filter(s=>s.lead===lead);
+ page=(page+list.length)%list.length;const pair=list[page];el('count').textContent=(page+1)+' of '+list.length;
+ el('question').textContent=lead?'Will the fourth caw be the last?':'Will there be a fourth caw?';
+ el('how').textContent=lead?'Both sequences reach four caws. Listen through the third, then play the rest to hear how their paths diverge.':'One sequence ends after three caws. Compare how the third sounds when another caw follows.';
+ Array.from(el('modes').children).forEach((b,j)=>{b.setAttribute('aria-pressed',String(j===mode));b.onclick=()=>{mode=j;render()}});
+ const range=Math.max(...pair.clips.map(c=>[c.start[2]+120,c.end[2],c.end.at(-1)][mode]));
+ el('panels').replaceChildren(...pair.clips.map(c=>panel(c,range)));
+ const ref=document.createElement('a'),lic=document.createElement('a');
+ ref.href='https://xeno-canto.org/'+pair.ref;ref.textContent='Xeno-canto '+pair.ref;
+ lic.href=pair.lic;lic.textContent=pair.lic.replace('https://creativecommons.org/licenses/','CC ');
+ el('source').replaceChildren(ref,' · '+pair.by+' · ',lic);
+}
+el('prev').onclick=()=>{page--;render()};el('next').onclick=()=>{page++;render()};
+el('target').onchange=()=>{page=0;render()};
+el('speed').onclick=()=>{speed=speed===1?.5:1;active.forEach(a=>{a.defaultPlaybackRate=speed;a.playbackRate=speed});el('speed').setAttribute('aria-pressed',String(speed===.5))};
+render();
+</script></body></html>

@@ -1,0 +1,90 @@
+{
+  "gap0_limit9999": {
+    "all": {
+      "date_pairs": 9,
+      "comparisons": 9,
+      "accuracy": {
+        "spectrum": 0.8888888888888888,
+        "old": 0.7777777777777778,
+        "background": 0.7777777777777778,
+        "count": 0.6111111111111112
+      }
+    },
+    "count": {
+      "date_pairs": 3,
+      "comparisons": 3,
+      "accuracy": {
+        "spectrum": 1.0,
+        "old": 0.6666666666666666,
+        "background": 0.6666666666666666,
+        "count": 0.5
+      }
+    }
+  },
+  "gap0_limit365": {
+    "all": {
+      "date_pairs": 9,
+      "comparisons": 9,
+      "accuracy": {
+        "spectrum": 0.8888888888888888,
+        "old": 0.7777777777777778,
+        "background": 0.7777777777777778,
+        "count": 0.5
+      }
+    },
+    "count": {
+      "date_pairs": 3,
+      "comparisons": 3,
+      "accuracy": {
+        "spectrum": 1.0,
+        "old": 0.6666666666666666,
+        "background": 0.6666666666666666,
+        "count": 0.5
+      }
+    }
+  },
+  "gap14_limit9999": {
+    "all": {
+      "date_pairs": 125,
+      "comparisons": 136,
+      "accuracy": {
+        "spectrum": 0.864,
+        "old": 0.8053333333333332,
+        "background": 0.7546666666666667,
+        "count": 0.622
+      }
+    },
+    "count": {
+      "date_pairs": 31,
+      "comparisons": 33,
+      "accuracy": {
+        "spectrum": 0.8870967741935484,
+        "old": 0.6774193548387096,
+        "background": 0.6774193548387096,
+        "count": 0.5
+      }
+    }
+  },
+  "gap14_limit365": {
+    "all": {
+      "date_pairs": 120,
+      "comparisons": 131,
+      "accuracy": {
+        "spectrum": 0.7972222222222222,
+        "old": 0.8138888888888888,
+        "background": 0.7097222222222221,
+        "count": 0.56875
+      }
+    },
+    "count": {
+      "date_pairs": 29,
+      "comparisons": 31,
+      "accuracy": {
+        "spectrum": 0.8103448275862069,
+        "old": 0.6379310344827587,
+        "background": 0.7241379310344828,
+        "count": 0.5
+      }
+    }
+  }
+}
