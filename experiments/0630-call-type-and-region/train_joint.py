@@ -53,7 +53,7 @@ class JointTrainer(Trainer):
 def main():
     if CHECKPOINT.exists():
         raise FileExistsError(f"refusing to overwrite {CHECKPOINT}")
-    run = Run("0630 joint generator", ["setup", "train", "full validation"])
+    run = Run("0630 field joint generator", ["setup", "train", "full validation"])
     with run.stage("setup") as stage:
         split = checked_split()
         labels = json.loads((HERE / "labels.json").read_text())

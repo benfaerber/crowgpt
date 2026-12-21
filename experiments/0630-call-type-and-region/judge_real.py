@@ -13,12 +13,11 @@ from sklearn.preprocessing import StandardScaler
 
 from crowgpt.calltype import LABELS, human_labels, label_bouts
 from crowgpt.progress import Run
-from joint import (BASE, BOUTS, FEATURES, HERE, SPLIT, TYPES, WORK,
+from joint import (BASE, BOUTS, FEATURES, HERE, SPLIT, TYPE_JUDGE, TYPES,
                    checked_split, digest, human_type, write)
 from prepare import BUFFER_KM, Catalogue, Exclusions, Recordings, reserve
 
 HUMAN = TYPES[:4]
-JUDGE = WORK / "type.joblib"
 
 
 def panel(index, split):
@@ -103,11 +102,11 @@ def main():
         four = balanced_accuracy_score(y, pred)
         print("OOF", caw, four)
     with run.stage("freeze") as stage:
-        joblib.dump(classifier().fit(x, y), JUDGE)
+        joblib.dump(classifier().fit(x, y), TYPE_JUDGE)
         report = {
             "split_sha256": digest(SPLIT), "region_judges_sha256": region["judges_sha256"],
             "labels_sha256": digest(LABELS), "features_sha256": digest(FEATURES),
-            "type_judge_sha256": digest(JUDGE), "type_order": HUMAN, "n": len(y),
+            "type_judge_sha256": digest(TYPE_JUDGE), "type_order": HUMAN, "n": len(y),
             "people": len(set(owners)), "human": dict(Counter(y.tolist())),
             "people_per_class": {t: len(set(owners[y == t])) for t in HUMAN},
             "folds": folds, "oof_confusion": confusion_matrix(y, pred, labels=HUMAN).tolist(),

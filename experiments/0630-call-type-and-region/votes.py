@@ -40,16 +40,16 @@ def predict(judges):
     from cawdex import head
     from calibrate import JUDGES, chances
     from hear_joint import load
-    from joint import HEAD, WORK
+    from joint import HEAD, TYPE_JUDGE
 
     labels = json.loads((HERE / "labels.json").read_text())
     assert digest(HEAD) == labels["head_sha256"]
     assert labels["features_sha256"] == judges["features_sha256"]
     assert labels["labels_sha256"] == judges["labels_sha256"]
     assert digest(JUDGES) == judges["region_judges_sha256"]
-    assert digest(WORK / "type.joblib") == judges["type_judge_sha256"]
+    assert digest(TYPE_JUDGE) == judges["type_judge_sha256"]
     region = joblib.load(JUDGES)
-    human = joblib.load(WORK / "type.joblib")
+    human = joblib.load(TYPE_JUDGE)
     raw = load()
     six = chances(region["six"], raw["voice"])
     return np.stack([

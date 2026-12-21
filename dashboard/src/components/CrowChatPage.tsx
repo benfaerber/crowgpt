@@ -48,7 +48,7 @@ const MODEL_LABEL: Record<string, string> = {
   crowgpt2: "CrowGPT2",
   "model-longctx-ct": "CrowGPT3 candidate (old)",
   "model-longctx-ct-b32": "CrowGPT3 candidate",
-  "model-calltype-region-0630": "Call type + region (experimental)",
+  "model-calltype-region-0630-field": "Call type + region (experimental)",
 };
 
 function modelLabel(name: string): string {

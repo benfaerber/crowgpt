@@ -1,4 +1,4 @@
-"""CPU only. Apply the shipped American Crow CawDex head to each segmented bout."""
+"""Fast pilot labeler. The definitive run uses field_labels.py and the same head."""
 
 import json
 import sys
@@ -12,7 +12,7 @@ from threadpoolctl import threadpool_limits
 
 from crowgpt.progress import Run
 from crowgpt.region import SPECIES, UNKNOWN
-from joint import BOUTS, FEATURES, HEAD, ROOT, TYPES, WORK, digest
+from joint import BOUTS, HEAD, PILOT_FEATURES, ROOT, TYPES, WORK, digest
 from hear import Listener
 
 sys.path.insert(0, str(ROOT / "pipelines" / "training"))  # the fitted heads module
@@ -99,10 +99,10 @@ def main():
         scores = model.predict_proba(x)
         assert scores.shape == (len(ids), len(TYPES) - 1) and np.isfinite(scores).all()
         names = single(scores)
-        with FEATURES.with_suffix(".tmp").open("wb") as handle:
+        with PILOT_FEATURES.with_suffix(".tmp").open("wb") as handle:
             np.savez(handle, ids=ids, x=x, crow=[p for _, p in values], scores=scores,
                      labels=names, index_hash=digest(index), head_hash=digest(HEAD))
-        FEATURES.with_suffix(".tmp").replace(FEATURES)
+        PILOT_FEATURES.with_suffix(".tmp").replace(PILOT_FEATURES)
         stage.say(str(dict(zip(*np.unique(names, return_counts=True)))))
 
 

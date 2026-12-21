@@ -1,6 +1,7 @@
 """CPU only. Isolate calls, listen to gaps and embed the complete bout blind."""
 
 import argparse
+import contextlib
 import sys
 from concurrent.futures import ProcessPoolExecutor
 
@@ -8,7 +9,7 @@ import numpy as np
 from threadpoolctl import threadpool_limits
 
 from crowgpt.progress import Run
-from cawdex import features
+import check_teacher as field
 from grid import BATCH, DRAWS, EMBEDDED, TOTAL, batches, ledger, verify
 from hear import Listener
 from joint import digest
@@ -19,12 +20,27 @@ LISTENER = None
 def init():
     global LISTENER
     threadpool_limits(limits=1)
+    field.init()
     LISTENER = Listener()
+
+
+def whole_bout(sound):
+    """Use the field filters and pooled windows on generated PCM16 too."""
+    if not len(sound):
+        return np.full(1024, np.nan), np.nan
+    pcm = np.clip(np.rint(sound * 32768), -32768, 32767).astype("<i2")
+    clip = field.recording(pcm)
+    with contextlib.redirect_stdout(field.BIRDNET.DEVNULL):
+        clip.read_audio_data()
+    # The same forward pass also gives the detector score, without a second
+    # inference or selecting bouts by detector confidence.
+    results = [LISTENER.embedder._forward(np.asarray(frame, dtype="f4")) for frame in clip.chunks]
+    return field.TEACHER.pool([x for x, _ in results]), max(p for _, p in results)
 
 
 def measure(sound):
     individual = LISTENER.hear(sound)
-    whole, bird = features(sound, LISTENER.embedder)
+    whole, bird = whole_bout(sound)
     return (*individual, whole, bird)
 
 

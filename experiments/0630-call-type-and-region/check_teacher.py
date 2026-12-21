@@ -12,7 +12,7 @@ from threadpoolctl import threadpool_limits
 from crowgpt.progress import Run
 from crowgpt.region import SPECIES, Regions
 from cawdex import single
-from joint import BOUTS, FEATURES, HEAD, HERE, PLACES, ROOT, TYPES, digest, write
+from joint import BOUTS, HEAD, HERE, PILOT_FEATURES, PLACES, ROOT, TYPES, digest, write
 
 SHARD = BIRDNET = TEACHER = None
 
@@ -77,7 +77,7 @@ def main():
         assert "torch" not in sys.modules
         index = [json.loads(s) for s in (BOUTS / "index.jsonl").read_text().splitlines() if s]
         places = Regions.load(PLACES)
-        with np.load(FEATURES) as f:
+        with np.load(PILOT_FEATURES) as f:
             assert f["head_hash"] == digest(HEAD)
             assert f["index_hash"] == digest(BOUTS / "index.jsonl")
             use = np.array([places.assign(index[i]["recording_id"]) == "California" for i in f["ids"]])

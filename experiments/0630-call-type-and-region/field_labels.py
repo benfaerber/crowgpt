@@ -10,9 +10,7 @@ import check_teacher as field
 from cawdex import head, single
 from crowgpt.progress import Run
 from crowgpt.region import SPECIES, Regions
-from joint import BOUTS, HEAD, HERE, PLACES, TYPES, WORK, digest
-
-OUT = WORK / "cawdex-field.npz"
+from joint import BOUTS, FEATURES, HEAD, HERE, PILOT_FEATURES, PLACES, TYPES, digest
 
 
 def pooled(span):
@@ -20,8 +18,8 @@ def pooled(span):
 
 
 def main():
-    if OUT.exists():
-        raise FileExistsError(OUT)
+    if FEATURES.exists():
+        raise FileExistsError(FEATURES)
     run = Run("0630 CawDex field labels", ["index", "field audio", "labels"])
     with run.stage("index"):
         assert "torch" not in sys.modules
@@ -49,15 +47,15 @@ def main():
         labels = single(scores)
         places = Regions.load(PLACES)
         use = np.array([places.assign(rows[i]["recording_id"]) == "California" for i in ids])
-        with np.load(WORK / "cawdex.npz") as before:
+        with np.load(PILOT_FEATURES) as before:
             assert np.array_equal(ids, before["ids"])
             old = before["labels"]
             observed = field.compare(before["scores"], scores, old, labels, use)
         assert observed["batch_to_field"] == check["all"]["batch_to_field"]
-        with OUT.with_suffix(".tmp").open("wb") as handle:
+        with FEATURES.with_suffix(".tmp").open("wb") as handle:
             np.savez(handle, ids=ids, x=x, scores=scores, labels=labels,
                      index_hash=digest(index), head_hash=digest(HEAD))
-        OUT.with_suffix(".tmp").replace(OUT)
+        FEATURES.with_suffix(".tmp").replace(FEATURES)
         stage.say(f"{len(ids)} bouts, {(old == labels).sum()} unchanged")
         print(dict(zip(*np.unique(labels, return_counts=True))), flush=True)
 

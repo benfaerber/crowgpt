@@ -52,7 +52,7 @@ REGIONS = ("California", "Interior West", "Pacific Northwest", "Midwest", "South
 
 # Operator experiment. Omit the option on installations without these weights.
 # Its "rattle" and "flight call" labels differ from the old four buttons.
-JOINT_MODEL = "model-calltype-region-0630"
+JOINT_MODEL = "model-calltype-region-0630-field"
 JOINT_TYPES = ("alarm call", "begging", "rattle", "song", "flight call")
 JOINT_CHECKPOINT = PROJECT_ROOT.parent / "crowgpt" / "results" / JOINT_MODEL / "model.pt"
 
