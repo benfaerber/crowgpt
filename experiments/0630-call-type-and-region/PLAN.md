@@ -95,3 +95,23 @@ the judge, coverage and memorisation checks pass. Record nulls and
 inconclusive results. No per-type inference from a pooled win. No human
 quality or public release decision from these numbers. Any human grading
 goes through a listening pool.
+
+## Pre-sampling correction, 2026-12-20 20:09 Denver
+
+The fast labeler used the CawDex classifier but implemented its two
+300 Hz filters with SciPy, resampling with soxr and no PCM16 intermediate.
+Before generating anything, I checked all 3,923 real California bouts using
+the field path (ffmpeg filters, 48 kHz PCM16, BirdNET RecordingBuffer and
+the same CawDex head). The decision changed on 484, including 471 switches
+to or from unknown and 13 changes between named types. See the
+[cross-check](teacher_check.json).
+
+Keep the fast training run as an unsampled pilot. Use field rendering
+for the definitive training labels, the four-way human judge inputs
+and the teacher check on the generated whole bouts. Already segmented
+audio still bypasses species reselection. Zero-pad short first windows
+as before. Recheck the human judge before generation. Leave the frozen
+region judges and isolated-call and gap measurements alone. No other
+change to splits, training, sampling, thresholds or decisions. Only the
+field checkpoint will be sampled or offered to operator chat, irrespective
+of relative training losses. This choice preceded all generated results.
