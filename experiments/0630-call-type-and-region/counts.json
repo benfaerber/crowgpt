@@ -1,0 +1,483 @@
+{
+  "split_sha256": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5",
+  "inputs": {
+    "manifest.json": "da91e18befd9f1d8c267aedd187448996dbdaa524eabab1bb9a33b033a232e20",
+    "test.jsonl": "aca3a5d8481daebf7776b502054752953330e1e25a4c4895ab45fb314752d308",
+    "test.u16": "adf662c07df8163989b2197c58ff89d7355c46625f83cacf61e98f5791ede6fd",
+    "train.jsonl": "7239ce5704be9e86f3bf984bbe88d296666fc37894008d6f75de45e9edc90c8e",
+    "train.u16": "fcbcc0a345d11f04c9e68e43b653ba6b6a5548c610437c74552877e0738f296d",
+    "val.jsonl": "7ba8fada76846152ceea818097c79b064f589dc8aa2d7608f9cecafff8345947",
+    "val.u16": "a7a393e2b6e578baf40fe3cff791d8c3a5d62256b11012d13ac6b6cbb80db296"
+  },
+  "train": {
+    "streams_checked": 268184,
+    "crow_bouts": 46383,
+    "counts": {
+      "California": {
+        "alarm call": 1676,
+        "begging": 180,
+        "call": 36,
+        "song": 50,
+        "unknown": 1103
+      },
+      "Interior West": {
+        "alarm call": 1310,
+        "begging": 92,
+        "call": 9,
+        "song": 90,
+        "unknown": 924
+      },
+      "Pacific Northwest": {
+        "alarm call": 1749,
+        "begging": 689,
+        "call": 36,
+        "song": 135,
+        "unknown": 1489
+      },
+      "Midwest": {
+        "alarm call": 2803,
+        "begging": 60,
+        "call": 25,
+        "song": 32,
+        "unknown": 1448
+      },
+      "South": {
+        "alarm call": 4813,
+        "begging": 171,
+        "call": 18,
+        "song": 133,
+        "unknown": 3403
+      },
+      "Northeast": {
+        "alarm call": 7373,
+        "begging": 303,
+        "call": 82,
+        "song": 143,
+        "unknown": 4844
+      },
+      "unknown": {
+        "alarm call": 1725,
+        "begging": 2737,
+        "call": 43,
+        "song": 1149,
+        "unknown": 5510
+      }
+    },
+    "at_pinned_mic": {
+      "California": {
+        "alarm call": 113,
+        "begging": 13,
+        "call": 7,
+        "song": 1,
+        "unknown": 66
+      },
+      "Interior West": {
+        "alarm call": 67,
+        "begging": 2,
+        "call": 0,
+        "song": 2,
+        "unknown": 64
+      },
+      "Pacific Northwest": {
+        "alarm call": 99,
+        "begging": 53,
+        "call": 0,
+        "song": 15,
+        "unknown": 114
+      },
+      "Midwest": {
+        "alarm call": 307,
+        "begging": 0,
+        "call": 1,
+        "song": 3,
+        "unknown": 99
+      },
+      "South": {
+        "alarm call": 283,
+        "begging": 0,
+        "call": 0,
+        "song": 4,
+        "unknown": 178
+      },
+      "Northeast": {
+        "alarm call": 555,
+        "begging": 47,
+        "call": 4,
+        "song": 11,
+        "unknown": 213
+      },
+      "unknown": {
+        "alarm call": 132,
+        "begging": 89,
+        "call": 1,
+        "song": 189,
+        "unknown": 238
+      }
+    },
+    "groups": {
+      "California": {
+        "alarm call": 588,
+        "begging": 81,
+        "call": 23,
+        "song": 40,
+        "unknown": 534
+      },
+      "Interior West": {
+        "alarm call": 433,
+        "begging": 44,
+        "call": 8,
+        "song": 45,
+        "unknown": 421
+      },
+      "Pacific Northwest": {
+        "alarm call": 505,
+        "begging": 200,
+        "call": 20,
+        "song": 76,
+        "unknown": 582
+      },
+      "Midwest": {
+        "alarm call": 836,
+        "begging": 28,
+        "call": 13,
+        "song": 22,
+        "unknown": 706
+      },
+      "South": {
+        "alarm call": 1817,
+        "begging": 63,
+        "call": 15,
+        "song": 89,
+        "unknown": 1757
+      },
+      "Northeast": {
+        "alarm call": 2508,
+        "begging": 124,
+        "call": 47,
+        "song": 95,
+        "unknown": 2141
+      },
+      "unknown": {
+        "alarm call": 309,
+        "begging": 423,
+        "call": 22,
+        "song": 232,
+        "unknown": 642
+      }
+    }
+  },
+  "val": {
+    "streams_checked": 12666,
+    "crow_bouts": 4173,
+    "counts": {
+      "California": {
+        "alarm call": 114,
+        "begging": 9,
+        "call": 1,
+        "song": 5,
+        "unknown": 95
+      },
+      "Interior West": {
+        "alarm call": 167,
+        "begging": 2,
+        "call": 2,
+        "song": 10,
+        "unknown": 86
+      },
+      "Pacific Northwest": {
+        "alarm call": 148,
+        "begging": 44,
+        "call": 4,
+        "song": 8,
+        "unknown": 112
+      },
+      "Midwest": {
+        "alarm call": 318,
+        "begging": 8,
+        "call": 3,
+        "song": 0,
+        "unknown": 272
+      },
+      "South": {
+        "alarm call": 427,
+        "begging": 26,
+        "call": 3,
+        "song": 10,
+        "unknown": 313
+      },
+      "Northeast": {
+        "alarm call": 560,
+        "begging": 37,
+        "call": 16,
+        "song": 11,
+        "unknown": 428
+      },
+      "unknown": {
+        "alarm call": 118,
+        "begging": 254,
+        "call": 11,
+        "song": 61,
+        "unknown": 490
+      }
+    },
+    "at_pinned_mic": {
+      "California": {
+        "alarm call": 10,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 9
+      },
+      "Interior West": {
+        "alarm call": 3,
+        "begging": 0,
+        "call": 0,
+        "song": 5,
+        "unknown": 1
+      },
+      "Pacific Northwest": {
+        "alarm call": 4,
+        "begging": 3,
+        "call": 0,
+        "song": 1,
+        "unknown": 9
+      },
+      "Midwest": {
+        "alarm call": 29,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 8
+      },
+      "South": {
+        "alarm call": 27,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 6
+      },
+      "Northeast": {
+        "alarm call": 26,
+        "begging": 0,
+        "call": 5,
+        "song": 0,
+        "unknown": 11
+      },
+      "unknown": {
+        "alarm call": 0,
+        "begging": 0,
+        "call": 0,
+        "song": 1,
+        "unknown": 0
+      }
+    },
+    "groups": {
+      "California": {
+        "alarm call": 54,
+        "begging": 8,
+        "call": 1,
+        "song": 4,
+        "unknown": 42
+      },
+      "Interior West": {
+        "alarm call": 52,
+        "begging": 1,
+        "call": 2,
+        "song": 6,
+        "unknown": 40
+      },
+      "Pacific Northwest": {
+        "alarm call": 43,
+        "begging": 21,
+        "call": 3,
+        "song": 6,
+        "unknown": 53
+      },
+      "Midwest": {
+        "alarm call": 88,
+        "begging": 5,
+        "call": 3,
+        "song": 0,
+        "unknown": 86
+      },
+      "South": {
+        "alarm call": 155,
+        "begging": 11,
+        "call": 2,
+        "song": 8,
+        "unknown": 136
+      },
+      "Northeast": {
+        "alarm call": 213,
+        "begging": 13,
+        "call": 5,
+        "song": 9,
+        "unknown": 208
+      },
+      "unknown": {
+        "alarm call": 32,
+        "begging": 39,
+        "call": 5,
+        "song": 21,
+        "unknown": 64
+      }
+    }
+  },
+  "test": {
+    "streams_checked": 13745,
+    "crow_bouts": 4574,
+    "counts": {
+      "California": {
+        "alarm call": 67,
+        "begging": 8,
+        "call": 1,
+        "song": 0,
+        "unknown": 58
+      },
+      "Interior West": {
+        "alarm call": 117,
+        "begging": 2,
+        "call": 4,
+        "song": 9,
+        "unknown": 100
+      },
+      "Pacific Northwest": {
+        "alarm call": 97,
+        "begging": 67,
+        "call": 0,
+        "song": 24,
+        "unknown": 118
+      },
+      "Midwest": {
+        "alarm call": 265,
+        "begging": 7,
+        "call": 2,
+        "song": 3,
+        "unknown": 122
+      },
+      "South": {
+        "alarm call": 509,
+        "begging": 10,
+        "call": 1,
+        "song": 21,
+        "unknown": 355
+      },
+      "Northeast": {
+        "alarm call": 725,
+        "begging": 17,
+        "call": 14,
+        "song": 26,
+        "unknown": 397
+      },
+      "unknown": {
+        "alarm call": 143,
+        "begging": 418,
+        "call": 0,
+        "song": 106,
+        "unknown": 761
+      }
+    },
+    "at_pinned_mic": {
+      "California": {
+        "alarm call": 7,
+        "begging": 2,
+        "call": 0,
+        "song": 0,
+        "unknown": 6
+      },
+      "Interior West": {
+        "alarm call": 7,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 10
+      },
+      "Pacific Northwest": {
+        "alarm call": 16,
+        "begging": 8,
+        "call": 0,
+        "song": 0,
+        "unknown": 8
+      },
+      "Midwest": {
+        "alarm call": 26,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 18
+      },
+      "South": {
+        "alarm call": 19,
+        "begging": 0,
+        "call": 0,
+        "song": 1,
+        "unknown": 9
+      },
+      "Northeast": {
+        "alarm call": 58,
+        "begging": 0,
+        "call": 0,
+        "song": 0,
+        "unknown": 29
+      },
+      "unknown": {
+        "alarm call": 1,
+        "begging": 53,
+        "call": 0,
+        "song": 1,
+        "unknown": 13
+      }
+    },
+    "groups": {
+      "California": {
+        "alarm call": 39,
+        "begging": 2,
+        "call": 1,
+        "song": 0,
+        "unknown": 32
+      },
+      "Interior West": {
+        "alarm call": 46,
+        "begging": 2,
+        "call": 3,
+        "song": 4,
+        "unknown": 41
+      },
+      "Pacific Northwest": {
+        "alarm call": 30,
+        "begging": 18,
+        "call": 0,
+        "song": 12,
+        "unknown": 48
+      },
+      "Midwest": {
+        "alarm call": 77,
+        "begging": 4,
+        "call": 1,
+        "song": 3,
+        "unknown": 57
+      },
+      "South": {
+        "alarm call": 180,
+        "begging": 3,
+        "call": 1,
+        "song": 12,
+        "unknown": 175
+      },
+      "Northeast": {
+        "alarm call": 238,
+        "begging": 13,
+        "call": 9,
+        "song": 16,
+        "unknown": 206
+      },
+      "unknown": {
+        "alarm call": 30,
+        "begging": 47,
+        "call": 0,
+        "song": 27,
+        "unknown": 62
+      }
+    }
+  }
+}

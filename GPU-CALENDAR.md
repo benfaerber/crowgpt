@@ -21,6 +21,8 @@ reason and lost nothing by it.
 
 ## Booked
 
+- **2026-12-20 19:35 → 2026-12-21 04:30 (America/Denver)** — **Experiment 0630 call type and region**. Green Jay for Ben. Train a separate experimental generator and sample matched requests. Full card.
+
 - ~~**2026-12-19 20:10 → 2026-12-20 06:15 (America/Denver)** — **Experiment 0625 region token replication**. Green Jay for Ben. Fresh 57,344 matched draws to test the first run's insufficient coverage, full card.~~ Released 2026-12-20 04:50 after all 896 batches finished.
 
 - ~~**2026-12-19 16:45 → 2026-12-20 05:00 (America/Denver)** — **Experiment 0625 region token**. Green Jay for Ben. CrowGPT training and matched sampling, full card.~~ Released 2026-12-19 20:04 after training and 14,336 matched draws through both decoder settings.
