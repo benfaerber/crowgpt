@@ -81,14 +81,15 @@ def microphones():
     return ChannelBuckets(centroids=np.zeros((3, 2)), mapping={"a": "channel-002"})
 
 
-def test_cli_trains_and_pins_both_recording_properties(tmp_path, monkeypatch):
+@pytest.mark.parametrize("place,call", [("Interior West", None), ("California", "alarm call")])
+def test_cli_trains_and_pins_both_recording_properties(tmp_path, monkeypatch, place, call):
     from crowgpt.cli import main
 
     monkeypatch.setenv("PROGRESS_DIR", str(tmp_path / "progress"))
     monkeypatch.setenv("CROWGPT_ALLOW_CPU", "1")
     monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
-    token_files(tmp_path, (), N_UNIT_BUCKETS)
-    places = Regions({"a": "Interior West"}).save(tmp_path / "regions.json")
+    token_files(tmp_path, (call, UNKNOWN) if call else (), N_UNIT_BUCKETS)
+    places = Regions({"a": place}).save(tmp_path / "regions.json")
     mics = microphones().save(tmp_path / "channels.json")
     model = tmp_path / "model"
     main(["train", "--token-dir", str(tmp_path), "--out", str(model),
@@ -104,22 +105,28 @@ def test_cli_trains_and_pins_both_recording_properties(tmp_path, monkeypatch):
 
     def audio(self, species, **kwargs):
         assert species == SPECIES
-        assert kwargs == dict(channel="channel-002", region="Interior West",
+        assert kwargs == dict(channel="channel-002", region=place, call_type=call,
                               seed=625, temperature=1.1, max_frames=460)
-        prefix = self._prefix(species, channel=kwargs["channel"], region=kwargs["region"])
-        assert len(prefix.written) == 3 and prefix.stated_len == 5
+        prefix = self._prefix(species, kwargs["call_type"], kwargs["channel"], kwargs["region"])
+        assert len(prefix.written) == 3 + bool(call) and prefix.stated_len == 5 + bool(call)
+        assert prefix.written[-1] == self.vocabulary.region_token(place)
+        if call:
+            assert prefix.written[1] == self.vocabulary.calltype_token(call)
         return np.ones(320, dtype=np.float32)
 
     monkeypatch.setattr("crowgpt.sample.codec_from_manifest", decoder)
     monkeypatch.setattr(Sampler, "audio", audio)
     out = tmp_path / "clips"
     main(["sample", "--checkpoint", str(model / "model.pt"), "--out", str(out),
-          "--channel", "channel-002", "--region", "Interior West", "--seed", "625",
+          "--channel", "channel-002", "--region", place, "--seed", "625",
+          *(["--call-type", call] if call else []),
           "--decoder-state", "finetuned", "--temperature", "1.1", "--max-frames", "460",
           "-n", "1"])
     assert [p.name for p in out.glob("*.wav")] == ["american-crow-00.wav"]
     entry, = json.loads((out / "samples.json").read_text())
-    assert (entry["region"], entry["channel"], entry["seed"]) == ("Interior West", "channel-002", 625)
+    assert (entry["region"], entry["channel"], entry["seed"]) == (place, "channel-002", 625)
+    assert entry.get("call_type") == call
+    assert ("call_type" in entry) == bool(call)
 
 
 def test_a_distinct_channel_fallback_gets_its_own_token(tmp_path):
@@ -170,6 +177,8 @@ def test_all_prefix_combinations(tmp_path, calls, units, with_channel, with_regi
         for pos, (a, b) in enumerate(vocab.prefix_slots()):
             assert mask[pos].nonzero().flatten().tolist() == list(range(a, b))
     assert np.array_equal(before, disk.stream)
+    with pytest.raises(ValueError, match="unknown call type" if calls else "no call type"):
+        sampler._prefix(SPECIES, call_type="unsupported")
     short = Batcher(disk, 1, len(batcher.sequence(0)) - 1, "cpu",
                     vocabulary=vocab, channels=channels, regions=places)
     assert short.usable == [0]

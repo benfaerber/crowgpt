@@ -122,6 +122,8 @@ class Vocabulary:
     def calltype_token(self, name):
         if not self.call_types:
             raise ValueError("this vocabulary has no call types")
+        if name not in self.call_types:
+            raise ValueError(f"unknown call type {name!r}, choose from {self.call_types}")
         return self.calltype_base + self.call_types.index(name)
 
     def channel_token(self, name):

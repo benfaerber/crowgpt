@@ -377,13 +377,15 @@ def sample(args):
     from crowgpt.region import SPECIES
     from crowgpt.sample import Sampler, write_samples
 
-    species = args.species or (SPECIES if args.region is not None else None)
+    targeted = args.region is not None or args.call_type is not None
+    species = args.species or (SPECIES if targeted else None)
     run = Run(f"SAMPLE {args.checkpoint.parent.name}", ["generate"])
     with run.stage("generate") as stage:
         sampler = Sampler(args.checkpoint, token_dir=TOKENS, decoder_state=args.decoder_state)
         written = write_samples(
             sampler, args.out, per_species=args.n, temperature=args.temperature,
-            species=species, channel=args.channel, region=args.region, seed=args.seed,
+            species=species, channel=args.channel, region=args.region,
+            call_type=args.call_type, seed=args.seed,
             max_frames=args.max_frames, on_progress=stage.update,
         )
     print(f"wrote {len(written)} samples to {args.out}")
@@ -1022,7 +1024,8 @@ def main(argv=None):
     p.add_argument("-n", type=int, default=8, help="per species")
     p.add_argument("--checkpoint", type=Path, default=RESULTS / "model" / "model.pt")
     p.add_argument("--out", type=Path, default=RESULTS / "samples")
-    p.add_argument("--species", help="one species (defaults to american-crow with --region)")
+    p.add_argument("--species", help="one species (defaults to american-crow with --region or --call-type)")
+    p.add_argument("--call-type", help="checkpoint label, e.g. 'alarm call' for a caw (default unknown)")
     p.add_argument("--region", help="region name, e.g. 'Interior West' (default unknown)")
     p.add_argument("--channel", help="pin a microphone bucket, e.g. channel-003")
     p.add_argument("--decoder-state", help="finetuned or a decoder checkpoint path")

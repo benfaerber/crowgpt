@@ -166,7 +166,9 @@ class Sampler:
         """
         written = [self.vocabulary.species_token(species)]
         if self.vocabulary.call_types:
-            written.append(self.vocabulary.calltype_token(call_type or "unknown"))
+            written.append(self.vocabulary.calltype_token(UNKNOWN if call_type is None else call_type))
+        elif call_type is not None:
+            raise ValueError("this checkpoint has no call type token")
         if self.vocabulary.channels:
             written.append(self.vocabulary.channel_token(
                 channel or self.vocabulary.channels[0]))
@@ -538,8 +540,9 @@ def write_samples(sampler, out_dir, per_species=8, sample_rate=24000,
             path = out_dir / f"{slug}-{i:02d}.wav"
             sf.write(str(path), samples, sample_rate, subtype="PCM_16")
             info = {"path": str(path), "species": slug, "dur_sec": round(samples.size / sample_rate, 3)}
-            if kwargs.get("region") is not None:
-                info.update(seed=draw_seed, region=kwargs["region"])
+            controls = {k: kwargs[k] for k in ("region", "call_type") if kwargs.get(k) is not None}
+            if controls:
+                info.update(seed=draw_seed, **controls)
                 if sampler.vocabulary.channels:
                     info["channel"] = kwargs.get("channel") or sampler.vocabulary.channels[0]
             written.append(info)
