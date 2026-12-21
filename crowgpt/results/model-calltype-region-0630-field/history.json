@@ -1,0 +1,425 @@
+{
+  "best_val": 4.7424135307827155,
+  "history": [
+    {
+      "step": 1000,
+      "train": 6.0646,
+      "val": 5.9995,
+      "gap": -0.0651,
+      "train_minibatch": 5.1277
+    },
+    {
+      "step": 2000,
+      "train": 5.8777,
+      "val": 5.8085,
+      "gap": -0.0692,
+      "train_minibatch": 5.8732
+    },
+    {
+      "step": 3000,
+      "train": 5.7466,
+      "val": 5.6836,
+      "gap": -0.063,
+      "train_minibatch": 5.8371
+    },
+    {
+      "step": 4000,
+      "train": 5.648,
+      "val": 5.5818,
+      "gap": -0.0662,
+      "train_minibatch": 4.5804
+    },
+    {
+      "step": 5000,
+      "train": 5.5686,
+      "val": 5.4967,
+      "gap": -0.0718,
+      "train_minibatch": 5.5913
+    },
+    {
+      "step": 6000,
+      "train": 5.5004,
+      "val": 5.4276,
+      "gap": -0.0727,
+      "train_minibatch": 5.4868
+    },
+    {
+      "step": 7000,
+      "train": 5.4188,
+      "val": 5.3392,
+      "gap": -0.0797,
+      "train_minibatch": 5.4231
+    },
+    {
+      "step": 8000,
+      "train": 5.3538,
+      "val": 5.2736,
+      "gap": -0.0803,
+      "train_minibatch": 4.9993
+    },
+    {
+      "step": 9000,
+      "train": 5.3071,
+      "val": 5.2223,
+      "gap": -0.0849,
+      "train_minibatch": 5.3556
+    },
+    {
+      "step": 10000,
+      "train": 5.2747,
+      "val": 5.1913,
+      "gap": -0.0834,
+      "train_minibatch": 4.6886
+    },
+    {
+      "step": 11000,
+      "train": 5.2326,
+      "val": 5.1519,
+      "gap": -0.0807,
+      "train_minibatch": 4.3845
+    },
+    {
+      "step": 12000,
+      "train": 5.2137,
+      "val": 5.1286,
+      "gap": -0.0852,
+      "train_minibatch": 5.2023
+    },
+    {
+      "step": 13000,
+      "train": 5.194,
+      "val": 5.1055,
+      "gap": -0.0885,
+      "train_minibatch": 5.3574
+    },
+    {
+      "step": 14000,
+      "train": 5.17,
+      "val": 5.0827,
+      "gap": -0.0873,
+      "train_minibatch": 5.3479
+    },
+    {
+      "step": 15000,
+      "train": 5.1539,
+      "val": 5.0697,
+      "gap": -0.0842,
+      "train_minibatch": 4.428
+    },
+    {
+      "step": 16000,
+      "train": 5.1287,
+      "val": 5.0438,
+      "gap": -0.0849,
+      "train_minibatch": 4.1464
+    },
+    {
+      "step": 17000,
+      "train": 5.1265,
+      "val": 5.0373,
+      "gap": -0.0892,
+      "train_minibatch": 4.9762
+    },
+    {
+      "step": 18000,
+      "train": 5.108,
+      "val": 5.0254,
+      "gap": -0.0826,
+      "train_minibatch": 4.1923
+    },
+    {
+      "step": 19000,
+      "train": 5.0997,
+      "val": 5.0128,
+      "gap": -0.087,
+      "train_minibatch": 5.086
+    },
+    {
+      "step": 20000,
+      "train": 5.0862,
+      "val": 4.9991,
+      "gap": -0.0871,
+      "train_minibatch": 4.615
+    },
+    {
+      "step": 21000,
+      "train": 5.0758,
+      "val": 4.9897,
+      "gap": -0.086,
+      "train_minibatch": 4.9905
+    },
+    {
+      "step": 22000,
+      "train": 5.0629,
+      "val": 4.9758,
+      "gap": -0.0871,
+      "train_minibatch": 5.1098
+    },
+    {
+      "step": 23000,
+      "train": 5.0583,
+      "val": 4.9694,
+      "gap": -0.0888,
+      "train_minibatch": 4.8564
+    },
+    {
+      "step": 24000,
+      "train": 5.0446,
+      "val": 4.9596,
+      "gap": -0.0851,
+      "train_minibatch": 4.8452
+    },
+    {
+      "step": 25000,
+      "train": 5.0327,
+      "val": 4.9466,
+      "gap": -0.0861,
+      "train_minibatch": 4.8931
+    },
+    {
+      "step": 26000,
+      "train": 5.0285,
+      "val": 4.9423,
+      "gap": -0.0862,
+      "train_minibatch": 5.1508
+    },
+    {
+      "step": 27000,
+      "train": 5.0134,
+      "val": 4.9279,
+      "gap": -0.0855,
+      "train_minibatch": 4.8799
+    },
+    {
+      "step": 28000,
+      "train": 5.0048,
+      "val": 4.9211,
+      "gap": -0.0838,
+      "train_minibatch": 4.132
+    },
+    {
+      "step": 29000,
+      "train": 4.9964,
+      "val": 4.9139,
+      "gap": -0.0825,
+      "train_minibatch": 5.0443
+    },
+    {
+      "step": 30000,
+      "train": 4.9911,
+      "val": 4.9075,
+      "gap": -0.0836,
+      "train_minibatch": 4.5482
+    },
+    {
+      "step": 31000,
+      "train": 4.9802,
+      "val": 4.896,
+      "gap": -0.0842,
+      "train_minibatch": 5.1144
+    },
+    {
+      "step": 32000,
+      "train": 4.9679,
+      "val": 4.886,
+      "gap": -0.082,
+      "train_minibatch": 4.7904
+    },
+    {
+      "step": 33000,
+      "train": 4.9629,
+      "val": 4.8803,
+      "gap": -0.0826,
+      "train_minibatch": 4.6683
+    },
+    {
+      "step": 34000,
+      "train": 4.9535,
+      "val": 4.8728,
+      "gap": -0.0808,
+      "train_minibatch": 4.9575
+    },
+    {
+      "step": 35000,
+      "train": 4.9488,
+      "val": 4.8648,
+      "gap": -0.084,
+      "train_minibatch": 5.0001
+    },
+    {
+      "step": 36000,
+      "train": 4.9414,
+      "val": 4.8562,
+      "gap": -0.0852,
+      "train_minibatch": 4.9688
+    },
+    {
+      "step": 37000,
+      "train": 4.9328,
+      "val": 4.8483,
+      "gap": -0.0845,
+      "train_minibatch": 4.6783
+    },
+    {
+      "step": 38000,
+      "train": 4.9306,
+      "val": 4.8464,
+      "gap": -0.0842,
+      "train_minibatch": 4.6527
+    },
+    {
+      "step": 39000,
+      "train": 4.9217,
+      "val": 4.8352,
+      "gap": -0.0866,
+      "train_minibatch": 4.8126
+    },
+    {
+      "step": 40000,
+      "train": 4.9151,
+      "val": 4.8297,
+      "gap": -0.0854,
+      "train_minibatch": 4.6066
+    },
+    {
+      "step": 41000,
+      "train": 4.9104,
+      "val": 4.8247,
+      "gap": -0.0857,
+      "train_minibatch": 4.3599
+    },
+    {
+      "step": 42000,
+      "train": 4.9002,
+      "val": 4.8161,
+      "gap": -0.0841,
+      "train_minibatch": 4.6325
+    },
+    {
+      "step": 43000,
+      "train": 4.8935,
+      "val": 4.8082,
+      "gap": -0.0853,
+      "train_minibatch": 4.9373
+    },
+    {
+      "step": 44000,
+      "train": 4.8897,
+      "val": 4.805,
+      "gap": -0.0847,
+      "train_minibatch": 4.593
+    },
+    {
+      "step": 45000,
+      "train": 4.8837,
+      "val": 4.7983,
+      "gap": -0.0854,
+      "train_minibatch": 4.3855
+    },
+    {
+      "step": 46000,
+      "train": 4.8776,
+      "val": 4.7919,
+      "gap": -0.0857,
+      "train_minibatch": 4.1848
+    },
+    {
+      "step": 47000,
+      "train": 4.8717,
+      "val": 4.7863,
+      "gap": -0.0853,
+      "train_minibatch": 4.4277
+    },
+    {
+      "step": 48000,
+      "train": 4.8659,
+      "val": 4.7807,
+      "gap": -0.0852,
+      "train_minibatch": 4.8728
+    },
+    {
+      "step": 49000,
+      "train": 4.861,
+      "val": 4.7772,
+      "gap": -0.0838,
+      "train_minibatch": 4.7835
+    },
+    {
+      "step": 50000,
+      "train": 4.856,
+      "val": 4.7704,
+      "gap": -0.0856,
+      "train_minibatch": 4.7926
+    },
+    {
+      "step": 51000,
+      "train": 4.85,
+      "val": 4.7678,
+      "gap": -0.0822,
+      "train_minibatch": 5.0308
+    },
+    {
+      "step": 52000,
+      "train": 4.8478,
+      "val": 4.7636,
+      "gap": -0.0842,
+      "train_minibatch": 5.0149
+    },
+    {
+      "step": 53000,
+      "train": 4.844,
+      "val": 4.7613,
+      "gap": -0.0827,
+      "train_minibatch": 5.0038
+    },
+    {
+      "step": 54000,
+      "train": 4.8397,
+      "val": 4.7554,
+      "gap": -0.0843,
+      "train_minibatch": 4.7648
+    },
+    {
+      "step": 55000,
+      "train": 4.8354,
+      "val": 4.7513,
+      "gap": -0.0841,
+      "train_minibatch": 4.7458
+    },
+    {
+      "step": 56000,
+      "train": 4.8348,
+      "val": 4.7487,
+      "gap": -0.086,
+      "train_minibatch": 4.7163
+    },
+    {
+      "step": 57000,
+      "train": 4.8316,
+      "val": 4.7477,
+      "gap": -0.0839,
+      "train_minibatch": 4.9528
+    },
+    {
+      "step": 58000,
+      "train": 4.8292,
+      "val": 4.7451,
+      "gap": -0.0841,
+      "train_minibatch": 4.2072
+    },
+    {
+      "step": 59000,
+      "train": 4.8249,
+      "val": 4.7428,
+      "gap": -0.0821,
+      "train_minibatch": 4.4675
+    },
+    {
+      "step": 60000,
+      "train": 4.8249,
+      "val": 4.7424,
+      "gap": -0.0824,
+      "train_minibatch": 4.762
+    }
+  ]
+}
