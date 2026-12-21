@@ -2,64 +2,114 @@
   "split_sha256": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5",
   "head_sha256": "81328a1ee1cff9e8991362a5d3637cc8f00616e91ce8b9fb194ce1cd09a5b18a",
   "labels_sha256": "309afdd9ed0feb00635d5d1951b85f04d68f5e1581d235222252e85e20b588c3",
-  "features_sha256": "6ef0e242a77e5030e20ea20fe94d4256eac8c8dcc2cbd6a04bd1231ee9720ccc",
+  "features_sha256": "17c257689f418eb81faffc5ec7c09a94e17fc8a6ddf47b82818d745f2a16489f",
   "all_crows": 66591,
   "cawdex": {
     "California": {
-      "alarm call": 2418,
-      "begging": 281,
-      "rattle": 55,
-      "song": 137,
-      "flight call": 55,
-      "unknown": 977
+      "alarm call": 2325,
+      "begging": 260,
+      "rattle": 49,
+      "song": 161,
+      "flight call": 58,
+      "unknown": 1070
     },
     "Interior West": {
-      "alarm call": 2559,
-      "begging": 172,
-      "rattle": 21,
-      "song": 134,
-      "flight call": 50,
-      "unknown": 775
+      "alarm call": 2468,
+      "begging": 173,
+      "rattle": 22,
+      "song": 155,
+      "flight call": 58,
+      "unknown": 835
     },
     "Pacific Northwest": {
-      "alarm call": 2793,
-      "begging": 991,
-      "rattle": 68,
-      "song": 174,
-      "flight call": 62,
-      "unknown": 1766
+      "alarm call": 2632,
+      "begging": 1017,
+      "rattle": 60,
+      "song": 221,
+      "flight call": 79,
+      "unknown": 1845
     },
     "Midwest": {
-      "alarm call": 5131,
-      "begging": 164,
-      "rattle": 55,
-      "song": 99,
-      "flight call": 68,
-      "unknown": 939
+      "alarm call": 5034,
+      "begging": 161,
+      "rattle": 52,
+      "song": 121,
+      "flight call": 75,
+      "unknown": 1013
     },
     "South": {
-      "alarm call": 9924,
-      "begging": 334,
-      "rattle": 33,
-      "song": 394,
-      "flight call": 89,
-      "unknown": 2196
+      "alarm call": 9790,
+      "begging": 332,
+      "rattle": 31,
+      "song": 445,
+      "flight call": 98,
+      "unknown": 2274
     },
     "Northeast": {
-      "alarm call": 14741,
-      "begging": 732,
-      "rattle": 212,
-      "song": 524,
-      "flight call": 268,
-      "unknown": 3563
+      "alarm call": 14437,
+      "begging": 743,
+      "rattle": 201,
+      "song": 573,
+      "flight call": 297,
+      "unknown": 3789
     },
     "unknown": {
-      "alarm call": 2519,
-      "begging": 1755,
-      "rattle": 62,
-      "song": 3057,
-      "flight call": 301,
-      "unknown": 5943
+      "alarm call": 2204,
+      "begging": 1613,
+      "rattle": 35,
+      "song": 3917,
+      "flight call": 293,
+      "unknown": 5575
+    }
+  },
+  "pilot_to_field": {
+    "alarm call": {
+      "alarm call": 37567,
+      "begging": 28,
+      "rattle": 0,
+      "song": 68,
+      "flight call": 7,
+      "unknown": 2415
+    },
+    "begging": {
+      "alarm call": 11,
+      "begging": 3665,
+      "rattle": 1,
+      "song": 8,
+      "flight call": 1,
+      "unknown": 743
+    },
+    "rattle": {
+      "alarm call": 0,
+      "begging": 2,
+      "rattle": 411,
+      "song": 3,
+      "flight call": 0,
+      "unknown": 90
+    },
+    "song": {
+      "alarm call": 4,
+      "begging": 0,
+      "rattle": 0,
+      "song": 4040,
+      "flight call": 0,
+      "unknown": 475
+    },
+    "flight call": {
+      "alarm call": 4,
+      "begging": 4,
+      "rattle": 0,
+      "song": 9,
+      "flight call": 690,
+      "unknown": 186
+    },
+    "unknown": {
+      "alarm call": 1304,
+      "begging": 600,
+      "rattle": 38,
+      "song": 1465,
+      "flight call": 260,
+      "unknown": 12492
     }
   },
   "train": {
@@ -67,176 +117,176 @@
     "crow_bouts": 46383,
     "counts": {
       "California": {
-        "alarm call": 1885,
-        "begging": 225,
-        "rattle": 42,
-        "song": 99,
-        "flight call": 39,
-        "unknown": 755
+        "alarm call": 1824,
+        "begging": 208,
+        "rattle": 37,
+        "song": 119,
+        "flight call": 44,
+        "unknown": 813
       },
       "Interior West": {
-        "alarm call": 1635,
-        "begging": 115,
-        "rattle": 14,
-        "song": 100,
-        "flight call": 38,
-        "unknown": 523
+        "alarm call": 1575,
+        "begging": 117,
+        "rattle": 16,
+        "song": 109,
+        "flight call": 45,
+        "unknown": 563
       },
       "Pacific Northwest": {
-        "alarm call": 1966,
-        "begging": 684,
-        "rattle": 45,
-        "song": 132,
-        "flight call": 41,
-        "unknown": 1230
+        "alarm call": 1863,
+        "begging": 705,
+        "rattle": 43,
+        "song": 167,
+        "flight call": 49,
+        "unknown": 1271
       },
       "Midwest": {
-        "alarm call": 3470,
-        "begging": 97,
+        "alarm call": 3408,
+        "begging": 95,
         "rattle": 43,
-        "song": 76,
-        "flight call": 42,
-        "unknown": 640
+        "song": 90,
+        "flight call": 45,
+        "unknown": 687
       },
       "South": {
-        "alarm call": 6631,
-        "begging": 240,
-        "rattle": 23,
-        "song": 236,
-        "flight call": 54,
-        "unknown": 1354
+        "alarm call": 6547,
+        "begging": 238,
+        "rattle": 21,
+        "song": 260,
+        "flight call": 62,
+        "unknown": 1410
       },
       "Northeast": {
-        "alarm call": 9335,
-        "begging": 431,
-        "rattle": 129,
-        "song": 351,
-        "flight call": 205,
-        "unknown": 2294
+        "alarm call": 9180,
+        "begging": 449,
+        "rattle": 124,
+        "song": 372,
+        "flight call": 225,
+        "unknown": 2395
       },
       "unknown": {
-        "alarm call": 2107,
-        "begging": 1416,
-        "rattle": 54,
-        "song": 2536,
-        "flight call": 247,
-        "unknown": 4804
+        "alarm call": 1858,
+        "begging": 1295,
+        "rattle": 31,
+        "song": 3221,
+        "flight call": 236,
+        "unknown": 4523
       }
     },
     "groups": {
       "California": {
-        "alarm call": 644,
-        "begging": 93,
+        "alarm call": 619,
+        "begging": 90,
         "rattle": 24,
-        "song": 73,
-        "flight call": 32,
-        "unknown": 380
+        "song": 85,
+        "flight call": 33,
+        "unknown": 397
       },
       "Interior West": {
-        "alarm call": 508,
-        "begging": 47,
-        "rattle": 8,
-        "song": 46,
-        "flight call": 27,
-        "unknown": 258
+        "alarm call": 510,
+        "begging": 48,
+        "rattle": 9,
+        "song": 54,
+        "flight call": 32,
+        "unknown": 263
       },
       "Pacific Northwest": {
-        "alarm call": 542,
-        "begging": 218,
+        "alarm call": 517,
+        "begging": 226,
         "rattle": 23,
-        "song": 99,
-        "flight call": 34,
-        "unknown": 466
+        "song": 115,
+        "flight call": 40,
+        "unknown": 487
       },
       "Midwest": {
         "alarm call": 935,
-        "begging": 41,
-        "rattle": 26,
-        "song": 71,
-        "flight call": 37,
-        "unknown": 409
+        "begging": 38,
+        "rattle": 25,
+        "song": 82,
+        "flight call": 38,
+        "unknown": 420
       },
       "South": {
-        "alarm call": 2324,
-        "begging": 75,
-        "rattle": 15,
-        "song": 176,
-        "flight call": 50,
-        "unknown": 834
+        "alarm call": 2309,
+        "begging": 70,
+        "rattle": 13,
+        "song": 193,
+        "flight call": 54,
+        "unknown": 883
       },
       "Northeast": {
-        "alarm call": 2884,
-        "begging": 154,
-        "rattle": 68,
-        "song": 248,
-        "flight call": 108,
-        "unknown": 1219
+        "alarm call": 2846,
+        "begging": 162,
+        "rattle": 66,
+        "song": 254,
+        "flight call": 116,
+        "unknown": 1252
       },
       "unknown": {
-        "alarm call": 329,
-        "begging": 258,
-        "rattle": 30,
-        "song": 377,
-        "flight call": 141,
-        "unknown": 635
+        "alarm call": 301,
+        "begging": 244,
+        "rattle": 19,
+        "song": 453,
+        "flight call": 138,
+        "unknown": 633
       }
     },
     "at_pinned_mic": {
       "California": {
-        "alarm call": 142,
+        "alarm call": 133,
         "begging": 14,
-        "rattle": 8,
-        "song": 4,
-        "flight call": 2,
-        "unknown": 30
+        "rattle": 7,
+        "song": 2,
+        "flight call": 3,
+        "unknown": 41
       },
       "Interior West": {
         "alarm call": 112,
         "begging": 2,
         "rattle": 0,
         "song": 0,
-        "flight call": 1,
-        "unknown": 20
+        "flight call": 2,
+        "unknown": 19
       },
       "Pacific Northwest": {
-        "alarm call": 140,
-        "begging": 59,
-        "rattle": 2,
-        "song": 1,
-        "flight call": 1,
-        "unknown": 78
+        "alarm call": 114,
+        "begging": 60,
+        "rattle": 1,
+        "song": 7,
+        "flight call": 0,
+        "unknown": 99
       },
       "Midwest": {
-        "alarm call": 367,
-        "begging": 2,
+        "alarm call": 341,
+        "begging": 1,
         "rattle": 3,
-        "song": 2,
-        "flight call": 2,
-        "unknown": 34
+        "song": 3,
+        "flight call": 1,
+        "unknown": 61
       },
       "South": {
-        "alarm call": 398,
-        "begging": 2,
-        "rattle": 4,
+        "alarm call": 391,
+        "begging": 1,
+        "rattle": 3,
         "song": 8,
-        "flight call": 1,
-        "unknown": 52
+        "flight call": 0,
+        "unknown": 62
       },
       "Northeast": {
-        "alarm call": 632,
-        "begging": 51,
-        "rattle": 11,
-        "song": 19,
-        "flight call": 3,
-        "unknown": 114
+        "alarm call": 624,
+        "begging": 52,
+        "rattle": 10,
+        "song": 17,
+        "flight call": 2,
+        "unknown": 125
       },
       "unknown": {
-        "alarm call": 142,
-        "begging": 61,
-        "rattle": 1,
-        "song": 274,
+        "alarm call": 137,
+        "begging": 59,
+        "rattle": 0,
+        "song": 299,
         "flight call": 3,
-        "unknown": 168
+        "unknown": 151
       }
     },
     "human": {
@@ -248,49 +298,49 @@
     "human_changed": {
       "begging": 13,
       "alarm call": 67,
-      "song": 21,
-      "rattle": 14
+      "song": 20,
+      "rattle": 19
     },
     "old_to_new": {
       "alarm call": {
-        "alarm call": 17506,
-        "begging": 294,
-        "rattle": 13,
-        "song": 284,
-        "flight call": 102,
-        "unknown": 3250
+        "alarm call": 17035,
+        "begging": 301,
+        "rattle": 11,
+        "song": 434,
+        "flight call": 126,
+        "unknown": 3542
       },
       "begging": {
-        "alarm call": 257,
-        "begging": 1937,
-        "rattle": 13,
-        "song": 322,
-        "flight call": 15,
-        "unknown": 1688
+        "alarm call": 161,
+        "begging": 1819,
+        "rattle": 9,
+        "song": 613,
+        "flight call": 12,
+        "unknown": 1618
       },
       "call": {
-        "alarm call": 4,
-        "begging": 2,
-        "rattle": 140,
-        "song": 8,
-        "flight call": 5,
-        "unknown": 90
+        "alarm call": 3,
+        "begging": 3,
+        "rattle": 134,
+        "song": 13,
+        "flight call": 3,
+        "unknown": 93
       },
       "song": {
-        "alarm call": 175,
-        "begging": 91,
-        "rattle": 11,
-        "song": 743,
-        "flight call": 15,
-        "unknown": 697
+        "alarm call": 123,
+        "begging": 71,
+        "rattle": 8,
+        "song": 952,
+        "flight call": 9,
+        "unknown": 569
       },
       "unknown": {
-        "alarm call": 9087,
-        "begging": 884,
-        "rattle": 173,
-        "song": 2173,
-        "flight call": 529,
-        "unknown": 5875
+        "alarm call": 8933,
+        "begging": 913,
+        "rattle": 153,
+        "song": 2326,
+        "flight call": 556,
+        "unknown": 5840
       }
     }
   },
@@ -299,136 +349,136 @@
     "crow_bouts": 4173,
     "counts": {
       "California": {
-        "alarm call": 135,
-        "begging": 11,
+        "alarm call": 129,
+        "begging": 13,
         "rattle": 4,
-        "song": 13,
-        "flight call": 5,
-        "unknown": 56
+        "song": 15,
+        "flight call": 2,
+        "unknown": 61
       },
       "Interior West": {
-        "alarm call": 177,
-        "begging": 4,
-        "rattle": 2,
+        "alarm call": 166,
+        "begging": 3,
+        "rattle": 1,
         "song": 14,
-        "flight call": 4,
-        "unknown": 66
+        "flight call": 5,
+        "unknown": 78
       },
       "Pacific Northwest": {
-        "alarm call": 141,
+        "alarm call": 122,
         "begging": 51,
-        "rattle": 7,
-        "song": 6,
-        "flight call": 9,
-        "unknown": 102
+        "rattle": 6,
+        "song": 10,
+        "flight call": 14,
+        "unknown": 113
       },
       "Midwest": {
-        "alarm call": 470,
-        "begging": 10,
-        "rattle": 3,
-        "song": 11,
-        "flight call": 10,
-        "unknown": 97
+        "alarm call": 449,
+        "begging": 9,
+        "rattle": 4,
+        "song": 13,
+        "flight call": 14,
+        "unknown": 112
       },
       "South": {
-        "alarm call": 594,
-        "begging": 35,
-        "rattle": 0,
-        "song": 35,
+        "alarm call": 583,
+        "begging": 33,
+        "rattle": 1,
+        "song": 37,
         "flight call": 5,
-        "unknown": 110
+        "unknown": 120
       },
       "Northeast": {
-        "alarm call": 765,
-        "begging": 54,
-        "rattle": 28,
+        "alarm call": 750,
+        "begging": 49,
+        "rattle": 27,
         "song": 24,
         "flight call": 9,
-        "unknown": 172
+        "unknown": 193
       },
       "unknown": {
-        "alarm call": 172,
-        "begging": 69,
-        "rattle": 6,
-        "song": 217,
-        "flight call": 13,
-        "unknown": 457
+        "alarm call": 139,
+        "begging": 77,
+        "rattle": 3,
+        "song": 282,
+        "flight call": 20,
+        "unknown": 413
       }
     },
     "groups": {
       "California": {
-        "alarm call": 57,
-        "begging": 8,
+        "alarm call": 54,
+        "begging": 10,
         "rattle": 1,
-        "song": 4,
-        "flight call": 5,
-        "unknown": 35
+        "song": 5,
+        "flight call": 2,
+        "unknown": 39
       },
       "Interior West": {
-        "alarm call": 60,
-        "begging": 2,
-        "rattle": 2,
-        "song": 9,
+        "alarm call": 59,
+        "begging": 1,
+        "rattle": 1,
+        "song": 10,
         "flight call": 3,
-        "unknown": 29
+        "unknown": 34
       },
       "Pacific Northwest": {
-        "alarm call": 48,
-        "begging": 21,
-        "rattle": 5,
-        "song": 5,
-        "flight call": 1,
+        "alarm call": 43,
+        "begging": 19,
+        "rattle": 4,
+        "song": 8,
+        "flight call": 2,
         "unknown": 45
       },
       "Midwest": {
-        "alarm call": 97,
+        "alarm call": 94,
         "begging": 7,
-        "rattle": 3,
-        "song": 7,
-        "flight call": 9,
-        "unknown": 53
+        "rattle": 4,
+        "song": 9,
+        "flight call": 11,
+        "unknown": 57
       },
       "South": {
-        "alarm call": 193,
-        "begging": 10,
-        "rattle": 0,
-        "song": 18,
+        "alarm call": 192,
+        "begging": 9,
+        "rattle": 1,
+        "song": 22,
         "flight call": 5,
-        "unknown": 64
+        "unknown": 67
       },
       "Northeast": {
-        "alarm call": 265,
-        "begging": 18,
-        "rattle": 9,
-        "song": 23,
+        "alarm call": 262,
+        "begging": 17,
+        "rattle": 8,
+        "song": 24,
         "flight call": 9,
-        "unknown": 107
+        "unknown": 122
       },
       "unknown": {
-        "alarm call": 33,
-        "begging": 28,
-        "rattle": 4,
-        "song": 33,
-        "flight call": 6,
-        "unknown": 67
+        "alarm call": 25,
+        "begging": 27,
+        "rattle": 1,
+        "song": 41,
+        "flight call": 10,
+        "unknown": 63
       }
     },
     "at_pinned_mic": {
       "California": {
-        "alarm call": 15,
+        "alarm call": 14,
         "begging": 0,
         "rattle": 0,
         "song": 0,
-        "flight call": 1,
-        "unknown": 3
+        "flight call": 0,
+        "unknown": 5
       },
       "Interior West": {
-        "alarm call": 3,
+        "alarm call": 2,
         "begging": 0,
         "rattle": 0,
         "song": 4,
         "flight call": 0,
-        "unknown": 2
+        "unknown": 3
       },
       "Pacific Northwest": {
         "alarm call": 6,
@@ -439,12 +489,12 @@
         "unknown": 3
       },
       "Midwest": {
-        "alarm call": 35,
+        "alarm call": 33,
         "begging": 0,
         "rattle": 0,
         "song": 0,
         "flight call": 0,
-        "unknown": 2
+        "unknown": 4
       },
       "South": {
         "alarm call": 32,
@@ -475,44 +525,44 @@
     "human_changed": {},
     "old_to_new": {
       "alarm call": {
-        "alarm call": 1506,
+        "alarm call": 1437,
         "begging": 29,
         "rattle": 1,
-        "song": 14,
-        "flight call": 18,
-        "unknown": 284
+        "song": 27,
+        "flight call": 24,
+        "unknown": 334
       },
       "begging": {
-        "alarm call": 36,
-        "begging": 133,
+        "alarm call": 14,
+        "begging": 135,
         "rattle": 0,
-        "song": 49,
+        "song": 82,
         "flight call": 1,
-        "unknown": 161
+        "unknown": 148
       },
       "call": {
         "alarm call": 3,
-        "begging": 1,
-        "rattle": 17,
+        "begging": 0,
+        "rattle": 16,
         "song": 1,
         "flight call": 0,
-        "unknown": 18
+        "unknown": 20
       },
       "song": {
-        "alarm call": 9,
-        "begging": 4,
+        "alarm call": 5,
+        "begging": 3,
         "rattle": 0,
-        "song": 44,
-        "flight call": 1,
-        "unknown": 47
+        "song": 53,
+        "flight call": 0,
+        "unknown": 44
       },
       "unknown": {
-        "alarm call": 900,
-        "begging": 67,
-        "rattle": 32,
-        "song": 212,
-        "flight call": 35,
-        "unknown": 550
+        "alarm call": 879,
+        "begging": 68,
+        "rattle": 29,
+        "song": 232,
+        "flight call": 44,
+        "unknown": 544
       }
     }
   },
@@ -521,128 +571,128 @@
     "crow_bouts": 4574,
     "counts": {
       "California": {
-        "alarm call": 89,
-        "begging": 13,
+        "alarm call": 83,
+        "begging": 12,
         "rattle": 4,
         "song": 2,
-        "flight call": 4,
-        "unknown": 22
+        "flight call": 5,
+        "unknown": 28
       },
       "Interior West": {
-        "alarm call": 176,
-        "begging": 6,
-        "rattle": 5,
-        "song": 5,
-        "flight call": 2,
-        "unknown": 38
+        "alarm call": 172,
+        "begging": 5,
+        "rattle": 4,
+        "song": 10,
+        "flight call": 1,
+        "unknown": 40
       },
       "Pacific Northwest": {
-        "alarm call": 115,
-        "begging": 75,
-        "rattle": 4,
-        "song": 19,
-        "flight call": 0,
+        "alarm call": 106,
+        "begging": 82,
+        "rattle": 2,
+        "song": 20,
+        "flight call": 3,
         "unknown": 93
       },
       "Midwest": {
-        "alarm call": 328,
-        "begging": 14,
-        "rattle": 3,
-        "song": 4,
-        "flight call": 5,
-        "unknown": 45
-      },
-      "South": {
-        "alarm call": 670,
+        "alarm call": 318,
         "begging": 12,
         "rattle": 3,
-        "song": 38,
+        "song": 3,
+        "flight call": 5,
+        "unknown": 58
+      },
+      "South": {
+        "alarm call": 666,
+        "begging": 10,
+        "rattle": 1,
+        "song": 43,
         "flight call": 9,
-        "unknown": 164
+        "unknown": 167
       },
       "Northeast": {
-        "alarm call": 890,
-        "begging": 26,
-        "rattle": 28,
-        "song": 32,
-        "flight call": 4,
-        "unknown": 199
+        "alarm call": 868,
+        "begging": 23,
+        "rattle": 25,
+        "song": 41,
+        "flight call": 9,
+        "unknown": 213
       },
       "unknown": {
-        "alarm call": 219,
-        "begging": 218,
+        "alarm call": 190,
+        "begging": 196,
         "rattle": 2,
-        "song": 295,
-        "flight call": 40,
-        "unknown": 654
+        "song": 403,
+        "flight call": 36,
+        "unknown": 601
       }
     },
     "groups": {
       "California": {
-        "alarm call": 45,
+        "alarm call": 44,
         "begging": 6,
         "rattle": 1,
         "song": 2,
-        "flight call": 3,
-        "unknown": 15
+        "flight call": 4,
+        "unknown": 18
       },
       "Interior West": {
-        "alarm call": 55,
-        "begging": 4,
+        "alarm call": 50,
+        "begging": 3,
         "rattle": 2,
-        "song": 4,
-        "flight call": 2,
+        "song": 7,
+        "flight call": 1,
         "unknown": 22
       },
       "Pacific Northwest": {
-        "alarm call": 41,
-        "begging": 21,
-        "rattle": 3,
+        "alarm call": 40,
+        "begging": 20,
+        "rattle": 1,
         "song": 9,
-        "flight call": 0,
-        "unknown": 38
+        "flight call": 3,
+        "unknown": 37
       },
       "Midwest": {
-        "alarm call": 84,
-        "begging": 8,
+        "alarm call": 82,
+        "begging": 6,
         "rattle": 2,
-        "song": 4,
+        "song": 3,
         "flight call": 2,
-        "unknown": 33
+        "unknown": 38
       },
       "South": {
-        "alarm call": 227,
-        "begging": 5,
-        "rattle": 3,
-        "song": 23,
-        "flight call": 7,
-        "unknown": 100
+        "alarm call": 225,
+        "begging": 2,
+        "rattle": 1,
+        "song": 25,
+        "flight call": 8,
+        "unknown": 105
       },
       "Northeast": {
         "alarm call": 277,
-        "begging": 15,
-        "rattle": 16,
-        "song": 27,
-        "flight call": 4,
-        "unknown": 116
+        "begging": 13,
+        "rattle": 13,
+        "song": 31,
+        "flight call": 8,
+        "unknown": 120
       },
       "unknown": {
-        "alarm call": 42,
-        "begging": 40,
+        "alarm call": 34,
+        "begging": 39,
         "rattle": 2,
-        "song": 42,
-        "flight call": 23,
-        "unknown": 64
+        "song": 47,
+        "flight call": 20,
+        "unknown": 63
       }
     },
     "at_pinned_mic": {
       "California": {
-        "alarm call": 8,
-        "begging": 3,
+        "alarm call": 6,
+        "begging": 2,
         "rattle": 0,
         "song": 1,
         "flight call": 2,
-        "unknown": 1
+        "unknown": 4
       },
       "Interior West": {
         "alarm call": 16,
@@ -653,12 +703,12 @@
         "unknown": 1
       },
       "Pacific Northwest": {
-        "alarm call": 18,
-        "begging": 9,
+        "alarm call": 21,
+        "begging": 8,
         "rattle": 0,
         "song": 0,
-        "flight call": 0,
-        "unknown": 5
+        "flight call": 1,
+        "unknown": 2
       },
       "Midwest": {
         "alarm call": 41,
@@ -669,82 +719,82 @@
         "unknown": 3
       },
       "South": {
-        "alarm call": 22,
+        "alarm call": 23,
         "begging": 0,
         "rattle": 0,
         "song": 2,
         "flight call": 0,
-        "unknown": 5
+        "unknown": 4
       },
       "Northeast": {
-        "alarm call": 80,
+        "alarm call": 77,
         "begging": 0,
-        "rattle": 2,
+        "rattle": 1,
         "song": 0,
         "flight call": 0,
-        "unknown": 5
+        "unknown": 9
       },
       "unknown": {
-        "alarm call": 8,
-        "begging": 27,
+        "alarm call": 4,
+        "begging": 34,
         "rattle": 0,
-        "song": 5,
+        "song": 3,
         "flight call": 0,
-        "unknown": 28
+        "unknown": 27
       }
     },
     "human": {},
     "human_changed": {},
     "old_to_new": {
       "alarm call": {
-        "alarm call": 1597,
-        "begging": 18,
-        "rattle": 3,
-        "song": 28,
-        "flight call": 6,
-        "unknown": 271
+        "alarm call": 1542,
+        "begging": 15,
+        "rattle": 1,
+        "song": 43,
+        "flight call": 9,
+        "unknown": 313
       },
       "begging": {
-        "alarm call": 19,
-        "begging": 257,
+        "alarm call": 9,
+        "begging": 230,
         "rattle": 1,
-        "song": 40,
-        "flight call": 1,
-        "unknown": 211
+        "song": 85,
+        "flight call": 0,
+        "unknown": 204
       },
       "call": {
         "alarm call": 1,
         "begging": 0,
-        "rattle": 15,
+        "rattle": 13,
         "song": 0,
         "flight call": 0,
-        "unknown": 6
+        "unknown": 8
       },
       "song": {
-        "alarm call": 32,
-        "begging": 13,
-        "rattle": 2,
-        "song": 59,
-        "flight call": 3,
-        "unknown": 80
+        "alarm call": 26,
+        "begging": 8,
+        "rattle": 0,
+        "song": 84,
+        "flight call": 2,
+        "unknown": 69
       },
       "unknown": {
-        "alarm call": 838,
-        "begging": 76,
-        "rattle": 28,
-        "song": 268,
-        "flight call": 54,
-        "unknown": 647
+        "alarm call": 825,
+        "begging": 87,
+        "rattle": 26,
+        "song": 310,
+        "flight call": 57,
+        "unknown": 606
       }
     }
   },
   "inputs": {
     "manifest.json": "b33ba0e5dd3c1c0afb4ff824ee702ccb5ed3ffa6570e029694508b3a4862eb9b",
-    "test.jsonl": "d41b362983b477cf2ea5120d44887214db5053e8a139b555167b89270c5272c3",
-    "test.u16": "4e1c0b1d37396f433b4459ce6bab907ab8a3cc153095f1a48690a2573d29d07c",
-    "train.jsonl": "ca9159b5df3f76e29d681d4252ccc9f41b55d258372284175bcd10b309e02319",
-    "train.u16": "08cbb3a96045c43a918161db9d6996f86f606eeb9ed87b26b46f1e0be7d518e7",
-    "val.jsonl": "95c4bdc2d0963c11fa4db611308123e218ebcb6bf5dfb703b5e06a9371fb5dc6",
-    "val.u16": "73aa2b9630f4e0638d02ec48095d4ecd8a127296309775cd551c657c4fd655b6"
+    "test.jsonl": "51694cc8dc29e3b0919d0c543b220c433b1e886553b3ee9cfa9dea9a7a3460d8",
+    "test.u16": "c51582aa0fe728d80f915e830ce9a1b788a1c4ae240ef8542d93e9c6fdc4f57c",
+    "train.jsonl": "44b09d2ceb8aad92d1b1b043b867bc1442bddb83ff4e18643aa8aa975faa41a6",
+    "train.u16": "e7e9f8331b18b12f7db1024a416dca3c1d09a3576a35ba2ce6ed7684196cf44d",
+    "val.jsonl": "7beec7c5377cc100d7b76d5c09b7b38ab313896a4a5774ade336a60cb2233d6a",
+    "val.u16": "dd6278eefa8afd3ff7faf16f3b502a01e1a390363bca92778d094a5aa3916fb0"
   }
 }

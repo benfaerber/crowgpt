@@ -80,7 +80,9 @@ def check(folder):
         report = {**CHOICE, "channel": PIN, "model_hash": training["sha256"],
                   "seed": row["seed"], "seconds": len(actual) / 24000,
                   "wav_sha256": hashlib.sha256(wav).hexdigest(), "cosine_to_cli": cosine}
-        (CHECKPOINT.parent / "california-caw.wav").write_bytes(wav)
+        samples = CHECKPOINT.parent / "samples"
+        samples.mkdir(exist_ok=True)
+        (samples / "california-caw.wav").write_bytes(wav)
         write(HERE / "request.json", report)
         stage.say(f"HTTP 200, {report['seconds']:.2f} s, CLI cosine {cosine:.6f}")
         print(stage.run.state["CLI replay"]["note"])

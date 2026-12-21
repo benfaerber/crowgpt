@@ -13,7 +13,7 @@ from joint import CHECKPOINT, PIN
 PLACES = ("California", "Interior West", "Northeast")
 CALLS = {"alarm call": "Caw", "begging": "Begging call"}
 RATE = 24000
-OUT = CHECKPOINT.parent / "examples"
+OUT = CHECKPOINT.parent / "samples" / "examples"
 
 
 def select(manifest):
@@ -59,7 +59,7 @@ def main():
     with Run("0630 labelled examples", ["render"]).stage("render") as stage:
         manifest = ledger()
         seed, pos, clips = select(manifest)
-        OUT.mkdir(exist_ok=True)
+        OUT.mkdir(parents=True, exist_ok=True)
         sections = []
         for place in PLACES:
             title = place if place != "Interior West" else "Interior West (includes Utah)"

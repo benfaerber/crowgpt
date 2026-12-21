@@ -2,8 +2,8 @@
   "split_sha256": "0ce0bac42562beb30b7005aad0d2297824a0590e9a1087088f109b99ac8f73a5",
   "region_judges_sha256": "abdef448a3e85d628a735de9d20b0eb9ceb50a7171f8623e2dc32ea0f16b681d",
   "labels_sha256": "309afdd9ed0feb00635d5d1951b85f04d68f5e1581d235222252e85e20b588c3",
-  "features_sha256": "6ef0e242a77e5030e20ea20fe94d4256eac8c8dcc2cbd6a04bd1231ee9720ccc",
-  "type_judge_sha256": "99e1384b5ec7fcf45576f6561c522cf80a6087fca987ce5c9098ca53898996e3",
+  "features_sha256": "17c257689f418eb81faffc5ec7c09a94e17fc8a6ddf47b82818d745f2a16489f",
+  "type_judge_sha256": "d4ed9d0f41a9ebe7d5ec0cb3aee4576833f404fdb07215408ff2d2d85b3fd67e",
   "type_order": [
     "alarm call",
     "begging",
@@ -68,9 +68,9 @@
   "oof_confusion": [
     [
       131,
-      1,
+      2,
       0,
-      1
+      0
     ],
     [
       4,
@@ -85,10 +85,10 @@
       0
     ],
     [
-      8,
+      9,
       1,
       2,
-      7
+      6
     ]
   ],
   "teacher_order": [
@@ -101,40 +101,40 @@
   ],
   "teacher_on_same_bouts": [
     [
-      119,
+      118,
       1,
       0,
-      2,
+      1,
       0,
-      11
+      13
     ],
     [
-      0,
+      1,
       10,
       0,
       0,
       0,
-      1
+      0
     ],
     [
       1,
       0,
-      8,
+      7,
       0,
       0,
-      3
+      4
     ],
     [
-      2,
+      3,
       0,
       0,
-      9,
+      12,
       0,
-      7
+      3
     ]
   ],
-  "balanced_caw": 0.8217494956904456,
-  "balanced_four": 0.6881597934229513,
+  "balanced_caw": 0.8095543737392261,
+  "balanced_four": 0.6742709045340625,
   "judge_pass": {
     "west_east": true,
     "six": true,

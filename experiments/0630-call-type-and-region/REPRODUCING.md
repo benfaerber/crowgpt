@@ -108,7 +108,7 @@ For a real operator request, run this separately from the repository
 root with the thread limits above. It uses Flask's test client, a
 temporary database and the real worker and CLI on CPU. It verifies
 the served WAV against a CLI draw with the same final seed and saves a
-diagnostic clip beside the model. Repeating this smoke test gives a
+diagnostic clip under the model's `samples/` folder. Repeating this smoke test gives a
 fresh seed and rewrites `request.json`.
 
 ```bash

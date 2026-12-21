@@ -11,7 +11,7 @@ from crowgpt.progress import Run
 from crowgpt.region import SPECIES, UNKNOWN, Regions
 from crowgpt.tokens import BoutStore, TokenDataset, Vocabulary
 from joint import (BOUTS, CALLS, CHECKPOINT, FEATURES, HEAD, HERE, JOINT_TOKENS,
-                   MICS, PIN, PLACES, PLACES_ALL, SPLIT, TOKENS, TYPES,
+                   MICS, PILOT_FEATURES, PIN, PLACES, PLACES_ALL, SPLIT, TOKENS, TYPES,
                    checked_split, digest, human_type, token_hashes, write)
 
 
@@ -103,12 +103,17 @@ def main():
             assert np.array_equal(f["ids"], [i for i, r in enumerate(store.index)
                                              if r["species"] == SPECIES])
             machine = dict(zip(f["ids"].tolist(), f["labels"].tolist(), strict=True))
+            with np.load(PILOT_FEATURES) as pilot:
+                assert pilot["index_hash"] == f["index_hash"] and pilot["head_hash"] == f["head_hash"]
+                assert np.array_equal(pilot["ids"], f["ids"])
+                transitions = Counter(zip(pilot["labels"].tolist(), machine.values(), strict=True))
         places = Regions.load(PLACES)
         all_rows = Counter((places.assign(store.index[i]["recording_id"]), t)
                            for i, t in machine.items())
         report = {"split_sha256": digest(SPLIT), "head_sha256": digest(HEAD),
                   "labels_sha256": digest(LABELS), "features_sha256": digest(FEATURES),
-                  "all_crows": len(machine), "cawdex": table(all_rows)}
+                  "all_crows": len(machine), "cawdex": table(all_rows),
+                  "pilot_to_field": {a: {b: transitions[a, b] for b in TYPES} for a in TYPES}}
         manifest = json.loads((TOKENS / "manifest.json").read_text())
         vocab = Vocabulary(manifest["n_codebooks"], manifest["species"], call_types=TYPES,
                            n_unit_buckets=manifest["n_unit_buckets"])
